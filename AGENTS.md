@@ -6,6 +6,7 @@
 
 - `PRODUCT_BRIEF.md`
 - `Radar_Data_Mapping_MVP.xlsx`
+- `datacompetitor_metrics_2026H1.xlsx`
 
 `PRODUCT_BRIEF.md` определяет цель продукта.
 
@@ -14,6 +15,9 @@
 - данных;
 - методологии;
 - правил отображения.
+
+`datacompetitor_metrics_2026H1.xlsx` является
+основным источником фактического содержания страниц конкурентов.
 
 ## Правила работы с данными
 
