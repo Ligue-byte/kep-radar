@@ -4,6 +4,7 @@ import { createServer } from 'node:http';
 import { extname, join, normalize } from 'node:path';
 
 const root = join(process.cwd(), 'dist');
+const port = Number(process.env.RADAR_PORT || 4400);
 const mimeTypes = { '.css': 'text/css; charset=utf-8', '.html': 'text/html; charset=utf-8', '.js': 'text/javascript; charset=utf-8' };
 
 createServer(async (request, response) => {
@@ -18,4 +19,4 @@ createServer(async (request, response) => {
   } catch {
     response.writeHead(404).end('Not found');
   }
-}).listen(4173, '127.0.0.1', () => console.log('Site is available at http://localhost:4173'));
+}).listen(port, '127.0.0.1', () => console.log(`Site is available at http://localhost:${port}`));
