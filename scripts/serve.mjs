@@ -4,7 +4,7 @@ import { createServer } from 'node:http';
 import { extname, join, normalize } from 'node:path';
 
 const root = join(process.cwd(), 'dist');
-const port = Number(process.env.RADAR_PORT || 4400);
+const port = Number(process.env.RADAR_PORT || 4399);
 const mimeTypes = { '.css': 'text/css; charset=utf-8', '.html': 'text/html; charset=utf-8', '.js': 'text/javascript; charset=utf-8' };
 
 createServer(async (request, response) => {
