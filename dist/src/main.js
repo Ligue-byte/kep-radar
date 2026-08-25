@@ -16,7 +16,7 @@ function layout(content, current) {
       <nav><a class="${current === 'market' ? 'active' : ''}" href="#market">Рынок</a>${competitorMenu()}</nav>
     </header>
     <main>${content}</main>
-    <footer>MVP · срез 1П 2026 · факты, расчёты и аналитические выводы разделены</footer>`;
+    <footer>${current === 'market' ? 'Данные за январь–июнь 2026 · методика, ограничения и источники доступны для проверки' : 'MVP · срез 1П 2026 · факты, расчёты и аналитические выводы разделены'}</footer>`;
 }
 
 const section = (eyebrow, title, body, className = '') => `<section class="${className}"><p class="eyebrow">${esc(eyebrow)}</p><h2>${esc(title)}</h2>${body}</section>`;
@@ -62,30 +62,62 @@ function renderMarketMchd() {
     <div class="mchd-columns">${mchdTable(market.mchd.transferred, 'Передано на хранение')}${mchdTable(market.mchd.requested, 'Запрошено из реестра')}</div>`);
 }
 
-const dataTag = (value) => `<span class="data-tag">${esc(value)}</span>`;
-const million = (value) => `${String(value).replace('.', ',')} млн`;
+const info = (text, label = 'Пояснение') => `<span class="info-tip" tabindex="0" aria-label="${esc(label)}"><span>i</span><span role="tooltip">${esc(text)}</span></span>`;
+const externalLink = (source) => `<a href="${esc(source.href)}"${source.href.startsWith('http') ? ' target="_blank" rel="noreferrer"' : ''}>${esc(source.label ?? source.name)}</a>`;
+
+function renderRankingRows(mode = 'all') {
+  const base = mode === 'commercial' ? 3.629 : 9.91;
+  const items = market.ranking.players.filter((item) => mode === 'all' || item.type === 'commercial');
+  return items.map((item, index) => `<tr class="${item.accent ? 'is-kontur' : ''}"><td>${index + 1}</td><td>${linkTo(item)}</td><td>${esc(item.display)}${item.breakdown ? info(item.breakdown, 'Состав объема') : ''}</td><td>${String(item.volume / base * 100).replace('.', ',').replace(/,(\d).*/, ',$1')}%</td><td class="${item.growth.startsWith('+') ? 'positive' : ''}">${esc(item.growth)}</td></tr>`).join('');
+}
+
+function signalDetails(index) {
+  const item = market.signals[index];
+  if (!item || item.placeholder) return '';
+  const firstIsIntro = item.details[0].endsWith(':');
+  const content = firstIsIntro
+    ? `<p>${esc(item.details[0])}</p><ul>${item.details.slice(1, -1).map((line) => `<li>${esc(line)}</li>`).join('')}</ul><p>${esc(item.details.at(-1))}</p>`
+    : item.details.map((line) => `<p>${esc(line)}</p>`).join('');
+  return `<div class="signal-panel-content"><div><h3>${esc(item.title)}</h3>${content}${item.sourceStatus ? `<p><b>Статус источника:</b> ${esc(item.sourceStatus)}</p>` : ''}</div><div class="signal-panel-sources"><p>Основной источник</p>${externalLink(item.source)}<p>Дополнительный источник</p>${externalLink(item.additionalSource)}</div></div>`;
+}
+
+function renderSignalCard(item, index, group) {
+  if (item.placeholder) return `<article class="signal-card placeholder"><h3>${esc(item.title)}</h3><p>${esc(item.description)}</p></article>`;
+  return `<article class="signal-card" data-signal-card="${index}"><p class="signal-status">${esc(item.status)}</p><h3>${esc(item.title)}</h3><p>${esc(item.description)}</p><div class="signal-actions"><button type="button" data-signal-index="${index}" data-signal-group="${group}">Подробнее ↓</button>${externalLink(item.source)}</div></article>`;
+}
 
 function renderMarket() {
-  const heroVisual = `<div class="market-position" role="img" aria-label="Весь рынок УЦ — 9,91 млн сертификатов. Коммерческие УЦ — 3,629 млн, или 36,6% всего рынка. Контур / Сертум — 459 тыс. сертификатов, 12,6% коммерческого рынка и 4,6% всего рынка">${market.hero.levels.map((level, index) => `<article class="position-level ${esc(level.tone)}"><span class="position-index">0${index + 1}</span><div><p>${esc(level.label)}</p><strong>${esc(level.value)}</strong>${level.unit ? `<small>${esc(level.unit)}</small>` : ''}${level.note ? `<em>${esc(level.note)}</em>` : ''}${level.notes ? `<ul>${level.notes.map((note) => `<li>${esc(note)}</li>`).join('')}</ul>` : ''}</div></article>${index < market.hero.levels.length - 1 ? '<span class="position-arrow">↓</span>' : ''}`).join('')}</div>`;
-  const position = `<div class="group-cards">${market.groupPosition.cards.map((card) => `<article class="group-card"><p class="card-kicker">Аналитическая группа</p><h3>${esc(card.title)}</h3><dl>${card.rows.map((row) => `<div><dt>${esc(row.label)} ${dataTag(row.tag)}</dt><dd>${esc(row.value)}</dd></div>`).join('')}</dl><p>${esc(card.share)}</p><p class="group-conclusion"><b>Вывод.</b> ${esc(card.conclusion)}</p></article>`).join('')}</div>`;
-  const total = (period) => market.structure.segments.reduce((sum, item) => sum + item[period], 0);
-  const stacked = (period, label) => `<article class="stacked-column"><p>${esc(label)}</p><div class="stacked-bar">${market.structure.segments.map((item) => `<i class="${esc(item.color)}" style="width:${item[period] / total(period) * 100}%"></i>`).join('')}</div><strong>${million(market.structure.totals[period])}</strong></article>`;
-  const structure = `<p class="section-note">${esc(market.structure.subtitle)}</p><div class="table-wrap"><table class="structure-table"><thead><tr><th>Сегмент</th><th>1П 2025</th><th>1П 2026</th><th>Изменение</th></tr></thead><tbody>${market.structure.segments.map((item) => `<tr><td><span class="legend ${esc(item.color)}"></span>${esc(item.name)}</td><td>${million(item.previous)}</td><td>${million(item.current)}</td><td class="positive">${esc(item.delta)}</td></tr>`).join('')}</tbody><tfoot><tr><th>Всего</th><th>${million(market.structure.totals.previous)}</th><th>${million(market.structure.totals.current)}</th><th class="positive">${esc(market.structure.totals.delta)}</th></tr></tfoot></table></div><div class="stacked-chart">${stacked('previous', '1П 2025')}${stacked('current', '1П 2026')}<p class="driver-note"><b>Расчёт.</b> ${esc(market.structure.driver)}</p></div>`;
-  const demo = `<p class="section-note">${esc(market.demographics.intro)}</p><div class="demographics">${market.demographics.indicators.map((item) => `<article><p class="card-kicker">Потенциальная база спроса</p><h3>${esc(item.name)}</h3><p class="demographic-values"><span>${esc(item.start)}</span><span>${esc(item.previous)}</span><strong>${esc(item.current)}</strong></p><p class="trend-change">${esc(item.change)}</p><small>${esc(item.note)}</small></article>`).join('')}</div><div class="callout muted-callout"><b>Вывод.</b> ${esc(market.demographics.conclusion)}</div>`;
-  const max = market.mchd.transferred[0].value;
-  const mchd = `<p class="section-note">Срез: ${esc(market.mchd.asOf)}. ${esc(market.mchd.subtitle)}</p><div class="mchd-group"><article><p>Контур/Сертум: передано на хранение</p><strong>${esc(market.mchd.group.transferred)}</strong><small>МЧД</small></article><article><p>Контур/Сертум: запрошено из реестра</p><strong>${esc(market.mchd.group.requested)}</strong><small>МЧД</small></article><p>${esc(market.mchd.group.note)}</p></div><div class="mchd-bars">${market.mchd.transferred.map((item, index) => `<div class="mchd-row"><span>${index + 1}</span><p>${linkTo(item)}</p><div><i style="width:${item.value / max * 100}%"></i></div><b>${item.value.toLocaleString('ru-RU')}</b></div>`).join('')}</div><p class="mchd-footnote">Через портал ФНС отдельно загружено ${esc(market.mchd.portalFns)} МЧД; это значение не суммируется с рейтингом узлов.</p>`;
-  const events = `<div class="event-grid">${market.events.map((item) => `<article><p class="event-status">${esc(item.status)}</p><time>${esc(item.date)}</time><p><b>Факт.</b> ${esc(item.fact)}</p><p><b>Влияние.</b> ${esc(item.impact)}</p></article>`).join('')}</div>`;
-  const methodology = `<details class="methodology-details"><summary>Показать определения, ограничения и источники</summary><div><h3>Определения и ограничения</h3><ul>${market.methodology.definitions.map((item) => `<li>${esc(item)}</li>`).join('')}</ul><h3>Источники</h3><ul class="sources">${market.methodology.sources.map((item) => `<li><a href="${esc(item.href)}"${item.href.startsWith('http') ? ' target="_blank" rel="noreferrer"' : ''}>${esc(item.label)}</a></li>`).join('')}</ul></div></details>`;
-  layout(`<section class="hero market-hero"><div class="market-hero-copy"><h1>${esc(market.hero.title)}</h1><p class="lead">${esc(market.hero.text)}</p><div class="hero-conclusion"><b>Вывод.</b> ${esc(market.hero.conclusion)}</div></div><div class="market-hero-visual">${heroVisual}</div></section>
-    ${section('Ключевые показатели', 'Рынок в одном срезе', `${kpis(market.kpis)}<p class="section-note">Концентрация рынка остаётся высокой: первая десятка УЦ выпустила 91,5% всех сертификатов.</p>`)}
-    ${section('Позиция группы', market.groupPosition.title, position)}
-    ${section('Структура рынка', 'Структура рынка КЭП', structure)}
-    ${section('Игроки и драйверы', 'Кто формирует изменение рынка', `<div class="table-wrap"><table><thead><tr><th>№</th><th>УЦ</th><th>Выпуск, 1П 2026</th><th>Изменение</th><th>Комментарий</th></tr></thead><tbody>${market.players.map((item) => `<tr><td>${item.rank}</td><td>${linkTo(item)}</td><td>${esc(item.issued)}</td><td class="${item.change.startsWith('+') ? 'positive' : ''}">${esc(item.change)}</td><td>${esc(item.note)}</td></tr>`).join('')}</tbody></table></div><p class="section-note"><b>Вывод.</b> ИИТ / Госключ обеспечил около 71% общего прироста; рост рынка неравномерен между сегментами.</p>`)}
-    ${section('Демография спроса', 'Демография потенциального спроса', demo)}
-    ${section('МЧД', 'МЧД: активность узлов', mchd)}
-    ${section('Регуляторные события', 'Что влияет на рынок и клиентский путь', events)}
-    ${section('Выводы для команды', 'Что учитывать в работе с рынком', conclusions(market.conclusions, 'Вывод'))}
-    ${section('Методика и источники', 'Как читать показатели', methodology)}`, 'market');
+  const heroCards = market.hero.cards.map((card) => `<article class="hero-card ${esc(card.id)}"><div><h2>${esc(card.title)}${card.info ? info(card.info) : ''}</h2>${card.subtitle ? `<p class="hero-card-subtitle">${esc(card.subtitle)}</p>` : ''}</div><div class="hero-card-metrics"><p><strong>${esc(card.volume)}</strong> <span>${esc(card.unit)}</span></p><b>${esc(card.growth)}</b></div>${card.share ? `<p class="hero-card-share">${esc(card.share)}</p>` : ''}${card.shares ? `<ul>${card.shares.map((share) => `<li>${esc(share)}</li>`).join('')}</ul>` : ''}</article>`).join('');
+
+  const structureBars = ['previous', 'current'].map((period) => `<article class="market-share-row"><div class="share-period"><b>${esc(market.period[period])}</b></div><div class="share-bar" aria-label="Структура рынка за ${esc(market.period[period])}">${market.structure.segments.map((segment) => `<div class="segment ${esc(segment.id)}" style="width:${segment[period].share}%"><span>${String(segment[period].share).replace('.', ',')}%</span></div>`).join('')}</div><div class="share-legend">${market.structure.segments.map((segment) => `<p><i class="${esc(segment.id)}"></i><span>${esc(segment.name)}${segment.info ? info(segment.info) : ''}</span><b>${esc(segment[period].volume)}${period === 'current' ? ` · ${esc(segment.growth)}` : ''}</b>${period === 'current' ? `<em>${esc(segment.change)}</em>` : ''}</p>`).join('')}</div></article>`).join('');
+
+  const growthMax = Math.max(...market.konturPosition.growth.map((item) => item.value));
+  const growth = `<div class="growth-chart">${market.konturPosition.growth.map((item) => `<div class="growth-row ${esc(item.id)}"><p>${esc(item.label)}</p><div><i style="width:${item.value / growthMax * 100}%"></i></div><b>${esc(item.display)}</b></div>`).join('')}</div>`;
+  const shares = `<div class="share-cards">${market.konturPosition.shares.map((item) => `<article><p>${esc(item.title)}</p><strong>${esc(item.values)}</strong><span>${esc(item.delta)}</span></article>`).join('')}</div>`;
+
+  const ranking = `<div class="ranking-head"><div class="ranking-tabs" role="group" aria-label="Срез рейтинга"><button class="active" type="button" data-ranking="all">Все</button><button type="button" data-ranking="commercial">Коммерческие</button></div><div class="ranking-meta"><b data-ranking-top10>${esc(market.ranking.top10)}</b>${info(`${market.ranking.info} Источник: ${market.ranking.source}`, 'Как читать рейтинг')}</div></div><div class="ranking-table"><table><thead><tr><th>№</th><th>Игрок</th><th>Объем</th><th>Доля</th><th>Динамика</th></tr></thead><tbody data-ranking-body>${renderRankingRows()}</tbody></table></div>`;
+
+  const mchdMax = market.mchd.transferred[0].value;
+  const mchdTotal = market.mchd.transferred.reduce((sum, item) => sum + item.value, market.mchd.portalFnsValue);
+  const mchd = `<p class="section-note">${esc(market.mchd.intro)}</p><div class="mchd-summary-v2"><article><p>Контур: передано на хранение</p><strong>${esc(market.mchd.konturTransferred)} МЧД</strong><small>Суммарно по узлам СКБ Контур и Сертум-Про.</small></article><article><p>Запрошено из реестра</p><strong>${esc(market.mchd.konturRequested)} МЧД</strong></article></div><div class="mchd-bars"><div class="mchd-row mchd-header"><span></span><p>Узел</p><div></div><b>Передано</b><strong>Доля*</strong></div>${market.mchd.transferred.map((item, index) => `<div class="mchd-row ${item.accent ? 'is-kontur' : ''}"><span>${index + 1}</span><p>${linkTo(item, item.shortName)}</p><div><i style="width:${item.value / mchdMax * 100}%"></i></div><b>${item.value.toLocaleString('ru-RU')}</b><strong class="mchd-share">${String((item.value / mchdTotal * 100).toFixed(1)).replace('.', ',')}%</strong></div>`).join('')}</div><div class="analysis-note"><b>${esc(market.mchd.conclusion)}</b></div><p class="mchd-footnote">* Доля рассчитана от общего объема ${mchdTotal.toLocaleString('ru-RU')} МЧД: сумма по десяти узлам рейтинга и ${esc(market.mchd.portalFns)} МЧД, отдельно загруженных через портал ФНС.</p>`;
+
+  const signals = `<div class="signal-row signal-row-three">${market.signals.slice(0, 3).map((item, index) => renderSignalCard(item, index, 'first')).join('')}</div><div class="signal-panel" data-signal-panel="first" hidden></div><div class="signal-row signal-row-two">${market.signals.slice(3).map((item, index) => renderSignalCard(item, index + 3, 'second')).join('')}</div><div class="signal-panel" data-signal-panel="second" hidden></div>`;
+
+  const teamConclusions = `<div class="team-conclusions">${market.conclusions.map((item, index) => `<article class="team-card ${item.placeholder ? 'placeholder' : ''}"><span>${String(index + 1).padStart(2, '0')}</span><h3>${esc(item.title)}</h3>${item.placeholder ? `<p>${esc(item.text)}</p>` : `<p><b>Основание.</b> ${esc(item.fact)}</p><p><b>Значение.</b> ${esc(item.implication)}</p>`}</article>`).join('')}</div>`;
+
+  const demographics = `<details class="fold-section"><summary><span><span class="eyebrow">ДЕМОГРАФИЯ ПОТЕНЦИАЛЬНОГО СПРОСА</span><strong>Как меняется потенциальная клиентская база</strong></span><i>Открыть ↓</i></summary><div class="fold-content"><p class="section-note">${esc(market.demographics.intro)}</p><div class="demographics-v2">${market.demographics.indicators.map((item) => `<article><h3>${esc(item.name)}</h3><strong>${esc(item.current)}</strong><span class="trend-change ${item.change.startsWith('+') ? 'positive' : 'negative'}">${esc(item.change)} за весь период</span><ol>${item.points.map((point) => `<li><time>${esc(point.date)}</time><b>${esc(point.value)}</b></li>`).join('')}</ol><p>Источник: ${externalLink(item.source)}</p></article>`).join('')}</div><div class="analysis-note"><b>${esc(market.demographics.conclusion)}</b></div><p class="method-note">${esc(market.demographics.caveat)}</p></div></details>`;
+
+  const methodology = `<details class="fold-section methodology-fold"><summary><span><span class="eyebrow">МЕТОДИКА И ИСТОЧНИКИ</span><strong>Как читать показатели</strong></span><i>Открыть ↓</i></summary><div class="fold-content methodology-grid"><article><h3>Сегментация</h3><ul>${market.methodology.segmentation.map((item) => `<li>${esc(item)}</li>`).join('')}</ul><h3>Контур</h3><p>${esc(market.methodology.kontur)}</p></article><article><h3>Ограничения</h3><ul>${market.methodology.limitations.map((item) => `<li>${esc(item)}</li>`).join('')}</ul></article><article class="method-sources"><h3>Источники</h3>${market.methodology.sources.map((source) => `<div><b>${externalLink(source)}</b><p>${esc(source.period)} · проверено ${esc(source.checked)}</p><span>Подтверждает: ${esc(source.confirms)}.</span></div>`).join('')}</article></div></details>`;
+
+  layout(`<section class="hero market-hero-v2"><div class="market-hero-copy"><p class="eyebrow">${esc(market.hero.eyebrow)}</p><h1>${esc(market.hero.title)}</h1><p class="lead">${esc(market.hero.text)}</p><div class="hero-conclusion"><b>${esc(market.hero.conclusion)}</b></div></div><div class="hero-cascade">${heroCards}</div></section>
+    ${section('СТРУКТУРА РЫНКА', 'Что обеспечило рост рынка', `<div class="structure-visual">${structureBars}</div><div class="analysis-note"><b>${esc(market.structure.conclusion)}</b></div>`, 'market-section')}
+    ${section('КОНТУР НА РЫНКЕ', 'Динамика выпуска и доли', `${growth}${shares}<div class="analysis-note"><b>${esc(market.konturPosition.conclusion)}</b></div>`, 'market-section')}
+    ${section('ИГРОКИ РЫНКА', 'Как меняется рынок', ranking, 'market-section')}
+    ${section('МЧД', 'Где сосредоточена активность инфраструктуры МЧД', mchd, 'market-section')}
+    <section class="market-section signals-section"><div class="section-heading"><div><p class="eyebrow">СИГНАЛЫ РЫНКА</p><h2>Что меняется в регуляторике и у конкурентов</h2></div><p>Актуально на ${esc(market.period.updatedAt)}</p></div>${signals}</section>
+    ${section('ВЫВОДЫ ДЛЯ КОМАНДЫ', 'Что учитывать в работе с рынком', teamConclusions, 'market-section')}
+    <section class="collapsible-section">${demographics}</section>
+    <section class="collapsible-section">${methodology}</section>`, 'market');
 }
 
 function renderPositioning(competitor) {
@@ -196,5 +228,41 @@ function render() {
 window.addEventListener('hashchange', render);
 document.addEventListener('click', (event) => {
   if (event.target.closest('.nav-menu a')) event.target.closest('.nav-menu').removeAttribute('open');
+
+  const rankingButton = event.target.closest('[data-ranking]');
+  if (rankingButton) {
+    const mode = rankingButton.dataset.ranking;
+    document.querySelectorAll('[data-ranking]').forEach((button) => button.classList.toggle('active', button === rankingButton));
+    const body = document.querySelector('[data-ranking-body]');
+    if (body) body.innerHTML = renderRankingRows(mode);
+    const top10 = document.querySelector('[data-ranking-top10]');
+    if (top10) top10.textContent = mode === 'all' ? market.ranking.top10 : market.ranking.commercialShare;
+  }
+
+  const signalButton = event.target.closest('[data-signal-index]');
+  if (signalButton) {
+    const index = Number(signalButton.dataset.signalIndex);
+    const card = signalButton.closest('[data-signal-card]');
+    const wasSelected = card.classList.contains('selected');
+    document.querySelectorAll('[data-signal-card]').forEach((item) => item.classList.remove('selected'));
+    document.querySelectorAll('[data-signal-index]').forEach((button) => { button.textContent = 'Подробнее ↓'; });
+    document.querySelectorAll('[data-signal-panel]').forEach((panel) => { panel.hidden = true; panel.innerHTML = ''; });
+    if (!wasSelected) {
+      card.classList.add('selected');
+      signalButton.textContent = 'Свернуть ↑';
+      const panel = document.querySelector(`[data-signal-panel="${signalButton.dataset.signalGroup}"]`);
+      panel.innerHTML = signalDetails(index);
+      panel.hidden = false;
+    }
+  }
+
+  const foldSummary = event.target.closest('.fold-section summary');
+  if (foldSummary) {
+    requestAnimationFrame(() => {
+      const details = foldSummary.closest('details');
+      const label = foldSummary.querySelector('i');
+      if (label) label.textContent = details.open ? 'Свернуть ↑' : 'Открыть ↓';
+    });
+  }
 });
 render();
