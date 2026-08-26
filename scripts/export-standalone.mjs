@@ -3,11 +3,12 @@ import { join } from 'node:path';
 
 const root = process.cwd();
 const dist = join(root, 'dist');
-const [main, market, competitors, styles] = await Promise.all([
+const [main, market, competitors, styles, osnovanieLogo] = await Promise.all([
   readFile(join(dist, 'src', 'main.js'), 'utf8'),
   readFile(join(dist, 'src', 'data', 'market.js'), 'utf8'),
   readFile(join(dist, 'src', 'data', 'competitors.js'), 'utf8'),
   readFile(join(dist, 'src', 'styles.css'), 'utf8'),
+  readFile(join(dist, 'src', 'assets', 'competitors', 'osnovanie.png')),
 ]);
 
 const inlineModule = (source) => source
@@ -15,6 +16,7 @@ const inlineModule = (source) => source
   .replace(/\bexport\s+/g, '');
 
 const script = `${inlineModule(market)}\n${inlineModule(competitors)}\n${inlineModule(main)}`
+  .replaceAll('./src/assets/competitors/osnovanie.png', `data:image/png;base64,${osnovanieLogo.toString('base64')}`)
   .replace(/<\/script/gi, '<\\/script');
 
 const html = `<!doctype html>

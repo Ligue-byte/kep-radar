@@ -64,6 +64,7 @@ function renderMarketMchd() {
 
 const info = (text, label = 'Пояснение') => `<span class="info-tip" tabindex="0" aria-label="${esc(label)}"><span>i</span><span role="tooltip">${esc(text)}</span></span>`;
 const externalLink = (source) => `<a href="${esc(source.href)}"${source.href.startsWith('http') ? ' target="_blank" rel="noreferrer"' : ''}>${esc(source.label ?? source.name)}</a>`;
+const infoWithSource = (text, source, label = 'Пояснение') => `<span class="info-tip" tabindex="0" aria-label="${esc(label)}"><span>i</span><span role="tooltip">${esc(text)} ${externalLink(source)}</span></span>`;
 
 function renderRankingRows(mode = 'all') {
   const base = mode === 'commercial' ? 3.629 : 9.91;
@@ -192,9 +193,46 @@ function renderCompetitorMchd(competitor) {
   return section('МЧД', 'Активность в реестре ФНС', `<p class="section-note">Срез: ${esc(competitor.mchd.asOf)}. Показатели отражают инфраструктурную активность, а не рыночную долю.</p>${kpis(cards)}`);
 }
 
+function renderOsnovanieProfile(competitor) {
+  return `<div class="competitor-meta">${competitor.profile.map((item) => `<div><p>${esc(item.label === 'Доверенное лицо УЦ ФНС' ? 'Статус' : item.label)}</p><strong>${item.href ? `<a href="${esc(item.href)}" target="_blank" rel="noreferrer">${esc(item.value)} ↗</a>` : item.label === 'Доверенное лицо УЦ ФНС' ? 'Доверенное лицо УЦ ФНС' : esc(item.value)}</strong></div>`).join('')}</div>`;
+}
+
+function renderCompetitorLogo(logo) {
+  return logo ? `<span class="competitor-logo ${esc(logo.variant ? `is-${logo.variant}` : '')}"><img src="${esc(logo.src)}" alt="${esc(logo.alt)}"></span>` : '';
+}
+
+function renderOsnovanieMarketPosition(competitor) {
+  const data = competitor.marketComparison;
+  const maxGrowth = Math.max(...data.growth.map((item) => item.value));
+  const kpisMarkup = data.kpis.map((item) => `<article class="competitor-kpi"><p>${esc(item.label)} ${item.info ? info(item.info, item.label) : ''}</p><strong>${esc(item.value)}</strong><small>${esc(item.note)}</small></article>`).join('');
+  const growthMarkup = data.growth.map((item) => `<div class="growth-row ${esc(item.id)}"><p>${esc(item.label)}</p><div><i style="width:${item.value / maxGrowth * 100}%"></i></div><b>${esc(item.display)}</b></div>`).join('');
+  const scaleMarkup = data.scale.map((item) => `<article><p>${esc(item.label)} ${item.info ? item.source ? infoWithSource(item.info, item.source, item.label) : info(item.info, item.label) : ''}</p><strong>${esc(item.value)}</strong>${item.note ? `<small>${esc(item.note)}</small>` : ''}</article>`).join('');
+  return section('РЫНОЧНАЯ ПОЗИЦИЯ', 'Масштаб и динамика', `<div class="competitor-period">Сравнение: ${esc(data.period)}</div><div class="competitor-kpi-grid">${kpisMarkup}</div><div class="competitor-growth"><h3>Темпы роста выпуска</h3><div class="growth-chart">${growthMarkup}</div></div><div class="analysis-note"><b>${esc(data.conclusion)}</b></div><h3 class="competitor-subheading">Другие показатели масштаба</h3><div class="competitor-scale-grid">${scaleMarkup}</div>`);
+}
+
+function renderOsnovanie(competitor) {
+  return layout(`
+    <section class="hero compact competitor-hero-v2">
+      <a class="back" href="#market">← К обзору рынка</a><div class="competitor-hero-main"><div><p class="eyebrow">${esc(competitor.hero.eyebrow)}</p><h1>${esc(competitor.brandName)}</h1><p class="lead">${esc(competitor.hero.summary)}</p></div>${renderCompetitorLogo(competitor.logo)}</div>
+      ${renderOsnovanieProfile(competitor)}
+    </section>
+    ${renderOsnovanieMarketPosition(competitor)}
+    ${renderPositioning(competitor)}
+    ${renderOffers(competitor)}
+    ${renderSales(competitor)}
+    ${renderJourney(competitor)}
+    ${renderProduct(competitor)}
+    ${renderSupport(competitor)}
+    ${renderReputation(competitor)}
+    ${renderCompetitorMchd(competitor)}
+    ${methodology()}`, 'competitor');
+}
+
 function renderCompetitor(competitor) {
+  if (competitor.slug === 'osnovanie' && competitor.marketComparison) return renderOsnovanie(competitor);
   layout(`
     <section class="hero compact competitor-hero">
+      ${renderCompetitorLogo(competitor.logo)}
       <a class="back" href="#market">← К обзору рынка</a>
       <p class="eyebrow">Профиль конкурента · данные на ${esc(competitor.checkedAt)}</p>
       <h1>${esc(competitor.brandName)}</h1>
