@@ -210,6 +210,48 @@ function renderOsnovanieMarketPosition(competitor) {
   return section('РЫНОЧНАЯ ПОЗИЦИЯ', 'Масштаб и динамика', `<div class="competitor-period">Сравнение: ${esc(data.period)}</div><div class="competitor-kpi-grid">${kpisMarkup}</div><div class="competitor-growth"><h3>Темпы роста выпуска</h3><div class="growth-chart">${growthMarkup}</div></div><div class="analysis-note"><b>${esc(data.conclusion)}</b></div><h3 class="competitor-subheading">Другие показатели масштаба</h3><div class="competitor-scale-grid">${scaleMarkup}</div>`);
 }
 
+function renderCompetitorEvent(event, index, group) {
+  const [primarySource] = event.sources ?? [];
+  const status = [event.date, event.status].filter(Boolean).join(' · ');
+  return `<article class="signal-card competitor-event-card" data-competitor-event-card="${index}">
+    <p class="signal-status">${esc(status)}</p>
+    <h3>${esc(event.title)}</h3>
+    <p>${esc(event.summary)}</p>
+    <div class="signal-actions">
+      <button type="button" data-competitor-event-index="${index}" data-competitor-event-group="${group}">Подробнее ↓</button>
+      ${primarySource ? `<a href="${esc(primarySource.href)}" target="_blank" rel="noreferrer">Источник ↗</a>` : ''}
+    </div>
+  </article>`;
+}
+
+function competitorEventDetails(event, group) {
+  const [primarySource, ...additionalSources] = event.sources ?? [];
+  return `<div class="signal-panel-content"><div>
+    <h3>${esc(event.title)}</h3>
+    <p>${esc(event.details)}</p>
+    ${event.caveat ? `<p><b>Оговорка.</b> ${esc(event.caveat)}</p>` : ''}
+    ${event.whyItMatters ? `<p><b>Почему важно.</b> ${esc(event.whyItMatters)}</p>` : ''}
+    <div class="signal-actions"><button type="button" data-competitor-event-close="${group}">Свернуть ↑</button></div>
+  </div><div class="signal-panel-sources">
+    ${primarySource ? `<p>Основной источник</p>${externalLink(primarySource)}` : ''}
+    ${additionalSources.length ? `<p>Дополнительные источники</p>${additionalSources.map(externalLink).join('')}` : ''}
+  </div></div>`;
+}
+
+function renderCompetitorEventRow(events, offset, group) {
+  const rowClass = events.length === 3 ? 'signal-row-three' : 'signal-row-two';
+  return `<div class="signal-row ${rowClass} competitor-event-row">${events.map((event, index) => renderCompetitorEvent(event, offset + index, group)).join('')}</div><div class="signal-panel" data-competitor-event-panel="${group}" hidden></div>`;
+}
+
+function renderCompetitorEvents(competitor) {
+  const events = competitor.events?.filter((event) => event.title && event.summary && event.sources?.[0]) ?? [];
+  if (events.length < 2) return '';
+  const firstRowSize = events.length === 2 || events.length === 4 ? 2 : 3;
+  const firstRow = renderCompetitorEventRow(events.slice(0, firstRowSize), 0, 'first');
+  const secondRow = events.length > firstRowSize ? renderCompetitorEventRow(events.slice(firstRowSize), firstRowSize, 'second') : '';
+  return section('СОБЫТИЯ И ВАЖНЫЕ ИЗМЕНЕНИЯ', `Что меняется у ${competitor.eventsName ?? competitor.shortName}`, `${firstRow}${secondRow}`);
+}
+
 function renderOsnovanie(competitor) {
   return layout(`
     <section class="hero compact competitor-hero-v2">
@@ -217,6 +259,7 @@ function renderOsnovanie(competitor) {
       ${renderOsnovanieProfile(competitor)}
     </section>
     ${renderOsnovanieMarketPosition(competitor)}
+    ${renderCompetitorEvents(competitor)}
     ${renderPositioning(competitor)}
     ${renderOffers(competitor)}
     ${renderSales(competitor)}
@@ -292,6 +335,36 @@ document.addEventListener('click', (event) => {
       panel.innerHTML = signalDetails(index);
       panel.hidden = false;
     }
+  }
+
+  const competitorEventButton = event.target.closest('[data-competitor-event-index]');
+  if (competitorEventButton) {
+    const index = Number(competitorEventButton.dataset.competitorEventIndex);
+    const [, slug] = location.hash.replace(/^#/, '').split('/');
+    const competitor = competitors[slug];
+    const item = competitor?.events?.[index];
+    const card = competitorEventButton.closest('[data-competitor-event-card]');
+    const wasSelected = card?.classList.contains('selected');
+    document.querySelectorAll('[data-competitor-event-card]').forEach((item) => item.classList.remove('selected'));
+    document.querySelectorAll('[data-competitor-event-index]').forEach((button) => { button.textContent = 'Подробнее ↓'; });
+    document.querySelectorAll('[data-competitor-event-panel]').forEach((panel) => { panel.hidden = true; panel.innerHTML = ''; });
+    if (!wasSelected && item) {
+      card.classList.add('selected');
+      competitorEventButton.textContent = 'Свернуть ↑';
+      const panel = document.querySelector(`[data-competitor-event-panel="${competitorEventButton.dataset.competitorEventGroup}"]`);
+      if (panel) {
+        panel.innerHTML = competitorEventDetails(item, competitorEventButton.dataset.competitorEventGroup);
+        panel.hidden = false;
+      }
+    }
+  }
+
+  const competitorEventClose = event.target.closest('[data-competitor-event-close]');
+  if (competitorEventClose) {
+    document.querySelectorAll('[data-competitor-event-card]').forEach((item) => item.classList.remove('selected'));
+    document.querySelectorAll('[data-competitor-event-index]').forEach((button) => { button.textContent = 'Подробнее ↓'; });
+    const panel = document.querySelector(`[data-competitor-event-panel="${competitorEventClose.dataset.competitorEventClose}"]`);
+    if (panel) { panel.hidden = true; panel.innerHTML = ''; }
   }
 
   const foldSummary = event.target.closest('.fold-section summary');
