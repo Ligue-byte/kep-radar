@@ -134,10 +134,44 @@ function renderPositioning(competitor) {
 }
 
 function renderOffers(competitor) {
+  if (competitor.productsV2) return renderProductsV2(competitor);
   if (!competitor.offers?.length) return '';
   return section('Продукты и цены', `Предложения ${competitor.shortName}`, `
     <div class="offer-grid">${competitor.offers.map((offer) => `<article><p>${esc(offer.name)}</p><strong>${esc(offer.price)}</strong>${offer.note ? `<small>${esc(offer.note)}</small>` : ''}</article>`).join('')}</div>
     <div class="commercial-strip"><p>${esc(competitor.commercial.pricePolicy)}</p><p>${esc(competitor.commercial.promotion)}</p><p><b>Ограничение сравнения.</b> ${esc(competitor.commercial.caveat)}</p></div>`);
+}
+
+function renderTariffPanel(offer, index) {
+  const rows = offer.tariffs.map((tariff) => `<tr><td>${esc(tariff.name)}</td><td>${esc(tariff.price)}</td><td>${tariff.includes.map((item) => `<p>${esc(item)}</p>`).join('')}</td></tr>`).join('');
+  return `<div class="product-detail-panel" data-product-panel="${index}" hidden>
+    <div class="product-detail-head"><h4>${esc(offer.role)}</h4><button type="button" data-product-close="${index}">Свернуть ↑</button></div>
+    <div class="table-wrap product-tariff-table"><table><thead><tr><th>Тариф</th><th>Цена</th><th>Что добавляется / входит</th></tr></thead><tbody>${rows}</tbody></table></div>
+  </div>`;
+}
+
+function renderProductsV2(competitor) {
+  const data = competitor.productsV2;
+  const baseOffers = data.baseOffers ?? [];
+  const baseClass = `product-card-grid product-card-grid-${Math.min(baseOffers.length, 3)}`;
+  const base = baseOffers.length ? `
+    <h3 class="competitor-subheading product-subheading">Базовые КЭП</h3>
+    <p class="section-note product-note">${esc(data.baseNote)}</p>
+    <div class="${baseClass}">${baseOffers.map((offer, index) => {
+      const hasDetails = offer.tariffs?.length > 1;
+      return `<article class="product-card" data-product-card="${index}"><h4>${esc(offer.role)}</h4><strong>${esc(offer.price)}</strong><div class="product-card-actions"><span>${esc(offer.meta)}</span>${hasDetails ? `<button type="button" data-product-index="${index}">Подробнее ↓</button>` : ''}</div></article>`;
+    }).join('')}</div>${baseOffers.map(renderTariffPanel).join('')}` : '';
+  const other = data.otherOffers?.length ? `
+    <h3 class="competitor-subheading product-subheading">Другие продукты и решения</h3>
+    <div class="product-card-grid product-card-grid-${Math.min(data.otherOffers.length, 3)}">${data.otherOffers.map((offer) => `<article class="product-card product-card-secondary"><h4>${esc(offer.title)}</h4><strong>${esc(offer.price)}</strong><p>${esc(offer.description)}</p></article>`).join('')}</div>` : '';
+  const addons = data.addons?.length ? `
+    <h3 class="competitor-subheading product-subheading">Дополнения к КЭП</h3>
+    <div class="table-wrap product-addon-table"><table><thead><tr><th>Дополнение</th><th>Цена</th><th>Условие</th></tr></thead><tbody>${data.addons.map((item) => `<tr><td>${esc(item.title)}</td><td>${esc(item.price)}</td><td>${esc(item.condition)}</td></tr>`).join('')}</tbody></table></div>` : '';
+  const promotions = data.promotions?.length ? `
+    <h3 class="competitor-subheading product-subheading">Акции и специальные предложения</h3>
+    <div class="promo-grid promo-grid-${Math.min(data.promotions.length, 3)}">${data.promotions.map((promo) => `<article><span>${esc(promo.label)}</span><h4>${esc(promo.title)}</h4><strong>${esc(promo.value)}</strong><p>${esc(promo.description)}</p>${promo.note ? `<small>${esc(promo.note)}</small>` : ''}</article>`).join('')}</div>` : '';
+  const facts = data.pricingFacts?.length ? `<div class="pricing-facts">${data.pricingFacts.map((fact) => `<article><p>${esc(fact.label)}</p><strong>${esc(fact.value)}</strong></article>`).join('')}</div>` : '';
+  const analysis = data.analysis ? `<div class="analysis-note"><b>${esc(data.analysis)}</b></div>` : '';
+  return section('ПРОДУКТЫ И ЦЕНЫ', 'Что продает и как упаковывает', `${base}${other}${addons}${promotions}${facts}${analysis}`);
 }
 
 function renderSales(competitor) {
@@ -193,8 +227,28 @@ function renderCompetitorMchd(competitor) {
   return section('МЧД', 'Активность в реестре ФНС', `<p class="section-note">Срез: ${esc(competitor.mchd.asOf)}. Показатели отражают инфраструктурную активность, а не рыночную долю.</p>${kpis(cards)}`);
 }
 
+const compactSource = (source) => source ? `<a class="compact-source" href="${esc(source.href)}" target="_blank" rel="noreferrer">Источник ↗</a>` : '';
+
+function renderOsnovaniePositioning(competitor) {
+  const data = competitor.positioningV2;
+  if (!data) return renderPositioning(competitor);
+  const segments = data.segments.map((item) => `<article><h4>${esc(item.title)}</h4><p>${esc(item.text)}</p>${item.note ? `<small>${esc(item.note)}</small>` : ''}</article>`).join('');
+  const scenarios = data.scenarios.map((item) => `<article><h4>${esc(item.title)}</h4><p>${esc(item.text)}</p></article>`).join('');
+  const advantages = data.advantages.map((item) => `<article><h4>${esc(item.title)}</h4><p>${esc(item.text)}</p></article>`).join('');
+  const trust = data.trust.map((item) => `<article><strong>${esc(item.value)}</strong><p>${esc(item.label)}</p></article>`).join('');
+  return section('КОНКУРЕНТНОЕ ПРЕДЛОЖЕНИЕ', 'Кому продает и чем привлекает', `
+    <div class="positioning-intro"><h3>Позиционирование</h3><p>${esc(data.positioning.text)}</p></div>
+    <div class="positioning-value"><h3>Ценностное предложение</h3><p>${esc(data.value.text)}</p><small>${esc(data.value.differentiation)}</small></div>
+    <h3 class="competitor-subheading">Целевые сегменты</h3><div class="positioning-segments">${segments}</div>
+    <h3 class="competitor-subheading">Выделенные сценарии</h3><div class="positioning-scenarios">${scenarios}</div>
+    <h3 class="competitor-subheading positioning-trust-heading">Преимущества и аргументы доверия</h3><div class="positioning-trust"><div class="positioning-advantages"><h4>Заявленные преимущества</h4>${advantages}</div><div class="positioning-proof"><h4>Аргументы доверия</h4><div class="positioning-proof-grid">${trust}</div><div class="positioning-clients"><strong>${esc(data.clients.label)}</strong><p>${esc(data.clients.text)}</p></div></div></div>`);
+}
+
 function renderOsnovanieProfile(competitor) {
-  return `<div class="competitor-meta">${competitor.profile.map((item) => `<div><p>${esc(item.label === 'Доверенное лицо УЦ ФНС' ? 'Статус' : item.label)}</p><strong>${item.href ? `<a href="${esc(item.href)}" target="_blank" rel="noreferrer">${esc(item.value)} ↗</a>` : item.label === 'Доверенное лицо УЦ ФНС' ? 'Доверенное лицо УЦ ФНС' : esc(item.value)}</strong></div>`).join('')}</div>`;
+  return `<div class="competitor-meta">${competitor.profile.map((item) => {
+    const isStatus = item.label === 'Доверенное лицо УЦ ФНС';
+    return `<div class="${isStatus ? 'is-status' : ''}"><p>${esc(isStatus ? 'Статус' : item.label)}</p><strong>${item.href ? `<a href="${esc(item.href)}" target="_blank" rel="noreferrer">${esc(item.value)} ↗</a>` : isStatus ? 'Доверенное лицо УЦ ФНС' : esc(item.value)}</strong></div>`;
+  }).join('')}</div>`;
 }
 
 function renderCompetitorLogo(logo) {
@@ -204,7 +258,7 @@ function renderCompetitorLogo(logo) {
 function renderOsnovanieMarketPosition(competitor) {
   const data = competitor.marketComparison;
   const maxGrowth = Math.max(...data.growth.map((item) => item.value));
-  const kpisMarkup = data.kpis.map((item) => `<article class="competitor-kpi"><p>${esc(item.label)} ${item.info ? info(item.info, item.label) : ''}</p><strong>${esc(item.value)}</strong><small>${esc(item.note)}</small></article>`).join('');
+  const kpisMarkup = data.kpis.map((item, index) => `<article class="competitor-kpi ${index === 0 ? 'is-primary' : ''}"><p>${esc(item.label)} ${item.info ? info(item.info, item.label) : ''}</p><strong>${esc(item.value)}</strong><small>${esc(item.note)}</small></article>`).join('');
   const growthMarkup = data.growth.map((item) => `<div class="growth-row ${esc(item.id)}"><p>${esc(item.label)}</p><div><i style="width:${item.value / maxGrowth * 100}%"></i></div><b>${esc(item.display)}</b></div>`).join('');
   const scaleMarkup = data.scale.map((item) => `<article><p>${esc(item.label)} ${item.info ? item.source ? infoWithSource(item.info, item.source, item.label) : info(item.info, item.label) : ''}</p><strong>${esc(item.value)}</strong>${item.note ? `<small>${esc(item.note)}</small>` : ''}</article>`).join('');
   return section('РЫНОЧНАЯ ПОЗИЦИЯ', 'Масштаб и динамика', `<div class="competitor-period">Сравнение: ${esc(data.period)}</div><div class="competitor-kpi-grid">${kpisMarkup}</div><div class="competitor-growth"><h3>Темпы роста выпуска</h3><div class="growth-chart">${growthMarkup}</div></div><div class="analysis-note"><b>${esc(data.conclusion)}</b></div><h3 class="competitor-subheading">Другие показатели масштаба</h3><div class="competitor-scale-grid">${scaleMarkup}</div>`);
@@ -260,7 +314,7 @@ function renderOsnovanie(competitor) {
     </section>
     ${renderOsnovanieMarketPosition(competitor)}
     ${renderCompetitorEvents(competitor)}
-    ${renderPositioning(competitor)}
+    ${renderOsnovaniePositioning(competitor)}
     ${renderOffers(competitor)}
     ${renderSales(competitor)}
     ${renderJourney(competitor)}
@@ -365,6 +419,30 @@ document.addEventListener('click', (event) => {
     document.querySelectorAll('[data-competitor-event-index]').forEach((button) => { button.textContent = 'Подробнее ↓'; });
     const panel = document.querySelector(`[data-competitor-event-panel="${competitorEventClose.dataset.competitorEventClose}"]`);
     if (panel) { panel.hidden = true; panel.innerHTML = ''; }
+  }
+
+  const productButton = event.target.closest('[data-product-index]');
+  if (productButton) {
+    const index = productButton.dataset.productIndex;
+    const card = productButton.closest('[data-product-card]');
+    const panel = document.querySelector(`[data-product-panel="${index}"]`);
+    const wasSelected = card?.classList.contains('selected');
+    document.querySelectorAll('[data-product-card]').forEach((item) => item.classList.remove('selected'));
+    document.querySelectorAll('[data-product-index]').forEach((button) => { button.textContent = 'Подробнее ↓'; });
+    document.querySelectorAll('[data-product-panel]').forEach((item) => { item.hidden = true; });
+    if (!wasSelected && panel) {
+      card.classList.add('selected');
+      productButton.textContent = 'Свернуть ↑';
+      panel.hidden = false;
+    }
+  }
+
+  const productClose = event.target.closest('[data-product-close]');
+  if (productClose) {
+    document.querySelectorAll('[data-product-card]').forEach((item) => item.classList.remove('selected'));
+    document.querySelectorAll('[data-product-index]').forEach((button) => { button.textContent = 'Подробнее ↓'; });
+    const panel = document.querySelector(`[data-product-panel="${productClose.dataset.productClose}"]`);
+    if (panel) panel.hidden = true;
   }
 
   const foldSummary = event.target.closest('.fold-section summary');

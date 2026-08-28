@@ -12,6 +12,8 @@
   --paper: #fff;
   --soft: #f4f6f7;
   --soft-blue: #edf5f7;
+  --competitor: #7f9bb2;
+  --competitor-soft: #e5f0f4;
   --green: #168a61;
   --navy: #123955;
   --orange: #f36c2e;
@@ -140,6 +142,46 @@ td a { color: var(--navy); font-weight: 700; }
 .commercial-strip { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin-top: 14px; }
 .commercial-strip p { margin: 0; padding: 18px; background: var(--soft-blue); font-size: 14px; }
 
+.product-subheading { margin-top: 34px; }
+.product-subheading:first-child { margin-top: 0; }
+.product-note { margin: -8px 0 18px; }
+.product-card-grid { display: grid; gap: 12px; }
+.product-card-grid-3 { grid-template-columns: repeat(3, 1fr); }
+.product-card-grid-2 { grid-template-columns: repeat(2, 1fr); }
+.product-card-grid-1 { grid-template-columns: minmax(280px, 420px); }
+.product-card { min-height: 142px; padding: 22px; display: flex; flex-direction: column; background: white; border: 1px solid var(--line); }
+.product-card.selected { border-color: var(--orange); box-shadow: inset 0 0 0 1px var(--orange); }
+.product-card h4 { margin: 0 0 14px; color: var(--navy); font-size: 20px; line-height: 1.22; }
+.product-card strong { display: block; color: var(--navy); font-size: 27px; line-height: 1.08; letter-spacing: -.04em; }
+.product-card p { margin: 12px 0 0; color: var(--muted); font-size: 14px; line-height: 1.45; }
+.product-card-actions { margin-top: auto; padding-top: 16px; display: flex; align-items: center; justify-content: space-between; gap: 14px; color: var(--muted); font-size: 13px; }
+.product-card-actions button, .product-detail-head button { padding: 0; border: 0; background: transparent; color: var(--orange); font: inherit; font-size: 13px; font-weight: 800; cursor: pointer; }
+.product-card-secondary { min-height: 168px; }
+.product-card-secondary strong { font-size: 19px; letter-spacing: -.02em; }
+.product-detail-panel { margin-top: 12px; padding: 24px; background: var(--orange-soft); border: 1px solid #ffd8c4; }
+.product-detail-panel[hidden] { display: none; }
+.product-detail-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 18px; margin-bottom: 16px; }
+.product-detail-head h4 { margin: 0; color: var(--navy); font-size: 21px; }
+.product-tariff-table table { table-layout: fixed; background: white; }
+.product-tariff-table th:nth-child(1), .product-tariff-table td:nth-child(1) { width: 24%; }
+.product-tariff-table th:nth-child(2), .product-tariff-table td:nth-child(2) { width: 18%; white-space: nowrap; }
+.product-tariff-table p { margin: 0 0 4px; color: var(--muted); font-size: 13px; }
+.product-tariff-table p:last-child { margin-bottom: 0; }
+.promo-grid { display: grid; gap: 12px; }
+.promo-grid-3 { grid-template-columns: repeat(3, 1fr); }
+.promo-grid-2 { grid-template-columns: repeat(2, 1fr); }
+.promo-grid-1 { grid-template-columns: minmax(280px, 620px); }
+.promo-grid article { padding: 21px 22px; background: var(--competitor-soft); border: 1px solid transparent; }
+.promo-grid span { color: var(--muted); font-size: 11px; font-weight: 800; letter-spacing: .08em; }
+.promo-grid h4 { margin: 10px 0 8px; color: var(--navy); font-size: 20px; line-height: 1.2; }
+.promo-grid strong { display: block; color: var(--navy); font-size: 24px; line-height: 1.12; letter-spacing: -.035em; }
+.promo-grid p { margin: 12px 0 0; color: var(--muted); font-size: 14px; line-height: 1.45; }
+.promo-grid small { display: block; margin-top: 10px; color: var(--muted); font-size: 12px; }
+.pricing-facts { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 24px; margin-top: 28px; }
+.pricing-facts article { padding-top: 14px; border-top: 1px solid var(--line); }
+.pricing-facts p { margin: 0 0 7px; color: var(--muted); font-size: 13px; }
+.pricing-facts strong { color: var(--navy); font-size: 15px; line-height: 1.4; }
+
 .journey { list-style: none; padding: 0; margin: 0; max-width: 900px; counter-reset: steps; }
 .journey li { position: relative; display: grid; grid-template-columns: 42px 1fr; gap: 17px; counter-increment: steps; }
 .journey li:not(:last-child)::before { content: ''; position: absolute; left: 20px; top: 36px; bottom: 0; width: 1px; background: var(--line); }
@@ -185,7 +227,7 @@ td a { color: var(--navy); font-weight: 700; }
 footer { background: var(--navy); color: #dce7ed; padding: 28px max(24px, calc((100vw - 1180px) / 2)); font-size: 13px; }
 
 @media (max-width: 900px) {
-  .competitor-grid, .three-column, .commercial-strip { grid-template-columns: repeat(2, 1fr); }
+  .competitor-grid, .three-column, .commercial-strip, .product-card-grid-3, .promo-grid-3 { grid-template-columns: repeat(2, 1fr); }
   .signal-grid { grid-template-columns: 1fr; }
   .contour { grid-template-columns: 1fr; }
   .market-hero { grid-template-columns:1fr; min-height:auto; }.market-position { margin-left:0; }
@@ -197,8 +239,8 @@ footer { background: var(--navy); color: #dce7ed; padding: 28px max(24px, calc((
 @media (max-width: 680px) {
   .topbar { min-height: 64px; padding-top: 14px; padding-bottom: 14px; }
   .hero { padding-top: 58px; }
-  .competitor-grid, .three-column, .two-column, .commercial-strip, .profile-grid, .facts, .mchd-columns, .reputation { grid-template-columns: 1fr; }
-  .group-cards, .demographics, .event-grid, .mchd-group, .competitor-kpi-grid, .competitor-scale-grid { grid-template-columns:1fr; }.hero-metrics { grid-template-columns:1fr; }.mchd-row { grid-template-columns:22px minmax(100px, 1fr) minmax(60px, 1fr) 72px 48px; gap:6px; }.mchd-row p, .mchd-row b, .mchd-share { font-size:11px; }.stacked-chart { grid-template-columns:1fr; }.driver-note { grid-column:auto; }
+  .competitor-grid, .three-column, .two-column, .commercial-strip, .profile-grid, .facts, .mchd-columns, .reputation, .product-card-grid-2, .product-card-grid-3, .promo-grid-2, .promo-grid-3 { grid-template-columns: 1fr; }
+  .group-cards, .demographics, .event-grid, .mchd-group, .competitor-kpi-grid, .competitor-scale-grid, .positioning-segments, .positioning-scenarios, .positioning-trust, .positioning-proof-grid { grid-template-columns:1fr; }.hero-metrics { grid-template-columns:1fr; }.mchd-row { grid-template-columns:22px minmax(100px, 1fr) minmax(60px, 1fr) 72px 48px; gap:6px; }.mchd-row p, .mchd-row b, .mchd-share { font-size:11px; }.stacked-chart { grid-template-columns:1fr; }.driver-note { grid-column:auto; }
   .market-hero { padding-top:42px; gap:32px; }.position-level.commercial { width:92%; margin-left:4%; }.position-level.group { width:84%; margin-left:8%; }
   .mchd-summary { align-items: flex-start; flex-wrap: wrap; }
   .mchd-summary p { flex-basis: 100%; }
@@ -286,30 +328,71 @@ footer { background: var(--navy); color: #dce7ed; padding: 28px max(24px, calc((
 .competitor-hero-v2 .competitor-logo.is-symbol img { width: 694px; height: 486px; max-width: none; transform: translate(-49px, -176px); }
 .competitor-hero-v2 h1 { margin-bottom: 20px; }
 .competitor-hero-v2 .lead { max-width: 880px; margin: 0; }
-.competitor-meta { display: flex; flex-wrap: wrap; gap: 16px 0; margin-top: 24px; }
-.competitor-meta > div { min-width: 170px; padding: 0 20px; }
+.competitor-meta { width: 100%; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 0; margin-top: 24px; padding: 19px 22px; background: var(--competitor-soft); }
+.competitor-meta > div { min-width: 0; padding: 0 20px; }
 .competitor-meta > div:first-child { padding-left: 0; }
-.competitor-meta > div + div { border-left: 1px solid var(--line); }
+.competitor-meta > div + div { border-left: 1px solid #cbd9df; }
 .competitor-meta p, .competitor-kpi p, .competitor-scale-grid p { margin: 0 0 10px; color: var(--muted); font-size: 13px; }
 .competitor-meta strong { color: var(--navy); font-size: 15px; line-height: 1.35; }
+.competitor-meta .is-status strong { display: inline-flex; align-items: center; gap: 8px; }
+.competitor-meta .is-status strong::before { content: ''; width: 7px; height: 7px; flex: 0 0 auto; border-radius: 50%; background: var(--orange); }
 .competitor-meta a { color: var(--navy); }
 .competitor-period { margin: -14px 0 16px; color: var(--muted); font-size: 13px; }
 .competitor-kpi-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
-.competitor-kpi { min-height: 150px; padding: 21px 22px; background: var(--soft); }
+.competitor-kpi { min-height: 150px; padding: 21px 22px; background: var(--competitor-soft); }
 .competitor-kpi p { display: flex; align-items: center; gap: 2px; }
 .competitor-kpi .info-tip { flex: none; }
 .competitor-kpi strong { display: block; color: var(--navy); font-size: clamp(23px, 2.3vw, 31px); line-height: 1.1; letter-spacing: -.045em; white-space: nowrap; }
 .competitor-kpi small { display: block; margin-top: 13px; color: var(--muted); font-size: 13px; }
+.competitor-kpi.is-primary { background: var(--navy); }
+.competitor-kpi.is-primary p, .competitor-kpi.is-primary strong { color: white; }
+.competitor-kpi.is-primary small { color: #dce7ed; }
+.competitor-kpi.is-primary .info-tip [role="tooltip"] { color: var(--ink); }
 .competitor-growth { margin-top: 32px; }
 .competitor-growth h3 { margin: 0 0 20px; color: var(--navy); font-size: 23px; }
 .competitor-subheading { margin: 32px 0 20px; color: var(--navy); font-size: 23px; }
 .competitor-growth .growth-chart { max-width: 980px; }
 .competitor-growth .growth-row.osnovanie i { background: #7f9bb2; }
 .competitor-scale-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 12px; }
-.competitor-scale-grid article { min-height: 118px; padding: 18px 22px; background: var(--soft); }
+.competitor-scale-grid article { min-height: 118px; padding: 18px 22px; background: white; border: 1px solid var(--line); }
 .competitor-scale-grid strong { display: block; color: var(--navy); font-size: 25px; letter-spacing: -.035em; }
 .competitor-scale-grid small { display: block; margin-top: 8px; color: var(--muted); font-size: 13px; }
 .competitor-scale-grid a { color: var(--navy); }
+
+/* Osnovanie positioning and segments */
+.compact-source { display: inline-block; margin-top: 10px; color: var(--orange); font-size: 13px; font-weight: 800; }
+.positioning-intro { max-width: 900px; }
+.positioning-intro h3, .positioning-value h3 { margin: 0 0 10px; color: var(--navy); font-size: 20px; }
+.positioning-intro p { margin: 0; color: var(--muted); font-size: 19px; line-height: 1.55; }
+.positioning-value { margin-top: 22px; padding: 19px 22px; border-left: 4px solid var(--orange); background: var(--orange-soft); }
+.positioning-value p { max-width: 900px; margin: 0; color: var(--navy); font-weight: 700; }
+.positioning-value small { display: block; max-width: 900px; margin-top: 16px; color: var(--muted); font-size: 13px; }
+.positioning-segments { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; }
+.positioning-segments article { display: flex; flex-direction: column; padding: 22px; background: white; border: 1px solid var(--line); }
+.positioning-segments h4, .positioning-scenarios h4, .positioning-advantages h4, .positioning-proof h4 { margin: 0 0 10px; color: var(--navy); font-size: 17px; line-height: 1.25; }
+.positioning-segments h4 { min-height: 2.5em; }
+.positioning-segments p, .positioning-scenarios p, .positioning-advantages p { margin: 0; color: var(--muted); font-size: 14px; line-height: 1.45; }
+.positioning-segments small { display: block; margin-top: 10px; color: var(--muted); font-size: 12px; }
+.positioning-scenarios { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+.positioning-scenarios article { padding: 18px 22px; background: var(--competitor-soft); }
+.positioning-trust-heading { margin-top: 46px; }
+.positioning-trust { display: block; }
+.positioning-advantages, .positioning-proof { min-width: 0; }
+.positioning-advantages > h4, .positioning-proof > h4 { margin: 0 0 12px; color: var(--muted); font-size: 12px; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; }
+.positioning-advantages { display: grid; grid-template-columns: repeat(2, 1fr); column-gap: 24px; }
+.positioning-advantages > h4 { grid-column: 1/-1; }
+.positioning-advantages > article { padding: 15px 0; border-top: 1px solid var(--line); background: white; }
+.positioning-advantages article h4 { margin: 0 0 5px; color: var(--navy); font-size: 16px; line-height: 1.25; }
+.positioning-advantages article p { margin: 0; color: var(--muted); font-size: 14px; line-height: 1.4; }
+.compact-source-list { display: flex; flex-wrap: wrap; gap: 12px; }
+.positioning-proof { margin-top: 32px; }
+.positioning-proof-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; }
+.positioning-proof-grid article { padding: 16px; background: var(--navy); }
+.positioning-proof-grid strong { display: block; color: white; font-size: 24px; letter-spacing: -.04em; line-height: 1.1; }
+.positioning-proof-grid p { margin: 8px 0 0; color: #dce7ed; font-size: 12px; line-height: 1.3; }
+.positioning-clients { margin-top: 21px; }
+.positioning-clients strong { color: var(--navy); font-size: 14px; }
+.positioning-clients p { margin: 5px 0 0; color: var(--muted); font-size: 14px; line-height: 1.4; }
 
 .growth-chart { display: grid; gap: 14px; max-width: 900px; }
 .growth-row { display: grid; grid-template-columns: 210px minmax(0, 1fr) 72px; gap: 16px; align-items: center; }
@@ -422,6 +505,10 @@ footer { background: var(--navy); color: #dce7ed; padding: 28px max(24px, calc((
   .hero-card-metrics strong { font-size: 25px; }
   .signal-row { grid-template-columns: repeat(2, 1fr); }
   .signal-row-three .signal-card:last-child { grid-column: 1/-1; width: calc(50% - 6px); justify-self: center; }
+  .competitor-meta { grid-template-columns: repeat(2, minmax(0, 1fr)); row-gap: 18px; }
+  .competitor-meta > div:nth-child(odd) { padding-left: 0; border-left: 0; }
+  .positioning-segments { grid-template-columns: repeat(2, 1fr); }
+  .positioning-proof-grid { grid-template-columns: repeat(2, 1fr); }
   .share-legend { gap: 8px; }
   .share-legend p { font-size: 11px; }
 }
@@ -431,6 +518,13 @@ footer { background: var(--navy); color: #dce7ed; padding: 28px max(24px, calc((
   .market-share-row { grid-template-columns: 1fr; }
   .share-legend { grid-column: 1; }
   .demographics-v2 { grid-template-columns: 1fr; }
+}
+
+@media (max-width: 680px) {
+  .competitor-meta { grid-template-columns: 1fr; }
+  .competitor-meta > div { padding: 14px 0 0; border-left: 0; border-top: 1px solid #cbd9df; }
+  .competitor-meta > div:first-child { padding-top: 0; border-top: 0; }
+  .positioning-segments, .positioning-scenarios, .positioning-advantages, .positioning-proof-grid { grid-template-columns: 1fr; }
 }
 </style>
 </head>
@@ -600,6 +694,41 @@ const competitors = {
       advantages: ['Доверенное лицо УЦ ФНС', '300+ точек выдачи в 74+ регионах', 'Поддержка 24/7', 'Корпоративный центр регистрации и API'],
       proofs: ['Более 7 млн клиентов', '17+ лет опыта управленческой команды', 'Среди упомянутых клиентов — Полиметалл, УАЗ и МФЦ']
     },
+    positioningV2: {
+      positioning: {
+        text: 'Федеральный УЦ для бизнеса и граждан. КЭП позиционируется как универсальный инструмент для личных и бизнес-задач — от взаимодействия с госсистемами и ЭДО до электронных торгов.',
+        source: { href: 'https://uc-osnovanie.ru/uslugi/poluchit-ep/' }
+      },
+      value: {
+        text: 'Универсальная КЭП для личных и бизнес-задач с федеральной доступностью получения и помощью при оформлении.',
+        differentiation: 'Отстройка: явного уникального преимущества относительно крупных коммерческих УЦ в публичной коммуникации не выявлено.',
+        source: { href: 'https://uc-osnovanie.ru/uslugi/poluchit-ep/' }
+      },
+      segments: [
+        { title: 'Физлица и самозанятые', text: 'КЭП для личных юридически значимых и цифровых задач.', note: 'Отдельного позиционирования для самозанятых не выявлено.', source: { href: 'https://uc-osnovanie.ru/uslugi/poluchit-ep/' } },
+        { title: 'Руководители организаций и ИП', text: 'КЭП для отчетности, ЭДО, работы с госорганами и торгов.', source: { href: 'https://uc-osnovanie.ru/uslugi/poluchit-ep/' } },
+        { title: 'Сотрудники организаций', text: 'КЭП для работы от имени организации.', source: { href: 'https://uc-osnovanie.ru/uslugi/poluchit-ep/korporativnym-klientam/' } },
+        { title: 'Организации с массовым выпуском', text: 'Массовый выпуск КЭП и НЭП через КЦР, централизованное управление и интеграции.', source: { href: 'https://uc-osnovanie.ru/uslugi/poluchit-ep/korporativnym-klientam/' } }
+      ],
+      scenarios: [
+        { title: 'Торги и отчетность', text: 'КЭП отдельно продвигается для отчетности и электронных торгов.', source: { href: 'https://uc-osnovanie.ru/' } },
+        { title: 'Корпоративный выпуск сотрудникам', text: 'Массовый выпуск подписей сотрудникам через корпоративный центр регистрации.', source: { href: 'https://uc-osnovanie.ru/uslugi/poluchit-ep/korporativnym-klientam/' } },
+        { title: 'Получение КЭП за рубежом', text: 'Получение КЭП гражданами России за пределами РФ.', source: { href: 'https://uc-osnovanie.ru/uslugi/poluchit-ep/za-granicey/' } }
+      ],
+      advantages: [
+        { title: 'Доверенное лицо УЦ ФНС', text: 'Статус доверенного лица в сценариях выдачи КЭП УЦ ФНС.', sources: [{ href: 'https://uc-osnovanie.ru/' }, { href: 'https://www.nalog.gov.ru/rn77/related_activities/ucfns/dlucfns/' }] },
+        { title: 'Федеральная доступность получения', text: 'Широкая география получения через точки выдачи и партнерскую инфраструктуру.', sources: [{ href: 'https://uc-osnovanie.ru/o-kompanii/' }] },
+        { title: 'КЭП для личных и бизнес-задач', text: 'Одна КЭП для широкого набора юридически значимых цифровых сценариев.', sources: [{ href: 'https://uc-osnovanie.ru/uslugi/poluchit-ep/' }] },
+        { title: 'Помощь с оформлением', text: 'Помощь с документами и получением КЭП.', sources: [{ href: 'https://uc-osnovanie.ru/uslugi/poluchit-ep/' }] }
+      ],
+      trust: [
+        { value: '7+ млн', label: 'клиентов', source: { href: 'https://uc-osnovanie.ru/o-kompanii/' } },
+        { value: '24+ лет', label: 'на рынке электронной подписи', source: { href: 'https://uc-osnovanie.ru/o-kompanii/' } },
+        { value: '300+', label: 'точек выдачи', source: { href: 'https://uc-osnovanie.ru/o-kompanii/' } },
+        { value: '74+', label: 'региона', source: { href: 'https://uc-osnovanie.ru/o-kompanii/' } }
+      ],
+      clients: { label: 'Нам доверяют', text: 'Росреестр · Аэрофлот · РоссельхозБанк · Транснефть · Ростех', source: { href: 'https://uc-osnovanie.ru/' } }
+    },
     marketComparison: {
       period: 'Янв–июнь 2025 → Янв–июнь 2026',
       kpis: [
@@ -660,6 +789,78 @@ const competitors = {
         ]
       }
     ],
+    productsV2: {
+      baseNote: 'Исследовательский срез проекта · полный текущий публичный прайс по этим тарифным линиям не подтвержден.',
+      baseOffers: [
+        {
+          role: 'Руководитель / ИП',
+          price: '4 200–16 400 ₽',
+          meta: '5 тарифов',
+          tariffs: [
+            { name: 'Базовый ЮЛ', price: '4 200 ₽', includes: ['подготовка документов', 'лицензия СКЗИ указана в составе сертификата'] },
+            { name: 'Оптимальный', price: '7 250 ₽', includes: ['дополнительно USB-носитель'] },
+            { name: 'Универсальный', price: '8 450 ₽', includes: ['USB-носитель', 'техническая поддержка'] },
+            { name: 'Персональный', price: '12 700 ₽', includes: ['USB-носитель', 'техническая поддержка', 'удаленная настройка рабочего места', 'приоритетное обслуживание'] },
+            { name: 'Приоритет', price: '16 400 ₽', includes: ['расширенная комплектация предыдущих тарифов', 'КриптоАРМ ГОСТ 3 «Защищенная почта»'] }
+          ]
+        },
+        {
+          role: 'Сотрудник',
+          price: '3 200–9 200 ₽',
+          meta: '4 тарифа',
+          tariffs: [
+            { name: 'Стажер', price: '3 200 ₽', includes: ['выпуск КЭП', 'техническая поддержка'] },
+            { name: 'Спец', price: '5 100 ₽', includes: ['дополнительно СКЗИ'] },
+            { name: 'Профи', price: '6 880 ₽', includes: ['дополнительно Рутокен LITE'] },
+            { name: 'Эксперт', price: '9 200 ₽', includes: ['Рутокен LITE', 'СКЗИ', 'цифровое страхование', 'удаленная настройка рабочего места'] }
+          ]
+        },
+        {
+          role: 'Физлицо',
+          price: '2 550–6 180 ₽',
+          meta: '4 тарифа',
+          tariffs: [
+            { name: 'Легкий АЦ', price: '2 550 ₽', includes: ['подготовка документов и выпуск ЭП'] },
+            { name: 'Легкий АЦ Плюс', price: '4 330 ₽', includes: ['дополнительно USB-носитель'] },
+            { name: 'Базовый АЦ', price: '4 400 ₽', includes: ['годовая лицензия КриптоПро CSP 5.0'] },
+            { name: 'Оптимальный АЦ', price: '6 180 ₽', includes: ['годовая лицензия КриптоПро CSP 5.0', 'USB-носитель'] }
+          ]
+        }
+      ],
+      otherOffers: [
+        {
+          title: 'Корпоративный центр регистрации',
+          price: 'Зависит от объема выпуска',
+          description: 'Массовый выпуск КЭП и НЭП сотрудникам на рабочих местах. Расчет — по количеству выпущенных сертификатов за период.'
+        },
+        {
+          title: 'Неквалифицированная электронная подпись',
+          price: 'Цена не раскрыта',
+          description: 'НЭП для внутренних документов и бизнес-процессов: облачный вариант или подпись на носителе, получение онлайн или очно.'
+        }
+      ],
+      addons: [],
+      promotions: [
+        {
+          label: 'СПЕЦПРЕДЛОЖЕНИЕ',
+          title: 'КЭП онлайн по биометрии',
+          value: '2 500 ₽',
+          description: 'Оформление документов и идентификация проходят дистанционно.',
+          note: 'КриптоПро для работы с КЭП приобретается отдельно.'
+        },
+        {
+          label: 'СПЕЦПРЕДЛОЖЕНИЕ',
+          title: 'Акция с Точка Банк',
+          value: 'USB-носитель — 0 ₽',
+          description: 'При открытии счета доступно оформление КЭП и скидка 20% на онлайн-бухгалтерию и ЭДО.'
+        }
+      ],
+      pricingFacts: [
+        { label: 'Региональная политика', value: 'По данным 2025 года тарифы были едины по регионам.' },
+        { label: 'Статус публичного прайса', value: 'Текущая открытая витрина не раскрывает полный прайс базовых тарифных линий.' }
+      ],
+      analysis: 'Основание строит базовое предложение вокруг КЭП по ролям с пакетной комплектацией: итоговая цена зависит от носителя, СКЗИ, поддержки и дополнительных сервисов. Корпоративный контур вынесен в отдельный КЦР, а текущая витрина усиливает дистанционный сценарий для физлиц через биометрию. Полный актуальный публичный прайс базовых тарифов не раскрыт, поэтому цены необходимо сравнивать с учетом состава и даты среза.'
+    },
     offers: [
       { name: 'КЭП для руководителя / ИП', price: 'от 4 200 ₽', note: 'тарифы до 16 400 ₽ отличаются составом и скоростью' },
       { name: 'ЭП для физлица', price: 'от 2 550 ₽', note: 'тарифы с носителем и КриптоПро — дороже' },
@@ -1195,10 +1396,44 @@ function renderPositioning(competitor) {
 }
 
 function renderOffers(competitor) {
+  if (competitor.productsV2) return renderProductsV2(competitor);
   if (!competitor.offers?.length) return '';
   return section('Продукты и цены', `Предложения ${competitor.shortName}`, `
     <div class="offer-grid">${competitor.offers.map((offer) => `<article><p>${esc(offer.name)}</p><strong>${esc(offer.price)}</strong>${offer.note ? `<small>${esc(offer.note)}</small>` : ''}</article>`).join('')}</div>
     <div class="commercial-strip"><p>${esc(competitor.commercial.pricePolicy)}</p><p>${esc(competitor.commercial.promotion)}</p><p><b>Ограничение сравнения.</b> ${esc(competitor.commercial.caveat)}</p></div>`);
+}
+
+function renderTariffPanel(offer, index) {
+  const rows = offer.tariffs.map((tariff) => `<tr><td>${esc(tariff.name)}</td><td>${esc(tariff.price)}</td><td>${tariff.includes.map((item) => `<p>${esc(item)}</p>`).join('')}</td></tr>`).join('');
+  return `<div class="product-detail-panel" data-product-panel="${index}" hidden>
+    <div class="product-detail-head"><h4>${esc(offer.role)}</h4><button type="button" data-product-close="${index}">Свернуть ↑</button></div>
+    <div class="table-wrap product-tariff-table"><table><thead><tr><th>Тариф</th><th>Цена</th><th>Что добавляется / входит</th></tr></thead><tbody>${rows}</tbody></table></div>
+  </div>`;
+}
+
+function renderProductsV2(competitor) {
+  const data = competitor.productsV2;
+  const baseOffers = data.baseOffers ?? [];
+  const baseClass = `product-card-grid product-card-grid-${Math.min(baseOffers.length, 3)}`;
+  const base = baseOffers.length ? `
+    <h3 class="competitor-subheading product-subheading">Базовые КЭП</h3>
+    <p class="section-note product-note">${esc(data.baseNote)}</p>
+    <div class="${baseClass}">${baseOffers.map((offer, index) => {
+      const hasDetails = offer.tariffs?.length > 1;
+      return `<article class="product-card" data-product-card="${index}"><h4>${esc(offer.role)}</h4><strong>${esc(offer.price)}</strong><div class="product-card-actions"><span>${esc(offer.meta)}</span>${hasDetails ? `<button type="button" data-product-index="${index}">Подробнее ↓</button>` : ''}</div></article>`;
+    }).join('')}</div>${baseOffers.map(renderTariffPanel).join('')}` : '';
+  const other = data.otherOffers?.length ? `
+    <h3 class="competitor-subheading product-subheading">Другие продукты и решения</h3>
+    <div class="product-card-grid product-card-grid-${Math.min(data.otherOffers.length, 3)}">${data.otherOffers.map((offer) => `<article class="product-card product-card-secondary"><h4>${esc(offer.title)}</h4><strong>${esc(offer.price)}</strong><p>${esc(offer.description)}</p></article>`).join('')}</div>` : '';
+  const addons = data.addons?.length ? `
+    <h3 class="competitor-subheading product-subheading">Дополнения к КЭП</h3>
+    <div class="table-wrap product-addon-table"><table><thead><tr><th>Дополнение</th><th>Цена</th><th>Условие</th></tr></thead><tbody>${data.addons.map((item) => `<tr><td>${esc(item.title)}</td><td>${esc(item.price)}</td><td>${esc(item.condition)}</td></tr>`).join('')}</tbody></table></div>` : '';
+  const promotions = data.promotions?.length ? `
+    <h3 class="competitor-subheading product-subheading">Акции и специальные предложения</h3>
+    <div class="promo-grid promo-grid-${Math.min(data.promotions.length, 3)}">${data.promotions.map((promo) => `<article><span>${esc(promo.label)}</span><h4>${esc(promo.title)}</h4><strong>${esc(promo.value)}</strong><p>${esc(promo.description)}</p>${promo.note ? `<small>${esc(promo.note)}</small>` : ''}</article>`).join('')}</div>` : '';
+  const facts = data.pricingFacts?.length ? `<div class="pricing-facts">${data.pricingFacts.map((fact) => `<article><p>${esc(fact.label)}</p><strong>${esc(fact.value)}</strong></article>`).join('')}</div>` : '';
+  const analysis = data.analysis ? `<div class="analysis-note"><b>${esc(data.analysis)}</b></div>` : '';
+  return section('ПРОДУКТЫ И ЦЕНЫ', 'Что продает и как упаковывает', `${base}${other}${addons}${promotions}${facts}${analysis}`);
 }
 
 function renderSales(competitor) {
@@ -1254,8 +1489,28 @@ function renderCompetitorMchd(competitor) {
   return section('МЧД', 'Активность в реестре ФНС', `<p class="section-note">Срез: ${esc(competitor.mchd.asOf)}. Показатели отражают инфраструктурную активность, а не рыночную долю.</p>${kpis(cards)}`);
 }
 
+const compactSource = (source) => source ? `<a class="compact-source" href="${esc(source.href)}" target="_blank" rel="noreferrer">Источник ↗</a>` : '';
+
+function renderOsnovaniePositioning(competitor) {
+  const data = competitor.positioningV2;
+  if (!data) return renderPositioning(competitor);
+  const segments = data.segments.map((item) => `<article><h4>${esc(item.title)}</h4><p>${esc(item.text)}</p>${item.note ? `<small>${esc(item.note)}</small>` : ''}</article>`).join('');
+  const scenarios = data.scenarios.map((item) => `<article><h4>${esc(item.title)}</h4><p>${esc(item.text)}</p></article>`).join('');
+  const advantages = data.advantages.map((item) => `<article><h4>${esc(item.title)}</h4><p>${esc(item.text)}</p></article>`).join('');
+  const trust = data.trust.map((item) => `<article><strong>${esc(item.value)}</strong><p>${esc(item.label)}</p></article>`).join('');
+  return section('КОНКУРЕНТНОЕ ПРЕДЛОЖЕНИЕ', 'Кому продает и чем привлекает', `
+    <div class="positioning-intro"><h3>Позиционирование</h3><p>${esc(data.positioning.text)}</p></div>
+    <div class="positioning-value"><h3>Ценностное предложение</h3><p>${esc(data.value.text)}</p><small>${esc(data.value.differentiation)}</small></div>
+    <h3 class="competitor-subheading">Целевые сегменты</h3><div class="positioning-segments">${segments}</div>
+    <h3 class="competitor-subheading">Выделенные сценарии</h3><div class="positioning-scenarios">${scenarios}</div>
+    <h3 class="competitor-subheading positioning-trust-heading">Преимущества и аргументы доверия</h3><div class="positioning-trust"><div class="positioning-advantages"><h4>Заявленные преимущества</h4>${advantages}</div><div class="positioning-proof"><h4>Аргументы доверия</h4><div class="positioning-proof-grid">${trust}</div><div class="positioning-clients"><strong>${esc(data.clients.label)}</strong><p>${esc(data.clients.text)}</p></div></div></div>`);
+}
+
 function renderOsnovanieProfile(competitor) {
-  return `<div class="competitor-meta">${competitor.profile.map((item) => `<div><p>${esc(item.label === 'Доверенное лицо УЦ ФНС' ? 'Статус' : item.label)}</p><strong>${item.href ? `<a href="${esc(item.href)}" target="_blank" rel="noreferrer">${esc(item.value)} ↗</a>` : item.label === 'Доверенное лицо УЦ ФНС' ? 'Доверенное лицо УЦ ФНС' : esc(item.value)}</strong></div>`).join('')}</div>`;
+  return `<div class="competitor-meta">${competitor.profile.map((item) => {
+    const isStatus = item.label === 'Доверенное лицо УЦ ФНС';
+    return `<div class="${isStatus ? 'is-status' : ''}"><p>${esc(isStatus ? 'Статус' : item.label)}</p><strong>${item.href ? `<a href="${esc(item.href)}" target="_blank" rel="noreferrer">${esc(item.value)} ↗</a>` : isStatus ? 'Доверенное лицо УЦ ФНС' : esc(item.value)}</strong></div>`;
+  }).join('')}</div>`;
 }
 
 function renderCompetitorLogo(logo) {
@@ -1265,7 +1520,7 @@ function renderCompetitorLogo(logo) {
 function renderOsnovanieMarketPosition(competitor) {
   const data = competitor.marketComparison;
   const maxGrowth = Math.max(...data.growth.map((item) => item.value));
-  const kpisMarkup = data.kpis.map((item) => `<article class="competitor-kpi"><p>${esc(item.label)} ${item.info ? info(item.info, item.label) : ''}</p><strong>${esc(item.value)}</strong><small>${esc(item.note)}</small></article>`).join('');
+  const kpisMarkup = data.kpis.map((item, index) => `<article class="competitor-kpi ${index === 0 ? 'is-primary' : ''}"><p>${esc(item.label)} ${item.info ? info(item.info, item.label) : ''}</p><strong>${esc(item.value)}</strong><small>${esc(item.note)}</small></article>`).join('');
   const growthMarkup = data.growth.map((item) => `<div class="growth-row ${esc(item.id)}"><p>${esc(item.label)}</p><div><i style="width:${item.value / maxGrowth * 100}%"></i></div><b>${esc(item.display)}</b></div>`).join('');
   const scaleMarkup = data.scale.map((item) => `<article><p>${esc(item.label)} ${item.info ? item.source ? infoWithSource(item.info, item.source, item.label) : info(item.info, item.label) : ''}</p><strong>${esc(item.value)}</strong>${item.note ? `<small>${esc(item.note)}</small>` : ''}</article>`).join('');
   return section('РЫНОЧНАЯ ПОЗИЦИЯ', 'Масштаб и динамика', `<div class="competitor-period">Сравнение: ${esc(data.period)}</div><div class="competitor-kpi-grid">${kpisMarkup}</div><div class="competitor-growth"><h3>Темпы роста выпуска</h3><div class="growth-chart">${growthMarkup}</div></div><div class="analysis-note"><b>${esc(data.conclusion)}</b></div><h3 class="competitor-subheading">Другие показатели масштаба</h3><div class="competitor-scale-grid">${scaleMarkup}</div>`);
@@ -1321,7 +1576,7 @@ function renderOsnovanie(competitor) {
     </section>
     ${renderOsnovanieMarketPosition(competitor)}
     ${renderCompetitorEvents(competitor)}
-    ${renderPositioning(competitor)}
+    ${renderOsnovaniePositioning(competitor)}
     ${renderOffers(competitor)}
     ${renderSales(competitor)}
     ${renderJourney(competitor)}
@@ -1426,6 +1681,30 @@ document.addEventListener('click', (event) => {
     document.querySelectorAll('[data-competitor-event-index]').forEach((button) => { button.textContent = 'Подробнее ↓'; });
     const panel = document.querySelector(`[data-competitor-event-panel="${competitorEventClose.dataset.competitorEventClose}"]`);
     if (panel) { panel.hidden = true; panel.innerHTML = ''; }
+  }
+
+  const productButton = event.target.closest('[data-product-index]');
+  if (productButton) {
+    const index = productButton.dataset.productIndex;
+    const card = productButton.closest('[data-product-card]');
+    const panel = document.querySelector(`[data-product-panel="${index}"]`);
+    const wasSelected = card?.classList.contains('selected');
+    document.querySelectorAll('[data-product-card]').forEach((item) => item.classList.remove('selected'));
+    document.querySelectorAll('[data-product-index]').forEach((button) => { button.textContent = 'Подробнее ↓'; });
+    document.querySelectorAll('[data-product-panel]').forEach((item) => { item.hidden = true; });
+    if (!wasSelected && panel) {
+      card.classList.add('selected');
+      productButton.textContent = 'Свернуть ↑';
+      panel.hidden = false;
+    }
+  }
+
+  const productClose = event.target.closest('[data-product-close]');
+  if (productClose) {
+    document.querySelectorAll('[data-product-card]').forEach((item) => item.classList.remove('selected'));
+    document.querySelectorAll('[data-product-index]').forEach((button) => { button.textContent = 'Подробнее ↓'; });
+    const panel = document.querySelector(`[data-product-panel="${productClose.dataset.productClose}"]`);
+    if (panel) panel.hidden = true;
   }
 
   const foldSummary = event.target.closest('.fold-section summary');
