@@ -321,17 +321,16 @@ function renderPresenceV2(competitor, className = '') {
   const extraEvents = eventItems.slice(2);
   const events = `${visibleEvents.map(renderEvent).join('')}${extraEvents.length ? `<div class="presence-more" data-presence-more="events" hidden>${extraEvents.map(renderEvent).join('')}</div><button class="secondary-action inline-disclosure presence-more-toggle" type="button" data-presence-more-toggle="events" data-presence-more-count="${eventItems.length}">Показать еще ↓</button>` : ''}`;
   const expertItems = (data.publicExperts ?? []).slice().sort((a, b) => (a.order ?? 0) - (b.order ?? 0));
-  const visibleExperts = expertItems.slice(0, 4);
-  const extraExperts = expertItems.slice(4);
-  const experts = visibleExperts.map(renderExpert).join('');
+  const experts = expertItems.map(renderExpert).join('');
   const expertCount = Math.max(1, Math.min(expertItems.length, 4));
-  const expertBlock = experts ? `<div class="presence-expert-panel"><h3>ПУБЛИЧНЫЕ ПРЕДСТАВИТЕЛИ</h3><div class="presence-experts presence-experts-${expertCount}">${experts}</div>${extraExperts.length ? `<div class="presence-more presence-experts" data-presence-more="experts" hidden>${extraExperts.map(renderExpert).join('')}</div><button class="secondary-action inline-disclosure presence-more-toggle" type="button" data-presence-more-toggle="experts" data-presence-more-count="${expertItems.length}">Показать еще ↓</button>` : ''}</div>` : '';
+  const expertBlock = experts ? `<div class="presence-expert-panel"><h3>ПУБЛИЧНЫЕ ПРЕДСТАВИТЕЛИ</h3><div class="presence-experts presence-experts-${expertCount}">${experts}</div></div>` : '';
   const themes = data.reputation.complaintThemes?.slice(0, 3).map((item) => `<article><strong>${esc(item.title)}</strong><p>${esc(item.text)}</p></article>`).join('') ?? '';
   return section('ПРИСУТСТВИЕ И ДОВЕРИЕ', 'Публичные эксперты и клиентская репутация', `
     <div class="presence-module">
-      <div class="presence-column"><h3>ПРОФЕССИОНАЛЬНОЕ ПРИСУТСТВИЕ</h3>${events}${expertBlock}</div>
-      <div class="presence-column"><h3>КЛИЕНТСКИЕ ОЦЕНКИ</h3><div class="presence-rating"><strong>${esc(data.reputation.rating)} ${info(data.reputation.ratingTooltip, 'Как рассчитана оценка')}</strong><p>${esc(data.reputation.ratingsCount)}</p></div><h3>ПОВТОРЯЮЩИЕСЯ ТЕМЫ ЖАЛОБ</h3><div class="presence-complaints">${themes}</div></div>
+      <div class="presence-column"><h3>ПРОФЕССИОНАЛЬНОЕ ПРИСУТСТВИЕ</h3>${events}</div>
+      <div class="presence-column"><h3>КЛИЕНТСКАЯ РЕПУТАЦИЯ</h3><div class="presence-rating-panel"><div class="presence-rating"><strong>${esc(data.reputation.rating)} ${info(data.reputation.ratingTooltip, 'Как рассчитана оценка')}</strong><p>${esc(data.reputation.ratingsCount)}</p></div></div><h3>ПОВТОРЯЮЩИЕСЯ ТЕМЫ ЖАЛОБ</h3><div class="presence-complaints">${themes}</div></div>
     </div>
+    ${expertBlock}
     ${renderRadarAnalysis(data.analysis, 'presence-analysis')}`, className);
 }
 
