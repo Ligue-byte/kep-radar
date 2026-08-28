@@ -100,19 +100,19 @@ function renderMarket() {
 
   const mchdMax = market.mchd.transferred[0].value;
   const mchdTotal = market.mchd.transferred.reduce((sum, item) => sum + item.value, market.mchd.portalFnsValue);
-  const mchd = `<p class="section-note">${esc(market.mchd.intro)}</p><div class="mchd-summary-v2"><article><p>Контур: передано на хранение</p><strong>${esc(market.mchd.konturTransferred)} МЧД</strong><small>Суммарно по узлам СКБ Контур и Сертум-Про.</small></article><article><p>Запрошено из реестра</p><strong>${esc(market.mchd.konturRequested)} МЧД</strong></article></div><div class="mchd-bars"><div class="mchd-row mchd-header"><span></span><p>Узел</p><div></div><b>Передано</b><strong>Доля*</strong></div>${market.mchd.transferred.map((item, index) => `<div class="mchd-row ${item.accent ? 'is-kontur' : ''}"><span>${index + 1}</span><p>${linkTo(item, item.shortName)}</p><div><i style="width:${item.value / mchdMax * 100}%"></i></div><b>${item.value.toLocaleString('ru-RU')}</b><strong class="mchd-share">${String((item.value / mchdTotal * 100).toFixed(1)).replace('.', ',')}%</strong></div>`).join('')}</div><div class="analysis-note"><b>${esc(market.mchd.conclusion)}</b></div><p class="mchd-footnote">* Доля рассчитана от общего объема ${mchdTotal.toLocaleString('ru-RU')} МЧД: сумма по десяти узлам рейтинга и ${esc(market.mchd.portalFns)} МЧД, отдельно загруженных через портал ФНС.</p>`;
+  const mchd = `<p class="section-note">${esc(market.mchd.intro)}</p><div class="mchd-summary-v2"><article><p>Контур: передано на хранение</p><strong>${esc(market.mchd.konturTransferred)} МЧД</strong><small>Суммарно по узлам СКБ Контур и Сертум-Про.</small></article><article><p>Запрошено из реестра</p><strong>${esc(market.mchd.konturRequested)} МЧД</strong></article></div><div class="mchd-bars"><div class="mchd-row mchd-header"><span></span><p>Узел</p><div></div><b>Передано</b><strong>Доля*</strong></div>${market.mchd.transferred.map((item, index) => `<div class="mchd-row ${item.accent ? 'is-kontur' : ''}"><span>${index + 1}</span><p>${linkTo(item, item.shortName)}</p><div><i style="width:${item.value / mchdMax * 100}%"></i></div><b>${item.value.toLocaleString('ru-RU')}</b><strong class="mchd-share">${String((item.value / mchdTotal * 100).toFixed(1)).replace('.', ',')}%</strong></div>`).join('')}</div>${renderRadarAnalysis(market.mchd.conclusion)}<p class="mchd-footnote">* Доля рассчитана от общего объема ${mchdTotal.toLocaleString('ru-RU')} МЧД: сумма по десяти узлам рейтинга и ${esc(market.mchd.portalFns)} МЧД, отдельно загруженных через портал ФНС.</p>`;
 
   const signals = `<div class="signal-row signal-row-three">${market.signals.slice(0, 3).map((item, index) => renderSignalCard(item, index, 'first')).join('')}</div><div class="signal-panel" data-signal-panel="first" hidden></div><div class="signal-row signal-row-two">${market.signals.slice(3).map((item, index) => renderSignalCard(item, index + 3, 'second')).join('')}</div><div class="signal-panel" data-signal-panel="second" hidden></div>`;
 
   const teamConclusions = `<div class="team-conclusions">${market.conclusions.map((item, index) => `<article class="team-card ${item.placeholder ? 'placeholder' : ''}"><span>${String(index + 1).padStart(2, '0')}</span><h3>${esc(item.title)}</h3>${item.placeholder ? `<p>${esc(item.text)}</p>` : `<p><b>Основание.</b> ${esc(item.fact)}</p><p><b>Значение.</b> ${esc(item.implication)}</p>`}</article>`).join('')}</div>`;
 
-  const demographics = `<details class="fold-section"><summary><span><span class="eyebrow">ДЕМОГРАФИЯ ПОТЕНЦИАЛЬНОГО СПРОСА</span><strong>Как меняется потенциальная клиентская база</strong></span><i>Открыть ↓</i></summary><div class="fold-content"><p class="section-note">${esc(market.demographics.intro)}</p><div class="demographics-v2">${market.demographics.indicators.map((item) => `<article><h3>${esc(item.name)}</h3><strong>${esc(item.current)}</strong><span class="trend-change ${item.change.startsWith('+') ? 'positive' : 'negative'}">${esc(item.change)} за весь период</span><ol>${item.points.map((point) => `<li><time>${esc(point.date)}</time><b>${esc(point.value)}</b></li>`).join('')}</ol><p>Источник: ${externalLink(item.source)}</p></article>`).join('')}</div><div class="analysis-note"><b>${esc(market.demographics.conclusion)}</b></div><p class="method-note">${esc(market.demographics.caveat)}</p></div></details>`;
+  const demographics = `<details class="fold-section"><summary><span><span class="eyebrow">ДЕМОГРАФИЯ ПОТЕНЦИАЛЬНОГО СПРОСА</span><strong>Как меняется потенциальная клиентская база</strong></span><i>Открыть ↓</i></summary><div class="fold-content"><p class="section-note">${esc(market.demographics.intro)}</p><div class="demographics-v2">${market.demographics.indicators.map((item) => `<article><h3>${esc(item.name)}</h3><strong>${esc(item.current)}</strong><span class="trend-change ${item.change.startsWith('+') ? 'positive' : 'negative'}">${esc(item.change)} за весь период</span><ol>${item.points.map((point) => `<li><time>${esc(point.date)}</time><b>${esc(point.value)}</b></li>`).join('')}</ol><p>Источник: ${externalLink(item.source)}</p></article>`).join('')}</div>${renderRadarAnalysis(market.demographics.conclusion)}<p class="method-note">${esc(market.demographics.caveat)}</p></div></details>`;
 
   const methodology = `<details class="fold-section methodology-fold"><summary><span><span class="eyebrow">МЕТОДИКА И ИСТОЧНИКИ</span><strong>Как читать показатели</strong></span><i>Открыть ↓</i></summary><div class="fold-content methodology-grid"><article><h3>Сегментация</h3><ul>${market.methodology.segmentation.map((item) => `<li>${esc(item)}</li>`).join('')}</ul><h3>Контур</h3><p>${esc(market.methodology.kontur)}</p></article><article><h3>Ограничения</h3><ul>${market.methodology.limitations.map((item) => `<li>${esc(item)}</li>`).join('')}</ul></article><article class="method-sources"><h3>Источники</h3>${market.methodology.sources.map((source) => `<div><b>${externalLink(source)}</b><p>${esc(source.period)} · проверено ${esc(source.checked)}</p><span>Подтверждает: ${esc(source.confirms)}.</span></div>`).join('')}</article></div></details>`;
 
   layout(`<section class="hero market-hero-v2"><div class="market-hero-copy"><p class="eyebrow">${esc(market.hero.eyebrow)}</p><h1>${esc(market.hero.title)}</h1><p class="lead">${esc(market.hero.text)}</p><div class="hero-conclusion"><b>${esc(market.hero.conclusion)}</b></div></div><div class="hero-cascade">${heroCards}</div></section>
-    ${section('СТРУКТУРА РЫНКА', 'Что обеспечило рост рынка', `<div class="structure-visual">${structureBars}</div><div class="analysis-note"><b>${esc(market.structure.conclusion)}</b></div>`, 'market-section')}
-    ${section('КОНТУР НА РЫНКЕ', 'Динамика выпуска и доли', `${growth}${shares}<div class="analysis-note"><b>${esc(market.konturPosition.conclusion)}</b></div>`, 'market-section')}
+    ${section('СТРУКТУРА РЫНКА', 'Что обеспечило рост рынка', `<div class="structure-visual">${structureBars}</div>${renderRadarAnalysis(market.structure.conclusion)}`, 'market-section')}
+    ${section('КОНТУР НА РЫНКЕ', 'Динамика выпуска и доли', `${growth}${shares}${renderRadarAnalysis(market.konturPosition.conclusion)}`, 'market-section')}
     ${section('ИГРОКИ РЫНКА', 'Как меняется рынок', ranking, 'market-section')}
     ${section('МЧД', 'Где сосредоточена активность инфраструктуры МЧД', mchd, 'market-section')}
     <section class="market-section signals-section"><div class="section-heading"><div><p class="eyebrow">СИГНАЛЫ РЫНКА</p><h2>Что меняется в регуляторике и у конкурентов</h2></div><p>Актуально на ${esc(market.period.updatedAt)}</p></div>${signals}</section>
@@ -144,7 +144,7 @@ function renderOffers(competitor) {
 function renderTariffPanel(offer, index) {
   const rows = offer.tariffs.map((tariff) => `<tr><td>${esc(tariff.name)}</td><td>${esc(tariff.price)}</td><td>${tariff.includes.map((item) => `<p>${esc(item)}</p>`).join('')}</td></tr>`).join('');
   return `<div class="product-detail-panel" data-product-panel="${index}" hidden>
-    <div class="product-detail-head"><h4>${esc(offer.role)}</h4><button class="secondary-action" type="button" data-product-close="${index}">Свернуть ↑</button></div>
+    <div class="product-detail-head"><h4>${esc(offer.role)}</h4></div>
     <div class="table-wrap product-tariff-table"><table><thead><tr><th>Тариф</th><th>Цена</th><th>Что добавляется / входит</th></tr></thead><tbody>${rows}</tbody></table></div>
   </div>`;
 }
@@ -154,8 +154,7 @@ function renderProductsV2(competitor, className = '') {
   const baseOffers = data.baseOffers ?? [];
   const baseClass = `product-card-grid product-card-grid-${Math.min(baseOffers.length, 3)}`;
   const base = baseOffers.length ? `
-    <h3 class="competitor-subheading product-subheading">Базовые КЭП</h3>
-    <p class="section-note product-note">${esc(data.baseNote)}</p>
+    <h3 class="competitor-subheading product-subheading">Базовые КЭП ${info(data.baseNote, 'Методика цены')}</h3>
     <div class="${baseClass}">${baseOffers.map((offer, index) => {
       const hasDetails = offer.tariffs?.length > 1;
       return `<article class="product-card" data-product-card="${index}"><h4>${esc(offer.role)}</h4><strong>${esc(offer.price)}</strong><div class="product-card-actions"><span>${esc(offer.meta)}</span>${hasDetails ? `<button class="secondary-action" type="button" data-product-index="${index}">Подробнее ↓</button>` : ''}</div></article>`;
@@ -170,7 +169,7 @@ function renderProductsV2(competitor, className = '') {
     <h3 class="competitor-subheading product-subheading">Акции и специальные предложения</h3>
     <div class="promo-grid promo-grid-${Math.min(data.promotions.length, 3)}">${data.promotions.map((promo) => `<article><span>${esc(promo.label)}</span><h4>${esc(promo.title)}</h4><strong>${esc(promo.value)}</strong><p>${esc(promo.description)}</p>${promo.note ? `<small>${esc(promo.note)}</small>` : ''}</article>`).join('')}</div>` : '';
   const facts = data.pricingFacts?.length ? `<div class="pricing-facts">${data.pricingFacts.map((fact) => `<article><p>${esc(fact.label)}</p><strong>${esc(fact.value)}</strong></article>`).join('')}</div>` : '';
-  const analysis = data.analysis ? `<div class="analysis-note"><b>${esc(data.analysis)}</b></div>` : '';
+  const analysis = renderRadarAnalysis(data.analysis);
   return section('ПРОДУКТЫ И ЦЕНЫ', 'Что продает и как упаковывает', `${base}${other}${addons}${promotions}${facts}${analysis}`, className);
 }
 
@@ -199,7 +198,7 @@ function renderSalesV2(competitor) {
       <div class="sales-column"><h3>КАК ПОКУПАЮТ</h3><div class="sales-rows">${purchaseRows}</div></div>
       <div class="sales-column"><h3>КАК ПРОДАЮТ</h3>${channels}${partner}</div>
     </div>
-    <div class="analysis-note"><b>${esc(data.analysis)}</b></div>`);
+    ${renderRadarAnalysis(data.analysis)}`);
 }
 
 function renderJourney(competitor) {
@@ -238,7 +237,7 @@ function renderJourneyV2(competitor, className = '') {
   const stages = `<div class="journey-stage-grid">${data.journeyStages.map(renderJourneyStage).join('')}</div>`;
   const panels = noResearch ? `<p class="journey-no-research">Контрольная покупка не проводилась. Фактический путь от обращения до выпуска не проверен.</p>` : data.journeyStages.map(renderJourneyPanel).join('');
   const observations = !noResearch && data.journeyObservations?.length ? `<h3 class="competitor-subheading journey-observations-heading">Особенности пути</h3><div class="journey-observations">${data.journeyObservations.map((item) => `<article><strong>${esc(item.title)}</strong><p>${esc(item.text)}</p></article>`).join('')}</div>` : '';
-  const analysis = !noResearch && data.analysis ? `<div class="analysis-note"><b>${esc(data.analysis)}</b></div>` : '';
+  const analysis = !noResearch ? renderRadarAnalysis(data.analysis) : '';
   return section('КЛИЕНТСКИЙ ПУТЬ', 'От обращения до выпуска', `${context}${stages}${panels}${observations}${analysis}`, className);
 }
 
@@ -326,7 +325,7 @@ function renderPresenceV2(competitor, className = '') {
       <div class="presence-column"><h3>ПРОФЕССИОНАЛЬНОЕ ПРИСУТСТВИЕ</h3>${events}${expertBlock}</div>
       <div class="presence-column"><h3>КЛИЕНТСКИЕ ОЦЕНКИ</h3><div class="presence-rating"><strong>${esc(data.reputation.rating)} ${info(data.reputation.ratingTooltip, 'Как рассчитана оценка')}</strong><p>${esc(data.reputation.ratingsCount)}</p><p>${esc(data.reputation.reviewsCount)}</p></div><h3>ПОВТОРЯЮЩИЕСЯ ТЕМЫ ЖАЛОБ</h3><div class="presence-complaints">${themes}</div><p class="presence-regional-note">${esc(data.reputation.regionalNote)}</p></div>
     </div>
-    <div class="analysis-note presence-analysis"><span>ВЫВОД RADAR</span><b>${esc(data.analysis)}</b></div>`, className);
+    ${renderRadarAnalysis(data.analysis, 'presence-analysis')}`, className);
 }
 
 function renderCompetitorMchd(competitor) {
@@ -348,7 +347,7 @@ function renderOsnovaniePositioning(competitor) {
   return section('КОНКУРЕНТНОЕ ПРЕДЛОЖЕНИЕ', 'Кому продает и чем привлекает', `
     <div class="positioning-intro"><h3>Позиционирование</h3><p>${esc(data.positioning.text)}</p></div>
     <div class="positioning-value"><h3>Ценностное предложение</h3><p>${esc(data.value.text)}</p></div>
-    <div class="analysis-note positioning-analysis"><span>ВЫВОД RADAR</span><b>${esc(data.value.differentiation.replace(/^Отстройка:\s*/i, ''))}</b></div>
+    ${renderRadarAnalysis(data.value.differentiation.replace(/^Отстройка:\s*/i, ''), 'positioning-analysis')}
     <h3 class="competitor-subheading">Целевые сегменты</h3><div class="positioning-segments">${segments}</div>
     <h3 class="competitor-subheading">Выделенные сценарии</h3><div class="positioning-scenarios">${scenarios}</div>
     <h3 class="competitor-subheading positioning-trust-heading">Преимущества и аргументы доверия</h3><div class="positioning-trust"><div class="positioning-advantages"><h4>Заявленные преимущества</h4>${advantages}</div><div class="positioning-proof"><h4>Аргументы доверия</h4><div class="positioning-proof-grid">${trust}</div><div class="positioning-clients"><strong>${esc(data.clients.label)}</strong><p>${esc(data.clients.text)}</p></div></div></div>`);
@@ -371,7 +370,12 @@ function renderOsnovanieMarketPosition(competitor) {
   const kpisMarkup = data.kpis.map((item, index) => `<article class="competitor-kpi ${index === 0 ? 'is-primary' : ''}"><p>${esc(item.label)} ${item.info ? info(item.info, item.label) : ''}</p><strong>${esc(item.value)}</strong><small>${esc(item.note)}</small></article>`).join('');
   const growthMarkup = data.growth.map((item) => `<div class="growth-row ${esc(item.id)}"><p>${esc(item.label)}</p><div><i style="width:${item.value / maxGrowth * 100}%"></i></div><b>${esc(item.display)}</b></div>`).join('');
   const scaleMarkup = data.scale.map((item) => `<article><p>${esc(item.label)} ${item.info ? item.source ? infoWithSource(item.info, item.source, item.label) : info(item.info, item.label) : ''}</p><strong>${esc(item.value)}</strong>${item.note ? `<small>${esc(item.note)}</small>` : ''}</article>`).join('');
-  return section('РЫНОЧНАЯ ПОЗИЦИЯ', 'Масштаб и динамика', `<div class="competitor-period">Сравнение: ${esc(data.period)}</div><div class="competitor-kpi-grid">${kpisMarkup}</div><div class="competitor-growth"><h3>Темпы роста выпуска</h3><div class="growth-chart">${growthMarkup}</div></div><div class="analysis-note"><b>${esc(data.conclusion)}</b></div><h3 class="competitor-subheading">Другие показатели масштаба</h3><div class="competitor-scale-grid">${scaleMarkup}</div>`);
+  return section('РЫНОЧНАЯ ПОЗИЦИЯ', 'Масштаб и динамика', `<div class="competitor-period">Сравнение: ${esc(data.period)}</div><div class="competitor-kpi-grid">${kpisMarkup}</div><div class="competitor-growth"><h3>Темпы роста выпуска</h3><div class="growth-chart">${growthMarkup}</div></div>${renderRadarAnalysis(data.conclusion)}<h3 class="competitor-subheading">Другие показатели масштаба</h3><div class="competitor-scale-grid">${scaleMarkup}</div>`);
+}
+
+function renderRadarAnalysis(text, className = '') {
+  if (!text) return '';
+  return `<div class="analysis-note ${className}"><span>ВЫВОД RADAR</span><b>${esc(text)}</b></div>`;
 }
 
 function renderCompetitorEvent(event, index, group) {
@@ -566,7 +570,7 @@ document.addEventListener('click', (event) => {
     document.querySelectorAll('[data-product-panel]').forEach((item) => { item.hidden = true; });
     if (!wasSelected && panel) {
       card.classList.add('selected');
-      productButton.textContent = 'Свернуть ↑';
+      productButton.textContent = 'Скрыть ↑';
       panel.hidden = false;
     }
   }
