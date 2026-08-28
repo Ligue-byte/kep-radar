@@ -198,8 +198,9 @@ td a { color: var(--navy); font-weight: 700; }
 .competitor-page .product-card-actions .secondary-action:focus-visible { text-decoration: underline; }
 .product-card-secondary { min-height: 168px; }
 .product-card-secondary h4 { margin-bottom: 0; color: var(--navy); font-size: 19px; font-weight: 700; line-height: 1.25; }
-.product-card-secondary strong { margin-top: 9px; color: var(--navy); font-size: 16px; font-weight: 600; line-height: 1.3; letter-spacing: 0; }
-.product-card-secondary p { margin-top: 11px; font-size: 14px; font-weight: 400; line-height: 1.45; }
+.product-card-secondary .product-cost { margin-top: 12px; color: var(--muted); font-size: 14px; font-weight: 600; line-height: 1.35; }
+.product-card-secondary .product-cost strong { display: inline; margin: 0; color: var(--navy); font-size: inherit; font-weight: inherit; line-height: inherit; letter-spacing: 0; }
+.product-card-secondary .product-description { margin-top: 11px; color: var(--muted); font-size: 14px; font-weight: 400; line-height: 1.45; }
 .product-detail-panel { margin-top: 12px; padding: 24px; background: var(--orange-soft); border: 1px solid #ffd8c4; }
 .product-detail-panel[hidden] { display: none; }
 .product-detail-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 18px; margin-bottom: 16px; }
@@ -219,6 +220,7 @@ td a { color: var(--navy); font-weight: 700; }
 .promo-grid strong { display: block; color: var(--navy); font-size: 24px; line-height: 1.12; letter-spacing: -.035em; }
 .promo-grid p { margin: 12px 0 0; color: var(--muted); font-size: 14px; line-height: 1.45; }
 .promo-grid small { display: block; margin-top: 10px; color: var(--muted); font-size: 12px; }
+.promo-grid .promo-note { margin-top: 7px; font-size: 14px; font-weight: 400; line-height: 1.45; }
 .pricing-facts { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 24px; margin-top: 28px; }
 .pricing-facts article { padding-top: 14px; border-top: 1px solid var(--line); }
 .pricing-facts p { margin: 0 0 7px; color: var(--muted); font-size: 13px; }
@@ -233,8 +235,9 @@ td a { color: var(--navy); font-weight: 700; }
 .sales-rows strong, .sales-partner strong { display: block; color: var(--navy); font-size: 17px; line-height: 1.35; }
 .sales-rows small, .sales-partner small { display: block; margin-top: 5px; color: var(--muted); font-size: 13px; line-height: 1.4; }
 .sales-partner small { color: var(--navy); font-weight: 700; }
-.sales-channel-pills { display: flex; flex-wrap: wrap; gap: 8px; padding-bottom: 16px; }
-.sales-channel-pills span { display: inline-flex; align-items: center; min-height: 32px; padding: 7px 13px; border-radius: 999px; background: var(--competitor-soft); color: var(--navy); font-size: 13px; font-weight: 700; cursor: default; }
+.sales-channels { padding-bottom: 16px; }
+.sales-channels p { margin: 0 0 7px; color: var(--muted); font-size: 13px; }
+.sales-channels strong { display: block; color: var(--navy); font-size: 16px; font-weight: 700; line-height: 1.35; }
 
 .journey { list-style: none; padding: 0; margin: 0; max-width: 900px; counter-reset: steps; }
 .journey li { position: relative; display: grid; grid-template-columns: 42px 1fr; gap: 17px; counter-increment: steps; }
@@ -242,7 +245,7 @@ td a { color: var(--navy); font-weight: 700; }
 .journey li > span::after { content: counter(steps); display: grid; place-items: center; width: 40px; height: 40px; border-radius: 50%; color: white; background: var(--navy); font-size: 13px; font-weight: 800; }
 .journey p { padding: 8px 0 28px; margin: 0; }
 
-.journey-context { display: flex; align-items: center; justify-content: space-between; gap: 18px; margin-bottom: 24px; color: var(--muted); font-size: 13px; }
+.journey-context { display: flex; align-items: center; justify-content: space-between; gap: 18px; margin-bottom: 24px; padding: 15px 18px; background: var(--soft-blue); color: var(--muted); font-size: 13px; }
 .journey-context p { margin: 0; }
 .journey-context span { flex: 0 0 auto; padding: 7px 12px; border-radius: 999px; background: var(--competitor-soft); color: var(--navy); font-weight: 700; }
 .journey-stage-grid { display: grid; grid-template-columns: repeat(5, 1fr); gap: 12px; }
@@ -264,8 +267,8 @@ td a { color: var(--navy); font-weight: 700; }
 .journey-detail-content p { margin: 14px 0 0; color: var(--muted); font-size: 12px; }
 .journey-detail-content button { white-space: nowrap; }
 .journey-observations-heading { margin-top: 32px; }
-.journey-observations { display: grid; grid-template-columns: repeat(2, 1fr); gap: 24px; }
-.journey-observations article { padding-top: 14px; border-top: 1px solid var(--line); }
+.journey-observations { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; padding: 18px 20px; background: var(--soft); }
+.journey-observations article { padding: 0; }
 .journey-observations strong { color: var(--navy); font-size: 16px; }
 .journey-observations p { margin: 6px 0 0; color: var(--muted); font-size: 14px; line-height: 1.45; }
 .journey-no-research { margin: 18px 0 0; color: var(--muted); font-size: 14px; }
@@ -588,6 +591,15 @@ footer { background: var(--navy); color: #dce7ed; padding: 28px max(24px, calc((
 }
 .competitor-page .competitor-event-card .secondary-action:hover,
 .competitor-page .competitor-event-card .secondary-action:focus-visible { text-decoration: underline; }
+.competitor-page .journey-stage .secondary-action,
+.competitor-page .journey-stage .secondary-action:hover,
+.competitor-page .journey-stage .secondary-action:focus-visible {
+  background: transparent;
+  color: var(--navy);
+  text-decoration: none;
+}
+.competitor-page .journey-stage .secondary-action:hover,
+.competitor-page .journey-stage .secondary-action:focus-visible { text-decoration: underline; }
 .competitor-page .journey-stage .secondary-action { margin-top: auto; }
 .competitor-page .signal-actions .secondary-action { margin-left: -10px; }
 .competitor-events-more { margin-top: 12px; }
@@ -990,12 +1002,12 @@ const competitors = {
       otherOffers: [
         {
           title: 'Корпоративный центр регистрации',
-          price: 'Зависит от объема выпуска',
+          price: 'Стоимость: зависит от объема выпуска',
           description: 'Массовый выпуск КЭП и НЭП сотрудникам на рабочих местах. Расчет — по количеству выпущенных сертификатов за период.'
         },
         {
           title: 'Неквалифицированная электронная подпись',
-          price: 'Цена не раскрыта',
+          price: 'Стоимость: цена не раскрыта',
           description: 'НЭП для внутренних документов и бизнес-процессов: облачный вариант или подпись на носителе, получение онлайн или очно.'
         }
       ],
@@ -1062,7 +1074,7 @@ const competitors = {
       ],
       channels: ['Прямые продажи', 'Партнерская сеть'],
       partnerModel: {
-        label: 'Партнерская сеть',
+        label: 'Партнерская модель',
         value: 'Доверенные лица · агенты · филиалы · интеграторы',
         note: 'Агенты-лидогенераторы — 20% с оплаченных услуг'
       },
@@ -1770,13 +1782,16 @@ function renderProductsV2(competitor, className = '') {
     }).join('')}</div>${baseOffers.map(renderTariffPanel).join('')}` : '';
   const other = data.otherOffers?.length ? `
     <h3 class="competitor-subheading product-subheading">Другие продукты и решения</h3>
-    <div class="product-card-grid product-card-grid-${Math.min(data.otherOffers.length, 3)}">${data.otherOffers.map((offer) => `<article class="product-card product-card-secondary"><h4>${esc(offer.title)}</h4><strong>${esc(offer.price)}</strong><p>${esc(offer.description)}</p></article>`).join('')}</div>` : '';
+    <div class="product-card-grid product-card-grid-${Math.min(data.otherOffers.length, 3)}">${data.otherOffers.map((offer) => {
+      const [costLabel, ...costValue] = offer.price.split(':');
+      return `<article class="product-card product-card-secondary"><h4>${esc(offer.title)}</h4><p class="product-cost"><span>${esc(`${costLabel}:`)}</span> <strong>${esc(costValue.join(':').trim())}</strong></p><p class="product-description">${esc(offer.description)}</p></article>`;
+    }).join('')}</div>` : '';
   const addons = data.addons?.length ? `
     <h3 class="competitor-subheading product-subheading">Дополнения к КЭП</h3>
     <div class="table-wrap product-addon-table"><table><thead><tr><th>Дополнение</th><th>Цена</th><th>Условие</th></tr></thead><tbody>${data.addons.map((item) => `<tr><td>${esc(item.title)}</td><td>${esc(item.price)}</td><td>${esc(item.condition)}</td></tr>`).join('')}</tbody></table></div>` : '';
   const promotions = data.promotions?.length ? `
     <h3 class="competitor-subheading product-subheading">Акции и специальные предложения</h3>
-    <div class="promo-grid promo-grid-${Math.min(data.promotions.length, 3)}">${data.promotions.map((promo) => `<article><span>${esc(promo.label)}</span><h4>${esc(promo.title)}</h4><strong>${esc(promo.value)}</strong><p>${esc(promo.description)}</p>${promo.note ? `<small>${esc(promo.note)}</small>` : ''}</article>`).join('')}</div>` : '';
+    <div class="promo-grid promo-grid-${Math.min(data.promotions.length, 3)}">${data.promotions.map((promo) => `<article><span>${esc(promo.label)}</span><h4>${esc(promo.title)}</h4><strong>${esc(promo.value)}</strong><p>${esc(promo.description)}</p>${promo.note ? `<p class="promo-note">${esc(promo.note)}</p>` : ''}</article>`).join('')}</div>` : '';
   const facts = data.pricingFacts?.length ? `<div class="pricing-facts">${data.pricingFacts.map((fact) => `<article><p>${esc(fact.label)}</p><strong>${esc(fact.value)}</strong></article>`).join('')}</div>` : '';
   const analysis = renderRadarAnalysis(data.analysis);
   return section('ПРОДУКТЫ И ЦЕНЫ', 'Что продает и как упаковывает', `${base}${other}${addons}${promotions}${facts}${analysis}`, className);
@@ -1800,7 +1815,7 @@ function renderSales(competitor) {
 function renderSalesV2(competitor) {
   const data = competitor.salesV2;
   const purchaseRows = data.purchaseModel?.map((item) => `<article><p>${esc(item.label)}</p><strong>${esc(item.value)}</strong>${item.note ? `<small>${esc(item.note)}</small>` : ''}</article>`).join('') ?? '';
-  const channels = data.channels?.length ? `<div class="sales-channel-pills">${data.channels.map((item) => `<span>${esc(item)}</span>`).join('')}</div>` : '';
+  const channels = data.channels?.length ? `<div class="sales-channels"><p>Каналы продаж</p><strong>${esc(data.channels.join(' · '))}</strong></div>` : '';
   const partner = data.partnerModel ? `<article class="sales-partner"><p>${esc(data.partnerModel.label)}</p><strong>${esc(data.partnerModel.value)}</strong>${data.partnerModel.note ? `<small>${esc(data.partnerModel.note)}</small>` : ''}</article>` : '';
   return section('ПРОДАЖИ И КАНАЛЫ', 'Как устроены покупка и дистрибуция', `
     <div class="sales-module">
@@ -1833,7 +1848,6 @@ function renderJourneyPanel(stage, index) {
   return `<div class="journey-detail-panel" data-journey-panel="${index}" hidden>
     <div class="journey-detail-content">
       <div><h4>${esc(stage.title)}</h4><ul>${stage.details.map((item) => `<li>${esc(item)}</li>`).join('')}</ul><p>Источник: контрольная покупка</p></div>
-      <button class="secondary-action" type="button" data-journey-close="${index}">Свернуть ↑</button>
     </div>
   </div>`;
 }
@@ -2203,7 +2217,7 @@ document.addEventListener('click', (event) => {
     document.querySelectorAll('[data-journey-panel]').forEach((item) => { item.hidden = true; });
     if (!wasSelected && panel) {
       card.classList.add('selected');
-      journeyButton.textContent = 'Свернуть ↑';
+      journeyButton.textContent = 'Скрыть ↑';
       panel.hidden = false;
     }
   }

@@ -161,13 +161,16 @@ function renderProductsV2(competitor, className = '') {
     }).join('')}</div>${baseOffers.map(renderTariffPanel).join('')}` : '';
   const other = data.otherOffers?.length ? `
     <h3 class="competitor-subheading product-subheading">Другие продукты и решения</h3>
-    <div class="product-card-grid product-card-grid-${Math.min(data.otherOffers.length, 3)}">${data.otherOffers.map((offer) => `<article class="product-card product-card-secondary"><h4>${esc(offer.title)}</h4><strong>${esc(offer.price)}</strong><p>${esc(offer.description)}</p></article>`).join('')}</div>` : '';
+    <div class="product-card-grid product-card-grid-${Math.min(data.otherOffers.length, 3)}">${data.otherOffers.map((offer) => {
+      const [costLabel, ...costValue] = offer.price.split(':');
+      return `<article class="product-card product-card-secondary"><h4>${esc(offer.title)}</h4><p class="product-cost"><span>${esc(`${costLabel}:`)}</span> <strong>${esc(costValue.join(':').trim())}</strong></p><p class="product-description">${esc(offer.description)}</p></article>`;
+    }).join('')}</div>` : '';
   const addons = data.addons?.length ? `
     <h3 class="competitor-subheading product-subheading">Дополнения к КЭП</h3>
     <div class="table-wrap product-addon-table"><table><thead><tr><th>Дополнение</th><th>Цена</th><th>Условие</th></tr></thead><tbody>${data.addons.map((item) => `<tr><td>${esc(item.title)}</td><td>${esc(item.price)}</td><td>${esc(item.condition)}</td></tr>`).join('')}</tbody></table></div>` : '';
   const promotions = data.promotions?.length ? `
     <h3 class="competitor-subheading product-subheading">Акции и специальные предложения</h3>
-    <div class="promo-grid promo-grid-${Math.min(data.promotions.length, 3)}">${data.promotions.map((promo) => `<article><span>${esc(promo.label)}</span><h4>${esc(promo.title)}</h4><strong>${esc(promo.value)}</strong><p>${esc(promo.description)}</p>${promo.note ? `<small>${esc(promo.note)}</small>` : ''}</article>`).join('')}</div>` : '';
+    <div class="promo-grid promo-grid-${Math.min(data.promotions.length, 3)}">${data.promotions.map((promo) => `<article><span>${esc(promo.label)}</span><h4>${esc(promo.title)}</h4><strong>${esc(promo.value)}</strong><p>${esc(promo.description)}</p>${promo.note ? `<p class="promo-note">${esc(promo.note)}</p>` : ''}</article>`).join('')}</div>` : '';
   const facts = data.pricingFacts?.length ? `<div class="pricing-facts">${data.pricingFacts.map((fact) => `<article><p>${esc(fact.label)}</p><strong>${esc(fact.value)}</strong></article>`).join('')}</div>` : '';
   const analysis = renderRadarAnalysis(data.analysis);
   return section('ПРОДУКТЫ И ЦЕНЫ', 'Что продает и как упаковывает', `${base}${other}${addons}${promotions}${facts}${analysis}`, className);
@@ -191,7 +194,7 @@ function renderSales(competitor) {
 function renderSalesV2(competitor) {
   const data = competitor.salesV2;
   const purchaseRows = data.purchaseModel?.map((item) => `<article><p>${esc(item.label)}</p><strong>${esc(item.value)}</strong>${item.note ? `<small>${esc(item.note)}</small>` : ''}</article>`).join('') ?? '';
-  const channels = data.channels?.length ? `<div class="sales-channel-pills">${data.channels.map((item) => `<span>${esc(item)}</span>`).join('')}</div>` : '';
+  const channels = data.channels?.length ? `<div class="sales-channels"><p>Каналы продаж</p><strong>${esc(data.channels.join(' · '))}</strong></div>` : '';
   const partner = data.partnerModel ? `<article class="sales-partner"><p>${esc(data.partnerModel.label)}</p><strong>${esc(data.partnerModel.value)}</strong>${data.partnerModel.note ? `<small>${esc(data.partnerModel.note)}</small>` : ''}</article>` : '';
   return section('ПРОДАЖИ И КАНАЛЫ', 'Как устроены покупка и дистрибуция', `
     <div class="sales-module">
@@ -224,7 +227,6 @@ function renderJourneyPanel(stage, index) {
   return `<div class="journey-detail-panel" data-journey-panel="${index}" hidden>
     <div class="journey-detail-content">
       <div><h4>${esc(stage.title)}</h4><ul>${stage.details.map((item) => `<li>${esc(item)}</li>`).join('')}</ul><p>Источник: контрольная покупка</p></div>
-      <button class="secondary-action" type="button" data-journey-close="${index}">Свернуть ↑</button>
     </div>
   </div>`;
 }
@@ -594,7 +596,7 @@ document.addEventListener('click', (event) => {
     document.querySelectorAll('[data-journey-panel]').forEach((item) => { item.hidden = true; });
     if (!wasSelected && panel) {
       card.classList.add('selected');
-      journeyButton.textContent = 'Свернуть ↑';
+      journeyButton.textContent = 'Скрыть ↑';
       panel.hidden = false;
     }
   }
