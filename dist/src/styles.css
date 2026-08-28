@@ -464,7 +464,7 @@ footer { background: var(--navy); color: #dce7ed; padding: 28px max(24px, calc((
 .competitor-hero-v2 .competitor-logo { position: static; width: 130px; height: 130px; justify-self: end; transform: translateY(30px); }
 .competitor-hero-v2 .competitor-logo.is-symbol { overflow: hidden; }
 .competitor-hero-v2 .competitor-logo.is-symbol img { width: 694px; height: 486px; max-width: none; transform: translate(-49px, -176px); }
-.competitor-hero-v2 h1 { margin-bottom: 20px; }
+.competitor-hero-v2 h1 { margin-bottom: 20px; font-size: clamp(42px, 4.5vw, 60px); line-height: 1.02; }
 .competitor-hero-v2 .lead { max-width: 880px; margin: 0; }
 .competitor-meta { width: 100%; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 0; margin-top: 24px; padding: 19px 22px; background: var(--competitor-soft); }
 .competitor-meta > div { min-width: 0; padding: 0 20px; }
@@ -490,7 +490,7 @@ footer { background: var(--navy); color: #dce7ed; padding: 28px max(24px, calc((
 .competitor-growth h3 { margin: 0 0 20px; color: var(--navy); font-size: 23px; }
 .competitor-subheading { margin: 32px 0 20px; color: var(--navy); font-size: 23px; }
 .competitor-growth .growth-chart { max-width: 980px; }
-.competitor-growth .growth-row.osnovanie i { background: #7f9bb2; }
+.competitor-growth .growth-row.osnovanie i { background: var(--competitor); }
 .competitor-scale-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0; background: var(--soft); border: 1px solid var(--line); }
 .competitor-scale-grid article { min-height: 118px; padding: 18px 22px; background: transparent; border: 0; }
 .competitor-scale-grid article + article { border-left: 1px solid var(--line); }
@@ -711,6 +711,7 @@ footer { background: var(--navy); color: #dce7ed; padding: 28px max(24px, calc((
 @media (max-width: 1100px) {
   .market-hero-v2 { grid-template-columns: minmax(0, 1fr) minmax(380px, .85fr); gap: 28px; }
   .market-hero-v2 h1 { font-size: 44px; }
+  .competitor-hero-v2 h1 { font-size: 44px; }
   .hero-card { min-height: 118px; padding: 15px 18px; }
   .hero-card-metrics strong { font-size: 25px; }
   .journey-stage-grid { grid-template-columns: repeat(6, 1fr); }
