@@ -460,27 +460,21 @@ footer { background: var(--navy); color: #dce7ed; padding: 28px max(24px, calc((
 .positioning-intro { max-width: 900px; }
 .positioning-intro h3, .positioning-value h3 { margin: 0 0 10px; color: var(--navy); font-size: 23px; line-height: 1.2; }
 .positioning-intro p { margin: 0; color: var(--muted); font-size: 19px; line-height: 1.55; }
-.positioning-value { margin-top: 22px; padding: 19px 22px; border-left: 4px solid var(--orange); background: var(--orange-soft); }
+.positioning-value { margin-top: 22px; padding: 19px 22px; border-left: 3px solid var(--competitor); background: var(--competitor-soft); }
 .positioning-value p { max-width: 900px; margin: 0; color: var(--navy); font-weight: 700; }
-.positioning-value small { display: block; max-width: 900px; margin-top: 16px; color: var(--muted); font-size: 13px; }
-.positioning-segments { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0; background: var(--soft); border: 1px solid var(--line); }
-.positioning-segments article { display: flex; flex-direction: column; padding: 22px; background: transparent; border: 0; }
-.positioning-segments article:nth-child(even) { border-left: 1px solid var(--line); }
-.positioning-segments article:nth-child(n + 3) { border-top: 1px solid var(--line); }
+.positioning-analysis { margin-top: 12px; }
+.positioning-analysis span { display: block; margin-bottom: 7px; color: var(--muted); font-size: 11px; font-weight: 800; letter-spacing: .08em; }
+.positioning-segments { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+.positioning-segments article { display: flex; flex-direction: column; padding: 22px; background: white; border: 1px solid var(--line); border-top: 3px solid var(--competitor); }
 .positioning-segments h4, .positioning-scenarios h4, .positioning-advantages h4, .positioning-proof h4 { margin: 0 0 10px; color: var(--navy); font-size: 17px; line-height: 1.25; }
 .positioning-segments h4 {
-  display: inline-flex;
-  align-items: center;
-  align-self: flex-start;
-  max-width: 100%;
-  min-height: 36px;
-  margin-bottom: 14px;
-  padding: 7px 13px;
-  border-radius: 999px;
-  background: var(--competitor-soft);
-  color: var(--navy);
-  font-size: 16px;
-  line-height: 1.25;
+  min-height: 0;
+  margin-bottom: 9px;
+  padding: 0;
+  border-radius: 0;
+  background: transparent;
+  font-size: 17px;
+  font-weight: 700;
 }
 .positioning-segments p, .positioning-scenarios p, .positioning-advantages p { margin: 0; color: var(--muted); font-size: 14px; line-height: 1.45; }
 .positioning-segments small { display: block; margin-top: 10px; color: var(--muted); font-size: 14px; line-height: 1.45; }
@@ -499,7 +493,7 @@ footer { background: var(--navy); color: #dce7ed; padding: 28px max(24px, calc((
 .positioning-proof { margin-top: 32px; }
 .positioning-proof-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; }
 .positioning-proof-grid article { padding: 16px; background: var(--navy); }
-.positioning-proof-grid strong { display: block; color: white; font-size: 24px; letter-spacing: -.04em; line-height: 1.1; }
+.positioning-proof-grid strong { display: block; color: white; font-size: 28px; letter-spacing: -.04em; line-height: 1.1; }
 .positioning-proof-grid p { margin: 8px 0 0; color: #dce7ed; font-size: 12px; line-height: 1.3; }
 .positioning-clients { margin-top: 21px; }
 .positioning-clients strong { color: var(--navy); font-size: 14px; }
@@ -672,8 +666,6 @@ footer { background: var(--navy); color: #dce7ed; padding: 28px max(24px, calc((
   .competitor-meta > div { padding: 14px 0 0; border-left: 0; border-top: 1px solid #cbd9df; }
   .competitor-meta > div:first-child { padding-top: 0; border-top: 0; }
   .positioning-segments, .positioning-scenarios, .positioning-advantages, .positioning-proof-grid { grid-template-columns: 1fr; }
-  .positioning-segments article:nth-child(even) { border-left: 0; }
-  .positioning-segments article + article { border-top: 1px solid var(--line); }
   .competitor-scale-grid article + article { border-top: 1px solid var(--line); border-left: 0; }
 }
 </style>
@@ -846,7 +838,7 @@ const competitors = {
     },
     positioningV2: {
       positioning: {
-        text: 'Федеральный УЦ для бизнеса и граждан. КЭП позиционируется как универсальный инструмент для личных и бизнес-задач — от взаимодействия с госсистемами и ЭДО до электронных торгов.',
+        text: 'Федеральный УЦ для бизнеса и граждан. КЭП позиционируется как универсальный инструмент для госсистем, ЭДО и электронных торгов.',
         source: { href: 'https://uc-osnovanie.ru/uslugi/poluchit-ep/' }
       },
       value: {
@@ -1946,7 +1938,8 @@ function renderOsnovaniePositioning(competitor) {
   const trust = data.trust.map((item) => `<article><strong>${esc(item.value)}</strong><p>${esc(item.label)}</p></article>`).join('');
   return section('КОНКУРЕНТНОЕ ПРЕДЛОЖЕНИЕ', 'Кому продает и чем привлекает', `
     <div class="positioning-intro"><h3>Позиционирование</h3><p>${esc(data.positioning.text)}</p></div>
-    <div class="positioning-value"><h3>Ценностное предложение</h3><p>${esc(data.value.text)}</p><small>${esc(data.value.differentiation)}</small></div>
+    <div class="positioning-value"><h3>Ценностное предложение</h3><p>${esc(data.value.text)}</p></div>
+    <div class="analysis-note positioning-analysis"><span>ВЫВОД RADAR</span><b>${esc(data.value.differentiation.replace(/^Отстройка:\s*/i, ''))}</b></div>
     <h3 class="competitor-subheading">Целевые сегменты</h3><div class="positioning-segments">${segments}</div>
     <h3 class="competitor-subheading">Выделенные сценарии</h3><div class="positioning-scenarios">${scenarios}</div>
     <h3 class="competitor-subheading positioning-trust-heading">Преимущества и аргументы доверия</h3><div class="positioning-trust"><div class="positioning-advantages"><h4>Заявленные преимущества</h4>${advantages}</div><div class="positioning-proof"><h4>Аргументы доверия</h4><div class="positioning-proof-grid">${trust}</div><div class="positioning-clients"><strong>${esc(data.clients.label)}</strong><p>${esc(data.clients.text)}</p></div></div></div>`);
@@ -2118,7 +2111,7 @@ document.addEventListener('click', (event) => {
     document.querySelectorAll('[data-competitor-event-panel]').forEach((panel) => { panel.hidden = true; panel.innerHTML = ''; });
     if (!wasSelected && item) {
       card.classList.add('selected');
-      competitorEventButton.textContent = 'Свернуть ↑';
+      competitorEventButton.textContent = 'Скрыть ↑';
       const panel = document.querySelector(`[data-competitor-event-panel="${competitorEventButton.dataset.competitorEventGroup}"]`);
       if (panel) {
         panel.innerHTML = competitorEventDetails(item, competitorEventButton.dataset.competitorEventGroup);

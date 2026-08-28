@@ -347,7 +347,8 @@ function renderOsnovaniePositioning(competitor) {
   const trust = data.trust.map((item) => `<article><strong>${esc(item.value)}</strong><p>${esc(item.label)}</p></article>`).join('');
   return section('КОНКУРЕНТНОЕ ПРЕДЛОЖЕНИЕ', 'Кому продает и чем привлекает', `
     <div class="positioning-intro"><h3>Позиционирование</h3><p>${esc(data.positioning.text)}</p></div>
-    <div class="positioning-value"><h3>Ценностное предложение</h3><p>${esc(data.value.text)}</p><small>${esc(data.value.differentiation)}</small></div>
+    <div class="positioning-value"><h3>Ценностное предложение</h3><p>${esc(data.value.text)}</p></div>
+    <div class="analysis-note positioning-analysis"><span>ВЫВОД RADAR</span><b>${esc(data.value.differentiation.replace(/^Отстройка:\s*/i, ''))}</b></div>
     <h3 class="competitor-subheading">Целевые сегменты</h3><div class="positioning-segments">${segments}</div>
     <h3 class="competitor-subheading">Выделенные сценарии</h3><div class="positioning-scenarios">${scenarios}</div>
     <h3 class="competitor-subheading positioning-trust-heading">Преимущества и аргументы доверия</h3><div class="positioning-trust"><div class="positioning-advantages"><h4>Заявленные преимущества</h4>${advantages}</div><div class="positioning-proof"><h4>Аргументы доверия</h4><div class="positioning-proof-grid">${trust}</div><div class="positioning-clients"><strong>${esc(data.clients.label)}</strong><p>${esc(data.clients.text)}</p></div></div></div>`);
@@ -519,7 +520,7 @@ document.addEventListener('click', (event) => {
     document.querySelectorAll('[data-competitor-event-panel]').forEach((panel) => { panel.hidden = true; panel.innerHTML = ''; });
     if (!wasSelected && item) {
       card.classList.add('selected');
-      competitorEventButton.textContent = 'Свернуть ↑';
+      competitorEventButton.textContent = 'Скрыть ↑';
       const panel = document.querySelector(`[data-competitor-event-panel="${competitorEventButton.dataset.competitorEventGroup}"]`);
       if (panel) {
         panel.innerHTML = competitorEventDetails(item, competitorEventButton.dataset.competitorEventGroup);
