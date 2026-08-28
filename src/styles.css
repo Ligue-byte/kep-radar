@@ -63,6 +63,11 @@ section { padding: 62px 0; border-bottom: 1px solid var(--line); }
   box-shadow: 0 0 0 100vmax var(--soft);
   clip-path: inset(0 -100vmax);
 }
+.competitor-zone-functionality {
+  background: var(--soft-blue);
+  box-shadow: 0 0 0 100vmax var(--soft-blue);
+  clip-path: inset(0 -100vmax);
+}
 .hero { padding: 92px 0 70px; max-width: 940px; }
 .hero.compact { padding-bottom: 48px; }
 .back { display: inline-block; margin-bottom: 38px; }

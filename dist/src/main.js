@@ -244,7 +244,7 @@ function renderJourneyV2(competitor, className = '') {
 }
 
 function renderProduct(competitor) {
-  if (competitor.functionalityV2) return renderFunctionalityV2(competitor);
+  if (competitor.functionalityV2) return renderFunctionalityV2(competitor, 'competitor-zone competitor-zone-functionality');
   if (!competitor.product) return '';
   return section('Продукт', 'Возможности и ограничения', `<div class="three-column product-columns">
     <article><h3>Подтверждённые возможности</h3><ul>${competitor.product.capabilities.map((item) => `<li>${esc(item)}</li>`).join('')}</ul></article>
@@ -269,7 +269,7 @@ function renderFunctionRow(item, fallbackTitle) {
   </article>`;
 }
 
-function renderFunctionalityV2(competitor) {
+function renderFunctionalityV2(competitor, className = '') {
   const data = competitor.functionalityV2;
   const userRows = [
     renderFunctionRow(data.user.personalAccount, 'Личный кабинет'),
@@ -288,7 +288,7 @@ function renderFunctionalityV2(competitor) {
       <div class="function-column"><h3>ДЛЯ ПОЛЬЗОВАТЕЛЯ</h3>${userRows}</div>
       <div class="function-column"><h3>ДЛЯ ОРГАНИЗАЦИЙ</h3>${orgRows}</div>
     </div>
-    ${focus}${claimed}`);
+    ${focus}${claimed}`, className);
 }
 
 function renderSupport(competitor) {
