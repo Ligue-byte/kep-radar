@@ -98,7 +98,7 @@ export const competitors = {
         caveat: 'Участие в эксперименте по 12 странам не означает, что собственные точки Основания уже работают во всех 12 странах.',
         whyItMatters: 'Расширяется география работы и появляется отдельный государственный сценарий получения КЭП для россиян за рубежом. Это может усилить роль Основания как инфраструктурного партнера государства и расширить доступный клиентский сегмент.',
         sources: [
-          { label: 'Постановление Правительства РФ', href: 'https://publication.pravo.gov.ru/file/pdf?eoNumber=0001202606190026' },
+          { label: 'Постановление Правительства РФ', shortLabel: 'Правительство РФ', href: 'https://publication.pravo.gov.ru/file/pdf?eoNumber=0001202606190026' },
           { label: 'Ростех', href: 'https://rostec.ru/media/news/analiticheskiy-tsentr-goskorporatsii-rostekh-obespechit-s-1-iyulya-vydachu-elektronnykh-podpisey-za-/' }
         ]
       },
@@ -112,7 +112,7 @@ export const competitors = {
         caveat: 'На текущем этапе подтверждено соглашение о реализации проекта. Не обозначать функциональность как уже массово запущенную для клиентов.',
         whyItMatters: 'При реализации проект может изменить клиентский путь: снизить зависимость от ПК и физического носителя и усилить дистанционные сценарии получения и использования КЭП.',
         sources: [
-          { label: 'Сообщение РБК Компании', href: 'https://companies.rbc.ru/news/CJuzu3b1Ha/ao-analiticheskij-tsentr-uts-osnovanie-i-stkript-realizuyut-proekt/' }
+          { label: 'Сообщение РБК Компании', shortLabel: 'РБК Компании', href: 'https://companies.rbc.ru/news/CJuzu3b1Ha/ao-analiticheskij-tsentr-uts-osnovanie-i-stkript-realizuyut-proekt/' }
         ]
       },
       {
@@ -125,7 +125,7 @@ export const competitors = {
         caveat: 'Не писать, что МФЦ самостоятельно выдает КЭП. На текущем этапе подтвержден сценарий точки входа и приема заявки.',
         whyItMatters: 'Появляется новый институциональный канал привлечения клиентов. Если модель будет масштабироваться на другие регионы, она может усилить региональную дистрибуцию Основания.',
         sources: [
-          { label: 'Публикация УЦ «Основание»', href: 'https://t.me/ucosnovanie/1697' }
+          { label: 'Публикация УЦ «Основание»', shortLabel: 'Telegram Основания', href: 'https://t.me/ucosnovanie/1697' }
         ]
       }
     ],
