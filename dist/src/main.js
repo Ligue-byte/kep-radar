@@ -175,6 +175,7 @@ function renderProductsV2(competitor) {
 }
 
 function renderSales(competitor) {
+  if (competitor.salesV2) return renderSalesV2(competitor);
   const sales = competitor.sales;
   return section('Продажи и каналы', 'Как устроена покупка', `
     <div class="facts">
@@ -188,18 +189,105 @@ function renderSales(competitor) {
     <div class="callout"><b>Итог по пути.</b> ${esc(sales.summary)}</div>`);
 }
 
+function renderSalesV2(competitor) {
+  const data = competitor.salesV2;
+  const purchaseRows = data.purchaseModel?.map((item) => `<article><p>${esc(item.label)}</p><strong>${esc(item.value)}</strong>${item.note ? `<small>${esc(item.note)}</small>` : ''}</article>`).join('') ?? '';
+  const channels = data.channels?.length ? `<div class="sales-channel-pills">${data.channels.map((item) => `<span>${esc(item)}</span>`).join('')}</div>` : '';
+  const partner = data.partnerModel ? `<article class="sales-partner"><p>${esc(data.partnerModel.label)}</p><strong>${esc(data.partnerModel.value)}</strong>${data.partnerModel.note ? `<small>${esc(data.partnerModel.note)}</small>` : ''}</article>` : '';
+  return section('ПРОДАЖИ И КАНАЛЫ', 'Как устроены покупка и дистрибуция', `
+    <div class="sales-module">
+      <div class="sales-column"><h3>КАК ПОКУПАЮТ</h3><div class="sales-rows">${purchaseRows}</div></div>
+      <div class="sales-column"><h3>КАК ПРОДАЮТ</h3>${channels}${partner}</div>
+    </div>
+    <div class="analysis-note"><b>${esc(data.analysis)}</b></div>`);
+}
+
 function renderJourney(competitor) {
+  if (competitor.journeyV2) return renderJourneyV2(competitor);
   if (!competitor.journey?.length) return '';
   return section('Клиентский путь', 'От обращения до выпуска', `<ol class="journey">${competitor.journey.map((step) => `<li><span></span><p>${esc(step)}</p></li>`).join('')}</ol>`);
 }
 
+function renderJourneyStage(stage, index) {
+  const isUnchecked = stage.status !== 'checked';
+  const hasDetails = !isUnchecked && stage.details?.length;
+  return `<article class="journey-stage ${isUnchecked ? 'is-unchecked' : ''}" data-journey-card="${index}">
+    <span>${String(index + 1).padStart(2, '0')}</span>
+    <h3>${esc(stage.title)}</h3>
+    <p>${esc(isUnchecked ? 'Не проверено' : stage.summary)}</p>
+    ${stage.metric && !isUnchecked ? `<strong>${esc(stage.metric)}</strong>` : ''}
+    ${hasDetails ? `<button type="button" data-journey-index="${index}">Подробнее ↓</button>` : ''}
+  </article>`;
+}
+
+function renderJourneyPanel(stage, index) {
+  if (stage.status !== 'checked' || !stage.details?.length) return '';
+  return `<div class="journey-detail-panel" data-journey-panel="${index}" hidden>
+    <div class="journey-detail-content">
+      <div><h4>${esc(stage.title)}</h4><ul>${stage.details.map((item) => `<li>${esc(item)}</li>`).join('')}</ul><p>Источник: контрольная покупка</p></div>
+      <button type="button" data-journey-close="${index}">Свернуть ↑</button>
+    </div>
+  </div>`;
+}
+
+function renderJourneyV2(competitor) {
+  const data = competitor.journeyV2;
+  const status = data.researchContext?.status;
+  const noResearch = status === 'Контрольная покупка не проводилась';
+  const context = `<div class="journey-context"><p>Контрольная покупка · ${esc(data.researchContext.scenario)} · ${esc(data.researchContext.period)}</p><span>${esc(status)}</span></div>`;
+  const stages = `<div class="journey-stage-grid">${data.journeyStages.map(renderJourneyStage).join('')}</div>`;
+  const panels = noResearch ? `<p class="journey-no-research">Контрольная покупка не проводилась. Фактический путь от обращения до выпуска не проверен.</p>` : data.journeyStages.map(renderJourneyPanel).join('');
+  const observations = !noResearch && data.journeyObservations?.length ? `<h3 class="competitor-subheading journey-observations-heading">Особенности пути</h3><div class="journey-observations">${data.journeyObservations.map((item) => `<article><strong>${esc(item.title)}</strong><p>${esc(item.text)}</p></article>`).join('')}</div>` : '';
+  const analysis = !noResearch && data.analysis ? `<div class="analysis-note"><b>${esc(data.analysis)}</b></div>` : '';
+  return section('КЛИЕНТСКИЙ ПУТЬ', 'От обращения до выпуска', `${context}${stages}${panels}${observations}${analysis}`);
+}
+
 function renderProduct(competitor) {
+  if (competitor.functionalityV2) return renderFunctionalityV2(competitor);
   if (!competitor.product) return '';
   return section('Продукт', 'Возможности и ограничения', `<div class="three-column product-columns">
     <article><h3>Подтверждённые возможности</h3><ul>${competitor.product.capabilities.map((item) => `<li>${esc(item)}</li>`).join('')}</ul></article>
     <article><h3>Отличия</h3><ul>${competitor.product.differentiators.map((item) => `<li>${esc(item)}</li>`).join('')}</ul></article>
     <article class="limitations"><h3>Ограничения</h3><ul>${competitor.product.limitations.map((item) => `<li>${esc(item)}</li>`).join('')}</ul></article>
   </div>`);
+}
+
+const functionalityStatus = {
+  available: 'Есть',
+  conditional: 'Есть с условиями',
+  unconfirmed: 'Не подтверждено'
+};
+
+function renderFunctionRow(item, fallbackTitle) {
+  const title = item.title ?? fallbackTitle ?? item.value;
+  return `<article class="function-row">
+    <div><h4>${esc(title)} ${item.tooltip ? info(item.tooltip, title) : ''}</h4><span class="function-status">${esc(functionalityStatus[item.status] ?? item.status)}</span></div>
+    ${item.value && item.value !== title ? `<strong>${esc(item.value)}</strong>` : ''}
+    <p>${esc(item.description)}</p>
+    ${item.note ? `<small>${esc(item.note)}</small>` : ''}
+  </article>`;
+}
+
+function renderFunctionalityV2(competitor) {
+  const data = competitor.functionalityV2;
+  const userRows = [
+    renderFunctionRow(data.user.personalAccount, 'Личный кабинет'),
+    renderFunctionRow(data.user.remoteScenarios, 'Дистанционные сценарии'),
+    renderFunctionRow(data.user.mobileSignature, 'Мобильная ЭП')
+  ].join('');
+  const orgRows = [
+    renderFunctionRow(data.organization.certificateManagement, 'Массовый выпуск и управление сертификатами'),
+    renderFunctionRow(data.organization.apiIntegrations, 'API и интеграции'),
+    renderFunctionRow(data.organization.mchd, 'МЧД и полномочия')
+  ].join('');
+  const focus = data.focus ? `<div class="function-focus"><span>ФУНКЦИОНАЛЬНЫЙ ФОКУС</span><p>${esc(data.focus)}</p></div>` : '';
+  const claimed = data.claimedVsChecked ? `<div class="analysis-note function-claimed"><span>ЗАЯВЛЕНО VS ПРОВЕРЕНО</span><b>${esc(data.claimedVsChecked)}</b></div>` : '';
+  return section('ФУНКЦИОНАЛЬНОСТЬ', 'Что умеет продукт и корпоративный контур', `
+    <div class="function-module">
+      <div class="function-column"><h3>ДЛЯ ПОЛЬЗОВАТЕЛЯ</h3>${userRows}</div>
+      <div class="function-column"><h3>ДЛЯ ОРГАНИЗАЦИЙ</h3>${orgRows}</div>
+    </div>
+    ${focus}${claimed}`);
 }
 
 function renderSupport(competitor) {
@@ -214,8 +302,23 @@ function renderSupport(competitor) {
 }
 
 function renderReputation(competitor) {
+  if (competitor.presenceV2) return renderPresenceV2(competitor);
   if (!competitor.reputation) return '';
   return section('Репутация', 'Клиентские оценки и повторяющиеся темы', `<div class="reputation"><article><p>Диапазон оценки</p><strong>${esc(competitor.reputation.rating)}</strong><small>${esc(competitor.reputation.note)}</small></article><article><p>${esc(competitor.reputation.topics)}</p></article></div>`);
+}
+
+function renderPresenceV2(competitor) {
+  const data = competitor.presenceV2;
+  const events = data.events?.slice(0, 2).map((item) => `<article class="presence-event"><div><time>${esc(item.date)}</time><span>${esc(item.status)}</span></div><h4>${esc(item.title)}</h4><p>${esc(item.description)}</p></article>`).join('') ?? '';
+  const experts = data.publicExperts?.slice().sort((a, b) => (a.order ?? 0) - (b.order ?? 0)).slice(0, 4).map((item) => `<article><strong>${esc(item.name)}</strong><p>${esc(item.position)}</p></article>`).join('') ?? '';
+  const expertBlock = experts ? `<h3>ПУБЛИЧНЫЕ ЭКСПЕРТЫ И ПРЕДСТАВИТЕЛИ</h3><div class="presence-experts">${experts}</div>` : '';
+  const themes = data.reputation.complaintThemes?.slice(0, 3).map((item) => `<article><strong>${esc(item.title)}</strong><p>${esc(item.text)}</p></article>`).join('') ?? '';
+  return section('ПРИСУТСТВИЕ И ДОВЕРИЕ', 'Мероприятия, эксперты и репутация', `
+    <div class="presence-module">
+      <div class="presence-column"><h3>ПРОФЕССИОНАЛЬНОЕ ПРИСУТСТВИЕ</h3>${events}${expertBlock}</div>
+      <div class="presence-column"><h3>КЛИЕНТСКИЕ ОЦЕНКИ</h3><div class="presence-rating"><strong>${esc(data.reputation.rating)} ${info(data.reputation.ratingTooltip, 'Как рассчитана оценка')}</strong><p>${esc(data.reputation.ratingsCount)}</p><p>${esc(data.reputation.reviewsCount)}</p></div><h3>ПОВТОРЯЮЩИЕСЯ ТЕМЫ ЖАЛОБ</h3><div class="presence-complaints">${themes}</div><p class="presence-regional-note">${esc(data.reputation.regionalNote)}</p></div>
+    </div>
+    <div class="analysis-note presence-analysis"><span>ВЫВОД RADAR</span><b>${esc(data.analysis)}</b></div>`);
 }
 
 function renderCompetitorMchd(competitor) {
@@ -319,10 +422,9 @@ function renderOsnovanie(competitor) {
     ${renderSales(competitor)}
     ${renderJourney(competitor)}
     ${renderProduct(competitor)}
-    ${renderSupport(competitor)}
     ${renderReputation(competitor)}
     ${renderCompetitorMchd(competitor)}
-    ${methodology()}`, 'competitor');
+    ${competitorMethodologyFold()}`, 'competitor');
 }
 
 function renderCompetitor(competitor) {
@@ -351,6 +453,10 @@ function renderCompetitor(competitor) {
 
 function methodology() {
   return section('Методика', 'Как читать данные', `<ul class="methodology"><li>Выпуск КЭП не равен числу клиентов или выручке.</li><li>Клиентская база и выручка показаны только с указанием масштаба: УЦ, компания или экосистема.</li><li>Переданные МЧД — показатель инфраструктурной активности, а не размер рынка.</li><li>Витринные обещания и фактический опыт контрольной покупки разделены.</li></ul>`);
+}
+
+function competitorMethodologyFold() {
+  return `<section class="collapsible-section"><details class="fold-section methodology-fold"><summary><span><span class="eyebrow">МЕТОДИКА И ИСТОЧНИКИ</span><strong>Как читать показатели</strong></span><i>Открыть ↓</i></summary><div class="fold-content"></div></details></section>`;
 }
 
 function render() {
@@ -442,6 +548,30 @@ document.addEventListener('click', (event) => {
     document.querySelectorAll('[data-product-card]').forEach((item) => item.classList.remove('selected'));
     document.querySelectorAll('[data-product-index]').forEach((button) => { button.textContent = 'Подробнее ↓'; });
     const panel = document.querySelector(`[data-product-panel="${productClose.dataset.productClose}"]`);
+    if (panel) panel.hidden = true;
+  }
+
+  const journeyButton = event.target.closest('[data-journey-index]');
+  if (journeyButton) {
+    const index = journeyButton.dataset.journeyIndex;
+    const card = journeyButton.closest('[data-journey-card]');
+    const panel = document.querySelector(`[data-journey-panel="${index}"]`);
+    const wasSelected = card?.classList.contains('selected');
+    document.querySelectorAll('[data-journey-card]').forEach((item) => item.classList.remove('selected'));
+    document.querySelectorAll('[data-journey-index]').forEach((button) => { button.textContent = 'Подробнее ↓'; });
+    document.querySelectorAll('[data-journey-panel]').forEach((item) => { item.hidden = true; });
+    if (!wasSelected && panel) {
+      card.classList.add('selected');
+      journeyButton.textContent = 'Свернуть ↑';
+      panel.hidden = false;
+    }
+  }
+
+  const journeyClose = event.target.closest('[data-journey-close]');
+  if (journeyClose) {
+    document.querySelectorAll('[data-journey-card]').forEach((item) => item.classList.remove('selected'));
+    document.querySelectorAll('[data-journey-index]').forEach((button) => { button.textContent = 'Подробнее ↓'; });
+    const panel = document.querySelector(`[data-journey-panel="${journeyClose.dataset.journeyClose}"]`);
     if (panel) panel.hidden = true;
   }
 

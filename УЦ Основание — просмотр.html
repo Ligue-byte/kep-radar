@@ -136,6 +136,22 @@ td a { color: var(--navy); font-weight: 700; }
 .two-column li, .three-column li { margin-bottom: 9px; }
 .product-columns .limitations { background: var(--orange-soft); }
 
+.function-module { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; }
+.function-column + .function-column { padding-left: 28px; border-left: 1px solid var(--line); }
+.function-column > h3 { margin: 0 0 12px; color: var(--muted); font-size: 12px; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; }
+.function-row { padding: 14px 0; border-top: 1px solid var(--line); }
+.function-row:first-of-type { padding-top: 0; border-top: 0; }
+.function-row > div { display: flex; align-items: flex-start; justify-content: space-between; gap: 14px; }
+.function-row h4 { margin: 0; color: var(--navy); font-size: 16px; line-height: 1.3; }
+.function-row .function-status { flex: 0 0 auto; padding: 5px 9px; border-radius: 999px; background: var(--competitor-soft); color: var(--navy); font-size: 11px; font-weight: 800; white-space: nowrap; }
+.function-row strong { display: block; margin-top: 8px; color: var(--navy); font-size: 17px; line-height: 1.3; }
+.function-row p { margin: 7px 0 0; color: var(--muted); font-size: 14px; line-height: 1.45; }
+.function-row small { display: block; margin-top: 7px; color: var(--muted); font-size: 12px; line-height: 1.4; }
+.function-focus { margin-top: 24px; padding: 18px 22px; background: var(--competitor-soft); }
+.function-focus span, .function-claimed span { display: block; margin-bottom: 8px; color: var(--muted); font-size: 11px; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; }
+.function-focus p { margin: 0; color: var(--navy); font-size: 15px; line-height: 1.45; font-weight: 700; }
+.function-claimed b { display: block; }
+
 .offer-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 12px; }
 .offer-grid article { min-height: 132px; }
 .offer-grid strong { color: var(--navy); font-size: 24px; }
@@ -182,15 +198,77 @@ td a { color: var(--navy); font-weight: 700; }
 .pricing-facts p { margin: 0 0 7px; color: var(--muted); font-size: 13px; }
 .pricing-facts strong { color: var(--navy); font-size: 15px; line-height: 1.4; }
 
+.sales-module { display: grid; grid-template-columns: 1.1fr .9fr; gap: 28px; align-items: start; }
+.sales-column + .sales-column { padding-left: 28px; border-left: 1px solid var(--line); }
+.sales-column h3 { margin: 0 0 14px; color: var(--muted); font-size: 12px; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; }
+.sales-rows article, .sales-partner { padding: 14px 0; border-top: 1px solid var(--line); }
+.sales-rows article:first-child { padding-top: 0; border-top: 0; }
+.sales-rows p, .sales-partner p { margin: 0 0 5px; color: var(--muted); font-size: 13px; }
+.sales-rows strong, .sales-partner strong { display: block; color: var(--navy); font-size: 17px; line-height: 1.35; }
+.sales-rows small, .sales-partner small { display: block; margin-top: 5px; color: var(--muted); font-size: 13px; line-height: 1.4; }
+.sales-partner small { color: var(--navy); font-weight: 700; }
+.sales-channel-pills { display: flex; flex-wrap: wrap; gap: 8px; padding-bottom: 16px; }
+.sales-channel-pills span { display: inline-flex; align-items: center; min-height: 32px; padding: 7px 13px; border-radius: 999px; background: var(--competitor-soft); color: var(--navy); font-size: 13px; font-weight: 700; cursor: default; transition: background-color 180ms ease, color 180ms ease; }
+.sales-channel-pills span:hover { background: var(--navy); color: white; }
+
 .journey { list-style: none; padding: 0; margin: 0; max-width: 900px; counter-reset: steps; }
 .journey li { position: relative; display: grid; grid-template-columns: 42px 1fr; gap: 17px; counter-increment: steps; }
 .journey li:not(:last-child)::before { content: ''; position: absolute; left: 20px; top: 36px; bottom: 0; width: 1px; background: var(--line); }
 .journey li > span::after { content: counter(steps); display: grid; place-items: center; width: 40px; height: 40px; border-radius: 50%; color: white; background: var(--navy); font-size: 13px; font-weight: 800; }
 .journey p { padding: 8px 0 28px; margin: 0; }
 
+.journey-context { display: flex; align-items: center; justify-content: space-between; gap: 18px; margin-bottom: 24px; color: var(--muted); font-size: 13px; }
+.journey-context p { margin: 0; }
+.journey-context span { flex: 0 0 auto; padding: 7px 12px; border-radius: 999px; background: var(--competitor-soft); color: var(--navy); font-weight: 700; }
+.journey-stage-grid { display: grid; grid-template-columns: repeat(5, 1fr); gap: 12px; }
+.journey-stage { position: relative; display: flex; flex-direction: column; padding: 16px 0 0; border-top: 1px solid var(--line); }
+.journey-stage.selected { border-top-color: var(--orange); box-shadow: inset 0 2px 0 var(--orange); }
+.journey-stage > span { display: inline-grid; place-items: center; width: 28px; height: 28px; margin-bottom: 14px; border-radius: 50%; background: var(--navy); color: white; font-size: 11px; font-weight: 800; }
+.journey-stage h3 { margin: 0 0 9px; color: var(--navy); font-size: 16px; line-height: 1.25; }
+.journey-stage p { margin: 0; color: var(--muted); font-size: 13px; line-height: 1.42; }
+.journey-stage strong { display: block; margin-top: 11px; color: var(--navy); font-size: 14px; line-height: 1.3; }
+.journey-stage button { align-self: flex-start; margin-top: auto; padding: 12px 0 0; border: 0; background: transparent; color: var(--orange); font: inherit; font-size: 13px; font-weight: 800; cursor: pointer; }
+.journey-stage.is-unchecked > span { background: #b8c4cc; }
+.journey-stage.is-unchecked h3, .journey-stage.is-unchecked p { color: var(--muted); }
+.journey-detail-panel { margin-top: 18px; padding: 24px; background: var(--orange-soft); border: 1px solid #ffd8c4; }
+.journey-detail-panel[hidden] { display: none; }
+.journey-detail-content { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 24px; align-items: start; }
+.journey-detail-content h4 { margin: 0 0 12px; color: var(--navy); font-size: 21px; }
+.journey-detail-content ul { margin: 0; padding-left: 18px; }
+.journey-detail-content li { margin-bottom: 6px; font-size: 14px; }
+.journey-detail-content p { margin: 14px 0 0; color: var(--muted); font-size: 12px; }
+.journey-detail-content button { padding: 0; border: 0; background: transparent; color: var(--orange); font: inherit; font-size: 13px; font-weight: 800; cursor: pointer; white-space: nowrap; }
+.journey-observations-heading { margin-top: 32px; }
+.journey-observations { display: grid; grid-template-columns: repeat(2, 1fr); gap: 24px; }
+.journey-observations article { padding-top: 14px; border-top: 1px solid var(--line); }
+.journey-observations strong { color: var(--navy); font-size: 16px; }
+.journey-observations p { margin: 6px 0 0; color: var(--muted); font-size: 14px; line-height: 1.45; }
+.journey-no-research { margin: 18px 0 0; color: var(--muted); font-size: 14px; }
+
 .reputation { display: grid; grid-template-columns: minmax(240px, .7fr) 1.5fr; gap: 12px; }
 .reputation article { background: var(--soft); padding: 24px; }
 .reputation article:first-child strong { display: block; color: var(--navy); font-size: 44px; letter-spacing: -.05em; }
+
+.presence-module { display: grid; grid-template-columns: 1.1fr .9fr; gap: 28px; align-items: start; }
+.presence-column + .presence-column { padding-left: 28px; border-left: 1px solid var(--line); }
+.presence-column > h3 { margin: 0 0 14px; color: var(--muted); font-size: 12px; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; }
+.presence-column > h3:not(:first-child) { margin-top: 28px; }
+.presence-event, .presence-complaints article { padding: 14px 0; border-top: 1px solid var(--line); }
+.presence-event:first-of-type, .presence-complaints article:first-child { padding-top: 0; border-top: 0; }
+.presence-event > div { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-bottom: 7px; }
+.presence-event time { color: var(--muted); font-size: 13px; }
+.presence-event span { padding: 4px 8px; border-radius: 999px; background: var(--competitor-soft); color: var(--navy); font-size: 10px; font-weight: 800; letter-spacing: .05em; }
+.presence-event h4, .presence-complaints strong { display: block; margin: 0 0 6px; color: var(--navy); font-size: 16px; line-height: 1.3; }
+.presence-event p, .presence-complaints p { margin: 0; color: var(--muted); font-size: 14px; line-height: 1.45; }
+.presence-experts { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px 24px; }
+.presence-experts strong { color: var(--navy); font-size: 15px; line-height: 1.3; }
+.presence-experts p { margin: 5px 0 0; color: var(--muted); font-size: 13px; line-height: 1.35; }
+.presence-rating { padding: 0 0 18px; border-bottom: 1px solid var(--line); }
+.presence-rating strong { display: block; color: var(--navy); font-size: 34px; line-height: 1.1; letter-spacing: -.045em; }
+.presence-rating p { margin: 8px 0 0; color: var(--muted); font-size: 14px; }
+.presence-regional-note { margin: 16px 0 0; color: var(--muted); font-size: 13px; line-height: 1.45; }
+.presence-analysis span { display: block; margin-bottom: 8px; color: var(--muted); font-size: 11px; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; }
+.presence-analysis b { display: block; }
 
 .methodology { padding-left: 20px; max-width: 900px; }
 .methodology li { margin-bottom: 12px; }
@@ -503,6 +581,9 @@ footer { background: var(--navy); color: #dce7ed; padding: 28px max(24px, calc((
   .market-hero-v2 h1 { font-size: 44px; }
   .hero-card { min-height: 118px; padding: 15px 18px; }
   .hero-card-metrics strong { font-size: 25px; }
+  .journey-stage-grid { grid-template-columns: repeat(6, 1fr); }
+  .journey-stage { grid-column: span 2; }
+  .journey-stage:nth-child(4), .journey-stage:nth-child(5) { grid-column: span 3; }
   .signal-row { grid-template-columns: repeat(2, 1fr); }
   .signal-row-three .signal-card:last-child { grid-column: 1/-1; width: calc(50% - 6px); justify-self: center; }
   .competitor-meta { grid-template-columns: repeat(2, minmax(0, 1fr)); row-gap: 18px; }
@@ -518,9 +599,23 @@ footer { background: var(--navy); color: #dce7ed; padding: 28px max(24px, calc((
   .market-share-row { grid-template-columns: 1fr; }
   .share-legend { grid-column: 1; }
   .demographics-v2 { grid-template-columns: 1fr; }
+  .sales-module { grid-template-columns: 1fr; gap: 22px; }
+  .sales-column + .sales-column { padding: 22px 0 0; border-left: 0; border-top: 1px solid var(--line); }
+  .function-module { grid-template-columns: 1fr; gap: 22px; }
+  .function-column + .function-column { padding: 22px 0 0; border-left: 0; border-top: 1px solid var(--line); }
+  .presence-module { grid-template-columns: 1fr; gap: 22px; }
+  .presence-column + .presence-column { padding: 22px 0 0; border-left: 0; border-top: 1px solid var(--line); }
+  .journey-stage-grid { grid-template-columns: 1fr; gap: 0; }
+  .journey-stage, .journey-stage:nth-child(4), .journey-stage:nth-child(5) { grid-column: auto; padding: 14px 0 18px 46px; border-top: 0; border-left: 1px solid var(--line); }
+  .journey-stage.selected { border-left-color: var(--orange); box-shadow: inset 2px 0 0 var(--orange); }
+  .journey-stage > span { position: absolute; left: -14px; top: 14px; }
+  .journey-observations { grid-template-columns: 1fr; gap: 12px; }
 }
 
 @media (max-width: 680px) {
+  .journey-context { align-items: flex-start; flex-direction: column; }
+  .journey-detail-content { grid-template-columns: 1fr; }
+  .presence-experts { grid-template-columns: 1fr; }
   .competitor-meta { grid-template-columns: 1fr; }
   .competitor-meta > div { padding: 14px 0 0; border-left: 0; border-top: 1px solid #cbd9df; }
   .competitor-meta > div:first-child { padding-top: 0; border-top: 0; }
@@ -883,6 +978,31 @@ const competitors = {
       renewal: 'Продление доступно в личном кабинете.',
       summary: 'Сильная сторона — сопровождаемая продажа. Цена этого сервиса — ручной обмен данными по e-mail и зависимость от менеджера.'
     },
+    salesV2: {
+      purchaseModel: [
+        {
+          label: 'Первичный выпуск',
+          value: 'Гибридный',
+          note: 'Стандартный путь — через менеджера и идентификацию; для физлиц доступен дистанционный выпуск по биометрии.'
+        },
+        {
+          label: 'Продление',
+          value: 'Онлайн в личном кабинете'
+        },
+        {
+          label: 'Оплата',
+          value: 'Онлайн',
+          note: 'Карта / СБП'
+        }
+      ],
+      channels: ['Прямые продажи', 'Партнерская сеть'],
+      partnerModel: {
+        label: 'Партнерская сеть',
+        value: 'Доверенные лица · агенты · филиалы · интеграторы',
+        note: 'Агенты-лидогенераторы — 20% с оплаченных услуг'
+      },
+      analysis: 'Модель продаж гибридная: стандартный первичный выпуск остается сопровождаемым, но для физлиц доступен дистанционный сценарий по биометрии. Масштабирование продаж опирается на партнерскую сеть.'
+    },
     journey: [
       'После первого звонка менеджер перезванивает в тот же день.',
       'Клиент отправляет карточку предприятия и получает счёт и список документов по e-mail.',
@@ -890,10 +1010,137 @@ const competitors = {
       'Визит без очереди занял около 20 минут; КЭП выдали на носителе.',
       'После выпуска менеджер запросил обратную связь и предложил связанные сервисы.'
     ],
+    journeyV2: {
+      researchContext: {
+        scenario: 'КЭП для сотрудника',
+        period: 'апрель 2026',
+        status: 'Полный путь проверен'
+      },
+      journeyStages: [
+        {
+          id: 'contact',
+          title: 'Обращение и консультация',
+          status: 'checked',
+          summary: 'После первого обращения менеджер перезвонил и провел консультацию.',
+          metric: 'В тот же день',
+          details: [
+            'Первый контакт прошел после обращения клиента.',
+            'Основной способ связи на старте — телефонная консультация.',
+            'После консультации клиент получил дальнейшие инструкции по оформлению.'
+          ]
+        },
+        {
+          id: 'application',
+          title: 'Заявка и документы',
+          status: 'checked',
+          summary: 'После принятия решения клиент отправил карточку предприятия по e-mail и получил счет и список необходимых документов.',
+          details: [
+            'Клиент отправил карточку предприятия.',
+            'УЦ направил счет.',
+            'Клиент получил список запрошенных документов и данных.',
+            'E-mail использовался как основной канал обмена.'
+          ]
+        },
+        {
+          id: 'payment',
+          title: 'Оплата',
+          status: 'checked',
+          summary: 'После оплаты УЦ подтверждает получение платежа и запрашивает данные для дальнейшего оформления.',
+          metric: '3 дня до подтверждения',
+          details: [
+            'Счет оплачен 24.04.2026.',
+            'Подтверждение оплаты получено 27.04.2026.',
+            'После подтверждения оплаты УЦ запросил дополнительные данные для оформления.'
+          ]
+        },
+        {
+          id: 'identification',
+          title: 'Идентификация',
+          status: 'checked',
+          summary: 'Дата и время визита были согласованы по e-mail. Идентификация прошла в партнерском офисе.',
+          metric: 'Без очереди',
+          details: [
+            'Идентификация прошла в партнерском офисе.',
+            'Дата и время визита были согласованы по e-mail.',
+            'Очереди не было.',
+            'На этапе идентификации использовались паспорт и токен.',
+            'Клиент подписал необходимые документы.',
+            'Проводилось фотографирование.'
+          ]
+        },
+        {
+          id: 'issuance',
+          title: 'Выпуск и получение',
+          status: 'checked',
+          summary: 'КЭП была выпущена и выдана на носителе в рамках того же визита.',
+          metric: '≈20 минут',
+          details: [
+            'Выпуск прошел в рамках того же визита.',
+            'КЭП выдали на носителе.',
+            'Клиент получил бумажный сертификат.',
+            'Продолжительность визита составила около 20 минут.'
+          ]
+        }
+      ],
+      journeyObservations: [
+        {
+          title: 'Сопровождение менеджером',
+          text: 'Менеджер остается основной точкой контакта на протяжении покупки.'
+        },
+        {
+          title: 'Ручной обмен данными',
+          text: 'Значительная часть взаимодействия проходит по e-mail.'
+        }
+      ],
+      analysis: 'Путь сопровождается менеджером и завершается быстрым очным выпуском. Основная зафиксированная задержка — подтверждение оплаты: 3 дня; значительная часть обмена данными проходит вручную по e-mail.'
+    },
     product: {
       capabilities: ['Личный кабинет и дистанционное продление', 'Корпоративный центр регистрации', 'МЧД, API и интеграция с ИС клиента', 'Мобильная ЭП «Мой ключ»'],
       differentiators: ['Сервисная модель с менеджером', 'Широкая партнёрская сеть', 'Статус доверенного лица УЦ ФНС'],
       limitations: ['Полностью дистанционный первичный выпуск не подтверждён контрольной покупкой.', 'Бесплатная настройка рабочего места не предоставляется.']
+    },
+    functionalityV2: {
+      user: {
+        personalAccount: {
+          status: 'available',
+          value: 'Личный кабинет',
+          description: 'Заявки и их статусы, текущие и истекшие электронные подписи, информация по сертификатам.'
+        },
+        remoteScenarios: {
+          status: 'conditional',
+          value: 'Дистанционные сценарии',
+          description: 'Для физлиц доступен первичный выпуск с дистанционной идентификацией по подтвержденной биометрии. Стандартный сценарий предусматривает очную идентификацию.'
+        },
+        mobileSignature: {
+          status: 'available',
+          value: 'Мобильная ЭП',
+          description: 'Приложение «Мой ключ» для работы с электронной подписью со смартфона.',
+          tooltip: '«Мой ключ» позволяет работать с электронной подписью со смартфона.'
+        }
+      },
+      organization: {
+        certificateManagement: {
+          status: 'available',
+          value: 'КЦР',
+          title: 'Массовый выпуск и управление сертификатами',
+          description: 'Централизованный массовый выпуск КЭП и НЭП сотрудникам с получением сертификатов на рабочих местах.',
+          tooltip: 'Основание заявляет сокращение срока получения сертификата с нескольких дней до 1 часа.'
+        },
+        apiIntegrations: {
+          status: 'available',
+          value: 'API и интеграции',
+          description: 'Интеграция КЦР с внутренними системами компании; API для автоматизации выпуска, обновления и отзыва электронных подписей.'
+        },
+        mchd: {
+          status: 'available',
+          value: 'Основание.МЧД',
+          title: 'МЧД и полномочия',
+          description: 'Сервис для работы с машиночитаемыми доверенностями.',
+          tooltip: 'Подробный функциональный состав текущей публичной витриной не подтвержден.'
+        }
+      },
+      focus: 'Наиболее развит корпоративный контур: КЦР объединяет массовый выпуск КЭП и НЭП, централизованное управление и интеграцию с внутренними системами через API.',
+      claimedVsChecked: 'Дистанционный выпуск по биометрии подтвержден публичной витриной для физлиц, но контрольная покупка апреля 2026 проходила по стандартному сценарию с визитом. Новый дистанционный сценарий фактически не проверялся.'
     },
     support: {
       channels: 'Горячая линия, e-mail, форма консультации, чат, Telegram-бот и очные центры.',
@@ -903,6 +1150,41 @@ const competitors = {
       limitation: 'Персональное сопровождение подтверждено прежде всего для корпоративного решения.'
     },
     reputation: { rating: '3,2–5,0', note: 'зависит от офиса; Москва — 4,5/5', topics: 'Основные претензии связаны с локальной организацией офисов: очередями, ремонтом и доступностью.' },
+    presenceV2: {
+      events: [
+        {
+          date: '5–6 авг 2026',
+          status: 'УЧАСТНИК',
+          title: 'Внедряем ЭДО · Нижний Новгород',
+          description: 'Участие в отраслевой конференции по ЭДО и электронным перевозочным документам.'
+        },
+        {
+          date: '16 сен 2026',
+          status: 'В ПРОГРАММЕ',
+          title: 'PKI-Форум Россия 2026',
+          description: 'Александр Баранов — ведущий экспертной панели по надежности отечественной PKI и докладчик по безопасности электронной подписи.'
+        }
+      ],
+      publicExperts: [
+        { name: 'Александр Баранов', position: 'Заместитель генерального директора по информационной безопасности', order: 1 },
+        { name: 'Савва Белоногов', position: 'Генеральный директор АО «Аналитический Центр»', order: 2 },
+        { name: 'Алексей Мухин', position: 'Директор департамента продаж УЦ «Основание»', order: 3 },
+        { name: 'Игорь Белоцерковский', position: 'Директор Уральского филиала УЦ «Основание»', order: 4 }
+      ],
+      reputation: {
+        rating: '≈4,9 / 5',
+        ratingsCount: '564 публичные оценки',
+        reviewsCount: 'не менее 441 текстового отзыва',
+        ratingTooltip: 'Средневзвешенная оценка по числу опубликованных оценок в найденных активных карточках Яндекс Карт и 2ГИС. Срез данных — 28.08.2026. Это не число уникальных клиентов; выборки площадок могут пересекаться.',
+        complaintThemes: [
+          { title: 'Ожидание и сроки', text: 'Очереди, задержки оформления и перевыпуска.' },
+          { title: 'Координация каналов', text: 'Переводы между офисом, горячей линией и поддержкой.' },
+          { title: 'Цена и дополнительные услуги', text: 'Отдельные претензии к стоимости и допуслугам.' }
+        ],
+        regionalNote: 'Оценки различаются между точками: крупные офисы в выборке преимущественно имеют высокие рейтинги, но есть отдельные заметно более слабые точки.'
+      },
+      analysis: 'Основание заметно присутствует в профессиональной повестке ЭП, PKI, ИБ и ЭДО и имеет несколько публичных представителей. Клиентские оценки в целом высокие; основные повторяющиеся риски связаны со сроками и ожиданием, а также с координацией между офисами и поддержкой.'
+    },
     conclusions: [
       { title: 'Конкурирует доверием и сервисом', fact: 'Статус доверенного лица ФНС, 300+ точек и менеджерский путь.', meaning: 'Главный конкурентный аргумент — снижение риска и сопровождение, а не собственная цифровая экосистема.' },
       { title: 'Онлайн-витрина не равна self-service', fact: 'Оплата и продление доступны онлайн, но первичный выпуск в контрольном пути потребовал менеджера и визита.', meaning: 'При сравнении важно разделять дистанционные этапы и полностью самостоятельную покупку.' }
@@ -1437,6 +1719,7 @@ function renderProductsV2(competitor) {
 }
 
 function renderSales(competitor) {
+  if (competitor.salesV2) return renderSalesV2(competitor);
   const sales = competitor.sales;
   return section('Продажи и каналы', 'Как устроена покупка', `
     <div class="facts">
@@ -1450,18 +1733,105 @@ function renderSales(competitor) {
     <div class="callout"><b>Итог по пути.</b> ${esc(sales.summary)}</div>`);
 }
 
+function renderSalesV2(competitor) {
+  const data = competitor.salesV2;
+  const purchaseRows = data.purchaseModel?.map((item) => `<article><p>${esc(item.label)}</p><strong>${esc(item.value)}</strong>${item.note ? `<small>${esc(item.note)}</small>` : ''}</article>`).join('') ?? '';
+  const channels = data.channels?.length ? `<div class="sales-channel-pills">${data.channels.map((item) => `<span>${esc(item)}</span>`).join('')}</div>` : '';
+  const partner = data.partnerModel ? `<article class="sales-partner"><p>${esc(data.partnerModel.label)}</p><strong>${esc(data.partnerModel.value)}</strong>${data.partnerModel.note ? `<small>${esc(data.partnerModel.note)}</small>` : ''}</article>` : '';
+  return section('ПРОДАЖИ И КАНАЛЫ', 'Как устроены покупка и дистрибуция', `
+    <div class="sales-module">
+      <div class="sales-column"><h3>КАК ПОКУПАЮТ</h3><div class="sales-rows">${purchaseRows}</div></div>
+      <div class="sales-column"><h3>КАК ПРОДАЮТ</h3>${channels}${partner}</div>
+    </div>
+    <div class="analysis-note"><b>${esc(data.analysis)}</b></div>`);
+}
+
 function renderJourney(competitor) {
+  if (competitor.journeyV2) return renderJourneyV2(competitor);
   if (!competitor.journey?.length) return '';
   return section('Клиентский путь', 'От обращения до выпуска', `<ol class="journey">${competitor.journey.map((step) => `<li><span></span><p>${esc(step)}</p></li>`).join('')}</ol>`);
 }
 
+function renderJourneyStage(stage, index) {
+  const isUnchecked = stage.status !== 'checked';
+  const hasDetails = !isUnchecked && stage.details?.length;
+  return `<article class="journey-stage ${isUnchecked ? 'is-unchecked' : ''}" data-journey-card="${index}">
+    <span>${String(index + 1).padStart(2, '0')}</span>
+    <h3>${esc(stage.title)}</h3>
+    <p>${esc(isUnchecked ? 'Не проверено' : stage.summary)}</p>
+    ${stage.metric && !isUnchecked ? `<strong>${esc(stage.metric)}</strong>` : ''}
+    ${hasDetails ? `<button type="button" data-journey-index="${index}">Подробнее ↓</button>` : ''}
+  </article>`;
+}
+
+function renderJourneyPanel(stage, index) {
+  if (stage.status !== 'checked' || !stage.details?.length) return '';
+  return `<div class="journey-detail-panel" data-journey-panel="${index}" hidden>
+    <div class="journey-detail-content">
+      <div><h4>${esc(stage.title)}</h4><ul>${stage.details.map((item) => `<li>${esc(item)}</li>`).join('')}</ul><p>Источник: контрольная покупка</p></div>
+      <button type="button" data-journey-close="${index}">Свернуть ↑</button>
+    </div>
+  </div>`;
+}
+
+function renderJourneyV2(competitor) {
+  const data = competitor.journeyV2;
+  const status = data.researchContext?.status;
+  const noResearch = status === 'Контрольная покупка не проводилась';
+  const context = `<div class="journey-context"><p>Контрольная покупка · ${esc(data.researchContext.scenario)} · ${esc(data.researchContext.period)}</p><span>${esc(status)}</span></div>`;
+  const stages = `<div class="journey-stage-grid">${data.journeyStages.map(renderJourneyStage).join('')}</div>`;
+  const panels = noResearch ? `<p class="journey-no-research">Контрольная покупка не проводилась. Фактический путь от обращения до выпуска не проверен.</p>` : data.journeyStages.map(renderJourneyPanel).join('');
+  const observations = !noResearch && data.journeyObservations?.length ? `<h3 class="competitor-subheading journey-observations-heading">Особенности пути</h3><div class="journey-observations">${data.journeyObservations.map((item) => `<article><strong>${esc(item.title)}</strong><p>${esc(item.text)}</p></article>`).join('')}</div>` : '';
+  const analysis = !noResearch && data.analysis ? `<div class="analysis-note"><b>${esc(data.analysis)}</b></div>` : '';
+  return section('КЛИЕНТСКИЙ ПУТЬ', 'От обращения до выпуска', `${context}${stages}${panels}${observations}${analysis}`);
+}
+
 function renderProduct(competitor) {
+  if (competitor.functionalityV2) return renderFunctionalityV2(competitor);
   if (!competitor.product) return '';
   return section('Продукт', 'Возможности и ограничения', `<div class="three-column product-columns">
     <article><h3>Подтверждённые возможности</h3><ul>${competitor.product.capabilities.map((item) => `<li>${esc(item)}</li>`).join('')}</ul></article>
     <article><h3>Отличия</h3><ul>${competitor.product.differentiators.map((item) => `<li>${esc(item)}</li>`).join('')}</ul></article>
     <article class="limitations"><h3>Ограничения</h3><ul>${competitor.product.limitations.map((item) => `<li>${esc(item)}</li>`).join('')}</ul></article>
   </div>`);
+}
+
+const functionalityStatus = {
+  available: 'Есть',
+  conditional: 'Есть с условиями',
+  unconfirmed: 'Не подтверждено'
+};
+
+function renderFunctionRow(item, fallbackTitle) {
+  const title = item.title ?? fallbackTitle ?? item.value;
+  return `<article class="function-row">
+    <div><h4>${esc(title)} ${item.tooltip ? info(item.tooltip, title) : ''}</h4><span class="function-status">${esc(functionalityStatus[item.status] ?? item.status)}</span></div>
+    ${item.value && item.value !== title ? `<strong>${esc(item.value)}</strong>` : ''}
+    <p>${esc(item.description)}</p>
+    ${item.note ? `<small>${esc(item.note)}</small>` : ''}
+  </article>`;
+}
+
+function renderFunctionalityV2(competitor) {
+  const data = competitor.functionalityV2;
+  const userRows = [
+    renderFunctionRow(data.user.personalAccount, 'Личный кабинет'),
+    renderFunctionRow(data.user.remoteScenarios, 'Дистанционные сценарии'),
+    renderFunctionRow(data.user.mobileSignature, 'Мобильная ЭП')
+  ].join('');
+  const orgRows = [
+    renderFunctionRow(data.organization.certificateManagement, 'Массовый выпуск и управление сертификатами'),
+    renderFunctionRow(data.organization.apiIntegrations, 'API и интеграции'),
+    renderFunctionRow(data.organization.mchd, 'МЧД и полномочия')
+  ].join('');
+  const focus = data.focus ? `<div class="function-focus"><span>ФУНКЦИОНАЛЬНЫЙ ФОКУС</span><p>${esc(data.focus)}</p></div>` : '';
+  const claimed = data.claimedVsChecked ? `<div class="analysis-note function-claimed"><span>ЗАЯВЛЕНО VS ПРОВЕРЕНО</span><b>${esc(data.claimedVsChecked)}</b></div>` : '';
+  return section('ФУНКЦИОНАЛЬНОСТЬ', 'Что умеет продукт и корпоративный контур', `
+    <div class="function-module">
+      <div class="function-column"><h3>ДЛЯ ПОЛЬЗОВАТЕЛЯ</h3>${userRows}</div>
+      <div class="function-column"><h3>ДЛЯ ОРГАНИЗАЦИЙ</h3>${orgRows}</div>
+    </div>
+    ${focus}${claimed}`);
 }
 
 function renderSupport(competitor) {
@@ -1476,8 +1846,23 @@ function renderSupport(competitor) {
 }
 
 function renderReputation(competitor) {
+  if (competitor.presenceV2) return renderPresenceV2(competitor);
   if (!competitor.reputation) return '';
   return section('Репутация', 'Клиентские оценки и повторяющиеся темы', `<div class="reputation"><article><p>Диапазон оценки</p><strong>${esc(competitor.reputation.rating)}</strong><small>${esc(competitor.reputation.note)}</small></article><article><p>${esc(competitor.reputation.topics)}</p></article></div>`);
+}
+
+function renderPresenceV2(competitor) {
+  const data = competitor.presenceV2;
+  const events = data.events?.slice(0, 2).map((item) => `<article class="presence-event"><div><time>${esc(item.date)}</time><span>${esc(item.status)}</span></div><h4>${esc(item.title)}</h4><p>${esc(item.description)}</p></article>`).join('') ?? '';
+  const experts = data.publicExperts?.slice().sort((a, b) => (a.order ?? 0) - (b.order ?? 0)).slice(0, 4).map((item) => `<article><strong>${esc(item.name)}</strong><p>${esc(item.position)}</p></article>`).join('') ?? '';
+  const expertBlock = experts ? `<h3>ПУБЛИЧНЫЕ ЭКСПЕРТЫ И ПРЕДСТАВИТЕЛИ</h3><div class="presence-experts">${experts}</div>` : '';
+  const themes = data.reputation.complaintThemes?.slice(0, 3).map((item) => `<article><strong>${esc(item.title)}</strong><p>${esc(item.text)}</p></article>`).join('') ?? '';
+  return section('ПРИСУТСТВИЕ И ДОВЕРИЕ', 'Мероприятия, эксперты и репутация', `
+    <div class="presence-module">
+      <div class="presence-column"><h3>ПРОФЕССИОНАЛЬНОЕ ПРИСУТСТВИЕ</h3>${events}${expertBlock}</div>
+      <div class="presence-column"><h3>КЛИЕНТСКИЕ ОЦЕНКИ</h3><div class="presence-rating"><strong>${esc(data.reputation.rating)} ${info(data.reputation.ratingTooltip, 'Как рассчитана оценка')}</strong><p>${esc(data.reputation.ratingsCount)}</p><p>${esc(data.reputation.reviewsCount)}</p></div><h3>ПОВТОРЯЮЩИЕСЯ ТЕМЫ ЖАЛОБ</h3><div class="presence-complaints">${themes}</div><p class="presence-regional-note">${esc(data.reputation.regionalNote)}</p></div>
+    </div>
+    <div class="analysis-note presence-analysis"><span>ВЫВОД RADAR</span><b>${esc(data.analysis)}</b></div>`);
 }
 
 function renderCompetitorMchd(competitor) {
@@ -1581,10 +1966,9 @@ function renderOsnovanie(competitor) {
     ${renderSales(competitor)}
     ${renderJourney(competitor)}
     ${renderProduct(competitor)}
-    ${renderSupport(competitor)}
     ${renderReputation(competitor)}
     ${renderCompetitorMchd(competitor)}
-    ${methodology()}`, 'competitor');
+    ${competitorMethodologyFold()}`, 'competitor');
 }
 
 function renderCompetitor(competitor) {
@@ -1613,6 +1997,10 @@ function renderCompetitor(competitor) {
 
 function methodology() {
   return section('Методика', 'Как читать данные', `<ul class="methodology"><li>Выпуск КЭП не равен числу клиентов или выручке.</li><li>Клиентская база и выручка показаны только с указанием масштаба: УЦ, компания или экосистема.</li><li>Переданные МЧД — показатель инфраструктурной активности, а не размер рынка.</li><li>Витринные обещания и фактический опыт контрольной покупки разделены.</li></ul>`);
+}
+
+function competitorMethodologyFold() {
+  return `<section class="collapsible-section"><details class="fold-section methodology-fold"><summary><span><span class="eyebrow">МЕТОДИКА И ИСТОЧНИКИ</span><strong>Как читать показатели</strong></span><i>Открыть ↓</i></summary><div class="fold-content"></div></details></section>`;
 }
 
 function render() {
@@ -1704,6 +2092,30 @@ document.addEventListener('click', (event) => {
     document.querySelectorAll('[data-product-card]').forEach((item) => item.classList.remove('selected'));
     document.querySelectorAll('[data-product-index]').forEach((button) => { button.textContent = 'Подробнее ↓'; });
     const panel = document.querySelector(`[data-product-panel="${productClose.dataset.productClose}"]`);
+    if (panel) panel.hidden = true;
+  }
+
+  const journeyButton = event.target.closest('[data-journey-index]');
+  if (journeyButton) {
+    const index = journeyButton.dataset.journeyIndex;
+    const card = journeyButton.closest('[data-journey-card]');
+    const panel = document.querySelector(`[data-journey-panel="${index}"]`);
+    const wasSelected = card?.classList.contains('selected');
+    document.querySelectorAll('[data-journey-card]').forEach((item) => item.classList.remove('selected'));
+    document.querySelectorAll('[data-journey-index]').forEach((button) => { button.textContent = 'Подробнее ↓'; });
+    document.querySelectorAll('[data-journey-panel]').forEach((item) => { item.hidden = true; });
+    if (!wasSelected && panel) {
+      card.classList.add('selected');
+      journeyButton.textContent = 'Свернуть ↑';
+      panel.hidden = false;
+    }
+  }
+
+  const journeyClose = event.target.closest('[data-journey-close]');
+  if (journeyClose) {
+    document.querySelectorAll('[data-journey-card]').forEach((item) => item.classList.remove('selected'));
+    document.querySelectorAll('[data-journey-index]').forEach((button) => { button.textContent = 'Подробнее ↓'; });
+    const panel = document.querySelector(`[data-journey-panel="${journeyClose.dataset.journeyClose}"]`);
     if (panel) panel.hidden = true;
   }
 
