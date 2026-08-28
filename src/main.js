@@ -314,7 +314,7 @@ function renderReputation(competitor) {
 
 function renderPresenceV2(competitor, className = '') {
   const data = competitor.presenceV2;
-  const renderEvent = (item) => `<article class="presence-event"><div><time>${esc(item.date)}</time><span class="status-conditional">${esc(item.status)}</span></div><h4>${esc(item.title)}</h4><p>${esc(item.description)}</p></article>`;
+  const renderEvent = (item) => `<article class="presence-event"><div><time>${esc(item.date)}</time><span class="status-conditional">${esc(item.status)}</span></div><h4>${esc(item.title)}</h4><p>${esc(item.description)}</p>${item.source ? `<a class="presence-event-source" href="${esc(item.source.href)}" target="_blank" rel="noreferrer">${esc(item.source.label)} ↗</a>` : ''}</article>`;
   const renderExpert = (item) => `<article><strong>${esc(item.name)}</strong><p>${esc(item.position)}</p></article>`;
   const eventItems = data.events ?? [];
   const visibleEvents = eventItems.slice(0, 2);
@@ -324,7 +324,8 @@ function renderPresenceV2(competitor, className = '') {
   const visibleExperts = expertItems.slice(0, 4);
   const extraExperts = expertItems.slice(4);
   const experts = visibleExperts.map(renderExpert).join('');
-  const expertBlock = experts ? `<h3>ПУБЛИЧНЫЕ ЭКСПЕРТЫ И ПРЕДСТАВИТЕЛИ</h3><div class="presence-experts">${experts}</div>${extraExperts.length ? `<div class="presence-more presence-experts" data-presence-more="experts" hidden>${extraExperts.map(renderExpert).join('')}</div><button class="secondary-action inline-disclosure presence-more-toggle" type="button" data-presence-more-toggle="experts" data-presence-more-count="${expertItems.length}">Показать еще ↓</button>` : ''}` : '';
+  const expertCount = Math.max(1, Math.min(expertItems.length, 4));
+  const expertBlock = experts ? `<div class="presence-expert-panel"><h3>ПУБЛИЧНЫЕ ПРЕДСТАВИТЕЛИ</h3><div class="presence-experts presence-experts-${expertCount}">${experts}</div>${extraExperts.length ? `<div class="presence-more presence-experts" data-presence-more="experts" hidden>${extraExperts.map(renderExpert).join('')}</div><button class="secondary-action inline-disclosure presence-more-toggle" type="button" data-presence-more-toggle="experts" data-presence-more-count="${expertItems.length}">Показать еще ↓</button>` : ''}</div>` : '';
   const themes = data.reputation.complaintThemes?.slice(0, 3).map((item) => `<article><strong>${esc(item.title)}</strong><p>${esc(item.text)}</p></article>`).join('') ?? '';
   return section('ПРИСУТСТВИЕ И ДОВЕРИЕ', 'Публичные эксперты и клиентская репутация', `
     <div class="presence-module">
@@ -357,7 +358,7 @@ function renderOsnovaniePositioning(competitor) {
     <div class="positioning-offer-row"><div class="positioning-value"><p class="positioning-label">ЦЕННОСТНОЕ ПРЕДЛОЖЕНИЕ</p><p>${esc(data.value.text)}</p></div>${renderRadarAnalysis(data.value.differentiation.replace(/^Отстройка:\s*/i, ''), 'positioning-analysis')}</div>
     <h3 class="competitor-subheading">Целевые сегменты</h3><div class="positioning-segments positioning-segments-${segmentCount}">${segments}</div>
     <h3 class="competitor-subheading">Выделенные сценарии</h3><div class="positioning-scenarios positioning-scenarios-${scenarioCount}">${scenarios}</div>
-    <h3 class="competitor-subheading positioning-trust-heading">Преимущества и аргументы доверия</h3><div class="positioning-trust"><div class="positioning-advantages"><h4>Заявленные преимущества</h4>${advantages}</div><div class="positioning-proof"><h4>Аргументы доверия</h4><div class="positioning-proof-grid">${trust}</div><div class="positioning-clients"><strong>${esc(data.clients.label)}</strong><p>${esc(data.clients.text)}</p></div></div></div>`);
+    <div class="positioning-trust-module"><h3 class="positioning-trust-heading">Преимущества и аргументы доверия</h3><div class="positioning-trust"><div class="positioning-advantages"><h4>Заявленные преимущества</h4>${advantages}</div><div class="positioning-proof"><h4>Аргументы доверия</h4><div class="positioning-proof-grid">${trust}</div><div class="positioning-clients"><strong>${esc(data.clients.label)}</strong><p>${esc(data.clients.text)}</p></div></div></div></div>`);
 }
 
 function renderOsnovanieProfile(competitor) {
