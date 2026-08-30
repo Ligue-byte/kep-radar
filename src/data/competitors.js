@@ -264,7 +264,7 @@ export const competitors = {
       journeyStages: [
         {
           id: 'contact',
-          title: 'Обращение и консультация',
+          title: 'Обращение',
           status: 'checked',
           summary: 'После первого обращения менеджер перезвонил и провел консультацию.',
           metric: 'В тот же день',

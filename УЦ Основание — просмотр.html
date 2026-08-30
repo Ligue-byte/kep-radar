@@ -241,6 +241,7 @@ td a { color: var(--navy); font-weight: 700; }
 .sales-module { display: grid; grid-template-columns: 1.1fr .9fr; gap: 28px; align-items: start; }
 .sales-column + .sales-column { padding-left: 28px; border-left: 1px solid var(--line); }
 .sales-column h3 { margin: 0 0 14px; color: var(--muted); font-size: 12px; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; }
+.sales-column .sales-column-heading { margin: 0 0 19px; padding: 13px 16px; border-top: 3px solid var(--competitor); background: var(--competitor-soft); color: var(--navy); font-size: 15px; font-weight: 800; letter-spacing: .08em; }
 .sales-rows article, .sales-partner { padding: 14px 0; border-top: 1px solid var(--line); }
 .sales-rows article:first-child { padding-top: 0; border-top: 0; }
 .sales-rows p, .sales-partner p { margin: 0 0 5px; color: var(--muted); font-size: 13px; }
@@ -264,9 +265,12 @@ td a { color: var(--navy); font-weight: 700; }
 .journey-stage { position: relative; display: flex; flex-direction: column; padding: 16px 0 0; border-top: 1px solid var(--line); }
 .journey-stage.selected { border-top-color: var(--orange); box-shadow: inset 0 2px 0 var(--orange); }
 .journey-stage > span { display: inline-grid; place-items: center; width: 28px; height: 28px; margin-bottom: 14px; border-radius: 50%; background: var(--navy); color: white; font-size: 11px; font-weight: 800; }
-.journey-stage h3 { margin: 0 0 9px; color: var(--navy); font-size: 16px; line-height: 1.25; }
-.journey-stage p { margin: 0; color: var(--muted); font-size: 13px; line-height: 1.42; }
-.journey-stage strong { display: block; margin-top: 11px; color: var(--navy); font-size: 14px; line-height: 1.3; }
+.journey-stage h3 { min-height: 0; margin: 0 0 16px; color: var(--navy); font-size: 16px; line-height: 1.25; }
+.journey-stage p { min-height: 74px; margin: 0; color: var(--muted); font-size: 13px; line-height: 1.42; }
+.journey-stage strong { position: relative; display: block; margin-top: 31px; padding-left: 10px; color: var(--navy); font-size: 14px; line-height: 1.3; }
+.journey-stage strong::before { content: ''; position: absolute; top: 1px; bottom: 1px; left: 0; width: 3px; background: var(--competitor); }
+.journey-stage strong + button { margin-top: 12px; }
+.journey-stage .secondary-action { margin-left: -10px; }
 .journey-stage button { align-self: flex-start; margin-top: auto; }
 .journey-stage.is-unchecked > span { background: #b8c4cc; }
 .journey-stage.is-unchecked h3, .journey-stage.is-unchecked p { color: var(--muted); }
@@ -759,6 +763,7 @@ footer { background: var(--navy); color: #dce7ed; padding: 28px max(24px, calc((
   .positioning-trust { grid-template-columns: 1fr; }
   .journey-stage-grid { grid-template-columns: 1fr; gap: 0; }
   .journey-stage, .journey-stage:nth-child(4), .journey-stage:nth-child(5) { grid-column: auto; padding: 14px 0 18px 46px; border-top: 0; border-left: 1px solid var(--line); }
+  .journey-stage h3, .journey-stage p { min-height: 0; }
   .journey-stage.selected { border-left-color: var(--orange); box-shadow: inset 2px 0 0 var(--orange); }
   .journey-stage > span { position: absolute; left: -14px; top: 14px; }
   .journey-observations { grid-template-columns: 1fr; gap: 0; }
@@ -1175,7 +1180,7 @@ const competitors = {
       journeyStages: [
         {
           id: 'contact',
-          title: 'Обращение и консультация',
+          title: 'Обращение',
           status: 'checked',
           summary: 'После первого обращения менеджер перезвонил и провел консультацию.',
           metric: 'В тот же день',
@@ -1902,8 +1907,8 @@ function renderSalesV2(competitor) {
   const partner = data.partnerModel ? `<article class="sales-partner"><p>${esc(data.partnerModel.label)}</p><strong>${esc(data.partnerModel.value)}</strong>${data.partnerModel.note ? `<small>${esc(data.partnerModel.note)}</small>` : ''}</article>` : '';
   return section('ПРОДАЖИ И КАНАЛЫ', 'Как устроены покупка и дистрибуция', `
     <div class="sales-module">
-      <div class="sales-column"><h3>КАК ПОКУПАЮТ</h3><div class="sales-rows">${purchaseRows}</div></div>
-      <div class="sales-column"><h3>КАК ПРОДАЮТ</h3>${channels}${partner}</div>
+      <div class="sales-column"><h3 class="sales-column-heading">КАК ПОКУПАЮТ</h3><div class="sales-rows">${purchaseRows}</div></div>
+      <div class="sales-column"><h3 class="sales-column-heading">КАК ПРОДАЮТ</h3>${channels}${partner}</div>
     </div>
     ${renderRadarAnalysis(data.analysis)}`);
 }
@@ -2184,14 +2189,15 @@ function competitorMethodologyFold() {
   return `<section class="collapsible-section"><details class="fold-section methodology-fold"><summary><span><span class="eyebrow">МЕТОДИКА И ИСТОЧНИКИ</span><strong>Как читать показатели</strong></span><i>Открыть ↓</i></summary><div class="fold-content"></div></details></section>`;
 }
 
-function render() {
+function render(resetScroll = false) {
+  if (resetScroll) window.scrollTo(0, 0);
   const route = location.hash.replace(/^#/, '') || 'market';
   const [, slug] = route.split('/');
   if (route.startsWith('competitor/') && competitors[slug]) return renderCompetitor(competitors[slug]);
   renderMarket();
 }
 
-window.addEventListener('hashchange', render);
+window.addEventListener('hashchange', () => render(true));
 document.addEventListener('click', (event) => {
   if (event.target.closest('.nav-menu a')) event.target.closest('.nav-menu').removeAttribute('open');
 
@@ -2327,7 +2333,7 @@ document.addEventListener('click', (event) => {
     });
   }
 });
-render();
+render(true);
 </script>
 </body>
 </html>

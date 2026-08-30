@@ -198,8 +198,8 @@ function renderSalesV2(competitor) {
   const partner = data.partnerModel ? `<article class="sales-partner"><p>${esc(data.partnerModel.label)}</p><strong>${esc(data.partnerModel.value)}</strong>${data.partnerModel.note ? `<small>${esc(data.partnerModel.note)}</small>` : ''}</article>` : '';
   return section('ПРОДАЖИ И КАНАЛЫ', 'Как устроены покупка и дистрибуция', `
     <div class="sales-module">
-      <div class="sales-column"><h3>КАК ПОКУПАЮТ</h3><div class="sales-rows">${purchaseRows}</div></div>
-      <div class="sales-column"><h3>КАК ПРОДАЮТ</h3>${channels}${partner}</div>
+      <div class="sales-column"><h3 class="sales-column-heading">КАК ПОКУПАЮТ</h3><div class="sales-rows">${purchaseRows}</div></div>
+      <div class="sales-column"><h3 class="sales-column-heading">КАК ПРОДАЮТ</h3>${channels}${partner}</div>
     </div>
     ${renderRadarAnalysis(data.analysis)}`);
 }
@@ -480,14 +480,15 @@ function competitorMethodologyFold() {
   return `<section class="collapsible-section"><details class="fold-section methodology-fold"><summary><span><span class="eyebrow">МЕТОДИКА И ИСТОЧНИКИ</span><strong>Как читать показатели</strong></span><i>Открыть ↓</i></summary><div class="fold-content"></div></details></section>`;
 }
 
-function render() {
+function render(resetScroll = false) {
+  if (resetScroll) window.scrollTo(0, 0);
   const route = location.hash.replace(/^#/, '') || 'market';
   const [, slug] = route.split('/');
   if (route.startsWith('competitor/') && competitors[slug]) return renderCompetitor(competitors[slug]);
   renderMarket();
 }
 
-window.addEventListener('hashchange', render);
+window.addEventListener('hashchange', () => render(true));
 document.addEventListener('click', (event) => {
   if (event.target.closest('.nav-menu a')) event.target.closest('.nav-menu').removeAttribute('open');
 
@@ -623,4 +624,4 @@ document.addEventListener('click', (event) => {
     });
   }
 });
-render();
+render(true);
