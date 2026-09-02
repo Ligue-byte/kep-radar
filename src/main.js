@@ -69,7 +69,16 @@ const infoWithSource = (text, source, label = 'Пояснение') => `<span cl
 function renderRankingRows(mode = 'all') {
   const base = mode === 'commercial' ? 3.629 : 9.91;
   const items = market.ranking.players.filter((item) => mode === 'all' || item.type === 'commercial');
-  return items.map((item, index) => `<tr class="${item.accent ? 'is-kontur' : ''}"><td>${index + 1}</td><td>${linkTo(item)}</td><td>${esc(item.display)}${item.breakdown ? info(item.breakdown, 'Состав объема') : ''}</td><td>${String(item.volume / base * 100).replace('.', ',').replace(/,(\d).*/, ',$1')}%</td><td class="${item.growth.startsWith('+') ? 'positive' : ''}">${esc(item.growth)}</td></tr>`).join('');
+  const formatShare = (value) => `${value.toFixed(1).replace('.', ',')}%`;
+  const otherTooltip = 'Состав группы «Другие УЦ» между периодами изменился. В январе–июне 2025 в нее входил АТЛАС-КАРТ с выпуском 505 тыс. сертификатов. К январю–июню 2026 его аккредитация завершилась, а тахографический поток был перенесен в Модум, который теперь показан отдельной строкой. Поэтому динамика «Других УЦ» отражает не только изменение выпуска, но и изменение состава группы.';
+  const rows = items.map((item, index) => `<tr class="${item.accent ? 'is-kontur' : ''}"><td>${index + 1}</td><td>${linkTo(item)}</td><td>${esc(item.display)}${item.breakdown ? info(item.breakdown, 'Состав объема') : ''}</td><td>${formatShare(item.volume / base * 100)}</td><td class="${item.growth.startsWith('+') ? 'positive' : ''}">${esc(item.growth)}</td></tr>`);
+  const otherNumber = mode === 'commercial' ? 7 : 10;
+  const otherShare = mode === 'commercial' ? '23,0%' : '8,4%';
+  rows.push(`<tr class="ranking-other"><td>${otherNumber}</td><td>Другие УЦ ${info(otherTooltip, 'Другие УЦ')}</td><td>835 тыс.</td><td>${otherShare}</td><td>−30,9%</td></tr>`);
+  const totalGrowth = mode === 'commercial' ? '+12,7%' : '+19,4%';
+  const totalDisplay = `${base.toFixed(3).replace('.', ',')} млн`;
+  rows.push(`<tr class="ranking-total"><td></td><td>Итого</td><td>${esc(totalDisplay)}</td><td>100%</td><td class="positive">${totalGrowth}</td></tr>`);
+  return rows.join('');
 }
 
 function signalDetails(index) {
@@ -96,7 +105,7 @@ function renderMarket() {
   const growth = `<div class="growth-chart">${market.konturPosition.growth.map((item) => `<div class="growth-row ${esc(item.id)}"><p>${esc(item.label)}</p><div><i style="width:${item.value / growthMax * 100}%"></i></div><b>${esc(item.display)}</b></div>`).join('')}</div>`;
   const shares = `<div class="share-cards">${market.konturPosition.shares.map((item) => `<article><p>${esc(item.title)}</p><strong>${esc(item.values)}</strong><span>${esc(item.delta)}</span></article>`).join('')}</div>`;
 
-  const ranking = `<div class="ranking-head"><div class="ranking-tabs" role="group" aria-label="Срез рейтинга"><button class="active" type="button" data-ranking="all">Все</button><button type="button" data-ranking="commercial">Коммерческие</button></div><div class="ranking-meta"><b data-ranking-top10>${esc(market.ranking.top10)}</b>${info(`${market.ranking.info} Источник: ${market.ranking.source}`, 'Как читать рейтинг')}</div></div><div class="ranking-table"><table><thead><tr><th>№</th><th>Игрок</th><th>Объем</th><th>Доля</th><th>Динамика</th></tr></thead><tbody data-ranking-body>${renderRankingRows()}</tbody></table></div>`;
+  const ranking = `<p class="ranking-period">Январь–июнь 2026 к январю–июнь 2025</p><div class="ranking-head"><div class="ranking-tabs" role="group" aria-label="Срез рейтинга"><button class="active" type="button" data-ranking="all">Все</button><button type="button" data-ranking="commercial">Коммерческие</button></div><div class="ranking-meta"><b data-ranking-top10>${esc(market.ranking.top10)}</b>${info(market.ranking.info, 'Как читать рейтинг')}</div></div><div class="ranking-table"><table><thead><tr><th>№</th><th>Игрок</th><th>Объем</th><th>Доля</th><th>Динамика</th></tr></thead><tbody data-ranking-body>${renderRankingRows()}</tbody></table></div>`;
 
   const mchdMax = market.mchd.transferred[0].value;
   const mchdTotal = market.mchd.transferred.reduce((sum, item) => sum + item.value, market.mchd.portalFnsValue);
@@ -113,7 +122,7 @@ function renderMarket() {
   layout(`<section class="hero market-hero-v2"><div class="market-hero-copy"><p class="eyebrow">${esc(market.hero.eyebrow)}</p><h1>${esc(market.hero.title)}</h1><p class="lead">${esc(market.hero.text)}</p><div class="hero-conclusion"><b>${esc(market.hero.conclusion)}</b></div></div><div class="hero-cascade">${heroCards}</div></section>
     ${section('СТРУКТУРА РЫНКА', 'Что обеспечило рост рынка', `<div class="structure-visual">${structureBars}</div>${renderRadarAnalysis(market.structure.conclusion)}`, 'market-section')}
     ${section('КОНТУР НА РЫНКЕ', 'Динамика выпуска и доли', `${growth}${shares}${renderRadarAnalysis(market.konturPosition.conclusion)}`, 'market-section')}
-    ${section('ИГРОКИ РЫНКА', 'Как меняется рынок', ranking, 'market-section')}
+    ${section('ИГРОКИ РЫНКА', 'Как меняется рынок', ranking, 'market-section ranking-section')}
     ${section('МЧД', 'Где сосредоточена активность инфраструктуры МЧД', mchd, 'market-section')}
     <section class="market-section signals-section"><div class="section-heading"><div><p class="eyebrow">СИГНАЛЫ РЫНКА</p><h2>Что меняется в регуляторике и у конкурентов</h2></div><p>Актуально на ${esc(market.period.updatedAt)}</p></div>${signals}</section>
     ${section('ВЫВОДЫ ДЛЯ КОМАНДЫ', 'Что учитывать в работе с рынком', teamConclusions, 'market-section')}
@@ -286,7 +295,7 @@ function renderFunctionalityV2(competitor, className = '') {
     renderFunctionRow(data.organization.mchd, 'МЧД и полномочия')
   ].join('');
   const focus = data.focus ? `<div class="function-focus"><span>ФУНКЦИОНАЛЬНЫЙ ФОКУС</span><p>${esc(data.focus)}</p></div>` : '';
-  const claimed = data.claimedVsChecked ? `<div class="analysis-note function-claimed"><span>ЗАЯВЛЕНО VS ПРОВЕРЕНО</span><b>${esc(data.claimedVsChecked)}</b></div>` : '';
+  const claimed = data.claimedVsChecked ? `<div class="analysis-note function-claimed"><b>${esc(data.claimedVsChecked)}</b></div>` : '';
   return section('ФУНКЦИОНАЛЬНОСТЬ', 'Что умеет продукт и корпоративный контур', `
     <div class="function-module">
       <div class="function-column"><h3>ДЛЯ ПОЛЬЗОВАТЕЛЯ</h3>${userRows}</div>
@@ -346,6 +355,7 @@ function renderCompetitorMchd(competitor) {
 function renderOsnovaniePositioning(competitor) {
   const data = competitor.positioningV2;
   if (!data) return renderPositioning(competitor);
+  const differentiation = data.value.differentiation.replace(/^Отстройка:\s*/i, '').replace(/^\p{Ll}/u, (letter) => letter.toLocaleUpperCase('ru-RU'));
   const segmentCount = Math.max(1, Math.min(data.segments.length, 4));
   const scenarioCount = Math.max(1, Math.min(data.scenarios.length, 3));
   const segments = data.segments.map((item) => `<article><h4>${esc(item.title)}</h4><p>${esc(item.text)}${item.note ? ` ${esc(item.note)}` : ''}</p></article>`).join('');
@@ -354,7 +364,7 @@ function renderOsnovaniePositioning(competitor) {
   const trust = data.trust.map((item) => `<article><strong>${esc(item.value)}</strong><p>${esc(item.label)}</p></article>`).join('');
   return section('КОНКУРЕНТНОЕ ПРЕДЛОЖЕНИЕ', 'Кому продает и чем привлекает', `
     <div class="positioning-intro"><h3>Позиционирование</h3><p>${esc(data.positioning.text)}</p></div>
-    <div class="positioning-offer-row"><div class="positioning-value"><p class="positioning-label">ЦЕННОСТНОЕ ПРЕДЛОЖЕНИЕ</p><p>${esc(data.value.text)}</p></div>${renderRadarAnalysis(data.value.differentiation.replace(/^Отстройка:\s*/i, ''), 'positioning-analysis')}</div>
+    <div class="positioning-offer-row"><div class="positioning-value"><p class="positioning-label">ЦЕННОСТНОЕ ПРЕДЛОЖЕНИЕ</p><p>${esc(data.value.text)}</p></div>${renderRadarAnalysis(differentiation, 'positioning-analysis')}</div>
     <h3 class="competitor-subheading">Целевые сегменты</h3><div class="positioning-segments positioning-segments-${segmentCount}">${segments}</div>
     <h3 class="competitor-subheading">Выделенные сценарии</h3><div class="positioning-scenarios positioning-scenarios-${scenarioCount}">${scenarios}</div>
     <div class="positioning-trust-module"><h3 class="positioning-trust-heading">Преимущества и аргументы доверия</h3><div class="positioning-trust"><div class="positioning-advantages"><h4>Заявленные преимущества</h4>${advantages}</div><div class="positioning-proof"><h4>Аргументы доверия</h4><div class="positioning-proof-grid">${trust}</div><div class="positioning-clients"><strong>${esc(data.clients.label)}</strong><p>${esc(data.clients.text)}</p></div></div></div></div>`);
@@ -382,7 +392,7 @@ function renderOsnovanieMarketPosition(competitor) {
 
 function renderRadarAnalysis(text, className = '') {
   if (!text) return '';
-  return `<div class="analysis-note ${className}"><span>ВЫВОД RADAR</span><b>${esc(text)}</b></div>`;
+  return `<div class="analysis-note ${className}"><b>${esc(text)}</b></div>`;
 }
 
 function renderCompetitorEvent(event, index, group) {
