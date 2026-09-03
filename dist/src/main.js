@@ -105,23 +105,24 @@ function renderMarket() {
   const growth = `<div class="growth-chart">${market.konturPosition.growth.map((item) => `<div class="growth-row ${esc(item.id)}"><p>${esc(item.label)}</p><div><i style="width:${item.value / growthMax * 100}%"></i></div><b>${esc(item.display)}</b></div>`).join('')}</div>`;
   const shares = `<div class="share-cards">${market.konturPosition.shares.map((item) => `<article><p>${esc(item.title)}</p><strong>${esc(item.values)}</strong><span>${esc(item.delta)}</span></article>`).join('')}</div>`;
 
-  const ranking = `<p class="ranking-period">Январь–июнь 2026 к январю–июнь 2025</p><div class="ranking-head"><div class="ranking-tabs" role="group" aria-label="Срез рейтинга"><button class="active" type="button" data-ranking="all">Все</button><button type="button" data-ranking="commercial">Коммерческие</button></div><div class="ranking-meta"><b data-ranking-top10>${esc(market.ranking.top10)}</b>${info(market.ranking.info, 'Как читать рейтинг')}</div></div><div class="ranking-table"><table><thead><tr><th>№</th><th>Игрок</th><th>Объем</th><th>Доля</th><th>Динамика</th></tr></thead><tbody data-ranking-body>${renderRankingRows()}</tbody></table></div>`;
+  const comparisonPeriod = 'Сравнение: Янв–июнь 2025 → Янв–июнь 2026';
+  const ranking = `<p class="market-period ranking-period">${comparisonPeriod}</p><div class="ranking-head"><div class="ranking-tabs" role="group" aria-label="Срез рейтинга"><button class="active" type="button" data-ranking="all">Все</button><button type="button" data-ranking="commercial">Коммерческие</button></div><div class="ranking-meta"><b data-ranking-top10>${esc(market.ranking.top10)}</b>${info(market.ranking.info, 'Как читать рейтинг')}</div></div><div class="ranking-table"><table><thead><tr><th>№</th><th>Игрок</th><th>Объем</th><th>Доля</th><th>Динамика</th></tr></thead><tbody data-ranking-body>${renderRankingRows()}</tbody></table></div>`;
 
   const mchdMax = market.mchd.transferred[0].value;
   const mchdTotal = market.mchd.transferred.reduce((sum, item) => sum + item.value, market.mchd.portalFnsValue);
-  const mchd = `<p class="section-note">${esc(market.mchd.intro)}</p><div class="mchd-summary-v2"><article><p>Контур: передано на хранение</p><strong>${esc(market.mchd.konturTransferred)} МЧД</strong><small>Суммарно по узлам СКБ Контур и Сертум-Про.</small></article><article><p>Запрошено из реестра</p><strong>${esc(market.mchd.konturRequested)} МЧД</strong></article></div><div class="mchd-bars"><div class="mchd-row mchd-header"><span></span><p>Узел</p><div></div><b>Передано</b><strong>Доля*</strong></div>${market.mchd.transferred.map((item, index) => `<div class="mchd-row ${item.accent ? 'is-kontur' : ''}"><span>${index + 1}</span><p>${linkTo(item, item.shortName)}</p><div><i style="width:${item.value / mchdMax * 100}%"></i></div><b>${item.value.toLocaleString('ru-RU')}</b><strong class="mchd-share">${String((item.value / mchdTotal * 100).toFixed(1)).replace('.', ',')}%</strong></div>`).join('')}</div>${renderRadarAnalysis(market.mchd.conclusion)}<p class="mchd-footnote">* Доля рассчитана от общего объема ${mchdTotal.toLocaleString('ru-RU')} МЧД: сумма по десяти узлам рейтинга и ${esc(market.mchd.portalFns)} МЧД, отдельно загруженных через портал ФНС.</p>`;
+  const mchd = `<p class="market-period">Срез на июнь 2026</p><p class="section-note">${esc(market.mchd.intro)}</p><div class="mchd-summary-v2"><article><p>Контур: передано на хранение</p><strong>${esc(market.mchd.konturTransferred)} МЧД</strong><small>Суммарно по узлам СКБ Контур и Сертум-Про.</small></article><article><p>Запрошено из реестра</p><strong>${esc(market.mchd.konturRequested)} МЧД</strong></article></div><div class="mchd-bars"><div class="mchd-row mchd-header"><span></span><p>Узел</p><div></div><b>Передано</b><strong>Доля*</strong></div>${market.mchd.transferred.map((item, index) => `<div class="mchd-row ${item.accent ? 'is-kontur' : ''}"><span>${index + 1}</span><p>${linkTo(item, item.shortName)}</p><div><i style="width:${item.value / mchdMax * 100}%"></i></div><b>${item.value.toLocaleString('ru-RU')}</b><strong class="mchd-share">${String((item.value / mchdTotal * 100).toFixed(1)).replace('.', ',')}%</strong></div>`).join('')}</div>${renderRadarAnalysis(market.mchd.conclusion)}<p class="mchd-footnote">* Доля рассчитана от общего объема ${mchdTotal.toLocaleString('ru-RU')} МЧД: сумма по десяти узлам рейтинга и ${esc(market.mchd.portalFns)} МЧД, отдельно загруженных через портал ФНС.</p>`;
 
   const signals = `<div class="signal-row signal-row-three">${market.signals.slice(0, 3).map((item, index) => renderSignalCard(item, index, 'first')).join('')}</div><div class="signal-panel" data-signal-panel="first" hidden></div><div class="signal-row signal-row-two">${market.signals.slice(3).map((item, index) => renderSignalCard(item, index + 3, 'second')).join('')}</div><div class="signal-panel" data-signal-panel="second" hidden></div>`;
 
   const teamConclusions = `<div class="team-conclusions">${market.conclusions.map((item, index) => `<article class="team-card ${item.placeholder ? 'placeholder' : ''}"><span>${String(index + 1).padStart(2, '0')}</span><h3>${esc(item.title)}</h3>${item.placeholder ? `<p>${esc(item.text)}</p>` : `<p><b>Основание.</b> ${esc(item.fact)}</p><p><b>Значение.</b> ${esc(item.implication)}</p>`}</article>`).join('')}</div>`;
 
-  const demographics = `<details class="fold-section"><summary><span><span class="eyebrow">ДЕМОГРАФИЯ ПОТЕНЦИАЛЬНОГО СПРОСА</span><strong>Как меняется потенциальная клиентская база</strong></span><i>Открыть ↓</i></summary><div class="fold-content"><p class="section-note">${esc(market.demographics.intro)}</p><div class="demographics-v2">${market.demographics.indicators.map((item) => `<article><h3>${esc(item.name)}</h3><strong>${esc(item.current)}</strong><span class="trend-change ${item.change.startsWith('+') ? 'positive' : 'negative'}">${esc(item.change)} за весь период</span><ol>${item.points.map((point) => `<li><time>${esc(point.date)}</time><b>${esc(point.value)}</b></li>`).join('')}</ol><p>Источник: ${externalLink(item.source)}</p></article>`).join('')}</div>${renderRadarAnalysis(market.demographics.conclusion)}<p class="method-note">${esc(market.demographics.caveat)}</p></div></details>`;
+  const demographics = `<details class="fold-section"><summary><span><span class="eyebrow">ДЕМОГРАФИЯ ПОТЕНЦИАЛЬНОГО СПРОСА</span><strong>Как меняется потенциальная клиентская база</strong></span><i>Открыть ↓</i></summary><div class="fold-content"><p class="section-note">${esc(market.demographics.intro)}</p><div class="demographics-v2">${market.demographics.indicators.map((item) => `<article><h3>${esc(item.name)}</h3><strong>${esc(item.current)}</strong><span class="trend-change ${item.change.startsWith('+') ? 'positive' : 'negative'}">${esc(item.change)} за весь период</span><ol>${item.points.map((point) => `<li><time>${esc(point.date)}</time><b>${esc(point.value)}</b></li>`).join('')}</ol><p>${externalLink(item.source)}</p></article>`).join('')}</div>${renderRadarAnalysis(market.demographics.conclusion)}<p class="method-note">${esc(market.demographics.caveat)}</p></div></details>`;
 
-  const methodology = `<details class="fold-section methodology-fold"><summary><span><span class="eyebrow">МЕТОДИКА И ИСТОЧНИКИ</span><strong>Как читать показатели</strong></span><i>Открыть ↓</i></summary><div class="fold-content methodology-grid"><article><h3>Сегментация</h3><ul>${market.methodology.segmentation.map((item) => `<li>${esc(item)}</li>`).join('')}</ul><h3>Контур</h3><p>${esc(market.methodology.kontur)}</p></article><article><h3>Ограничения</h3><ul>${market.methodology.limitations.map((item) => `<li>${esc(item)}</li>`).join('')}</ul></article><article class="method-sources"><h3>Источники</h3>${market.methodology.sources.map((source) => `<div><b>${externalLink(source)}</b><p>${esc(source.period)} · проверено ${esc(source.checked)}</p><span>Подтверждает: ${esc(source.confirms)}.</span></div>`).join('')}</article></div></details>`;
+  const methodology = renderCompactMethodology(market.methodology);
 
   layout(`<section class="hero market-hero-v2"><div class="market-hero-copy"><p class="eyebrow">${esc(market.hero.eyebrow)}</p><h1>${esc(market.hero.title)}</h1><p class="lead">${esc(market.hero.text)}</p><div class="hero-conclusion"><b>${esc(market.hero.conclusion)}</b></div></div><div class="hero-cascade">${heroCards}</div></section>
     ${section('СТРУКТУРА РЫНКА', 'Что обеспечило рост рынка', `<div class="structure-visual">${structureBars}</div>${renderRadarAnalysis(market.structure.conclusion)}`, 'market-section')}
-    ${section('КОНТУР НА РЫНКЕ', 'Динамика выпуска и доли', `${growth}${shares}${renderRadarAnalysis(market.konturPosition.conclusion)}`, 'market-section')}
+    ${section('КОНТУР НА РЫНКЕ', 'Динамика выпуска и доли', `<p class="market-period">${comparisonPeriod}</p>${growth}${shares}${renderRadarAnalysis(market.konturPosition.conclusion)}`, 'market-section')}
     ${section('ИГРОКИ РЫНКА', 'Как меняется рынок', ranking, 'market-section ranking-section')}
     ${section('МЧД', 'Где сосредоточена активность инфраструктуры МЧД', mchd, 'market-section')}
     <section class="market-section signals-section"><div class="section-heading"><div><p class="eyebrow">СИГНАЛЫ РЫНКА</p><h2>Что меняется в регуляторике и у конкурентов</h2></div><p>Актуально на ${esc(market.period.updatedAt)}</p></div>${signals}</section>
@@ -455,7 +456,7 @@ function renderOsnovanie(competitor) {
     ${renderProduct(competitor)}
     ${renderPresenceV2(competitor, 'competitor-zone competitor-zone-presence')}
     ${renderCompetitorMchd(competitor)}
-    ${competitorMethodologyFold()}</div>`, 'competitor');
+    ${competitorMethodologyFold(competitor)}</div>`, 'competitor');
 }
 
 function renderCompetitor(competitor) {
@@ -486,8 +487,25 @@ function methodology() {
   return section('Методика', 'Как читать данные', `<ul class="methodology"><li>Выпуск КЭП не равен числу клиентов или выручке.</li><li>Клиентская база и выручка показаны только с указанием масштаба: УЦ, компания или экосистема.</li><li>Переданные МЧД — показатель инфраструктурной активности, а не размер рынка.</li><li>Витринные обещания и фактический опыт контрольной покупки разделены.</li></ul>`);
 }
 
-function competitorMethodologyFold() {
-  return `<section class="collapsible-section"><details class="fold-section methodology-fold"><summary><span><span class="eyebrow">МЕТОДИКА И ИСТОЧНИКИ</span><strong>Как читать показатели</strong></span><i>Открыть ↓</i></summary><div class="fold-content"></div></details></section>`;
+function renderCompactMethodology(data) {
+  const sourceRows = (data.sources ?? [])
+    .filter((source) => source.links?.length > 0)
+    .map((source) => {
+      if (source.links.length === 1) {
+        const link = source.links[0];
+        return `<div class="method-source-row"><strong><a href="${esc(link.href)}" target="_blank" rel="noreferrer">${esc(source.name)} <span class="source-arrow">↗</span></a></strong></div>`;
+      }
+      return `<div class="method-source-row"><strong>${esc(source.name)}</strong><span>${source.links.map((link) => externalLink(link)).join(' · ')}</span></div>`;
+    })
+    .join('');
+  return `<section class="collapsible-section"><details class="fold-section methodology-fold"><summary><span><span class="eyebrow">ИСТОЧНИКИ И МЕТОДИКА</span><strong>Как читать данные и откуда информация</strong></span><i>Открыть ↓</i></summary><div class="fold-content compact-methodology"><div class="method-reading"><p class="method-subheading">ИНТЕРПРЕТАЦИЯ ПОКАЗАТЕЛЕЙ</p><ul>${(data.reading ?? []).map((item) => `<li>${esc(item)}</li>`).join('')}</ul></div><div class="method-sources-block"><h3>ИСТОЧНИКИ</h3><div class="method-sources-compact">${sourceRows}</div></div></div></details></section>`;
+}
+
+function competitorMethodologyFold(competitor) {
+  return renderCompactMethodology(competitor.methodologyV2 ?? {
+    reading: ['Факты конкурента отделены от аналитических выводов Radar.', 'Публичное заявление конкурента не равно результату контрольной покупки.', 'Показатели компании в целом не равны показателям направления КЭП.'],
+    sources: []
+  });
 }
 
 function render(resetScroll = false) {

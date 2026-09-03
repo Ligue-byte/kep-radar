@@ -69,6 +69,29 @@ export const competitors = {
       ],
       clients: { label: 'Нам доверяют', text: 'Росреестр · Аэрофлот · РоссельхозБанк · Транснефть · Ростех', source: { href: 'https://uc-osnovanie.ru/' } }
     },
+    methodologyV2: {
+      reading: [
+        'Факты конкурента отделены от аналитических выводов Radar.',
+        'Публичное заявление конкурента не равно результату контрольной покупки.',
+        'Показатели компании в целом не равны показателям направления КЭП.'
+      ],
+      sources: [
+        { name: 'Внутренний документ «Конкурентный анализ КЭП»', links: [
+          { label: 'Google Sheets ↗', href: 'https://docs.google.com/spreadsheets/d/1DH1GR1PkLCfFp8jVYk-sDcFaSCtdHBwrp1JfqmmMwoE/edit?gid=0#gid=0' },
+          { label: 'Wiki ↗', href: 'https://wiki.skbkontur.ru/pages/viewpage.action?pageId=1029510909#id-2026.%D0%A1%D0%A1%D0%90%D0%B4%D0%BB%D1%8F%D0%9A%D0%AD%D0%9F-%D0%91%D0%BB%D0%BE%D0%BA-7%D0%9A%D0%BE%D0%BD%D0%BA%D1%83%D1%80%D0%B5%D0%BD%D1%82%D1%8B%D0%BD%D0%B0%D1%80%D1%8B%D0%BD%D0%BA%D0%B5%D0%9A%D0%AD%D0%9F' }
+        ] },
+        { name: 'Внутренний документ «КЭП дневник покупки»', links: [{ label: 'Google Sheets ↗', href: 'https://docs.google.com/spreadsheets/d/1mQyQpnhwI7PVCHVHnA_pJ2r-7yOJ5SZf_2kloaZg1d4/edit?gid=444945529#gid=444945529' }] },
+        { name: 'Telegram-канал «Об ЭП и УЦ»', links: [{ label: 'Telegram ↗', href: 'https://t.me/ep_uc' }] },
+        { name: 'Официальный сайт УЦ «Основание»', links: [{ label: 'Сайт Основания ↗', href: 'https://uc-osnovanie.ru/' }] },
+        { name: 'ФНС России — официальный реестр доверенных лиц УЦ ФНС', links: [{ label: 'ФНС России ↗', href: 'https://www.nalog.gov.ru/rn77/related_activities/ucfns/dlucfns/' }] },
+        { name: 'Контур.Фокус — АО «Аналитический Центр»', links: [{ label: 'Контур.Фокус ↗', href: 'https://focus.kontur.ru/' }] },
+        { name: 'Публичные мероприятия УЦ «Основание»', links: [
+          { label: 'УЦ «Основание» ↗', href: 'https://t.me/ucosnovanie/1714' },
+          { label: 'PKI-Форум ↗', href: 'https://pki-forum.ru/program' }
+        ] },
+        { name: 'Публичные отзывы об УЦ «Основание»', links: [] }
+      ]
+    },
     marketComparison: {
       period: 'Янв–июнь 2025 → Янв–июнь 2026',
       kpis: [

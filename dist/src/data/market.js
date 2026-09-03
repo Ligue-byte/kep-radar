@@ -105,22 +105,25 @@ export const market = {
   demographics: {
     intro: 'Демография показывает изменение потенциальной базы, а не число владельцев КЭП, клиентов УЦ или подтвержденный спрос на коммерческие сертификаты.',
     indicators: [
-      { name: 'Юридические лица', current: '3 103 619', change: '−3,9%', points: [{ date: '01.04.2024', value: '3,230 млн' }, { date: '01.04.2025', value: '3,214 млн' }, { date: '01.07.2026', value: '3 103 619' }], source: { label: 'ФНС · datacompetitor_metrics_2026H1.xlsx', href: 'datacompetitor_metrics_2026H1.xlsx' } },
-      { name: 'ИП и КФХ', current: '4 977 355', change: '+14,9%', points: [{ date: '01.04.2024', value: '4,332 млн' }, { date: '01.04.2025', value: '4,607 млн' }, { date: '01.07.2026', value: '4 977 355' }], source: { label: 'ФНС · datacompetitor_metrics_2026H1.xlsx', href: 'datacompetitor_metrics_2026H1.xlsx' } },
-      { name: 'Самозанятые / НПД', current: '16,188 млн', change: '+61,9%', points: [{ date: '08.04.2024', value: '10,0 млн' }, { date: '01.04.2025', value: '≈13,0 млн' }, { date: '01.04.2026', value: '16,188 млн' }], source: { label: 'Платформа поставки данных ФНС · НПД', href: 'https://geochecki-vpd.nalog.gov.ru/self-employment' } }
+      { name: 'Юридические лица', current: '3 103 619', change: '−3,9%', points: [{ date: '01.04.2024', value: '3,230 млн' }, { date: '01.04.2025', value: '3,214 млн' }, { date: '01.07.2026', value: '3 103 619' }], source: { label: 'ФНС России ↗', href: 'https://www.nalog.gov.ru/rn77/related_activities/statistics_and_analytics/regstats/' } },
+      { name: 'ИП и КФХ', current: '4 977 355', change: '+14,9%', points: [{ date: '01.04.2024', value: '4,332 млн' }, { date: '01.04.2025', value: '4,607 млн' }, { date: '01.07.2026', value: '4 977 355' }], source: { label: 'ФНС России ↗', href: 'https://www.nalog.gov.ru/rn77/related_activities/statistics_and_analytics/regstats/' } },
+      { name: 'Самозанятые / НПД', current: '16,188 млн', change: '+61,9%', points: [{ date: '08.04.2024', value: '10,0 млн' }, { date: '01.04.2025', value: '≈13,0 млн' }, { date: '01.04.2026', value: '16,188 млн' }], source: { label: 'ФНС России ↗', href: 'https://geochecki-vpd.nalog.gov.ru/self-employment' } }
     ],
     conclusion: 'Юридических лиц становится меньше, число ИП растет. Это изменение потенциальной клиентской базы, а не подтвержденная динамика спроса на КЭП.',
     caveat: 'Самозанятых нельзя автоматически суммировать с юридическими лицами и ИП: часть плательщиков НПД одновременно имеет статус ИП.'
   },
   methodology: {
-    segmentation: ['Государственные УЦ — ФНС и Федеральное казначейство;', 'ИИТ / Госключ — отдельный аналитический сегмент;', 'Рынок коммерческих УЦ — остальные выпуски.'],
-    kontur: 'Контур = СКБ Контур + Сертум-Про.',
-    limitations: ['количество выпусков не равно числу клиентов;', 'количество выпусков не равно выручке;', 'один клиент может иметь несколько сертификатов;', 'количество переданных МЧД не равно числу уникальных МЧД;', 'рейтинг МЧД не является рыночной долей;', 'ИИТ / Госключ выделен аналитически, а не по юридическому статусу;', 'отраслевое разъяснение не равно первичному нормативному источнику.'],
+    reading: [
+      'Выпуск КЭП — количество сертификатов, а не число клиентов или выручка.',
+      'Доли считаются по выпускам внутри выбранного среза; ИИТ / Госключ выделен как отдельный аналитический сегмент. Контур = СКБ Контур + Сертум-Про.',
+      'Переданные МЧД — индикатор инфраструктурной активности, а не число уникальных МЧД и не рыночная доля.'
+    ],
     sources: [
-      { name: 'Radar_Data_Mapping_MVP.xlsx', period: 'Методика MVP', checked: '24.08.2026', confirms: 'структуру, определения и канонические показатели рынка', href: 'Radar_Data_Mapping_MVP.xlsx' },
-      { name: 'datacompetitor_metrics_2026H1.xlsx', period: 'Январь–июнь 2026', checked: '24.08.2026', confirms: 'фактические показатели рынка и профилей конкурентов', href: 'datacompetitor_metrics_2026H1.xlsx' },
-      { name: 'Рейтинг выпуска КЭП', period: 'Январь–июнь 2025 и январь–июнь 2026', checked: '03.07.2026', confirms: 'объемы выпуска и концентрацию Top-10', href: 'datacompetitor_metrics_2026H1.xlsx' },
-      { name: 'Рейтинг инфраструктурных узлов МЧД', period: 'Срез на 21.06.2026', checked: '24.08.2026', confirms: 'переданные и запрошенные МЧД по узлам', href: 'datacompetitor_metrics_2026H1.xlsx' }
+      { name: 'Telegram-канал «Об ЭП и УЦ»', links: [{ label: 'Telegram ↗', href: 'https://t.me/ep_uc' }] },
+      { name: 'Telegram-канал «ЭДО для бизнеса»', links: [{ label: 'Telegram ↗', href: 'https://t.me/EDOB2B' }] },
+      { name: 'ФНС России — количество юридических лиц', links: [{ label: 'ФНС России ↗', href: 'https://www.nalog.gov.ru/rn77/related_activities/statistics_and_analytics/regstats/' }] },
+      { name: 'ФНС России — количество ИП и КФХ', links: [{ label: 'ФНС России ↗', href: 'https://www.nalog.gov.ru/rn77/related_activities/statistics_and_analytics/regstats/' }] },
+      { name: 'ФНС России — количество самозанятых / НПД', links: [{ label: 'ФНС России ↗', href: 'https://geochecki-vpd.nalog.gov.ru/self-employment' }] }
     ]
   }
 };

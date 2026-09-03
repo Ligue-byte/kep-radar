@@ -488,6 +488,7 @@ footer { background: var(--navy); color: #dce7ed; padding: 28px max(24px, calc((
 .competitor-meta .is-status strong::before { content: ''; width: 7px; height: 7px; flex: 0 0 auto; border-radius: 50%; background: var(--orange); }
 .competitor-meta a { color: var(--navy); }
 .competitor-period { margin: -14px 0 16px; color: var(--muted); font-size: 13px; }
+.market-period { margin: -14px 0 18px; color: var(--muted); font-size: 13px; font-weight: 400; }
 .competitor-kpi-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
 .competitor-kpi { min-height: 150px; padding: 21px 22px; background: var(--competitor-soft); }
 .competitor-kpi p { display: flex; align-items: center; gap: 2px; }
@@ -529,7 +530,7 @@ footer { background: var(--navy); color: #dce7ed; padding: 28px max(24px, calc((
 .positioning-label { margin: 0 0 8px; color: var(--muted); font-size: 11px; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; }
 .positioning-value .positioning-label { margin: 0 0 10px; color: var(--muted); font-size: 11px; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; }
 .positioning-value p { max-width: 900px; margin: 0; color: var(--navy); font-size: 15px; font-weight: 700; line-height: 1.45; }
-.positioning-offer-row .positioning-analysis { margin-top: 0; }
+.positioning-offer-row .positioning-analysis { margin-top: 0; padding-top: 41px; }
 .positioning-offer-row .positioning-analysis > span { margin-bottom: 10px; }
 .positioning-offer-row .positioning-analysis > b { display: block; margin: 0; color: var(--navy); font-size: 15px; font-weight: 700; line-height: 1.45; }
 .positioning-segments { display: grid; gap: 12px; }
@@ -591,7 +592,7 @@ footer { background: var(--navy); color: #dce7ed; padding: 28px max(24px, calc((
 .share-cards strong { display: block; color: var(--navy); font-size: 25px; }
 .share-cards span { color: var(--muted); font-size: 13px; }
 
-.ranking-period { margin: -16px 0 14px; color: var(--muted); font-size: 13px; }
+.ranking-period { margin-bottom: 18px; }
 .ranking-head { display: flex; align-items: center; justify-content: space-between; gap: 18px; margin-bottom: 14px; }
 .ranking-tabs { display: inline-flex; padding: 3px; background: var(--soft); border-radius: 24px; }
 .ranking-tabs button { border: 0; padding: 8px 18px; border-radius: 20px; background: transparent; color: var(--muted); font: inherit; font-size: 13px; font-weight: 700; cursor: pointer; }
@@ -726,6 +727,21 @@ footer { background: var(--navy); color: #dce7ed; padding: 28px max(24px, calc((
 .method-sources div { padding-top: 12px; border-top: 1px solid var(--line); }
 .method-sources a { color: var(--orange); }
 .method-sources p, .method-sources span { margin: 5px 0 0; color: var(--muted); font-size: 12px; }
+.compact-methodology { display: block; }
+.method-reading { max-width: 980px; margin: 0 0 30px; }
+.method-subheading { margin: 0 0 14px; color: var(--muted); font-size: 12px; font-weight: 800; letter-spacing: .08em; line-height: 1.35; text-transform: uppercase; }
+.method-reading ul { margin: 0; padding-left: 20px; }
+.method-reading li { margin-bottom: 8px; color: var(--muted); font-size: 14px; line-height: 1.48; }
+.method-sources-block h3 { margin: 0 0 14px; color: var(--muted); font-size: 12px; font-weight: 800; letter-spacing: .08em; line-height: 1.35; text-transform: uppercase; }
+.method-sources-compact { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); }
+.method-source-row { min-width: 0; padding: 9px 14px 9px 0; border-top: 1px solid var(--line); }
+.method-source-row strong { display: block; color: var(--navy); font-size: 13px; font-weight: 600; line-height: 1.35; }
+.method-source-row span { display: block; margin-top: 4px; color: var(--orange); font-size: 12px; font-weight: 600; line-height: 1.3; }
+.method-source-row a { color: var(--orange); }
+.method-source-row strong a { display: inline; color: var(--navy); font-size: 13px; font-weight: 600; text-decoration: none; }
+.method-source-row .source-arrow { display: inline; margin-left: 4px; color: var(--orange); }
+.method-source-row a:hover, .method-source-row a:focus { text-decoration: underline; }
+.method-source-row:nth-child(7):last-child { grid-column: 1 / -1; }
 
 @media (max-width: 1100px) {
   .market-hero-v2 { grid-template-columns: minmax(0, 1fr) minmax(380px, .85fr); gap: 28px; }
@@ -737,6 +753,7 @@ footer { background: var(--navy); color: #dce7ed; padding: 28px max(24px, calc((
   .journey-stage { grid-column: span 2; }
   .journey-stage:nth-child(4), .journey-stage:nth-child(5) { grid-column: span 3; }
   .signal-row { grid-template-columns: repeat(2, 1fr); }
+  .method-sources-compact { grid-template-columns: 1fr; }
   .signal-row-three .signal-card:last-child { grid-column: 1/-1; width: calc(50% - 6px); justify-self: center; }
   .competitor-meta { grid-template-columns: repeat(2, minmax(0, 1fr)); row-gap: 18px; }
   .competitor-meta > div:nth-child(odd) { padding-left: 0; border-left: 0; }
@@ -750,6 +767,7 @@ footer { background: var(--navy); color: #dce7ed; padding: 28px max(24px, calc((
 @media (max-width: 900px) {
   .market-hero-v2 { min-height: auto; grid-template-columns: 1fr; }
   .positioning-offer-row { grid-template-columns: 1fr; }
+  .positioning-offer-row .positioning-analysis { padding-top: 18px; }
   .market-share-row { grid-template-columns: 1fr; }
   .share-legend { grid-column: 1; }
   .demographics-v2 { grid-template-columns: 1fr; }
@@ -791,7 +809,8 @@ footer { background: var(--navy); color: #dce7ed; padding: 28px max(24px, calc((
 </head>
 <body>
   <div id="app"></div>
-  <script>const market = {
+  <script>history.replaceState(null, '', '#market');
+const market = {
   period: { current: 'Январь–июнь 2026', previous: 'Январь–июнь 2025', updatedAt: '24.08.2026' },
   hero: {
     eyebrow: 'РЫНОК УЦ · ЯНВАРЬ–ИЮНЬ 2026',
@@ -898,22 +917,25 @@ footer { background: var(--navy); color: #dce7ed; padding: 28px max(24px, calc((
   demographics: {
     intro: 'Демография показывает изменение потенциальной базы, а не число владельцев КЭП, клиентов УЦ или подтвержденный спрос на коммерческие сертификаты.',
     indicators: [
-      { name: 'Юридические лица', current: '3 103 619', change: '−3,9%', points: [{ date: '01.04.2024', value: '3,230 млн' }, { date: '01.04.2025', value: '3,214 млн' }, { date: '01.07.2026', value: '3 103 619' }], source: { label: 'ФНС · datacompetitor_metrics_2026H1.xlsx', href: 'datacompetitor_metrics_2026H1.xlsx' } },
-      { name: 'ИП и КФХ', current: '4 977 355', change: '+14,9%', points: [{ date: '01.04.2024', value: '4,332 млн' }, { date: '01.04.2025', value: '4,607 млн' }, { date: '01.07.2026', value: '4 977 355' }], source: { label: 'ФНС · datacompetitor_metrics_2026H1.xlsx', href: 'datacompetitor_metrics_2026H1.xlsx' } },
-      { name: 'Самозанятые / НПД', current: '16,188 млн', change: '+61,9%', points: [{ date: '08.04.2024', value: '10,0 млн' }, { date: '01.04.2025', value: '≈13,0 млн' }, { date: '01.04.2026', value: '16,188 млн' }], source: { label: 'Платформа поставки данных ФНС · НПД', href: 'https://geochecki-vpd.nalog.gov.ru/self-employment' } }
+      { name: 'Юридические лица', current: '3 103 619', change: '−3,9%', points: [{ date: '01.04.2024', value: '3,230 млн' }, { date: '01.04.2025', value: '3,214 млн' }, { date: '01.07.2026', value: '3 103 619' }], source: { label: 'ФНС России ↗', href: 'https://www.nalog.gov.ru/rn77/related_activities/statistics_and_analytics/regstats/' } },
+      { name: 'ИП и КФХ', current: '4 977 355', change: '+14,9%', points: [{ date: '01.04.2024', value: '4,332 млн' }, { date: '01.04.2025', value: '4,607 млн' }, { date: '01.07.2026', value: '4 977 355' }], source: { label: 'ФНС России ↗', href: 'https://www.nalog.gov.ru/rn77/related_activities/statistics_and_analytics/regstats/' } },
+      { name: 'Самозанятые / НПД', current: '16,188 млн', change: '+61,9%', points: [{ date: '08.04.2024', value: '10,0 млн' }, { date: '01.04.2025', value: '≈13,0 млн' }, { date: '01.04.2026', value: '16,188 млн' }], source: { label: 'ФНС России ↗', href: 'https://geochecki-vpd.nalog.gov.ru/self-employment' } }
     ],
     conclusion: 'Юридических лиц становится меньше, число ИП растет. Это изменение потенциальной клиентской базы, а не подтвержденная динамика спроса на КЭП.',
     caveat: 'Самозанятых нельзя автоматически суммировать с юридическими лицами и ИП: часть плательщиков НПД одновременно имеет статус ИП.'
   },
   methodology: {
-    segmentation: ['Государственные УЦ — ФНС и Федеральное казначейство;', 'ИИТ / Госключ — отдельный аналитический сегмент;', 'Рынок коммерческих УЦ — остальные выпуски.'],
-    kontur: 'Контур = СКБ Контур + Сертум-Про.',
-    limitations: ['количество выпусков не равно числу клиентов;', 'количество выпусков не равно выручке;', 'один клиент может иметь несколько сертификатов;', 'количество переданных МЧД не равно числу уникальных МЧД;', 'рейтинг МЧД не является рыночной долей;', 'ИИТ / Госключ выделен аналитически, а не по юридическому статусу;', 'отраслевое разъяснение не равно первичному нормативному источнику.'],
+    reading: [
+      'Выпуск КЭП — количество сертификатов, а не число клиентов или выручка.',
+      'Доли считаются по выпускам внутри выбранного среза; ИИТ / Госключ выделен как отдельный аналитический сегмент. Контур = СКБ Контур + Сертум-Про.',
+      'Переданные МЧД — индикатор инфраструктурной активности, а не число уникальных МЧД и не рыночная доля.'
+    ],
     sources: [
-      { name: 'Radar_Data_Mapping_MVP.xlsx', period: 'Методика MVP', checked: '24.08.2026', confirms: 'структуру, определения и канонические показатели рынка', href: 'Radar_Data_Mapping_MVP.xlsx' },
-      { name: 'datacompetitor_metrics_2026H1.xlsx', period: 'Январь–июнь 2026', checked: '24.08.2026', confirms: 'фактические показатели рынка и профилей конкурентов', href: 'datacompetitor_metrics_2026H1.xlsx' },
-      { name: 'Рейтинг выпуска КЭП', period: 'Январь–июнь 2025 и январь–июнь 2026', checked: '03.07.2026', confirms: 'объемы выпуска и концентрацию Top-10', href: 'datacompetitor_metrics_2026H1.xlsx' },
-      { name: 'Рейтинг инфраструктурных узлов МЧД', period: 'Срез на 21.06.2026', checked: '24.08.2026', confirms: 'переданные и запрошенные МЧД по узлам', href: 'datacompetitor_metrics_2026H1.xlsx' }
+      { name: 'Telegram-канал «Об ЭП и УЦ»', links: [{ label: 'Telegram ↗', href: 'https://t.me/ep_uc' }] },
+      { name: 'Telegram-канал «ЭДО для бизнеса»', links: [{ label: 'Telegram ↗', href: 'https://t.me/EDOB2B' }] },
+      { name: 'ФНС России — количество юридических лиц', links: [{ label: 'ФНС России ↗', href: 'https://www.nalog.gov.ru/rn77/related_activities/statistics_and_analytics/regstats/' }] },
+      { name: 'ФНС России — количество ИП и КФХ', links: [{ label: 'ФНС России ↗', href: 'https://www.nalog.gov.ru/rn77/related_activities/statistics_and_analytics/regstats/' }] },
+      { name: 'ФНС России — количество самозанятых / НПД', links: [{ label: 'ФНС России ↗', href: 'https://geochecki-vpd.nalog.gov.ru/self-employment' }] }
     ]
   }
 };
@@ -988,6 +1010,29 @@ const competitors = {
         { value: '74+', label: 'региона', source: { href: 'https://uc-osnovanie.ru/o-kompanii/' } }
       ],
       clients: { label: 'Нам доверяют', text: 'Росреестр · Аэрофлот · РоссельхозБанк · Транснефть · Ростех', source: { href: 'https://uc-osnovanie.ru/' } }
+    },
+    methodologyV2: {
+      reading: [
+        'Факты конкурента отделены от аналитических выводов Radar.',
+        'Публичное заявление конкурента не равно результату контрольной покупки.',
+        'Показатели компании в целом не равны показателям направления КЭП.'
+      ],
+      sources: [
+        { name: 'Внутренний документ «Конкурентный анализ КЭП»', links: [
+          { label: 'Google Sheets ↗', href: 'https://docs.google.com/spreadsheets/d/1DH1GR1PkLCfFp8jVYk-sDcFaSCtdHBwrp1JfqmmMwoE/edit?gid=0#gid=0' },
+          { label: 'Wiki ↗', href: 'https://wiki.skbkontur.ru/pages/viewpage.action?pageId=1029510909#id-2026.%D0%A1%D0%A1%D0%90%D0%B4%D0%BB%D1%8F%D0%9A%D0%AD%D0%9F-%D0%91%D0%BB%D0%BE%D0%BA-7%D0%9A%D0%BE%D0%BD%D0%BA%D1%83%D1%80%D0%B5%D0%BD%D1%82%D1%8B%D0%BD%D0%B0%D1%80%D1%8B%D0%BD%D0%BA%D0%B5%D0%9A%D0%AD%D0%9F' }
+        ] },
+        { name: 'Внутренний документ «КЭП дневник покупки»', links: [{ label: 'Google Sheets ↗', href: 'https://docs.google.com/spreadsheets/d/1mQyQpnhwI7PVCHVHnA_pJ2r-7yOJ5SZf_2kloaZg1d4/edit?gid=444945529#gid=444945529' }] },
+        { name: 'Telegram-канал «Об ЭП и УЦ»', links: [{ label: 'Telegram ↗', href: 'https://t.me/ep_uc' }] },
+        { name: 'Официальный сайт УЦ «Основание»', links: [{ label: 'Сайт Основания ↗', href: 'https://uc-osnovanie.ru/' }] },
+        { name: 'ФНС России — официальный реестр доверенных лиц УЦ ФНС', links: [{ label: 'ФНС России ↗', href: 'https://www.nalog.gov.ru/rn77/related_activities/ucfns/dlucfns/' }] },
+        { name: 'Контур.Фокус — АО «Аналитический Центр»', links: [{ label: 'Контур.Фокус ↗', href: 'https://focus.kontur.ru/' }] },
+        { name: 'Публичные мероприятия УЦ «Основание»', links: [
+          { label: 'УЦ «Основание» ↗', href: 'https://t.me/ucosnovanie/1714' },
+          { label: 'PKI-Форум ↗', href: 'https://pki-forum.ru/program' }
+        ] },
+        { name: 'Публичные отзывы об УЦ «Основание»', links: [] }
+      ]
     },
     marketComparison: {
       period: 'Янв–июнь 2025 → Янв–июнь 2026',
@@ -1818,23 +1863,24 @@ function renderMarket() {
   const growth = `<div class="growth-chart">${market.konturPosition.growth.map((item) => `<div class="growth-row ${esc(item.id)}"><p>${esc(item.label)}</p><div><i style="width:${item.value / growthMax * 100}%"></i></div><b>${esc(item.display)}</b></div>`).join('')}</div>`;
   const shares = `<div class="share-cards">${market.konturPosition.shares.map((item) => `<article><p>${esc(item.title)}</p><strong>${esc(item.values)}</strong><span>${esc(item.delta)}</span></article>`).join('')}</div>`;
 
-  const ranking = `<p class="ranking-period">Январь–июнь 2026 к январю–июнь 2025</p><div class="ranking-head"><div class="ranking-tabs" role="group" aria-label="Срез рейтинга"><button class="active" type="button" data-ranking="all">Все</button><button type="button" data-ranking="commercial">Коммерческие</button></div><div class="ranking-meta"><b data-ranking-top10>${esc(market.ranking.top10)}</b>${info(market.ranking.info, 'Как читать рейтинг')}</div></div><div class="ranking-table"><table><thead><tr><th>№</th><th>Игрок</th><th>Объем</th><th>Доля</th><th>Динамика</th></tr></thead><tbody data-ranking-body>${renderRankingRows()}</tbody></table></div>`;
+  const comparisonPeriod = 'Сравнение: Янв–июнь 2025 → Янв–июнь 2026';
+  const ranking = `<p class="market-period ranking-period">${comparisonPeriod}</p><div class="ranking-head"><div class="ranking-tabs" role="group" aria-label="Срез рейтинга"><button class="active" type="button" data-ranking="all">Все</button><button type="button" data-ranking="commercial">Коммерческие</button></div><div class="ranking-meta"><b data-ranking-top10>${esc(market.ranking.top10)}</b>${info(market.ranking.info, 'Как читать рейтинг')}</div></div><div class="ranking-table"><table><thead><tr><th>№</th><th>Игрок</th><th>Объем</th><th>Доля</th><th>Динамика</th></tr></thead><tbody data-ranking-body>${renderRankingRows()}</tbody></table></div>`;
 
   const mchdMax = market.mchd.transferred[0].value;
   const mchdTotal = market.mchd.transferred.reduce((sum, item) => sum + item.value, market.mchd.portalFnsValue);
-  const mchd = `<p class="section-note">${esc(market.mchd.intro)}</p><div class="mchd-summary-v2"><article><p>Контур: передано на хранение</p><strong>${esc(market.mchd.konturTransferred)} МЧД</strong><small>Суммарно по узлам СКБ Контур и Сертум-Про.</small></article><article><p>Запрошено из реестра</p><strong>${esc(market.mchd.konturRequested)} МЧД</strong></article></div><div class="mchd-bars"><div class="mchd-row mchd-header"><span></span><p>Узел</p><div></div><b>Передано</b><strong>Доля*</strong></div>${market.mchd.transferred.map((item, index) => `<div class="mchd-row ${item.accent ? 'is-kontur' : ''}"><span>${index + 1}</span><p>${linkTo(item, item.shortName)}</p><div><i style="width:${item.value / mchdMax * 100}%"></i></div><b>${item.value.toLocaleString('ru-RU')}</b><strong class="mchd-share">${String((item.value / mchdTotal * 100).toFixed(1)).replace('.', ',')}%</strong></div>`).join('')}</div>${renderRadarAnalysis(market.mchd.conclusion)}<p class="mchd-footnote">* Доля рассчитана от общего объема ${mchdTotal.toLocaleString('ru-RU')} МЧД: сумма по десяти узлам рейтинга и ${esc(market.mchd.portalFns)} МЧД, отдельно загруженных через портал ФНС.</p>`;
+  const mchd = `<p class="market-period">Срез на июнь 2026</p><p class="section-note">${esc(market.mchd.intro)}</p><div class="mchd-summary-v2"><article><p>Контур: передано на хранение</p><strong>${esc(market.mchd.konturTransferred)} МЧД</strong><small>Суммарно по узлам СКБ Контур и Сертум-Про.</small></article><article><p>Запрошено из реестра</p><strong>${esc(market.mchd.konturRequested)} МЧД</strong></article></div><div class="mchd-bars"><div class="mchd-row mchd-header"><span></span><p>Узел</p><div></div><b>Передано</b><strong>Доля*</strong></div>${market.mchd.transferred.map((item, index) => `<div class="mchd-row ${item.accent ? 'is-kontur' : ''}"><span>${index + 1}</span><p>${linkTo(item, item.shortName)}</p><div><i style="width:${item.value / mchdMax * 100}%"></i></div><b>${item.value.toLocaleString('ru-RU')}</b><strong class="mchd-share">${String((item.value / mchdTotal * 100).toFixed(1)).replace('.', ',')}%</strong></div>`).join('')}</div>${renderRadarAnalysis(market.mchd.conclusion)}<p class="mchd-footnote">* Доля рассчитана от общего объема ${mchdTotal.toLocaleString('ru-RU')} МЧД: сумма по десяти узлам рейтинга и ${esc(market.mchd.portalFns)} МЧД, отдельно загруженных через портал ФНС.</p>`;
 
   const signals = `<div class="signal-row signal-row-three">${market.signals.slice(0, 3).map((item, index) => renderSignalCard(item, index, 'first')).join('')}</div><div class="signal-panel" data-signal-panel="first" hidden></div><div class="signal-row signal-row-two">${market.signals.slice(3).map((item, index) => renderSignalCard(item, index + 3, 'second')).join('')}</div><div class="signal-panel" data-signal-panel="second" hidden></div>`;
 
   const teamConclusions = `<div class="team-conclusions">${market.conclusions.map((item, index) => `<article class="team-card ${item.placeholder ? 'placeholder' : ''}"><span>${String(index + 1).padStart(2, '0')}</span><h3>${esc(item.title)}</h3>${item.placeholder ? `<p>${esc(item.text)}</p>` : `<p><b>Основание.</b> ${esc(item.fact)}</p><p><b>Значение.</b> ${esc(item.implication)}</p>`}</article>`).join('')}</div>`;
 
-  const demographics = `<details class="fold-section"><summary><span><span class="eyebrow">ДЕМОГРАФИЯ ПОТЕНЦИАЛЬНОГО СПРОСА</span><strong>Как меняется потенциальная клиентская база</strong></span><i>Открыть ↓</i></summary><div class="fold-content"><p class="section-note">${esc(market.demographics.intro)}</p><div class="demographics-v2">${market.demographics.indicators.map((item) => `<article><h3>${esc(item.name)}</h3><strong>${esc(item.current)}</strong><span class="trend-change ${item.change.startsWith('+') ? 'positive' : 'negative'}">${esc(item.change)} за весь период</span><ol>${item.points.map((point) => `<li><time>${esc(point.date)}</time><b>${esc(point.value)}</b></li>`).join('')}</ol><p>Источник: ${externalLink(item.source)}</p></article>`).join('')}</div>${renderRadarAnalysis(market.demographics.conclusion)}<p class="method-note">${esc(market.demographics.caveat)}</p></div></details>`;
+  const demographics = `<details class="fold-section"><summary><span><span class="eyebrow">ДЕМОГРАФИЯ ПОТЕНЦИАЛЬНОГО СПРОСА</span><strong>Как меняется потенциальная клиентская база</strong></span><i>Открыть ↓</i></summary><div class="fold-content"><p class="section-note">${esc(market.demographics.intro)}</p><div class="demographics-v2">${market.demographics.indicators.map((item) => `<article><h3>${esc(item.name)}</h3><strong>${esc(item.current)}</strong><span class="trend-change ${item.change.startsWith('+') ? 'positive' : 'negative'}">${esc(item.change)} за весь период</span><ol>${item.points.map((point) => `<li><time>${esc(point.date)}</time><b>${esc(point.value)}</b></li>`).join('')}</ol><p>${externalLink(item.source)}</p></article>`).join('')}</div>${renderRadarAnalysis(market.demographics.conclusion)}<p class="method-note">${esc(market.demographics.caveat)}</p></div></details>`;
 
-  const methodology = `<details class="fold-section methodology-fold"><summary><span><span class="eyebrow">МЕТОДИКА И ИСТОЧНИКИ</span><strong>Как читать показатели</strong></span><i>Открыть ↓</i></summary><div class="fold-content methodology-grid"><article><h3>Сегментация</h3><ul>${market.methodology.segmentation.map((item) => `<li>${esc(item)}</li>`).join('')}</ul><h3>Контур</h3><p>${esc(market.methodology.kontur)}</p></article><article><h3>Ограничения</h3><ul>${market.methodology.limitations.map((item) => `<li>${esc(item)}</li>`).join('')}</ul></article><article class="method-sources"><h3>Источники</h3>${market.methodology.sources.map((source) => `<div><b>${externalLink(source)}</b><p>${esc(source.period)} · проверено ${esc(source.checked)}</p><span>Подтверждает: ${esc(source.confirms)}.</span></div>`).join('')}</article></div></details>`;
+  const methodology = renderCompactMethodology(market.methodology);
 
   layout(`<section class="hero market-hero-v2"><div class="market-hero-copy"><p class="eyebrow">${esc(market.hero.eyebrow)}</p><h1>${esc(market.hero.title)}</h1><p class="lead">${esc(market.hero.text)}</p><div class="hero-conclusion"><b>${esc(market.hero.conclusion)}</b></div></div><div class="hero-cascade">${heroCards}</div></section>
     ${section('СТРУКТУРА РЫНКА', 'Что обеспечило рост рынка', `<div class="structure-visual">${structureBars}</div>${renderRadarAnalysis(market.structure.conclusion)}`, 'market-section')}
-    ${section('КОНТУР НА РЫНКЕ', 'Динамика выпуска и доли', `${growth}${shares}${renderRadarAnalysis(market.konturPosition.conclusion)}`, 'market-section')}
+    ${section('КОНТУР НА РЫНКЕ', 'Динамика выпуска и доли', `<p class="market-period">${comparisonPeriod}</p>${growth}${shares}${renderRadarAnalysis(market.konturPosition.conclusion)}`, 'market-section')}
     ${section('ИГРОКИ РЫНКА', 'Как меняется рынок', ranking, 'market-section ranking-section')}
     ${section('МЧД', 'Где сосредоточена активность инфраструктуры МЧД', mchd, 'market-section')}
     <section class="market-section signals-section"><div class="section-heading"><div><p class="eyebrow">СИГНАЛЫ РЫНКА</p><h2>Что меняется в регуляторике и у конкурентов</h2></div><p>Актуально на ${esc(market.period.updatedAt)}</p></div>${signals}</section>
@@ -2068,6 +2114,7 @@ function renderCompetitorMchd(competitor) {
 function renderOsnovaniePositioning(competitor) {
   const data = competitor.positioningV2;
   if (!data) return renderPositioning(competitor);
+  const differentiation = data.value.differentiation.replace(/^Отстройка:\s*/i, '').replace(/^\p{Ll}/u, (letter) => letter.toLocaleUpperCase('ru-RU'));
   const segmentCount = Math.max(1, Math.min(data.segments.length, 4));
   const scenarioCount = Math.max(1, Math.min(data.scenarios.length, 3));
   const segments = data.segments.map((item) => `<article><h4>${esc(item.title)}</h4><p>${esc(item.text)}${item.note ? ` ${esc(item.note)}` : ''}</p></article>`).join('');
@@ -2076,7 +2123,7 @@ function renderOsnovaniePositioning(competitor) {
   const trust = data.trust.map((item) => `<article><strong>${esc(item.value)}</strong><p>${esc(item.label)}</p></article>`).join('');
   return section('КОНКУРЕНТНОЕ ПРЕДЛОЖЕНИЕ', 'Кому продает и чем привлекает', `
     <div class="positioning-intro"><h3>Позиционирование</h3><p>${esc(data.positioning.text)}</p></div>
-    <div class="positioning-offer-row"><div class="positioning-value"><p class="positioning-label">ЦЕННОСТНОЕ ПРЕДЛОЖЕНИЕ</p><p>${esc(data.value.text)}</p></div>${renderRadarAnalysis(data.value.differentiation.replace(/^Отстройка:\s*/i, ''), 'positioning-analysis')}</div>
+    <div class="positioning-offer-row"><div class="positioning-value"><p class="positioning-label">ЦЕННОСТНОЕ ПРЕДЛОЖЕНИЕ</p><p>${esc(data.value.text)}</p></div>${renderRadarAnalysis(differentiation, 'positioning-analysis')}</div>
     <h3 class="competitor-subheading">Целевые сегменты</h3><div class="positioning-segments positioning-segments-${segmentCount}">${segments}</div>
     <h3 class="competitor-subheading">Выделенные сценарии</h3><div class="positioning-scenarios positioning-scenarios-${scenarioCount}">${scenarios}</div>
     <div class="positioning-trust-module"><h3 class="positioning-trust-heading">Преимущества и аргументы доверия</h3><div class="positioning-trust"><div class="positioning-advantages"><h4>Заявленные преимущества</h4>${advantages}</div><div class="positioning-proof"><h4>Аргументы доверия</h4><div class="positioning-proof-grid">${trust}</div><div class="positioning-clients"><strong>${esc(data.clients.label)}</strong><p>${esc(data.clients.text)}</p></div></div></div></div>`);
@@ -2167,7 +2214,7 @@ function renderOsnovanie(competitor) {
     ${renderProduct(competitor)}
     ${renderPresenceV2(competitor, 'competitor-zone competitor-zone-presence')}
     ${renderCompetitorMchd(competitor)}
-    ${competitorMethodologyFold()}</div>`, 'competitor');
+    ${competitorMethodologyFold(competitor)}</div>`, 'competitor');
 }
 
 function renderCompetitor(competitor) {
@@ -2198,8 +2245,25 @@ function methodology() {
   return section('Методика', 'Как читать данные', `<ul class="methodology"><li>Выпуск КЭП не равен числу клиентов или выручке.</li><li>Клиентская база и выручка показаны только с указанием масштаба: УЦ, компания или экосистема.</li><li>Переданные МЧД — показатель инфраструктурной активности, а не размер рынка.</li><li>Витринные обещания и фактический опыт контрольной покупки разделены.</li></ul>`);
 }
 
-function competitorMethodologyFold() {
-  return `<section class="collapsible-section"><details class="fold-section methodology-fold"><summary><span><span class="eyebrow">МЕТОДИКА И ИСТОЧНИКИ</span><strong>Как читать показатели</strong></span><i>Открыть ↓</i></summary><div class="fold-content"></div></details></section>`;
+function renderCompactMethodology(data) {
+  const sourceRows = (data.sources ?? [])
+    .filter((source) => source.links?.length > 0)
+    .map((source) => {
+      if (source.links.length === 1) {
+        const link = source.links[0];
+        return `<div class="method-source-row"><strong><a href="${esc(link.href)}" target="_blank" rel="noreferrer">${esc(source.name)} <span class="source-arrow">↗</span></a></strong></div>`;
+      }
+      return `<div class="method-source-row"><strong>${esc(source.name)}</strong><span>${source.links.map((link) => externalLink(link)).join(' · ')}</span></div>`;
+    })
+    .join('');
+  return `<section class="collapsible-section"><details class="fold-section methodology-fold"><summary><span><span class="eyebrow">ИСТОЧНИКИ И МЕТОДИКА</span><strong>Как читать данные и откуда информация</strong></span><i>Открыть ↓</i></summary><div class="fold-content compact-methodology"><div class="method-reading"><p class="method-subheading">ИНТЕРПРЕТАЦИЯ ПОКАЗАТЕЛЕЙ</p><ul>${(data.reading ?? []).map((item) => `<li>${esc(item)}</li>`).join('')}</ul></div><div class="method-sources-block"><h3>ИСТОЧНИКИ</h3><div class="method-sources-compact">${sourceRows}</div></div></div></details></section>`;
+}
+
+function competitorMethodologyFold(competitor) {
+  return renderCompactMethodology(competitor.methodologyV2 ?? {
+    reading: ['Факты конкурента отделены от аналитических выводов Radar.', 'Публичное заявление конкурента не равно результату контрольной покупки.', 'Показатели компании в целом не равны показателям направления КЭП.'],
+    sources: []
+  });
 }
 
 function render(resetScroll = false) {

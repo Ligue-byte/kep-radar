@@ -15,7 +15,10 @@ const inlineModule = (source) => source
   .replace(/^import[^;]+;\s*/gm, '')
   .replace(/\bexport\s+/g, '');
 
-const script = `${inlineModule(market)}\n${inlineModule(competitors)}\n${inlineModule(main)}`
+// The market standalone preview is an entry point of its own.  Always reset
+// a hash left by a previous in-app navigation so reopening this file starts
+// on the market page rather than on a competitor route.
+const script = `history.replaceState(null, '', '#market');\n${inlineModule(market)}\n${inlineModule(competitors)}\n${inlineModule(main)}`
   .replaceAll('./src/assets/competitors/osnovanie.png', `data:image/png;base64,${osnovanieLogo.toString('base64')}`)
   .replace(/<\/script/gi, '<\\/script');
 
