@@ -418,7 +418,7 @@ function competitorEventDetails(event, group) {
   return `<div class="signal-panel-content"><div>
     <h3>${esc(event.title)}</h3>
     <p>${esc(event.details)}</p>
-    ${event.caveat ? `<p><b>Оговорка.</b> ${esc(event.caveat)}</p>` : ''}
+    ${event.caveat ? `<p><b>Важно учитывать.</b> ${esc(event.caveat)}</p>` : ''}
     ${event.whyItMatters ? `<p><b>Почему важно.</b> ${esc(event.whyItMatters)}</p>` : ''}
   </div><div class="signal-panel-sources">
     ${primarySource ? `<p>Основной источник</p>${externalLink(primarySource)}` : ''}
