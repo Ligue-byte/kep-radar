@@ -184,8 +184,7 @@ td a { color: var(--navy); font-weight: 700; }
 .commercial-strip { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin-top: 14px; }
 .commercial-strip p { margin: 0; padding: 18px; background: var(--soft-blue); font-size: 14px; }
 
-.product-subheading { margin-top: 34px; }
-.product-subheading:first-child { margin-top: 0; }
+.product-subheading { margin-top: 42px; }
 .product-note { margin: -8px 0 18px; }
 .product-card-grid { display: grid; gap: 12px; }
 .product-card-grid-3 { grid-template-columns: repeat(3, 1fr); }
@@ -218,14 +217,20 @@ td a { color: var(--navy); font-weight: 700; }
 .product-detail-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 18px; margin-bottom: 16px; }
 .product-detail-head h4 { margin: 0; color: var(--navy); font-size: 21px; }
 .product-tariff-table table { table-layout: fixed; background: white; }
+.product-tariff-table th, .product-tariff-table td { vertical-align: middle; }
 .product-tariff-table th:nth-child(1), .product-tariff-table td:nth-child(1) { width: 24%; }
 .product-tariff-table th:nth-child(2), .product-tariff-table td:nth-child(2) { width: 18%; white-space: nowrap; }
-.product-tariff-table p { margin: 0 0 4px; color: var(--muted); font-size: 13px; }
-.product-tariff-table p:last-child { margin-bottom: 0; }
+.product-tariff-table th:nth-child(3), .product-tariff-table td:nth-child(3) { white-space: normal; text-align: left; }
+.product-addons-summary { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 14px; padding: 12px 0; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+.product-addons-summary p { min-width: 0; margin: 0; color: var(--muted); font-size: 14px; line-height: 1.4; }
+.product-addons-summary .secondary-action { flex: none; }
+.product-addons { display: flow-root; }
+.product-addon-panel { margin-top: 12px; }
+.product-addon-panel[hidden] { display: none; }
 .promo-grid { display: grid; gap: 12px; }
 .promo-grid-3 { grid-template-columns: repeat(3, 1fr); }
 .promo-grid-2 { grid-template-columns: repeat(2, 1fr); }
-.promo-grid-1 { grid-template-columns: minmax(280px, 620px); }
+.promo-grid-1 { grid-template-columns: 1fr; }
 .promo-grid article { padding: 21px 22px; background: var(--competitor-soft); border: 1px solid transparent; }
 .promo-grid span { color: var(--muted); font-size: 11px; font-weight: 800; letter-spacing: .08em; }
 .promo-grid h4 { margin: 10px 0 8px; color: var(--navy); font-size: 20px; line-height: 1.2; }
@@ -435,9 +440,13 @@ footer { background: var(--navy); color: #dce7ed; padding: 28px max(24px, calc((
 .hero-card.kontur .hero-card-metrics > b { color: white; }
 .hero-card.kontur .info-tip [role="tooltip"] { right: calc(100% + 10px); left: auto; top: 50%; bottom: auto; width: 260px; transform: translateY(-50%); }
 
-.info-tip { position: relative; display: inline-grid; vertical-align: 2px; margin-left: 7px; outline: none; }
+.info-inline { display: inline-flex; align-items: center; gap: 7px; }
+.info-tip { position: relative; display: inline-flex; flex: 0 0 auto; margin: 0; outline: none; }
 .info-tip > span:first-child { display: grid; place-items: center; width: 17px; height: 17px; border: 1px solid currentColor; border-radius: 50%; font-size: 10px; font-style: normal; font-weight: 800; opacity: .75; cursor: help; }
 .info-tip [role="tooltip"] { position: absolute; z-index: 30; left: 50%; bottom: calc(100% + 9px); width: 290px; padding: 11px 13px; transform: translateX(-50%); background: #fff; border: 1px solid var(--line); box-shadow: 0 12px 35px #12395524; color: var(--ink); font-size: 12px; font-weight: 400; line-height: 1.4; text-align: left; text-transform: none; letter-spacing: 0; visibility: hidden; opacity: 0; pointer-events: none; }
+.info-tip [role="tooltip"] a { color: var(--ink); text-decoration: underline; }
+.info-tip [role="tooltip"] a { white-space: nowrap; }
+.info-tip [role="tooltip"] .source-arrow { color: var(--ink); }
 .info-tip:hover [role="tooltip"], .info-tip:focus [role="tooltip"] { visibility: visible; opacity: 1; pointer-events: auto; }
 
 .market-section { padding: 58px 0; }
@@ -452,8 +461,9 @@ footer { background: var(--navy); color: #dce7ed; padding: 28px max(24px, calc((
 .segment.iit, .share-legend i.iit, .waterfall-item.iit i { background: #d99a42; }
 .segment.commercial, .share-legend i.commercial, .waterfall-item.commercial i { background: #245c70; }
 .share-legend { grid-column: 2; display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
-.share-legend p { display: grid; grid-template-columns: 10px 1fr; gap: 3px 7px; margin: 0; color: var(--muted); font-size: 12px; }
-.share-legend i { grid-row: 1/3; width: 8px; height: 8px; margin-top: 4px; border-radius: 50%; }
+.share-legend p { display: grid; grid-template-columns: 10px minmax(0, 1fr); gap: 3px 7px; align-items: start; margin: 0; color: var(--muted); font-size: 12px; }
+.share-legend i { grid-column: 1; grid-row: 1; width: 8px; height: 8px; margin-top: 4px; border-radius: 50%; }
+.share-legend span, .share-legend b, .share-legend em { grid-column: 2; }
 .share-legend b { color: var(--navy); font-size: 12px; }
 .share-legend em { grid-column: 2; display: block; color: var(--navy); font-size: 12px; font-style: normal; font-weight: 700; }
 .waterfall { min-height: 230px; margin: 34px 0 24px; padding: 20px 18px 0; display: grid; grid-template-columns: repeat(5, 1fr); gap: 12px; align-items: end; background: var(--soft); border-bottom: 1px solid #bfc9cf; }
@@ -472,11 +482,15 @@ footer { background: var(--navy); color: #dce7ed; padding: 28px max(24px, calc((
 .competitor-logo { position: absolute; top: 44px; right: 0; display: block; width: 80px; height: 80px; }
 .competitor-logo img { display: block; width: 100%; height: 100%; object-fit: contain; object-position: center; }
 .competitor-hero-v2 .back { margin-bottom: 24px; }
-.competitor-hero-main { display: grid; grid-template-columns: minmax(0, 1fr) 130px; gap: 24px; align-items: center; }
-.competitor-hero-v2 .competitor-logo { position: static; width: 130px; height: 130px; justify-self: end; transform: translateY(30px); }
-.competitor-hero-v2 .competitor-logo.is-symbol { overflow: hidden; }
-.competitor-hero-v2 .competitor-logo.is-symbol img { width: 694px; height: 486px; max-width: none; transform: translate(-49px, -176px); }
-.competitor-hero-v2 h1 { margin-bottom: 20px; font-size: clamp(42px, 4.5vw, 60px); line-height: 1.02; }
+.competitor-hero-main { display: block; }
+.competitor-hero-title-row { position: relative; min-height: 0; padding-right: 244px; }
+.competitor-hero-title-row h1 { margin-bottom: 0; }
+.competitor-hero-v2 .competitor-logo { position: absolute; top: 50%; right: 0; width: 220px; height: 130px; display: flex; align-items: center; justify-content: flex-end; transform: translateY(-50%); overflow: visible; }
+.competitor-hero-v2 .competitor-logo img { width: auto; height: auto; max-width: 100%; max-height: 100%; object-fit: contain; object-position: center right; }
+.competitor-hero-v2 .competitor-logo.is-symbol img { max-width: 96px; max-height: 96px; }
+.competitor-hero-v2 .competitor-logo.is-full img { max-width: 200px; max-height: 80px; }
+.competitor-hero-v2 h1 { margin-bottom: 0; font-size: clamp(42px, 4.5vw, 60px); line-height: 1.02; }
+.competitor-hero-title-row { margin-bottom: 20px; }
 .competitor-hero-v2 .lead { max-width: 880px; margin: 0; }
 .competitor-meta { width: 100%; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 0; margin-top: 24px; padding: 19px 22px; background: var(--competitor-soft); }
 .competitor-meta > div { min-width: 0; padding: 0 20px; }
@@ -484,15 +498,13 @@ footer { background: var(--navy); color: #dce7ed; padding: 28px max(24px, calc((
 .competitor-meta > div + div { border-left: 1px solid #cbd9df; }
 .competitor-meta p, .competitor-kpi p, .competitor-scale-grid p { margin: 0 0 10px; color: var(--muted); font-size: 13px; }
 .competitor-meta strong { color: var(--navy); font-size: 15px; line-height: 1.35; }
-.competitor-meta .is-status strong { display: inline-flex; align-items: center; gap: 8px; }
-.competitor-meta .is-status strong::before { content: ''; width: 7px; height: 7px; flex: 0 0 auto; border-radius: 50%; background: var(--orange); }
+.competitor-meta .is-status strong { display: inline-flex; align-items: flex-start; gap: 8px; }
+.competitor-meta .is-status strong::before { content: ''; width: 7px; height: 7px; flex: 0 0 auto; margin-top: 6px; border-radius: 50%; background: var(--orange); }
 .competitor-meta a { color: var(--navy); }
 .competitor-period { margin: -14px 0 16px; color: var(--muted); font-size: 13px; }
 .market-period { margin: -14px 0 18px; color: var(--muted); font-size: 13px; font-weight: 400; }
 .competitor-kpi-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
 .competitor-kpi { min-height: 150px; padding: 21px 22px; background: var(--competitor-soft); }
-.competitor-kpi p { display: flex; align-items: center; gap: 2px; }
-.competitor-kpi .info-tip { flex: none; }
 .competitor-kpi strong { display: block; color: var(--navy); font-size: clamp(23px, 2.3vw, 31px); line-height: 1.1; letter-spacing: -.045em; white-space: nowrap; }
 .competitor-kpi small { display: block; margin-top: 13px; color: var(--muted); font-size: 13px; }
 .competitor-kpi.is-primary { background: var(--navy); }
@@ -503,11 +515,16 @@ footer { background: var(--navy); color: #dce7ed; padding: 28px max(24px, calc((
 .competitor-growth h3 { margin: 0 0 20px; color: var(--navy); font-size: 23px; }
 .competitor-subheading { margin: 32px 0 20px; color: var(--navy); font-size: 23px; }
 .competitor-growth .growth-chart { max-width: 980px; }
+.competitor-growth .growth-row.competitor i,
 .competitor-growth .growth-row.osnovanie i { background: var(--competitor); }
 .competitor-scale-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0; background: var(--soft); border: 1px solid var(--line); }
+.competitor-scale-grid-1 { grid-template-columns: minmax(0, 1fr); }
+.competitor-scale-grid-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 .competitor-scale-grid article { min-height: 118px; padding: 18px 22px; background: transparent; border: 0; }
 .competitor-scale-grid article + article { border-left: 1px solid var(--line); }
 .competitor-scale-grid strong { display: block; color: var(--navy); font-size: 25px; letter-spacing: -.035em; }
+.competitor-scale-values { display: flex; justify-content: flex-start; gap: 48px; align-items: flex-start; }
+.competitor-scale-values strong small { display: block; margin-top: 5px; font-size: 12px; font-weight: 600; letter-spacing: 0; }
 .competitor-scale-grid small { display: block; margin-top: 8px; color: var(--muted); font-size: 13px; }
 .competitor-scale-grid a { color: var(--navy); }
 
@@ -555,6 +572,7 @@ footer { background: var(--navy); color: #dce7ed; padding: 28px max(24px, calc((
 .positioning-scenarios-1 { grid-template-columns: minmax(0, 420px); }
 .positioning-scenarios-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 .positioning-scenarios-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.positioning-scenarios-4 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
 .positioning-scenarios article { padding: 16px 18px; background: var(--competitor-soft); }
 .positioning-scenarios h4 { margin-bottom: 7px; font-size: 16px; }
 .positioning-scenarios p { font-size: 14px; line-height: 1.4; }
@@ -571,8 +589,11 @@ footer { background: var(--navy); color: #dce7ed; padding: 28px max(24px, calc((
 .positioning-advantages article p { margin: 0; color: var(--muted); font-size: 14px; line-height: 1.4; }
 .compact-source-list { display: flex; flex-wrap: wrap; gap: 12px; }
 .positioning-proof-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+.positioning-proof-grid-1 { grid-template-columns: minmax(0, 1fr); }
+.positioning-proof-grid-3 article:last-child { grid-column: 1 / -1; }
 .positioning-proof-grid article { min-height: 88px; padding: 18px 18px 16px; background: var(--navy); }
 .positioning-proof-grid strong { display: block; color: white; font-size: 28px; letter-spacing: -.04em; line-height: 1.1; }
+.positioning-proof-grid .info-tip [role="tooltip"] { right: auto; left: 50%; transform: translateX(-50%); }
 .positioning-proof-grid p { margin: 8px 0 0; color: #dce7ed; font-size: 12px; line-height: 1.3; }
 .positioning-clients { margin-top: 12px; padding: 14px 16px; background: white; }
 .positioning-clients strong { display: block; color: var(--orange); font-size: 11px; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; }
@@ -679,6 +700,8 @@ footer { background: var(--navy); color: #dce7ed; padding: 28px max(24px, calc((
 .competitor-page .journey-stage .secondary-action { margin-top: auto; }
 .competitor-page .signal-actions .secondary-action { margin-left: -10px; }
 .competitor-events-more { margin-top: 12px; }
+.competitor-events-more .signal-card { min-height: 0; }
+.competitor-events-more .signal-actions { margin-top: 18px; padding-top: 0; }
 .competitor-events-toggle, .presence-more-toggle { margin-top: 16px; }
 .presence-more { margin-top: 14px; }
 .signal-actions a, .signal-panel a { color: var(--orange); font-size: 13px; font-weight: 700; }
@@ -759,6 +782,7 @@ footer { background: var(--navy); color: #dce7ed; padding: 28px max(24px, calc((
   .competitor-meta > div:nth-child(odd) { padding-left: 0; border-left: 0; }
   .positioning-segments { grid-template-columns: repeat(2, 1fr); }
   .positioning-segments-1, .positioning-scenarios-1 { grid-template-columns: minmax(0, 420px); }
+  .positioning-scenarios-2, .positioning-scenarios-3, .positioning-scenarios-4 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .positioning-proof-grid { grid-template-columns: repeat(2, 1fr); }
   .share-legend { gap: 8px; }
   .share-legend p { font-size: 11px; }
@@ -796,6 +820,10 @@ footer { background: var(--navy); color: #dce7ed; padding: 28px max(24px, calc((
 }
 
 @media (max-width: 680px) {
+  .competitor-hero-title-row { display: flex; flex-direction: column; align-items: flex-start; gap: 18px; padding-right: 0; }
+  .competitor-hero-v2 .competitor-logo { position: static; width: 100%; height: auto; justify-self: start; justify-content: flex-start; transform: none; }
+  .competitor-hero-v2 .competitor-logo.is-symbol img { max-width: 88px; max-height: 88px; }
+  .competitor-hero-v2 .competitor-logo.is-full img { max-width: 180px; max-height: 70px; }
   .journey-context { align-items: flex-start; flex-direction: column; }
   .journey-detail-content { grid-template-columns: 1fr; }
   .presence-experts { grid-template-columns: 1fr; }
@@ -948,7 +976,7 @@ const competitors = {
     shortName: 'Основание',
     eventsName: 'Основания',
     brandName: 'УЦ «Основание»',
-    logo: { src: 'data:image/png;base64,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', alt: 'Логотип УЦ «Основание»', variant: 'symbol' },
+    logo: { src: 'data:image/png;base64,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', alt: 'Логотип УЦ «Основание»', variant: 'symbol' },
     checkedAt,
     hero: {
       eyebrow: 'ПРОФИЛЬ КОНКУРЕНТА',
@@ -1039,7 +1067,7 @@ const competitors = {
       kpis: [
         { label: 'Выпущено КЭП', value: '207 тыс. → 235 тыс.', note: '+28 тыс.', info: 'Количество квалифицированных сертификатов, выпущенных УЦ за период.' },
         { label: 'Место среди всех УЦ', value: '№ 8 → № 9', note: '−1 позиция', info: 'Рейтинг по количеству выпущенных КЭП среди государственных и коммерческих УЦ.' },
-        { label: 'Доля среди коммерческих УЦ', value: '≈6,4% → ≈6,5%', note: 'практически без изменений', info: 'Доля выпуска Основания в совокупном выпуске коммерческих УЦ.' }
+        { label: 'Доля среди коммерческих УЦ', value: '≈6,4% → ≈6,5%', note: '+0,05 п.п.', info: 'Доля выпуска Основания в совокупном выпуске коммерческих УЦ.' }
       ],
       growth: [
         { label: 'Основание', value: 13.5, display: '+13,5%', id: 'osnovanie' },
@@ -1410,12 +1438,94 @@ const competitors = {
     shortName: 'Тензор / Saby',
     brandName: 'УЦ «Тензор» / Saby',
     checkedAt,
+    logo: { src: './src/assets/competitors/tenzor-normalized.png', alt: 'Логотип Тензор', variant: 'full' },
+    eventsName: 'Тензора',
+    hero: {
+      eyebrow: 'ПРОФИЛЬ КОНКУРЕНТА',
+      summary: 'Экосистемный УЦ: КЭП и МЧД встроены в Saby и используются как часть бизнес-процессов клиента, а не как отдельные сервисы.',
+      info: { text: 'Saby — экосистема бизнес-сервисов Тензора.', source: { label: 'Saby ↗', href: 'https://saby.ru/' } }
+    },
     profile: [
       { label: 'Юридическое лицо', value: 'ООО «Компания „Тензор“»' },
       { label: 'ИНН', value: '7605016030' },
-      { label: 'Сайт', value: 'uc-tensor.ru', href: 'https://uc-tensor.ru/' },
-      { label: 'Доверенное лицо УЦ ФНС', value: 'Нет' }
+      { label: 'Сайт', value: 'tensor.ru/uc', href: 'https://tensor.ru/uc' },
+      { label: 'Доверенное лицо УЦ ФНС', value: 'Не является доверенным лицом УЦ ФНС', source: 'https://www.nalog.gov.ru/rn77/related_activities/ucfns/dlucfns/' }
     ],
+    marketComparison: {
+      period: 'Янв–июнь 2025 → Янв–июнь 2026',
+      kpis: [
+        { label: 'Выпущено КЭП', value: '206 тыс. → 239 тыс.', note: '+33 тыс.', info: 'Количество квалифицированных сертификатов, выпущенных УЦ за период.' },
+        { label: 'Место среди всех УЦ', value: '№ 9 → № 8', note: '+1 позиция', info: 'Рейтинг по количеству выпущенных КЭП среди государственных и коммерческих УЦ.' },
+        { label: 'Доля среди коммерческих УЦ', value: '≈6,4% → ≈6,6%', note: '+0,2 п.п.', info: 'Доля выпуска Тензора в совокупном выпуске коммерческих УЦ.' }
+      ],
+      growth: [
+        { label: 'Тензор', value: 16, display: '+16,0%', id: 'competitor' },
+        { label: 'Коммерческие УЦ', value: 12.7, display: '+12,7%', id: 'commercial' },
+        { label: 'Контур', value: 8.5, display: '+8,5%', id: 'kontur' }
+      ],
+      conclusion: 'Выпуск Тензора растет быстрее совокупного выпуска коммерческих УЦ: +16,0% против +12,7%, и заметно быстрее Контура — +8,5%. Доля Тензора среди коммерческих УЦ выросла примерно с 6,4% до 6,6%, а в общем рейтинге игрок поднялся с 9-го на 8-е место. Тензор умеренно усиливает рыночную позицию.',
+      scale: [
+        { label: 'Клиентская база', value: '4,5 млн', note: '2026 · все клиенты экосистемы Saby', infoEmbedded: { before: 'Показатель относится ко всей клиентской базе экосистемы Saby, а не к числу клиентов УЦ. Методика подсчета не раскрыта. Данные с ', linkText: 'сайта Тензора', after: '.', source: { href: 'https://tensor.ru/' } } },
+        { label: 'Выручка компании', value: '22,5 млрд ₽', note: '2025', infoEmbedded: { before: 'Выручка ООО «Компания „Тензор“» за 2025 год. Может включать другие продукты и сервисы, не только КЭП. Источник: ', linkText: 'Контур.Фокус', after: '', source: { href: 'https://focus.kontur.ru/' } } },
+        { label: 'Сеть выдачи', values: [{ value: '350+', label: 'центров выдачи' }, { value: '85', label: 'регионов' }], infoEmbedded: { before: 'Данные о количестве центров выдачи и регионов присутствия взяты ', linkText: 'с сайта Тензора', after: '.', source: { href: 'https://tensor.ru/uc/contacts' } } }
+      ]
+    },
+    events: [
+      {
+        date: 'АВГ 2026', tags: ['ПИЛОТ', 'НОВЫЙ СЦЕНАРИЙ'],
+        title: 'Тензор запустил пилот трансграничного e-CMR с Азербайджаном',
+        summary: 'Тензор протестировал трансграничный обмен электронной международной транспортной накладной между Россией и Азербайджаном с использованием электронной подписи.',
+        details: 'В пилоте проверены электронные подписи участников, трансграничный роуминг и взаимодействие с тестовым контуром ГИС ЭПД Минтранса.',
+        caveat: 'Пока это пилот: массовый запуск и влияние на выпуск КЭП не подтверждены.',
+        whyItMatters: 'При масштабировании Тензор получает новый сценарий использования электронной подписи в международной логистике и дополнительную точку спроса на услуги УЦ.',
+        sources: [
+          { shortLabel: 'Saby', label: 'Saby', href: 'https://saby.ru/news/saby_main/01a01f71-13b4-7a24-8782-dd56355b55e4' },
+          { shortLabel: 'Тензор', label: 'Тензор', href: 'https://tensor.ru/news/01a04260-f50b-7735-84db-56556f5fc7c6' }
+        ]
+      },
+      {
+        date: 'АВГ 2026', tags: ['ПРОДУКТ'],
+        title: 'Saby автоматизировал подбор ЭП и МЧД при отправке отчетности',
+        summary: 'При отправке отчета Saby сам определяет подходящий сертификат электронной подписи и ищет необходимую МЧД.',
+        details: 'Если для отправки нужна МЧД, Saby ищет ее автоматически. При отсутствии доверенности ее можно создать или загрузить в текущем сценарии; если МЧД еще регистрируется в ФНС, отчет будет отправлен после завершения регистрации.',
+        whyItMatters: 'Сокращается число ручных действий при работе с ЭП и МЧД, а подпись глубже встраивается в процесс отчетности Saby. Это усиливает экосистемную модель Тензора и зависимость клиента от единого рабочего контура.',
+        sources: [{ shortLabel: 'Saby', label: 'Saby', href: 'https://saby.ru/news/ereport/019fbe04-b4b0-76ae-90ab-2c5619acdace' }]
+      },
+      {
+        date: 'АВГ 2026', tags: ['ПРОДУКТ'],
+        title: 'Мобильную ЭП связали с веб-сценарием через QR-код',
+        summary: 'В Saby документ из веб-версии можно передать на смартфон по QR-коду и подписать мобильной электронной подписью.',
+        details: 'Пользователь начинает работу с документом на компьютере, сканирует QR-код и подтверждает подписание на смартфоне.',
+        whyItMatters: 'Упрощается повседневное использование ЭП и снижается зависимость от рабочего места: мобильная подпись глубже встраивается в сценарии Saby.',
+        sources: [{ shortLabel: 'Saby', label: 'Saby', href: 'https://saby.ru/news/edo/019fcb7d-97f3-7c12-9d95-89f45be88a3f' }]
+      },
+      {
+        date: 'ЯНВ 2026', tags: ['НОВЫЙ СЦЕНАРИЙ'],
+        title: 'Saby расширил оформление МЧД на внешних представителей',
+        summary: 'В Saby МЧД можно оформить на внешнего агента, партнера или исполнителя, даже если его еще нет в системе.',
+        details: 'Для внешнего представителя достаточно указать его реквизиты и полномочия. Уже существующую МЧД можно загрузить в Saby; после появления карточки представителя система может связать ее с человеком по ИНН и СНИЛС.',
+        whyItMatters: 'Контур управления МЧД расширяется за пределы штатных сотрудников на агентов, партнеров и внешних исполнителей. Это делает Saby применимее для компаний с распределенной моделью полномочий и глубже встраивает сервис в корпоративные процессы.',
+        sources: [{ shortLabel: 'Saby', label: 'Saby', href: 'https://saby.ru/news/uc/db0003dc-9dbb-4e6a-9389-0e1f4b8ad858' }]
+      }
+    ],
+    methodologyV2: {
+      reading: [
+        'Факты конкурента отделены от аналитических выводов Radar.',
+        'Показатели экосистемы Saby и компании Тензор не равны показателям направления КЭП.',
+        'События и пилоты описываются только в пределах подтвержденного статуса.'
+      ],
+      sources: [
+        { name: 'Официальный сайт УЦ «Тензор»', links: [{ label: 'tensor.ru/uc ↗', href: 'https://tensor.ru/uc' }] },
+        { name: 'Saby', links: [{ label: 'saby.ru ↗', href: 'https://saby.ru/' }] },
+        { name: 'Официальный сайт Тензора', links: [{ label: 'tensor.ru ↗', href: 'https://tensor.ru/' }] },
+        { name: 'Сеть выдачи УЦ «Тензор»', links: [{ label: 'tensor.ru/uc/contacts ↗', href: 'https://tensor.ru/uc/contacts' }] },
+        { name: 'ФНС России — реестр доверенных лиц УЦ ФНС', links: [{ label: 'ФНС России ↗', href: 'https://www.nalog.gov.ru/rn77/related_activities/ucfns/dlucfns/' }] },
+        { name: 'Контур.Фокус — ООО «Компания „Тензор“»', links: [{ label: 'Контур.Фокус ↗', href: 'https://focus.kontur.ru/' }] },
+        { name: 'Saby — мобильная ЭП через QR', links: [{ label: 'Saby ↗', href: 'https://saby.ru/news/edo/019fcb7d-97f3-7c12-9d95-89f45be88a3f' }] },
+        { name: 'Saby — трансграничный e-CMR', links: [{ label: 'Saby ↗', href: 'https://saby.ru/news/saby_main/01a01f71-13b4-7a24-8782-dd56355b55e4' }] },
+        { name: 'Тензор — трансграничный e-CMR', links: [{ label: 'Тензор ↗', href: 'https://tensor.ru/news/01a04260-f50b-7735-84db-56556f5fc7c6' }] }
+      ]
+    },
     marketPosition: [
       { label: 'Выпущено КЭП', value: '239 тыс.', note: '1П 2026' },
       { label: 'Место по выпуску', value: '№ 8', note: 'рейтинг 1П 2026' },
@@ -1431,27 +1541,131 @@ const competitors = {
       advantages: ['Оформление от 15 минут', '350+ центров выдачи в 85 регионах', 'Удалённая идентификация заявлена по КЭП или биометрии', 'КЭП и МЧД встроены в Saby/СБИС'],
       proofs: ['239 тыс. КЭП в 1П 2026', 'Партнёрская маржа до 40%', 'Корпоративная выдача в офисе клиента']
     },
-    offers: [
-      { name: 'КЭП для руководителя / ИП', price: '4 000 ₽', note: 'продление — 3 000 ₽' },
-      { name: 'ЭП для физлица', price: '2 000 ₽' },
-      { name: 'ЭП для сотрудника', price: '4 000 ₽', note: 'для личных целей без МЧД — 2 000 ₽' },
-      { name: 'ЭП для торгов', price: '5 000–16 000 ₽', note: 'отдельные площадки — ещё 3 000–4 200 ₽' },
-      { name: 'МЧД', price: 'от 380 ₽ / шт.', note: 'для клиентов СБИС бесплатно; API — 87 000 ₽, данные 2025' },
-      { name: 'Корпоративный УЦ', price: '30 000 ₽', note: 'на странице тарифов — цена по запросу, данные 2025' }
-    ],
-    commercial: {
-      pricePolicy: 'Цены заявлены едиными для всех регионов России (2026).',
-      promotion: 'Публичные акции и промокоды не зафиксированы. Основная постоянная выгода адресована партнёрам — маржа до 40%.',
-      caveat: 'Предложения различаются по сценарию и комплектации; цены нельзя сводить в один benchmark.'
+    positioningV2: {
+      positioning: { text: 'Экосистемная электронная подпись и МЧД для бизнеса внутри Saby. КЭП и МЧД встроены в отчетность, ЭДО, торги и работу с госпорталами.', source: { href: 'https://tensor.ru/uc' } },
+      value: { text: 'КЭП и МЧД для юридически значимых бизнес-процессов в едином контуре Saby — от отчетности и ЭДО до торгов и госпорталов.', differentiation: 'Главная отстройка Тензора — встраивание КЭП и МЧД в экосистему Saby: для клиентов экосистемы они становятся частью уже используемых рабочих процессов.' },
+      segments: [
+        { title: 'Физлица и самозанятые', text: 'КЭП для госпорталов, Росреестра, сделок с недвижимостью и других личных юридически значимых задач. Отдельного позиционирования для самозанятых не выявлено.' },
+        { title: 'Руководители организаций и ИП', text: 'КЭП для отчетности, ЭДО, работы с госорганами и электронных торгов.' },
+        { title: 'Сотрудники организаций', text: 'КЭП и МЧД для работы от имени организации в отчетности, ЭДО и госпорталах.' },
+        { title: 'Организации с массовым выпуском', text: 'Корпоративный УЦ для массового выпуска и администрирования ЭП и МЧД непосредственно в компании.' }
+      ],
+      scenarios: [
+        { title: 'Торги и закупки', text: 'КЭП отдельно упакована под государственные и коммерческие торги и работу на электронных торговых площадках.' },
+        { title: 'Таможенное оформление', text: 'Отдельная КЭП для таможенного оформления и электронного взаимодействия с ФТС.' },
+        { title: 'Врачи и медработники', text: 'Отдельная КЭП для работы с электронными листками нетрудоспособности и направлениями на медико-социальную экспертизу.' },
+        { title: 'ЕГАИС «Алкоголь»', text: 'Отдельная КЭП для производителей, импортеров, оптовых и розничных продавцов алкоголя и общепита — для передачи данных о сделках в ЕГАИС.' }
+      ],
+      advantages: [
+        { title: 'Быстрый выпуск', text: 'Получение электронной подписи — через 15 минут.' },
+        { title: 'Дистанционный выпуск', text: 'Получение ключа ЭП в один клик; для удаленной идентификации используются действующая КЭП или биометрия.' },
+        { title: 'Корпоративный УЦ', text: 'Пункт выдачи ЭП и МЧД в офисе компании за день без доработок и доплат.' },
+        { title: 'Сопровождение торгов', text: 'Регистрация в ЕИС, подготовка и проведение торгов, обучение работе на электронных торговых площадках.' }
+      ],
+      trust: [
+        { value: '45%', label: 'рынка УЦ', infoEmbedded: { before: 'На сайте Тензора показатель приведен без периода, базы и методики расчета. Данные с ', linkText: 'сайта Тензора', after: '.', source: { href: 'https://tensor.ru/uc' } } },
+        { value: '13+ млн', label: 'электронных подписей выдано', infoEmbedded: { before: 'На сайте Тензора показатель опубликован без периода и описания методики подсчета. Данные с ', linkText: 'сайта Тензора', after: '.', source: { href: 'https://tensor.ru/uc' } } },
+        { value: '200', label: 'центров выдачи', infoEmbedded: { before: 'На основной странице Тензор указывает 200 центров выдачи, а в разделе контактов — более 350 центров в 85 регионах. В блоке сохранено значение с основной страницы. Данные с ', linkText: 'сайта Тензора', after: ' и из', extraSources: [{ text: 'раздела контактов', href: 'https://tensor.ru/uc/contacts', after: '.' }], source: { href: 'https://tensor.ru/uc' } } }
+      ],
+      clients: { label: 'Нам доверяют', text: 'Банк России · Газпром · РЖД · МегаФон · Аэрофлот', source: { href: 'https://tensor.ru/uc' } }
     },
-    sales: {
-      purchase: 'Частично онлайн',
-      payment: 'Удалённая оплата по ссылке или СБП; встроенная оплата на сайте не подтверждена.',
-      manager: 'Менеджер отправляет заявку и счёт и согласует визит.',
-      visit: 'Первичный выпуск в контрольной покупке — в офисе; около 18 минут.',
-      partners: '350+ центров выдачи, франчайзи и интеграторы.',
-      renewal: 'Онлайн-продление не подтверждено.',
-      summary: 'Цифровая витрина и удалённая оплата сочетаются с менеджерским и офисным первичным сценарием.'
+    productsV2: {
+      baseNote: 'Цены сверены по публичным тарифам Тензора на 15.09.2026. Для руководителя / ИП в карточке указана цена первичного получения; другие варианты раскрываются по кнопке «Подробнее».',
+      baseOffers: [
+        {
+          role: 'Руководитель / ИП',
+          price: 'от 4 000 ₽',
+          meta: '3 варианта',
+          detailLabel: 'Вариант',
+          tariffs: [
+            { name: 'Получение подписи ФНС', price: '4 000 ₽', includes: ['Получение КЭП руководителя / ИП'] },
+            { name: 'Продление подписи ФНС', price: '3 000 ₽', includes: ['Продление действующей КЭП'] },
+            { name: 'Бизнес-пакет ФНС', price: '10 500 ₽', includes: ['КЭП руководителя / ИП и одного сотрудника', 'подготовка документов', 'помощь с регистрацией на площадках', 'техподдержка', 'вебинары по закупкам', 'помощь с банковской гарантией'] }
+          ]
+        },
+        { role: 'Сотрудник', price: '4 000 ₽', meta: 'базовая цена' },
+        { role: 'Физлицо', price: '2 000 ₽', meta: 'базовая цена' }
+      ],
+      otherOffers: [
+        {
+          title: 'КЭП для торгов и бизнес-задач',
+          price: 'Стоимость: 4 000–16 000 ₽',
+          description: 'Тарифы различаются набором торговых площадок и сценариев. Дополнительные коммерческие площадки — 4 200 ₽ за площадку.',
+          meta: '4 тарифа',
+          detailLabel: 'Тариф',
+          tariffs: [
+            { name: 'Базовая', price: '4 000 ₽', includes: ['Отчетность, госпорталы и коммерческие торги'] },
+            { name: 'Оптимальная', price: '5 000 ₽', includes: ['Дополнительно федеральные торги по 44-ФЗ'] },
+            { name: 'Профи', price: '8 500 ₽', includes: ['Дополнительно B2B-Center и «Фабрикант»'] },
+            { name: 'Максимальная', price: '16 000 ₽', includes: ['Расширенный набор торговых площадок, включая РегТорг', 'КриптоПро'] }
+          ]
+        },
+        {
+          title: 'МЧД',
+          price: 'Стоимость: от 1 100 ₽',
+          description: 'Пакеты от 1 МЧД до безлимита для регистрации и управления доверенностями. Для интеграции доступен МЧД API.',
+          meta: '8 пакетов + API',
+          detailLabel: 'Пакет',
+          tariffs: [
+            { name: '1 МЧД', price: '1 100 ₽', includes: ['1 регистрация МЧД'] },
+            { name: '3 МЧД', price: '2 700 ₽', includes: ['3 регистрации МЧД'] },
+            { name: '5 МЧД', price: '3 800 ₽', includes: ['5 регистраций МЧД'] },
+            { name: '10 МЧД', price: '6 500 ₽', includes: ['10 регистраций МЧД'] },
+            { name: '25 МЧД', price: '15 000 ₽', includes: ['25 регистраций МЧД'] },
+            { name: '50 МЧД', price: '25 000 ₽', includes: ['50 регистраций МЧД'] },
+            { name: '100 МЧД', price: '38 000 ₽', includes: ['100 регистраций МЧД'] },
+            { name: 'Безлимит', price: '45 000 ₽', includes: ['Безлимитный пакет МЧД'] },
+            { name: 'МЧД API', price: '87 000 ₽', includes: ['Интеграция операций с МЧД во внутренние системы компании'] }
+          ]
+        },
+        {
+          title: 'Корпоративный УЦ',
+          price: 'Стоимость: 40 000 ₽',
+          description: 'Выпуск, продление и отзыв ЭП сотрудников в компании. Включены 5 МЧД, API, работа с филиальной сетью, настройка и обучение администратора, поддержка 24/7.'
+        }
+      ],
+      addonsTitle: 'СКЗИ и носители',
+      addons: [
+        { title: 'КриптоПро CSP', price: '1 850 ₽', condition: 'годовая лицензия' },
+        { title: 'КриптоПро CSP', price: '3 700 ₽', condition: 'бессрочная лицензия' },
+        { title: 'Рутокен', price: '2 250 ₽', condition: 'защищенный носитель' },
+        { title: 'Рутокен ЭЦП', price: '3 000 ₽', condition: 'носитель со встроенной криптографией' },
+        { title: 'Рутокен ЭЦП NFC', price: '3 900 ₽', condition: 'NFC-носитель' }
+      ],
+      promotions: [
+        { label: 'СПЕЦПРЕДЛОЖЕНИЕ', title: 'КЭП для физлица по биометрии', value: '0 ₽', description: 'КЭП для физлица можно получить бесплатно при использовании биометрии.' }
+      ],
+      pricingFacts: [
+        { label: 'Региональная политика', value: 'На проверенных региональных витринах основные тарифы совпадают.' },
+        { label: 'Статус публичного прайса', value: 'Текущая открытая витрина раскрывает основные тарифы и дополнительные решения.' }
+      ],
+      analysis: 'Тензор использует базовую КЭП как входной продукт, а рост чека формирует за счет специализированных пакетов, МЧД/API и корпоративного выпуска. Основные цены и состав предложений раскрыты публично.'
+    },
+    salesV2: {
+      purchaseModel: [
+        {
+          label: 'Первичный выпуск',
+          value: 'Гибридный',
+          note: 'Онлайн-заявка; идентификация — очно или дистанционно. В контрольной покупке КЭП сотрудника оформление вел менеджер, идентификация и выпуск прошли в офисе.'
+        },
+        {
+          label: 'Продление',
+          value: 'Онлайн',
+          note: 'КЭП ФНС можно продлить без визита, если реквизиты не изменились; для дистанционного продления других КЭП используется действующая ЭП.'
+        },
+        {
+          label: 'Оплата',
+          value: 'Удалённо',
+          note: 'По ссылке или СБП; встроенная оплата на сайте не подтверждена.'
+        }
+      ],
+      channels: ['Прямые продажи', 'Самостоятельная онлайн-покупка', 'Партнерский канал'],
+      partnerModel: {
+        label: 'Партнерская модель',
+        value: 'Партнерская схема · агентская схема',
+        note: 'Партнер самостоятельно продает услуги УЦ; агент передает клиента Тензору. Для партнеров — до 40% стоимости ЭП.'
+      },
+      analysis: 'Тензор совмещает самостоятельные онлайн-сценарии и сопровождаемую продажу: дистанционный выпуск и продление доступны онлайн, но в контрольной покупке КЭП сотрудника первичный путь вел менеджер и потребовалась очная идентификация. Масштабирование дополняют партнерская и агентская модели.'
     },
     journey: [
       'Консультация в первом звонке; менеджер отправляет заявку и счёт.',
@@ -1822,17 +2036,25 @@ function renderMarketMchd() {
 
 const info = (text, label = 'Пояснение') => `<span class="info-tip" tabindex="0" aria-label="${esc(label)}"><span>i</span><span role="tooltip">${esc(text)}</span></span>`;
 const externalLink = (source) => `<a href="${esc(source.href)}"${source.href.startsWith('http') ? ' target="_blank" rel="noreferrer"' : ''}>${esc(source.label ?? source.name)}</a>`;
+const infoWithEmbeddedSource = (item, label) => `<span class="info-tip" tabindex="0" aria-label="${esc(label)}"><span>i</span><span role="tooltip">${esc(item.infoEmbedded.before)}<a href="${esc(item.infoEmbedded.source.href)}" target="_blank" rel="noreferrer">${esc(item.infoEmbedded.linkText)} <span class="source-arrow">↗</span></a>${esc(item.infoEmbedded.after ?? '')}${(item.infoEmbedded.extraSources ?? []).map((source) => ` <a href="${esc(source.href)}" target="_blank" rel="noreferrer">${esc(source.text)} <span class="source-arrow">↗</span></a>${esc(source.after ?? '')}`).join('')}</span></span>`;
 const infoWithSource = (text, source, label = 'Пояснение') => `<span class="info-tip" tabindex="0" aria-label="${esc(label)}"><span>i</span><span role="tooltip">${esc(text)} ${externalLink(source)}</span></span>`;
+const inlineInfo = (content, tooltip, className = '') => tooltip ? `<span class="info-inline${className ? ` ${className}` : ''}"><span>${content}</span>${tooltip}</span>` : content;
+const textWithInfo = (text, tooltip, className = '') => {
+  if (!tooltip) return esc(text);
+  const words = String(text).trim().split(/\s+/);
+  const lastWord = words.pop();
+  return `${words.length ? `${esc(words.join(' '))} ` : ''}${inlineInfo(esc(lastWord), tooltip, className)}`;
+};
 
 function renderRankingRows(mode = 'all') {
   const base = mode === 'commercial' ? 3.629 : 9.91;
   const items = market.ranking.players.filter((item) => mode === 'all' || item.type === 'commercial');
   const formatShare = (value) => `${value.toFixed(1).replace('.', ',')}%`;
   const otherTooltip = 'Состав группы «Другие УЦ» между периодами изменился. В январе–июне 2025 в нее входил АТЛАС-КАРТ с выпуском 505 тыс. сертификатов. К январю–июню 2026 его аккредитация завершилась, а тахографический поток был перенесен в Модум, который теперь показан отдельной строкой. Поэтому динамика «Других УЦ» отражает не только изменение выпуска, но и изменение состава группы.';
-  const rows = items.map((item, index) => `<tr class="${item.accent ? 'is-kontur' : ''}"><td>${index + 1}</td><td>${linkTo(item)}</td><td>${esc(item.display)}${item.breakdown ? info(item.breakdown, 'Состав объема') : ''}</td><td>${formatShare(item.volume / base * 100)}</td><td class="${item.growth.startsWith('+') ? 'positive' : ''}">${esc(item.growth)}</td></tr>`);
+  const rows = items.map((item, index) => `<tr class="${item.accent ? 'is-kontur' : ''}"><td>${index + 1}</td><td>${linkTo(item)}</td><td>${textWithInfo(item.display, item.breakdown ? info(item.breakdown, 'Состав объема') : '')}</td><td>${formatShare(item.volume / base * 100)}</td><td class="${item.growth.startsWith('+') ? 'positive' : ''}">${esc(item.growth)}</td></tr>`);
   const otherNumber = mode === 'commercial' ? 7 : 10;
   const otherShare = mode === 'commercial' ? '23,0%' : '8,4%';
-  rows.push(`<tr class="ranking-other"><td>${otherNumber}</td><td>Другие УЦ ${info(otherTooltip, 'Другие УЦ')}</td><td>835 тыс.</td><td>${otherShare}</td><td>−30,9%</td></tr>`);
+  rows.push(`<tr class="ranking-other"><td>${otherNumber}</td><td>${textWithInfo('Другие УЦ', info(otherTooltip, 'Другие УЦ'))}</td><td>835 тыс.</td><td>${otherShare}</td><td>−30,9%</td></tr>`);
   const totalGrowth = mode === 'commercial' ? '+12,7%' : '+19,4%';
   const totalDisplay = `${base.toFixed(3).replace('.', ',')} млн`;
   rows.push(`<tr class="ranking-total"><td></td><td>Итого</td><td>${esc(totalDisplay)}</td><td>100%</td><td class="positive">${totalGrowth}</td></tr>`);
@@ -1855,16 +2077,16 @@ function renderSignalCard(item, index, group) {
 }
 
 function renderMarket() {
-  const heroCards = market.hero.cards.map((card) => `<article class="hero-card ${esc(card.id)}"><div><h2>${esc(card.title)}${card.info ? info(card.info) : ''}</h2>${card.subtitle ? `<p class="hero-card-subtitle">${esc(card.subtitle)}</p>` : ''}</div><div class="hero-card-metrics"><p><strong>${esc(card.volume)}</strong> <span>${esc(card.unit)}</span></p><b>${esc(card.growth)}</b></div>${card.share ? `<p class="hero-card-share">${esc(card.share)}</p>` : ''}${card.shares ? `<ul>${card.shares.map((share) => `<li>${esc(share)}</li>`).join('')}</ul>` : ''}</article>`).join('');
+  const heroCards = market.hero.cards.map((card) => `<article class="hero-card ${esc(card.id)}"><div><h2>${textWithInfo(card.title, card.info ? info(card.info) : '')}</h2>${card.subtitle ? `<p class="hero-card-subtitle">${esc(card.subtitle)}</p>` : ''}</div><div class="hero-card-metrics"><p><strong>${esc(card.volume)}</strong> <span>${esc(card.unit)}</span></p><b>${esc(card.growth)}</b></div>${card.share ? `<p class="hero-card-share">${esc(card.share)}</p>` : ''}${card.shares ? `<ul>${card.shares.map((share) => `<li>${esc(share)}</li>`).join('')}</ul>` : ''}</article>`).join('');
 
-  const structureBars = ['previous', 'current'].map((period) => `<article class="market-share-row"><div class="share-period"><b>${esc(market.period[period])}</b></div><div class="share-bar" aria-label="Структура рынка за ${esc(market.period[period])}">${market.structure.segments.map((segment) => `<div class="segment ${esc(segment.id)}" style="width:${segment[period].share}%"><span>${String(segment[period].share).replace('.', ',')}%</span></div>`).join('')}</div><div class="share-legend">${market.structure.segments.map((segment) => `<p><i class="${esc(segment.id)}"></i><span>${esc(segment.name)}${segment.info ? info(segment.info) : ''}</span><b>${esc(segment[period].volume)}${period === 'current' ? ` · ${esc(segment.growth)}` : ''}</b>${period === 'current' ? `<em>${esc(segment.change)}</em>` : ''}</p>`).join('')}</div></article>`).join('');
+  const structureBars = ['previous', 'current'].map((period) => `<article class="market-share-row"><div class="share-period"><b>${esc(market.period[period])}</b></div><div class="share-bar" aria-label="Структура рынка за ${esc(market.period[period])}">${market.structure.segments.map((segment) => `<div class="segment ${esc(segment.id)}" style="width:${segment[period].share}%"><span>${String(segment[period].share).replace('.', ',')}%</span></div>`).join('')}</div><div class="share-legend">${market.structure.segments.map((segment) => `<p><i class="${esc(segment.id)}"></i><span>${textWithInfo(segment.name, segment.info ? info(segment.info) : '')}</span><b>${esc(segment[period].volume)}${period === 'current' ? ` · ${esc(segment.growth)}` : ''}</b>${period === 'current' ? `<em>${esc(segment.change)}</em>` : ''}</p>`).join('')}</div></article>`).join('');
 
   const growthMax = Math.max(...market.konturPosition.growth.map((item) => item.value));
   const growth = `<div class="growth-chart">${market.konturPosition.growth.map((item) => `<div class="growth-row ${esc(item.id)}"><p>${esc(item.label)}</p><div><i style="width:${item.value / growthMax * 100}%"></i></div><b>${esc(item.display)}</b></div>`).join('')}</div>`;
   const shares = `<div class="share-cards">${market.konturPosition.shares.map((item) => `<article><p>${esc(item.title)}</p><strong>${esc(item.values)}</strong><span>${esc(item.delta)}</span></article>`).join('')}</div>`;
 
   const comparisonPeriod = 'Сравнение: Янв–июнь 2025 → Янв–июнь 2026';
-  const ranking = `<p class="market-period ranking-period">${comparisonPeriod}</p><div class="ranking-head"><div class="ranking-tabs" role="group" aria-label="Срез рейтинга"><button class="active" type="button" data-ranking="all">Все</button><button type="button" data-ranking="commercial">Коммерческие</button></div><div class="ranking-meta"><b data-ranking-top10>${esc(market.ranking.top10)}</b>${info(market.ranking.info, 'Как читать рейтинг')}</div></div><div class="ranking-table"><table><thead><tr><th>№</th><th>Игрок</th><th>Объем</th><th>Доля</th><th>Динамика</th></tr></thead><tbody data-ranking-body>${renderRankingRows()}</tbody></table></div>`;
+  const ranking = `<p class="market-period ranking-period">${comparisonPeriod}</p><div class="ranking-head"><div class="ranking-tabs" role="group" aria-label="Срез рейтинга"><button class="active" type="button" data-ranking="all">Все</button><button type="button" data-ranking="commercial">Коммерческие</button></div><div class="ranking-meta">${inlineInfo(`<b data-ranking-top10>${esc(market.ranking.top10)}</b>`, info(market.ranking.info, 'Как читать рейтинг'))}</div></div><div class="ranking-table"><table><thead><tr><th>№</th><th>Игрок</th><th>Объем</th><th>Доля</th><th>Динамика</th></tr></thead><tbody data-ranking-body>${renderRankingRows()}</tbody></table></div>`;
 
   const mchdMax = market.mchd.transferred[0].value;
   const mchdTotal = market.mchd.transferred.reduce((sum, item) => sum + item.value, market.mchd.portalFnsValue);
@@ -1902,19 +2124,26 @@ function renderPositioning(competitor) {
 }
 
 function renderOffers(competitor) {
-  if (competitor.productsV2) return renderProductsV2(competitor);
+  if (competitor.productsV2) return renderProductsV2(competitor, 'competitor-zone competitor-zone-products');
   if (!competitor.offers?.length) return '';
   return section('Продукты и цены', `Предложения ${competitor.shortName}`, `
     <div class="offer-grid">${competitor.offers.map((offer) => `<article><p>${esc(offer.name)}</p><strong>${esc(offer.price)}</strong>${offer.note ? `<small>${esc(offer.note)}</small>` : ''}</article>`).join('')}</div>
     <div class="commercial-strip"><p>${esc(competitor.commercial.pricePolicy)}</p><p>${esc(competitor.commercial.promotion)}</p><p><b>Ограничение сравнения.</b> ${esc(competitor.commercial.caveat)}</p></div>`);
 }
 
-function renderTariffPanel(offer, index) {
-  const rows = offer.tariffs.map((tariff) => `<tr><td>${esc(tariff.name)}</td><td>${esc(tariff.price)}</td><td>${tariff.includes.map((item) => `<p>${esc(item)}</p>`).join('')}</td></tr>`).join('');
-  return `<div class="product-detail-panel" data-product-panel="${index}" hidden>
-    <div class="product-detail-head"><h4>${esc(offer.role)}</h4></div>
-    <div class="table-wrap product-tariff-table"><table><thead><tr><th>Тариф</th><th>Цена</th><th>Что добавляется / входит</th></tr></thead><tbody>${rows}</tbody></table></div>
+function renderTariffPanel(offer, key) {
+  const rows = offer.tariffs.map((tariff) => `<tr><td>${esc(tariff.name)}</td><td>${esc(tariff.price)}</td><td>${esc((tariff.includes ?? []).join(' · '))}</td></tr>`).join('');
+  return `<div class="product-detail-panel" data-product-panel="${key}" hidden>
+    <div class="product-detail-head"><h4>${esc(offer.role ?? offer.title)}</h4></div>
+    <div class="table-wrap product-tariff-table"><table><thead><tr><th>${esc(offer.detailLabel ?? 'Тариф')}</th><th>Цена</th><th>Состав и отличия</th></tr></thead><tbody>${rows}</tbody></table></div>
   </div>`;
+}
+
+function formatAddonCount(count) {
+  const lastTwo = count % 100;
+  const last = count % 10;
+  const word = lastTwo >= 11 && lastTwo <= 14 ? 'позиций' : last === 1 ? 'позиция' : last >= 2 && last <= 4 ? 'позиции' : 'позиций';
+  return `${count} ${word}`;
 }
 
 function renderProductsV2(competitor, className = '') {
@@ -1922,20 +2151,27 @@ function renderProductsV2(competitor, className = '') {
   const baseOffers = data.baseOffers ?? [];
   const baseClass = `product-card-grid product-card-grid-${Math.min(baseOffers.length, 3)}`;
   const base = baseOffers.length ? `
-    <h3 class="competitor-subheading product-subheading">Базовые КЭП ${info(data.baseNote, 'Методика цены')}</h3>
+    <h3 class="competitor-subheading product-subheading">${textWithInfo('Базовые КЭП', info(data.baseNote, 'Методика цены'))}</h3>
     <div class="${baseClass}">${baseOffers.map((offer, index) => {
-      const hasDetails = offer.tariffs?.length > 1;
-      return `<article class="product-card" data-product-card="${index}"><h4>${esc(offer.role)}</h4><strong>${esc(offer.price)}</strong><div class="product-card-actions"><span>${esc(offer.meta)}</span>${hasDetails ? `<button class="secondary-action inline-disclosure" type="button" data-product-index="${index}">Подробнее ↓</button>` : ''}</div></article>`;
-    }).join('')}</div>${baseOffers.map(renderTariffPanel).join('')}` : '';
+      const key = `base-${index}`;
+      const hasDetails = offer.tariffs?.length > 0;
+      return `<article class="product-card" data-product-card="${key}"><h4>${esc(offer.role)}</h4><strong>${esc(offer.price)}</strong><div class="product-card-actions"><span>${esc(offer.meta ?? '')}</span>${hasDetails ? `<button class="secondary-action inline-disclosure" type="button" data-product-index="${key}">Подробнее ↓</button>` : ''}</div></article>`;
+    }).join('')}</div>${baseOffers.map((offer, index) => offer.tariffs?.length ? renderTariffPanel(offer, `base-${index}`) : '').join('')}` : '';
   const other = data.otherOffers?.length ? `
     <h3 class="competitor-subheading product-subheading">Другие продукты и решения</h3>
-    <div class="product-card-grid product-card-grid-${Math.min(data.otherOffers.length, 3)}">${data.otherOffers.map((offer) => {
+    <div class="product-card-grid product-card-grid-${Math.min(data.otherOffers.length, 3)}">${data.otherOffers.map((offer, index) => {
+      const key = `other-${index}`;
+      const hasDetails = offer.tariffs?.length > 0;
       const [costLabel, ...costValue] = offer.price.split(':');
-      return `<article class="product-card product-card-secondary"><h4>${esc(offer.title)}</h4><p class="product-cost"><span>${esc(`${costLabel}:`)}</span> <strong>${esc(costValue.join(':').trim())}</strong></p><p class="product-description">${esc(offer.description)}</p></article>`;
-    }).join('')}</div>` : '';
+      return `<article class="product-card product-card-secondary" data-product-card="${key}"><h4>${esc(offer.title)}</h4><p class="product-cost"><span>${esc(`${costLabel}:`)}</span> <strong>${esc(costValue.join(':').trim())}</strong></p><p class="product-description">${esc(offer.description)}</p><div class="product-card-actions"><span>${esc(offer.meta ?? '')}</span>${hasDetails ? `<button class="secondary-action inline-disclosure" type="button" data-product-index="${key}">Подробнее ↓</button>` : ''}</div></article>`;
+    }).join('')}</div>${data.otherOffers.map((offer, index) => offer.tariffs?.length ? renderTariffPanel(offer, `other-${index}`) : '').join('')}` : '';
+  const addonsKey = `${competitor.slug}-addons`;
+  const addonsSummary = data.addons?.length ? `${formatAddonCount(data.addons.length)}${data.addonsSummary ? ` · ${data.addonsSummary}` : ''}` : '';
   const addons = data.addons?.length ? `
-    <h3 class="competitor-subheading product-subheading">Дополнения к КЭП</h3>
-    <div class="table-wrap product-addon-table"><table><thead><tr><th>Дополнение</th><th>Цена</th><th>Условие</th></tr></thead><tbody>${data.addons.map((item) => `<tr><td>${esc(item.title)}</td><td>${esc(item.price)}</td><td>${esc(item.condition)}</td></tr>`).join('')}</tbody></table></div>` : '';
+    <div class="product-addons"><h3 class="competitor-subheading product-subheading">${esc(data.addonsTitle ?? 'Дополнения к КЭП')}</h3>
+      <div class="product-addons-summary"><p>${esc(addonsSummary)}</p><button class="secondary-action inline-disclosure" type="button" data-product-addons-toggle="${esc(addonsKey)}">Подробнее ↓</button></div>
+      <div class="table-wrap product-addon-table product-addon-panel" data-product-addons-panel="${esc(addonsKey)}" hidden><table><thead><tr><th>Дополнение</th><th>Цена</th><th>Условие</th></tr></thead><tbody>${data.addons.map((item) => `<tr><td>${esc(item.title)}</td><td>${esc(item.price)}</td><td>${esc(item.condition)}</td></tr>`).join('')}</tbody></table></div>
+    </div>` : '';
   const promotions = data.promotions?.length ? `
     <h3 class="competitor-subheading product-subheading">Акции и специальные предложения</h3>
     <div class="promo-grid promo-grid-${Math.min(data.promotions.length, 3)}">${data.promotions.map((promo) => `<article><span>${esc(promo.label)}</span><h4>${esc(promo.title)}</h4><strong>${esc(promo.value)}</strong><p>${esc(promo.description)}</p>${promo.note ? `<p class="promo-note">${esc(promo.note)}</p>` : ''}</article>`).join('')}</div>` : '';
@@ -2034,7 +2270,7 @@ function renderFunctionRow(item, fallbackTitle) {
   const description = item.solutionName ? `<strong class="function-solution-name">${esc(item.solutionName)}</strong> — ${esc(item.description)}` : esc(item.description);
   const statusClass = item.status === 'available' ? 'status-active' : item.status === 'conditional' ? 'status-conditional' : 'status-neutral';
   return `<article class="function-row">
-    <div><h4>${esc(title)} ${item.tooltip ? info(item.tooltip, title) : ''}</h4><span class="function-status ${statusClass}">${esc(functionalityStatus[item.status] ?? item.status)}</span></div>
+    <div><h4>${textWithInfo(title, item.tooltip ? info(item.tooltip, title) : '')}</h4><span class="function-status ${statusClass}">${esc(functionalityStatus[item.status] ?? item.status)}</span></div>
     ${item.value && item.value !== title && !item.solutionName ? `<strong>${esc(item.value)}</strong>` : ''}
     <p>${description}</p>
     ${item.note ? `<small>${esc(item.note)}</small>` : ''}
@@ -2096,7 +2332,7 @@ function renderPresenceV2(competitor, className = '') {
   return section('ПРИСУТСТВИЕ И ДОВЕРИЕ', 'Публичные эксперты и клиентская репутация', `
     <div class="presence-module">
       <div class="presence-column"><h3>ПРОФЕССИОНАЛЬНОЕ ПРИСУТСТВИЕ</h3>${events}</div>
-      <div class="presence-column"><h3>КЛИЕНТСКАЯ РЕПУТАЦИЯ</h3><div class="presence-rating-panel"><div class="presence-rating"><strong>${esc(data.reputation.rating)} ${info(data.reputation.ratingTooltip, 'Как рассчитана оценка')}</strong><p>${esc(data.reputation.ratingsCount)}</p></div></div><h3>ПОВТОРЯЮЩИЕСЯ ТЕМЫ ЖАЛОБ</h3><div class="presence-complaints">${themes}</div></div>
+      <div class="presence-column"><h3>КЛИЕНТСКАЯ РЕПУТАЦИЯ</h3><div class="presence-rating-panel"><div class="presence-rating"><strong>${textWithInfo(data.reputation.rating, info(data.reputation.ratingTooltip, 'Как рассчитана оценка'))}</strong><p>${esc(data.reputation.ratingsCount)}</p></div></div><h3>ПОВТОРЯЮЩИЕСЯ ТЕМЫ ЖАЛОБ</h3><div class="presence-complaints">${themes}</div></div>
     </div>
     ${expertBlock}
     ${renderRadarAnalysis(data.analysis, 'presence-analysis')}`, className);
@@ -2111,42 +2347,49 @@ function renderCompetitorMchd(competitor) {
   return section('МЧД', 'Активность в реестре ФНС', `<p class="section-note">Срез: ${esc(competitor.mchd.asOf)}. Показатели отражают инфраструктурную активность, а не рыночную долю.</p>${kpis(cards)}`);
 }
 
-function renderOsnovaniePositioning(competitor) {
+function renderPositioningV2(competitor) {
   const data = competitor.positioningV2;
   if (!data) return renderPositioning(competitor);
   const differentiation = data.value.differentiation.replace(/^Отстройка:\s*/i, '').replace(/^\p{Ll}/u, (letter) => letter.toLocaleUpperCase('ru-RU'));
   const segmentCount = Math.max(1, Math.min(data.segments.length, 4));
-  const scenarioCount = Math.max(1, Math.min(data.scenarios.length, 3));
+  const scenarioCount = Math.max(1, Math.min(data.scenarios.length, 4));
   const segments = data.segments.map((item) => `<article><h4>${esc(item.title)}</h4><p>${esc(item.text)}${item.note ? ` ${esc(item.note)}` : ''}</p></article>`).join('');
   const scenarios = data.scenarios.map((item) => `<article><h4>${esc(item.title)}</h4><p>${esc(item.text)}</p></article>`).join('');
   const advantages = data.advantages.map((item) => `<article><h4>${esc(item.title)}</h4><p>${esc(item.text)}</p></article>`).join('');
-  const trust = data.trust.map((item) => `<article><strong>${esc(item.value)}</strong><p>${esc(item.label)}</p></article>`).join('');
+  const trustCount = Math.max(1, Math.min(data.trust.length, 4));
+  const trust = data.trust.map((item) => {
+    const tooltip = item.infoEmbedded ? infoWithEmbeddedSource(item, item.label) : item.info ? item.source ? infoWithSource(item.info, item.source, item.label) : info(item.info, item.label) : '';
+    return `<article><strong>${esc(item.value)}</strong><p>${textWithInfo(item.label, tooltip, 'trust-label-tail')}</p></article>`;
+  }).join('');
+  const clients = data.clients ? `<div class="positioning-clients"><strong>${esc(data.clients.label)}</strong><p>${esc(data.clients.text)}</p></div>` : '';
   return section('КОНКУРЕНТНОЕ ПРЕДЛОЖЕНИЕ', 'Кому продает и чем привлекает', `
     <div class="positioning-intro"><h3>Позиционирование</h3><p>${esc(data.positioning.text)}</p></div>
     <div class="positioning-offer-row"><div class="positioning-value"><p class="positioning-label">ЦЕННОСТНОЕ ПРЕДЛОЖЕНИЕ</p><p>${esc(data.value.text)}</p></div>${renderRadarAnalysis(differentiation, 'positioning-analysis')}</div>
     <h3 class="competitor-subheading">Целевые сегменты</h3><div class="positioning-segments positioning-segments-${segmentCount}">${segments}</div>
     <h3 class="competitor-subheading">Выделенные сценарии</h3><div class="positioning-scenarios positioning-scenarios-${scenarioCount}">${scenarios}</div>
-    <div class="positioning-trust-module"><h3 class="positioning-trust-heading">Преимущества и аргументы доверия</h3><div class="positioning-trust"><div class="positioning-advantages"><h4>Заявленные преимущества</h4>${advantages}</div><div class="positioning-proof"><h4>Аргументы доверия</h4><div class="positioning-proof-grid">${trust}</div><div class="positioning-clients"><strong>${esc(data.clients.label)}</strong><p>${esc(data.clients.text)}</p></div></div></div></div>`);
+    <div class="positioning-trust-module"><h3 class="positioning-trust-heading">Преимущества и аргументы доверия</h3><div class="positioning-trust"><div class="positioning-advantages"><h4>Заявленные преимущества</h4>${advantages}</div><div class="positioning-proof"><h4>Аргументы доверия</h4><div class="positioning-proof-grid positioning-proof-grid-${trustCount}">${trust}</div>${clients}</div></div></div>`);
 }
 
-function renderOsnovanieProfile(competitor) {
+function renderCompetitorProfileV2(competitor) {
   return `<div class="competitor-meta">${competitor.profile.map((item) => {
     const isStatus = item.label === 'Доверенное лицо УЦ ФНС';
-    return `<div class="${isStatus ? 'is-status' : ''}"><p>${esc(isStatus ? 'Статус' : item.label)}</p><strong>${item.href ? `<a href="${esc(item.href)}" target="_blank" rel="noreferrer">${esc(item.value)} ↗</a>` : isStatus ? 'Доверенное лицо УЦ ФНС' : esc(item.value)}</strong></div>`;
+    const statusValue = isStatus && item.value === 'Да' ? 'Доверенное лицо УЦ ФНС' : isStatus && item.value === 'Нет' ? 'Не является доверенным лицом УЦ ФНС' : item.value;
+    return `<div class="${isStatus ? 'is-status' : ''}"><p>${esc(isStatus ? 'Статус' : item.label)}</p><strong>${item.href ? `<a href="${esc(item.href)}" target="_blank" rel="noreferrer">${esc(statusValue)} ↗</a>` : esc(statusValue)}</strong></div>`;
   }).join('')}</div>`;
 }
 
 function renderCompetitorLogo(logo) {
-  return logo ? `<span class="competitor-logo ${esc(logo.variant ? `is-${logo.variant}` : '')}"><img src="${esc(logo.src)}" alt="${esc(logo.alt)}"></span>` : '';
+  return logo ? `<span class="competitor-logo logo-slot ${esc(logo.variant ? `is-${logo.variant}` : '')}"><img src="${esc(logo.src)}" alt="${esc(logo.alt)}"></span>` : '';
 }
 
-function renderOsnovanieMarketPosition(competitor) {
+function renderCompetitorMarketPositionV2(competitor) {
   const data = competitor.marketComparison;
   const maxGrowth = Math.max(...data.growth.map((item) => item.value));
-  const kpisMarkup = data.kpis.map((item, index) => `<article class="competitor-kpi ${index === 0 ? 'is-primary' : ''}"><p>${esc(item.label)} ${item.info ? info(item.info, item.label) : ''}</p><strong>${esc(item.value)}</strong><small>${esc(item.note)}</small></article>`).join('');
+  const kpisMarkup = data.kpis.map((item, index) => `<article class="competitor-kpi ${index === 0 ? 'is-primary' : ''}"><p>${textWithInfo(item.label, item.info ? info(item.info, item.label) : '')}</p><strong>${esc(item.value)}</strong><small>${esc(item.note)}</small></article>`).join('');
   const growthMarkup = data.growth.map((item) => `<div class="growth-row ${esc(item.id)}"><p>${esc(item.label)}</p><div><i style="width:${item.value / maxGrowth * 100}%"></i></div><b>${esc(item.display)}</b></div>`).join('');
-  const scaleMarkup = data.scale.map((item) => `<article><p>${esc(item.label)} ${item.info ? item.source ? infoWithSource(item.info, item.source, item.label) : info(item.info, item.label) : ''}</p><strong>${esc(item.value)}</strong>${item.note ? `<small>${esc(item.note)}</small>` : ''}</article>`).join('');
-  return section('РЫНОЧНАЯ ПОЗИЦИЯ', 'Масштаб и динамика', `<div class="competitor-period">Сравнение: ${esc(data.period)}</div><div class="competitor-kpi-grid">${kpisMarkup}</div><div class="competitor-growth"><h3>Темпы роста выпуска</h3><div class="growth-chart">${growthMarkup}</div></div>${renderRadarAnalysis(data.conclusion)}<h3 class="competitor-subheading">Другие показатели масштаба</h3><div class="competitor-scale-grid">${scaleMarkup}</div>`);
+  const scaleMarkup = data.scale.map((item) => `<article><p>${textWithInfo(item.label, item.infoEmbedded ? infoWithEmbeddedSource(item, item.label) : item.info ? item.source ? infoWithSource(item.info, item.source, item.label) : info(item.info, item.label) : '')}</p>${item.values ? `<div class="competitor-scale-values">${item.values.map((value) => `<strong>${esc(value.value)}${value.label ? `<small>${esc(value.label)}</small>` : ''}</strong>`).join('')}</div>` : `<strong>${esc(item.value)}</strong>`}${item.note ? `<small>${esc(item.note)}</small>` : ''}${item.source && !item.info && !item.infoEmbedded ? `<small>${externalLink(item.source)}</small>` : ''}</article>`).join('');
+  const scaleCount = Math.max(1, Math.min(data.scale.length, 3));
+  return section('РЫНОЧНАЯ ПОЗИЦИЯ', 'Масштаб и динамика', `<div class="competitor-period">Сравнение: ${esc(data.period)}</div><div class="competitor-kpi-grid">${kpisMarkup}</div><div class="competitor-growth"><h3>Темпы роста выпуска</h3><div class="growth-chart">${growthMarkup}</div></div>${renderRadarAnalysis(data.conclusion)}<h3 class="competitor-subheading">Другие показатели масштаба</h3><div class="competitor-scale-grid competitor-scale-grid-${scaleCount}">${scaleMarkup}</div>`);
 }
 
 function renderRadarAnalysis(text, className = '') {
@@ -2156,9 +2399,8 @@ function renderRadarAnalysis(text, className = '') {
 
 function renderCompetitorEvent(event, index, group) {
   const [primarySource] = event.sources ?? [];
-  const status = [event.date, event.status]
+  const status = [event.date, ...(event.tags ?? (event.status ? [event.status] : []))]
     .filter(Boolean)
-    .map((value) => value.toLocaleLowerCase('ru-RU').replace(/^\p{L}/u, (letter) => letter.toLocaleUpperCase('ru-RU')))
     .join(' · ');
   return `<article class="signal-card competitor-event-card" data-competitor-event-card="${index}">
     <p class="signal-status">${esc(status)}</p>
@@ -2191,7 +2433,7 @@ function renderCompetitorEventRow(events, offset, group) {
 
 function renderCompetitorEvents(competitor, className = '') {
   const events = competitor.events?.filter((event) => event.title && event.summary && event.sources?.[0]) ?? [];
-  if (events.length < 2) return '';
+  if (!events.length) return '';
   const visibleEvents = events.slice(0, 3);
   const firstRow = renderCompetitorEventRow(visibleEvents, 0, 'first');
   const extraEvents = events.slice(3);
@@ -2199,26 +2441,21 @@ function renderCompetitorEvents(competitor, className = '') {
   return section('СОБЫТИЯ И ВАЖНЫЕ ИЗМЕНЕНИЯ', `Что меняется у ${competitor.eventsName ?? competitor.shortName}`, `${firstRow}${more}`, className);
 }
 
-function renderOsnovanie(competitor) {
+function renderCompetitorV2(competitor) {
+  const isOsnovanie = competitor.slug === 'osnovanie';
+  const trailing = isOsnovanie ? `${renderPositioningV2(competitor)}${renderProductsV2(competitor, 'competitor-zone competitor-zone-products')}${renderSales(competitor)}${renderJourneyV2(competitor, 'competitor-zone competitor-zone-journey')}${renderProduct(competitor)}${renderPresenceV2(competitor, 'competitor-zone competitor-zone-presence')}${renderCompetitorMchd(competitor)}${competitorMethodologyFold(competitor)}` : `${competitor.positioningV2 ? renderPositioningV2(competitor) : renderPositioning(competitor)}${renderOffers(competitor)}${renderSales(competitor)}${renderJourney(competitor)}${renderProduct(competitor)}${renderSupport(competitor)}${renderReputation(competitor)}${renderCompetitorMchd(competitor)}${competitorMethodologyFold(competitor)}`;
   return layout(`<div class="competitor-page">
     <section class="hero compact competitor-hero-v2">
-      <a class="back" href="#market">← К обзору рынка</a><div class="competitor-hero-main"><div><p class="eyebrow">${esc(competitor.hero.eyebrow)}</p><h1>${esc(competitor.brandName)}</h1><p class="lead">${esc(competitor.hero.summary)}</p></div>${renderCompetitorLogo(competitor.logo)}</div>
-      ${renderOsnovanieProfile(competitor)}
+      <a class="back" href="#market">← К обзору рынка</a><div class="competitor-hero-main"><p class="eyebrow">${esc(competitor.hero.eyebrow)}</p><div class="competitor-hero-title-row"><h1>${esc(competitor.brandName)}</h1>${renderCompetitorLogo(competitor.logo)}</div><p class="lead">${textWithInfo(competitor.hero.summary, competitor.hero.info ? infoWithSource(competitor.hero.info.text, competitor.hero.info.source, 'Пояснение') : '')}</p></div>
+      ${renderCompetitorProfileV2(competitor)}
     </section>
-    ${renderOsnovanieMarketPosition(competitor)}
+    ${renderCompetitorMarketPositionV2(competitor)}
     ${renderCompetitorEvents(competitor, 'competitor-zone competitor-zone-events')}
-    ${renderOsnovaniePositioning(competitor)}
-    ${renderProductsV2(competitor, 'competitor-zone competitor-zone-products')}
-    ${renderSales(competitor)}
-    ${renderJourneyV2(competitor, 'competitor-zone competitor-zone-journey')}
-    ${renderProduct(competitor)}
-    ${renderPresenceV2(competitor, 'competitor-zone competitor-zone-presence')}
-    ${renderCompetitorMchd(competitor)}
-    ${competitorMethodologyFold(competitor)}</div>`, 'competitor');
+    ${trailing}</div>`, 'competitor');
 }
 
 function renderCompetitor(competitor) {
-  if (competitor.slug === 'osnovanie' && competitor.marketComparison) return renderOsnovanie(competitor);
+  if (competitor.marketComparison && competitor.hero) return renderCompetitorV2(competitor);
   layout(`
     <section class="hero compact competitor-hero">
       ${renderCompetitorLogo(competitor.logo)}
@@ -2366,6 +2603,15 @@ document.addEventListener('click', (event) => {
       card.classList.add('selected');
       productButton.textContent = 'Скрыть ↑';
       panel.hidden = false;
+    }
+  }
+
+  const addonsToggle = event.target.closest('[data-product-addons-toggle]');
+  if (addonsToggle) {
+    const panel = document.querySelector(`[data-product-addons-panel="${addonsToggle.dataset.productAddonsToggle}"]`);
+    if (panel) {
+      panel.hidden = !panel.hidden;
+      addonsToggle.textContent = panel.hidden ? 'Подробнее ↓' : 'Скрыть ↑';
     }
   }
 
