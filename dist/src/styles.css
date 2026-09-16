@@ -245,7 +245,6 @@ td a { color: var(--navy); font-weight: 700; }
 .sales-rows p, .sales-partner p { margin: 0 0 5px; color: var(--muted); font-size: 13px; }
 .sales-rows strong, .sales-partner strong { display: block; color: var(--navy); font-size: 17px; line-height: 1.35; }
 .sales-rows small, .sales-partner small { display: block; margin-top: 5px; color: var(--muted); font-size: 13px; line-height: 1.4; }
-.sales-partner small { color: var(--navy); font-weight: 700; }
 .sales-channels { padding-bottom: 16px; }
 .sales-channels p { margin: 0 0 7px; color: var(--muted); font-size: 13px; }
 .sales-channels strong { display: block; color: var(--navy); font-size: 16px; font-weight: 700; line-height: 1.35; }
