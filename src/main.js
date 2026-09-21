@@ -318,7 +318,7 @@ function renderFunctionalityV2(competitor, className = '') {
     renderFunctionRow(data.organization.mchd, 'МЧД и полномочия')
   ].join('');
   const focus = data.focus ? `<div class="function-focus"><span>ФУНКЦИОНАЛЬНЫЙ ФОКУС</span><p>${esc(data.focus)}</p></div>` : '';
-  const claimed = data.claimedVsChecked ? `<div class="analysis-note function-claimed"><b>${esc(data.claimedVsChecked)}</b></div>` : '';
+  const claimed = data.claimedVsChecked ? `<div class="analysis-note function-claimed"><span>ЗАЯВЛЕНО VS ПРОВЕРЕНО</span><b>${esc(data.claimedVsChecked)}</b></div>` : '';
   return section('ФУНКЦИОНАЛЬНОСТЬ', 'Что умеет продукт и корпоративный контур', `
     <div class="function-module">
       <div class="function-column"><h3>ДЛЯ ПОЛЬЗОВАТЕЛЯ</h3>${userRows}</div>
@@ -339,7 +339,7 @@ function renderSupport(competitor) {
 }
 
 function renderReputation(competitor) {
-  if (competitor.presenceV2) return renderPresenceV2(competitor);
+  if (competitor.presenceV2) return renderPresenceV2(competitor, 'competitor-zone competitor-zone-presence');
   if (!competitor.reputation) return '';
   return section('Репутация', 'Клиентские оценки и повторяющиеся темы', `<div class="reputation"><article><p>Диапазон оценки</p><strong>${esc(competitor.reputation.rating)}</strong><small>${esc(competitor.reputation.note)}</small></article><article><p>${esc(competitor.reputation.topics)}</p></article></div>`);
 }
@@ -348,7 +348,25 @@ function renderPresenceV2(competitor, className = '') {
   const data = competitor.presenceV2;
   const renderEvent = (item) => `<article class="presence-event"><div><time>${esc(item.date)}</time><span class="status-conditional">${esc(item.status)}</span></div><h4>${esc(item.title)}</h4><p>${esc(item.description)}</p>${item.source ? `<a class="presence-event-source" href="${esc(item.source.href)}" target="_blank" rel="noreferrer">${esc(item.source.label)} ↗</a>` : ''}</article>`;
   const renderExpert = (item) => `<article><strong>${esc(item.name)}</strong><p>${esc(item.position)}</p></article>`;
-  const eventItems = data.events ?? [];
+  const today = new Date();
+  today.setHours(0, 0, 0, 0);
+  const twelveMonthsAgo = new Date(today);
+  twelveMonthsAgo.setFullYear(twelveMonthsAgo.getFullYear() - 1);
+  const eventDate = (item) => item.eventDate ? new Date(`${item.eventDate}T00:00:00`) : null;
+  const eventItems = (data.events ?? [])
+    .filter((item) => {
+      const date = eventDate(item);
+      return date && !Number.isNaN(date.getTime()) && date >= twelveMonthsAgo;
+    })
+    .slice()
+    .sort((a, b) => {
+      const aDate = eventDate(a);
+      const bDate = eventDate(b);
+      const aFuture = aDate >= today;
+      const bFuture = bDate >= today;
+      if (aFuture !== bFuture) return aFuture ? -1 : 1;
+      return aFuture ? aDate - bDate : bDate - aDate;
+    });
   const visibleEvents = eventItems.slice(0, 2);
   const extraEvents = eventItems.slice(2);
   const events = `${visibleEvents.map(renderEvent).join('')}${extraEvents.length ? `<div class="presence-more" data-presence-more="events" hidden>${extraEvents.map(renderEvent).join('')}</div><button class="secondary-action inline-disclosure presence-more-toggle" type="button" data-presence-more-toggle="events" data-presence-more-count="${eventItems.length}">Показать еще ↓</button>` : ''}`;

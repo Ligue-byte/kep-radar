@@ -163,7 +163,7 @@ td a { color: var(--navy); font-weight: 700; }
 .journey-context span.status-neutral { background: var(--competitor-soft); color: var(--navy); }
 .function-row strong { display: block; margin-top: 8px; color: var(--navy); font-size: 17px; line-height: 1.3; }
 .function-row p { margin: 7px 0 0; color: var(--muted); font-size: 14px; line-height: 1.45; }
-.function-row .function-solution-name { display: inline; margin: 0; color: var(--navy); font-size: inherit; font-weight: 700; line-height: inherit; }
+.function-row .function-solution-name { display: inline; margin: 0; color: inherit; font-size: inherit; font-weight: 700; line-height: inherit; }
 .function-row small { display: block; margin-top: 7px; color: var(--muted); font-size: 12px; line-height: 1.4; }
 .function-focus { margin-top: 24px; padding: 18px 22px; background: var(--navy); }
 .function-focus span, .function-claimed span { display: block; margin-bottom: 8px; color: var(--muted); font-size: 11px; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; }
@@ -334,7 +334,6 @@ td a { color: var(--navy); font-weight: 700; }
 .presence-rating-panel .info-tip > span:first-child { border-color: currentColor; }
 .presence-rating-panel .info-tip:hover, .presence-rating-panel .info-tip:focus { color: #fff; }
 .presence-regional-note { margin: 16px 0 0; color: var(--muted); font-size: 13px; line-height: 1.45; }
-.presence-analysis span { display: block; margin-bottom: 8px; color: var(--muted); font-size: 11px; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; }
 .presence-analysis b { display: block; }
 
 .methodology { padding-left: 20px; max-width: 900px; }
