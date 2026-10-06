@@ -1,9 +1,11 @@
 import { market } from './data/market.js';
 import { competitors, competitorList } from './data/competitors.js';
+import { downloadXlsx } from './xlsx.js';
 
 const app = document.querySelector('#app');
 const esc = (value = '') => String(value).replace(/[&<>"']/g, (char) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#039;' })[char]);
 const linkTo = (item, label = item.name) => item.href ? `<a href="${esc(item.href)}">${esc(label)}</a>` : esc(label);
+let activeRankingMode = 'all';
 
 function competitorMenu() {
   return `<details class="nav-menu"><summary>Конкуренты</summary><div>${competitorList.map((item) => `<a href="#competitor/${item.slug}">${esc(item.shortName)}</a>`).join('')}</div></details>`;
@@ -74,24 +76,157 @@ const textWithInfo = (text, tooltip, className = '') => {
   return `${words.length ? `${esc(words.join(' '))} ` : ''}${inlineInfo(esc(lastWord), tooltip, className)}`;
 };
 
-function renderRankingRows(mode = 'all') {
-  const base = mode === 'commercial' ? 3.629 : 9.91;
-  const items = market.ranking.players.filter((item) => mode === 'all' || item.type === 'commercial');
-  const formatShare = (value) => `${value.toFixed(1).replace('.', ',')}%`;
+function formatVolumeChange(value) {
+  if (!Number.isFinite(value)) return '—';
+  const sign = value > 0 ? '+' : value < 0 ? '−' : '';
+  const absolute = Math.abs(value);
+  if (absolute >= 1) return `${sign}${absolute.toFixed(3).replace('.', ',')} млн`;
+  return `${sign}${Math.round(absolute * 1000).toLocaleString('ru-RU')} тыс.`;
+}
+
+function formatGrowth(current, previous) {
+  if (!Number.isFinite(current) || !Number.isFinite(previous) || previous === 0) return '—';
+  const value = (current / previous - 1) * 100;
+  const sign = value > 0 ? '+' : value < 0 ? '−' : '';
+  return `${sign}${Math.abs(value).toFixed(1).replace('.', ',')}%`;
+}
+
+function getRankingRows(mode = 'all') {
+  const slice = market.ranking.slices[mode];
+  const items = market.ranking.players.filter((item) => {
+    if (mode === 'all') return true;
+    if (mode === 'commercial') return item.type === 'commercial';
+    return item.type === 'state' || item.type === 'iit';
+  });
   const otherTooltip = 'Состав группы «Другие УЦ» между периодами изменился. В январе–июне 2025 в нее входил АТЛАС-КАРТ с выпуском 505 тыс. сертификатов. К январю–июню 2026 его аккредитация завершилась, а тахографический поток был перенесен в Модум, который теперь показан отдельной строкой. Поэтому динамика «Других УЦ» отражает не только изменение выпуска, но и изменение состава группы.';
-  const rows = items.map((item, index) => `<tr class="${item.accent ? 'is-kontur' : ''}"><td>${index + 1}</td><td>${linkTo(item)}</td><td>${textWithInfo(item.display, item.breakdown ? info(item.breakdown, 'Состав объема') : '')}</td><td>${formatShare(item.volume / base * 100)}</td><td class="${item.growth.startsWith('+') ? 'positive' : ''}">${esc(item.growth)}</td></tr>`);
-  const otherNumber = mode === 'commercial' ? 7 : 10;
-  const otherShare = mode === 'commercial' ? '23,0%' : '8,4%';
-  rows.push(`<tr class="ranking-other"><td>${otherNumber}</td><td>${textWithInfo('Другие УЦ', info(otherTooltip, 'Другие УЦ'))}</td><td>835 тыс.</td><td>${otherShare}</td><td>−30,9%</td></tr>`);
-  const totalGrowth = mode === 'commercial' ? '+12,7%' : '+19,4%';
-  const totalDisplay = `${base.toFixed(3).replace('.', ',')} млн`;
-  rows.push(`<tr class="ranking-total"><td></td><td>Итого</td><td>${esc(totalDisplay)}</td><td>100%</td><td class="positive">${totalGrowth}</td></tr>`);
-  return rows.join('');
+  const rows = items.map((item, index) => {
+    const change = Number.isFinite(item.previous) ? item.volume - item.previous : null;
+    return {
+      rank: index + 1,
+      name: item.name,
+      volume: item.volume,
+      display: item.display,
+      share: item.volume / slice.volume,
+      growth: item.growth,
+      growthValue: Number.isFinite(item.previous) ? item.volume / item.previous - 1 : null,
+      change,
+      item
+    };
+  });
+  if (slice.other) {
+    const { other } = slice;
+    rows.push({
+      rank: other.rank,
+      name: 'Другие УЦ',
+      volume: other.volume,
+      display: other.display,
+      share: other.volume / slice.volume,
+      growth: formatGrowth(other.volume, other.previous),
+      growthValue: other.volume / other.previous - 1,
+      change: other.volume - other.previous,
+      other: true,
+      tooltip: otherTooltip
+    });
+  }
+  rows.push({
+    rank: '',
+    name: 'Итого',
+    volume: slice.volume,
+    display: `${slice.volume.toFixed(3).replace('.', ',')} млн`,
+    share: 1,
+    growth: formatGrowth(slice.volume, slice.previous),
+    growthValue: slice.volume / slice.previous - 1,
+    change: slice.volume - slice.previous,
+    total: true
+  });
+  return { slice, rows };
+}
+
+function rankingDynamics(row) {
+  if (!Number.isFinite(row.growthValue)) {
+    return '<td class="ranking-dynamics"><span class="ranking-dynamics-grid"><span class="ranking-dynamics-percent">—</span><small class="ranking-dynamics-change">—</small></span></td>';
+  }
+  const isPositive = row.growth.startsWith('+');
+  const isNegative = row.growth.startsWith('−');
+  return `<td class="ranking-dynamics${isPositive ? ' positive' : isNegative ? ' negative' : ''}"><span class="ranking-dynamics-grid"><span class="ranking-dynamics-percent">${esc(row.growth)}</span><small class="ranking-dynamics-change">${esc(formatVolumeChange(row.change))}</small></span></td>`;
+}
+
+function renderRankingRows(mode = 'all') {
+  const { rows } = getRankingRows(mode);
+  const formatShare = (value, total) => total ? '100%' : `${(value * 100).toFixed(1).replace('.', ',')}%`;
+  return rows.map((row) => {
+    const itemName = row.item && mode === 'state' && row.item.type === 'iit'
+      ? textWithInfo(row.name, info(row.item.stateInfo, 'Почему ИИТ в этом срезе'))
+      : row.item ? linkTo(row.item) : row.tooltip ? textWithInfo(row.name, info(row.tooltip, 'Другие УЦ')) : esc(row.name);
+    const volume = row.item
+      ? textWithInfo(row.display, row.item.breakdown ? info(row.item.breakdown, 'Состав объема') : '')
+      : esc(row.display);
+    const classes = [row.item?.accent ? 'is-kontur' : '', row.other ? 'ranking-other' : '', row.total ? 'ranking-total' : ''].filter(Boolean).join(' ');
+    return `<tr class="${classes}"><td>${esc(row.rank)}</td><td>${itemName}</td><td>${volume}</td><td>${formatShare(row.share, row.total)}</td>${rankingDynamics(row)}</tr>`;
+  }).join('');
+}
+
+function renderRankingAnalysis(mode = activeRankingMode) {
+  return renderRadarAnalysis(market.ranking.analysis?.[mode]);
+}
+
+function renderMchdRankingRow(item, index, maxValue, totalValue) {
+  const volume = esc(item.value.toLocaleString('ru-RU'));
+  const volumeMarkup = item.breakdown
+    ? inlineInfo(volume, info(item.breakdown, 'Состав агрегированного показателя'))
+    : volume;
+  return `<div class="mchd-row ${item.accent ? 'is-kontur' : ''}"><span>${index + 1}</span><p>${linkTo(item, item.shortName)}</p><div><i style="width:${item.value / maxValue * 100}%"></i></div><b>${volumeMarkup}</b><strong class="mchd-share">${String((item.value / totalValue * 100).toFixed(1)).replace('.', ',')}%</strong></div>`;
+}
+
+function downloadRanking(mode = activeRankingMode) {
+  const sliceLabels = { all: 'Все', commercial: 'Коммерческие', state: 'Государственные' };
+  const { rows } = getRankingRows(mode);
+  downloadXlsx({
+    filename: `Рейтинг_УЦ_${sliceLabels[mode]}_Янв-июнь_2026.xlsx`,
+    sheetName: 'Рейтинг УЦ',
+    columns: [
+      { key: 'rank', label: '№', type: 'number', width: 7 },
+      { key: 'name', label: 'Игрок', type: 'text', width: 34 },
+      { key: 'volume', label: 'Объем', type: 'number', width: 18 },
+      { key: 'share', label: 'Доля', type: 'percent', width: 14 },
+      { key: 'growth', label: 'Динамика, %', type: 'signedPercent', width: 17 },
+      { key: 'change', label: 'Изменение объема', type: 'signedNumber', width: 23 }
+    ],
+    rows: rows.map((row) => ({
+      rank: row.rank,
+      name: row.name,
+      volume: Math.round(row.volume * 1_000_000),
+      share: row.share,
+      growth: row.growthValue ?? '—',
+      change: Number.isFinite(row.change) ? Math.round(row.change * 1_000_000) : '—',
+      total: row.total
+    }))
+  });
+}
+
+const hasText = (value) => Boolean(String(value ?? '').trim());
+
+function marketSignalMetadata(item) {
+  if (hasText(item?.date)) return [item.date, item.status].filter(hasText).join(' · ');
+  return item?.metadata ?? item?.status ?? '';
+}
+
+function hasMarketSignal(item) {
+  const hasStructuredMetadata = hasText(item?.date) && hasText(item?.status);
+  const hasLegacyMetadata = !hasText(item?.date) && hasText(marketSignalMetadata(item));
+  return !item?.placeholder
+    && (hasStructuredMetadata || hasLegacyMetadata)
+    && hasText(item.title)
+    && hasText(item.description)
+    && hasText(item.source?.label)
+    && hasText(item.source?.href)
+    && Array.isArray(item.details)
+    && item.details.length > 0;
 }
 
 function signalDetails(index) {
   const item = market.signals[index];
-  if (!item || item.placeholder) return '';
+  if (!hasMarketSignal(item)) return '';
   const firstIsIntro = item.details[0].endsWith(':');
   const content = firstIsIntro
     ? `<p>${esc(item.details[0])}</p><ul>${item.details.slice(1, -1).map((line) => `<li>${esc(line)}</li>`).join('')}</ul><p>${esc(item.details.at(-1))}</p>`
@@ -100,11 +235,29 @@ function signalDetails(index) {
 }
 
 function renderSignalCard(item, index, group) {
-  if (item.placeholder) return `<article class="signal-card placeholder"><h3>${esc(item.title)}</h3><p>${esc(item.description)}</p></article>`;
-  return `<article class="signal-card" data-signal-card="${index}"><p class="signal-status">${esc(item.status)}</p><h3>${esc(item.title)}</h3><p>${esc(item.description)}</p><div class="signal-actions"><button class="inline-disclosure" type="button" data-signal-index="${index}" data-signal-group="${group}">Подробнее ↓</button>${externalLink(item.source)}</div></article>`;
+  if (!hasMarketSignal(item)) return '';
+  return `<article class="signal-card" data-signal-card="${index}"><p class="signal-status">${esc(marketSignalMetadata(item))}</p><h3>${esc(item.title)}</h3><p>${esc(item.description)}</p><div class="signal-actions"><button class="inline-disclosure" type="button" data-signal-index="${index}" data-signal-group="${group}">Подробнее ↓</button>${externalLink(item.source)}</div></article>`;
+}
+
+function hasTeamConclusion(item) {
+  const hasText = (value) => Boolean(String(value ?? '').trim());
+  return !item?.placeholder && hasText(item.title) && hasText(item.fact) && hasText(item.implication ?? item.meaning);
+}
+
+function renderTeamConclusions(items = []) {
+  const visibleItems = items.filter(hasTeamConclusion);
+  if (!visibleItems.length) return '';
+  return `<div class="team-conclusions">${visibleItems.map((item, index) => `<article class="team-card"><span>${String(index + 1).padStart(2, '0')}</span><h3>${esc(item.title)}</h3><p><b>Факт.</b> ${esc(item.fact)}</p><p><b>Значение.</b> ${esc(item.implication ?? item.meaning)}</p></article>`).join('')}</div>`;
+}
+
+function marketSignalRows(signals) {
+  if (signals.length === 5) return [signals.slice(0, 3), signals.slice(3)];
+  if (signals.length === 4) return [signals.slice(0, 2), signals.slice(2)];
+  return signals.length ? [signals] : [];
 }
 
 function renderMarket() {
+  activeRankingMode = 'all';
   const heroCards = market.hero.cards.map((card) => `<article class="hero-card ${esc(card.id)}"><div><h2>${textWithInfo(card.title, card.info ? info(card.info) : '')}</h2>${card.subtitle ? `<p class="hero-card-subtitle">${esc(card.subtitle)}</p>` : ''}</div><div class="hero-card-metrics"><p><strong>${esc(card.volume)}</strong> <span>${esc(card.unit)}</span></p><b>${esc(card.growth)}</b></div>${card.share ? `<p class="hero-card-share">${esc(card.share)}</p>` : ''}${card.shares ? `<ul>${card.shares.map((share) => `<li>${esc(share)}</li>`).join('')}</ul>` : ''}</article>`).join('');
 
   const structureBars = ['previous', 'current'].map((period) => `<article class="market-share-row"><div class="share-period"><b>${esc(market.period[period])}</b></div><div class="share-bar" aria-label="Структура рынка за ${esc(market.period[period])}">${market.structure.segments.map((segment) => `<div class="segment ${esc(segment.id)}" style="width:${segment[period].share}%"><span>${String(segment[period].share).replace('.', ',')}%</span></div>`).join('')}</div><div class="share-legend">${market.structure.segments.map((segment) => `<p><i class="${esc(segment.id)}"></i><span>${textWithInfo(segment.name, segment.info ? info(segment.info) : '')}</span><b>${esc(segment[period].volume)}${period === 'current' ? ` · ${esc(segment.growth)}` : ''}</b>${period === 'current' ? `<em>${esc(segment.change)}</em>` : ''}</p>`).join('')}</div></article>`).join('');
@@ -114,27 +267,34 @@ function renderMarket() {
   const shares = `<div class="share-cards">${market.konturPosition.shares.map((item) => `<article><p>${esc(item.title)}</p><strong>${esc(item.values)}</strong><span>${esc(item.delta)}</span></article>`).join('')}</div>`;
 
   const comparisonPeriod = 'Сравнение: Янв–июнь 2025 → Янв–июнь 2026';
-  const ranking = `<p class="market-period ranking-period">${comparisonPeriod}</p><div class="ranking-head"><div class="ranking-tabs" role="group" aria-label="Срез рейтинга"><button class="active" type="button" data-ranking="all">Все</button><button type="button" data-ranking="commercial">Коммерческие</button></div><div class="ranking-meta">${inlineInfo(`<b data-ranking-top10>${esc(market.ranking.top10)}</b>`, info(market.ranking.info, 'Как читать рейтинг'))}</div></div><div class="ranking-table"><table><thead><tr><th>№</th><th>Игрок</th><th>Объем</th><th>Доля</th><th>Динамика</th></tr></thead><tbody data-ranking-body>${renderRankingRows()}</tbody></table></div>`;
+  const ranking = `<p class="market-period ranking-period">${comparisonPeriod}</p><div class="ranking-head"><div class="ranking-tabs" role="group" aria-label="Срез рейтинга"><button class="active" type="button" data-ranking="all">Все</button><button type="button" data-ranking="commercial">Коммерческие</button><button type="button" data-ranking="state">Государственные</button></div><div class="ranking-actions"><div class="ranking-meta">${inlineInfo(`<b data-ranking-top10>${esc(market.ranking.slices.all.meta)}</b>`, info(market.ranking.info, 'Как читать рейтинг'))}</div><button class="ranking-download" type="button" data-ranking-download>Скачать XLSX ↓</button></div></div><div class="ranking-table"><table><thead><tr><th>№</th><th>Игрок</th><th>Объем</th><th>Доля</th><th>Динамика</th></tr></thead><tbody data-ranking-body>${renderRankingRows()}</tbody></table></div><div data-ranking-analysis>${renderRankingAnalysis('all')}</div>`;
 
   const mchdMax = market.mchd.transferred[0].value;
   const mchdTotal = market.mchd.transferred.reduce((sum, item) => sum + item.value, market.mchd.portalFnsValue);
-  const mchd = `<p class="market-period">Срез на июнь 2026</p><p class="section-note">${esc(market.mchd.intro)}</p><div class="mchd-summary-v2"><article><p>Контур: передано на хранение</p><strong>${esc(market.mchd.konturTransferred)} МЧД</strong><small>Суммарно по узлам СКБ Контур и Сертум-Про.</small></article><article><p>Запрошено из реестра</p><strong>${esc(market.mchd.konturRequested)} МЧД</strong></article></div><div class="mchd-bars"><div class="mchd-row mchd-header"><span></span><p>Узел</p><div></div><b>Передано</b><strong>Доля*</strong></div>${market.mchd.transferred.map((item, index) => `<div class="mchd-row ${item.accent ? 'is-kontur' : ''}"><span>${index + 1}</span><p>${linkTo(item, item.shortName)}</p><div><i style="width:${item.value / mchdMax * 100}%"></i></div><b>${item.value.toLocaleString('ru-RU')}</b><strong class="mchd-share">${String((item.value / mchdTotal * 100).toFixed(1)).replace('.', ',')}%</strong></div>`).join('')}</div>${renderRadarAnalysis(market.mchd.conclusion)}<p class="mchd-footnote">* Доля рассчитана от общего объема ${mchdTotal.toLocaleString('ru-RU')} МЧД: сумма по десяти узлам рейтинга и ${esc(market.mchd.portalFns)} МЧД, отдельно загруженных через портал ФНС.</p>`;
+  const mchd = `<p class="market-period">Срез на июнь 2026</p><p class="section-note">${esc(market.mchd.intro)}</p><div class="mchd-summary-v2"><article><p>Контур: передано на хранение</p><strong>${esc(market.mchd.konturTransferred)} МЧД</strong><small>Суммарно по узлам СКБ Контур и Сертум-Про.</small></article><article><p>Запрошено из реестра</p><strong>${esc(market.mchd.konturRequested)} МЧД</strong></article></div><div class="mchd-bars"><div class="mchd-row mchd-header"><span></span><p>Узел</p><div></div><b>Передано</b><strong>Доля*</strong></div>${market.mchd.transferred.map((item, index) => renderMchdRankingRow(item, index, mchdMax, mchdTotal)).join('')}</div>${renderRadarAnalysis(market.mchd.conclusion)}<p class="mchd-footnote">* Доля рассчитана от общего объема ${mchdTotal.toLocaleString('ru-RU')} МЧД: сумма объемов узлов, вошедших в рейтинг, и ${esc(market.mchd.portalFns)} МЧД, отдельно загруженных через портал ФНС.</p>`;
 
-  const signals = `<div class="signal-row signal-row-three">${market.signals.slice(0, 3).map((item, index) => renderSignalCard(item, index, 'first')).join('')}</div><div class="signal-panel" data-signal-panel="first" hidden></div><div class="signal-row signal-row-two">${market.signals.slice(3).map((item, index) => renderSignalCard(item, index + 3, 'second')).join('')}</div><div class="signal-panel" data-signal-panel="second" hidden></div>`;
+  const visibleSignals = market.signals
+    .map((item, index) => ({ item, index }))
+    .filter(({ item }) => hasMarketSignal(item));
+  const signals = marketSignalRows(visibleSignals).map((row, rowIndex) => {
+    const rowClass = row.length === 3 ? 'signal-row-three' : row.length === 2 ? 'signal-row-two' : 'signal-row-one';
+    const group = `market-${rowIndex}`;
+    return `<div class="signal-row ${rowClass} market-signal-row">${row.map(({ item, index }) => renderSignalCard(item, index, group)).join('')}</div><div class="signal-panel" data-signal-panel="${group}" hidden></div>`;
+  }).join('');
 
-  const teamConclusions = `<div class="team-conclusions">${market.conclusions.map((item, index) => `<article class="team-card ${item.placeholder ? 'placeholder' : ''}"><span>${String(index + 1).padStart(2, '0')}</span><h3>${esc(item.title)}</h3>${item.placeholder ? `<p>${esc(item.text)}</p>` : `<p><b>Основание.</b> ${esc(item.fact)}</p><p><b>Значение.</b> ${esc(item.implication)}</p>`}</article>`).join('')}</div>`;
+  const teamConclusions = renderTeamConclusions(market.conclusions);
 
   const demographics = `<details class="fold-section"><summary><span><span class="eyebrow">ДЕМОГРАФИЯ ПОТЕНЦИАЛЬНОГО СПРОСА</span><strong>Как меняется потенциальная клиентская база</strong></span><i>Открыть ↓</i></summary><div class="fold-content"><p class="section-note">${esc(market.demographics.intro)}</p><div class="demographics-v2">${market.demographics.indicators.map((item) => `<article><h3>${esc(item.name)}</h3><strong>${esc(item.current)}</strong><span class="trend-change ${item.change.startsWith('+') ? 'positive' : 'negative'}">${esc(item.change)} за весь период</span><ol>${item.points.map((point) => `<li><time>${esc(point.date)}</time><b>${esc(point.value)}</b></li>`).join('')}</ol><p>${externalLink(item.source)}</p></article>`).join('')}</div>${renderRadarAnalysis(market.demographics.conclusion)}<p class="method-note">${esc(market.demographics.caveat)}</p></div></details>`;
 
   const methodology = renderCompactMethodology(market.methodology);
 
   layout(`<section class="hero market-hero-v2"><div class="market-hero-copy"><p class="eyebrow">${esc(market.hero.eyebrow)}</p><h1>${esc(market.hero.title)}</h1><p class="lead">${esc(market.hero.text)}</p><div class="hero-conclusion"><b>${esc(market.hero.conclusion)}</b></div></div><div class="hero-cascade">${heroCards}</div></section>
-    ${section('СТРУКТУРА РЫНКА', 'Что обеспечило рост рынка', `<div class="structure-visual">${structureBars}</div>${renderRadarAnalysis(market.structure.conclusion)}`, 'market-section')}
+    ${section('СТРУКТУРА РЫНКА', 'Какие сегменты обеспечили рост рынка', `<div class="structure-visual">${structureBars}</div>${renderRadarAnalysis(market.structure.conclusion)}`, 'market-section')}
     ${section('КОНТУР НА РЫНКЕ', 'Динамика выпуска и доли', `<p class="market-period">${comparisonPeriod}</p>${growth}${shares}${renderRadarAnalysis(market.konturPosition.conclusion)}`, 'market-section')}
     ${section('ИГРОКИ РЫНКА', 'Как меняется рынок', ranking, 'market-section ranking-section')}
     ${section('МЧД', 'Где сосредоточена активность инфраструктуры МЧД', mchd, 'market-section')}
     <section class="market-section signals-section"><div class="section-heading"><div><p class="eyebrow">СИГНАЛЫ РЫНКА</p><h2>Что меняется в регуляторике и у конкурентов</h2></div><p>Актуально на ${esc(market.period.updatedAt)}</p></div>${signals}</section>
-    ${section('ВЫВОДЫ ДЛЯ КОМАНДЫ', 'Что учитывать в работе с рынком', teamConclusions, 'market-section')}
+    ${teamConclusions ? section('ВЫВОДЫ ДЛЯ КОМАНДЫ', 'Что учитывать в работе с рынком', teamConclusions, 'market-section') : ''}
     <section class="collapsible-section">${demographics}</section>
     <section class="collapsible-section">${methodology}</section>`, 'market');
 }
@@ -564,12 +724,18 @@ document.addEventListener('click', (event) => {
   const rankingButton = event.target.closest('[data-ranking]');
   if (rankingButton) {
     const mode = rankingButton.dataset.ranking;
+    activeRankingMode = mode;
     document.querySelectorAll('[data-ranking]').forEach((button) => button.classList.toggle('active', button === rankingButton));
     const body = document.querySelector('[data-ranking-body]');
     if (body) body.innerHTML = renderRankingRows(mode);
     const top10 = document.querySelector('[data-ranking-top10]');
-    if (top10) top10.textContent = mode === 'all' ? market.ranking.top10 : market.ranking.commercialShare;
+    if (top10) top10.textContent = market.ranking.slices[mode].meta;
+    const analysis = document.querySelector('[data-ranking-analysis]');
+    if (analysis) analysis.innerHTML = renderRankingAnalysis(mode);
   }
+
+  const rankingDownload = event.target.closest('[data-ranking-download]');
+  if (rankingDownload) downloadRanking();
 
   const signalButton = event.target.closest('[data-signal-index]');
   if (signalButton) {

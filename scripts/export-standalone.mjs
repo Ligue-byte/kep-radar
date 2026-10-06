@@ -3,10 +3,11 @@ import { join } from 'node:path';
 
 const root = process.cwd();
 const dist = join(root, 'dist');
-const [main, market, competitors, styles, osnovanieLogo, tenzorLogo] = await Promise.all([
+const [main, market, competitors, xlsx, styles, osnovanieLogo, tenzorLogo] = await Promise.all([
   readFile(join(dist, 'src', 'main.js'), 'utf8'),
   readFile(join(dist, 'src', 'data', 'market.js'), 'utf8'),
   readFile(join(dist, 'src', 'data', 'competitors.js'), 'utf8'),
+  readFile(join(dist, 'src', 'xlsx.js'), 'utf8'),
   readFile(join(dist, 'src', 'styles.css'), 'utf8'),
   readFile(join(dist, 'src', 'assets', 'competitors', 'osnovanie-normalized.png')),
   readFile(join(dist, 'src', 'assets', 'competitors', 'tenzor-normalized.png')),
@@ -19,7 +20,7 @@ const inlineModule = (source) => source
 // The market standalone preview is an entry point of its own.  Always reset
 // a hash left by a previous in-app navigation so reopening this file starts
 // on the market page rather than on a competitor route.
-const script = `history.replaceState(null, '', '#market');\n${inlineModule(market)}\n${inlineModule(competitors)}\n${inlineModule(main)}`
+const script = `history.replaceState(null, '', '#market');\n${inlineModule(market)}\n${inlineModule(competitors)}\n${inlineModule(xlsx)}\n${inlineModule(main)}`
   .replaceAll('./src/assets/competitors/osnovanie-normalized.png', `data:image/png;base64,${osnovanieLogo.toString('base64')}`)
   .replaceAll('./src/assets/competitors/tenzor-normalized.png', `data:image/png;base64,${tenzorLogo.toString('base64')}`)
   .replace(/<\/script/gi, '<\\/script');

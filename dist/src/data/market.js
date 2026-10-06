@@ -26,26 +26,33 @@ export const market = {
       { id: 'kontur', label: 'Контур', value: 8.5, display: '+8,5%' }
     ],
     shares: [
-      { title: 'Во всем рынке', values: '5,1% → 4,6%', delta: '−0,5 п.п.' },
-      { title: 'На рынке коммерческих УЦ', values: '13,1% → 12,6%', delta: '−0,5 п.п.' }
+      { title: 'Контур во всем рынке', values: '5,1% → 4,6%', delta: '−0,5 п.п.' },
+      { title: 'Контур на рынке коммерческих УЦ', values: '13,1% → 12,6%', delta: '−0,5 п.п.' }
     ],
     conclusion: 'Контур увеличил выпуск на 8,5%, но рынок коммерческих УЦ вырос быстрее — на 12,7%. Доля Контура по выпускам снизилась с 13,1% до 12,6%.'
   },
   ranking: {
-    top10: '91,5% рынка',
-    commercialShare: '36,6% рынка',
     source: 'Таблица метрик и исходные рейтинги выпуска КЭП за январь–июнь 2025 и январь–июнь 2026.',
-    info: 'Объем — количество квалифицированных сертификатов. Доля — доля игрока внутри выбранного среза. Для «Все» база — 9,910 млн, для «Коммерческие» — 3,629 млн. Динамика — изменение объема относительно предыдущего периода.',
+    info: 'Объем — количество квалифицированных сертификатов. Доля — доля игрока внутри выбранного среза. Для «Все» база — 9,910 млн, для «Коммерческие» — 3,629 млн, для «Государственные» — 6,281 млн. Динамика показывает изменение объема относительно предыдущего периода.',
+    analysis: {
+      all: 'Среди коммерческих УЦ усиливается давление на позицию Контура. АйТи Мониторинг вырос на треть и по объёму выпуска более чем вдвое опережает Контур. СберКорус вырос более чем на 20% против примерно 9% у Контура: разрыв сократился примерно с 94 тыс. до 57 тыс. сертификатов.',
+      commercial: 'Среди коммерческих УЦ усиливается давление на позицию Контура. АйТи Мониторинг вырос на треть и по объёму выпуска более чем вдвое опережает Контур. СберКорус вырос более чем на 20% против примерно 9% у Контура: разрыв сократился примерно с 94 тыс. до 57 тыс. сертификатов.'
+    },
+    slices: {
+      all: { volume: 9.910, previous: 8.300, meta: '91,5% рынка', other: { rank: 10, volume: 0.835, previous: 1.208, display: '835 тыс.', share: '8,4%' } },
+      commercial: { volume: 3.629, previous: 3.220, meta: '36,6% рынка', other: { rank: 7, volume: 0.835, previous: 1.208, display: '835 тыс.', share: '23,0%' } },
+      state: { volume: 6.281, previous: 5.080, meta: '40,5% рынка' }
+    },
     players: [
-      { name: 'ФНС', type: 'state', volume: 2.680, display: '2,680 млн', growth: '−3,2%' },
-      { name: 'ИИТ / Госключ', type: 'iit', volume: 2.266, display: '2,266 млн', growth: '+100,5%' },
-      { name: 'Федеральное казначейство', type: 'state', volume: 1.335, display: '1,335 млн', growth: '+13,1%' },
-      { name: 'АйТи Мониторинг', type: 'commercial', volume: 1.123, display: '1,123 млн', growth: '+32,6%' },
-      { name: 'СКБ Контур + Сертум-Про', type: 'commercial', accent: true, volume: 0.459, display: '459 тыс.', growth: '+8,5%', breakdown: 'СКБ Контур — 249 тыс. сертификатов; Сертум-Про — 210 тыс. сертификатов.' },
-      { name: 'СберКорус', type: 'commercial', volume: 0.402, display: '402 тыс.', growth: '+22,2%' },
-      { name: 'Модум', type: 'commercial', volume: 0.336, display: '336 тыс.', growth: '—' },
-      { name: 'Тензор / Saby', type: 'commercial', volume: 0.239, display: '239 тыс.', growth: '+16,0%', href: '#competitor/tenzor' },
-      { name: 'Аналитический центр', type: 'commercial', volume: 0.235, display: '235 тыс.', growth: '+13,5%', href: '#competitor/osnovanie' }
+      { name: 'ФНС', type: 'state', volume: 2.680, previous: 2.770, display: '2,680 млн', growth: '−3,2%' },
+      { name: 'ИИТ / Госключ', type: 'iit', volume: 2.266, previous: 1.130, display: '2,266 млн', growth: '+100,5%', stateInfo: 'АО «ИнфоТеКС Интернет Траст» является коммерческой организацией, но в этом срезе учитывается вместе с государственными УЦ, поскольку выпускает квалифицированные сертификаты для Госключа.' },
+      { name: 'Федеральное казначейство', type: 'state', volume: 1.335, previous: 1.180, display: '1,335 млн', growth: '+13,1%' },
+      { name: 'АйТи Мониторинг', type: 'commercial', volume: 1.123, previous: 0.847, display: '1,123 млн', growth: '+32,6%' },
+      { name: 'Контур', type: 'commercial', accent: true, volume: 0.459, previous: 0.423, display: '459 тыс.', growth: '+8,5%', breakdown: 'СКБ Контур — 249 тыс. сертификатов · Сертум-Про — 210 тыс. сертификатов.' },
+      { name: 'СберКорус', type: 'commercial', volume: 0.402, previous: 0.329, display: '402 тыс.', growth: '+22,2%' },
+      { name: 'Модум', type: 'commercial', volume: 0.336, previous: null, display: '336 тыс.', growth: '—' },
+      { name: 'Тензор / Saby', type: 'commercial', volume: 0.239, previous: 0.206, display: '239 тыс.', growth: '+16,0%', href: '#competitor/tenzor' },
+      { name: 'Аналитический центр', type: 'commercial', volume: 0.235, previous: 0.207, display: '235 тыс.', growth: '+13,5%', href: '#competitor/osnovanie' }
     ]
   },
   mchd: {
@@ -53,11 +60,10 @@ export const market = {
     intro: 'Количество переданных МЧД используется как индикатор инфраструктурной активности. Оно не равно числу уникальных доверенностей или клиентов.',
     konturTransferred: '1 506 856', konturRequested: '2 144 830',
     transferred: [
-      { name: 'АО «ПФ «СКБ Контур»', shortName: 'СКБ Контур', value: 1338304, accent: true },
+      { name: 'Контур', shortName: 'Контур', value: 1506856, accent: true, breakdown: 'СКБ Контур — 1 338 304 МЧД · Сертум-Про — 168 552 МЧД.' },
       { name: 'ООО «Компания «Тензор»', shortName: 'Тензор', value: 816034, href: '#competitor/tenzor' },
       { name: 'ООО «ОПЕРАТОР-ЦРПТ»', shortName: 'ОПЕРАТОР-ЦРПТ', value: 579978 },
       { name: 'ООО «1С-СОФТ»', shortName: '1С-СОФТ', value: 510121 },
-      { name: 'ООО «Сертум Про»', shortName: 'Сертум-Про', value: 168552, accent: true },
       { name: 'АО «Точка»', shortName: 'Точка', value: 100268 },
       { name: 'Нотариальная палата', shortName: 'Нотариальная палата', value: 87739 },
       { name: 'АО «Калуга-Астрал»', shortName: 'Калуга-Астрал', value: 55888, href: '#competitor/astral' },
