@@ -358,11 +358,13 @@ function renderProductsV2(competitor, className = '') {
   const addons = data.addons?.length ? `
     <div class="product-addons"><h3 class="competitor-subheading product-subheading">${esc(data.addonsTitle ?? 'Дополнения к КЭП')}</h3>
       <div class="product-addons-summary"><p>${esc(addonsSummary)}</p><button class="secondary-action inline-disclosure" type="button" data-product-addons-toggle="${esc(addonsKey)}">Подробнее ↓</button></div>
-      <div class="table-wrap product-addon-table product-addon-panel" data-product-addons-panel="${esc(addonsKey)}" hidden><table><thead><tr><th>Дополнение</th><th>Цена</th><th>Условие</th></tr></thead><tbody>${data.addons.map((item) => `<tr><td>${esc(item.title)}</td><td>${esc(item.price)}</td><td>${esc(item.condition)}</td></tr>`).join('')}</tbody></table></div>
+      <div class="table-wrap product-addon-table product-addon-panel" data-product-addons-panel="${esc(addonsKey)}" hidden><table><thead><tr><th>Позиция</th><th>Цена</th><th>Условие</th></tr></thead><tbody>${data.addons.map((item) => `<tr><td>${esc(item.title)}</td><td>${esc(item.price)}</td><td>${esc(item.condition)}</td></tr>`).join('')}</tbody></table></div>
     </div>` : '';
   const promotions = data.promotions?.length ? `
     <h3 class="competitor-subheading product-subheading">Акции и специальные предложения</h3>
-    <div class="promo-grid promo-grid-${Math.min(data.promotions.length, 3)}">${data.promotions.map((promo) => `<article><span>${esc(promo.label)}</span><h4>${esc(promo.title)}</h4><strong>${esc(promo.value)}</strong><p>${esc(promo.description)}</p>${promo.note ? `<p class="promo-note">${esc(promo.note)}</p>` : ''}</article>`).join('')}</div>` : '';
+    <div class="promo-grid promo-grid-${Math.min(data.promotions.length, 3)}">${data.promotions.map((promo) => `<article><span>${esc(promo.label)}</span><h4>${esc(promo.title)}</h4><strong>${esc(promo.value)}</strong><p>${esc(promo.description)}</p>${promo.note ? `<p class="promo-note">${esc(promo.note)}</p>` : ''}</article>`).join('')}</div>` : data.promotionsEmptyNote ? `
+    <h3 class="competitor-subheading product-subheading">Акции и специальные предложения</h3>
+    <div class="product-empty-state">${esc(data.promotionsEmptyNote)}</div>` : '';
   const facts = data.pricingFacts?.length ? `<div class="pricing-facts">${data.pricingFacts.map((fact) => `<article><p>${esc(fact.label)}</p><strong>${esc(fact.value)}</strong></article>`).join('')}</div>` : '';
   const analysis = renderRadarAnalysis(data.analysis);
   return section('ПРОДУКТЫ И ЦЕНЫ', 'Что продает и как упаковывает', `${base}${other}${addons}${promotions}${facts}${analysis}`, className);
@@ -371,6 +373,7 @@ function renderProductsV2(competitor, className = '') {
 function renderSales(competitor) {
   if (competitor.salesV2) return renderSalesV2(competitor);
   const sales = competitor.sales;
+  if (!sales) return '';
   return section('Продажи и каналы', 'Как устроена покупка', `
     <div class="facts">
       <article><p>Самостоятельность покупки</p><strong>${esc(sales.purchase)}</strong></article>
@@ -425,12 +428,18 @@ function renderJourneyPanel(stage, index) {
 
 function renderJourneyV2(competitor, className = '') {
   const data = competitor.journeyV2;
-  const status = data.researchContext?.status;
+  const researchContext = data.researchContext ?? {};
+  const status = researchContext.status;
+  const statusLabel = researchContext.statusLabel ?? status;
   const noResearch = status === 'Контрольная покупка не проводилась';
-  const contextStatusClass = status === 'Полный путь проверен' ? 'status-active' : status === 'Частичная проверка' ? 'status-conditional' : 'status-neutral';
-  const context = `<div class="journey-context"><p>Контрольная покупка · ${esc(data.researchContext.scenario)} · ${esc(data.researchContext.period)}</p><span class="${contextStatusClass}">${esc(status)}</span></div>`;
-  const stages = `<div class="journey-stage-grid">${data.journeyStages.map(renderJourneyStage).join('')}</div>`;
-  const panels = noResearch ? `<p class="journey-no-research">Контрольная покупка не проводилась. Фактический путь от обращения до выпуска не проверен.</p>` : data.journeyStages.map(renderJourneyPanel).join('');
+  const contextStatusClass = researchContext.statusTone ? `status-${researchContext.statusTone}` : status === 'Полный путь проверен' ? 'status-active' : status === 'Частичная проверка' ? 'status-conditional' : 'status-neutral';
+  const contextParts = noResearch
+    ? [researchContext.scenario, researchContext.period]
+    : ['Контрольная покупка', researchContext.scenario, researchContext.period];
+  const context = `<div class="journey-context"><p>${contextParts.filter(Boolean).map(esc).join(' · ')}</p><span class="${contextStatusClass}">${esc(statusLabel)}</span></div>`;
+  const stagesList = data.journeyStages ?? [];
+  const stages = !noResearch && stagesList.length ? `<div class="journey-stage-grid">${stagesList.map(renderJourneyStage).join('')}</div>` : '';
+  const panels = noResearch ? '' : stagesList.map(renderJourneyPanel).join('');
   const observationCount = Math.max(1, Math.min(data.journeyObservations?.length ?? 0, 3));
   const observations = !noResearch && data.journeyObservations?.length ? `<h3 class="competitor-subheading journey-observations-heading">Особенности пути</h3><div class="journey-observations journey-observations-${observationCount}">${data.journeyObservations.map((item) => `<article><strong>${esc(item.title)}</strong><p>${esc(item.text)}</p></article>`).join('')}</div>` : '';
   const analysis = !noResearch ? renderRadarAnalysis(data.analysis) : '';
@@ -508,11 +517,15 @@ function renderPresenceV2(competitor, className = '') {
   const data = competitor.presenceV2;
   const renderEvent = (item) => `<article class="presence-event"><div><time>${esc(item.date)}</time><span class="status-conditional">${esc(item.status)}</span></div><h4>${esc(item.title)}</h4><p>${esc(item.description)}</p>${item.source ? `<a class="presence-event-source" href="${esc(item.source.href)}" target="_blank" rel="noreferrer">${esc(item.source.label)} ↗</a>` : ''}</article>`;
   const renderExpert = (item) => `<article><strong>${esc(item.name)}</strong><p>${esc(item.position)}</p></article>`;
-  const today = new Date();
-  today.setHours(0, 0, 0, 0);
-  const twelveMonthsAgo = new Date(today);
+  const asOf = data.asOf ? new Date(`${data.asOf}T00:00:00`) : new Date();
+  asOf.setHours(0, 0, 0, 0);
+  const twelveMonthsAgo = new Date(asOf);
   twelveMonthsAgo.setFullYear(twelveMonthsAgo.getFullYear() - 1);
-  const eventDate = (item) => item.eventDate ? new Date(`${item.eventDate}T00:00:00`) : null;
+  const eventDate = (item) => {
+    if (!item.eventDate) return null;
+    const value = /^\d{4}-\d{2}$/.test(item.eventDate) ? `${item.eventDate}-01` : item.eventDate;
+    return new Date(`${value}T00:00:00`);
+  };
   const eventItems = (data.events ?? [])
     .filter((item) => {
       const date = eventDate(item);
@@ -522,8 +535,8 @@ function renderPresenceV2(competitor, className = '') {
     .sort((a, b) => {
       const aDate = eventDate(a);
       const bDate = eventDate(b);
-      const aFuture = aDate >= today;
-      const bFuture = bDate >= today;
+      const aFuture = aDate >= asOf;
+      const bFuture = bDate >= asOf;
       if (aFuture !== bFuture) return aFuture ? -1 : 1;
       return aFuture ? aDate - bDate : bDate - aDate;
     });
@@ -535,10 +548,18 @@ function renderPresenceV2(competitor, className = '') {
   const expertCount = Math.max(1, Math.min(expertItems.length, 4));
   const expertBlock = experts ? `<div class="presence-expert-panel"><h3>ПУБЛИЧНЫЕ ПРЕДСТАВИТЕЛИ</h3><div class="presence-experts presence-experts-${expertCount}">${experts}</div></div>` : '';
   const themes = data.reputation.complaintThemes?.slice(0, 3).map((item) => `<article><strong>${esc(item.title)}</strong><p>${esc(item.text)}</p></article>`).join('') ?? '';
+  const complaintMessages = {
+    none: 'В исследованной выборке отзывов жалобы не выявлены.',
+    unresearched: 'Отзывы не исследованы.'
+  };
+  const complaintState = data.reputation.complaintsState && !themes ? complaintMessages[data.reputation.complaintsState] : '';
+  const complaints = themes || complaintState
+    ? `<h3>${esc(data.reputation.complaintsTitle ?? 'ПОВТОРЯЮЩИЕСЯ ТЕМЫ ЖАЛОБ')}</h3><div class="presence-complaints${complaintState ? ' presence-complaints-empty' : ''}">${themes || `<p>${esc(complaintState)}</p>`}</div>`
+    : '';
   return section('ПРИСУТСТВИЕ И ДОВЕРИЕ', 'Публичные эксперты и клиентская репутация', `
     <div class="presence-module">
       <div class="presence-column"><h3>ПРОФЕССИОНАЛЬНОЕ ПРИСУТСТВИЕ</h3>${events}</div>
-      <div class="presence-column"><h3>КЛИЕНТСКАЯ РЕПУТАЦИЯ</h3><div class="presence-rating-panel"><div class="presence-rating"><strong>${textWithInfo(data.reputation.rating, info(data.reputation.ratingTooltip, 'Как рассчитана оценка'))}</strong><p>${esc(data.reputation.ratingsCount)}</p></div></div><h3>ПОВТОРЯЮЩИЕСЯ ТЕМЫ ЖАЛОБ</h3><div class="presence-complaints">${themes}</div></div>
+      <div class="presence-column"><h3>КЛИЕНТСКАЯ РЕПУТАЦИЯ</h3><div class="presence-rating-panel"><div class="presence-rating"><strong>${textWithInfo(data.reputation.rating, info(data.reputation.ratingTooltip, 'Как рассчитана оценка'))}</strong><p>${esc(data.reputation.ratingsCount)}</p></div></div>${complaints}</div>
     </div>
     ${expertBlock}
     ${renderRadarAnalysis(data.analysis, 'presence-analysis')}`, className);
@@ -590,17 +611,31 @@ function renderCompetitorLogo(logo) {
 
 function renderCompetitorMarketPositionV2(competitor) {
   const data = competitor.marketComparison;
+  const scaleMarkup = data.scale.map((item) => `<article><p>${textWithInfo(item.label, item.infoEmbedded ? infoWithEmbeddedSource(item, item.label) : item.info ? item.source ? infoWithSource(item.info, item.source, item.label) : info(item.info, item.label) : '')}</p>${item.values ? `<div class="competitor-scale-values">${item.values.map((value) => `<strong>${esc(value.value)}${value.label ? `<small>${esc(value.label)}</small>` : ''}</strong>`).join('')}</div>` : `<strong>${esc(item.value)}</strong>`}${item.note ? `<small>${esc(item.note)}</small>` : ''}${item.source && !item.info && !item.infoEmbedded ? `<small>${externalLink(item.source)}</small>` : ''}</article>`).join('');
+  const scaleCount = Math.max(1, Math.min(data.scale.length, 3));
+  if (data.mode === 'scale-only') {
+    return section('РЫНОЧНАЯ ПОЗИЦИЯ', 'Показатели масштаба', `<div class="competitor-scale-grid competitor-scale-grid-${scaleCount}">${scaleMarkup}</div>`);
+  }
   const maxGrowth = Math.max(...data.growth.map((item) => item.value));
   const kpisMarkup = data.kpis.map((item, index) => `<article class="competitor-kpi ${index === 0 ? 'is-primary' : ''}"><p>${textWithInfo(item.label, item.info ? info(item.info, item.label) : '')}</p><strong>${esc(item.value)}</strong><small>${esc(item.note)}</small></article>`).join('');
   const growthMarkup = data.growth.map((item) => `<div class="growth-row ${esc(item.id)}"><p>${esc(item.label)}</p><div><i style="width:${item.value / maxGrowth * 100}%"></i></div><b>${esc(item.display)}</b></div>`).join('');
-  const scaleMarkup = data.scale.map((item) => `<article><p>${textWithInfo(item.label, item.infoEmbedded ? infoWithEmbeddedSource(item, item.label) : item.info ? item.source ? infoWithSource(item.info, item.source, item.label) : info(item.info, item.label) : '')}</p>${item.values ? `<div class="competitor-scale-values">${item.values.map((value) => `<strong>${esc(value.value)}${value.label ? `<small>${esc(value.label)}</small>` : ''}</strong>`).join('')}</div>` : `<strong>${esc(item.value)}</strong>`}${item.note ? `<small>${esc(item.note)}</small>` : ''}${item.source && !item.info && !item.infoEmbedded ? `<small>${externalLink(item.source)}</small>` : ''}</article>`).join('');
-  const scaleCount = Math.max(1, Math.min(data.scale.length, 3));
   return section('РЫНОЧНАЯ ПОЗИЦИЯ', 'Масштаб и динамика', `<div class="competitor-period">Сравнение: ${esc(data.period)}</div><div class="competitor-kpi-grid">${kpisMarkup}</div><div class="competitor-growth"><h3>Темпы роста выпуска</h3><div class="growth-chart">${growthMarkup}</div></div>${renderRadarAnalysis(data.conclusion)}<h3 class="competitor-subheading">Другие показатели масштаба</h3><div class="competitor-scale-grid competitor-scale-grid-${scaleCount}">${scaleMarkup}</div>`);
 }
 
 function renderRadarAnalysis(text, className = '') {
   if (!text) return '';
   return `<div class="analysis-note ${className}"><b>${esc(text)}</b></div>`;
+}
+
+function renderCompetitorEventTitle(event) {
+  const title = String(event.title ?? '');
+  const titleInfo = event.titleInfo;
+  if (!titleInfo?.text) return esc(title);
+  const ariaLabel = titleInfo.ariaLabel ?? `Что такое ${titleInfo.term ?? 'термин'}`;
+  const tooltip = titleInfo.source
+    ? infoWithSource(titleInfo.text, titleInfo.source, ariaLabel)
+    : info(titleInfo.text, ariaLabel);
+  return textWithInfo(title, tooltip, 'title-info-tail');
 }
 
 function renderCompetitorEvent(event, index, group) {
@@ -610,7 +645,7 @@ function renderCompetitorEvent(event, index, group) {
     .join(' · ');
   return `<article class="signal-card competitor-event-card" data-competitor-event-card="${index}">
     <p class="signal-status">${esc(status)}</p>
-    <h3>${esc(event.title)}</h3>
+    <h3>${renderCompetitorEventTitle(event)}</h3>
     <p>${esc(event.summary)}</p>
     <div class="signal-actions">
       <button class="secondary-action inline-disclosure" type="button" data-competitor-event-index="${index}" data-competitor-event-group="${group}">Подробнее ↓</button>
@@ -622,7 +657,7 @@ function renderCompetitorEvent(event, index, group) {
 function competitorEventDetails(event, group) {
   const [primarySource, ...additionalSources] = event.sources ?? [];
   return `<div class="signal-panel-content"><div>
-    <h3>${esc(event.title)}</h3>
+    <h3>${renderCompetitorEventTitle(event)}</h3>
     <p>${esc(event.details)}</p>
     ${event.caveat ? `<p><b>Важно учитывать.</b> ${esc(event.caveat)}</p>` : ''}
     ${event.whyItMatters ? `<p><b>Почему важно.</b> ${esc(event.whyItMatters)}</p>` : ''}
@@ -649,7 +684,7 @@ function renderCompetitorEvents(competitor, className = '') {
 
 function renderCompetitorV2(competitor) {
   const isOsnovanie = competitor.slug === 'osnovanie';
-  const trailing = isOsnovanie ? `${renderPositioningV2(competitor)}${renderProductsV2(competitor, 'competitor-zone competitor-zone-products')}${renderSales(competitor)}${renderJourneyV2(competitor, 'competitor-zone competitor-zone-journey')}${renderProduct(competitor)}${renderPresenceV2(competitor, 'competitor-zone competitor-zone-presence')}${renderCompetitorMchd(competitor)}${competitorMethodologyFold(competitor)}` : `${competitor.positioningV2 ? renderPositioningV2(competitor) : renderPositioning(competitor)}${renderOffers(competitor)}${renderSales(competitor)}${renderJourney(competitor)}${renderProduct(competitor)}${renderSupport(competitor)}${renderReputation(competitor)}${renderCompetitorMchd(competitor)}${competitorMethodologyFold(competitor)}`;
+  const trailing = isOsnovanie ? `${renderPositioningV2(competitor)}${renderProductsV2(competitor, 'competitor-zone competitor-zone-products')}${renderSales(competitor)}${renderJourneyV2(competitor, 'competitor-zone competitor-zone-journey')}${renderProduct(competitor)}${renderPresenceV2(competitor, 'competitor-zone competitor-zone-presence')}${renderCompetitorMchd(competitor)}${competitorMethodologyFold(competitor)}` : `${competitor.positioningV2 ? renderPositioningV2(competitor) : competitor.positioning ? renderPositioning(competitor) : ''}${renderOffers(competitor)}${renderSales(competitor)}${renderJourney(competitor)}${renderProduct(competitor)}${renderSupport(competitor)}${renderReputation(competitor)}${renderCompetitorMchd(competitor)}${competitor.methodologyV2 ? competitorMethodologyFold(competitor) : ''}`;
   return layout(`<div class="competitor-page">
     <section class="hero compact competitor-hero-v2">
       <a class="back" href="#market">← К обзору рынка</a><div class="competitor-hero-main"><p class="eyebrow">${esc(competitor.hero.eyebrow)}</p><div class="competitor-hero-title-row"><h1>${esc(competitor.brandName)}</h1>${renderCompetitorLogo(competitor.logo)}</div><p class="lead">${textWithInfo(competitor.hero.summary, competitor.hero.info ? infoWithSource(competitor.hero.info.text, competitor.hero.info.source, 'Пояснение') : '')}</p></div>
@@ -690,8 +725,14 @@ function methodology() {
 
 function renderCompactMethodology(data) {
   const sourceRows = (data.sources ?? [])
-    .filter((source) => source.links?.length > 0)
+    .filter((source) => source.links?.length > 0 || source.documents?.length > 0 || source.internal)
     .map((source) => {
+      if (source.internal) {
+        return `<div class="method-source-row"><strong>${esc(source.name)}</strong></div>`;
+      }
+      if (!source.links?.length) {
+        return `<div class="method-source-row"><strong>${esc(source.name)}</strong><span>${source.documents.map(esc).join(' · ')}</span></div>`;
+      }
       if (source.links.length === 1) {
         const link = source.links[0];
         return `<div class="method-source-row"><strong><a href="${esc(link.href)}" target="_blank" rel="noreferrer">${esc(source.name)} <span class="source-arrow">↗</span></a></strong></div>`;
