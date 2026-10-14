@@ -21,8 +21,8 @@
 }
 
 * { box-sizing: border-box; }
-html { scroll-behavior: smooth; }
-body { margin: 0; background: var(--paper); color: var(--ink); font-family: Inter, Arial, sans-serif; line-height: 1.48; }
+html { scroll-behavior: smooth; overflow-x: clip; }
+body { margin: 0; overflow-x: clip; background: var(--paper); color: var(--ink); font-family: Inter, Arial, sans-serif; line-height: 1.48; }
 a { color: inherit; }
 
 .topbar {
@@ -213,6 +213,14 @@ td a { color: var(--navy); font-weight: 700; }
 .product-card-secondary .product-cost { margin-top: 12px; color: var(--muted); font-size: 14px; font-weight: 600; line-height: 1.35; }
 .product-card-secondary .product-cost strong { display: inline; margin: 0; color: var(--navy); font-size: inherit; font-weight: inherit; line-height: inherit; letter-spacing: 0; }
 .product-card-secondary .product-description { margin-top: 11px; color: var(--muted); font-size: 14px; font-weight: 400; line-height: 1.45; }
+@supports (grid-template-rows: subgrid) {
+  .product-card-grid:has(.product-card-secondary) { grid-auto-rows: auto; }
+  .product-card-grid .product-card-secondary { display: grid; grid-template-rows: subgrid; grid-row: span 4; gap: 0; }
+  .product-card-secondary h4 { align-self: start; margin: 0; }
+  .product-card-secondary .product-cost { align-self: start; margin: 15px 0 0; }
+  .product-card-secondary .product-description { align-self: start; margin: 19px 0 0; }
+  .product-card-secondary .product-card-actions { align-self: end; margin-top: 0; }
+}
 .product-detail-panel { margin-top: 12px; padding: 24px; background: var(--orange-soft); border: 1px solid #ffd8c4; }
 .product-detail-panel[hidden] { display: none; }
 .product-detail-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 18px; margin-bottom: 16px; }
@@ -240,11 +248,6 @@ td a { color: var(--navy); font-weight: 700; }
 .promo-grid small { display: block; margin-top: 10px; color: var(--muted); font-size: 12px; }
 .promo-grid .promo-note { margin-top: 7px; font-size: 14px; font-weight: 400; line-height: 1.45; }
 .product-empty-state { padding: 21px 22px; background: var(--competitor-soft); border: 1px solid transparent; color: var(--muted); font-size: 14px; line-height: 1.45; }
-.pricing-facts { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 24px; margin-top: 28px; }
-.pricing-facts article { padding-top: 14px; border-top: 1px solid var(--line); }
-.pricing-facts p { margin: 0 0 7px; color: var(--muted); font-size: 13px; }
-.pricing-facts strong { color: var(--navy); font-size: 15px; line-height: 1.4; }
-
 .sales-module { display: grid; grid-template-columns: 1.1fr .9fr; gap: 28px; align-items: start; }
 .sales-column + .sales-column { padding-left: 28px; border-left: 1px solid var(--line); }
 .sales-column h3 { margin: 0 0 14px; color: var(--muted); font-size: 12px; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; }
@@ -257,6 +260,7 @@ td a { color: var(--navy); font-weight: 700; }
 .sales-channels { padding-bottom: 16px; }
 .sales-channels p { margin: 0 0 7px; color: var(--muted); font-size: 13px; }
 .sales-channels strong { display: block; color: var(--navy); font-size: 16px; font-weight: 700; line-height: 1.35; }
+.sales-empty, .sales-empty-row small, .sales-channels.sales-empty span { display: block; margin: 0; color: var(--muted); font-size: 13px; line-height: 1.45; }
 
 .journey { list-style: none; padding: 0; margin: 0; max-width: 900px; counter-reset: steps; }
 .journey li { position: relative; display: grid; grid-template-columns: 42px 1fr; gap: 17px; counter-increment: steps; }
@@ -314,6 +318,7 @@ td a { color: var(--navy); font-weight: 700; }
 .presence-event span { padding: 4px 8px; border-radius: 999px; background: var(--competitor-soft); color: var(--navy); font-size: 10px; font-weight: 800; letter-spacing: .05em; }
 .presence-event h4, .presence-complaints strong { display: block; margin: 0 0 6px; color: var(--navy); font-size: 16px; line-height: 1.3; }
 .presence-event p, .presence-complaints p { margin: 0; color: var(--muted); font-size: 14px; line-height: 1.45; }
+.presence-complaints-empty { padding: 14px 16px; background: var(--competitor-soft); }
 .presence-event-source { display: inline-block; margin-top: 8px; color: var(--orange); font-size: 12px; font-weight: 600; }
 .presence-event-source:hover, .presence-event-source:focus-visible { text-decoration: underline; }
 .presence-expert-panel { margin-top: 34px; padding: 26px 28px; background: var(--navy); }
@@ -333,6 +338,7 @@ td a { color: var(--navy); font-weight: 700; }
 .presence-experts p { margin: 5px 0 0; color: #dce7ed; font-size: 13px; line-height: 1.4; }
 .presence-rating { padding: 0 0 18px; border-bottom: 1px solid var(--line); }
 .presence-rating-panel { padding: 20px 22px; background: var(--navy); }
+.presence-rating-label { margin: 0 0 9px; color: #dce7ed; font-size: 11px; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; }
 .presence-rating-panel .presence-rating { padding: 0; border-bottom: 0; }
 .presence-rating strong { display: block; color: var(--navy); font-size: 34px; line-height: 1.1; letter-spacing: -.045em; }
 .presence-rating p { margin: 8px 0 0; color: var(--muted); font-size: 14px; }
@@ -341,6 +347,8 @@ td a { color: var(--navy); font-weight: 700; }
 .presence-rating-panel .info-tip { color: #dce7ed; }
 .presence-rating-panel .info-tip > span:first-child { border-color: currentColor; }
 .presence-rating-panel .info-tip:hover, .presence-rating-panel .info-tip:focus { color: #fff; }
+.presence-empty { margin: 0; padding: 14px 16px; background: var(--competitor-soft); color: var(--muted); font-size: 14px; line-height: 1.45; }
+.presence-expert-empty { margin: 0; color: #dce7ed; font-size: 13px; line-height: 1.45; }
 .presence-regional-note { margin: 16px 0 0; color: var(--muted); font-size: 13px; line-height: 1.45; }
 .presence-analysis b { display: block; }
 
@@ -393,6 +401,7 @@ footer { background: var(--navy); color: #dce7ed; padding: 28px max(24px, calc((
   .hero { padding-top: 58px; }
   .competitor-grid, .three-column, .two-column, .commercial-strip, .profile-grid, .facts, .mchd-columns, .reputation, .product-card-grid-2, .product-card-grid-3, .promo-grid-2, .promo-grid-3 { grid-template-columns: 1fr; }
   .group-cards, .demographics, .event-grid, .mchd-group, .competitor-kpi-grid, .competitor-scale-grid, .positioning-segments, .positioning-scenarios, .positioning-trust, .positioning-proof-grid { grid-template-columns:1fr; }.hero-metrics { grid-template-columns:1fr; }.mchd-row { grid-template-columns:22px minmax(100px, 1fr) minmax(60px, 1fr) 72px 48px; gap:6px; }.mchd-row p, .mchd-row b, .mchd-share { font-size:11px; }.stacked-chart { grid-template-columns:1fr; }.driver-note { grid-column:auto; }
+  .positioning-additional-segments-1 article { grid-template-columns: 1fr; gap: 7px; }
   .market-hero { padding-top:42px; gap:32px; }.position-level.commercial { width:92%; margin-left:4%; }.position-level.group { width:84%; margin-left:8%; }
   .mchd-summary { align-items: flex-start; flex-wrap: wrap; }
   .mchd-summary p { flex-basis: 100%; }
@@ -567,6 +576,9 @@ footer { background: var(--navy); color: #dce7ed; padding: 28px max(24px, calc((
 }
 .positioning-segments p, .positioning-scenarios p, .positioning-advantages p { margin: 0; color: var(--muted); font-size: 14px; line-height: 1.45; }
 .positioning-segments small { display: block; margin-top: 10px; color: var(--muted); font-size: 14px; line-height: 1.45; }
+.positioning-additional-segments-1 { grid-template-columns: minmax(0, 1fr); }
+.positioning-additional-segments-1 article { display: grid; grid-template-columns: minmax(0, 35%) minmax(0, 65%); gap: 18px; align-items: start; }
+.positioning-additional-segments-1 article h4 { margin: 0; }
 .positioning-scenarios { display: grid; gap: 12px; }
 .positioning-scenarios-1 { grid-template-columns: minmax(0, 420px); }
 .positioning-scenarios-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
@@ -597,6 +609,7 @@ footer { background: var(--navy); color: #dce7ed; padding: 28px max(24px, calc((
 .positioning-clients { margin-top: 12px; padding: 14px 16px; background: white; }
 .positioning-clients strong { display: block; color: var(--orange); font-size: 11px; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; }
 .positioning-clients p { margin: 7px 0 0; color: var(--navy); font-size: 14px; line-height: 1.45; }
+.client-list-item { display: inline-block; white-space: nowrap; }
 
 .growth-chart { display: grid; gap: 14px; max-width: 900px; }
 .growth-row { display: grid; grid-template-columns: 210px minmax(0, 1fr) 72px; gap: 16px; align-items: center; }
@@ -686,6 +699,7 @@ footer { background: var(--navy); color: #dce7ed; padding: 28px max(24px, calc((
 .competitor-event-card .signal-status { color: var(--muted); font-size: 12px; font-weight: 600; text-transform: none; }
 .competitor-event-card h3 { margin: 12px 0; font-size: 20px; font-weight: 700; line-height: 1.22; }
 .signal-actions { margin-top: auto; padding-top: 14px; display: flex; flex-direction: column; align-items: flex-start; gap: 8px; }
+.competitor-event-card .signal-actions { margin-top: 18px; }
 .signal-actions button { padding: 0; border: 0; background: transparent; color: var(--orange); font: inherit; font-size: 13px; font-weight: 800; cursor: pointer; }
 .competitor-page .secondary-action { display: inline-flex; align-items: center; min-height: 30px; padding: 6px 10px; border: 0; background: transparent; color: var(--navy); font: inherit; font-size: 13px; font-weight: 800; line-height: 1.2; cursor: pointer; transition: background-color 180ms ease, color 180ms ease; }
 .competitor-page .secondary-action:hover, .competitor-page .secondary-action:focus-visible { background: var(--navy); color: white; outline: 0; }
@@ -1244,10 +1258,6 @@ const competitors = {
           description: 'При открытии счета доступно оформление КЭП и скидка 20% на онлайн-бухгалтерию и ЭДО.'
         }
       ],
-      pricingFacts: [
-        { label: 'Региональная политика', value: 'По данным 2025 года тарифы были едины по регионам.' },
-        { label: 'Статус публичного прайса', value: 'Текущая открытая витрина не раскрывает полный прайс базовых тарифных линий.' }
-      ],
       analysis: 'Базовое предложение Основания строится вокруг КЭП по ролям и пакетной комплектации: цена зависит от носителя, СКЗИ и сервисов. Корпоративный выпуск вынесен в КЦР, для физлиц продвигается дистанционный сценарий по биометрии. Полный актуальный публичный прайс базовых тарифов не раскрыт.'
     },
     offers: [
@@ -1694,10 +1704,6 @@ const competitors = {
       promotions: [
         { label: 'СПЕЦПРЕДЛОЖЕНИЕ', title: 'КЭП для физлица по биометрии', value: '0 ₽', description: 'КЭП для физлица можно получить бесплатно при использовании биометрии.' }
       ],
-      pricingFacts: [
-        { label: 'Региональная политика', value: 'На проверенных региональных витринах основные тарифы совпадают.' },
-        { label: 'Статус публичного прайса', value: 'Текущая открытая витрина раскрывает основные тарифы и дополнительные решения.' }
-      ],
       analysis: 'Тензор использует базовую КЭП как входной продукт, а рост чека формирует за счет специализированных пакетов, МЧД/API и корпоративного выпуска. Основные цены и состав предложений раскрыты публично.'
     },
     salesV2: {
@@ -1905,13 +1911,199 @@ const competitors = {
     slug: 'taxcom',
     shortName: 'Такском',
     brandName: 'УЦ «Такском»',
-    checkedAt,
+    logo: { src: './src/assets/competitors/taxcom.png', alt: 'Логотип Такском', variant: 'full' },
+    checkedAt: '09.10.2026',
+    asOf: '09.10.2026',
+    v2BlockLimit: 6,
+    hero: {
+      eyebrow: 'ПРОФИЛЬ КОНКУРЕНТА',
+      summary: 'Коммерческий УЦ в экосистеме ЭДО и электронной отчётности, развивающий корпоративное управление сертификатами и агентскую сеть продаж.'
+    },
     profile: [
       { label: 'Юридическое лицо', value: 'ООО «Такском»' },
       { label: 'ИНН', value: '7704211201' },
       { label: 'Сайт', value: 'taxcom.ru/centr', href: 'https://taxcom.ru/centr/' },
-      { label: 'Доверенное лицо УЦ ФНС', value: 'Нет' }
+      { label: 'Доверенное лицо УЦ ФНС', value: 'Не является доверенным лицом УЦ ФНС', source: 'https://www.nalog.gov.ru/rn77/related_activities/ucfns/dlucfns/' }
     ],
+    marketComparison: {
+      mode: 'scale-only',
+      scale: [
+        {
+          label: 'Клиентская база',
+          value: '2,5 млн',
+          note: '2026 · клиенты компании',
+          infoEmbedded: {
+            before: 'Показатель относится ко всем сервисам Такском, а не только к УЦ. Методика подсчёта не раскрыта. Данные с ',
+            linkText: 'официального сайта Такском',
+            after: '.',
+            source: { href: 'https://taxcom.ru/about/partners/' }
+          }
+        },
+        {
+          label: 'Выручка компании',
+          value: '2,7 млрд ₽',
+          note: '2025',
+          infoEmbedded: {
+            before: 'Выручка ООО «Такском» по всей деятельности компании, не только по направлению КЭП. Источник: ',
+            linkText: 'бухгалтерская отчётность в ГИР БО ФНС',
+            after: '.',
+            source: { href: 'https://bo.nalog.gov.ru/organizations-card/6624212' }
+          }
+        },
+        {
+          label: 'Сеть выдачи',
+          values: [
+            { value: '26', label: 'филиалов' },
+            { value: '2 600', label: 'агентов' }
+          ],
+          infoEmbedded: {
+            before: 'Показатели сети всей компании. Количество точек идентификации КЭП отдельно не подтверждено. Данные с ',
+            linkText: 'сайта Такском',
+            after: '.',
+            source: { href: 'https://taxcom.ru/about/partners/' }
+          }
+        }
+      ]
+    },
+    events: [
+      {
+        date: 'ЯНВ 2026',
+        tags: ['ПАРТНЕРСТВО', 'СОГЛАШЕНИЕ'],
+        title: 'Такском и Минцифры — соглашение по «Госключу»',
+        summary: 'Минцифры и Такском заключили соглашение о развитии применения мобильной электронной подписи «Госключ» в электронном документообороте.',
+        details: 'Соглашение предусматривает методическую и организационно-техническую поддержку интеграции с «Госключом». К сотрудничеству присоединились и другие операторы ЭДО, включая Тензор и Калуга Астрал.',
+        caveat: 'Соглашение само по себе не подтверждает запуск новой функции УЦ Такском. Договорённости относятся прежде всего к сервисам ЭДО.',
+        whyItMatters: 'Развитие подписания через «Госключ» может упростить подключение клиентов к ЭДО и усилить встраивание электронной подписи в бизнес-процессы Такском.',
+        sources: [{ label: 'РБК Компании', href: 'https://companies.rbc.ru/news/uzd3ME7YRU/mintsifryi-i-takskom-dogovorilis-o-sovmestnoj-rabote/' }]
+      }
+    ],
+    positioningV2: {
+      positioning: {
+        text: 'Такском позиционирует свой УЦ как «один из ведущих коммерческих аккредитованных УЦ России». Наряду с розничным предложением развивает корпоративный выпуск и управление сертификатами.',
+        info: '«Один из ведущих» — публичное позиционирование самого Такском, а не подтверждённое место в независимом рейтинге УЦ.',
+        ariaLabel: 'Пояснение к заявлению о лидерстве Такском',
+        source: { href: 'https://taxcom.ru/centr/' }
+      },
+      value: {
+        text: 'Помощь с выбором и получением ЭП под конкретную задачу; для организаций — выпуск подписей сотрудникам без поездок в УЦ.',
+        source: { href: 'https://taxcom.ru/t-sign/' },
+        differentiation: 'Такском конкурирует в двух моделях: в рознице — охватом каналов продаж КЭП, в корпоративном сегменте — массовым выпуском и управлением сертификатами. Во втором случае значима встроенность решения в процессы клиента, а не только цена КЭП.'
+      },
+      segments: [
+        { title: 'Физлица и самозанятые', text: 'КЭП для госуслуг, сделок и электронных торгов.', source: { href: 'https://taxcom.ru/centr/ep-dlya-gosuslug-fizlica/' } },
+        { title: 'Руководители организаций и ИП', text: 'Сопровождение получения КЭП УЦ ФНС через доверенных лиц — УЦ «Основание» и «Росэлторг».', source: { href: 'https://taxcom.ru/centr/ep-bez-posesheniya-fns/' } },
+        { title: 'Сотрудники организаций', text: 'КЭП физлица и МЧД для работы от имени организации.', sources: [{ href: 'https://taxcom.ru/t-sign/' }, { href: 'https://taxcom.ru/upload/price/price_all.pdf' }] },
+        { title: 'Организации с массовым выпуском', text: 'Массовый выпуск ЭП и управление сертификатами через ТУС и API УЦ.', source: { href: 'https://taxcom.ru/centr/korporativnye-resheniya-taxcom/' } }
+      ],
+      additionalSegments: [
+        { title: 'Государственные учреждения, министерства и ведомства', text: 'Корпоративное управление электронными подписями и полномочиями сотрудников.', source: { href: 'https://taxcom.ru/centr/korporativnye-resheniya-taxcom/' } }
+      ],
+      scenarios: [
+        { title: 'Электронные торги', text: 'Специализированные сертификаты для отдельных электронных площадок и универсальный вариант для работы на нескольких ЭТП.', source: { href: 'https://taxcom.ru/centr/elektronnye-torgi/' } },
+        { title: 'Таможенное оформление', text: 'Отдельные предложения «Зелёный коридор» и «Зелёный коридор + Альта-Софт» для взаимодействия с ФТС и таможенными системами.', source: { href: 'https://taxcom.ru/centr/dlya-tamozhni/' } },
+        { title: 'ЕГАИС', text: 'Специализированная КЭП для работы с алкогольной ЕГАИС.', source: { href: 'https://taxcom.ru/upload/price/price_all.pdf' } }
+      ],
+      advantages: [
+        { title: 'Быстрое оформление', text: 'Срочный выпуск ЭП от 30 минут при оплате онлайн.', source: { href: 'https://taxcom.ru/centr/elektronnye-torgi/' } },
+        { title: 'Без посещения налоговой', text: 'Получение КЭП ФНС через офисы доверенных лиц без визита в инспекцию.', source: { href: 'https://taxcom.ru/centr/ep-bez-posesheniya-fns/' } },
+        { title: 'Выпуск ЭП в офисе клиента', text: 'ТУС позволяет организовать оформление подписей сотрудников через администратора организации.', source: { href: 'https://taxcom.ru/centr/upravlenie-elektronnymi-podpisyami/' } },
+        { title: 'Централизованное управление', text: 'Корпоративные сервисы обеспечивают учёт, перевыпуск и отзыв ЭП, работу с МЧД.', source: { href: 'https://taxcom.ru/centr/upravlenie-elektronnymi-podpisyami/' } }
+      ],
+      trust: [
+        { value: '20+ лет', label: 'выдачи электронных подписей', source: { href: 'https://taxcom.ru/centr/prodlenie-ecp-fns-bez-poseshcheniya-nalogovoj/' } },
+        { value: '1 500+', label: 'организаций с внедрёнными корпоративными решениями', source: { href: 'https://taxcom.ru/centr/korporativnye-resheniya-taxcom/' } },
+        { value: '1 млн+', label: 'организаций доверяют Такском', info: 'Публичный показатель Такском. Методика подсчёта и доля клиентов непосредственно УЦ не раскрыты.', source: { href: 'https://taxcom.ru/centr/' } },
+        { value: '2021', label: 'первым получил аккредитацию по новым требованиям 63-ФЗ', info: 'Историческое первенство по заявлению Такском, а не текущая рыночная позиция.', source: { href: 'https://taxcom.ru/centr/' } }
+      ],
+      clients: {
+        label: 'Нам доверяют',
+        text: 'Группа ЛСР · HeadHunter · ТЕХНОНИКОЛЬ · Металл Профиль · ХК СКА',
+        items: [
+          { name: 'Группа ЛСР', product: 'Такском — Управление Сертификатами (ТУС)', source: { href: 'https://taxcom.ru/centr/upravlenie-elektronnymi-podpisyami/' } },
+          { name: 'HeadHunter', product: 'Такском — Управление Сертификатами (ТУС)', source: { href: 'https://taxcom.ru/centr/upravlenie-elektronnymi-podpisyami/' } },
+          { name: 'ТЕХНОНИКОЛЬ', product: 'Такском — Управление Сертификатами (ТУС)', period: 'апрель 2020', source: { href: 'https://taxcom.ru/baza-znaniy/elektronnaya-podpis/stati/administriruyte-vypusk-elektronnykh-podpisey-vnutri-kompanii/' } },
+          { name: 'Металл Профиль', product: 'Такском — Управление Сертификатами (ТУС)', period: 'апрель 2020', source: { href: 'https://taxcom.ru/baza-znaniy/elektronnaya-podpis/stati/administriruyte-vypusk-elektronnykh-podpisey-vnutri-kompanii/' } },
+          { name: 'ХК СКА', product: 'Такском — Управление Сертификатами (ТУС)', period: 'апрель 2020', source: { href: 'https://taxcom.ru/baza-znaniy/elektronnaya-podpis/stati/administriruyte-vypusk-elektronnykh-podpisey-vnutri-kompanii/' } }
+        ]
+      }
+    },
+    productsV2: {
+      baseNoteEmbedded: {
+        before: 'Цены по прейскуранту от 03.08.2026 для региональных офисов и представителей, кроме Москвы и Московской области. Данные с ',
+        linkText: 'сайта Такском',
+        after: '.',
+        source: { href: 'https://taxcom.ru/upload/price/price_all.pdf' }
+      },
+      baseOffers: [
+        { role: 'Руководитель / ИП', price: '3 950 ₽', meta: '2 варианта', detailLabel: 'Вариант', tariffs: [
+          { name: 'Первичное получение', price: '3 950 ₽', includes: ['Сопровождение оформления КЭП ФНС через доверенное лицо'] },
+          { name: 'Удалённый перевыпуск', price: '3 950 ₽', includes: ['Сопровождение перевыпуска КЭП ФНС без посещения инспекции'] }
+        ] },
+        { role: 'Сотрудник', price: '3 000 ₽', meta: '3 варианта', detailLabel: 'Вариант', tariffs: [
+          { name: 'Базовая КЭП', price: '3 000 ₽', includes: ['КЭП физического лица для сотрудника'] },
+          { name: 'С КриптоПро CSP', price: '3 950 ₽', includes: ['КЭП сотрудника', 'лицензия КриптоПро CSP'] },
+          { name: 'Для мобильных приложений', price: '4 000 ₽', includes: ['ЭП для корпоративного ЭДО', 'использование Рутокен 3.0 NFC'] }
+        ] },
+        { role: 'Физлицо', price: '2 000 ₽', meta: '3 варианта', detailLabel: 'Вариант', tariffs: [
+          { name: 'Стандартная КЭП', price: '2 000 ₽', includes: ['Срок действия 1 год'] },
+          { name: 'Экспресс', price: '1 750 ₽', includes: ['Срок действия 3 месяца'] },
+          { name: 'С КриптоПро CSP', price: '2 950 ₽', includes: ['КЭП на 1 год', 'лицензия КриптоПро CSP'] }
+        ] }
+      ],
+      otherOffers: [
+        { title: 'Управление сертификатами (ТУС)', price: 'Стоимость: по запросу.', description: 'Корпоративное решение для выпуска ЭП сотрудникам в офисе организации, учёта сертификатов, перевыпуска и отзыва. Для компаний со штатом от 50 человек.', source: { href: 'https://taxcom.ru/centr/upravlenie-elektronnymi-podpisyami/' } },
+        { title: 'API УЦ', price: 'Стоимость: по запросу.', description: 'Интеграция операций с электронными подписями в корпоративные информационные системы. Для организаций от 200 сотрудников с собственной учётной системой.', source: { href: 'https://taxcom.ru/centr/korporativnye-resheniya-taxcom/' } },
+        { title: 'Управление доверенностями', price: 'Стоимость: от 1 500 ₽ в год', description: 'Сервис создания, регистрации, продления и отзыва МЧД с пакетными лицензиями и отдельным API.', meta: '9 пакетов + API', detailLabel: 'Пакет', source: { href: 'https://taxcom.ru/upload/price/price_all.pdf' }, tariffs: [
+          { name: '1 МЧД', price: '1 500 ₽', includes: ['Лицензия на 1 год'] },
+          { name: '2 МЧД', price: '2 500 ₽', includes: ['Лицензия на 1 год'] },
+          { name: '5 МЧД', price: '5 000 ₽', includes: ['Лицензия на 1 год'] },
+          { name: '10 МЧД', price: '8 000 ₽', includes: ['Лицензия на 1 год'] },
+          { name: '25 МЧД', price: '17 000 ₽', includes: ['Лицензия на 1 год'] },
+          { name: '50 МЧД', price: '30 000 ₽', includes: ['Лицензия на 1 год'] },
+          { name: '75 МЧД', price: '33 000 ₽', includes: ['Лицензия на 1 год'] },
+          { name: '100 МЧД', price: '38 000 ₽', includes: ['Лицензия на 1 год'] },
+          { name: 'Безлимит МЧД', price: '85 000 ₽', includes: ['Лицензия на 1 год'] },
+          { name: 'API управления доверенностями', price: '90 000 ₽', includes: ['Лицензия на 1 год'] }
+        ] }
+      ],
+      addonsTitle: 'СКЗИ и носители',
+      addonsInfo: {
+        before: 'Стоимость носителей предварительная. Окончательная цена указывается в счёте. Данные с ',
+        linkText: 'сайта Такском',
+        after: '.',
+        source: { href: 'https://taxcom.ru/upload/price/price_all.pdf' }
+      },
+      addons: [
+        { title: 'КриптоПро CSP', price: '1 850 ₽', condition: 'Лицензия на 1 год' },
+        { title: 'Рутокен Lite', price: '2 250 ₽', condition: 'Предварительная цена' },
+        { title: 'Рутокен ЭЦП 3.0', price: '3 000 ₽', condition: 'Предварительная цена' },
+        { title: 'Рутокен ЭЦП 3.0 NFC', price: '3 900 ₽', condition: 'Предварительная цена' }
+      ],
+      promotionsEmptyNote: 'На дату среза публичные акции и специальные предложения по КЭП не найдены.',
+      promotionsCheck: { checkedAt: 'октябрь 2026', sources: [{ href: 'https://taxcom.ru/about/promo/' }] },
+      analysis: 'Модель монетизации сочетает базовые КЭП, специализированные сертификаты, платное сопровождение получения КЭП ФНС и самостоятельные корпоративные решения. Дополнительные источники выручки — лицензии, МЧД и услуги настройки.'
+    },
+    salesV2: {
+      purchaseModel: [
+        { label: 'Первичный выпуск', value: 'Гибридный', note: 'Онлайн-заявка или обращение через менеджера. Клиент выбирает подпись и передаёт данные. Для стандартного первичного получения предусмотрена идентификация; отдельные дистанционные сценарии доступны при подтверждении действующей ЭП.' },
+        { label: 'Продление', value: 'Онлайн', note: 'Перевыпуск ЭП возможен без посещения офиса при выполнении условий удалённого оформления. Для КЭП ФНС продаётся отдельная услуга сопровождения дистанционного перевыпуска.' },
+        { label: 'Оплата', value: 'По счёту · Онлайн', note: 'Оплата выставленного счёта или банковской картой. При оформлении через менеджера может направляться платёжная ссылка.' }
+      ],
+      channels: ['Официальный сайт', 'Отдел продаж', 'Офисы обслуживания', 'Агенты и представители', 'Реферальная программа'],
+      partnerModel: {
+        label: 'Партнерская модель',
+        value: 'Официальные представители · Реферальная программа',
+        note: 'Юрлица могут работать как официальные представители Такском; вознаграждение за привлечённого клиента по электронной подписи — 875 ₽. Физлица участвуют в реферальной программе и получают 20% от стоимости электронной подписи без НДС. Продажу и обслуживание осуществляет Такском.'
+      },
+      sources: [
+        { href: 'https://taxcom.ru/about/partners/' },
+        { href: 'https://taxcom.ru/about/partners/referal/' },
+        { href: 'https://taxcom.ru/t-sign/' },
+        { href: 'https://taxcom.ru/centr/ep-bez-posesheniya-fns/' },
+        { href: 'https://taxcom.ru/centr/prodlenie-ecp-fns-bez-poseshcheniya-nalogovoj/' },
+        { name: 'КЭП дневник покупки', internal: true }
+      ]
+    },
     marketPosition: [
       { label: 'Клиентская база компании', value: '2,5+ млн', note: 'за время работы; не только УЦ' },
       { label: 'Партнёрская сеть', value: '2 600 агентов', note: '2025' },
@@ -2132,7 +2324,7 @@ const competitors = {
         {
           label: 'Клиентская база',
           value: '>1,3 млн',
-          note: 'Октябрь 2026 · все клиенты экосистемы',
+          note: '2026 · все клиенты экосистемы',
           infoEmbedded: {
             before: 'Показатель относится ко всей экосистеме ГК «Астрал» и не равен числу клиентов УЦ «Калуга Астрал». Методика подсчета не раскрыта. Данные с ',
             linkText: 'официального сайта ГК «Астрал»',
@@ -2193,6 +2385,41 @@ const competitors = {
         ]
       }
     ],
+    positioningV2: {
+      positioning: {
+        text: '«Калуга Астрал» — аккредитованный УЦ с широкой сетью идентификации, онлайн-сценариями оформления и продления КЭП и корпоративными решениями для массового выпуска электронных подписей.',
+        sources: [{ href: 'https://astral.ru/products/astral-et/' }, { href: 'https://astral.ru/products/kcr/' }]
+      },
+      value: {
+        text: 'Электронная подпись под задачи клиента — с возможностью оформления и продления без посещения УЦ при наличии действующей КЭП или КЭП Госключа.',
+        source: { href: 'https://astral.ru/products/astral-et/' },
+        differentiation: 'Астрал объединяет массовую продажу КЭП с корпоративными решениями для выпуска, управления сертификатами и интеграции ЭП в системы компаний.',
+        differentiationSources: [{ href: 'https://astral.ru/products/astral-et/' }, { href: 'https://astral.ru/products/kcr/' }, { href: 'https://platform.astral.ru/service/signingDocuments' }]
+      },
+      segments: [
+        { title: 'Физлица и самозанятые', text: 'КЭП для личных юридически значимых задач. Отдельное предложение для самозанятых не выделено.', source: { href: 'https://astral.ru/products/astral-et/' } },
+        { title: 'Руководители организаций и ИП', text: 'КЭП ФНС через УЦ «Основание» (доверенное лицо ФНС). Астрал сопровождает оформление и предлагает удалённый перевыпуск.', sourceNote: 'На официальной странице услуги доверенным лицом УЦ ФНС указан АО «Аналитический центр»; выпуск КЭП ФНС не приписывается непосредственно УЦ «Калуга Астрал».', source: { href: 'https://astral.ru/products/kep-v-fns/' } },
+        { title: 'Сотрудники организаций', text: 'КЭП физлица для работы от имени организации с использованием МЧД.', source: { href: 'https://astral.ru/products/astral-et/' } },
+        { title: 'Организации с массовым выпуском', text: 'КЦР для массового выпуска ЭП сотрудникам и централизованного управления сертификатами.', source: { href: 'https://astral.ru/products/kcr/' } }
+      ],
+      scenarios: [
+        { title: 'Торги и электронные площадки', text: 'КЭП отдельно продвигается для электронных торгов: специализированные тарифы, подбор решения под торговую площадку и линейка 1С-ЭТП.', sources: [{ href: 'https://astral.ru/products/astral-et/' }, { href: 'https://astral.ru/products/1c-etp/' }] },
+        { title: 'ЕГАИС', text: 'Отдельный тариф электронной подписи для работы с ЕГАИС и информационными системами алкогольного рынка.', source: { href: 'https://astral.ru/products/astral-et/' } },
+        { title: 'Врачи и медработники', text: 'Специализированный тариф «Для врачей» для профессиональных задач медицинских работников.', source: { href: 'https://astral.ru/products/astral-et/' } }
+      ],
+      advantages: [
+        { title: 'Выпуск и продление онлайн', text: 'Заявление можно заполнить в личном кабинете и подписать действующей КЭП или КЭП Госключа без посещения центра идентификации.', source: { href: 'https://astral.ru/products/astral-et/' } },
+        { title: 'Автонастройка рабочего места', text: '«Астрал Помощник» автоматически настраивает рабочее место для работы с электронной подписью.', source: { href: 'https://astral.ru/products/astral-et/' } },
+        { title: 'Круглосуточная техническая поддержка', text: 'Консультации по работе сервиса, выбору тарифа и установке электронной подписи.', source: { href: 'https://astral.ru/products/astral-et/' } },
+        { title: 'Работа с различными СКЗИ', text: 'Поддержка ViPNet CSP, КриптоПро CSP и совместимых решений на базе JaCarta и Рутокен.', source: { href: 'https://astral.ru/products/astral-et/' } }
+      ],
+      trust: [
+        { value: '23 года', label: 'на рынке электронных подписей', source: { href: 'https://astral.ru/products/astral-et/' } },
+        { value: '140 тыс.', label: 'КЭП выпущено в 2025 году', source: { href: 'https://astral.ru/products/astral-et/' } },
+        { value: '2 300+', label: 'точек идентификации по стране', info: 'Астрал указывает количество точек идентификации по стране. Это не означает такое же количество собственных филиалов или точек фактического выпуска КЭП.', source: { href: 'https://astral.ru/products/astral-et/' } },
+        { value: 'ТОП-16', label: 'УЦ России', info: 'Астрал публикует показатель «ТОП-16 УЦ России» без указания рейтинга, периода, базы сравнения и методики. Это заявление конкурента, а не расчёт позиции в Radar.', source: { href: 'https://astral.ru/products/astral-et/' } }
+      ]
+    },
     productsV2: {
       baseNote: 'Цены сверены по актуальным официальным витринам Астрала.',
       baseOffers: [
@@ -2298,6 +2525,104 @@ const competitors = {
         source: 'Копия КЭП дневник покупки 1 стр(4).xlsx'
       },
       journeyStages: []
+    },
+    functionalityV2: {
+      user: {
+        personalAccount: {
+          status: 'unconfirmed',
+          description: 'Подтверждено онлайн-оформление и продление ЭП, но возможность самостоятельного управления сертификатами в личном кабинете не установлена.',
+          sources: [{ href: 'https://astral.ru/products/astral-et/' }]
+        },
+        remoteScenarios: {
+          status: 'conditional',
+          description: 'Физлица могут оформить КЭП без визита с действующей КЭП или КЭП Госключа. Для первичного клиента без такой подписи дистанционный выпуск не подтверждён.',
+          sources: [{ href: 'https://astral.ru/products/astral-et/' }]
+        },
+        mobileSignature: {
+          status: 'unconfirmed',
+          description: 'Не подтверждена возможность подписывать документы со смартфона КЭП, выпущенной УЦ «Калуга Астрал».',
+          sources: [{ href: 'https://astral.ru/products/astral-et/' }]
+        }
+      },
+      organization: {
+        certificateManagement: {
+          status: 'available',
+          solutionName: 'Корпоративный центр регистрации (КЦР)',
+          description: 'Выпуск ЭП сотрудникам на рабочих местах, создание заявок, контроль сроков и централизованное управление сертификатами.',
+          sources: [{ href: 'https://astral.ru/products/kcr/' }]
+        },
+        apiIntegrations: {
+          status: 'available',
+          solutionName: 'API выпуска УКЭП',
+          description: 'Создание заявок на УКЭП из систем компании, получение статусов, перевыпуск и блокировка сертификатов, подписание документов.',
+          sources: [{ href: 'https://platform.astral.ru/service/signingDocuments' }]
+        },
+        mchd: {
+          status: 'available',
+          solutionName: 'Астрал Доверенность',
+          description: 'Создание, регистрация и отзыв МЧД, проверка полномочий подписантов и получение сведений из реестров.',
+          sources: [{ href: 'https://platform.astral.ru/service/dov' }]
+        }
+      },
+      focus: 'Корпоративное предложение Астрала включает массовый выпуск ЭП, централизованное управление сертификатами и API-интеграции. Для индивидуальных клиентов предусмотрены дистанционные сценарии с ограничениями по способу идентификации.'
+    },
+    presenceV2: {
+      asOf: '2026-10-08',
+      events: [
+        {
+          date: 'мар 2026',
+          eventDate: '2026-03',
+          status: 'УЧАСТНИК',
+          title: 'Вебинар ФНС по электронной подписи',
+          description: 'Эксперты Калуги Астрал приняли участие в обсуждении требований к выпуску и использованию ЭП и оформлению электронных доверенностей.',
+          source: { label: 'ФНС России', href: 'https://www.nalog.gov.ru/rn40/news/seminar/16610504/' }
+        }
+      ],
+      publicExperts: [
+        {
+          name: 'Максим Полубояринов',
+          position: 'Эксперт оператора «Калуга Астрал» по электронным перевозочным документам, электронной подписи и МЧД в транспортных процессах.',
+          order: 1,
+          source: { href: 'https://1c-o.ru/blog/1c-meropriyatiya/epd-s-1-sentyabrya-2026-perehod-bez-riskov' }
+        },
+        {
+          name: 'Фёдор Родионов',
+          position: 'Руководитель направления ЭДО компании «Калуга-Астрал» · электронный документооборот и электронные перевозочные документы.',
+          order: 2,
+          source: { href: 'https://rarus-soft.ru/press/events/398930/' }
+        }
+      ],
+      reputation: {
+        rating: '≈4,4 / 5',
+        ratingsCount: '1 118 оценок · 536 текстовых отзывов',
+        ratingTooltip: 'Рейтинг рассчитан по оценкам центров Астрала на Яндекс Картах и 2ГИС (октябрь 2026). Учтены 8 наборов оценок по 6 адресам в 3 городах. Включены отзывы по всем услугам центров.',
+        sample: { addresses: 6, datasets: 8, cities: ['Калуга', 'Москва', 'Новосибирск'], platforms: ['Яндекс Карты', '2ГИС'], period: 'октябрь 2026' },
+        complaintsTitle: 'ТЕМЫ ЖАЛОБ',
+        complaintsState: 'identified',
+        complaintThemes: [
+          { title: 'Поддержка и решение проблем', text: 'Жалобы на сложности с получением помощи при работе с МЧД и сертификатами ЭП.' },
+          { title: 'Сроки выпуска и продления', text: 'Сообщения о задержках оформления, перевыпуска и продления сертификатов.' },
+          { title: 'Организация обслуживания', text: 'Отдельные жалобы на ожидание при записи и повторные визиты для оформления документов.' }
+        ]
+      }
+    },
+    methodologyV2: {
+      reading: [
+        'Факты и заявления Астрала отделены от аналитических выводов Radar.',
+        'Публично заявленные возможности не означают их проверки контрольной покупкой.',
+        'Показатели АО «Калуга Астрал» и ГК «Астрал» не равны показателям направления КЭП.'
+      ],
+      sources: [
+        { name: 'Внутренний документ «Конкурентный анализ КЭП»', links: [
+          { label: 'Google Sheets ↗', href: 'https://docs.google.com/spreadsheets/d/1DH1GR1PkLCfFp8jVYk-sDcFaSCtdHBwrp1JfqmmMwoE/edit?gid=0#gid=0' },
+          { label: 'Wiki ↗', href: 'https://wiki.skbkontur.ru/pages/viewpage.action?pageId=1029510909#id-2026.%D0%A1%D0%A1%D0%90%D0%B4%D0%BB%D1%8F%D0%9A%D0%AD%D0%9F-%D0%91%D0%BB%D0%BE%D0%BA-7%D0%9A%D0%BE%D0%BD%D0%BA%D1%83%D1%80%D0%B5%D0%BD%D1%82%D1%8B%D0%BD%D0%B0%D1%80%D1%8B%D0%BD%D0%BA%D0%B5%D0%9A%D0%AD%D0%9F' }
+        ] },
+        { name: 'Внутренний документ «КЭП дневник покупки»', links: [{ label: 'Google Sheets ↗', href: 'https://docs.google.com/spreadsheets/d/1mQyQpnhwI7PVCHVHnA_pJ2r-7yOJ5SZf_2kloaZg1d4/edit?gid=444945529#gid=444945529' }] },
+        { name: 'Электронная подпись и КЭП ФНС', links: [{ label: 'Астрал Подпись ↗', href: 'https://astral.ru/products/astral-et/' }, { label: 'КЭП ФНС ↗', href: 'https://astral.ru/products/kep-v-fns/' }] },
+        { name: 'Корпоративные решения', links: [{ label: 'КЦР ↗', href: 'https://astral.ru/products/kcr/' }] },
+        { name: 'API и МЧД', links: [{ label: 'API УКЭП ↗', href: 'https://platform.astral.ru/service/signingDocuments' }, { label: 'API МЧД ↗', href: 'https://platform.astral.ru/service/dov' }] },
+        { name: 'Профессиональное присутствие и представители', links: [{ label: 'ФНС России ↗', href: 'https://www.nalog.gov.ru/rn40/news/seminar/16610504/' }, { label: 'Программа мероприятия по ЭПД ↗', href: 'https://1c-o.ru/blog/1c-meropriyatiya/epd-s-1-sentyabrya-2026-perehod-bez-riskov' }, { label: '1С-Рарус ↗', href: 'https://rarus-soft.ru/press/events/398930/' }] }
+      ]
     }
   }
 };
@@ -2501,7 +2826,10 @@ function renderMarketMchd() {
 
 const info = (text, label = 'Пояснение') => `<span class="info-tip" tabindex="0" aria-label="${esc(label)}"><span>i</span><span role="tooltip">${esc(text)}</span></span>`;
 const externalLink = (source) => `<a href="${esc(source.href)}"${source.href.startsWith('http') ? ' target="_blank" rel="noreferrer"' : ''}>${esc(source.label ?? source.name)}</a>`;
-const infoWithEmbeddedSource = (item, label) => `<span class="info-tip" tabindex="0" aria-label="${esc(label)}"><span>i</span><span role="tooltip">${esc(item.infoEmbedded.before)}<a href="${esc(item.infoEmbedded.source.href)}" target="_blank" rel="noreferrer">${esc(item.infoEmbedded.linkText)} <span class="source-arrow">↗</span></a>${esc(item.infoEmbedded.after ?? '')}${(item.infoEmbedded.extraSources ?? []).map((source) => ` <a href="${esc(source.href)}" target="_blank" rel="noreferrer">${esc(source.text)} <span class="source-arrow">↗</span></a>${esc(source.after ?? '')}`).join('')}</span></span>`;
+const infoWithEmbeddedSource = (item, label) => {
+  const embedded = item.infoEmbedded ?? item;
+  return `<span class="info-tip" tabindex="0" aria-label="${esc(label)}"><span>i</span><span role="tooltip">${esc(embedded.before)}<a href="${esc(embedded.source.href)}" target="_blank" rel="noreferrer">${esc(embedded.linkText)} <span class="source-arrow">↗</span></a>${esc(embedded.after ?? '')}${(embedded.extraSources ?? []).map((source) => ` <a href="${esc(source.href)}" target="_blank" rel="noreferrer">${esc(source.text)} <span class="source-arrow">↗</span></a>${esc(source.after ?? '')}`).join('')}</span></span>`;
+};
 const infoWithSource = (text, source, label = 'Пояснение') => `<span class="info-tip" tabindex="0" aria-label="${esc(label)}"><span>i</span><span role="tooltip">${esc(text)} ${externalLink(source)}</span></span>`;
 const inlineInfo = (content, tooltip, className = '') => tooltip ? `<span class="info-inline${className ? ` ${className}` : ''}"><span>${content}</span>${tooltip}</span>` : content;
 const textWithInfo = (text, tooltip, className = '') => {
@@ -2774,7 +3102,7 @@ function renderProductsV2(competitor, className = '') {
   const baseOffers = data.baseOffers ?? [];
   const baseClass = `product-card-grid product-card-grid-${Math.min(baseOffers.length, 3)}`;
   const base = baseOffers.length ? `
-    <h3 class="competitor-subheading product-subheading">${textWithInfo('Базовые КЭП', info(data.baseNote, 'Методика цены'))}</h3>
+    <h3 class="competitor-subheading product-subheading">${textWithInfo('Базовые КЭП', data.baseNoteEmbedded ? infoWithEmbeddedSource(data.baseNoteEmbedded, 'Применимость прейскуранта') : info(data.baseNote, 'Методика цены'))}</h3>
     <div class="${baseClass}">${baseOffers.map((offer, index) => {
       const key = `base-${index}`;
       const hasDetails = offer.tariffs?.length > 0;
@@ -2791,7 +3119,7 @@ function renderProductsV2(competitor, className = '') {
   const addonsKey = `${competitor.slug}-addons`;
   const addonsSummary = data.addons?.length ? `${formatAddonCount(data.addons.length)}${data.addonsSummary ? ` · ${data.addonsSummary}` : ''}` : '';
   const addons = data.addons?.length ? `
-    <div class="product-addons"><h3 class="competitor-subheading product-subheading">${esc(data.addonsTitle ?? 'Дополнения к КЭП')}</h3>
+    <div class="product-addons"><h3 class="competitor-subheading product-subheading">${textWithInfo(data.addonsTitle ?? 'Дополнения к КЭП', data.addonsInfo ? infoWithEmbeddedSource(data.addonsInfo, 'Условия стоимости носителей') : '')}</h3>
       <div class="product-addons-summary"><p>${esc(addonsSummary)}</p><button class="secondary-action inline-disclosure" type="button" data-product-addons-toggle="${esc(addonsKey)}">Подробнее ↓</button></div>
       <div class="table-wrap product-addon-table product-addon-panel" data-product-addons-panel="${esc(addonsKey)}" hidden><table><thead><tr><th>Позиция</th><th>Цена</th><th>Условие</th></tr></thead><tbody>${data.addons.map((item) => `<tr><td>${esc(item.title)}</td><td>${esc(item.price)}</td><td>${esc(item.condition)}</td></tr>`).join('')}</tbody></table></div>
     </div>` : '';
@@ -2800,9 +3128,8 @@ function renderProductsV2(competitor, className = '') {
     <div class="promo-grid promo-grid-${Math.min(data.promotions.length, 3)}">${data.promotions.map((promo) => `<article><span>${esc(promo.label)}</span><h4>${esc(promo.title)}</h4><strong>${esc(promo.value)}</strong><p>${esc(promo.description)}</p>${promo.note ? `<p class="promo-note">${esc(promo.note)}</p>` : ''}</article>`).join('')}</div>` : data.promotionsEmptyNote ? `
     <h3 class="competitor-subheading product-subheading">Акции и специальные предложения</h3>
     <div class="product-empty-state">${esc(data.promotionsEmptyNote)}</div>` : '';
-  const facts = data.pricingFacts?.length ? `<div class="pricing-facts">${data.pricingFacts.map((fact) => `<article><p>${esc(fact.label)}</p><strong>${esc(fact.value)}</strong></article>`).join('')}</div>` : '';
   const analysis = renderRadarAnalysis(data.analysis);
-  return section('ПРОДУКТЫ И ЦЕНЫ', 'Что продает и как упаковывает', `${base}${other}${addons}${promotions}${facts}${analysis}`, className);
+  return section('ПРОДУКТЫ И ЦЕНЫ', 'Что продает и как упаковывает', `${base}${other}${addons}${promotions}${analysis}`, className);
 }
 
 function renderSales(competitor) {
@@ -2823,9 +3150,21 @@ function renderSales(competitor) {
 
 function renderSalesV2(competitor) {
   const data = competitor.salesV2;
-  const purchaseRows = data.purchaseModel?.map((item) => `<article><p>${esc(item.label)}</p><strong>${esc(item.value)}</strong>${item.note ? `<small>${esc(item.note)}</small>` : ''}</article>`).join('') ?? '';
-  const channels = data.channels?.length ? `<div class="sales-channels"><p>Каналы продаж</p><strong>${esc(data.channels.join(' · '))}</strong></div>` : '';
-  const partner = data.partnerModel ? `<article class="sales-partner"><p>${esc(data.partnerModel.label)}</p><strong>${esc(data.partnerModel.value)}</strong>${data.partnerModel.note ? `<small>${esc(data.partnerModel.note)}</small>` : ''}</article>` : '';
+  const purchaseModel = data.purchaseModel ?? [];
+  const purchaseRows = purchaseModel.length
+    ? ['Первичный выпуск', 'Продление', 'Оплата'].map((label) => {
+      const item = purchaseModel.find((entry) => entry.label === label);
+      return item
+        ? `<article><p>${esc(item.label)}</p>${item.value ? `<strong>${esc(item.value)}</strong>` : `<small>Не раскрыто в изученных открытых источниках.</small>`}${item.note ? `<small>${esc(item.note)}</small>` : ''}</article>`
+        : `<article class="sales-empty-row"><p>${esc(label)}</p><small>Не раскрыто в изученных открытых источниках.</small></article>`;
+    }).join('')
+    : '<p class="sales-empty">В изученных открытых источниках порядок покупки не раскрыт.</p>';
+  const channels = data.channels?.length
+    ? `<div class="sales-channels"><p>Каналы продаж</p><strong>${esc(data.channels.join(' · '))}</strong></div>`
+    : '<div class="sales-channels sales-empty"><p>Каналы продаж</p><span>В изученных открытых источниках каналы продаж не раскрыты.</span></div>';
+  const partner = data.partnerModel
+    ? `<article class="sales-partner"><p>${esc(data.partnerModel.label)}</p>${data.partnerModel.value ? `<strong>${esc(data.partnerModel.value)}</strong>` : '<small>Не раскрыто в изученных открытых источниках.</small>'}${data.partnerModel.note ? `<small>${esc(data.partnerModel.note)}</small>` : ''}</article>`
+    : '<article class="sales-partner sales-empty-row"><p>Партнерская модель</p><small>Не раскрыта в изученных открытых источниках.</small></article>';
   return section('ПРОДАЖИ И КАНАЛЫ', 'Как устроены покупка и дистрибуция', `
     <div class="sales-module">
       <div class="sales-column"><h3 class="sales-column-heading">КАК ПОКУПАЮТ</h3><div class="sales-rows">${purchaseRows}</div></div>
@@ -2949,14 +3288,19 @@ function renderReputation(competitor) {
 }
 
 function renderPresenceV2(competitor, className = '') {
-  const data = competitor.presenceV2;
-  const renderEvent = (item) => `<article class="presence-event"><div><time>${esc(item.date)}</time><span class="status-conditional">${esc(item.status)}</span></div><h4>${esc(item.title)}</h4><p>${esc(item.description)}</p>${item.source ? `<a class="presence-event-source" href="${esc(item.source.href)}" target="_blank" rel="noreferrer">${esc(item.source.label)} ↗</a>` : ''}</article>`;
+  const data = competitor.presenceV2 ?? {};
+  const reputation = data.reputation ?? {};
+  const renderEvent = (item) => `<article class="presence-event"><div><time>${esc(item.date)}</time>${item.status ? `<span class="status-conditional">${esc(item.status)}</span>` : ''}</div><h4>${esc(item.title)}</h4><p>${esc(item.description)}</p>${item.source ? `<a class="presence-event-source" href="${esc(item.source.href)}" target="_blank" rel="noreferrer">${esc(item.source.label ?? 'Источник')} ↗</a>` : ''}</article>`;
   const renderExpert = (item) => `<article><strong>${esc(item.name)}</strong><p>${esc(item.position)}</p></article>`;
-  const today = new Date();
-  today.setHours(0, 0, 0, 0);
-  const twelveMonthsAgo = new Date(today);
+  const asOf = data.asOf ? new Date(`${data.asOf}T00:00:00`) : new Date();
+  asOf.setHours(0, 0, 0, 0);
+  const twelveMonthsAgo = new Date(asOf);
   twelveMonthsAgo.setFullYear(twelveMonthsAgo.getFullYear() - 1);
-  const eventDate = (item) => item.eventDate ? new Date(`${item.eventDate}T00:00:00`) : null;
+  const eventDate = (item) => {
+    if (!item.eventDate) return null;
+    const value = /^\d{4}-\d{2}$/.test(item.eventDate) ? `${item.eventDate}-01` : item.eventDate;
+    return new Date(`${value}T00:00:00`);
+  };
   const eventItems = (data.events ?? [])
     .filter((item) => {
       const date = eventDate(item);
@@ -2966,8 +3310,8 @@ function renderPresenceV2(competitor, className = '') {
     .sort((a, b) => {
       const aDate = eventDate(a);
       const bDate = eventDate(b);
-      const aFuture = aDate >= today;
-      const bFuture = bDate >= today;
+      const aFuture = aDate >= asOf;
+      const bFuture = bDate >= asOf;
       if (aFuture !== bFuture) return aFuture ? -1 : 1;
       return aFuture ? aDate - bDate : bDate - aDate;
     });
@@ -2977,12 +3321,26 @@ function renderPresenceV2(competitor, className = '') {
   const expertItems = (data.publicExperts ?? []).slice().sort((a, b) => (a.order ?? 0) - (b.order ?? 0));
   const experts = expertItems.map(renderExpert).join('');
   const expertCount = Math.max(1, Math.min(expertItems.length, 4));
-  const expertBlock = experts ? `<div class="presence-expert-panel"><h3>ПУБЛИЧНЫЕ ПРЕДСТАВИТЕЛИ</h3><div class="presence-experts presence-experts-${expertCount}">${experts}</div></div>` : '';
-  const themes = data.reputation.complaintThemes?.slice(0, 3).map((item) => `<article><strong>${esc(item.title)}</strong><p>${esc(item.text)}</p></article>`).join('') ?? '';
+  const themeItems = reputation.complaintThemes?.slice(0, 3) ?? [];
+  const themes = themeItems.map((item) => `<article><strong>${esc(item.title)}</strong><p>${esc(item.text)}</p></article>`).join('');
+  const complaintMessages = {
+    none: 'В изученных отзывах жалобы по электронной подписи не выявлены.',
+    unresearched: 'Отзывы по электронной подписи не исследованы.'
+  };
+  const complaintState = reputation.complaintsState ?? (themeItems.length ? 'identified' : 'unresearched');
+  const visibleThemes = complaintState === 'identified' ? themes : '';
+  const complaintMessage = visibleThemes ? '' : complaintMessages[complaintState] ?? complaintMessages.unresearched;
+  const complaints = `<h3>ТЕМЫ ЖАЛОБ</h3><div class="presence-complaints${complaintMessage ? ' presence-complaints-empty' : ''}">${visibleThemes || `<p>${esc(complaintMessage)}</p>`}</div>`;
+  const eventContent = events || '<p class="presence-empty">За последние 12 месяцев в изученных открытых источниках подтверждённых профильных мероприятий не найдено.</p>';
+  const rating = reputation.rating && reputation.ratingsCount
+    ? `<div class="presence-rating-panel"><p class="presence-rating-label">Общий рейтинг центров</p><div class="presence-rating"><strong>${textWithInfo(reputation.rating, reputation.ratingTooltip ? info(reputation.ratingTooltip, 'Как рассчитана оценка') : '')}</strong><p>${esc(reputation.ratingsCount)}</p></div></div>`
+    : '<p class="presence-empty">Недостаточно подтверждённых данных для расчёта общего рейтинга центров.</p>';
+  const expertContent = experts || '<p class="presence-expert-empty">В изученных открытых источниках профильные публичные представители не подтверждены.</p>';
+  const expertBlock = `<div class="presence-expert-panel"><h3>ПУБЛИЧНЫЕ ПРЕДСТАВИТЕЛИ</h3>${experts ? `<div class="presence-experts presence-experts-${expertCount}">${experts}</div>` : expertContent}</div>`;
   return section('ПРИСУТСТВИЕ И ДОВЕРИЕ', 'Публичные эксперты и клиентская репутация', `
     <div class="presence-module">
-      <div class="presence-column"><h3>ПРОФЕССИОНАЛЬНОЕ ПРИСУТСТВИЕ</h3>${events}</div>
-      <div class="presence-column"><h3>КЛИЕНТСКАЯ РЕПУТАЦИЯ</h3><div class="presence-rating-panel"><div class="presence-rating"><strong>${textWithInfo(data.reputation.rating, info(data.reputation.ratingTooltip, 'Как рассчитана оценка'))}</strong><p>${esc(data.reputation.ratingsCount)}</p></div></div><h3>ПОВТОРЯЮЩИЕСЯ ТЕМЫ ЖАЛОБ</h3><div class="presence-complaints">${themes}</div></div>
+      <div class="presence-column"><h3>ПРОФЕССИОНАЛЬНОЕ ПРИСУТСТВИЕ</h3>${eventContent}</div>
+      <div class="presence-column"><h3>КЛИЕНТСКАЯ РЕПУТАЦИЯ</h3>${rating}${complaints}</div>
     </div>
     ${expertBlock}
     ${renderRadarAnalysis(data.analysis, 'presence-analysis')}`, className);
@@ -3002,8 +3360,11 @@ function renderPositioningV2(competitor) {
   if (!data) return renderPositioning(competitor);
   const differentiation = data.value.differentiation.replace(/^Отстройка:\s*/i, '').replace(/^\p{Ll}/u, (letter) => letter.toLocaleUpperCase('ru-RU'));
   const segmentCount = Math.max(1, Math.min(data.segments.length, 4));
+  const additionalSegments = data.additionalSegments ?? [];
+  const additionalSegmentCount = Math.max(1, Math.min(additionalSegments.length, 4));
   const scenarioCount = Math.max(1, Math.min(data.scenarios.length, 4));
   const segments = data.segments.map((item) => `<article><h4>${esc(item.title)}</h4><p>${esc(item.text)}${item.note ? ` ${esc(item.note)}` : ''}</p></article>`).join('');
+  const additionalSegmentsMarkup = additionalSegments.map((item) => `<article><h4>${esc(item.title)}</h4><p>${esc(item.text)}${item.note ? ` ${esc(item.note)}` : ''}</p></article>`).join('');
   const scenarios = data.scenarios.map((item) => `<article><h4>${esc(item.title)}</h4><p>${esc(item.text)}</p></article>`).join('');
   const advantages = data.advantages.map((item) => `<article><h4>${esc(item.title)}</h4><p>${esc(item.text)}</p></article>`).join('');
   const trustCount = Math.max(1, Math.min(data.trust.length, 4));
@@ -3011,11 +3372,13 @@ function renderPositioningV2(competitor) {
     const tooltip = item.infoEmbedded ? infoWithEmbeddedSource(item, item.label) : item.info ? item.source ? infoWithSource(item.info, item.source, item.label) : info(item.info, item.label) : '';
     return `<article><strong>${esc(item.value)}</strong><p>${textWithInfo(item.label, tooltip, 'trust-label-tail')}</p></article>`;
   }).join('');
-  const clients = data.clients ? `<div class="positioning-clients"><strong>${esc(data.clients.label)}</strong><p>${esc(data.clients.text)}</p></div>` : '';
+  const clients = data.clients ? `<div class="positioning-clients"><strong>${esc(data.clients.label)}</strong><p>${data.clients.items?.length ? data.clients.items.map((item, index) => `<span class="client-list-item">${esc(item.name)}${index < data.clients.items.length - 1 ? '<span aria-hidden="true"> ·</span>' : ''}</span>`).join(' ') : esc(data.clients.text)}</p></div>` : '';
+  const positioningInfo = data.positioning.info ? data.positioning.source ? infoWithSource(data.positioning.info, data.positioning.source, data.positioning.ariaLabel ?? 'Пояснение к позиционированию') : info(data.positioning.info, data.positioning.ariaLabel ?? 'Пояснение к позиционированию') : '';
   return section('КОНКУРЕНТНОЕ ПРЕДЛОЖЕНИЕ', 'Кому продает и чем привлекает', `
-    <div class="positioning-intro"><h3>Позиционирование</h3><p>${esc(data.positioning.text)}</p></div>
+    <div class="positioning-intro"><h3>Позиционирование</h3><p>${textWithInfo(data.positioning.text, positioningInfo, 'positioning-info-tail')}</p></div>
     <div class="positioning-offer-row"><div class="positioning-value"><p class="positioning-label">ЦЕННОСТНОЕ ПРЕДЛОЖЕНИЕ</p><p>${esc(data.value.text)}</p></div>${renderRadarAnalysis(differentiation, 'positioning-analysis')}</div>
     <h3 class="competitor-subheading">Целевые сегменты</h3><div class="positioning-segments positioning-segments-${segmentCount}">${segments}</div>
+    ${additionalSegments.length ? `<h3 class="competitor-subheading">Дополнительные целевые сегменты</h3><div class="positioning-segments positioning-additional-segments positioning-additional-segments-${additionalSegmentCount}">${additionalSegmentsMarkup}</div>` : ''}
     <h3 class="competitor-subheading">Выделенные сценарии</h3><div class="positioning-scenarios positioning-scenarios-${scenarioCount}">${scenarios}</div>
     <div class="positioning-trust-module"><h3 class="positioning-trust-heading">Преимущества и аргументы доверия</h3><div class="positioning-trust"><div class="positioning-advantages"><h4>Заявленные преимущества</h4>${advantages}</div><div class="positioning-proof"><h4>Аргументы доверия</h4><div class="positioning-proof-grid positioning-proof-grid-${trustCount}">${trust}</div>${clients}</div></div></div>`);
 }
@@ -3107,7 +3470,11 @@ function renderCompetitorEvents(competitor, className = '') {
 
 function renderCompetitorV2(competitor) {
   const isOsnovanie = competitor.slug === 'osnovanie';
-  const trailing = isOsnovanie ? `${renderPositioningV2(competitor)}${renderProductsV2(competitor, 'competitor-zone competitor-zone-products')}${renderSales(competitor)}${renderJourneyV2(competitor, 'competitor-zone competitor-zone-journey')}${renderProduct(competitor)}${renderPresenceV2(competitor, 'competitor-zone competitor-zone-presence')}${renderCompetitorMchd(competitor)}${competitorMethodologyFold(competitor)}` : `${competitor.positioningV2 ? renderPositioningV2(competitor) : competitor.positioning ? renderPositioning(competitor) : ''}${renderOffers(competitor)}${renderSales(competitor)}${renderJourney(competitor)}${renderProduct(competitor)}${renderSupport(competitor)}${renderReputation(competitor)}${renderCompetitorMchd(competitor)}${competitor.methodologyV2 ? competitorMethodologyFold(competitor) : ''}`;
+  const trailing = competitor.v2BlockLimit && competitor.v2BlockLimit <= 3
+    ? ''
+    : isOsnovanie
+      ? `${renderPositioningV2(competitor)}${renderProductsV2(competitor, 'competitor-zone competitor-zone-products')}${renderSales(competitor)}${renderJourneyV2(competitor, 'competitor-zone competitor-zone-journey')}${renderProduct(competitor)}${renderPresenceV2(competitor, 'competitor-zone competitor-zone-presence')}${renderCompetitorMchd(competitor)}${competitorMethodologyFold(competitor)}`
+      : `${competitor.positioningV2 ? renderPositioningV2(competitor) : competitor.positioning ? renderPositioning(competitor) : ''}${renderOffers(competitor)}${renderSales(competitor)}${renderJourney(competitor)}${renderProduct(competitor)}${renderReputation(competitor)}${renderCompetitorMchd(competitor)}${competitor.methodologyV2 ? competitorMethodologyFold(competitor) : ''}`;
   return layout(`<div class="competitor-page">
     <section class="hero compact competitor-hero-v2">
       <a class="back" href="#market">← К обзору рынка</a><div class="competitor-hero-main"><p class="eyebrow">${esc(competitor.hero.eyebrow)}</p><div class="competitor-hero-title-row"><h1>${esc(competitor.brandName)}</h1>${renderCompetitorLogo(competitor.logo)}</div><p class="lead">${textWithInfo(competitor.hero.summary, competitor.hero.info ? infoWithSource(competitor.hero.info.text, competitor.hero.info.source, 'Пояснение') : '')}</p></div>
@@ -3136,7 +3503,6 @@ function renderCompetitor(competitor) {
     ${renderSales(competitor)}
     ${renderJourney(competitor)}
     ${renderProduct(competitor)}
-    ${renderSupport(competitor)}
     ${renderReputation(competitor)}
     ${renderCompetitorMchd(competitor)}
     ${methodology()}`, 'competitor');
@@ -3148,8 +3514,14 @@ function methodology() {
 
 function renderCompactMethodology(data) {
   const sourceRows = (data.sources ?? [])
-    .filter((source) => source.links?.length > 0)
+    .filter((source) => source.links?.length > 0 || source.documents?.length > 0 || source.internal)
     .map((source) => {
+      if (source.internal) {
+        return `<div class="method-source-row"><strong>${esc(source.name)}</strong></div>`;
+      }
+      if (!source.links?.length) {
+        return `<div class="method-source-row"><strong>${esc(source.name)}</strong><span>${source.documents.map(esc).join(' · ')}</span></div>`;
+      }
       if (source.links.length === 1) {
         const link = source.links[0];
         return `<div class="method-source-row"><strong><a href="${esc(link.href)}" target="_blank" rel="noreferrer">${esc(source.name)} <span class="source-arrow">↗</span></a></strong></div>`;

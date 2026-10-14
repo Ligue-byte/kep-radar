@@ -6,6 +6,7 @@
   "scripts": {
     "build": "node scripts/build.mjs",
     "export:tenzor": "node scripts/export-tenzor-standalone.mjs",
+    "export:taxcom": "node scripts/export-taxcom-standalone.mjs",
     "serve": "node scripts/serve.mjs",
     "check": "node --check src/main.js && node --check src/data/market.js && node --check src/data/competitors.js"
   }

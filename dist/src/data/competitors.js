@@ -218,10 +218,6 @@ export const competitors = {
           description: 'При открытии счета доступно оформление КЭП и скидка 20% на онлайн-бухгалтерию и ЭДО.'
         }
       ],
-      pricingFacts: [
-        { label: 'Региональная политика', value: 'По данным 2025 года тарифы были едины по регионам.' },
-        { label: 'Статус публичного прайса', value: 'Текущая открытая витрина не раскрывает полный прайс базовых тарифных линий.' }
-      ],
       analysis: 'Базовое предложение Основания строится вокруг КЭП по ролям и пакетной комплектации: цена зависит от носителя, СКЗИ и сервисов. Корпоративный выпуск вынесен в КЦР, для физлиц продвигается дистанционный сценарий по биометрии. Полный актуальный публичный прайс базовых тарифов не раскрыт.'
     },
     offers: [
@@ -668,10 +664,6 @@ export const competitors = {
       promotions: [
         { label: 'СПЕЦПРЕДЛОЖЕНИЕ', title: 'КЭП для физлица по биометрии', value: '0 ₽', description: 'КЭП для физлица можно получить бесплатно при использовании биометрии.' }
       ],
-      pricingFacts: [
-        { label: 'Региональная политика', value: 'На проверенных региональных витринах основные тарифы совпадают.' },
-        { label: 'Статус публичного прайса', value: 'Текущая открытая витрина раскрывает основные тарифы и дополнительные решения.' }
-      ],
       analysis: 'Тензор использует базовую КЭП как входной продукт, а рост чека формирует за счет специализированных пакетов, МЧД/API и корпоративного выпуска. Основные цены и состав предложений раскрыты публично.'
     },
     salesV2: {
@@ -879,13 +871,413 @@ export const competitors = {
     slug: 'taxcom',
     shortName: 'Такском',
     brandName: 'УЦ «Такском»',
-    checkedAt,
+    logo: { src: './src/assets/competitors/taxcom.png', alt: 'Логотип Такском', variant: 'full' },
+    checkedAt: '13.10.2026',
+    asOf: '13.10.2026',
+    v2BlockLimit: 6,
+    hero: {
+      eyebrow: 'ПРОФИЛЬ КОНКУРЕНТА',
+      summary: 'Коммерческий УЦ в экосистеме ЭДО и электронной отчётности, развивающий корпоративное управление сертификатами и агентскую сеть продаж.'
+    },
     profile: [
       { label: 'Юридическое лицо', value: 'ООО «Такском»' },
       { label: 'ИНН', value: '7704211201' },
       { label: 'Сайт', value: 'taxcom.ru/centr', href: 'https://taxcom.ru/centr/' },
-      { label: 'Доверенное лицо УЦ ФНС', value: 'Нет' }
+      { label: 'Доверенное лицо УЦ ФНС', value: 'Не является доверенным лицом УЦ ФНС', source: 'https://www.nalog.gov.ru/rn77/related_activities/ucfns/dlucfns/' }
     ],
+    marketComparison: {
+      mode: 'scale-only',
+      scale: [
+        {
+          label: 'Клиентская база',
+          value: '2,5 млн',
+          note: '2026 · клиенты компании',
+          infoEmbedded: {
+            before: 'Показатель относится ко всем сервисам Такском, а не только к УЦ. Методика подсчёта не раскрыта. Данные с ',
+            linkText: 'официального сайта Такском',
+            after: '.',
+            source: { href: 'https://taxcom.ru/about/partners/' }
+          }
+        },
+        {
+          label: 'Выручка компании',
+          value: '2,7 млрд ₽',
+          note: '2025',
+          infoEmbedded: {
+            before: 'Выручка ООО «Такском» по всей деятельности компании, не только по направлению КЭП. Источник: ',
+            linkText: 'бухгалтерская отчётность в ГИР БО ФНС',
+            after: '.',
+            source: { href: 'https://bo.nalog.gov.ru/organizations-card/6624212' }
+          }
+        },
+        {
+          label: 'Сеть выдачи',
+          values: [
+            { value: '26', label: 'филиалов' },
+            { value: '2 600', label: 'агентов' }
+          ],
+          infoEmbedded: {
+            before: 'Показатели сети всей компании. Количество точек идентификации КЭП отдельно не подтверждено. Данные с ',
+            linkText: 'сайта Такском',
+            after: '.',
+            source: { href: 'https://taxcom.ru/about/partners/' }
+          }
+        }
+      ]
+    },
+    events: [
+      {
+        date: 'ДЕК 2025',
+        tags: ['ПАРТНЕРСТВО', 'СОГЛАШЕНИЕ'],
+        title: 'Такском и Минцифры — соглашение по «Госключу»',
+        summary: 'Минцифры и Такском заключили соглашение о развитии применения мобильной электронной подписи «Госключ» в электронном документообороте.',
+        details: 'Соглашение предусматривает методическую и организационно-техническую поддержку интеграции с «Госключом». К сотрудничеству присоединились и другие операторы ЭДО, включая Тензор и Калуга Астрал.',
+        caveat: 'Соглашение заключено в рамках сотрудничества с несколькими операторами ЭДО. Оно не подтверждает запуск новой функции УЦ Такском или эксклюзивную интеграцию.',
+        whyItMatters: 'Сотрудничество может расширить использование мобильного подписания в сервисах ЭДО Такском, но фактическое внедрение новой функции пока не подтверждено.',
+        sources: [
+          { label: 'РБК Компании', href: 'https://companies.rbc.ru/news/uzd3ME7YRU/mintsifryi-i-takskom-dogovorilis-o-sovmestnoj-rabote/' },
+          { label: 'Такском', href: 'https://taxcom.ru/baza-znaniy/elektronnyy-dokumentooborot/novosti/gosklyuch-dlya-biznesa-mintsifry-i-takskom-dogovorilis-o-sovmestnoy-rabote/' }
+        ]
+      },
+      {
+        date: 'МАР 2026',
+        tags: ['НОВЫЙ КАНАЛ'],
+        title: 'Такском подключился к 1С-ЭПД',
+        summary: 'Пользователи 1С могут оформлять и подписывать электронные перевозочные документы через оператора Такском внутри привычной системы.',
+        details: 'Такском подключился к технологии 1С-ЭПД для оформления, подписания и обмена электронными перевозочными документами. Операции выполняются внутри системы 1С с использованием электронной подписи участников перевозки.',
+        whyItMatters: 'Такском получает дополнительный канал привлечения клиентов ЭПД через 1С, а электронное подписание глубже встраивается в рабочие процессы организаций.',
+        caveat: 'Интеграция в 1С-ЭПД не означает запуск новой услуги по выпуску КЭП. Влияние на объём выпуска сертификатов не подтверждено.',
+        sources: [
+          { label: 'Такском', href: 'https://taxcom.ru/baza-znaniy/perevozochnye-dokumenty/novosti/takskom-predlagaet-biznesu-gotovuyu-infrastrukturu-dlya-raboty-s-epd-v-1s/' },
+          { label: '1С', href: 'https://v8.1c.ru/static/obyazatelnye-elektronnye-perevozochnye-dokumenty-epd-s-01-09-2026/' }
+        ]
+      }
+    ],
+    positioningV2: {
+      positioning: {
+        text: 'Такском позиционирует свой УЦ как «один из ведущих коммерческих аккредитованных УЦ России». Наряду с розничным предложением развивает корпоративный выпуск и управление сертификатами.',
+        info: '«Один из ведущих» — публичное позиционирование самого Такском, а не подтверждённое место в независимом рейтинге УЦ.',
+        ariaLabel: 'Пояснение к заявлению о лидерстве Такском',
+        source: { href: 'https://taxcom.ru/centr/' }
+      },
+      value: {
+        text: 'Помощь с выбором и получением ЭП под конкретную задачу; для организаций — выпуск подписей сотрудникам без поездок в УЦ.',
+        source: { href: 'https://taxcom.ru/t-sign/' },
+        differentiation: 'Такском конкурирует в двух моделях: в рознице — охватом каналов продаж КЭП, в корпоративном сегменте — массовым выпуском и управлением сертификатами. Во втором случае значима встроенность решения в процессы клиента, а не только цена КЭП.'
+      },
+      segments: [
+        { title: 'Физлица и самозанятые', text: 'КЭП для госуслуг, сделок и электронных торгов.', source: { href: 'https://taxcom.ru/centr/ep-dlya-gosuslug-fizlica/' } },
+        { title: 'Руководители организаций и ИП', text: 'Сопровождение получения КЭП УЦ ФНС через доверенных лиц — УЦ «Основание» и «Росэлторг».', source: { href: 'https://taxcom.ru/centr/ep-bez-posesheniya-fns/' } },
+        { title: 'Сотрудники организаций', text: 'КЭП физлица и МЧД для работы от имени организации.', sources: [{ href: 'https://taxcom.ru/t-sign/' }, { href: 'https://taxcom.ru/upload/price/price_all.pdf' }] },
+        { title: 'Организации с массовым выпуском', text: 'Массовый выпуск ЭП и управление сертификатами через ТУС и API УЦ.', source: { href: 'https://taxcom.ru/centr/korporativnye-resheniya-taxcom/' } }
+      ],
+      additionalSegments: [
+        { title: 'Государственные учреждения, министерства и ведомства', text: 'Корпоративное управление электронными подписями и полномочиями сотрудников.', source: { href: 'https://taxcom.ru/centr/korporativnye-resheniya-taxcom/' } }
+      ],
+      scenarios: [
+        { title: 'Электронные торги', text: 'Специализированные сертификаты для отдельных электронных площадок и универсальный вариант для работы на нескольких ЭТП.', source: { href: 'https://taxcom.ru/centr/elektronnye-torgi/' } },
+        { title: 'Таможенное оформление', text: 'Отдельные предложения «Зелёный коридор» и «Зелёный коридор + Альта-Софт» для взаимодействия с ФТС и таможенными системами.', source: { href: 'https://taxcom.ru/centr/dlya-tamozhni/' } },
+        { title: 'ЕГАИС', text: 'Специализированная КЭП для работы с алкогольной ЕГАИС.', source: { href: 'https://taxcom.ru/upload/price/price_all.pdf' } }
+      ],
+      advantages: [
+        { title: 'Быстрое оформление', text: 'Срочный выпуск ЭП от 30 минут при оплате онлайн.', source: { href: 'https://taxcom.ru/centr/elektronnye-torgi/' } },
+        { title: 'Без посещения налоговой', text: 'Получение КЭП ФНС через офисы доверенных лиц без визита в инспекцию.', source: { href: 'https://taxcom.ru/centr/ep-bez-posesheniya-fns/' } },
+        { title: 'Выпуск ЭП в офисе клиента', text: 'ТУС позволяет организовать оформление подписей сотрудников через администратора организации.', source: { href: 'https://taxcom.ru/centr/upravlenie-elektronnymi-podpisyami/' } },
+        { title: 'Централизованное управление', text: 'Корпоративные сервисы обеспечивают учёт, перевыпуск и отзыв ЭП, работу с МЧД.', source: { href: 'https://taxcom.ru/centr/upravlenie-elektronnymi-podpisyami/' } }
+      ],
+      trust: [
+        { value: '20+ лет', label: 'выдачи электронных подписей', source: { href: 'https://taxcom.ru/centr/prodlenie-ecp-fns-bez-poseshcheniya-nalogovoj/' } },
+        { value: '1 500+', label: 'организаций с внедрёнными корпоративными решениями', source: { href: 'https://taxcom.ru/centr/korporativnye-resheniya-taxcom/' } },
+        { value: '1 млн+', label: 'организаций доверяют Такском', info: 'Публичный показатель Такском. Методика подсчёта и доля клиентов непосредственно УЦ не раскрыты.', source: { href: 'https://taxcom.ru/centr/' } },
+        { value: '2021', label: 'первым получил аккредитацию по новым требованиям 63-ФЗ', info: 'Историческое первенство по заявлению Такском, а не текущая рыночная позиция.', source: { href: 'https://taxcom.ru/centr/' } }
+      ],
+      clients: {
+        label: 'Нам доверяют',
+        text: 'Группа ЛСР · HeadHunter · ТЕХНОНИКОЛЬ · Металл Профиль · ХК СКА',
+        items: [
+          { name: 'Группа ЛСР', product: 'Такском — Управление Сертификатами (ТУС)', source: { href: 'https://taxcom.ru/centr/upravlenie-elektronnymi-podpisyami/' } },
+          { name: 'HeadHunter', product: 'Такском — Управление Сертификатами (ТУС)', source: { href: 'https://taxcom.ru/centr/upravlenie-elektronnymi-podpisyami/' } },
+          { name: 'ТЕХНОНИКОЛЬ', product: 'Такском — Управление Сертификатами (ТУС)', period: 'апрель 2020', source: { href: 'https://taxcom.ru/baza-znaniy/elektronnaya-podpis/stati/administriruyte-vypusk-elektronnykh-podpisey-vnutri-kompanii/' } },
+          { name: 'Металл Профиль', product: 'Такском — Управление Сертификатами (ТУС)', period: 'апрель 2020', source: { href: 'https://taxcom.ru/baza-znaniy/elektronnaya-podpis/stati/administriruyte-vypusk-elektronnykh-podpisey-vnutri-kompanii/' } },
+          { name: 'ХК СКА', product: 'Такском — Управление Сертификатами (ТУС)', period: 'апрель 2020', source: { href: 'https://taxcom.ru/baza-znaniy/elektronnaya-podpis/stati/administriruyte-vypusk-elektronnykh-podpisey-vnutri-kompanii/' } }
+        ]
+      }
+    },
+    productsV2: {
+      baseNoteEmbedded: {
+        before: 'Цены по прейскуранту от 03.08.2026 для региональных офисов и представителей, кроме Москвы и Московской области. Данные с ',
+        linkText: 'сайта Такском',
+        after: '.',
+        source: { href: 'https://taxcom.ru/upload/price/price_all.pdf' }
+      },
+      baseOffers: [
+        { role: 'Руководитель / ИП', price: '3 950 ₽', meta: '2 варианта', detailLabel: 'Вариант', tariffs: [
+          { name: 'Первичное получение', price: '3 950 ₽', includes: ['Сопровождение оформления КЭП ФНС через доверенное лицо'] },
+          { name: 'Удалённый перевыпуск', price: '3 950 ₽', includes: ['Сопровождение перевыпуска КЭП ФНС без посещения инспекции'] }
+        ] },
+        { role: 'Сотрудник', price: '3 000 ₽', meta: '3 варианта', detailLabel: 'Вариант', tariffs: [
+          { name: 'Базовая КЭП', price: '3 000 ₽', includes: ['КЭП физического лица для сотрудника'] },
+          { name: 'С КриптоПро CSP', price: '3 950 ₽', includes: ['КЭП сотрудника', 'лицензия КриптоПро CSP'] },
+          { name: 'Для мобильных приложений', price: '4 000 ₽', includes: ['ЭП для корпоративного ЭДО', 'использование Рутокен 3.0 NFC'] }
+        ] },
+        { role: 'Физлицо', price: '2 000 ₽', meta: '3 варианта', detailLabel: 'Вариант', tariffs: [
+          { name: 'Стандартная КЭП', price: '2 000 ₽', includes: ['Срок действия 1 год'] },
+          { name: 'Экспресс', price: '1 750 ₽', includes: ['Срок действия 3 месяца'] },
+          { name: 'С КриптоПро CSP', price: '2 950 ₽', includes: ['КЭП на 1 год', 'лицензия КриптоПро CSP'] }
+        ] }
+      ],
+      otherOffers: [
+        { title: 'Управление сертификатами (ТУС)', price: 'Стоимость: по запросу.', description: 'Корпоративное решение для выпуска ЭП сотрудникам в офисе организации, учёта сертификатов, перевыпуска и отзыва. Для компаний со штатом от 50 человек.', source: { href: 'https://taxcom.ru/centr/upravlenie-elektronnymi-podpisyami/' } },
+        { title: 'API УЦ', price: 'Стоимость: по запросу.', description: 'Интеграция операций с электронными подписями в корпоративные информационные системы. Для организаций от 200 сотрудников с собственной учётной системой.', source: { href: 'https://taxcom.ru/centr/korporativnye-resheniya-taxcom/' } },
+        { title: 'Управление доверенностями', price: 'Стоимость: от 1 500 ₽ в год', description: 'Сервис создания, регистрации, продления и отзыва МЧД с пакетными лицензиями и отдельным API.', meta: '9 пакетов + API', detailLabel: 'Пакет', source: { href: 'https://taxcom.ru/upload/price/price_all.pdf' }, tariffs: [
+          { name: '1 МЧД', price: '1 500 ₽', includes: ['Лицензия на 1 год'] },
+          { name: '2 МЧД', price: '2 500 ₽', includes: ['Лицензия на 1 год'] },
+          { name: '5 МЧД', price: '5 000 ₽', includes: ['Лицензия на 1 год'] },
+          { name: '10 МЧД', price: '8 000 ₽', includes: ['Лицензия на 1 год'] },
+          { name: '25 МЧД', price: '17 000 ₽', includes: ['Лицензия на 1 год'] },
+          { name: '50 МЧД', price: '30 000 ₽', includes: ['Лицензия на 1 год'] },
+          { name: '75 МЧД', price: '33 000 ₽', includes: ['Лицензия на 1 год'] },
+          { name: '100 МЧД', price: '38 000 ₽', includes: ['Лицензия на 1 год'] },
+          { name: 'Безлимит МЧД', price: '85 000 ₽', includes: ['Лицензия на 1 год'] },
+          { name: 'API управления доверенностями', price: '90 000 ₽', includes: ['Лицензия на 1 год'] }
+        ] }
+      ],
+      addonsTitle: 'СКЗИ и носители',
+      addons: [
+        { title: 'КриптоПро CSP', price: '1 850 ₽', condition: 'Лицензия на 1 год' },
+        { title: 'Рутокен Lite', price: '2 250 ₽', condition: 'Для подписания требуется программное СКЗИ' },
+        { title: 'Рутокен ЭЦП 3.0', price: '3 000 ₽', condition: 'Подпись формируется на самом носителе' },
+        { title: 'Рутокен ЭЦП 3.0 NFC', price: '3 900 ₽', condition: 'Поддержка мобильного подписания через NFC' }
+      ],
+      addonsTableNote: 'Цены на носители ориентировочные. Окончательная стоимость указывается в счёте при заказе.',
+      promotionsEmptyNote: 'На дату среза публичные акции и специальные предложения по КЭП не найдены.',
+      promotionsCheck: { checkedAt: 'октябрь 2026', sources: [{ href: 'https://taxcom.ru/about/promo/' }] },
+      analysis: 'Модель монетизации сочетает базовые КЭП, специализированные сертификаты, платное сопровождение получения КЭП ФНС и самостоятельные корпоративные решения. Дополнительные источники выручки — лицензии, МЧД и услуги настройки.'
+    },
+    salesV2: {
+      purchaseModel: [
+        { label: 'Первичный выпуск', value: 'Гибридный', note: 'Онлайн-заявка или менеджер; первичное получение требует идентификации. Полностью дистанционный выпуск для нового клиента не подтверждён.' },
+        { label: 'Продление', value: 'Онлайн', note: 'Без визита при действующей ЭП и неизменных данных. Для КЭП ФНС доступно сопровождение дистанционного перевыпуска.' },
+        { label: 'Оплата', value: 'По счёту · Онлайн', note: 'По счёту, банковской картой или платёжной ссылке от менеджера.' }
+      ],
+      channels: ['Прямые продажи', 'Партнёрский канал', 'Реферальное привлечение'],
+      partnerModel: {
+        label: 'Партнерская модель',
+        value: 'Официальные представители · Реферальная программа',
+        note: 'Партнёрам — 875 ₽ за привлечённого клиента по ЭП; физлицам по реферальной программе — 20% стоимости ЭП без НДС. Продажу и обслуживание выполняет Такском.'
+      },
+      analysis: 'Такском обеспечивает охват через прямые, партнёрские и реферальные продажи, но сквозная самостоятельная онлайн-покупка не подтверждена. Первичный выпуск остаётся гибридным, несмотря на возможность онлайн-заявки и удалённой оплаты.',
+      sources: [
+        { href: 'https://taxcom.ru/about/partners/' },
+        { href: 'https://taxcom.ru/about/partners/referal/' },
+        { href: 'https://taxcom.ru/t-sign/' },
+        { href: 'https://taxcom.ru/centr/ep-bez-posesheniya-fns/' },
+        { href: 'https://taxcom.ru/centr/prodlenie-ecp-fns-bez-poseshcheniya-nalogovoj/' },
+        { name: 'КЭП дневник покупки', internal: true }
+      ]
+    },
+    functionalityV2: {
+      user: {
+        personalAccount: {
+          status: 'conditional',
+          description: 'Просмотр списка сертификатов и переход к перевыпуску через «Мастер выпуска». Другие самостоятельные операции не подтверждены.',
+          sources: [
+            { href: 'https://lk.taxcom.ru/Content/Instruct/2_1_1_4___priv_cert_________print.htm' },
+            { href: 'https://taxcom.ru/centr/obn-el-pdps/' }
+          ]
+        },
+        remoteScenarios: {
+          status: 'conditional',
+          description: 'Перевыпуск без визита при действующей ЭП и неизменных данных. Дистанционный первичный выпуск для нового клиента не подтверждён.',
+          sources: [{ href: 'https://taxcom.ru/centr/prodlenie-ecp-fns-bez-poseshcheniya-nalogovoj/' }]
+        },
+        mobileSignature: {
+          status: 'conditional',
+          description: 'Подписание документов в «Такском-Файлере» со смартфона с NFC-токеном «Рутокен ЭЦП 3.0 NFC». Другие приложения не поддерживаются.',
+          sources: [
+            { href: 'https://taxcom.ru/support/etoken/' },
+            { href: 'https://taxcom.ru/dokumentooborot/fajler/' }
+          ]
+        }
+      },
+      organization: {
+        certificateManagement: {
+          status: 'available',
+          solutionName: 'ТУС',
+          description: 'Выпуск ЭП сотрудникам в офисе через администратора, учёт сертификатов, контроль сроков и отзыв.',
+          sources: [{ href: 'https://taxcom.ru/centr/upravlenie-elektronnymi-podpisyami/' }]
+        },
+        apiIntegrations: {
+          status: 'conditional',
+          solutionName: 'API УЦ',
+          description: 'Интеграция процессов выпуска и управления ЭП с корпоративной системой. Решение для компаний от 200 сотрудников.',
+          sources: [{ href: 'https://taxcom.ru/centr/korporativnye-resheniya-taxcom/' }]
+        },
+        mchd: {
+          status: 'available',
+          solutionName: 'Управление доверенностями',
+          description: 'Создание, подписание, регистрация и отзыв МЧД, контроль статусов. Для изменения зарегистрированной в ФНС МЧД создаётся новая.',
+          sources: [
+            { href: 'https://taxcom.ru/support/sozdanie-mchd/' },
+            { href: 'https://taxcom.ru/support/registratsiya-mchd-v-fns/' },
+            { href: 'https://taxcom.ru/support/kak-izmenit-zaregistrirovannuyu-v-fns-mchd/' }
+          ]
+        }
+      },
+      focus: 'Главный акцент — управление выпуском ЭП внутри организации и интеграция с её системами; мобильное подписание остаётся ограниченным сценарием для «Файлера».'
+    },
+    journeyV2: {
+      researchContext: {
+        scenario: 'Предпокупочная консультация по КЭП сотрудника',
+        period: 'апрель 2026',
+        status: 'Контрольная покупка не проводилась',
+        statusLabel: 'Путь не проверен',
+        statusTone: 'unverified',
+        source: 'Внутренний документ «КЭП дневник покупки»'
+      },
+      journeyStages: []
+    },
+    presenceV2: {
+      asOf: '2026-10-13',
+      showAllEvents: true,
+      events: [
+        {
+          date: '22–23 сен 2026',
+          eventDate: '2026-09-22',
+          status: 'СПИКЕР',
+          title: '«ТрансЛогистика Санкт-Петербург»',
+          description: 'Представил кейсы сквозного обмена ЭПД между участниками перевозки, включая распределение ролей, подписание документов и интеграцию систем.',
+          source: { label: 'Такском — «ТрансЛогистика Санкт-Петербург»', href: 'https://taxcom.ru/baza-znaniy/perevozochnye-dokumenty/novosti/takskom-podelilsya-keysami-perekhoda-na-epd-na-translogistike-sanktpeterburg/' }
+        },
+        {
+          date: '15 июл 2026',
+          eventDate: '2026-07-15',
+          status: 'СПИКЕР',
+          title: '«Вебинар Минцифры о „Госключе“ и ЭПД»',
+          description: 'Представил опыт внедрения электронных путевых листов и применения «Госключа» для подписания перевозочных документов с мобильных устройств.',
+          source: { label: 'Такском — вебинар Минцифры', href: 'https://taxcom.ru/baza-znaniy/perevozochnye-dokumenty/novosti/ekspert-takskom-predstavil-praktiku-vnedreniya-elektronnykh-perevozochnykh-dokumentov-na-vebinare-mi/' }
+        },
+        {
+          date: '25 июн 2026',
+          eventDate: '2026-06-25',
+          status: 'СПИКЕР',
+          title: '«Заседание ТПП Ростовской области по ЭПД»',
+          description: 'Представил рекомендации по внедрению ЭПД, подготовке к новым требованиям и организации подписания транспортных документов.',
+          source: { label: 'Такском — заседание ТПП Ростовской области', href: 'https://taxcom.ru/baza-znaniy/perevozochnye-dokumenty/novosti/takskom-rasskazal-o-gotovnosti-biznesa-k-perekhodu-na-epd-na-zasedanii-tpp-rostovskoy-oblasti/' },
+          additionalSources: [{ label: 'ТПП Ростовской области', href: 'https://rostov.tpprf.ru/ru/news/610469/' }]
+        }
+      ],
+      reputation: {
+        rating: '≈4,6 / 5',
+        ratingsCount: '2 350 оценок · ≥867 текстовых отзывов',
+        ratingTooltip: 'Средневзвешенный рейтинг 27 найденных наборов оценок Яндекс Карт и 2ГИС: 20 адресов в 18 городах, октябрь 2026. Учитываются точки с услугами ЭП, включая партнёрские. Оценки относятся к разным услугам; выборка может быть неполной.',
+        complaintsState: 'identified',
+        complaintThemes: [
+          {
+            title: 'Продление и перевыпуск',
+            text: 'Клиенты сообщают о технических ошибках и задержках перевыпуска, иногда с истечением срока действующего сертификата.',
+            confirmedEpisodes: 5,
+            sources: [
+              { href: 'https://yandex.com/maps/org/takskom/104679415573/reviews/' },
+              { href: 'https://2gis.ru/barnaul/firm/70000001062814151/tab/reviews' },
+              { href: 'https://2gis.ru/spb/firm/5348552838732135/tab/reviews' }
+            ]
+          },
+          {
+            title: 'Тарифы и комплектность',
+            text: 'В отзывах отмечают неясные различия комплектов с КриптоПро и без него, неподходящий тип подписи и дополнительные расходы.',
+            confirmedEpisodes: 4,
+            sources: [
+              { href: 'https://yandex.com/maps/org/takskom/104679415573/reviews/' },
+              { href: 'https://2gis.ru/spb/firm/5348552838732135/tab/reviews' },
+              { href: 'https://2gis.ru/perm/firm/70000001055974918/tab/reviews' }
+            ]
+          },
+          {
+            title: 'Поддержка и коммуникация',
+            text: 'Встречаются жалобы на трудности получения помощи с сертификатом и носителем и необходимость повторных обращений к специалистам.',
+            confirmedEpisodes: 2,
+            sources: [{ href: 'https://yandex.com/maps/org/takskom/104679415573/reviews/' }]
+          },
+          {
+            title: 'Выпуск и ожидание',
+            text: 'Клиенты описывают ожидание в очереди и затянувшееся первичное оформление электронной подписи.',
+            confirmedEpisodes: 2,
+            sources: [{ href: 'https://yandex.com/maps/org/takskom/104679415573/reviews/' }]
+          }
+        ]
+      },
+      publicExperts: [
+        {
+          name: 'Сергей Жуков',
+          position: 'Руководитель службы проектных и интеграционных решений · внедрение ЭПД, электронных путевых листов и мобильного подписания.',
+          order: 1,
+          source: { href: 'https://taxcom.ru/baza-znaniy/perevozochnye-dokumenty/novosti/ekspert-takskom-predstavil-praktiku-vnedreniya-elektronnykh-perevozochnykh-dokumentov-na-vebinare-mi/' }
+        },
+        {
+          name: 'Ростислав Минаев',
+          position: 'Ведущий специалист направления внедрения ЭПД · корпоративные интеграции, роли подписантов и сквозной обмен перевозочными документами.',
+          order: 2,
+          source: { href: 'https://taxcom.ru/baza-znaniy/perevozochnye-dokumenty/novosti/takskom-podelilsya-keysami-perekhoda-na-epd-na-translogistike-sanktpeterburg/' }
+        },
+        {
+          name: 'Олег Максюта',
+          position: 'Руководитель Западного дивизиона Такском · внедрение ЭПД, юридически значимый документооборот и подписание документов.',
+          order: 3,
+          source: { href: 'https://taxcom.ru/baza-znaniy/perevozochnye-dokumenty/novosti/takskom-rasskazal-o-gotovnosti-biznesa-k-perekhodu-na-epd-na-zasedanii-tpp-rostovskoy-oblasti/' }
+        }
+      ],
+      analysis: 'Публичные выступления Такском посвящены ЭПД и сценариям электронного подписания. Найденные центры имеют рейтинг ≈4,6/5 по разным услугам; в исследованных отзывах о КЭП повторяются жалобы на продление и комплектацию, но распространённость проблем не установлена.'
+    },
+    methodologyV2: {
+      reading: [
+        'Стоимость КЭП руководителя или ИП у Такском — услуга сопровождения получения сертификата УЦ ФНС через доверенных лиц, а не цена выпуска сертификата самим Такском.',
+        'Доступность онлайн-заявки, удалённого перевыпуска и других цифровых операций не подтверждает полностью самостоятельную покупку. Контрольная покупка Такском не проводилась.'
+      ],
+      sources: [
+        { name: 'Внутренний документ «Конкурентный анализ КЭП»', links: [{ label: 'Google Sheets ↗', href: 'https://docs.google.com/spreadsheets/d/1DH1GR1PkLCfFp8jVYk-sDcFaSCtdHBwrp1JfqmmMwoE/edit?gid=0#gid=0' }] },
+        { name: 'Внутренний документ «КЭП дневник покупки»', links: [{ label: 'Google Sheets ↗', href: 'https://docs.google.com/spreadsheets/d/1mQyQpnhwI7PVCHVHnA_pJ2r-7yOJ5SZf_2kloaZg1d4/edit?gid=444945529#gid=444945529' }] },
+        { name: 'Удостоверяющий центр Такском', links: [{ label: 'Сайт Такском ↗', href: 'https://taxcom.ru/centr/' }] },
+        { name: 'ФНС России — доверенные лица УЦ ФНС', links: [{ label: 'ФНС России ↗', href: 'https://www.nalog.gov.ru/rn77/related_activities/ucfns/dlucfns/' }] },
+        { name: 'Прейскурант удостоверяющего центра Такском', links: [{ label: 'Прейскурант ↗', href: 'https://taxcom.ru/upload/price/price_all.pdf' }] },
+        { name: 'Корпоративные решения и МЧД Такском', links: [
+          { label: 'Корпоративные решения ↗', href: 'https://taxcom.ru/centr/korporativnye-resheniya-taxcom/' },
+          { label: 'Управление сертификатами ↗', href: 'https://taxcom.ru/centr/upravlenie-elektronnymi-podpisyami/' },
+          { label: 'Управление доверенностями ↗', href: 'https://taxcom.ru/centr/taxcom-mchd-doverennost/' }
+        ] },
+        { name: 'Выпуск, продление и мобильная ЭП', links: [
+          { label: 'Перевыпуск ЭП ↗', href: 'https://taxcom.ru/centr/obn-el-pdps/' },
+          { label: 'КЭП ФНС без визита ↗', href: 'https://taxcom.ru/centr/prodlenie-ecp-fns-bez-poseshcheniya-nalogovoj/' },
+          { label: 'Мобильное подписание ↗', href: 'https://taxcom.ru/support/etoken/' },
+          { label: 'Такском-Файлер ↗', href: 'https://taxcom.ru/dokumentooborot/fajler/' }
+        ] },
+        { name: 'Партнёрские программы Такском', links: [
+          { label: 'Партнёры ↗', href: 'https://taxcom.ru/about/partners/' },
+          { label: 'Реферальная программа ↗', href: 'https://taxcom.ru/about/partners/referal/' }
+        ] },
+        { name: 'Профессиональные мероприятия и представители', links: [
+          { label: 'ТрансЛогистика ↗', href: 'https://taxcom.ru/baza-znaniy/perevozochnye-dokumenty/novosti/takskom-podelilsya-keysami-perekhoda-na-epd-na-translogistike-sanktpeterburg/' },
+          { label: 'Минцифры ↗', href: 'https://taxcom.ru/baza-znaniy/perevozochnye-dokumenty/novosti/ekspert-takskom-predstavil-praktiku-vnedreniya-elektronnykh-perevozochnykh-dokumentov-na-vebinare-mi/' },
+          { label: 'ТПП Ростовской области ↗', href: 'https://taxcom.ru/baza-znaniy/perevozochnye-dokumenty/novosti/takskom-rasskazal-o-gotovnosti-biznesa-k-perekhodu-na-epd-na-zasedanii-tpp-rostovskoy-oblasti/' }
+        ] },
+        { name: 'Публичные отзывы Такском — примеры исследованных карточек', links: [
+          { label: 'Яндекс Карты ↗', href: 'https://yandex.com/maps/org/takskom/104679415573/reviews/' },
+          { label: '2ГИС, Санкт-Петербург ↗', href: 'https://2gis.ru/spb/firm/5348552838732135/tab/reviews' },
+          { label: '2ГИС, Пермь ↗', href: 'https://2gis.ru/perm/firm/70000001055974918/tab/reviews' }
+        ] },
+        { name: 'Оформление электронной подписи Такском', links: [{ label: 'Такском ↗', href: 'https://taxcom.ru/t-sign/' }] },
+        { name: 'Акции и специальные предложения Такском', links: [{ label: 'Такском ↗', href: 'https://taxcom.ru/about/promo/' }] },
+        { name: 'Такском и 1С-ЭПД', links: [
+          { label: 'Такском ↗', href: 'https://taxcom.ru/baza-znaniy/perevozochnye-dokumenty/novosti/takskom-predlagaet-biznesu-gotovuyu-infrastrukturu-dlya-raboty-s-epd-v-1s/' },
+          { label: '1С ↗', href: 'https://v8.1c.ru/static/obyazatelnye-elektronnye-perevozochnye-dokumenty-epd-s-01-09-2026/' }
+        ] },
+        { name: 'Соглашение Такском и Минцифры по «Госключу»', links: [
+          { label: 'РБК Компании ↗', href: 'https://companies.rbc.ru/news/uzd3ME7YRU/mintsifryi-i-takskom-dogovorilis-o-sovmestnoj-rabote/' },
+          { label: 'Такском ↗', href: 'https://taxcom.ru/baza-znaniy/elektronnyy-dokumentooborot/novosti/gosklyuch-dlya-biznesa-mintsifry-i-takskom-dogovorilis-o-sovmestnoy-rabote/' }
+        ] },
+        { name: 'Бухгалтерская отчётность ООО «Такском»', links: [{ label: 'ГИР БО ФНС ↗', href: 'https://bo.nalog.gov.ru/organizations-card/6624212' }] }
+      ]
+    },
     marketPosition: [
       { label: 'Клиентская база компании', value: '2,5+ млн', note: 'за время работы; не только УЦ' },
       { label: 'Партнёрская сеть', value: '2 600 агентов', note: '2025' },
@@ -921,7 +1313,6 @@ export const competitors = {
       renewal: 'Корпоративное продление предусмотрено; массовый self-service не подтверждён.',
       summary: 'Дистрибуция и реферальная механика развиты лучше, чем доказательная база по первичному self-service.'
     },
-    journey: ['Контрольная закупка не проводилась.', 'Телефонная консультация получена сразу.', 'Полный путь от заявки до выпуска фактически не проверен.'],
     product: {
       capabilities: ['ТУС и АИСТ для корпоративного управления', 'МЧД и API', 'Интеграции с 1С и ЭДО', 'Мобильная ЭП'],
       differentiators: ['Рутокен 3.0 NFC в мобильном «Такском-Файлере»', 'Реферальная программа с личным кабинетом', 'Сильная 1С-дистрибуция'],
@@ -935,7 +1326,6 @@ export const competitors = {
       limitation: 'Бесплатная настройка рабочего места для торгов не предоставляется.'
     },
     reputation: { rating: '4,2–4,8', note: 'московские офисы; по другим точкам различается', topics: 'Задержки до 2–3 недель, возвраты для физлиц, очереди и переадресация между сотрудниками.' },
-    mchd: { requested: '372 321', asOf: '21.06.2026' },
     conclusions: [
       { title: 'Сила — в каналах и корпоративном контуре', fact: '2 600 агентов, 1С-интеграции, АИСТ, ТУС и реферальная программа.', meaning: 'Такском создаёт охват через дистрибуцию и управление жизненным циклом, а не только через витрину КЭП.' },
       { title: 'Self-service пока не доказан', fact: 'Есть онлайн-оформление и платёжная ссылка, но контрольной покупки нет.', meaning: 'Не стоит считать Такском полностью онлайн-конкурентом без проверки первичного сценария.' }
@@ -945,6 +1335,7 @@ export const competitors = {
   roseltorg: {
     slug: 'roseltorg',
     shortName: 'Росэлторг',
+    showInMenu: false,
     brandName: 'УЦ «Росэлторг»',
     checkedAt,
     profile: [
@@ -1012,6 +1403,7 @@ export const competitors = {
   itcom: {
     slug: 'itcom',
     shortName: 'ITCom',
+    showInMenu: false,
     brandName: 'УЦ ITCom',
     checkedAt,
     profile: [
@@ -1106,7 +1498,7 @@ export const competitors = {
         {
           label: 'Клиентская база',
           value: '>1,3 млн',
-          note: 'Октябрь 2026 · все клиенты экосистемы',
+          note: '2026 · все клиенты экосистемы',
           infoEmbedded: {
             before: 'Показатель относится ко всей экосистеме ГК «Астрал» и не равен числу клиентов УЦ «Калуга Астрал». Методика подсчета не раскрыта. Данные с ',
             linkText: 'официального сайта ГК «Астрал»',
@@ -1180,7 +1572,7 @@ export const competitors = {
       },
       segments: [
         { title: 'Физлица и самозанятые', text: 'КЭП для личных юридически значимых задач. Отдельное предложение для самозанятых не выделено.', source: { href: 'https://astral.ru/products/astral-et/' } },
-        { title: 'Руководители организаций и ИП', text: 'Получение КЭП УЦ ФНС через сервис Астрала, включая удалённый перевыпуск при соблюдении условий.', sourceNote: 'На официальной странице услуги доверенным лицом УЦ ФНС указан АО «Аналитический центр»; выпуск КЭП ФНС не приписывается непосредственно УЦ «Калуга Астрал».', source: { href: 'https://astral.ru/products/kep-v-fns/' } },
+        { title: 'Руководители организаций и ИП', text: 'КЭП ФНС через УЦ «Основание» (доверенное лицо ФНС). Астрал сопровождает оформление и предлагает удалённый перевыпуск.', sourceNote: 'На официальной странице услуги доверенным лицом УЦ ФНС указан АО «Аналитический центр»; выпуск КЭП ФНС не приписывается непосредственно УЦ «Калуга Астрал».', source: { href: 'https://astral.ru/products/kep-v-fns/' } },
         { title: 'Сотрудники организаций', text: 'КЭП физлица для работы от имени организации с использованием МЧД.', source: { href: 'https://astral.ru/products/astral-et/' } },
         { title: 'Организации с массовым выпуском', text: 'КЦР для массового выпуска ЭП сотрудникам и централизованного управления сертификатами.', source: { href: 'https://astral.ru/products/kcr/' } }
       ],
@@ -1377,7 +1769,7 @@ export const competitors = {
       reputation: {
         rating: '≈4,4 / 5',
         ratingsCount: '1 118 оценок · 536 текстовых отзывов',
-        ratingTooltip: 'Средневзвешенный рейтинг исследованных центров Астрала по Яндекс Картам и 2ГИС на октябрь 2026 года. Учтены шесть адресов в трёх городах. Оценки охватывают разные услуги, выборка неполная.',
+        ratingTooltip: 'Рейтинг рассчитан по оценкам центров Астрала на Яндекс Картах и 2ГИС (октябрь 2026). Учтены 8 наборов оценок по 6 адресам в 3 городах. Включены отзывы по всем услугам центров.',
         sample: { addresses: 6, datasets: 8, cities: ['Калуга', 'Москва', 'Новосибирск'], platforms: ['Яндекс Карты', '2ГИС'], period: 'октябрь 2026' },
         complaintsTitle: 'ТЕМЫ ЖАЛОБ',
         complaintsState: 'identified',

@@ -3,7 +3,7 @@ import { join } from 'node:path';
 
 const root = process.cwd();
 const dist = join(root, 'dist');
-const [main, market, competitors, xlsx, styles, osnovanieLogo, tenzorLogo] = await Promise.all([
+const [main, market, competitors, xlsx, styles, osnovanieLogo, tenzorLogo, taxcomLogo, astralLogo] = await Promise.all([
   readFile(join(dist, 'src', 'main.js'), 'utf8'),
   readFile(join(dist, 'src', 'data', 'market.js'), 'utf8'),
   readFile(join(dist, 'src', 'data', 'competitors.js'), 'utf8'),
@@ -11,6 +11,8 @@ const [main, market, competitors, xlsx, styles, osnovanieLogo, tenzorLogo] = awa
   readFile(join(dist, 'src', 'styles.css'), 'utf8'),
   readFile(join(dist, 'src', 'assets', 'competitors', 'osnovanie-normalized.png')),
   readFile(join(dist, 'src', 'assets', 'competitors', 'tenzor-normalized.png')),
+  readFile(join(dist, 'src', 'assets', 'competitors', 'taxcom.png')),
+  readFile(join(dist, 'src', 'assets', 'competitors', 'astral.png')),
 ]);
 
 const inlineModule = (source) => source
@@ -23,6 +25,8 @@ const inlineModule = (source) => source
 const script = `history.replaceState(null, '', '#market');\n${inlineModule(market)}\n${inlineModule(competitors)}\n${inlineModule(xlsx)}\n${inlineModule(main)}`
   .replaceAll('./src/assets/competitors/osnovanie-normalized.png', `data:image/png;base64,${osnovanieLogo.toString('base64')}`)
   .replaceAll('./src/assets/competitors/tenzor-normalized.png', `data:image/png;base64,${tenzorLogo.toString('base64')}`)
+  .replaceAll('./src/assets/competitors/taxcom.png', `data:image/png;base64,${taxcomLogo.toString('base64')}`)
+  .replaceAll('./src/assets/competitors/astral.png', `data:image/png;base64,${astralLogo.toString('base64')}`)
   .replace(/<\/script/gi, '<\\/script');
 
 const html = `<!doctype html>
