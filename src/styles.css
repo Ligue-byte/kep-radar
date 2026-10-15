@@ -534,6 +534,31 @@ footer { background: var(--navy); color: #dce7ed; padding: 28px max(24px, calc((
 .competitor-scale-grid small { display: block; margin-top: 8px; color: var(--muted); font-size: 13px; }
 .competitor-scale-grid a { color: var(--navy); }
 
+/* Kontur: internal product categories remain visually separate from market KPIs. */
+.kontur-category-heading { margin-top: 32px; }
+.kontur-category-heading .competitor-subheading { margin: 0 0 8px; }
+.kontur-category-heading > p, .kontur-category-source { margin: 0; color: var(--muted); font-size: 13px; }
+.kontur-category-legend { display: flex; flex-wrap: wrap; gap: 18px 28px; margin: 18px 0 16px; }
+.kontur-category-legend p { display: flex; align-items: flex-start; gap: 9px; margin: 0; color: var(--navy); font-size: 13px; }
+.kontur-category-legend i { width: 11px; height: 11px; flex: 0 0 auto; margin-top: 3px; background: var(--orange); }
+.kontur-category-legend i.fns { background: var(--competitor); }
+.kontur-category-legend b, .kontur-category-legend small { display: block; }
+.kontur-category-legend small { margin-top: 3px; color: var(--muted); }
+.kontur-category-chart { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; max-width: 900px; padding: 18px 18px 0; background: var(--soft); border-bottom: 1px solid var(--line); }
+.kontur-category-period { min-width: 0; }
+.kontur-category-bars { display: flex; align-items: end; justify-content: center; gap: 18px; height: 248px; }
+.kontur-category-bar { display: flex; flex: 1 1 0; flex-direction: column; justify-content: end; align-items: center; min-width: 0; height: 100%; gap: 8px; }
+.kontur-category-bar i { display: block; width: 100%; min-height: 4px; background: var(--orange); }
+.kontur-category-bar.fns i { background: var(--competitor); }
+.kontur-category-bar b { color: var(--navy); font-size: 12px; white-space: nowrap; }
+.kontur-category-period h4 { margin: 14px 0; color: var(--navy); text-align: center; font-size: 14px; }
+.kontur-category-source { margin-top: 10px; }
+.kontur-category-changes { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; margin-top: 18px; max-width: 900px; }
+.kontur-category-changes article { padding: 16px 18px; background: var(--competitor-soft); }
+.kontur-category-changes h4 { margin: 0 0 12px; color: var(--navy); font-size: 15px; }
+.kontur-category-changes p { display: flex; justify-content: space-between; gap: 12px; margin: 6px 0 0; color: var(--muted); font-size: 13px; }
+.kontur-category-changes b { color: var(--navy); white-space: nowrap; }
+
 /* Keep competitor card labels as legible as the corresponding Market cards. */
 .competitor-kpi p,
 .competitor-scale-grid p {

@@ -637,9 +637,12 @@ function renderPositioningV2(competitor) {
 
 function renderCompetitorProfileV2(competitor) {
   return `<div class="competitor-meta">${competitor.profile.map((item) => {
-    const isStatus = item.label === 'Доверенное лицо УЦ ФНС';
+    const isStatus = item.status || item.label === 'Доверенное лицо УЦ ФНС';
     const statusValue = isStatus && item.value === 'Да' ? 'Доверенное лицо УЦ ФНС' : isStatus && item.value === 'Нет' ? 'Не является доверенным лицом УЦ ФНС' : item.value;
-    return `<div class="${isStatus ? 'is-status' : ''}"><p>${esc(isStatus ? 'Статус' : item.label)}</p><strong>${item.href ? `<a href="${esc(item.href)}" target="_blank" rel="noreferrer">${esc(statusValue)} ↗</a>` : esc(statusValue)}</strong></div>`;
+    const value = item.href
+      ? `<a href="${esc(item.href)}" target="_blank" rel="noreferrer">${esc(statusValue)} ↗</a>`
+      : esc(statusValue).replace(/\n/g, '<br>');
+    return `<div class="${isStatus ? 'is-status' : ''}"><p>${esc(isStatus ? 'Статус' : item.label)}</p><strong>${value}</strong></div>`;
   }).join('')}</div>`;
 }
 
@@ -658,6 +661,37 @@ function renderCompetitorMarketPositionV2(competitor) {
   const kpisMarkup = data.kpis.map((item, index) => `<article class="competitor-kpi ${index === 0 ? 'is-primary' : ''}"><p>${textWithInfo(item.label, item.info ? info(item.info, item.label) : '')}</p><strong>${esc(item.value)}</strong><small>${esc(item.note)}</small></article>`).join('');
   const growthMarkup = data.growth.map((item) => `<div class="growth-row ${esc(item.id)}"><p>${esc(item.label)}</p><div><i style="width:${item.value / maxGrowth * 100}%"></i></div><b>${esc(item.display)}</b></div>`).join('');
   return section('РЫНОЧНАЯ ПОЗИЦИЯ', 'Масштаб и динамика', `<div class="competitor-period">Сравнение: ${esc(data.period)}</div><div class="competitor-kpi-grid">${kpisMarkup}</div><div class="competitor-growth"><h3>Темпы роста выпуска</h3><div class="growth-chart">${growthMarkup}</div></div>${renderRadarAnalysis(data.conclusion)}<h3 class="competitor-subheading">Другие показатели масштаба</h3><div class="competitor-scale-grid competitor-scale-grid-${scaleCount}">${scaleMarkup}</div>`);
+}
+
+function renderKonturCategories(data) {
+  const maxValue = Math.max(...data.series.flatMap((series) => series.values));
+  const legend = data.series.map((series) => `<p><i class="${esc(series.id)}"></i><span><b>${esc(series.label)}</b><small>${esc(series.description)}</small></span></p>`).join('');
+  const columns = data.periods.map((period, periodIndex) => `<article class="kontur-category-period"><div class="kontur-category-bars">${data.series.map((series) => {
+    const value = series.values[periodIndex];
+    const height = Math.max(8, value / maxValue * 100);
+    return `<div class="kontur-category-bar ${esc(series.id)}" title="${esc(series.label)} — ${value.toLocaleString('ru-RU')}"><i style="height:${height}%"></i><b>${value.toLocaleString('ru-RU')}</b></div>`;
+  }).join('')}</div><h4>${esc(period)}</h4></article>`).join('');
+  const changes = data.series.map((series) => `<article><h4>${esc(series.label)}</h4><p><span>II кв. к I кв.</span><b>${esc(series.changes[1])}</b></p><p><span>III кв. ко II кв.</span><b>${esc(series.changes[2])}</b></p></article>`).join('');
+  return `<div class="kontur-category-heading"><h3 class="competitor-subheading">${textWithInfo(data.title, info(data.tooltip, data.title), 'title-info-tail')}</h3><p>${esc(data.caption)}</p></div><div class="kontur-category-legend">${legend}</div><div class="kontur-category-chart" role="img" aria-label="Поквартальная динамика КЭП физлиц и КЭП ФНС за 2026 год">${columns}</div><p class="kontur-category-source">${esc(data.sourceNote)}</p><div class="kontur-category-changes">${changes}</div>${renderRadarAnalysis(data.conclusion)}`;
+}
+
+function renderKonturMarketPosition() {
+  const data = kontur.marketComparison;
+  const maxGrowth = Math.max(...data.growth.map((item) => item.value));
+  const kpis = data.kpis.map((item, index) => `<article class="competitor-kpi ${index === 0 ? 'is-primary' : ''}"><p>${esc(item.label)}</p><strong>${esc(item.value)}</strong><small>${esc(item.note)}</small></article>`).join('');
+  const growth = data.growth.map((item) => `<div class="growth-row ${esc(item.id)}"><p>${esc(item.label)}</p><div><i style="width:${item.value / maxGrowth * 100}%"></i></div><b>${esc(item.display)}</b></div>`).join('');
+  const scale = data.scale.map((item) => `<article><p>${textWithInfo(item.label, infoWithSource(item.info, item.source, item.label))}</p><strong>${esc(item.value)}</strong><small>${esc(item.note)}</small></article>`).join('');
+  return section('РЫНОЧНАЯ ПОЗИЦИЯ', 'Масштаб и динамика', `<div class="competitor-period">Сравнение: ${esc(data.period)}</div><div class="competitor-kpi-grid">${kpis}</div><div class="competitor-growth"><h3>Темпы роста выпуска</h3><div class="growth-chart">${growth}</div></div>${renderRadarAnalysis(data.conclusion)}${renderKonturCategories(data.categories)}<h3 class="competitor-subheading">Другие показатели масштаба</h3><div class="competitor-scale-grid competitor-scale-grid-1">${scale}</div>`);
+}
+
+function renderKontur() {
+  return layout(`<div class="competitor-page kontur-page">
+    <section class="hero compact competitor-hero-v2">
+      <a class="back" href="#market">← К обзору рынка</a><div class="competitor-hero-main"><p class="eyebrow">${esc(kontur.hero.eyebrow)}</p><div class="competitor-hero-title-row"><h1>${esc(kontur.brandName)}</h1>${renderCompetitorLogo(kontur.logo)}</div><p class="lead">${esc(kontur.hero.summary)}</p></div>
+      ${renderCompetitorProfileV2(kontur)}
+    </section>
+    ${renderKonturMarketPosition()}
+  </div>`, 'kontur');
 }
 
 function renderRadarAnalysis(text, className = '') {
@@ -795,6 +829,7 @@ function render(resetScroll = false) {
   if (resetScroll) window.scrollTo(0, 0);
   const route = location.hash.replace(/^#/, '') || 'market';
   const [, slug] = route.split('/');
+  if (route === 'kontur') return renderKontur();
   if (route.startsWith('competitor/') && competitors[slug]) return renderCompetitor(competitors[slug]);
   renderMarket();
 }
