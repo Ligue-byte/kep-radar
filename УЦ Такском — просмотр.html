@@ -407,7 +407,6 @@ footer { background: var(--navy); color: #dce7ed; padding: 28px max(24px, calc((
   .hero { padding-top: 58px; }
   .competitor-grid, .three-column, .two-column, .commercial-strip, .profile-grid, .facts, .mchd-columns, .reputation, .product-card-grid-2, .product-card-grid-3, .promo-grid-2, .promo-grid-3 { grid-template-columns: 1fr; }
   .group-cards, .demographics, .event-grid, .mchd-group, .competitor-kpi-grid, .competitor-scale-grid, .positioning-segments, .positioning-scenarios, .positioning-trust, .positioning-proof-grid { grid-template-columns:1fr; }.hero-metrics { grid-template-columns:1fr; }.mchd-row { grid-template-columns:22px minmax(100px, 1fr) minmax(60px, 1fr) 72px 48px; gap:6px; }.mchd-row p, .mchd-row b, .mchd-share { font-size:11px; }.stacked-chart { grid-template-columns:1fr; }.driver-note { grid-column:auto; }
-  .positioning-additional-segments-1 article { grid-template-columns: 1fr; gap: 7px; }
   .market-hero { padding-top:42px; gap:32px; }.position-level.commercial { width:92%; margin-left:4%; }.position-level.group { width:84%; margin-left:8%; }
   .mchd-summary { align-items: flex-start; flex-wrap: wrap; }
   .mchd-summary p { flex-basis: 100%; }
@@ -569,6 +568,10 @@ footer { background: var(--navy); color: #dce7ed; padding: 28px max(24px, calc((
 .positioning-segments-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 .positioning-segments-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 .positioning-segments-4 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.positioning-segments-balanced { grid-template-columns: repeat(6, minmax(0, 1fr)); }
+.positioning-segments-balanced > article { grid-column: span 2; }
+.positioning-segments-balanced.positioning-segments-remainder-1 > article:last-child { grid-column: 1 / -1; }
+.positioning-segments-balanced.positioning-segments-remainder-2 > article:nth-last-child(-n + 2) { grid-column: span 3; }
 .positioning-segments article { display: flex; flex-direction: column; padding: 18px 20px; background: white; border: 1px solid var(--line); border-top: 3px solid var(--competitor); }
 .positioning-segments h4, .positioning-scenarios h4, .positioning-advantages h4, .positioning-proof h4 { margin: 0 0 10px; color: var(--navy); font-size: 17px; line-height: 1.25; }
 .positioning-segments h4 {
@@ -582,9 +585,6 @@ footer { background: var(--navy); color: #dce7ed; padding: 28px max(24px, calc((
 }
 .positioning-segments p, .positioning-scenarios p, .positioning-advantages p { margin: 0; color: var(--muted); font-size: 14px; line-height: 1.45; }
 .positioning-segments small { display: block; margin-top: 10px; color: var(--muted); font-size: 14px; line-height: 1.45; }
-.positioning-additional-segments-1 { grid-template-columns: minmax(0, 1fr); }
-.positioning-additional-segments-1 article { display: grid; grid-template-columns: minmax(0, 35%) minmax(0, 65%); gap: 18px; align-items: start; }
-.positioning-additional-segments-1 article h4 { margin: 0; }
 .positioning-scenarios { display: grid; gap: 12px; }
 .positioning-scenarios-1 { grid-template-columns: minmax(0, 420px); }
 .positioning-scenarios-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
@@ -826,6 +826,11 @@ footer { background: var(--navy); color: #dce7ed; padding: 28px max(24px, calc((
   .competitor-meta { grid-template-columns: repeat(2, minmax(0, 1fr)); row-gap: 18px; }
   .competitor-meta > div:nth-child(odd) { padding-left: 0; border-left: 0; }
   .positioning-segments { grid-template-columns: repeat(2, 1fr); }
+  .positioning-segments.positioning-segments-balanced { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .positioning-segments-balanced > article,
+  .positioning-segments-balanced.positioning-segments-remainder-1 > article:last-child,
+  .positioning-segments-balanced.positioning-segments-remainder-2 > article:nth-last-child(-n + 2) { grid-column: auto; }
+  .positioning-segments-balanced > article:last-child:nth-child(odd) { grid-column: 1 / -1; }
   .positioning-segments-1, .positioning-scenarios-1 { grid-template-columns: minmax(0, 420px); }
   .positioning-scenarios-2, .positioning-scenarios-3, .positioning-scenarios-4 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .positioning-proof-grid { grid-template-columns: repeat(2, 1fr); }
@@ -900,7 +905,7 @@ footer { background: var(--navy); color: #dce7ed; padding: 28px max(24px, calc((
   .competitor-meta { grid-template-columns: 1fr; }
   .competitor-meta > div { padding: 14px 0 0; border-left: 0; border-top: 1px solid #cbd9df; }
   .competitor-meta > div:first-child { padding-top: 0; border-top: 0; }
-  .positioning-segments, .positioning-scenarios, .positioning-advantages, .positioning-proof-grid { grid-template-columns: 1fr; }
+  .positioning-segments, .positioning-segments.positioning-segments-balanced, .positioning-scenarios, .positioning-advantages, .positioning-proof-grid { grid-template-columns: 1fr; }
   .competitor-scale-grid article + article { border-top: 1px solid var(--line); border-left: 0; }
 }
 </style>
@@ -2058,8 +2063,8 @@ const competitors = {
       },
       baseOffers: [
         { role: 'Руководитель / ИП', price: '3 950 ₽', meta: '2 варианта', detailLabel: 'Вариант', tariffs: [
-          { name: 'Первичное получение', price: '3 950 ₽', includes: ['Сопровождение оформления КЭП ФНС через доверенное лицо'] },
-          { name: 'Удалённый перевыпуск', price: '3 950 ₽', includes: ['Сопровождение перевыпуска КЭП ФНС без посещения инспекции'] }
+          { name: 'Первичное получение', price: '3 950 ₽', includes: ['Сопровождение получения бесплатной КЭП УЦ ФНС через доверенное лицо'] },
+          { name: 'Удалённый перевыпуск', price: '3 950 ₽', includes: ['Сопровождение удалённого перевыпуска бесплатной КЭП УЦ ФНС без визита в инспекцию'] }
         ] },
         { role: 'Сотрудник', price: '3 000 ₽', meta: '3 варианта', detailLabel: 'Вариант', tariffs: [
           { name: 'Базовая КЭП', price: '3 000 ₽', includes: ['КЭП физического лица для сотрудника'] },
@@ -2277,7 +2282,7 @@ const competitors = {
     },
     methodologyV2: {
       reading: [
-        'Стоимость КЭП руководителя или ИП у Такском — услуга сопровождения получения сертификата УЦ ФНС через доверенных лиц, а не цена выпуска сертификата самим Такском.',
+        '3 950 ₽ — стоимость сопровождения получения или перевыпуска КЭП УЦ ФНС в Такскоме. Сам сертификат выпускается бесплатно. Токен и ПО при необходимости оплачиваются отдельно.',
         'Доступность онлайн-заявки, удалённого перевыпуска и других цифровых операций не подтверждает полностью самостоятельную покупку. Контрольная покупка Такском не проводилась.'
       ],
       sources: [
@@ -2987,8 +2992,15 @@ const esc = (value = '') => String(value).replace(/[&<>"']/g, (char) => ({ '&': 
 const linkTo = (item, label = item.name) => item.href ? `<a href="${esc(item.href)}">${esc(label)}</a>` : esc(label);
 let activeRankingMode = 'all';
 
+// The Market navigation is the public entry point for competitor profiles.
+// Keep incomplete legacy profiles out of every Market navigation surface until
+// they are migrated to the current page contract.
+const publishedCompetitors = () => competitorList.filter((item) => (
+  item.showInMenu !== false && item.marketComparison && item.hero
+));
+
 function competitorMenu() {
-  const menuItems = competitorList.filter((item) => item.showInMenu !== false);
+  const menuItems = publishedCompetitors();
   return `<details class="nav-menu"><summary>Конкуренты</summary><div>${menuItems.map((item) => `<a href="#competitor/${item.slug}">${esc(item.shortName)}</a>`).join('')}</div></details>`;
 }
 
@@ -3012,7 +3024,7 @@ function conclusions(items = [], label = 'Вывод Radar') {
 }
 
 function renderMarketOld() {
-  const competitorCards = competitorList.map((item) => {
+  const competitorCards = publishedCompetitors().map((item) => {
     const lead = item.conclusions?.[0];
     return `<a class="competitor-card" href="#competitor/${item.slug}"><span>Профиль конкурента</span><h3>${esc(item.shortName)}</h3><p>${esc(lead?.title ?? item.positioning.title)}</p><b>Открыть профиль →</b></a>`;
   }).join('');
@@ -3580,12 +3592,16 @@ function renderPositioningV2(competitor) {
   const data = competitor.positioningV2;
   if (!data) return renderPositioning(competitor);
   const differentiation = data.value.differentiation.replace(/^Отстройка:\s*/i, '').replace(/^\p{Ll}/u, (letter) => letter.toLocaleUpperCase('ru-RU'));
-  const segmentCount = Math.max(1, Math.min(data.segments.length, 4));
-  const additionalSegments = data.additionalSegments ?? [];
-  const additionalSegmentCount = Math.max(1, Math.min(additionalSegments.length, 4));
+  // The four base segments keep their fixed order. Explicitly promoted
+  // additional buyer groups are appended to the same visual matrix so that a
+  // page has one coherent answer to “who is this offer for?”.
+  const segmentsData = [...data.segments, ...(data.additionalSegments ?? [])];
+  const segmentCount = Math.max(1, segmentsData.length);
+  const segmentLayout = segmentCount >= 5
+    ? `positioning-segments-balanced positioning-segments-remainder-${segmentCount % 3}`
+    : `positioning-segments-${segmentCount}`;
   const scenarioCount = Math.max(1, Math.min(data.scenarios.length, 4));
-  const segments = data.segments.map((item) => `<article><h4>${esc(item.title)}</h4><p>${esc(item.text)}${item.note ? ` ${esc(item.note)}` : ''}</p></article>`).join('');
-  const additionalSegmentsMarkup = additionalSegments.map((item) => `<article><h4>${esc(item.title)}</h4><p>${esc(item.text)}${item.note ? ` ${esc(item.note)}` : ''}</p></article>`).join('');
+  const segments = segmentsData.map((item) => `<article><h4>${esc(item.title)}</h4><p>${esc(item.text)}${item.note ? ` ${esc(item.note)}` : ''}</p></article>`).join('');
   const scenarios = data.scenarios.map((item) => `<article><h4>${esc(item.title)}</h4><p>${esc(item.text)}</p></article>`).join('');
   const advantages = data.advantages.map((item) => `<article><h4>${esc(item.title)}</h4><p>${esc(item.text)}</p></article>`).join('');
   const trustCount = Math.max(1, Math.min(data.trust.length, 4));
@@ -3598,8 +3614,7 @@ function renderPositioningV2(competitor) {
   return section('КОНКУРЕНТНОЕ ПРЕДЛОЖЕНИЕ', 'Кому продает и чем привлекает', `
     <div class="positioning-intro"><h3>Позиционирование</h3><p>${textWithInfo(data.positioning.text, positioningInfo, 'positioning-info-tail')}</p></div>
     <div class="positioning-offer-row"><div class="positioning-value"><p class="positioning-label">ЦЕННОСТНОЕ ПРЕДЛОЖЕНИЕ</p><p>${esc(data.value.text)}</p></div>${renderRadarAnalysis(differentiation, 'positioning-analysis')}</div>
-    <h3 class="competitor-subheading">Целевые сегменты</h3><div class="positioning-segments positioning-segments-${segmentCount}">${segments}</div>
-    ${additionalSegments.length ? `<h3 class="competitor-subheading">Дополнительные целевые сегменты</h3><div class="positioning-segments positioning-additional-segments positioning-additional-segments-${additionalSegmentCount}">${additionalSegmentsMarkup}</div>` : ''}
+    <h3 class="competitor-subheading">Целевые сегменты</h3><div class="positioning-segments ${segmentLayout}">${segments}</div>
     <h3 class="competitor-subheading">Выделенные сценарии</h3><div class="positioning-scenarios positioning-scenarios-${scenarioCount}">${scenarios}</div>
     <div class="positioning-trust-module"><h3 class="positioning-trust-heading">Преимущества и аргументы доверия</h3><div class="positioning-trust"><div class="positioning-advantages"><h4>Заявленные преимущества</h4>${advantages}</div><div class="positioning-proof"><h4>Аргументы доверия</h4><div class="positioning-proof-grid positioning-proof-grid-${trustCount}">${trust}</div>${clients}</div></div></div>`);
 }

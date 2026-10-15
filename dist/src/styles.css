@@ -400,7 +400,6 @@ footer { background: var(--navy); color: #dce7ed; padding: 28px max(24px, calc((
   .hero { padding-top: 58px; }
   .competitor-grid, .three-column, .two-column, .commercial-strip, .profile-grid, .facts, .mchd-columns, .reputation, .product-card-grid-2, .product-card-grid-3, .promo-grid-2, .promo-grid-3 { grid-template-columns: 1fr; }
   .group-cards, .demographics, .event-grid, .mchd-group, .competitor-kpi-grid, .competitor-scale-grid, .positioning-segments, .positioning-scenarios, .positioning-trust, .positioning-proof-grid { grid-template-columns:1fr; }.hero-metrics { grid-template-columns:1fr; }.mchd-row { grid-template-columns:22px minmax(100px, 1fr) minmax(60px, 1fr) 72px 48px; gap:6px; }.mchd-row p, .mchd-row b, .mchd-share { font-size:11px; }.stacked-chart { grid-template-columns:1fr; }.driver-note { grid-column:auto; }
-  .positioning-additional-segments-1 article { grid-template-columns: 1fr; gap: 7px; }
   .market-hero { padding-top:42px; gap:32px; }.position-level.commercial { width:92%; margin-left:4%; }.position-level.group { width:84%; margin-left:8%; }
   .mchd-summary { align-items: flex-start; flex-wrap: wrap; }
   .mchd-summary p { flex-basis: 100%; }
@@ -562,6 +561,10 @@ footer { background: var(--navy); color: #dce7ed; padding: 28px max(24px, calc((
 .positioning-segments-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 .positioning-segments-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 .positioning-segments-4 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.positioning-segments-balanced { grid-template-columns: repeat(6, minmax(0, 1fr)); }
+.positioning-segments-balanced > article { grid-column: span 2; }
+.positioning-segments-balanced.positioning-segments-remainder-1 > article:last-child { grid-column: 1 / -1; }
+.positioning-segments-balanced.positioning-segments-remainder-2 > article:nth-last-child(-n + 2) { grid-column: span 3; }
 .positioning-segments article { display: flex; flex-direction: column; padding: 18px 20px; background: white; border: 1px solid var(--line); border-top: 3px solid var(--competitor); }
 .positioning-segments h4, .positioning-scenarios h4, .positioning-advantages h4, .positioning-proof h4 { margin: 0 0 10px; color: var(--navy); font-size: 17px; line-height: 1.25; }
 .positioning-segments h4 {
@@ -575,9 +578,6 @@ footer { background: var(--navy); color: #dce7ed; padding: 28px max(24px, calc((
 }
 .positioning-segments p, .positioning-scenarios p, .positioning-advantages p { margin: 0; color: var(--muted); font-size: 14px; line-height: 1.45; }
 .positioning-segments small { display: block; margin-top: 10px; color: var(--muted); font-size: 14px; line-height: 1.45; }
-.positioning-additional-segments-1 { grid-template-columns: minmax(0, 1fr); }
-.positioning-additional-segments-1 article { display: grid; grid-template-columns: minmax(0, 35%) minmax(0, 65%); gap: 18px; align-items: start; }
-.positioning-additional-segments-1 article h4 { margin: 0; }
 .positioning-scenarios { display: grid; gap: 12px; }
 .positioning-scenarios-1 { grid-template-columns: minmax(0, 420px); }
 .positioning-scenarios-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
@@ -819,6 +819,11 @@ footer { background: var(--navy); color: #dce7ed; padding: 28px max(24px, calc((
   .competitor-meta { grid-template-columns: repeat(2, minmax(0, 1fr)); row-gap: 18px; }
   .competitor-meta > div:nth-child(odd) { padding-left: 0; border-left: 0; }
   .positioning-segments { grid-template-columns: repeat(2, 1fr); }
+  .positioning-segments.positioning-segments-balanced { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .positioning-segments-balanced > article,
+  .positioning-segments-balanced.positioning-segments-remainder-1 > article:last-child,
+  .positioning-segments-balanced.positioning-segments-remainder-2 > article:nth-last-child(-n + 2) { grid-column: auto; }
+  .positioning-segments-balanced > article:last-child:nth-child(odd) { grid-column: 1 / -1; }
   .positioning-segments-1, .positioning-scenarios-1 { grid-template-columns: minmax(0, 420px); }
   .positioning-scenarios-2, .positioning-scenarios-3, .positioning-scenarios-4 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .positioning-proof-grid { grid-template-columns: repeat(2, 1fr); }
@@ -893,6 +898,6 @@ footer { background: var(--navy); color: #dce7ed; padding: 28px max(24px, calc((
   .competitor-meta { grid-template-columns: 1fr; }
   .competitor-meta > div { padding: 14px 0 0; border-left: 0; border-top: 1px solid #cbd9df; }
   .competitor-meta > div:first-child { padding-top: 0; border-top: 0; }
-  .positioning-segments, .positioning-scenarios, .positioning-advantages, .positioning-proof-grid { grid-template-columns: 1fr; }
+  .positioning-segments, .positioning-segments.positioning-segments-balanced, .positioning-scenarios, .positioning-advantages, .positioning-proof-grid { grid-template-columns: 1fr; }
   .competitor-scale-grid article + article { border-top: 1px solid var(--line); border-left: 0; }
 }

@@ -1,5 +1,6 @@
 import { market } from './data/market.js';
 import { competitors, competitorList } from './data/competitors.js';
+import { kontur } from './data/kontur.js';
 import { downloadXlsx } from './xlsx.js';
 
 const app = document.querySelector('#app');
@@ -7,8 +8,15 @@ const esc = (value = '') => String(value).replace(/[&<>"']/g, (char) => ({ '&': 
 const linkTo = (item, label = item.name) => item.href ? `<a href="${esc(item.href)}">${esc(label)}</a>` : esc(label);
 let activeRankingMode = 'all';
 
+// The Market navigation is the public entry point for competitor profiles.
+// Keep incomplete legacy profiles out of every Market navigation surface until
+// they are migrated to the current page contract.
+const publishedCompetitors = () => competitorList.filter((item) => (
+  item.showInMenu !== false && item.marketComparison && item.hero
+));
+
 function competitorMenu() {
-  const menuItems = competitorList.filter((item) => item.showInMenu !== false);
+  const menuItems = publishedCompetitors();
   return `<details class="nav-menu"><summary>Конкуренты</summary><div>${menuItems.map((item) => `<a href="#competitor/${item.slug}">${esc(item.shortName)}</a>`).join('')}</div></details>`;
 }
 
@@ -16,7 +24,7 @@ function layout(content, current) {
   app.innerHTML = `
     <header class="topbar">
       <a class="logo" href="#market">РАДАР <span>РЫНКА УЦ</span></a>
-      <nav><a class="${current === 'market' ? 'active' : ''}" href="#market">Рынок</a>${competitorMenu()}</nav>
+      <nav><a class="${current === 'market' ? 'active' : ''}" href="#market">Рынок</a><a class="${current === 'kontur' ? 'active' : ''}" href="#kontur">Контур</a>${competitorMenu()}</nav>
     </header>
     <main>${content}</main>
     <footer>${current === 'market' ? 'Данные за январь–июнь 2026 · методика, ограничения и источники доступны для проверки' : 'MVP · срез 1П 2026 · факты, расчёты и аналитические выводы разделены'}</footer>`;
@@ -32,7 +40,7 @@ function conclusions(items = [], label = 'Вывод Radar') {
 }
 
 function renderMarketOld() {
-  const competitorCards = competitorList.map((item) => {
+  const competitorCards = publishedCompetitors().map((item) => {
     const lead = item.conclusions?.[0];
     return `<a class="competitor-card" href="#competitor/${item.slug}"><span>Профиль конкурента</span><h3>${esc(item.shortName)}</h3><p>${esc(lead?.title ?? item.positioning.title)}</p><b>Открыть профиль →</b></a>`;
   }).join('');
@@ -600,12 +608,16 @@ function renderPositioningV2(competitor) {
   const data = competitor.positioningV2;
   if (!data) return renderPositioning(competitor);
   const differentiation = data.value.differentiation.replace(/^Отстройка:\s*/i, '').replace(/^\p{Ll}/u, (letter) => letter.toLocaleUpperCase('ru-RU'));
-  const segmentCount = Math.max(1, Math.min(data.segments.length, 4));
-  const additionalSegments = data.additionalSegments ?? [];
-  const additionalSegmentCount = Math.max(1, Math.min(additionalSegments.length, 4));
+  // The four base segments keep their fixed order. Explicitly promoted
+  // additional buyer groups are appended to the same visual matrix so that a
+  // page has one coherent answer to “who is this offer for?”.
+  const segmentsData = [...data.segments, ...(data.additionalSegments ?? [])];
+  const segmentCount = Math.max(1, segmentsData.length);
+  const segmentLayout = segmentCount >= 5
+    ? `positioning-segments-balanced positioning-segments-remainder-${segmentCount % 3}`
+    : `positioning-segments-${segmentCount}`;
   const scenarioCount = Math.max(1, Math.min(data.scenarios.length, 4));
-  const segments = data.segments.map((item) => `<article><h4>${esc(item.title)}</h4><p>${esc(item.text)}${item.note ? ` ${esc(item.note)}` : ''}</p></article>`).join('');
-  const additionalSegmentsMarkup = additionalSegments.map((item) => `<article><h4>${esc(item.title)}</h4><p>${esc(item.text)}${item.note ? ` ${esc(item.note)}` : ''}</p></article>`).join('');
+  const segments = segmentsData.map((item) => `<article><h4>${esc(item.title)}</h4><p>${esc(item.text)}${item.note ? ` ${esc(item.note)}` : ''}</p></article>`).join('');
   const scenarios = data.scenarios.map((item) => `<article><h4>${esc(item.title)}</h4><p>${esc(item.text)}</p></article>`).join('');
   const advantages = data.advantages.map((item) => `<article><h4>${esc(item.title)}</h4><p>${esc(item.text)}</p></article>`).join('');
   const trustCount = Math.max(1, Math.min(data.trust.length, 4));
@@ -618,8 +630,7 @@ function renderPositioningV2(competitor) {
   return section('КОНКУРЕНТНОЕ ПРЕДЛОЖЕНИЕ', 'Кому продает и чем привлекает', `
     <div class="positioning-intro"><h3>Позиционирование</h3><p>${textWithInfo(data.positioning.text, positioningInfo, 'positioning-info-tail')}</p></div>
     <div class="positioning-offer-row"><div class="positioning-value"><p class="positioning-label">ЦЕННОСТНОЕ ПРЕДЛОЖЕНИЕ</p><p>${esc(data.value.text)}</p></div>${renderRadarAnalysis(differentiation, 'positioning-analysis')}</div>
-    <h3 class="competitor-subheading">Целевые сегменты</h3><div class="positioning-segments positioning-segments-${segmentCount}">${segments}</div>
-    ${additionalSegments.length ? `<h3 class="competitor-subheading">Дополнительные целевые сегменты</h3><div class="positioning-segments positioning-additional-segments positioning-additional-segments-${additionalSegmentCount}">${additionalSegmentsMarkup}</div>` : ''}
+    <h3 class="competitor-subheading">Целевые сегменты</h3><div class="positioning-segments ${segmentLayout}">${segments}</div>
     <h3 class="competitor-subheading">Выделенные сценарии</h3><div class="positioning-scenarios positioning-scenarios-${scenarioCount}">${scenarios}</div>
     <div class="positioning-trust-module"><h3 class="positioning-trust-heading">Преимущества и аргументы доверия</h3><div class="positioning-trust"><div class="positioning-advantages"><h4>Заявленные преимущества</h4>${advantages}</div><div class="positioning-proof"><h4>Аргументы доверия</h4><div class="positioning-proof-grid positioning-proof-grid-${trustCount}">${trust}</div>${clients}</div></div></div>`);
 }
