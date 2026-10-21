@@ -7,6 +7,7 @@ const app = document.querySelector('#app');
 const esc = (value = '') => String(value).replace(/[&<>"']/g, (char) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#039;' })[char]);
 const linkTo = (item, label = item.name) => item.href ? `<a href="${esc(item.href)}">${esc(label)}</a>` : esc(label);
 let activeRankingMode = 'all';
+let activeFinancialMetric = 'revenue';
 
 // The Market navigation is the public entry point for competitor profiles.
 // Keep incomplete legacy profiles out of every Market navigation surface until
@@ -182,6 +183,174 @@ function renderRankingAnalysis(mode = activeRankingMode) {
   return renderRadarAnalysis(market.ranking.analysis?.[mode]);
 }
 
+function formatFinancialValue(value) {
+  if (!Number.isFinite(value)) return '—';
+  const sign = value < 0 ? '−' : '';
+  const absolute = Math.abs(value);
+  if (absolute >= 1000) return `${sign}${(absolute / 1000).toFixed(1).replace('.', ',')} млрд ₽`;
+  return `${sign}${absolute.toFixed(1).replace('.', ',')} млн ₽`;
+}
+
+function formatFinancialTooltipValue(value, metricKey) {
+  if (metricKey === 'revenue') {
+    const sign = value < 0 ? '−' : '';
+    const digits = (Math.abs(value) / 1000).toFixed(3).replace('.', ',');
+    return `${sign}${digits} млрд ₽`;
+  }
+  return formatFinancialValue(value);
+}
+
+function formatFinancialPercent(value) {
+  const sign = value > 0 ? '+' : value < 0 ? '−' : '';
+  return `${sign}${Math.abs(value * 100).toFixed(1).replace('.', ',')}%`;
+}
+
+function financialChange(values) {
+  const previous = values[1];
+  const current = values[2];
+  if (!Number.isFinite(previous) || !Number.isFinite(current)) return '—';
+  if (previous >= 0 && current < 0) return 'Переход к убытку';
+  if (previous < 0 && current < 0) return formatFinancialValue(current - previous);
+  if (previous === 0) return '—';
+  return formatFinancialPercent(current / previous - 1);
+}
+
+function financialCagr(values) {
+  const start = values[0];
+  const end = values[2];
+  if (!Number.isFinite(start) || !Number.isFinite(end) || start <= 0 || end <= 0) return '—';
+  return formatFinancialPercent((end / start) ** 0.5 - 1);
+}
+
+function financialCagrLabel(values) {
+  return financialCagr(values);
+}
+
+function formatFinancialChartValue(value, metricKey) {
+  const absolute = Math.abs(value);
+  const sign = value < 0 ? '−' : '';
+  if (metricKey === 'revenue') {
+    return `${sign}${(absolute / 1000).toFixed(1).replace('.', ',')}`;
+  }
+  return `${sign}${absolute.toFixed(1).replace('.', ',')}`;
+}
+
+function financialChartPlayerName(player) {
+  return player.name === 'Тензор / Saby' ? 'Тензор' : player.name;
+}
+
+function financialGroupTooltipContent(player, metricKey) {
+  const years = ['2023', '2024', '2025'];
+  const values = player.values.map((value, index) => `<li><span><i class="financial-year-${years[index]}"></i>${years[index]}</span><b>${Number.isFinite(value) ? esc(formatFinancialTooltipValue(value, metricKey)) : 'Нет данных'}</b></li>`).join('');
+  const cagr = financialCagr(player.values);
+  const cagrText = player.name === 'Росэлторг' && metricKey === 'revenue' ? 'Не рассчитан' : cagr === '—' ? 'Не рассчитан' : cagr;
+  return `<strong>${esc(player.name)}</strong><p>${esc(metricKey === 'revenue' ? 'Выручка, млрд ₽' : 'Чистая прибыль, млн ₽')}</p><ul>${values}</ul><div><span>CAGR 2023–2025</span><b>${esc(cagrText)}</b></div>`;
+}
+
+function financialPlayerTooltip(player) {
+  if (!player.accent || !player.infoLines?.length) return '';
+  return `<span class="info-tip financial-kontur-tooltip" tabindex="0" aria-label="Финансовый периметр ${esc(player.name)}" data-financial-kontur-tooltip><span>i</span><span role="tooltip"><span class="tooltip-title">${esc(player.infoIntro)}</span>${player.infoLines.map((line) => `<a class="tooltip-link-line" href="${esc(line.href)}" target="_blank" rel="noreferrer">${esc(line.label)}</a>`).join('')}</span></span>`;
+}
+
+function financialPlayerName(player) {
+  const name = player.source?.href
+    ? `<a href="${esc(player.source.href)}" target="_blank" rel="noreferrer">${esc(player.name)}</a>`
+    : esc(player.name);
+  return `<span class="financial-player-name">${name}${financialPlayerTooltip(player)}</span>`;
+}
+
+function renderFinancialChart(metricKey = activeFinancialMetric) {
+  const metric = market.financials.metrics[metricKey];
+  const values = metric.players.flatMap((player) => player.values.filter(Number.isFinite));
+  const observedPositiveMax = Math.max(...values.filter((value) => value > 0), 1);
+  const positiveMax = observedPositiveMax * 1.12;
+  const negativeMax = Math.max(...values.filter((value) => value < 0).map(Math.abs), 0);
+  const hasNegative = negativeMax > 0;
+  const chartHeight = 360;
+  const positiveHeight = hasNegative ? Math.round(chartHeight * positiveMax / (positiveMax + negativeMax)) : chartHeight;
+  const negativeHeight = hasNegative ? chartHeight - positiveHeight : 0;
+  const chartStyle = `--financial-positive-height:${positiveHeight}px;--financial-negative-height:${negativeHeight}px;--financial-chart-height:${chartHeight}px;`;
+  const years = ['2023', '2024', '2025'];
+  const grid = [0, .25, .5, .75, 1].map((ratio, index) => `<i class="financial-grid-line${index === 0 ? ' is-zero' : ''}" style="bottom:${negativeHeight + positiveHeight * ratio}px"></i>`).join('');
+  const players = metric.players.map((player, playerIndex) => {
+    const barSizes = player.values.map((value) => {
+      if (!Number.isFinite(value)) return 0;
+      return value < 0 ? Math.abs(value) / negativeMax * negativeHeight : value / positiveMax * positiveHeight;
+    });
+    const bars = player.values.map((value, index) => {
+      if (!Number.isFinite(value)) return `<div class="financial-bar is-placeholder" aria-hidden="true"></div>`;
+      const isNegative = value < 0;
+      const size = barSizes[index];
+      const tooltip = `${player.name} · ${years[index]} · ${formatFinancialTooltipValue(value, metricKey)}`;
+      return `<div class="financial-bar ${isNegative ? 'is-negative' : ''} financial-year-${years[index]}" style="--financial-bar-size:${size}px" tabindex="0" title="${esc(tooltip)}" aria-label="${esc(tooltip)}"><span>${esc(formatFinancialChartValue(value, metricKey))}</span><i></i></div>`;
+    }).join('');
+    const hoverHeight = Math.max(90, ...barSizes);
+    const cagr = financialCagr(player.values);
+    const cagrLabel = player.name === 'Росэлторг' && metricKey === 'revenue' ? '—*' : financialCagrLabel(player.values);
+    return `<article class="financial-chart-player${player.accent ? ' is-kontur' : ''}" data-financial-player="${playerIndex}" tabindex="0" role="button" aria-expanded="false" aria-label="Финансовые показатели: ${esc(player.name)}"><div class="financial-bars"><span class="financial-hover-zone" data-financial-hover-zone aria-hidden="true" style="--financial-hover-height:${hoverHeight}px"></span>${bars}</div><h3>${financialPlayerName({ ...player, name: financialChartPlayerName(player) })}</h3><p class="financial-cagr${cagr.startsWith('+') ? ' is-positive' : ''}">${esc(cagrLabel)}</p></article>`;
+  }).join('');
+  const footnotes = metricKey === 'revenue' ? `<div class="financial-footnotes"><p>* Для Росэлторга CAGR за 2023–2025 годы не рассчитан: отсутствуют данные за 2025 год.</p><p>Источник: <a href="https://bo.nalog.gov.ru/" target="_blank" rel="noreferrer">ГИР БО ФНС России <span aria-hidden="true">↗</span></a></p></div>` : '';
+  return `<div class="financial-chart-shell" data-financial-chart-shell data-financial-metric="${esc(metricKey)}"><div class="financial-chart-title">${esc(metric.chartTitle)}</div><div class="financial-chart-scroll"><div class="financial-chart" style="${chartStyle}--financial-player-count:${metric.players.length};"><div class="financial-chart-grid" aria-hidden="true">${grid}</div>${players}<div class="financial-legend" aria-label="Легенда годов"><span><i class="financial-year-2023"></i>2023</span><span><i class="financial-year-2024"></i>2024</span><span><i class="financial-year-2025"></i>2025</span><span class="financial-cagr-key">CAGR 2023–2025 — среднегодовой темп роста выручки</span></div></div></div><div class="financial-group-tooltip" data-financial-group-tooltip role="tooltip" hidden></div></div>${footnotes}`;
+}
+
+function financialExportChange(values) {
+  const previous = values[1];
+  const current = values[2];
+  if (!Number.isFinite(previous) || !Number.isFinite(current)) return '—';
+  if (previous >= 0 && current < 0) return 'Переход к убытку';
+  if (previous < 0 && current < 0) return `${current - previous} млн ₽`;
+  if (previous === 0) return '—';
+  return current / previous - 1;
+}
+
+function financialExportMeta(player) {
+  if (player.legalEntity || player.inn) return { legalEntity: player.legalEntity ?? '', inn: player.inn ?? '' };
+  const [legalEntity] = String(player.info ?? '').split('. ');
+  const inn = String(player.info ?? '').match(/ИНН\s+(\d+)/)?.[1] ?? '';
+  return { legalEntity, inn };
+}
+
+function downloadFinancials(metricKey = activeFinancialMetric) {
+  const metric = market.financials.metrics[metricKey];
+  downloadXlsx({
+    filename: `Экономический_срез_${metric.label}_2023-2025.xlsx`,
+    sheetName: metric.label,
+    columns: [
+      { key: 'name', label: 'Игрок', type: 'text', width: 24 },
+      { key: 'legalEntity', label: 'Юридическое лицо / финансовый периметр', type: 'text', width: 50 },
+      { key: 'inn', label: 'ИНН', type: 'text', width: 16 },
+      { key: 'year2023', label: '2023', type: 'number', width: 16 },
+      { key: 'year2024', label: '2024', type: 'number', width: 16 },
+      { key: 'year2025', label: '2025', type: 'number', width: 16 },
+      { key: 'change', label: 'Изменение 2025/2024', type: 'signedPercent', width: 24 },
+      { key: 'cagr', label: 'CAGR 2023–2025', type: 'signedPercent', width: 19 },
+      { key: 'source', label: 'Источник', type: 'text', width: 56 }
+    ],
+    rows: metric.players.map((player) => {
+      const meta = financialExportMeta(player);
+      return {
+        name: player.name,
+        legalEntity: meta.legalEntity,
+        inn: meta.inn,
+        year2023: Number.isFinite(player.values[0]) ? player.values[0] : '',
+        year2024: Number.isFinite(player.values[1]) ? player.values[1] : '',
+        year2025: Number.isFinite(player.values[2]) ? player.values[2] : '',
+        change: financialExportChange(player.values),
+        cagr: financialCagr(player.values) === '—' ? '' : (player.values[2] / player.values[0]) ** .5 - 1,
+        source: player.sources?.map((source) => source.href).join('\n') || player.source?.href || '—'
+      };
+    })
+  });
+}
+
+function renderFinancialAnalysis(metricKey = activeFinancialMetric) {
+  return renderRadarAnalysis(market.financials.metrics[metricKey].analysis);
+}
+
+function renderFinancialSnapshot(metricKey = activeFinancialMetric) {
+  return `${renderFinancialChart(metricKey)}${renderFinancialAnalysis(metricKey)}`;
+}
+
 function renderMchdRankingRow(item, index, maxValue, totalValue) {
   const volume = esc(item.value.toLocaleString('ru-RU'));
   const volumeMarkup = item.breakdown
@@ -270,6 +439,7 @@ function marketSignalRows(signals) {
 
 function renderMarket() {
   activeRankingMode = 'all';
+  activeFinancialMetric = 'revenue';
   const heroCards = market.hero.cards.map((card) => `<article class="hero-card ${esc(card.id)}"><div><h2>${textWithInfo(card.title, card.info ? info(card.info) : '')}</h2>${card.subtitle ? `<p class="hero-card-subtitle">${esc(card.subtitle)}</p>` : ''}</div><div class="hero-card-metrics"><p><strong>${esc(card.volume)}</strong> <span>${esc(card.unit)}</span></p><b>${esc(card.growth)}</b></div>${card.share ? `<p class="hero-card-share">${esc(card.share)}</p>` : ''}${card.shares ? `<ul>${card.shares.map((share) => `<li>${esc(share)}</li>`).join('')}</ul>` : ''}</article>`).join('');
 
   const structureBars = ['previous', 'current'].map((period) => `<article class="market-share-row"><div class="share-period"><b>${esc(market.period[period])}</b></div><div class="share-bar" aria-label="Структура рынка за ${esc(market.period[period])}">${market.structure.segments.map((segment) => `<div class="segment ${esc(segment.id)}" style="width:${segment[period].share}%"><span>${String(segment[period].share).replace('.', ',')}%</span></div>`).join('')}</div><div class="share-legend">${market.structure.segments.map((segment) => `<p><i class="${esc(segment.id)}"></i><span>${textWithInfo(segment.name, segment.info ? info(segment.info) : '')}</span><b>${esc(segment[period].volume)}${period === 'current' ? ` · ${esc(segment.growth)}` : ''}</b>${period === 'current' ? `<em>${esc(segment.change)}</em>` : ''}</p>`).join('')}</div></article>`).join('');
@@ -280,6 +450,8 @@ function renderMarket() {
 
   const comparisonPeriod = 'Сравнение: Янв–июнь 2025 → Янв–июнь 2026';
   const ranking = `<p class="market-period ranking-period">${comparisonPeriod}</p><div class="ranking-head"><div class="ranking-tabs" role="group" aria-label="Срез рейтинга"><button class="active" type="button" data-ranking="all">Все</button><button type="button" data-ranking="commercial">Коммерческие</button><button type="button" data-ranking="state">Государственные</button></div><div class="ranking-actions"><div class="ranking-meta">${inlineInfo(`<b data-ranking-top10>${esc(market.ranking.slices.all.meta)}</b>`, info(market.ranking.info, 'Как читать рейтинг'))}</div><button class="ranking-download" type="button" data-ranking-download>Скачать XLSX ↓</button></div></div><div class="ranking-table"><table><thead><tr><th>№</th><th>Игрок</th><th>Объем</th><th>Доля</th><th>Динамика</th></tr></thead><tbody data-ranking-body>${renderRankingRows()}</tbody></table></div><div data-ranking-analysis>${renderRankingAnalysis('all')}</div>`;
+
+  const financials = `<div class="financial-meta-row"><p class="market-period financial-period">${esc(market.financials.summaryLine)}</p><button class="ranking-download" type="button" data-financial-download>Скачать XLSX ↓</button></div><div data-financial-snapshot>${renderFinancialSnapshot('revenue')}</div>`;
 
   const mchdMax = market.mchd.transferred[0].value;
   const mchdTotal = market.mchd.transferred.reduce((sum, item) => sum + item.value, market.mchd.portalFnsValue);
@@ -304,7 +476,8 @@ function renderMarket() {
     ${section('СТРУКТУРА РЫНКА', 'Какие сегменты обеспечили рост рынка', `<div class="structure-visual">${structureBars}</div>${renderRadarAnalysis(market.structure.conclusion)}`, 'market-section')}
     ${section('КОНТУР НА РЫНКЕ', 'Динамика выпуска и доли', `<p class="market-period">${comparisonPeriod}</p>${growth}${shares}${renderRadarAnalysis(market.konturPosition.conclusion)}`, 'market-section')}
     ${section('ИГРОКИ РЫНКА', 'Как меняется рынок', ranking, 'market-section ranking-section')}
-    ${section('МЧД', 'Где сосредоточена активность инфраструктуры МЧД', mchd, 'market-section')}
+    ${section('ЭКОНОМИЧЕСКИЙ СРЕЗ', 'Как меняется выручка игроков', financials, 'market-section financial-section')}
+    ${section('МЧД', 'Где сосредоточена активность инфраструктуры МЧД', mchd, 'market-section mchd-section')}
     <section class="market-section signals-section"><div class="section-heading"><div><p class="eyebrow">СИГНАЛЫ РЫНКА</p><h2>Что меняется в регуляторике и у конкурентов</h2></div><p>Актуально на ${esc(market.period.updatedAt)}</p></div>${signals}</section>
     ${teamConclusions ? section('ВЫВОДЫ ДЛЯ КОМАНДЫ', 'Что учитывать в работе с рынком', teamConclusions, 'market-section') : ''}
     <section class="collapsible-section">${demographics}</section>
@@ -616,7 +789,10 @@ function renderPositioningV2(competitor) {
   const segmentLayout = segmentCount >= 5
     ? `positioning-segments-balanced positioning-segments-remainder-${segmentCount % 3}`
     : `positioning-segments-${segmentCount}`;
-  const scenarioCount = Math.max(1, Math.min(data.scenarios.length, 4));
+  const scenarioCount = data.scenarios?.length ?? 0;
+  const scenarioLayout = scenarioCount >= 5
+    ? `positioning-scenarios-balanced positioning-scenarios-remainder-${scenarioCount % 3}`
+    : `positioning-scenarios-${Math.max(1, scenarioCount)}`;
   const segments = segmentsData.map((item) => `<article><h4>${esc(item.title)}</h4><p>${esc(item.text)}${item.note ? ` ${esc(item.note)}` : ''}</p></article>`).join('');
   const scenarios = data.scenarios.map((item) => `<article><h4>${esc(item.title)}</h4><p>${esc(item.text)}</p></article>`).join('');
   const advantages = data.advantages.map((item) => `<article><h4>${esc(item.title)}</h4><p>${esc(item.text)}</p></article>`).join('');
@@ -631,12 +807,15 @@ function renderPositioningV2(competitor) {
     <div class="positioning-intro"><h3>Позиционирование</h3><p>${textWithInfo(data.positioning.text, positioningInfo, 'positioning-info-tail')}</p></div>
     <div class="positioning-offer-row"><div class="positioning-value"><p class="positioning-label">ЦЕННОСТНОЕ ПРЕДЛОЖЕНИЕ</p><p>${esc(data.value.text)}</p></div>${renderRadarAnalysis(differentiation, 'positioning-analysis')}</div>
     <h3 class="competitor-subheading">Целевые сегменты</h3><div class="positioning-segments ${segmentLayout}">${segments}</div>
-    <h3 class="competitor-subheading">Выделенные сценарии</h3><div class="positioning-scenarios positioning-scenarios-${scenarioCount}">${scenarios}</div>
+    ${scenarioCount ? `<h3 class="competitor-subheading">Выделенные сценарии</h3><div class="positioning-scenarios ${scenarioLayout}">${scenarios}</div>` : ''}
     <div class="positioning-trust-module"><h3 class="positioning-trust-heading">Преимущества и аргументы доверия</h3><div class="positioning-trust"><div class="positioning-advantages"><h4>Заявленные преимущества</h4>${advantages}</div><div class="positioning-proof"><h4>Аргументы доверия</h4><div class="positioning-proof-grid positioning-proof-grid-${trustCount}">${trust}</div>${clients}</div></div></div>`);
 }
 
 function renderCompetitorProfileV2(competitor) {
   return `<div class="competitor-meta">${competitor.profile.map((item) => {
+    if (item.pairs?.length) {
+      return `<div class="competitor-meta-identities"><div class="competitor-meta-identity-head"><p>${esc(item.label)}</p><p>ИНН</p></div>${item.pairs.map((pair) => `<div class="competitor-meta-identity-row"><strong>${esc(pair.value)}</strong><strong data-label="ИНН">${esc(pair.inn)}</strong></div>`).join('')}</div>`;
+    }
     const isStatus = item.status || item.label === 'Доверенное лицо УЦ ФНС';
     const statusValue = isStatus && item.value === 'Да' ? 'Доверенное лицо УЦ ФНС' : isStatus && item.value === 'Нет' ? 'Не является доверенным лицом УЦ ФНС' : item.value;
     const value = item.href
@@ -665,14 +844,19 @@ function renderCompetitorMarketPositionV2(competitor) {
 
 function renderKonturCategories(data) {
   const maxValue = Math.max(...data.series.flatMap((series) => series.values));
-  const legend = data.series.map((series) => `<p><i class="${esc(series.id)}"></i><span><b>${esc(series.label)}</b><small>${esc(series.description)}</small></span></p>`).join('');
-  const columns = data.periods.map((period, periodIndex) => `<article class="kontur-category-period"><div class="kontur-category-bars">${data.series.map((series) => {
-    const value = series.values[periodIndex];
-    const height = Math.max(8, value / maxValue * 100);
-    return `<div class="kontur-category-bar ${esc(series.id)}" title="${esc(series.label)} — ${value.toLocaleString('ru-RU')}"><i style="height:${height}%"></i><b>${value.toLocaleString('ru-RU')}</b></div>`;
-  }).join('')}</div><h4>${esc(period)}</h4></article>`).join('');
-  const changes = data.series.map((series) => `<article><h4>${esc(series.label)}</h4><p><span>II кв. к I кв.</span><b>${esc(series.changes[1])}</b></p><p><span>III кв. ко II кв.</span><b>${esc(series.changes[2])}</b></p></article>`).join('');
-  return `<div class="kontur-category-heading"><h3 class="competitor-subheading">${textWithInfo(data.title, info(data.tooltip, data.title), 'title-info-tail')}</h3><p>${esc(data.caption)}</p></div><div class="kontur-category-legend">${legend}</div><div class="kontur-category-chart" role="img" aria-label="Поквартальная динамика КЭП физлиц и КЭП ФНС за 2026 год">${columns}</div><p class="kontur-category-source">${esc(data.sourceNote)}</p><div class="kontur-category-changes">${changes}</div>${renderRadarAnalysis(data.conclusion)}`;
+  const legend = data.series.map((series) => `<p><i class="${esc(series.id)}"></i><b>${esc(series.label)}</b></p>`).join('');
+  const quarters = data.periods.map((period, periodIndex) => {
+    const bars = data.series.map((series) => {
+      const value = series.values[periodIndex];
+      const height = Math.max(12, value / maxValue * 100);
+      return `<div class="kontur-category-bar ${esc(series.id)}" title="${esc(series.label)} — ${value.toLocaleString('ru-RU')}"><b>${value.toLocaleString('ru-RU')}</b><i style="height:${height}%"></i></div>`;
+    }).join('');
+    const changes = periodIndex === 0
+      ? '<p class="kontur-category-base">База сравнения</p>'
+      : `<div class="kontur-category-changes">${data.series.map((series) => `<p><span>${esc(series.label.replace('КЭП ', ''))}</span><b>${esc(series.changes[periodIndex])}</b></p>`).join('')}</div>`;
+    return `<article class="kontur-category-period"><div class="kontur-category-bars">${bars}</div><h4>${esc(period)}</h4>${changes}</article>`;
+  }).join('');
+  return `<div class="kontur-category-heading"><h3 class="competitor-subheading">${textWithInfo(data.title, info(data.tooltip, data.title), 'title-info-tail')}</h3><p>${esc(data.caption)}</p></div><div class="kontur-category-legend">${legend}</div><div class="kontur-category-chart" role="img" aria-label="Поквартальная динамика КЭП физлиц и КЭП ФНС за 2026 год">${quarters}</div><p class="kontur-category-source">${esc(data.sourceNote)}</p>${renderRadarAnalysis(data.conclusion)}`;
 }
 
 function renderKonturMarketPosition() {
@@ -680,8 +864,9 @@ function renderKonturMarketPosition() {
   const maxGrowth = Math.max(...data.growth.map((item) => item.value));
   const kpis = data.kpis.map((item, index) => `<article class="competitor-kpi ${index === 0 ? 'is-primary' : ''}"><p>${esc(item.label)}</p><strong>${esc(item.value)}</strong><small>${esc(item.note)}</small></article>`).join('');
   const growth = data.growth.map((item) => `<div class="growth-row ${esc(item.id)}"><p>${esc(item.label)}</p><div><i style="width:${item.value / maxGrowth * 100}%"></i></div><b>${esc(item.display)}</b></div>`).join('');
-  const scale = data.scale.map((item) => `<article><p>${textWithInfo(item.label, infoWithSource(item.info, item.source, item.label))}</p><strong>${esc(item.value)}</strong><small>${esc(item.note)}</small></article>`).join('');
-  return section('РЫНОЧНАЯ ПОЗИЦИЯ', 'Масштаб и динамика', `<div class="competitor-period">Сравнение: ${esc(data.period)}</div><div class="competitor-kpi-grid">${kpis}</div><div class="competitor-growth"><h3>Темпы роста выпуска</h3><div class="growth-chart">${growth}</div></div>${renderRadarAnalysis(data.conclusion)}${renderKonturCategories(data.categories)}<h3 class="competitor-subheading">Другие показатели масштаба</h3><div class="competitor-scale-grid competitor-scale-grid-1">${scale}</div>`);
+  const scale = data.scale.map((item) => `<article><p>${textWithInfo(item.label, item.infoEmbedded ? infoWithEmbeddedSource(item, item.label) : item.info ? item.source ? infoWithSource(item.info, item.source, item.label) : info(item.info, item.label) : '')}</p><strong>${esc(item.value)}</strong>${item.note ? `<small>${esc(item.note)}</small>` : ''}</article>`).join('');
+  const scaleCount = Math.max(1, Math.min(data.scale.length, 3));
+  return section('РЫНОЧНАЯ ПОЗИЦИЯ', 'Масштаб и динамика', `<div class="competitor-period">Сравнение: ${esc(data.period)}</div><div class="competitor-kpi-grid">${kpis}</div><div class="competitor-growth"><h3>Темпы роста выпуска</h3><div class="growth-chart">${growth}</div></div>${renderRadarAnalysis(data.conclusion)}${renderKonturCategories(data.categories)}<h3 class="competitor-subheading">Другие показатели масштаба</h3><div class="competitor-scale-grid competitor-scale-grid-${scaleCount}">${scale}</div>`);
 }
 
 function renderKontur() {
@@ -691,6 +876,9 @@ function renderKontur() {
       ${renderCompetitorProfileV2(kontur)}
     </section>
     ${renderKonturMarketPosition()}
+    ${renderCompetitorEvents(kontur, 'competitor-zone competitor-zone-events')}
+    ${renderPositioningV2(kontur)}
+    ${competitorMethodologyFold(kontur)}
   </div>`, 'kontur');
 }
 
@@ -741,16 +929,29 @@ function competitorEventDetails(event, group) {
 
 function renderCompetitorEventRow(events, offset, group) {
   const rowClass = events.length === 3 ? 'signal-row-three' : events.length === 1 ? 'signal-row-one' : 'signal-row-two';
-  return `<div class="signal-row ${rowClass} competitor-event-row">${events.map((event, index) => renderCompetitorEvent(event, offset + index, group)).join('')}</div><div class="signal-panel" data-competitor-event-panel="${group}" hidden></div>`;
+  return `<div class="signal-row ${rowClass} competitor-event-row">${events.map((event, index) => renderCompetitorEvent(event, event.sourceIndex ?? offset + index, group)).join('')}</div><div class="signal-panel" data-competitor-event-panel="${group}" hidden></div>`;
 }
 
 function renderCompetitorEvents(competitor, className = '') {
-  const events = competitor.events?.filter((event) => event.title && event.summary && event.sources?.[0]) ?? [];
+  const parseEventDate = (value) => {
+    if (!value) return null;
+    const normalized = /^\d{4}-\d{2}$/.test(value) ? `${value}-01` : value;
+    const date = new Date(`${normalized}T00:00:00`);
+    return Number.isNaN(date.getTime()) ? null : date;
+  };
+  const asOf = parseEventDate(competitor.asOf);
+  const twelveMonthsAgo = asOf ? new Date(asOf) : null;
+  if (twelveMonthsAgo) twelveMonthsAgo.setFullYear(twelveMonthsAgo.getFullYear() - 1);
+  const events = (competitor.events ?? [])
+    .map((event, sourceIndex) => ({ ...event, sourceIndex, parsedEventDate: parseEventDate(event.eventDate) }))
+    .filter((event) => event.title && event.summary && event.sources?.[0])
+    .filter((event) => !asOf || !event.eventDate || (event.parsedEventDate && event.parsedEventDate >= twelveMonthsAgo && event.parsedEventDate <= asOf))
+    .sort((a, b) => (b.parsedEventDate?.getTime() ?? 0) - (a.parsedEventDate?.getTime() ?? 0));
   if (!events.length) return '';
   const visibleEvents = events.slice(0, 3);
   const firstRow = renderCompetitorEventRow(visibleEvents, 0, 'first');
   const extraEvents = events.slice(3);
-  const more = extraEvents.length ? `<div class="competitor-events-more" data-competitor-events-more hidden>${renderCompetitorEventRow(extraEvents, 3, 'extra')}</div><button class="secondary-action inline-disclosure competitor-events-toggle" type="button" data-competitor-events-toggle data-competitor-events-count="${events.length}">Все изменения ↓</button>` : '';
+  const more = extraEvents.length ? `<div class="competitor-events-more" data-competitor-events-more hidden>${renderCompetitorEventRow(extraEvents, 3, 'extra')}</div><button class="secondary-action inline-disclosure competitor-events-toggle" type="button" data-competitor-events-toggle data-competitor-events-count="${events.length}">Все изменения (${events.length}) ↓</button>` : '';
   return section('СОБЫТИЯ И ВАЖНЫЕ ИЗМЕНЕНИЯ', `Что меняется у ${competitor.eventsName ?? competitor.shortName}`, `${firstRow}${more}`, className);
 }
 
@@ -834,6 +1035,141 @@ function render(resetScroll = false) {
   renderMarket();
 }
 
+function positionFinancialKonturTooltip(trigger) {
+  const tooltip = trigger?.querySelector('[role="tooltip"]');
+  if (!tooltip) return;
+  const triggerRect = trigger.getBoundingClientRect();
+  const tooltipRect = tooltip.getBoundingClientRect();
+  const viewportPadding = 12;
+  const left = Math.max(viewportPadding, Math.min(
+    triggerRect.left + triggerRect.width / 2 - tooltipRect.width / 2,
+    window.innerWidth - tooltipRect.width - viewportPadding
+  ));
+  const opensBelow = triggerRect.top - tooltipRect.height - viewportPadding < 0;
+  const top = opensBelow
+    ? Math.min(window.innerHeight - tooltipRect.height - viewportPadding, triggerRect.bottom + 10)
+    : triggerRect.top - tooltipRect.height - 10;
+  tooltip.style.setProperty('--financial-tooltip-left', `${left}px`);
+  tooltip.style.setProperty('--financial-tooltip-top', `${Math.max(viewportPadding, top)}px`);
+}
+
+function financialPlayerFromTrigger(trigger) {
+  const shell = trigger?.closest('[data-financial-chart-shell]');
+  const metric = market.financials.metrics[shell?.dataset.financialMetric];
+  const player = metric?.players[Number(trigger?.dataset.financialPlayer)];
+  return { shell, metric, player };
+}
+
+function positionFinancialGroupTooltip(trigger, tooltip, point = {}) {
+  if (!trigger || !tooltip) return;
+  const triggerRect = trigger.getBoundingClientRect();
+  const tooltipRect = tooltip.getBoundingClientRect();
+  const viewportPadding = 12;
+  const anchorX = Number.isFinite(point.clientX) ? point.clientX : triggerRect.left + triggerRect.width / 2;
+  const anchorY = Number.isFinite(point.clientY) ? point.clientY : triggerRect.top + triggerRect.height / 2;
+  const left = Math.max(viewportPadding, Math.min(
+    anchorX + 14,
+    window.innerWidth - tooltipRect.width - viewportPadding
+  ));
+  const opensBelow = anchorY - tooltipRect.height - viewportPadding < 0;
+  const top = opensBelow
+    ? Math.min(window.innerHeight - tooltipRect.height - viewportPadding, anchorY + 14)
+    : anchorY - tooltipRect.height - 14;
+  tooltip.style.setProperty('--financial-tooltip-left', `${left}px`);
+  tooltip.style.setProperty('--financial-tooltip-top', `${Math.max(viewportPadding, top)}px`);
+}
+
+function showFinancialGroupTooltip(trigger, point) {
+  const { shell, metric, player } = financialPlayerFromTrigger(trigger);
+  const tooltip = shell?.querySelector('[data-financial-group-tooltip]');
+  if (!tooltip || !metric || !player) return;
+  tooltip.innerHTML = financialGroupTooltipContent(player, shell.dataset.financialMetric);
+  tooltip.hidden = false;
+  tooltip.dataset.financialPlayer = trigger.dataset.financialPlayer;
+  document.querySelectorAll('[data-financial-player]').forEach((item) => item.setAttribute('aria-expanded', String(item === trigger)));
+  positionFinancialGroupTooltip(trigger, tooltip, point);
+}
+
+function hideFinancialGroupTooltip(shell = document.querySelector('[data-financial-chart-shell]')) {
+  const tooltip = shell?.querySelector('[data-financial-group-tooltip]');
+  if (!tooltip) return;
+  tooltip.hidden = true;
+  delete tooltip.dataset.financialPlayer;
+  shell.querySelectorAll('[data-financial-player]').forEach((item) => item.setAttribute('aria-expanded', 'false'));
+}
+
+function financialHoverZone(target) {
+  return target?.closest?.('[data-financial-hover-zone], .financial-bar:not(.is-placeholder)');
+}
+
+document.addEventListener('pointerover', (event) => {
+  const trigger = event.target.closest('[data-financial-kontur-tooltip]');
+  if (trigger) positionFinancialKonturTooltip(trigger);
+  const zone = financialHoverZone(event.target);
+  const group = zone?.closest('[data-financial-player]');
+  if (group) showFinancialGroupTooltip(group, event);
+});
+
+document.addEventListener('pointerout', (event) => {
+  if (event.pointerType === 'touch') return;
+  const zone = financialHoverZone(event.target);
+  const group = zone?.closest('[data-financial-player]');
+  const nextGroup = financialHoverZone(event.relatedTarget)?.closest('[data-financial-player]');
+  if (!group || nextGroup === group) return;
+  const shell = group.closest('[data-financial-chart-shell]');
+  const tooltip = shell?.querySelector('[data-financial-group-tooltip]');
+  if (tooltip?.dataset.financialPlayer === group.dataset.financialPlayer) hideFinancialGroupTooltip(shell);
+});
+
+document.addEventListener('pointerup', (event) => {
+  if (event.pointerType !== 'touch') return;
+  const zone = financialHoverZone(event.target);
+  const group = zone?.closest('[data-financial-player]');
+  if (group) showFinancialGroupTooltip(group, event);
+  else hideFinancialGroupTooltip();
+});
+
+document.addEventListener('pointermove', (event) => {
+  const zone = financialHoverZone(event.target);
+  const group = zone?.closest('[data-financial-player]');
+  const tooltip = group?.closest('[data-financial-chart-shell]')?.querySelector('[data-financial-group-tooltip]');
+  if (group && tooltip?.dataset.financialPlayer === group.dataset.financialPlayer) positionFinancialGroupTooltip(group, tooltip, event);
+});
+
+document.addEventListener('focusin', (event) => {
+  const trigger = event.target.closest('[data-financial-kontur-tooltip]');
+  if (trigger) positionFinancialKonturTooltip(trigger);
+  const group = event.target.closest('[data-financial-player]');
+  if (group && !event.target.closest('a, [data-financial-kontur-tooltip]')) showFinancialGroupTooltip(group);
+});
+
+document.addEventListener('focusout', (event) => {
+  const group = event.target.closest('[data-financial-player]');
+  const nextGroup = event.relatedTarget?.closest?.('[data-financial-player]');
+  if (!group || nextGroup === group) return;
+  const shell = group.closest('[data-financial-chart-shell]');
+  const tooltip = shell?.querySelector('[data-financial-group-tooltip]');
+  if (tooltip?.dataset.financialPlayer === group.dataset.financialPlayer) hideFinancialGroupTooltip(shell);
+});
+
+window.addEventListener('resize', () => {
+  document.querySelectorAll('[data-financial-kontur-tooltip]').forEach(positionFinancialKonturTooltip);
+  const tooltip = document.querySelector('[data-financial-group-tooltip]:not([hidden])');
+  const trigger = tooltip ? document.querySelector(`[data-financial-player="${tooltip.dataset.financialPlayer}"]`) : null;
+  if (tooltip && trigger) positionFinancialGroupTooltip(trigger, tooltip);
+});
+
+document.addEventListener('keydown', (event) => {
+  const group = event.target.closest('[data-financial-player]');
+  if (event.key === 'Escape') {
+    hideFinancialGroupTooltip();
+    return;
+  }
+  if (!group || !['Enter', ' '].includes(event.key)) return;
+  event.preventDefault();
+  showFinancialGroupTooltip(group);
+});
+
 window.addEventListener('hashchange', () => render(true));
 document.addEventListener('click', (event) => {
   if (event.target.closest('.nav-menu a')) event.target.closest('.nav-menu').removeAttribute('open');
@@ -853,6 +1189,17 @@ document.addEventListener('click', (event) => {
 
   const rankingDownload = event.target.closest('[data-ranking-download]');
   if (rankingDownload) downloadRanking();
+
+  const financialMetricButton = event.target.closest('[data-financial-metric]');
+  if (financialMetricButton) {
+    activeFinancialMetric = financialMetricButton.dataset.financialMetric;
+    document.querySelectorAll('[data-financial-metric]').forEach((button) => button.classList.toggle('active', button === financialMetricButton));
+    const snapshot = document.querySelector('[data-financial-snapshot]');
+    if (snapshot) snapshot.innerHTML = renderFinancialSnapshot(activeFinancialMetric);
+  }
+
+  const financialDownload = event.target.closest('[data-financial-download]');
+  if (financialDownload) downloadFinancials('revenue');
 
   const signalButton = event.target.closest('[data-signal-index]');
   if (signalButton) {
@@ -874,8 +1221,9 @@ document.addEventListener('click', (event) => {
   const competitorEventButton = event.target.closest('[data-competitor-event-index]');
   if (competitorEventButton) {
     const index = Number(competitorEventButton.dataset.competitorEventIndex);
-    const [, slug] = location.hash.replace(/^#/, '').split('/');
-    const competitor = competitors[slug];
+    const route = location.hash.replace(/^#/, '');
+    const [, slug] = route.split('/');
+    const competitor = route === 'kontur' ? kontur : competitors[slug];
     const item = competitor?.events?.[index];
     const card = competitorEventButton.closest('[data-competitor-event-card]');
     const wasSelected = card?.classList.contains('selected');
@@ -906,7 +1254,7 @@ document.addEventListener('click', (event) => {
     const more = document.querySelector('[data-competitor-events-more]');
     if (more) {
       more.hidden = !more.hidden;
-      competitorEventsToggle.textContent = more.hidden ? 'Все изменения ↓' : 'Скрыть ↑';
+      competitorEventsToggle.textContent = more.hidden ? `Все изменения (${competitorEventsToggle.dataset.competitorEventsCount}) ↓` : 'Скрыть ↑';
     }
   }
 

@@ -7,6 +7,8 @@
     "build": "node scripts/build.mjs",
     "export:tenzor": "node scripts/export-tenzor-standalone.mjs",
     "export:taxcom": "node scripts/export-taxcom-standalone.mjs",
+    "export:kontur": "node scripts/export-kontur-standalone.mjs",
+    "export:market": "node scripts/export-standalone.mjs",
     "serve": "node scripts/serve.mjs",
     "check": "node --check src/main.js && node --check src/data/market.js && node --check src/data/competitors.js"
   }
