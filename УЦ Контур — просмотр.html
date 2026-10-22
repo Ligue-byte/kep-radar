@@ -3242,6 +3242,124 @@ const kontur = {
       ]
     }
   },
+  productsV2: {
+    baseNoteEmbedded: {
+      before: 'Публичные цены проверены 22.10.2026. В карточках руководителя / ИП показана стоимость сопровождения получения бесплатной КЭП УЦ ФНС и сервисов Контура, а не цена выпуска сертификата ФНС. Источники: ',
+      linkText: 'тарифы для руководителей',
+      source: { href: 'https://ca.kontur.ru/certificate/fns' },
+      after: '; ',
+      extraSources: [
+        { text: 'сотрудников', href: 'https://ca.kontur.ru/certificate/employees', after: '; ' },
+        { text: 'физлиц', href: 'https://ca.kontur.ru/certificate/private', after: '.' }
+      ]
+    },
+    baseOffers: [
+      {
+        role: 'Руководитель / ИП',
+        price: '4 000 ₽',
+        meta: '15 месяцев · 4 варианта',
+        detailLabel: 'Вариант',
+        tariffs: [
+          { name: 'Для базовых задач', price: '4 000 ₽ / 15 мес.', includes: ['Сопровождение получения бесплатной КЭП УЦ ФНС', 'управление сертификатами', 'автонастройка и поддержка'] },
+          { name: 'Для торгов', price: '5 900 ₽ / 15 мес.', includes: ['Базовые возможности', 'консультации по участию в торгах'] },
+          { name: 'Универсальная', price: '7 900 ₽ / 15 мес.', includes: ['Расширенное сопровождение', 'торги', 'отчётность', 'возможность приобретения доступов к ЭТП'] },
+          { name: 'Универсальная 2.0', price: '15 500 ₽ / 30 мес.', includes: ['Сопровождение двух сертификатов ФНС по 15 месяцев', 'оформление второго онлайн по условиям предложения'] }
+        ]
+      },
+      {
+        role: 'Сотрудник',
+        price: '4 000 ₽',
+        meta: '12 месяцев · 4 варианта',
+        detailLabel: 'Вариант',
+        tariffs: [
+          { name: 'Для базовых задач', price: '4 000 ₽ / 12 мес.', includes: ['КЭП физлица', 'управление сертификатами организации', 'настройка и поддержка'] },
+          { name: 'Для торгов', price: '6 900 ₽ / 12 мес.', includes: ['КЭП сотрудника', 'экспертное сопровождение участия в торгах'] },
+          { name: 'Универсальная', price: '7 900 ₽ / 12 мес.', includes: ['Расширенный набор сценариев', 'консультации по торгам', 'три перевыпуска по условиям тарифа'] },
+          { name: 'Мобильная подпись', price: '4 000 ₽ / 12 мес.', includes: ['Подписание со смартфона', 'поддерживаемые мобильные сервисы Контура'] }
+        ]
+      },
+      {
+        role: 'Физлицо',
+        price: '2 400 ₽',
+        meta: '12 месяцев · 2 варианта',
+        detailLabel: 'Вариант',
+        tariffs: [
+          { name: 'Для личных целей', price: '2 400 ₽ / 12 мес.', includes: ['КЭП для личных документов', 'Росреестра и других личных задач', 'настройка и поддержка'] },
+          { name: 'Подписка на 24 месяца', price: '4 400 ₽ / 24 мес.', includes: ['КЭП для личных задач', 'неограниченный перевыпуск в течение двух лет по условиям тарифа'] }
+        ]
+      }
+    ],
+    otherOffers: [
+      {
+        title: 'Контур.Доверенность',
+        price: 'Стоимость: от 1 566 ₽',
+        description: 'Создание и управление МЧД с пакетной оплатой по количеству доверенностей. Для интеграции предусмотрены отдельные API-лицензии.',
+        meta: '6 пакетов + API',
+        detailLabel: 'Пакет / тариф',
+        tariffs: [
+          { name: '1 МЧД', price: '1 566 ₽', includes: ['Одна доверенность'] },
+          { name: '2 МЧД', price: '2 610 ₽', includes: ['Две доверенности в пакете'] },
+          { name: '3 МЧД', price: '3 298 ₽', includes: ['Пакет из трёх МЧД'] },
+          { name: '5 МЧД', price: '4 698 ₽', includes: ['Пакет из пяти МЧД'] },
+          { name: '10 МЧД', price: '7 925 ₽', includes: ['Пакет из десяти МЧД'] },
+          { name: 'Безлимит', price: '49 851 ₽', includes: ['Выпуск МЧД без ограничения количества по условиям тарифа'] },
+          { name: 'API — Основной', price: '155 000 ₽ / год', includes: ['Интеграция операций с МЧД в информационную систему'] },
+          { name: 'API + SDK — Расширенный', price: '191 000 ₽ / год', includes: ['API и инструменты интеграции, включая SDK'] }
+        ]
+      },
+      {
+        title: 'Корпоративный центр регистрации',
+        price: 'Стоимость: от 20 000 ₽/год',
+        description: 'Корпоративный выпуск и централизованное управление сертификатами сотрудников. Возможности зависят от выбранного тарифа.',
+        meta: '4 тарифа + модификатор МЧД',
+        detailLabel: 'Тариф',
+        tariffs: [
+          { name: 'Стартовый', price: '20 000 ₽ / год', includes: ['Базовый доступ администратора', 'выпуск сертификатов сотрудников'] },
+          { name: 'Стандартный', price: '34 000 ₽ / год', includes: ['Дополнительные возможности распределения работы'] },
+          { name: 'Корпоративный', price: '54 000 ₽ / год', includes: ['Расширенные корпоративные возможности', 'управление пользователями'] },
+          { name: 'Корпоративный +', price: '80 000 ₽ / год', includes: ['Максимальный уровень корпоративного предложения в публичной линейке'] },
+          { name: 'Модификатор «Управление МЧД»', price: '+16 000 ₽', includes: ['Дополнительные функции контроля МЧД для применимых тарифов'] }
+        ]
+      },
+      {
+        title: 'Контур.Крипто',
+        price: 'Стоимость: платные тарифы от 2 499 ₽/год',
+        description: 'Подписание и проверка документов с ЭП в браузере. Предусмотрены бесплатный тариф, индивидуальная подписка и командная работа.',
+        meta: '3 тарифа',
+        detailLabel: 'Тариф',
+        tariffs: [
+          { name: 'Бесплатный', price: 'Бесплатно', includes: ['29 операций за 90 дней', 'базовое подписание и проверка'] },
+          { name: 'Премиум', price: '2 499 ₽ / год', includes: ['Безлимит операций для одного пользователя'] },
+          { name: 'Командный', price: 'от 7 999 ₽ / год', includes: ['Возможности Премиума для команды', 'централизованное управление пользователями'] }
+        ]
+      }
+    ],
+    addons: [],
+    promotions: [
+      {
+        label: 'СПЕЦПРЕДЛОЖЕНИЕ',
+        title: 'Универсальная КЭП + сервисы Контура в подарок',
+        value: '7 900 ₽',
+        description: 'Для ИП и ООО младше одного года: сопровождение получения КЭП ФНС и три месяца бесплатного доступа к сервисам Контура.',
+        note: 'Условие участия: ИП или ООО зарегистрировано менее года. Срок бонусного доступа — 3 месяца. Дата окончания публично не указана.'
+      },
+      {
+        label: 'СПЕЦПРЕДЛОЖЕНИЕ',
+        title: 'КЭП + МЧД',
+        value: '4 624 ₽',
+        valueInfo: {
+          before: 'На странице для главных бухгалтеров базовый набор сотрудника «КЭП + МЧД» указан от 4 624 ₽ за 12 месяцев. На витрине для сотрудников одноимённая промо-позиция показана за 7 900 ₽, но сопоставимый состав не раскрыт. В карточке использована более конкретно описанная цена базового комплекта. Источники: ',
+          linkText: 'страница для главных бухгалтеров',
+          source: { href: 'https://ca.kontur.ru/podpis-dlya-glavbuha' },
+          after: '; ',
+          extraSources: [{ text: 'витрина для сотрудников', href: 'https://ca.kontur.ru/certificate/employees', after: '.' }]
+        },
+        description: 'Комплект электронной подписи сотрудника и машиночитаемой доверенности для подписания документов от имени организации.',
+        note: 'Цена относится к базовому комплекту на 12 месяцев.'
+      }
+    ],
+    analysis: 'Контур формирует несколько уровней монетизации: сопровождение КЭП, расширенные тарифы, пакетные МЧД и корпоративные лицензии. Широкая линейка охватывает задачи от разового подписания до массового выпуска и создаёт возможности для дополнительных продаж. При этом пересекающиеся тарифы и опции могут усложнять выбор и оценку итоговой стоимости.'
+  },
   events: [
     {
       date: 'ИЮН 2026',
@@ -3336,6 +3454,28 @@ const kontur = {
         { label: 'РЖД Бизнес Актив ↗', href: 'https://ca.kontur.ru/articles/84660-dostupen_vypusk_sertifikatov_elektronnyh_podpisey' },
         { label: 'ООО «СОЛАР СЕКЬЮРИТИ» ↗', href: 'https://ca.kontur.ru/articles/84717-vydavali_kep_na_rabochih_mestah_za_15_minut' },
         { label: 'Стройтранснефтегаз ↗', href: 'https://ca.kontur.ru/articles/84723-uvelichili_kolichestvo_sertifikatov_ep' }
+      ] },
+      { name: 'Официальные тарифы КЭП Контура', links: [
+        { label: 'КЭП для руководителей и ИП ↗', href: 'https://ca.kontur.ru/certificate/fns' },
+        { label: 'КЭП для сотрудников ↗', href: 'https://ca.kontur.ru/certificate/employees' },
+        { label: 'КЭП для физлиц ↗', href: 'https://ca.kontur.ru/certificate/private' }
+      ] },
+      { name: 'Контур.Доверенность и API', links: [
+        { label: 'Пакеты МЧД ↗', href: 'https://kontur.ru/mchd/price?p=1210' },
+        { label: 'API Контур.Доверенности ↗', href: 'https://kontur.ru/mchd/api' }
+      ] },
+      { name: 'Корпоративный центр регистрации', links: [
+        { label: 'Тарифы и возможности КЦР ↗', href: 'https://ca.kontur.ru/korporativnim-klientam' }
+      ] },
+      { name: 'Контур.Крипто', links: [
+        { label: 'Тарифы Контур.Крипто ↗', href: 'https://crypto.kontur.ru/' }
+      ] },
+      { name: 'Специальные предложения УЦ', links: [
+        { label: 'Универсальная КЭП и сервисы в подарок ↗', href: 'https://ca.kontur.ru/certificate/158' },
+        { label: 'КЭП + МЧД для главного бухгалтера ↗', href: 'https://ca.kontur.ru/podpis-dlya-glavbuha' }
+      ] },
+      { name: 'Официальные прайс-листы дополнительных услуг', links: [
+        { label: 'Документы и прайс-листы УЦ ↗', href: 'https://ca.kontur.ru/about/documents' }
       ] }
     ]
   }
@@ -4018,7 +4158,7 @@ function renderProductsV2(competitor, className = '') {
     </div>` : '';
   const promotions = data.promotions?.length ? `
     <h3 class="competitor-subheading product-subheading">Акции и специальные предложения</h3>
-    <div class="promo-grid promo-grid-${Math.min(data.promotions.length, 3)}">${data.promotions.map((promo) => `<article><span>${esc(promo.label)}</span><h4>${esc(promo.title)}</h4><strong>${esc(promo.value)}</strong><p>${esc(promo.description)}</p>${promo.note ? `<p class="promo-note">${esc(promo.note)}</p>` : ''}</article>`).join('')}</div>` : data.promotionsEmptyNote ? `
+    <div class="promo-grid promo-grid-${Math.min(data.promotions.length, 3)}">${data.promotions.map((promo) => `<article><span>${esc(promo.label)}</span><h4>${esc(promo.title)}</h4><strong>${promo.valueInfo ? textWithInfo(promo.value, infoWithEmbeddedSource(promo.valueInfo, `Пояснение цены «${promo.title}»`)) : esc(promo.value)}</strong><p>${esc(promo.description)}</p>${promo.note ? `<p class="promo-note">${esc(promo.note)}</p>` : ''}</article>`).join('')}</div>` : data.promotionsEmptyNote ? `
     <h3 class="competitor-subheading product-subheading">Акции и специальные предложения</h3>
     <div class="product-empty-state">${esc(data.promotionsEmptyNote)}</div>` : '';
   const analysis = renderRadarAnalysis(data.analysis);
@@ -4349,6 +4489,7 @@ function renderKontur() {
     ${renderKonturMarketPosition()}
     ${renderCompetitorEvents(kontur, 'competitor-zone competitor-zone-events')}
     ${renderPositioningV2(kontur)}
+    ${renderProductsV2(kontur, 'competitor-zone competitor-zone-products')}
     ${competitorMethodologyFold(kontur)}
   </div>`, 'kontur');
 }

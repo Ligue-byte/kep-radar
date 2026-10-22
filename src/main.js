@@ -547,7 +547,7 @@ function renderProductsV2(competitor, className = '') {
     </div>` : '';
   const promotions = data.promotions?.length ? `
     <h3 class="competitor-subheading product-subheading">Акции и специальные предложения</h3>
-    <div class="promo-grid promo-grid-${Math.min(data.promotions.length, 3)}">${data.promotions.map((promo) => `<article><span>${esc(promo.label)}</span><h4>${esc(promo.title)}</h4><strong>${esc(promo.value)}</strong><p>${esc(promo.description)}</p>${promo.note ? `<p class="promo-note">${esc(promo.note)}</p>` : ''}</article>`).join('')}</div>` : data.promotionsEmptyNote ? `
+    <div class="promo-grid promo-grid-${Math.min(data.promotions.length, 3)}">${data.promotions.map((promo) => `<article><span>${esc(promo.label)}</span><h4>${esc(promo.title)}</h4><strong>${promo.valueInfo ? textWithInfo(promo.value, infoWithEmbeddedSource(promo.valueInfo, `Пояснение цены «${promo.title}»`)) : esc(promo.value)}</strong><p>${esc(promo.description)}</p>${promo.note ? `<p class="promo-note">${esc(promo.note)}</p>` : ''}</article>`).join('')}</div>` : data.promotionsEmptyNote ? `
     <h3 class="competitor-subheading product-subheading">Акции и специальные предложения</h3>
     <div class="product-empty-state">${esc(data.promotionsEmptyNote)}</div>` : '';
   const analysis = renderRadarAnalysis(data.analysis);
@@ -878,6 +878,7 @@ function renderKontur() {
     ${renderKonturMarketPosition()}
     ${renderCompetitorEvents(kontur, 'competitor-zone competitor-zone-events')}
     ${renderPositioningV2(kontur)}
+    ${renderProductsV2(kontur, 'competitor-zone competitor-zone-products')}
     ${competitorMethodologyFold(kontur)}
   </div>`, 'kontur');
 }
