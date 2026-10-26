@@ -74,13 +74,15 @@ function renderMarketMchd() {
     <div class="mchd-columns">${mchdTable(market.mchd.transferred, 'Передано на хранение')}${mchdTable(market.mchd.requested, 'Запрошено из реестра')}</div>`);
 }
 
-const info = (text, label = 'Пояснение') => `<span class="info-tip" tabindex="0" aria-label="${esc(label)}"><span>i</span><span role="tooltip">${esc(text)}</span></span>`;
+const infoTip = (content, label) => `<span class="info-tip" data-info-tip tabindex="0" role="button" aria-expanded="false" aria-label="${esc(label)}"><span aria-hidden="true">i</span><span role="tooltip">${content}</span></span>`;
+const info = (text, label = 'Пояснение') => infoTip(esc(text), label);
 const externalLink = (source) => `<a href="${esc(source.href)}"${source.href.startsWith('http') ? ' target="_blank" rel="noreferrer"' : ''}>${esc(source.label ?? source.name)}</a>`;
+const embeddedSourceLink = (source) => `<a class="source-link" href="${esc(source.href)}" target="_blank" rel="noreferrer">${esc(source.text)}&nbsp;<span class="source-arrow">↗</span></a>`;
 const infoWithEmbeddedSource = (item, label) => {
   const embedded = item.infoEmbedded ?? item;
-  return `<span class="info-tip" tabindex="0" aria-label="${esc(label)}"><span>i</span><span role="tooltip">${esc(embedded.before)}<a href="${esc(embedded.source.href)}" target="_blank" rel="noreferrer">${esc(embedded.linkText)} <span class="source-arrow">↗</span></a>${esc(embedded.after ?? '')}${(embedded.extraSources ?? []).map((source) => ` <a href="${esc(source.href)}" target="_blank" rel="noreferrer">${esc(source.text)} <span class="source-arrow">↗</span></a>${esc(source.after ?? '')}`).join('')}</span></span>`;
+  return infoTip(`${esc(embedded.before)}${embeddedSourceLink({ text: embedded.linkText, href: embedded.source.href })}${esc(embedded.after ?? '')}${(embedded.extraSources ?? []).map((source) => ` ${embeddedSourceLink(source)}${esc(source.after ?? '')}`).join('')}`, label);
 };
-const infoWithSource = (text, source, label = 'Пояснение') => `<span class="info-tip" tabindex="0" aria-label="${esc(label)}"><span>i</span><span role="tooltip">${esc(text)} ${externalLink(source)}</span></span>`;
+const infoWithSource = (text, source, label = 'Пояснение') => infoTip(`${esc(text)} ${externalLink(source)}`, label);
 const inlineInfo = (content, tooltip, className = '') => tooltip ? `<span class="info-inline${className ? ` ${className}` : ''}"><span>${content}</span>${tooltip}</span>` : content;
 const textWithInfo = (text, tooltip, className = '') => {
   if (!tooltip) return esc(text);
@@ -88,6 +90,9 @@ const textWithInfo = (text, tooltip, className = '') => {
   const lastWord = words.pop();
   return `${words.length ? `${esc(words.join(' '))} ` : ''}${inlineInfo(esc(lastWord), tooltip, className)}`;
 };
+const promoPriceWithInfo = (price, tooltip) => tooltip
+  ? `<span class="promo-price-with-info">${esc(price)}${tooltip}</span>`
+  : esc(price);
 
 function formatVolumeChange(value) {
   if (!Number.isFinite(value)) return '—';
@@ -547,7 +552,7 @@ function renderProductsV2(competitor, className = '') {
     </div>` : '';
   const promotions = data.promotions?.length ? `
     <h3 class="competitor-subheading product-subheading">Акции и специальные предложения</h3>
-    <div class="promo-grid promo-grid-${Math.min(data.promotions.length, 3)}">${data.promotions.map((promo) => `<article><span>${esc(promo.label)}</span><h4>${esc(promo.title)}</h4><strong>${promo.valueInfo ? textWithInfo(promo.value, infoWithEmbeddedSource(promo.valueInfo, `Пояснение цены «${promo.title}»`)) : esc(promo.value)}</strong><p>${esc(promo.description)}</p>${promo.note ? `<p class="promo-note">${esc(promo.note)}</p>` : ''}</article>`).join('')}</div>` : data.promotionsEmptyNote ? `
+    <div class="promo-grid promo-grid-${Math.min(data.promotions.length, 3)}">${data.promotions.map((promo) => `<article><span>${esc(promo.label)}</span><h4>${esc(promo.title)}</h4><strong>${promoPriceWithInfo(promo.value, promo.valueInfo ? infoWithEmbeddedSource(promo.valueInfo, `Пояснение цены «${promo.title}»`) : '')}</strong><p>${esc(promo.description)}</p>${promo.note ? `<p class="promo-note">${esc(promo.note)}</p>` : ''}</article>`).join('')}</div>` : data.promotionsEmptyNote ? `
     <h3 class="competitor-subheading product-subheading">Акции и специальные предложения</h3>
     <div class="product-empty-state">${esc(data.promotionsEmptyNote)}</div>` : '';
   const analysis = renderRadarAnalysis(data.analysis);
@@ -632,7 +637,10 @@ function renderJourneyV2(competitor, className = '') {
   const contextParts = noResearch
     ? [researchContext.scenario, researchContext.period]
     : ['Контрольная покупка', researchContext.scenario, researchContext.period];
-  const context = `<div class="journey-context"><p>${contextParts.filter(Boolean).map(esc).join(' · ')}</p><span class="${contextStatusClass}">${esc(statusLabel)}</span></div>`;
+  const defaultContextLabel = contextParts.filter(Boolean).join(' · ');
+  const contextLabel = researchContext.contextLabel
+    ?? (noResearch && !defaultContextLabel ? 'Консультация и контрольная покупка не проводились' : defaultContextLabel);
+  const context = `<div class="journey-context"><p>${esc(contextLabel)}</p><span class="${contextStatusClass}">${esc(statusLabel)}</span></div>`;
   const stagesList = data.journeyStages ?? [];
   const stages = !noResearch && stagesList.length ? `<div class="journey-stage-grid">${stagesList.map(renderJourneyStage).join('')}</div>` : '';
   const panels = noResearch ? '' : stagesList.map(renderJourneyPanel).join('');
@@ -879,6 +887,9 @@ function renderKontur() {
     ${renderCompetitorEvents(kontur, 'competitor-zone competitor-zone-events')}
     ${renderPositioningV2(kontur)}
     ${renderProductsV2(kontur, 'competitor-zone competitor-zone-products')}
+    ${renderSales(kontur)}
+    ${renderJourneyV2(kontur, 'competitor-zone competitor-zone-journey')}
+    ${renderFunctionalityV2(kontur, 'competitor-zone competitor-zone-functionality')}
     ${competitorMethodologyFold(kontur)}
   </div>`, 'kontur');
 }
@@ -1103,7 +1114,58 @@ function financialHoverZone(target) {
   return target?.closest?.('[data-financial-hover-zone], .financial-bar:not(.is-placeholder)');
 }
 
+function closeInfoTip(trigger) {
+  trigger.classList.remove('is-open');
+  trigger.setAttribute('aria-expanded', 'false');
+}
+
+function closeInfoTips(except = null) {
+  document.querySelectorAll('[data-info-tip].is-open').forEach((trigger) => {
+    if (trigger !== except) closeInfoTip(trigger);
+  });
+}
+
+function positionInfoTip(trigger) {
+  const tooltip = trigger.querySelector('[role="tooltip"]');
+  const icon = trigger.firstElementChild;
+  if (!tooltip || !icon) return;
+
+  const inset = 12;
+  const gap = 12;
+  const viewportWidth = window.innerWidth;
+  const viewportHeight = window.innerHeight;
+  const anchor = icon.getBoundingClientRect();
+  const width = Math.min(290, viewportWidth - inset * 2);
+  tooltip.style.width = `${width}px`;
+  const { height } = tooltip.getBoundingClientRect();
+  const clamp = (value, min, max) => Math.min(Math.max(value, min), max);
+  const centeredX = clamp(anchor.left + anchor.width / 2 - width / 2, inset, viewportWidth - width - inset);
+  const centeredY = clamp(anchor.top + anchor.height / 2 - height / 2, inset, viewportHeight - height - inset);
+  const place = (x, y) => {
+    tooltip.style.setProperty('--info-tooltip-x', `${Math.round(x)}px`);
+    tooltip.style.setProperty('--info-tooltip-y', `${Math.round(y)}px`);
+  };
+
+  if (viewportWidth <= 680) {
+    if (anchor.top - gap - height >= inset) return place(centeredX, anchor.top - gap - height);
+    return place(centeredX, clamp(anchor.bottom + gap, inset, viewportHeight - height - inset));
+  }
+  if (anchor.right + gap + width <= viewportWidth - inset) return place(anchor.right + gap, centeredY);
+  if (anchor.left - gap - width >= inset) return place(anchor.left - gap - width, centeredY);
+  if (anchor.top - gap - height >= inset) return place(centeredX, anchor.top - gap - height);
+  place(centeredX, clamp(anchor.bottom + gap, inset, viewportHeight - height - inset));
+}
+
+function openInfoTip(trigger) {
+  closeInfoTips(trigger);
+  trigger.classList.add('is-open');
+  trigger.setAttribute('aria-expanded', 'true');
+  positionInfoTip(trigger);
+}
+
 document.addEventListener('pointerover', (event) => {
+  const infoTrigger = event.target.closest('[data-info-tip]');
+  if (infoTrigger && event.pointerType !== 'touch') openInfoTip(infoTrigger);
   const trigger = event.target.closest('[data-financial-kontur-tooltip]');
   if (trigger) positionFinancialKonturTooltip(trigger);
   const zone = financialHoverZone(event.target);
@@ -1112,6 +1174,8 @@ document.addEventListener('pointerover', (event) => {
 });
 
 document.addEventListener('pointerout', (event) => {
+  const infoTrigger = event.target.closest('[data-info-tip]');
+  if (infoTrigger && event.pointerType !== 'touch' && !infoTrigger.contains(event.relatedTarget)) closeInfoTip(infoTrigger);
   if (event.pointerType === 'touch') return;
   const zone = financialHoverZone(event.target);
   const group = zone?.closest('[data-financial-player]');
@@ -1138,6 +1202,8 @@ document.addEventListener('pointermove', (event) => {
 });
 
 document.addEventListener('focusin', (event) => {
+  const infoTrigger = event.target.closest('[data-info-tip]');
+  if (infoTrigger) openInfoTip(infoTrigger);
   const trigger = event.target.closest('[data-financial-kontur-tooltip]');
   if (trigger) positionFinancialKonturTooltip(trigger);
   const group = event.target.closest('[data-financial-player]');
@@ -1145,6 +1211,8 @@ document.addEventListener('focusin', (event) => {
 });
 
 document.addEventListener('focusout', (event) => {
+  const infoTrigger = event.target.closest('[data-info-tip]');
+  if (infoTrigger && !infoTrigger.contains(event.relatedTarget)) closeInfoTip(infoTrigger);
   const group = event.target.closest('[data-financial-player]');
   const nextGroup = event.relatedTarget?.closest?.('[data-financial-player]');
   if (!group || nextGroup === group) return;
@@ -1154,16 +1222,29 @@ document.addEventListener('focusout', (event) => {
 });
 
 window.addEventListener('resize', () => {
+  document.querySelectorAll('[data-info-tip].is-open').forEach(positionInfoTip);
   document.querySelectorAll('[data-financial-kontur-tooltip]').forEach(positionFinancialKonturTooltip);
   const tooltip = document.querySelector('[data-financial-group-tooltip]:not([hidden])');
   const trigger = tooltip ? document.querySelector(`[data-financial-player="${tooltip.dataset.financialPlayer}"]`) : null;
   if (tooltip && trigger) positionFinancialGroupTooltip(trigger, tooltip);
 });
 
+window.addEventListener('scroll', () => {
+  document.querySelectorAll('[data-info-tip].is-open').forEach(positionInfoTip);
+}, true);
+
 document.addEventListener('keydown', (event) => {
+  const infoTrigger = event.target.closest('[data-info-tip]');
   const group = event.target.closest('[data-financial-player]');
   if (event.key === 'Escape') {
+    closeInfoTips();
     hideFinancialGroupTooltip();
+    return;
+  }
+  if (infoTrigger && ['Enter', ' '].includes(event.key)) {
+    event.preventDefault();
+    if (infoTrigger.classList.contains('is-open')) closeInfoTip(infoTrigger);
+    else openInfoTip(infoTrigger);
     return;
   }
   if (!group || !['Enter', ' '].includes(event.key)) return;
@@ -1174,6 +1255,16 @@ document.addEventListener('keydown', (event) => {
 window.addEventListener('hashchange', () => render(true));
 document.addEventListener('click', (event) => {
   if (event.target.closest('.nav-menu a')) event.target.closest('.nav-menu').removeAttribute('open');
+
+  const infoTrigger = event.target.closest('[data-info-tip]');
+  if (infoTrigger) {
+    if (event.target.closest('a')) return;
+    event.preventDefault();
+    if (infoTrigger.classList.contains('is-open')) closeInfoTip(infoTrigger);
+    else openInfoTip(infoTrigger);
+    return;
+  }
+  closeInfoTips();
 
   const rankingButton = event.target.closest('[data-ranking]');
   if (rankingButton) {
