@@ -226,11 +226,16 @@ export const kontur = {
     baseOffers: [
       {
         role: 'Руководитель / ИП',
+        comparisonId: 'kep-leader',
+        baseTariffId: 'initial',
+        comparisonTerm: '15 месяцев',
+        priceSource: { label: 'КЭП для руководителей и ИП ↗', href: 'https://ca.kontur.ru/certificate/fns' },
+        priceCheckedAt: '22.10.2026',
         price: '4 000 ₽',
         meta: '15 месяцев · 4 варианта',
         detailLabel: 'Вариант',
         tariffs: [
-          { name: 'Для базовых задач', price: '4 000 ₽ / 15 мес.', includes: ['Сопровождение получения бесплатной КЭП УЦ ФНС', 'управление сертификатами', 'автонастройка и поддержка'] },
+          { name: 'Для базовых задач', tariffId: 'initial', price: '4 000 ₽ / 15 мес.', includes: ['Сопровождение получения бесплатной КЭП УЦ ФНС', 'управление сертификатами', 'автонастройка и поддержка'] },
           { name: 'Для торгов', price: '5 900 ₽ / 15 мес.', includes: ['Базовые возможности', 'консультации по участию в торгах'] },
           { name: 'Универсальная', price: '7 900 ₽ / 15 мес.', includes: ['Расширенное сопровождение', 'торги', 'отчётность', 'возможность приобретения доступов к ЭТП'] },
           { name: 'Универсальная 2.0', price: '15 500 ₽ / 30 мес.', includes: ['Два сертификата КЭП УЦ ФНС по 15 месяцев. Второй можно оформить онлайн, если первый заканчивается или требуется его замена. Повторная оплата пакета не нужна.'] }
@@ -238,11 +243,16 @@ export const kontur = {
       },
       {
         role: 'Сотрудник',
+        comparisonId: 'kep-employee',
+        baseTariffId: 'initial',
+        comparisonTerm: '12 месяцев',
+        priceSource: { label: 'КЭП для сотрудников ↗', href: 'https://ca.kontur.ru/certificate/employees' },
+        priceCheckedAt: '22.10.2026',
         price: '4 000 ₽',
         meta: '12 месяцев · 4 варианта',
         detailLabel: 'Вариант',
         tariffs: [
-          { name: 'Для базовых задач', price: '4 000 ₽ / 12 мес.', includes: ['КЭП физлица', 'управление сертификатами организации', 'настройка и поддержка'] },
+          { name: 'Для базовых задач', tariffId: 'initial', price: '4 000 ₽ / 12 мес.', includes: ['КЭП физлица', 'управление сертификатами организации', 'настройка и поддержка'] },
           { name: 'Для торгов', price: '6 900 ₽ / 12 мес.', includes: ['КЭП сотрудника', 'экспертное сопровождение участия в торгах'] },
           { name: 'Универсальная', price: '7 900 ₽ / 12 мес.', includes: ['Расширенный набор сценариев', 'консультации по торгам', 'три перевыпуска по условиям тарифа'] },
           { name: 'Мобильная подпись', price: '4 000 ₽ / 12 мес.', includes: ['Подписание со смартфона', 'поддерживаемые мобильные сервисы Контура'] }
@@ -250,11 +260,16 @@ export const kontur = {
       },
       {
         role: 'Физлицо',
+        comparisonId: 'kep-person',
+        baseTariffId: 'initial',
+        comparisonTerm: '12 месяцев',
+        priceSource: { label: 'КЭП для физлиц ↗', href: 'https://ca.kontur.ru/certificate/private' },
+        priceCheckedAt: '22.10.2026',
         price: '2 400 ₽',
         meta: '12 месяцев · 2 варианта',
         detailLabel: 'Вариант',
         tariffs: [
-          { name: 'Для личных целей', price: '2 400 ₽ / 12 мес.', includes: ['КЭП для личных документов', 'Росреестра и других личных задач', 'настройка и поддержка'] },
+          { name: 'Для личных целей', tariffId: 'initial', price: '2 400 ₽ / 12 мес.', includes: ['КЭП для личных документов', 'Росреестра и других личных задач', 'настройка и поддержка'] },
           { name: 'Подписка на 24 месяца', price: '4 400 ₽ / 24 мес.', includes: ['КЭП для личных задач', 'неограниченный перевыпуск в течение двух лет по условиям тарифа'] }
         ]
       }
@@ -262,17 +277,20 @@ export const kontur = {
     otherOffers: [
       {
         title: 'Контур.Доверенность',
+        comparisonId: 'mchd',
+        priceSource: { label: 'Тарифы Контур.Доверенности ↗', href: 'https://kontur.ru/mchd/price?p=1210' },
+        priceCheckedAt: '22.10.2026',
         price: 'Стоимость: от 1 566 ₽',
         description: 'Создание и управление МЧД с пакетной оплатой по количеству доверенностей. Для интеграции предусмотрены отдельные API-лицензии.',
         meta: '6 пакетов + API',
         detailLabel: 'Пакет / тариф',
         tariffs: [
-          { name: '1 МЧД', price: '1 566 ₽', includes: ['Одна доверенность'] },
+          { name: '1 МЧД', comparisonId: 'mchd-1', price: '1 566 ₽', includes: ['Одна доверенность'] },
           { name: '2 МЧД', price: '2 610 ₽', includes: ['Две доверенности в пакете'] },
           { name: '3 МЧД', price: '3 298 ₽', includes: ['Пакет из трёх МЧД'] },
-          { name: '5 МЧД', price: '4 698 ₽', includes: ['Пакет из пяти МЧД'] },
+          { name: '5 МЧД', comparisonId: 'mchd-5', price: '4 698 ₽', includes: ['Пакет из пяти МЧД'] },
           { name: '10 МЧД', price: '7 925 ₽', includes: ['Пакет из десяти МЧД'] },
-          { name: 'Безлимит', price: '49 851 ₽', includes: ['Выпуск МЧД без ограничения количества по условиям тарифа'] },
+          { name: 'Безлимит', comparisonId: 'mchd-unlimited', price: '49 851 ₽', includes: ['Выпуск МЧД без ограничения количества по условиям тарифа'] },
           { name: 'API — Основной', price: '155 000 ₽ / год', includes: ['Интеграция операций с МЧД в информационную систему'] },
           { name: 'API + SDK — Расширенный', price: '191 000 ₽ / год', includes: ['API и инструменты интеграции, включая SDK'] }
         ]
@@ -308,6 +326,7 @@ export const kontur = {
     addons: [
       {
         title: 'КриптоПро CSP',
+        comparisonId: 'csp-certificate',
         price: '1 800 ₽',
         condition: 'Опция к тарифу «КЭП для личных целей ФЛ»; лицензия встроена в сертификат.',
         priceDate: '26.10.2026',
@@ -318,6 +337,7 @@ export const kontur = {
       },
       {
         title: 'КриптоПро CSP 5.0',
+        comparisonId: 'csp-annual',
         price: '1 850 ₽',
         condition: 'Отдельная лицензия на 1 рабочее место, 1 год.',
         priceDate: '21.04.2026',
@@ -328,6 +348,7 @@ export const kontur = {
       },
       {
         title: 'КриптоПро CSP 5.0',
+        comparisonId: 'csp-perpetual',
         price: '3 700 ₽',
         condition: 'Отдельная лицензия на 1 рабочее место, бессрочно.',
         priceDate: '21.04.2026',
@@ -338,6 +359,7 @@ export const kontur = {
       },
       {
         title: 'Рутокен Lite',
+        comparisonId: 'rutoken-lite',
         price: '2 250 ₽',
         priceInfo: {
           text: 'Для клиентов на территории Москвы и Московской области — 2 750 ₽. Для остальных регионов — 2 250 ₽.',
@@ -355,6 +377,7 @@ export const kontur = {
       },
       {
         title: 'Рутокен ЭЦП 3.0',
+        comparisonId: 'rutoken-ecp3',
         price: '2 950 ₽',
         condition: 'Криптотокен со встроенным СКЗИ.',
         priceDate: '21.04.2026',
@@ -365,6 +388,7 @@ export const kontur = {
       },
       {
         title: 'Рутокен ЭЦП 3.0 NFC',
+        comparisonId: 'rutoken-ecp3-nfc',
         price: '3 900 ₽',
         condition: 'Мобильное подписание через NFC в совместимых приложениях.',
         priceDate: '21.04.2026',

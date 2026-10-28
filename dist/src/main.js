@@ -21,7 +21,11 @@ const publishedCompetitors = () => competitorList.filter((item) => (
 
 function competitorMenu() {
   const menuItems = publishedCompetitors();
-  return `<details class="nav-menu"><summary>Конкуренты</summary><div>${menuItems.map((item) => `<a href="#competitor/${item.slug}">${esc(item.shortName)}</a>`).join('')}</div></details>`;
+  const [route] = (location.hash.replace(/^#/, '') || 'market').split('?');
+  const [, currentSlug] = route.split('/');
+  const current = route.startsWith('competitor/') ? menuItems.find((item) => item.slug === currentSlug) : null;
+  const label = current?.shortName ?? 'Конкуренты';
+  return `<details class="nav-menu${current ? ' is-current' : ''}"><summary>${esc(label)}</summary><div>${menuItems.map((item) => `<a class="${item.slug === currentSlug ? 'active' : ''}" href="#competitor/${item.slug}">${esc(item.shortName)}</a>`).join('')}</div></details>`;
 }
 
 function closeCompetitorMenus(except = null) {
@@ -44,9 +48,9 @@ const section = (eyebrow, title, body, className = '') => `<section class="${cla
 
 const kpis = (items = []) => `<div class="kpi-grid">${items.map((item) => `<article class="kpi"><p>${esc(item.label)}</p><strong>${esc(item.value)}</strong>${item.note ? `<small>${esc(item.note)}</small>` : ''}</article>`).join('')}</div>`;
 
-function conclusions(items = [], label = 'Вывод Radar') {
+function conclusions(items = []) {
   if (!items.length) return '';
-  return `<div class="conclusion-grid">${items.map((item, index) => `<article class="conclusion"><span>${String(index + 1).padStart(2, '0')}</span><p class="conclusion-label">${esc(label)}</p><h3>${esc(item.title)}</h3><p><b>Основание.</b> ${esc(item.fact)}</p><p><b>Значение.</b> ${esc(item.implication ?? item.meaning)}</p></article>`).join('')}</div>`;
+  return `<div class="conclusion-grid">${items.map((item) => `<article class="analysis-note conclusion"><h3>${esc(item.title)}</h3><p><b>Основание.</b> ${esc(item.fact)}</p><p><b>Значение.</b> ${esc(item.implication ?? item.meaning)}</p></article>`).join('')}</div>`;
 }
 
 function renderMarketOld() {
@@ -63,7 +67,7 @@ function renderMarketOld() {
       <div class="callout"><b>Что важно.</b> ${esc(market.hero.interpretation)}</div>
     </section>
     ${section('Ключевые показатели', 'Рынок в одном срезе', kpis(market.kpis))}
-    ${section('Выводы для команды', 'Что означает текущий срез', conclusions(market.conclusions, 'Рынок'))}
+    ${section('Выводы для команды', 'Что означает текущий срез', conclusions(market.conclusions))}
     ${section('Структура рынка', 'Государственный и коммерческий сегменты', `<div class="contours">${market.contours.map((item) => `<article class="contour"><div><h3>${esc(item.label)}</h3><strong>${item.value.toLocaleString('ru-RU')} млн</strong><p>${esc(item.note)}</p></div><div class="bar"><i style="width:${item.share}%"></i></div><b>${String(item.share).replace('.', ',')}%</b></article>`).join('')}</div>`)}
     ${section('Карта игроков', 'Крупнейшие УЦ по выпуску КЭП', `<div class="table-wrap"><table><thead><tr><th>№</th><th>УЦ</th><th>Выпуск</th><th>Доля raw</th><th>г/г</th></tr></thead><tbody>${market.players.map((item) => `<tr><td>${item.rank}</td><td>${linkTo(item)}</td><td>${esc(item.issued)}</td><td>${esc(item.share)}</td><td class="${item.yoy.startsWith('+') ? 'positive' : ''}">${esc(item.yoy)}</td></tr>`).join('')}</tbody></table></div>`)}
     ${section('Конкуренты MVP', 'Шесть профилей для сравнения', `<div class="competitor-grid">${competitorCards}</div>`)}
@@ -451,10 +455,6 @@ function marketSignalRows(signals) {
   return signals.length ? [signals] : [];
 }
 
-function comparisonPrice(value) {
-  return `${Number(value).toLocaleString('ru-RU')} ₽`;
-}
-
 function comparisonCellTooltip(cell, product) {
   const lines = [];
   if (cell.offerType) lines.push(`<span class="tooltip-title">${esc(cell.offerType)}</span>`);
@@ -462,9 +462,10 @@ function comparisonCellTooltip(cell, product) {
   if (cell.term) lines.push(`<span class="tooltip-link-line"><b>Срок:</b> ${esc(cell.term)}</span>`);
   if (cell.region) lines.push(`<span class="tooltip-link-line"><b>Регион:</b> ${esc(cell.region)}</span>`);
   if (cell.reason) lines.push(`<span class="tooltip-note">${esc(cell.reason)}</span>`);
+  if (cell.research) lines.push('<span class="tooltip-note">Цена относится к исследовательскому срезу и не приравнивается к подтверждённому федеральному тарифу.</span>');
   if (cell.comparabilityNote) lines.push(`<span class="tooltip-note"><b>Сопоставимость:</b> ${esc(cell.comparabilityNote)}</span>`);
   if (cell.checkedAt) lines.push(`<span class="tooltip-note">Проверено: ${esc(cell.checkedAt)}.</span>`);
-  if (cell.source) lines.push(`<span class="tooltip-link-line">${externalLink(cell.source)}</span>`);
+  if (cell.source) lines.push(`<span class="tooltip-link-line">${cell.source.href ? externalLink(cell.source) : esc(cell.source.label)}</span>`);
   if (!lines.length) return '';
   return infoTip(lines.join(''), `Условия цены «${product}»`);
 }
@@ -472,27 +473,38 @@ function comparisonCellTooltip(cell, product) {
 function comparisonDelta(cell, konturCell) {
   if (!Number.isFinite(cell.price) || !Number.isFinite(konturCell?.price) || !cell.comparable || !konturCell.comparable) return '';
   const delta = cell.price - konturCell.price;
-  if (delta === 0) return '<small class="comparison-delta is-same">Та же цена</small>';
-  const prefix = delta > 0 ? '+' : '−';
-  return `<small class="comparison-delta ${delta > 0 ? 'is-higher' : 'is-lower'}">${prefix}${Math.abs(delta).toLocaleString('ru-RU')} ₽ к Контуру</small>`;
+  if (delta === 0) return '<small class="comparison-delta is-same">= 0 ₽</small>';
+  const isHigher = delta > 0;
+  return `<small class="comparison-delta ${isHigher ? 'is-higher' : 'is-lower'}">${isHigher ? '▲' : '▼'} ${Math.abs(delta).toLocaleString('ru-RU')} ₽</small>`;
 }
 
-function renderComparisonCell(cell, konturCell, product, isKontur) {
-  const tooltip = comparisonCellTooltip(cell, product);
-  if (!Number.isFinite(cell.price)) {
-    return `<td class="comparison-cell comparison-status-cell${isKontur ? ' comparison-kontur-cell' : ''}"><span class="comparison-status">${esc(cell.status ?? '—')}</span>${tooltip}</td>`;
+function comparisonBaseOfferHref(player, row) {
+  return row.role ? `${player.route}?role=${encodeURIComponent(row.role)}` : '';
+}
+
+function renderComparisonCell(cell, konturCell, product, player, row) {
+  const isKontur = player.accent;
+  const isBasePrice = row.source === 'base';
+  const tooltip = isBasePrice ? '' : comparisonCellTooltip(cell, product);
+  if (!cell.priceDisplay) {
+    return `<td class="comparison-cell comparison-status-cell${isKontur ? ' comparison-kontur-cell' : ''}"><span class="comparison-status">—</span>${tooltip}</td>`;
   }
-  return `<td class="comparison-cell${isKontur ? ' comparison-kontur-cell' : ''}"><span class="comparison-price">${esc(comparisonPrice(cell.price))}${tooltip}</span>${isKontur ? '' : comparisonDelta(cell, konturCell)}</td>`;
+  const href = comparisonBaseOfferHref(player, row);
+  const price = href
+    ? `<a class="comparison-price-link" href="${esc(href)}">${esc(cell.priceDisplay)}</a>`
+    : `<span class="comparison-price">${esc(cell.priceDisplay)}</span>`;
+  return `<td class="comparison-cell${isKontur ? ' comparison-kontur-cell' : ''}"><span class="comparison-price-row">${price}${tooltip}</span>${isKontur ? '' : comparisonDelta(cell, konturCell)}</td>`;
 }
 
 function renderComparison() {
   const headers = comparison.players.map((player) => `<th scope="col" class="${player.accent ? 'comparison-kontur-head' : ''}">${esc(player.name)}</th>`).join('');
-  const groups = comparison.groups.map((group) => `<tbody><tr class="comparison-group"><th colspan="${comparison.players.length + 1}" scope="colgroup">${esc(group.title)}</th></tr>${group.rows.map((row) => {
+  const legend = `<div class="comparison-legend" aria-label="Легенда сравнения цен"><span class="is-lower">▼ конкурент дешевле Контура</span><span class="is-higher">▲ конкурент дороже Контура</span><span class="is-same">= одинаковая цена</span></div>`;
+  const basePriceInfo = 'Сравниваются стартовые цены базовых предложений по каждой клиентской роли. Для руководителя/ИП — стоимость сопровождения получения КЭП УЦ ФНС. Состав тарифа, срок действия, регион и источник цены могут различаться. Подробности доступны на страницах УЦ';
+  const groups = comparison.groups.map((group) => `<section class="comparison-mini-block"><h3>${textWithInfo(group.title, group.key === 'base' ? info(basePriceInfo, 'Как читать стартовые цены') : '')}</h3><div class="comparison-table-wrap table-wrap"><table class="comparison-table"><thead><tr><th scope="col" class="comparison-product">Продукт / услуга</th>${headers}</tr></thead><tbody>${group.rows.map((row) => {
     const konturCell = row.cells.kontur;
-    return `<tr><th scope="row" class="comparison-product">${esc(row.product)}</th>${comparison.players.map((player) => renderComparisonCell(row.cells[player.key], konturCell, row.product, player.accent)).join('')}</tr>`;
-  }).join('')}</tbody>`).join('');
-  const analysis = `<section class="comparison-analysis"><p class="eyebrow">ВЫВОД RADAR</p><div class="analysis-note"><p><b>Где Контур выигрывает по цене.</b> ${esc(comparison.analysis.cheaper)}</p><p><b>Где Контур уступает по цене.</b> ${esc(comparison.analysis.higher)}</p></div></section>`;
-  const matrix = `<p class="comparison-period">Срез цен: ${esc(comparison.updatedAt)}. Разница к Контру показана только для подтверждённых сопоставимых предложений.</p><div class="comparison-table-wrap table-wrap"><table class="comparison-table"><thead><tr><th scope="col" class="comparison-product">Продукт / услуга</th>${headers}</tr></thead>${groups}</table></div>${analysis}`;
+    return `<tr><th scope="row" class="comparison-product">${esc(row.product)}</th>${comparison.players.map((player) => renderComparisonCell(row.cells[player.key], konturCell, row.product, player, row)).join('')}</tr>`;
+  }).join('')}</tbody></table></div><div class="analysis-note comparison-analysis"><p>${esc(group.analysis)}</p></div></section>`).join('');
+  const matrix = `${legend}${groups}`;
   layout(`<section class="comparison-hero"><p class="eyebrow">СРАВНЕНИЕ КОНКУРЕНТОВ</p><h1>${esc(comparison.title)}</h1><p class="lead">${esc(comparison.lead)}</p></section>${section('ЦЕНЫ', 'Цены и состав предложения', matrix, 'comparison-section')}${renderCompactMethodology(comparison.methodology)}`, 'comparison');
 }
 
@@ -599,10 +611,14 @@ function renderProductsV2(competitor, className = '') {
   const base = baseOffers.length ? `
     <h3 class="competitor-subheading product-subheading">${textWithInfo('Базовые КЭП', data.baseNoteEmbedded ? infoWithEmbeddedSource(data.baseNoteEmbedded, 'Применимость прейскуранта') : info(data.baseNote, 'Методика цены'))}</h3>
     <div class="${baseClass}">${baseOffers.map((offer, index) => {
-      const key = `base-${index}`;
+      const roleKey = offer.comparisonId?.replace(/^kep-/, '') ?? String(index);
+      const key = `base-${competitor.slug}-${roleKey}`;
       const hasDetails = offer.tariffs?.length > 0;
-      return `<article class="product-card" data-product-card="${key}"><h4>${esc(offer.role)}</h4><strong>${esc(offer.price)}</strong><div class="product-card-actions"><span>${esc(offer.meta ?? '')}</span>${hasDetails ? `<button class="secondary-action inline-disclosure" type="button" data-product-index="${key}">Подробнее ↓</button>` : ''}</div></article>`;
-    }).join('')}</div>${baseOffers.map((offer, index) => offer.tariffs?.length ? renderTariffPanel(offer, `base-${index}`) : '').join('')}` : '';
+      return `<article class="product-card" data-product-card="${key}" data-base-role="${esc(roleKey)}"><h4>${esc(offer.role)}</h4><strong>${esc(offer.price)}</strong><div class="product-card-actions"><span>${esc(offer.meta ?? '')}</span>${hasDetails ? `<button class="secondary-action inline-disclosure" type="button" data-product-index="${key}">Подробнее ↓</button>` : ''}</div></article>`;
+    }).join('')}</div>${baseOffers.map((offer, index) => {
+      const roleKey = offer.comparisonId?.replace(/^kep-/, '') ?? String(index);
+      return offer.tariffs?.length ? renderTariffPanel(offer, `base-${competitor.slug}-${roleKey}`) : '';
+    }).join('')}` : '';
   const other = data.otherOffers?.length ? `
     <h3 class="competitor-subheading product-subheading">Другие продукты и решения</h3>
     <div class="product-card-grid product-card-grid-${Math.min(data.otherOffers.length, 3)}">${data.otherOffers.map((offer, index) => {
@@ -1281,7 +1297,7 @@ function renderCompetitor(competitor) {
       <h1>${esc(competitor.brandName)}</h1>
       <p class="lead">${esc(competitor.positioning.summary)}</p>
     </section>
-    ${section('Выводы для команды', 'Конкурентный профиль в двух тезисах', conclusions(competitor.conclusions, competitor.shortName))}
+    ${section('Выводы для команды', 'Конкурентный профиль в двух тезисах', conclusions(competitor.conclusions))}
     ${competitor.marketPosition?.length ? section('Рыночная позиция', 'Масштаб и положение', kpis(competitor.marketPosition)) : ''}
     ${section('Профиль', 'Компания и статус', `<div class="profile-grid">${competitor.profile.map((item) => `<article><p>${esc(item.label)}</p><strong>${item.href ? `<a href="${esc(item.href)}" target="_blank" rel="noreferrer">${esc(item.value)}</a>` : esc(item.value)}</strong></article>`).join('')}</div>`)}
     ${renderPositioning(competitor)}
@@ -1331,12 +1347,35 @@ function competitorMethodologyFold(competitor) {
 
 function render(resetScroll = false) {
   if (resetScroll) window.scrollTo(0, 0);
-  const route = location.hash.replace(/^#/, '') || 'market';
+  const [route, query = ''] = (location.hash.replace(/^#/, '') || 'market').split('?');
+  const requestedRole = new URLSearchParams(query).get('role');
   const [, slug] = route.split('/');
-  if (route === 'kontur') return renderKontur();
-  if (route === 'comparison') return renderComparison();
-  if (route.startsWith('competitor/') && competitors[slug]) return renderCompetitor(competitors[slug]);
-  renderMarket();
+  if (route === 'kontur') renderKontur();
+  else if (route === 'comparison') renderComparison();
+  else if (route.startsWith('competitor/') && competitors[slug]) renderCompetitor(competitors[slug]);
+  else renderMarket();
+  if (requestedRole && (route === 'kontur' || route.startsWith('competitor/'))) {
+    requestAnimationFrame(() => openBaseOffer(requestedRole));
+  }
+}
+
+function openBaseOffer(role) {
+  const card = document.querySelector(`[data-base-role="${CSS.escape(role)}"]`);
+  const button = card?.querySelector('[data-product-index]');
+  const key = button?.dataset.productIndex;
+  const panel = key ? document.querySelector(`[data-product-panel="${CSS.escape(key)}"]`) : null;
+  if (!card) return;
+  document.querySelectorAll('[data-product-card]').forEach((item) => item.classList.remove('selected'));
+  document.querySelectorAll('[data-product-index]').forEach((item) => { item.textContent = 'Подробнее ↓'; });
+  document.querySelectorAll('[data-product-panel]').forEach((item) => { item.hidden = true; });
+  card.classList.add('selected');
+  if (button && panel) {
+    button.textContent = 'Скрыть ↑';
+    panel.hidden = false;
+  }
+  const headerHeight = document.querySelector('.topbar')?.getBoundingClientRect().height ?? 0;
+  const top = card.getBoundingClientRect().top + window.scrollY - headerHeight - 16;
+  window.scrollTo({ top: Math.max(0, top), behavior: 'smooth' });
 }
 
 function positionFinancialKonturTooltip(trigger) {

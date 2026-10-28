@@ -163,10 +163,15 @@ export const competitors = {
       baseOffers: [
         {
           role: 'Руководитель / ИП',
-          price: '4 200–16 400 ₽',
+          comparisonId: 'kep-leader',
+          baseTariffId: 'initial',
+          priceSource: { label: 'Исследовательский срез Radar', internal: true },
+          priceCheckedAt: '28.10.2026',
+          comparisonStatus: 'research',
+          price: '4 200 ₽',
           meta: '5 тарифов',
           tariffs: [
-            { name: 'Базовый ЮЛ', price: '4 200 ₽', includes: ['подготовка документов', 'лицензия СКЗИ указана в составе сертификата'] },
+            { name: 'Базовый ЮЛ', tariffId: 'initial', price: '4 200 ₽', includes: ['подготовка документов', 'лицензия СКЗИ указана в составе сертификата'] },
             { name: 'Оптимальный', price: '7 250 ₽', includes: ['дополнительно USB-носитель'] },
             { name: 'Универсальный', price: '8 450 ₽', includes: ['USB-носитель', 'техническая поддержка'] },
             { name: 'Персональный', price: '12 700 ₽', includes: ['USB-носитель', 'техническая поддержка', 'удаленная настройка рабочего места', 'приоритетное обслуживание'] },
@@ -175,10 +180,15 @@ export const competitors = {
         },
         {
           role: 'Сотрудник',
-          price: '3 200–9 200 ₽',
+          comparisonId: 'kep-employee',
+          baseTariffId: 'initial',
+          priceSource: { label: 'Исследовательский срез Radar', internal: true },
+          priceCheckedAt: '28.10.2026',
+          comparisonStatus: 'research',
+          price: '3 200 ₽',
           meta: '4 тарифа',
           tariffs: [
-            { name: 'Стажер', price: '3 200 ₽', includes: ['выпуск КЭП', 'техническая поддержка'] },
+            { name: 'Стажер', tariffId: 'initial', price: '3 200 ₽', includes: ['выпуск КЭП', 'техническая поддержка'] },
             { name: 'Спец', price: '5 100 ₽', includes: ['дополнительно СКЗИ'] },
             { name: 'Профи', price: '6 880 ₽', includes: ['дополнительно Рутокен LITE'] },
             { name: 'Эксперт', price: '9 200 ₽', includes: ['Рутокен LITE', 'СКЗИ', 'цифровое страхование', 'удаленная настройка рабочего места'] }
@@ -186,10 +196,15 @@ export const competitors = {
         },
         {
           role: 'Физлицо',
-          price: '2 550–6 180 ₽',
+          comparisonId: 'kep-person',
+          baseTariffId: 'initial',
+          priceSource: { label: 'Исследовательский срез Radar', internal: true },
+          priceCheckedAt: '28.10.2026',
+          comparisonStatus: 'research',
+          price: '2 550 ₽',
           meta: '4 тарифа',
           tariffs: [
-            { name: 'Легкий АЦ', price: '2 550 ₽', includes: ['подготовка документов и выпуск ЭП'] },
+            { name: 'Легкий АЦ', tariffId: 'initial', price: '2 550 ₽', includes: ['подготовка документов и выпуск ЭП'] },
             { name: 'Легкий АЦ Плюс', price: '4 330 ₽', includes: ['дополнительно USB-носитель'] },
             { name: 'Базовый АЦ', price: '4 400 ₽', includes: ['годовая лицензия КриптоПро CSP 5.0'] },
             { name: 'Оптимальный АЦ', price: '6 180 ₽', includes: ['годовая лицензия КриптоПро CSP 5.0', 'USB-носитель'] }
@@ -219,10 +234,10 @@ export const competitors = {
         ]
       },
       addons: [
-        { title: 'КриптоПро CSP 5.0', price: '1 850 ₽', condition: 'Отдельная лицензия на 1 рабочее место, 1 год', source: { label: 'Прайс Ивановского филиала ↗', href: 'https://xn--b1aahn2beei.xn--p1ai/prays-list_uc' }, historicalSource: { label: 'Цены КриптоПро — исторический период ↗', href: 'https://t.me/ucosnovanie/840' }, checkedAt: '28.10.2026' },
-        { title: 'КриптоПро CSP 5.0', price: '3 700 ₽', condition: 'Отдельная лицензия на 1 рабочее место, бессрочно', source: { label: 'Прайс Ивановского филиала ↗', href: 'https://xn--b1aahn2beei.xn--p1ai/prays-list_uc' }, historicalSource: { label: 'Цены КриптоПро — исторический период ↗', href: 'https://t.me/ucosnovanie/840' }, checkedAt: '28.10.2026' },
-        { title: 'Рутокен Lite 128 КБ', price: '2 050 ₽', condition: 'Защищённый USB-носитель, сертификат ФСТЭК', source: { label: 'Прайс Ивановского филиала ↗', href: 'https://xn--b1aahn2beei.xn--p1ai/prays-list_uc' }, checkedAt: '28.10.2026' },
-        { title: 'Рутокен ЭЦП 3.0', price: '3 100 ₽', condition: 'Модификация 3220, встроенное СКЗИ, сертификат ФСБ', source: { label: 'Прайс Ивановского филиала ↗', href: 'https://xn--b1aahn2beei.xn--p1ai/prays-list_uc' }, checkedAt: '28.10.2026' },
+        { title: 'КриптоПро CSP 5.0', comparisonId: 'csp-annual', price: '1 850 ₽', condition: 'Отдельная лицензия на 1 рабочее место, 1 год', source: { label: 'Прайс Ивановского филиала ↗', href: 'https://xn--b1aahn2beei.xn--p1ai/prays-list_uc' }, historicalSource: { label: 'Цены КриптоПро — исторический период ↗', href: 'https://t.me/ucosnovanie/840' }, checkedAt: '28.10.2026', region: 'Ивановский филиал; применимость к другим регионам не подтверждена' },
+        { title: 'КриптоПро CSP 5.0', comparisonId: 'csp-perpetual', price: '3 700 ₽', condition: 'Отдельная лицензия на 1 рабочее место, бессрочно', source: { label: 'Прайс Ивановского филиала ↗', href: 'https://xn--b1aahn2beei.xn--p1ai/prays-list_uc' }, historicalSource: { label: 'Цены КриптоПро — исторический период ↗', href: 'https://t.me/ucosnovanie/840' }, checkedAt: '28.10.2026', region: 'Ивановский филиал; применимость к другим регионам не подтверждена' },
+        { title: 'Рутокен Lite 128 КБ', comparisonId: 'rutoken-lite', price: '2 050 ₽', condition: 'Защищённый USB-носитель, сертификат ФСТЭК', source: { label: 'Прайс Ивановского филиала ↗', href: 'https://xn--b1aahn2beei.xn--p1ai/prays-list_uc' }, checkedAt: '28.10.2026', region: 'Ивановский филиал; применимость к другим регионам не подтверждена' },
+        { title: 'Рутокен ЭЦП 3.0', comparisonId: 'rutoken-ecp3', price: '3 100 ₽', condition: 'Модификация 3220, встроенное СКЗИ, сертификат ФСБ', source: { label: 'Прайс Ивановского филиала ↗', href: 'https://xn--b1aahn2beei.xn--p1ai/prays-list_uc' }, checkedAt: '28.10.2026', region: 'Ивановский филиал; применимость к другим регионам не подтверждена' },
         { title: 'JaCarta PKI/ГОСТ', price: '5 100 ₽', condition: 'Для ЭТП Казахстана; ЭП выпускает УЦ «Гамма», доставка отдельно', source: { label: 'Страница JaCarta PKI/ГОСТ ↗', href: 'https://uc-osnovanie.ru/uslugi/tokeny-dlya-ep/jacarta/' }, additionalSource: { label: 'Форма заказа JaCarta ↗', href: 'https://uc-osnovanie.ru/tokenPreapplication/?partnerId=1&source=uc&tariffId=929' }, checkedAt: '28.10.2026' }
       ],
       promotions: [
@@ -625,17 +640,21 @@ export const competitors = {
       baseOffers: [
         {
           role: 'Руководитель / ИП',
-          price: 'от 4 000 ₽',
+          comparisonId: 'kep-leader',
+          baseTariffId: 'initial',
+          priceSource: { label: 'Публичные тарифы Тензора ↗', href: 'https://tensor.ru/uc' },
+          priceCheckedAt: '15.09.2026',
+          price: '4 000 ₽',
           meta: '3 варианта',
           detailLabel: 'Вариант',
           tariffs: [
-            { name: 'Получение подписи ФНС', price: '4 000 ₽', includes: ['Получение КЭП руководителя / ИП'] },
+            { name: 'Получение подписи ФНС', tariffId: 'initial', price: '4 000 ₽', includes: ['Получение КЭП руководителя / ИП'] },
             { name: 'Продление подписи ФНС', price: '3 000 ₽', includes: ['Продление действующей КЭП'] },
             { name: 'Бизнес-пакет ФНС', price: '10 500 ₽', includes: ['КЭП руководителя / ИП и одного сотрудника', 'подготовка документов', 'помощь с регистрацией на площадках', 'техподдержка', 'вебинары по закупкам', 'помощь с банковской гарантией'] }
           ]
         },
-        { role: 'Сотрудник', price: '4 000 ₽', meta: 'базовая цена' },
-        { role: 'Физлицо', price: '2 000 ₽', meta: 'базовая цена' }
+        { role: 'Сотрудник', comparisonId: 'kep-employee', price: '4 000 ₽', meta: 'базовая цена', priceSource: { label: 'Публичные тарифы Тензора ↗', href: 'https://tensor.ru/uc' }, priceCheckedAt: '15.09.2026' },
+        { role: 'Физлицо', comparisonId: 'kep-person', price: '2 000 ₽', meta: 'базовая цена', priceSource: { label: 'Публичные тарифы Тензора ↗', href: 'https://tensor.ru/uc' }, priceCheckedAt: '15.09.2026' }
       ],
       otherOffers: [
         {
@@ -653,19 +672,22 @@ export const competitors = {
         },
         {
           title: 'МЧД',
+          comparisonId: 'mchd',
+          priceSource: { label: 'Публичные тарифы Тензора ↗', href: 'https://tensor.ru/uc' },
+          priceCheckedAt: '15.09.2026',
           price: 'Стоимость: от 1 100 ₽',
           description: 'Пакеты от 1 МЧД до безлимита для регистрации и управления доверенностями. Для интеграции доступен МЧД API.',
           meta: '8 пакетов + API',
           detailLabel: 'Пакет',
           tariffs: [
-            { name: '1 МЧД', price: '1 100 ₽', includes: ['1 регистрация МЧД'] },
+          { name: '1 МЧД', comparisonId: 'mchd-1', price: '1 100 ₽', includes: ['1 регистрация МЧД'] },
             { name: '3 МЧД', price: '2 700 ₽', includes: ['3 регистрации МЧД'] },
-            { name: '5 МЧД', price: '3 800 ₽', includes: ['5 регистраций МЧД'] },
+          { name: '5 МЧД', comparisonId: 'mchd-5', price: '3 800 ₽', includes: ['5 регистраций МЧД'] },
             { name: '10 МЧД', price: '6 500 ₽', includes: ['10 регистраций МЧД'] },
             { name: '25 МЧД', price: '15 000 ₽', includes: ['25 регистраций МЧД'] },
             { name: '50 МЧД', price: '25 000 ₽', includes: ['50 регистраций МЧД'] },
             { name: '100 МЧД', price: '38 000 ₽', includes: ['100 регистраций МЧД'] },
-            { name: 'Безлимит', price: '45 000 ₽', includes: ['Безлимитный пакет МЧД'] },
+          { name: 'Безлимит', comparisonId: 'mchd-unlimited', price: '45 000 ₽', includes: ['Безлимитный пакет МЧД'] },
             { name: 'МЧД API', price: '87 000 ₽', includes: ['Интеграция операций с МЧД во внутренние системы компании'] }
           ]
         },
@@ -677,11 +699,11 @@ export const competitors = {
       ],
       addonsTitle: 'СКЗИ и носители',
       addons: [
-        { title: 'КриптоПро CSP', price: '1 850 ₽', condition: 'годовая лицензия' },
+        { title: 'КриптоПро CSP', comparisonId: 'csp-annual', price: '1 850 ₽', condition: 'годовая лицензия', source: { label: 'Публичные тарифы Тензора ↗', href: 'https://tensor.ru/uc' }, checkedAt: '15.09.2026' },
         { title: 'КриптоПро CSP', price: '3 700 ₽', condition: 'бессрочная лицензия' },
-        { title: 'Рутокен', price: '2 250 ₽', condition: 'защищенный носитель' },
-        { title: 'Рутокен ЭЦП', price: '3 000 ₽', condition: 'носитель со встроенной криптографией' },
-        { title: 'Рутокен ЭЦП NFC', price: '3 900 ₽', condition: 'NFC-носитель' }
+        { title: 'Рутокен', comparisonId: 'rutoken-lite', price: '2 250 ₽', condition: 'защищенный носитель', source: { label: 'Публичные тарифы Тензора ↗', href: 'https://tensor.ru/uc' }, checkedAt: '15.09.2026' },
+        { title: 'Рутокен ЭЦП', comparisonId: 'rutoken-ecp3', price: '3 000 ₽', condition: 'носитель со встроенной криптографией', source: { label: 'Публичные тарифы Тензора ↗', href: 'https://tensor.ru/uc' }, checkedAt: '15.09.2026' },
+        { title: 'Рутокен ЭЦП NFC', comparisonId: 'rutoken-ecp3-nfc', price: '3 900 ₽', condition: 'NFC-носитель', source: { label: 'Публичные тарифы Тензора ↗', href: 'https://tensor.ru/uc' }, checkedAt: '15.09.2026' }
       ],
       promotions: [
         { label: 'СПЕЦПРЕДЛОЖЕНИЕ', title: 'КЭП для физлица по биометрии', value: '0 ₽', description: 'КЭП для физлица можно получить бесплатно при использовании биометрии.' }
@@ -1033,17 +1055,17 @@ export const competitors = {
         source: { href: 'https://taxcom.ru/upload/price/price_all.pdf' }
       },
       baseOffers: [
-        { role: 'Руководитель / ИП', price: '3 950 ₽', meta: '2 варианта', detailLabel: 'Вариант', tariffs: [
-          { name: 'Первичное получение', price: '3 950 ₽', includes: ['Сопровождение получения бесплатной КЭП УЦ ФНС через доверенное лицо'] },
+        { role: 'Руководитель / ИП', comparisonId: 'kep-leader', baseTariffId: 'initial', price: '3 950 ₽', meta: '2 варианта', detailLabel: 'Вариант', region: 'Региональные офисы и представители, кроме Москвы и Московской области', priceSource: { label: 'Прейскурант УЦ Такском от 03.08.2026 ↗', href: 'https://taxcom.ru/upload/price/price_all.pdf' }, priceCheckedAt: '03.08.2026', tariffs: [
+          { name: 'Первичное получение', tariffId: 'initial', price: '3 950 ₽', includes: ['Сопровождение получения бесплатной КЭП УЦ ФНС через доверенное лицо'] },
           { name: 'Удалённый перевыпуск', price: '3 950 ₽', includes: ['Сопровождение удалённого перевыпуска бесплатной КЭП УЦ ФНС без визита в инспекцию'] }
         ] },
-        { role: 'Сотрудник', price: '3 000 ₽', meta: '3 варианта', detailLabel: 'Вариант', tariffs: [
-          { name: 'Базовая КЭП', price: '3 000 ₽', includes: ['КЭП физического лица для сотрудника'] },
+        { role: 'Сотрудник', comparisonId: 'kep-employee', baseTariffId: 'initial', price: '3 000 ₽', meta: '3 варианта', detailLabel: 'Вариант', region: 'Региональные офисы и представители, кроме Москвы и Московской области', priceSource: { label: 'Прейскурант УЦ Такском от 03.08.2026 ↗', href: 'https://taxcom.ru/upload/price/price_all.pdf' }, priceCheckedAt: '03.08.2026', tariffs: [
+          { name: 'Базовая КЭП', tariffId: 'initial', price: '3 000 ₽', includes: ['КЭП физического лица для сотрудника'] },
           { name: 'С КриптоПро CSP', price: '3 950 ₽', includes: ['КЭП сотрудника', 'лицензия КриптоПро CSP'] },
           { name: 'Для мобильных приложений', price: '4 000 ₽', includes: ['ЭП для корпоративного ЭДО', 'использование Рутокен 3.0 NFC'] }
         ] },
-        { role: 'Физлицо', price: '2 000 ₽', meta: '3 варианта', detailLabel: 'Вариант', tariffs: [
-          { name: 'Стандартная КЭП', price: '2 000 ₽', includes: ['Срок действия 1 год'] },
+        { role: 'Физлицо', comparisonId: 'kep-person', baseTariffId: 'initial', price: '2 000 ₽', meta: '3 варианта', detailLabel: 'Вариант', region: 'Региональные офисы и представители, кроме Москвы и Московской области', priceSource: { label: 'Прейскурант УЦ Такском от 03.08.2026 ↗', href: 'https://taxcom.ru/upload/price/price_all.pdf' }, priceCheckedAt: '03.08.2026', tariffs: [
+          { name: 'Стандартная КЭП', tariffId: 'initial', price: '2 000 ₽', includes: ['Срок действия 1 год'] },
           { name: 'Экспресс', price: '1 750 ₽', includes: ['Срок действия 3 месяца'] },
           { name: 'С КриптоПро CSP', price: '2 950 ₽', includes: ['КЭП на 1 год', 'лицензия КриптоПро CSP'] }
         ] }
@@ -1051,25 +1073,25 @@ export const competitors = {
       otherOffers: [
         { title: 'Управление сертификатами (ТУС)', price: 'Стоимость: по запросу.', description: 'Корпоративное решение для выпуска ЭП сотрудникам в офисе организации, учёта сертификатов, перевыпуска и отзыва. Для компаний со штатом от 50 человек.', source: { href: 'https://taxcom.ru/centr/upravlenie-elektronnymi-podpisyami/' } },
         { title: 'API УЦ', price: 'Стоимость: по запросу.', description: 'Интеграция операций с электронными подписями в корпоративные информационные системы. Для организаций от 200 сотрудников с собственной учётной системой.', source: { href: 'https://taxcom.ru/centr/korporativnye-resheniya-taxcom/' } },
-        { title: 'Управление доверенностями', price: 'Стоимость: от 1 500 ₽ в год', description: 'Сервис создания, регистрации, продления и отзыва МЧД с пакетными лицензиями и отдельным API.', meta: '9 пакетов + API', detailLabel: 'Пакет', source: { href: 'https://taxcom.ru/upload/price/price_all.pdf' }, tariffs: [
-          { name: '1 МЧД', price: '1 500 ₽', includes: ['Лицензия на 1 год'] },
+        { title: 'Управление доверенностями', comparisonId: 'mchd', price: 'Стоимость: от 1 500 ₽ в год', description: 'Сервис создания, регистрации, продления и отзыва МЧД с пакетными лицензиями и отдельным API.', meta: '9 пакетов + API', detailLabel: 'Пакет', source: { href: 'https://taxcom.ru/upload/price/price_all.pdf' }, priceSource: { label: 'Прейскурант УЦ Такском от 03.08.2026 ↗', href: 'https://taxcom.ru/upload/price/price_all.pdf' }, priceCheckedAt: '03.08.2026', tariffs: [
+          { name: '1 МЧД', comparisonId: 'mchd-1', price: '1 500 ₽', includes: ['Лицензия на 1 год'] },
           { name: '2 МЧД', price: '2 500 ₽', includes: ['Лицензия на 1 год'] },
-          { name: '5 МЧД', price: '5 000 ₽', includes: ['Лицензия на 1 год'] },
+          { name: '5 МЧД', comparisonId: 'mchd-5', price: '5 000 ₽', includes: ['Лицензия на 1 год'] },
           { name: '10 МЧД', price: '8 000 ₽', includes: ['Лицензия на 1 год'] },
           { name: '25 МЧД', price: '17 000 ₽', includes: ['Лицензия на 1 год'] },
           { name: '50 МЧД', price: '30 000 ₽', includes: ['Лицензия на 1 год'] },
           { name: '75 МЧД', price: '33 000 ₽', includes: ['Лицензия на 1 год'] },
           { name: '100 МЧД', price: '38 000 ₽', includes: ['Лицензия на 1 год'] },
-          { name: 'Безлимит МЧД', price: '85 000 ₽', includes: ['Лицензия на 1 год'] },
+          { name: 'Безлимит МЧД', comparisonId: 'mchd-unlimited', price: '85 000 ₽', includes: ['Лицензия на 1 год'] },
           { name: 'API управления доверенностями', price: '90 000 ₽', includes: ['Лицензия на 1 год'] }
         ] }
       ],
       addonsTitle: 'СКЗИ и носители',
       addons: [
-        { title: 'КриптоПро CSP', price: '1 850 ₽', condition: 'Лицензия на 1 год' },
-        { title: 'Рутокен Lite', price: '2 250 ₽', condition: 'Для подписания требуется программное СКЗИ' },
-        { title: 'Рутокен ЭЦП 3.0', price: '3 000 ₽', condition: 'Подпись формируется на самом носителе' },
-        { title: 'Рутокен ЭЦП 3.0 NFC', price: '3 900 ₽', condition: 'Поддержка мобильного подписания через NFC' }
+        { title: 'КриптоПро CSP', comparisonId: 'csp-annual', price: '1 850 ₽', condition: 'Лицензия на 1 год', source: { label: 'Прейскурант УЦ Такском от 03.08.2026 ↗', href: 'https://taxcom.ru/upload/price/price_all.pdf' }, checkedAt: '03.08.2026' },
+        { title: 'Рутокен Lite', comparisonId: 'rutoken-lite', price: '2 250 ₽', condition: 'Для подписания требуется программное СКЗИ', source: { label: 'Прейскурант УЦ Такском от 03.08.2026 ↗', href: 'https://taxcom.ru/upload/price/price_all.pdf' }, checkedAt: '03.08.2026', region: 'Региональные офисы и представители, кроме Москвы и Московской области' },
+        { title: 'Рутокен ЭЦП 3.0', comparisonId: 'rutoken-ecp3', price: '3 000 ₽', condition: 'Подпись формируется на самом носителе', source: { label: 'Прейскурант УЦ Такском от 03.08.2026 ↗', href: 'https://taxcom.ru/upload/price/price_all.pdf' }, checkedAt: '03.08.2026', region: 'Региональные офисы и представители, кроме Москвы и Московской области' },
+        { title: 'Рутокен ЭЦП 3.0 NFC', comparisonId: 'rutoken-ecp3-nfc', price: '3 900 ₽', condition: 'Поддержка мобильного подписания через NFC', source: { label: 'Прейскурант УЦ Такском от 03.08.2026 ↗', href: 'https://taxcom.ru/upload/price/price_all.pdf' }, checkedAt: '03.08.2026', region: 'Региональные офисы и представители, кроме Москвы и Московской области' }
       ],
       addonsTableNote: 'Цены на носители ориентировочные. Окончательная стоимость указывается в счёте при заказе.',
       promotionsEmptyNote: 'На дату среза публичные акции и специальные предложения по КЭП не найдены.',
@@ -1621,23 +1643,31 @@ export const competitors = {
       baseOffers: [
         {
           role: 'Руководитель / ИП',
+          comparisonId: 'kep-leader',
+          baseTariffId: 'initial',
+          priceSource: { label: 'КЭП ФНС в Астрале ↗', href: 'https://astral.ru/products/kep-v-fns/' },
+          priceCheckedAt: 'октябрь 2026',
           price: '2 400 ₽',
           meta: '2 варианта',
           detailLabel: 'Вариант',
           tariffs: [
-            { name: 'Получение КЭП УЦ ФНС', price: '2 400 ₽', includes: ['Сопровождение получения КЭП УЦ ФНС через доверенное лицо', 'срок 15 месяцев'] },
+            { name: 'Получение КЭП УЦ ФНС', tariffId: 'initial', price: '2 400 ₽', includes: ['Сопровождение получения КЭП УЦ ФНС через доверенное лицо', 'срок 15 месяцев'] },
             { name: 'Удалённый перевыпуск КЭП УЦ ФНС', price: 'от 3 500 ₽', includes: ['Дистанционный перевыпуск действующего сертификата'] }
           ]
         },
-        { role: 'Сотрудник', price: '2 900 ₽', meta: 'базовая цена' },
+        { role: 'Сотрудник', comparisonId: 'kep-employee', price: '2 900 ₽', meta: 'базовая цена', priceSource: { label: 'Астрал Подпись ↗', href: 'https://astral.ru/products/astral-et/' }, priceCheckedAt: 'октябрь 2026' },
         {
           role: 'Физлицо',
+          comparisonId: 'kep-person',
+          baseTariffId: 'initial',
+          priceSource: { label: 'Астрал Подпись ↗', href: 'https://astral.ru/products/astral-et/' },
+          priceCheckedAt: 'октябрь 2026',
           price: '2 900 ₽',
           meta: 'Базис · 4 тарифа',
           detailLabel: 'Тариф',
           tariffs: [
             { name: 'Для врачей', price: '1 500 ₽', includes: ['Специализированное предложение для медицинских работников'] },
-            { name: 'Базис', price: '2 900 ₽', includes: ['Базовая КЭП для электронных документов и цифровых сервисов'] },
+            { name: 'Базис', tariffId: 'initial', price: '2 900 ₽', includes: ['Базовая КЭП для электронных документов и цифровых сервисов'] },
             { name: 'ЕГАИС', price: '2 900 ₽', includes: ['Специализированный сценарий работы с ЕГАИС'] },
             { name: 'Универсальный', price: '6 000 ₽', includes: ['Расширенные сценарии применения, включая участие в торгах'] }
           ]
@@ -1658,15 +1688,18 @@ export const competitors = {
         },
         {
           title: 'Астрал Доверенность',
+          comparisonId: 'mchd',
+          priceSource: { label: 'Астрал Доверенность ↗', href: 'https://astral.ru/products/mchd/' },
+          priceCheckedAt: 'октябрь 2026',
           price: 'Стоимость: от 1 690 ₽',
           description: 'Самостоятельный сервис для создания, регистрации и управления машиночитаемыми доверенностями — от одной МЧД до годовых и безлимитных пакетов.',
           meta: '4 пакета',
           detailLabel: 'Пакет',
           tariffs: [
-            { name: '1 МЧД', price: '1 690 ₽', includes: ['Одна машиночитаемая доверенность'] },
-            { name: 'Базовый', price: '4 000 ₽', includes: ['До 5 МЧД от одной организации'] },
+          { name: '1 МЧД', comparisonId: 'mchd-1', price: '1 690 ₽', includes: ['Одна машиночитаемая доверенность'] },
+          { name: 'Базовый', comparisonId: 'mchd-5', price: '4 000 ₽', includes: ['До 5 МЧД от одной организации'] },
             { name: 'Расширенный', price: '10 500 ₽', includes: ['Расширенный годовой пакет'] },
-            { name: 'Премиальный', price: 'от 44 000 ₽', includes: ['Безлимитный выпуск МЧД'] }
+          { name: 'Премиальный', comparisonId: 'mchd-unlimited', price: 'от 44 000 ₽', includes: ['Безлимитный выпуск МЧД'] }
           ]
         },
         {
@@ -1677,12 +1710,12 @@ export const competitors = {
       ],
       addonsTitle: 'СКЗИ и носители',
       addons: [
-        { title: 'Рутокен Lite', price: '2 450 ₽', condition: 'Базовый защищённый USB-носитель для хранения ключа электронной подписи' },
-        { title: 'Рутокен ЭЦП 3.0', price: '3 200 ₽', condition: 'Криптотокен со встроенной криптографией: ключ создаётся и хранится внутри устройства' },
-        { title: 'Рутокен ЭЦП 3.0 NFC 3100', price: '4 000 ₽', condition: 'NFC-носитель, сертификат ФСБ', source: { label: 'Страница Рутокен ЭЦП 3.0 ↗', href: 'https://astral.ru/products/rutoken-etsp-3-0/' } },
+        { title: 'Рутокен Lite', comparisonId: 'rutoken-lite', price: '2 450 ₽', condition: 'Базовый защищённый USB-носитель для хранения ключа электронной подписи', source: { label: 'Астрал Подпись ↗', href: 'https://astral.ru/products/astral-et/' }, checkedAt: 'октябрь 2026' },
+        { title: 'Рутокен ЭЦП 3.0', comparisonId: 'rutoken-ecp3', price: '3 200 ₽', condition: 'Криптотокен со встроенной криптографией: ключ создаётся и хранится внутри устройства', source: { label: 'Астрал Подпись ↗', href: 'https://astral.ru/products/astral-et/' }, checkedAt: 'октябрь 2026' },
+        { title: 'Рутокен ЭЦП 3.0 NFC 3100', comparisonId: 'rutoken-ecp3-nfc', price: '4 000 ₽', condition: 'NFC-носитель, сертификат ФСБ', source: { label: 'Страница Рутокен ЭЦП 3.0 ↗', href: 'https://astral.ru/products/rutoken-etsp-3-0/' }, checkedAt: 'октябрь 2026' },
         { title: 'JaCarta-2 SE', price: '2 350 ₽', condition: 'Защищённый носитель со встроенной криптографией; применяется в том числе для специализированных сценариев, включая ЕГАИС' },
         { title: 'КриптоПро CSP 5.0, встроенная лицензия', price: '1 000 ₽', condition: 'Лицензия связана с сертификатом и позволяет работать с КЭП без отдельной лицензии КриптоПро для конкретного рабочего места' },
-        { title: 'КриптоПро CSP 5.0, годовая лицензия', price: '2 500 ₽', condition: 'Отдельная лицензия на 12 месяцев, одно рабочее место, любое количество сертификатов', source: { label: 'Страница КриптоПро CSP 5.0 ↗', href: 'https://astral.ru/products/cryptopro/' } },
+        { title: 'КриптоПро CSP 5.0, годовая лицензия', comparisonId: 'csp-annual', price: '2 500 ₽', condition: 'Отдельная лицензия на 12 месяцев, одно рабочее место, любое количество сертификатов', source: { label: 'Страница КриптоПро CSP 5.0 ↗', href: 'https://astral.ru/products/cryptopro/' }, checkedAt: 'октябрь 2026' },
         { title: 'КриптоПро CSP 5.0, бессрочная лицензия', price: '4 700 ₽', condition: 'Отдельная бессрочная лицензия, одно рабочее место, любое количество сертификатов', source: { label: 'Страница КриптоПро CSP 5.0 ↗', href: 'https://astral.ru/products/cryptopro/' } }
       ],
       promotionsEmptyNote: 'На дату среза публичные акции и специальные предложения по КЭП на официальных ресурсах Астрала не найдены.',

@@ -1,5 +1,6 @@
 import { readFile, writeFile } from 'node:fs/promises';
 import { join } from 'node:path';
+import { checkAnalysisLabels } from './check-analysis-labels.mjs';
 
 const root = process.cwd();
 const dist = join(root, 'dist');
@@ -51,4 +52,5 @@ const html = `<!doctype html>
 
 const output = join(root, 'Рынок УЦ — просмотр.html');
 await writeFile(output, html, 'utf8');
+await checkAnalysisLabels([output]);
 console.log(`Standalone preview written to ${output}`);

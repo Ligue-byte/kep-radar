@@ -42,7 +42,7 @@ a { color: inherit; }
 
 .logo { font-weight: 800; letter-spacing: -.06em; text-decoration: none; color: var(--navy); font-size: 21px; white-space: nowrap; }
 .logo span { color: var(--orange); }
-nav { display: flex; align-items: center; gap: 22px; }
+nav { display: flex; align-items: center; gap: 22px; min-width: 0; }
 nav > a, .nav-menu summary, .back { color: var(--muted); text-decoration: none; font-size: 14px; cursor: pointer; }
 nav > a.active, nav > a:hover, .nav-menu summary:hover, .back:hover { color: var(--navy); font-weight: 700; }
 .nav-menu { position: relative; }
@@ -50,6 +50,8 @@ nav > a.active, nav > a:hover, .nav-menu summary:hover, .back:hover { color: var
 .nav-menu summary::-webkit-details-marker { display: none; }
 .nav-menu summary::after { content: ' ↓'; font-size: 11px; }
 .nav-menu[open] summary::after { content: ' ↑'; }
+.nav-menu.is-current summary,
+.nav-menu a.active { color: var(--navy); font-weight: 700; }
 .nav-menu > div { position: absolute; right: 0; top: 34px; width: 260px; padding: 10px; background: white; border: 1px solid var(--line); box-shadow: 0 18px 50px #1239551c; }
 .nav-menu a { display: block; padding: 10px 12px; color: var(--navy); text-decoration: none; font-size: 14px; }
 .nav-menu a:hover { background: var(--soft); }
@@ -122,6 +124,8 @@ td a { color: var(--navy); font-weight: 700; }
 .comparison-hero .lead { max-width: 700px; margin: 0; color: var(--muted); font-size: 19px; line-height: 1.45; }
 .comparison-section { padding-top: 38px; }
 .comparison-period { margin: -10px 0 18px; color: var(--muted); font-size: 13px; line-height: 1.45; }
+.comparison-mini-block + .comparison-mini-block { margin-top: 34px; }
+.comparison-mini-block h3 { margin: 0 0 12px; color: var(--navy); font-size: 18px; line-height: 1.2; }
 .comparison-table-wrap { border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
 .comparison-table { min-width: 1100px; table-layout: fixed; background: white; }
 .comparison-table th, .comparison-table td { min-width: 0; padding: 14px 12px; vertical-align: middle; overflow-wrap: break-word; }
@@ -133,20 +137,25 @@ td a { color: var(--navy); font-weight: 700; }
 .comparison-table .comparison-kontur-head, .comparison-table .comparison-kontur-cell { position: sticky; left: 28%; }
 .comparison-table .comparison-kontur-head { z-index: 5; color: var(--orange); box-shadow: 8px 0 12px -12px #12395580; }
 .comparison-table .comparison-kontur-cell { z-index: 2; background: #fffaf7; box-shadow: 8px 0 12px -12px #12395580; }
-.comparison-table .comparison-group th { padding: 11px 12px; background: var(--soft); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); color: var(--muted); font-size: 11px; font-weight: 800; letter-spacing: .08em; text-align: left; }
 .comparison-cell { color: var(--navy); text-align: right; }
-.comparison-price { display: inline-flex; align-items: center; justify-content: flex-end; gap: 7px; color: var(--navy); font-size: 15px; font-weight: 700; line-height: 1.3; white-space: nowrap; }
+.comparison-price,
+.comparison-price-link { display: inline-flex; align-items: center; justify-content: flex-end; gap: 7px; color: var(--navy); font-size: 15px; font-weight: 700; line-height: 1.3; white-space: nowrap; }
+.comparison-price-row { display: inline-flex; align-items: center; justify-content: flex-end; gap: 6px; }
+.comparison-price-link { text-decoration: none; }
+.comparison-price-link:hover,
+.comparison-price-link:focus-visible { color: var(--orange); text-decoration: underline; text-underline-offset: 3px; }
 .comparison-status-cell { text-align: left; }
 .comparison-status { display: inline-flex; align-items: center; gap: 7px; color: var(--muted); font-size: 12px; font-weight: 600; line-height: 1.35; }
 .comparison-delta { display: block; margin-top: 4px; color: var(--muted); font-size: 11px; font-weight: 500; line-height: 1.25; }
-.comparison-delta.is-higher { color: var(--orange); }
-.comparison-delta.is-lower { color: var(--green); }
+.comparison-delta.is-higher { color: var(--green); }
+.comparison-delta.is-lower { color: #c64545; }
 .comparison-delta.is-same { color: var(--muted); }
-.comparison-analysis { margin-top: 30px; }
-.comparison-analysis .eyebrow { margin-bottom: 9px; }
-.comparison-analysis .analysis-note { margin-top: 0; }
-.comparison-analysis .analysis-note p { margin: 0; }
-.comparison-analysis .analysis-note p + p { margin-top: 10px; }
+.comparison-analysis { margin-top: 16px; }
+.comparison-analysis p { margin: 0; }
+.comparison-legend { display: flex; flex-wrap: wrap; gap: 8px 18px; margin: 0 0 18px; color: var(--muted); font-size: 12px; font-weight: 700; }
+.comparison-legend .is-lower { color: #c64545; }
+.comparison-legend .is-higher { color: var(--green); }
+.comparison-legend .is-same { color: var(--muted); }
 
 .competitor-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
 .competitor-card { min-height: 210px; display: flex; flex-direction: column; padding: 24px; background: var(--soft); text-decoration: none; border-top: 4px solid transparent; transition: transform .16s ease, border-color .16s ease; }
@@ -1066,7 +1075,8 @@ footer { background: var(--navy); color: #dce7ed; padding: 28px max(24px, calc((
 @media (max-width: 680px) {
   .method-sources-compact { grid-template-columns: 1fr; }
   .topbar { align-items: flex-start; flex-wrap: wrap; }
-  nav { flex-wrap: wrap; row-gap: 8px; }
+  nav { max-width: 100%; flex-wrap: wrap; row-gap: 8px; }
+  .nav-menu summary { max-width: min(42vw, 190px); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
   .competitor-event-row { grid-template-columns: 1fr; }
   .competitor-event-row.signal-row-three .signal-card:last-child { grid-column: auto; width: auto; justify-self: stretch; }
   .market-signal-row { grid-template-columns: 1fr; }
@@ -1386,6 +1396,12 @@ const competitors = {
         { name: 'Официальный сайт УЦ «Основание»', links: [{ label: 'Сайт Основания ↗', href: 'https://uc-osnovanie.ru/' }] },
         { name: 'ФНС России — официальный реестр доверенных лиц УЦ ФНС', links: [{ label: 'ФНС России ↗', href: 'https://www.nalog.gov.ru/rn77/related_activities/ucfns/dlucfns/' }] },
         { name: 'Контур.Фокус — АО «Аналитический Центр»', links: [{ label: 'Контур.Фокус ↗', href: 'https://focus.kontur.ru/' }] },
+        { name: 'СКЗИ и носители — УЦ «Основание»', links: [
+          { label: 'Прайс Ивановского филиала ↗', href: 'https://xn--b1aahn2beei.xn--p1ai/prays-list_uc' },
+          { label: 'JaCarta PKI/ГОСТ ↗', href: 'https://uc-osnovanie.ru/uslugi/tokeny-dlya-ep/jacarta/' },
+          { label: 'Форма заказа JaCarta ↗', href: 'https://uc-osnovanie.ru/tokenPreapplication/?partnerId=1&source=uc&tariffId=929' },
+          { label: 'Цены КриптоПро — исторический период ↗', href: 'https://t.me/ucosnovanie/840' }
+        ] },
         { name: 'Публичные мероприятия УЦ «Основание»', links: [
           { label: 'УЦ «Основание» ↗', href: 'https://t.me/ucosnovanie/1714' },
           { label: 'PKI-Форум ↗', href: 'https://pki-forum.ru/program' }
@@ -1458,10 +1474,15 @@ const competitors = {
       baseOffers: [
         {
           role: 'Руководитель / ИП',
-          price: '4 200–16 400 ₽',
+          comparisonId: 'kep-leader',
+          baseTariffId: 'initial',
+          priceSource: { label: 'Исследовательский срез Radar', internal: true },
+          priceCheckedAt: '28.10.2026',
+          comparisonStatus: 'research',
+          price: '4 200 ₽',
           meta: '5 тарифов',
           tariffs: [
-            { name: 'Базовый ЮЛ', price: '4 200 ₽', includes: ['подготовка документов', 'лицензия СКЗИ указана в составе сертификата'] },
+            { name: 'Базовый ЮЛ', tariffId: 'initial', price: '4 200 ₽', includes: ['подготовка документов', 'лицензия СКЗИ указана в составе сертификата'] },
             { name: 'Оптимальный', price: '7 250 ₽', includes: ['дополнительно USB-носитель'] },
             { name: 'Универсальный', price: '8 450 ₽', includes: ['USB-носитель', 'техническая поддержка'] },
             { name: 'Персональный', price: '12 700 ₽', includes: ['USB-носитель', 'техническая поддержка', 'удаленная настройка рабочего места', 'приоритетное обслуживание'] },
@@ -1470,10 +1491,15 @@ const competitors = {
         },
         {
           role: 'Сотрудник',
-          price: '3 200–9 200 ₽',
+          comparisonId: 'kep-employee',
+          baseTariffId: 'initial',
+          priceSource: { label: 'Исследовательский срез Radar', internal: true },
+          priceCheckedAt: '28.10.2026',
+          comparisonStatus: 'research',
+          price: '3 200 ₽',
           meta: '4 тарифа',
           tariffs: [
-            { name: 'Стажер', price: '3 200 ₽', includes: ['выпуск КЭП', 'техническая поддержка'] },
+            { name: 'Стажер', tariffId: 'initial', price: '3 200 ₽', includes: ['выпуск КЭП', 'техническая поддержка'] },
             { name: 'Спец', price: '5 100 ₽', includes: ['дополнительно СКЗИ'] },
             { name: 'Профи', price: '6 880 ₽', includes: ['дополнительно Рутокен LITE'] },
             { name: 'Эксперт', price: '9 200 ₽', includes: ['Рутокен LITE', 'СКЗИ', 'цифровое страхование', 'удаленная настройка рабочего места'] }
@@ -1481,10 +1507,15 @@ const competitors = {
         },
         {
           role: 'Физлицо',
-          price: '2 550–6 180 ₽',
+          comparisonId: 'kep-person',
+          baseTariffId: 'initial',
+          priceSource: { label: 'Исследовательский срез Radar', internal: true },
+          priceCheckedAt: '28.10.2026',
+          comparisonStatus: 'research',
+          price: '2 550 ₽',
           meta: '4 тарифа',
           tariffs: [
-            { name: 'Легкий АЦ', price: '2 550 ₽', includes: ['подготовка документов и выпуск ЭП'] },
+            { name: 'Легкий АЦ', tariffId: 'initial', price: '2 550 ₽', includes: ['подготовка документов и выпуск ЭП'] },
             { name: 'Легкий АЦ Плюс', price: '4 330 ₽', includes: ['дополнительно USB-носитель'] },
             { name: 'Базовый АЦ', price: '4 400 ₽', includes: ['годовая лицензия КриптоПро CSP 5.0'] },
             { name: 'Оптимальный АЦ', price: '6 180 ₽', includes: ['годовая лицензия КриптоПро CSP 5.0', 'USB-носитель'] }
@@ -1503,7 +1534,23 @@ const competitors = {
           description: 'НЭП для внутренних документов и бизнес-процессов: облачный вариант или подпись на носителе, получение онлайн или очно.'
         }
       ],
-      addons: [],
+      addonsTitle: 'СКЗИ и носители',
+      addonsPositionInfo: {
+        before: 'Цены и условия КриптоПро CSP 5.0 и Рутокенов приведены по ',
+        linkText: 'прайсу Ивановского филиала',
+        source: { href: 'https://xn--b1aahn2beei.xn--p1ai/prays-list_uc' },
+        after: '. Дата актуализации прайса и применимость цен в других регионах не подтверждены. JaCarta PKI/ГОСТ — по ',
+        extraSources: [
+          { text: 'официальной странице Основания', href: 'https://uc-osnovanie.ru/uslugi/tokeny-dlya-ep/jacarta/', after: '.' }
+        ]
+      },
+      addons: [
+        { title: 'КриптоПро CSP 5.0', comparisonId: 'csp-annual', price: '1 850 ₽', condition: 'Отдельная лицензия на 1 рабочее место, 1 год', source: { label: 'Прайс Ивановского филиала ↗', href: 'https://xn--b1aahn2beei.xn--p1ai/prays-list_uc' }, historicalSource: { label: 'Цены КриптоПро — исторический период ↗', href: 'https://t.me/ucosnovanie/840' }, checkedAt: '28.10.2026', region: 'Ивановский филиал; применимость к другим регионам не подтверждена' },
+        { title: 'КриптоПро CSP 5.0', comparisonId: 'csp-perpetual', price: '3 700 ₽', condition: 'Отдельная лицензия на 1 рабочее место, бессрочно', source: { label: 'Прайс Ивановского филиала ↗', href: 'https://xn--b1aahn2beei.xn--p1ai/prays-list_uc' }, historicalSource: { label: 'Цены КриптоПро — исторический период ↗', href: 'https://t.me/ucosnovanie/840' }, checkedAt: '28.10.2026', region: 'Ивановский филиал; применимость к другим регионам не подтверждена' },
+        { title: 'Рутокен Lite 128 КБ', comparisonId: 'rutoken-lite', price: '2 050 ₽', condition: 'Защищённый USB-носитель, сертификат ФСТЭК', source: { label: 'Прайс Ивановского филиала ↗', href: 'https://xn--b1aahn2beei.xn--p1ai/prays-list_uc' }, checkedAt: '28.10.2026', region: 'Ивановский филиал; применимость к другим регионам не подтверждена' },
+        { title: 'Рутокен ЭЦП 3.0', comparisonId: 'rutoken-ecp3', price: '3 100 ₽', condition: 'Модификация 3220, встроенное СКЗИ, сертификат ФСБ', source: { label: 'Прайс Ивановского филиала ↗', href: 'https://xn--b1aahn2beei.xn--p1ai/prays-list_uc' }, checkedAt: '28.10.2026', region: 'Ивановский филиал; применимость к другим регионам не подтверждена' },
+        { title: 'JaCarta PKI/ГОСТ', price: '5 100 ₽', condition: 'Для ЭТП Казахстана; ЭП выпускает УЦ «Гамма», доставка отдельно', source: { label: 'Страница JaCarta PKI/ГОСТ ↗', href: 'https://uc-osnovanie.ru/uslugi/tokeny-dlya-ep/jacarta/' }, additionalSource: { label: 'Форма заказа JaCarta ↗', href: 'https://uc-osnovanie.ru/tokenPreapplication/?partnerId=1&source=uc&tariffId=929' }, checkedAt: '28.10.2026' }
+      ],
       promotions: [
         {
           label: 'СПЕЦПРЕДЛОЖЕНИЕ',
@@ -1904,17 +1951,21 @@ const competitors = {
       baseOffers: [
         {
           role: 'Руководитель / ИП',
-          price: 'от 4 000 ₽',
+          comparisonId: 'kep-leader',
+          baseTariffId: 'initial',
+          priceSource: { label: 'Публичные тарифы Тензора ↗', href: 'https://tensor.ru/uc' },
+          priceCheckedAt: '15.09.2026',
+          price: '4 000 ₽',
           meta: '3 варианта',
           detailLabel: 'Вариант',
           tariffs: [
-            { name: 'Получение подписи ФНС', price: '4 000 ₽', includes: ['Получение КЭП руководителя / ИП'] },
+            { name: 'Получение подписи ФНС', tariffId: 'initial', price: '4 000 ₽', includes: ['Получение КЭП руководителя / ИП'] },
             { name: 'Продление подписи ФНС', price: '3 000 ₽', includes: ['Продление действующей КЭП'] },
             { name: 'Бизнес-пакет ФНС', price: '10 500 ₽', includes: ['КЭП руководителя / ИП и одного сотрудника', 'подготовка документов', 'помощь с регистрацией на площадках', 'техподдержка', 'вебинары по закупкам', 'помощь с банковской гарантией'] }
           ]
         },
-        { role: 'Сотрудник', price: '4 000 ₽', meta: 'базовая цена' },
-        { role: 'Физлицо', price: '2 000 ₽', meta: 'базовая цена' }
+        { role: 'Сотрудник', comparisonId: 'kep-employee', price: '4 000 ₽', meta: 'базовая цена', priceSource: { label: 'Публичные тарифы Тензора ↗', href: 'https://tensor.ru/uc' }, priceCheckedAt: '15.09.2026' },
+        { role: 'Физлицо', comparisonId: 'kep-person', price: '2 000 ₽', meta: 'базовая цена', priceSource: { label: 'Публичные тарифы Тензора ↗', href: 'https://tensor.ru/uc' }, priceCheckedAt: '15.09.2026' }
       ],
       otherOffers: [
         {
@@ -1932,19 +1983,22 @@ const competitors = {
         },
         {
           title: 'МЧД',
+          comparisonId: 'mchd',
+          priceSource: { label: 'Публичные тарифы Тензора ↗', href: 'https://tensor.ru/uc' },
+          priceCheckedAt: '15.09.2026',
           price: 'Стоимость: от 1 100 ₽',
           description: 'Пакеты от 1 МЧД до безлимита для регистрации и управления доверенностями. Для интеграции доступен МЧД API.',
           meta: '8 пакетов + API',
           detailLabel: 'Пакет',
           tariffs: [
-            { name: '1 МЧД', price: '1 100 ₽', includes: ['1 регистрация МЧД'] },
+          { name: '1 МЧД', comparisonId: 'mchd-1', price: '1 100 ₽', includes: ['1 регистрация МЧД'] },
             { name: '3 МЧД', price: '2 700 ₽', includes: ['3 регистрации МЧД'] },
-            { name: '5 МЧД', price: '3 800 ₽', includes: ['5 регистраций МЧД'] },
+          { name: '5 МЧД', comparisonId: 'mchd-5', price: '3 800 ₽', includes: ['5 регистраций МЧД'] },
             { name: '10 МЧД', price: '6 500 ₽', includes: ['10 регистраций МЧД'] },
             { name: '25 МЧД', price: '15 000 ₽', includes: ['25 регистраций МЧД'] },
             { name: '50 МЧД', price: '25 000 ₽', includes: ['50 регистраций МЧД'] },
             { name: '100 МЧД', price: '38 000 ₽', includes: ['100 регистраций МЧД'] },
-            { name: 'Безлимит', price: '45 000 ₽', includes: ['Безлимитный пакет МЧД'] },
+          { name: 'Безлимит', comparisonId: 'mchd-unlimited', price: '45 000 ₽', includes: ['Безлимитный пакет МЧД'] },
             { name: 'МЧД API', price: '87 000 ₽', includes: ['Интеграция операций с МЧД во внутренние системы компании'] }
           ]
         },
@@ -1956,11 +2010,11 @@ const competitors = {
       ],
       addonsTitle: 'СКЗИ и носители',
       addons: [
-        { title: 'КриптоПро CSP', price: '1 850 ₽', condition: 'годовая лицензия' },
+        { title: 'КриптоПро CSP', comparisonId: 'csp-annual', price: '1 850 ₽', condition: 'годовая лицензия', source: { label: 'Публичные тарифы Тензора ↗', href: 'https://tensor.ru/uc' }, checkedAt: '15.09.2026' },
         { title: 'КриптоПро CSP', price: '3 700 ₽', condition: 'бессрочная лицензия' },
-        { title: 'Рутокен', price: '2 250 ₽', condition: 'защищенный носитель' },
-        { title: 'Рутокен ЭЦП', price: '3 000 ₽', condition: 'носитель со встроенной криптографией' },
-        { title: 'Рутокен ЭЦП NFC', price: '3 900 ₽', condition: 'NFC-носитель' }
+        { title: 'Рутокен', comparisonId: 'rutoken-lite', price: '2 250 ₽', condition: 'защищенный носитель', source: { label: 'Публичные тарифы Тензора ↗', href: 'https://tensor.ru/uc' }, checkedAt: '15.09.2026' },
+        { title: 'Рутокен ЭЦП', comparisonId: 'rutoken-ecp3', price: '3 000 ₽', condition: 'носитель со встроенной криптографией', source: { label: 'Публичные тарифы Тензора ↗', href: 'https://tensor.ru/uc' }, checkedAt: '15.09.2026' },
+        { title: 'Рутокен ЭЦП NFC', comparisonId: 'rutoken-ecp3-nfc', price: '3 900 ₽', condition: 'NFC-носитель', source: { label: 'Публичные тарифы Тензора ↗', href: 'https://tensor.ru/uc' }, checkedAt: '15.09.2026' }
       ],
       promotions: [
         { label: 'СПЕЦПРЕДЛОЖЕНИЕ', title: 'КЭП для физлица по биометрии', value: '0 ₽', description: 'КЭП для физлица можно получить бесплатно при использовании биометрии.' }
@@ -2312,17 +2366,17 @@ const competitors = {
         source: { href: 'https://taxcom.ru/upload/price/price_all.pdf' }
       },
       baseOffers: [
-        { role: 'Руководитель / ИП', price: '3 950 ₽', meta: '2 варианта', detailLabel: 'Вариант', tariffs: [
-          { name: 'Первичное получение', price: '3 950 ₽', includes: ['Сопровождение получения бесплатной КЭП УЦ ФНС через доверенное лицо'] },
+        { role: 'Руководитель / ИП', comparisonId: 'kep-leader', baseTariffId: 'initial', price: '3 950 ₽', meta: '2 варианта', detailLabel: 'Вариант', region: 'Региональные офисы и представители, кроме Москвы и Московской области', priceSource: { label: 'Прейскурант УЦ Такском от 03.08.2026 ↗', href: 'https://taxcom.ru/upload/price/price_all.pdf' }, priceCheckedAt: '03.08.2026', tariffs: [
+          { name: 'Первичное получение', tariffId: 'initial', price: '3 950 ₽', includes: ['Сопровождение получения бесплатной КЭП УЦ ФНС через доверенное лицо'] },
           { name: 'Удалённый перевыпуск', price: '3 950 ₽', includes: ['Сопровождение удалённого перевыпуска бесплатной КЭП УЦ ФНС без визита в инспекцию'] }
         ] },
-        { role: 'Сотрудник', price: '3 000 ₽', meta: '3 варианта', detailLabel: 'Вариант', tariffs: [
-          { name: 'Базовая КЭП', price: '3 000 ₽', includes: ['КЭП физического лица для сотрудника'] },
+        { role: 'Сотрудник', comparisonId: 'kep-employee', baseTariffId: 'initial', price: '3 000 ₽', meta: '3 варианта', detailLabel: 'Вариант', region: 'Региональные офисы и представители, кроме Москвы и Московской области', priceSource: { label: 'Прейскурант УЦ Такском от 03.08.2026 ↗', href: 'https://taxcom.ru/upload/price/price_all.pdf' }, priceCheckedAt: '03.08.2026', tariffs: [
+          { name: 'Базовая КЭП', tariffId: 'initial', price: '3 000 ₽', includes: ['КЭП физического лица для сотрудника'] },
           { name: 'С КриптоПро CSP', price: '3 950 ₽', includes: ['КЭП сотрудника', 'лицензия КриптоПро CSP'] },
           { name: 'Для мобильных приложений', price: '4 000 ₽', includes: ['ЭП для корпоративного ЭДО', 'использование Рутокен 3.0 NFC'] }
         ] },
-        { role: 'Физлицо', price: '2 000 ₽', meta: '3 варианта', detailLabel: 'Вариант', tariffs: [
-          { name: 'Стандартная КЭП', price: '2 000 ₽', includes: ['Срок действия 1 год'] },
+        { role: 'Физлицо', comparisonId: 'kep-person', baseTariffId: 'initial', price: '2 000 ₽', meta: '3 варианта', detailLabel: 'Вариант', region: 'Региональные офисы и представители, кроме Москвы и Московской области', priceSource: { label: 'Прейскурант УЦ Такском от 03.08.2026 ↗', href: 'https://taxcom.ru/upload/price/price_all.pdf' }, priceCheckedAt: '03.08.2026', tariffs: [
+          { name: 'Стандартная КЭП', tariffId: 'initial', price: '2 000 ₽', includes: ['Срок действия 1 год'] },
           { name: 'Экспресс', price: '1 750 ₽', includes: ['Срок действия 3 месяца'] },
           { name: 'С КриптоПро CSP', price: '2 950 ₽', includes: ['КЭП на 1 год', 'лицензия КриптоПро CSP'] }
         ] }
@@ -2330,25 +2384,25 @@ const competitors = {
       otherOffers: [
         { title: 'Управление сертификатами (ТУС)', price: 'Стоимость: по запросу.', description: 'Корпоративное решение для выпуска ЭП сотрудникам в офисе организации, учёта сертификатов, перевыпуска и отзыва. Для компаний со штатом от 50 человек.', source: { href: 'https://taxcom.ru/centr/upravlenie-elektronnymi-podpisyami/' } },
         { title: 'API УЦ', price: 'Стоимость: по запросу.', description: 'Интеграция операций с электронными подписями в корпоративные информационные системы. Для организаций от 200 сотрудников с собственной учётной системой.', source: { href: 'https://taxcom.ru/centr/korporativnye-resheniya-taxcom/' } },
-        { title: 'Управление доверенностями', price: 'Стоимость: от 1 500 ₽ в год', description: 'Сервис создания, регистрации, продления и отзыва МЧД с пакетными лицензиями и отдельным API.', meta: '9 пакетов + API', detailLabel: 'Пакет', source: { href: 'https://taxcom.ru/upload/price/price_all.pdf' }, tariffs: [
-          { name: '1 МЧД', price: '1 500 ₽', includes: ['Лицензия на 1 год'] },
+        { title: 'Управление доверенностями', comparisonId: 'mchd', price: 'Стоимость: от 1 500 ₽ в год', description: 'Сервис создания, регистрации, продления и отзыва МЧД с пакетными лицензиями и отдельным API.', meta: '9 пакетов + API', detailLabel: 'Пакет', source: { href: 'https://taxcom.ru/upload/price/price_all.pdf' }, priceSource: { label: 'Прейскурант УЦ Такском от 03.08.2026 ↗', href: 'https://taxcom.ru/upload/price/price_all.pdf' }, priceCheckedAt: '03.08.2026', tariffs: [
+          { name: '1 МЧД', comparisonId: 'mchd-1', price: '1 500 ₽', includes: ['Лицензия на 1 год'] },
           { name: '2 МЧД', price: '2 500 ₽', includes: ['Лицензия на 1 год'] },
-          { name: '5 МЧД', price: '5 000 ₽', includes: ['Лицензия на 1 год'] },
+          { name: '5 МЧД', comparisonId: 'mchd-5', price: '5 000 ₽', includes: ['Лицензия на 1 год'] },
           { name: '10 МЧД', price: '8 000 ₽', includes: ['Лицензия на 1 год'] },
           { name: '25 МЧД', price: '17 000 ₽', includes: ['Лицензия на 1 год'] },
           { name: '50 МЧД', price: '30 000 ₽', includes: ['Лицензия на 1 год'] },
           { name: '75 МЧД', price: '33 000 ₽', includes: ['Лицензия на 1 год'] },
           { name: '100 МЧД', price: '38 000 ₽', includes: ['Лицензия на 1 год'] },
-          { name: 'Безлимит МЧД', price: '85 000 ₽', includes: ['Лицензия на 1 год'] },
+          { name: 'Безлимит МЧД', comparisonId: 'mchd-unlimited', price: '85 000 ₽', includes: ['Лицензия на 1 год'] },
           { name: 'API управления доверенностями', price: '90 000 ₽', includes: ['Лицензия на 1 год'] }
         ] }
       ],
       addonsTitle: 'СКЗИ и носители',
       addons: [
-        { title: 'КриптоПро CSP', price: '1 850 ₽', condition: 'Лицензия на 1 год' },
-        { title: 'Рутокен Lite', price: '2 250 ₽', condition: 'Для подписания требуется программное СКЗИ' },
-        { title: 'Рутокен ЭЦП 3.0', price: '3 000 ₽', condition: 'Подпись формируется на самом носителе' },
-        { title: 'Рутокен ЭЦП 3.0 NFC', price: '3 900 ₽', condition: 'Поддержка мобильного подписания через NFC' }
+        { title: 'КриптоПро CSP', comparisonId: 'csp-annual', price: '1 850 ₽', condition: 'Лицензия на 1 год', source: { label: 'Прейскурант УЦ Такском от 03.08.2026 ↗', href: 'https://taxcom.ru/upload/price/price_all.pdf' }, checkedAt: '03.08.2026' },
+        { title: 'Рутокен Lite', comparisonId: 'rutoken-lite', price: '2 250 ₽', condition: 'Для подписания требуется программное СКЗИ', source: { label: 'Прейскурант УЦ Такском от 03.08.2026 ↗', href: 'https://taxcom.ru/upload/price/price_all.pdf' }, checkedAt: '03.08.2026', region: 'Региональные офисы и представители, кроме Москвы и Московской области' },
+        { title: 'Рутокен ЭЦП 3.0', comparisonId: 'rutoken-ecp3', price: '3 000 ₽', condition: 'Подпись формируется на самом носителе', source: { label: 'Прейскурант УЦ Такском от 03.08.2026 ↗', href: 'https://taxcom.ru/upload/price/price_all.pdf' }, checkedAt: '03.08.2026', region: 'Региональные офисы и представители, кроме Москвы и Московской области' },
+        { title: 'Рутокен ЭЦП 3.0 NFC', comparisonId: 'rutoken-ecp3-nfc', price: '3 900 ₽', condition: 'Поддержка мобильного подписания через NFC', source: { label: 'Прейскурант УЦ Такском от 03.08.2026 ↗', href: 'https://taxcom.ru/upload/price/price_all.pdf' }, checkedAt: '03.08.2026', region: 'Региональные офисы и представители, кроме Москвы и Московской области' }
       ],
       addonsTableNote: 'Цены на носители ориентировочные. Окончательная стоимость указывается в счёте при заказе.',
       promotionsEmptyNote: 'На дату среза публичные акции и специальные предложения по КЭП не найдены.',
@@ -2900,23 +2954,31 @@ const competitors = {
       baseOffers: [
         {
           role: 'Руководитель / ИП',
+          comparisonId: 'kep-leader',
+          baseTariffId: 'initial',
+          priceSource: { label: 'КЭП ФНС в Астрале ↗', href: 'https://astral.ru/products/kep-v-fns/' },
+          priceCheckedAt: 'октябрь 2026',
           price: '2 400 ₽',
           meta: '2 варианта',
           detailLabel: 'Вариант',
           tariffs: [
-            { name: 'Получение КЭП УЦ ФНС', price: '2 400 ₽', includes: ['Сопровождение получения КЭП УЦ ФНС через доверенное лицо', 'срок 15 месяцев'] },
+            { name: 'Получение КЭП УЦ ФНС', tariffId: 'initial', price: '2 400 ₽', includes: ['Сопровождение получения КЭП УЦ ФНС через доверенное лицо', 'срок 15 месяцев'] },
             { name: 'Удалённый перевыпуск КЭП УЦ ФНС', price: 'от 3 500 ₽', includes: ['Дистанционный перевыпуск действующего сертификата'] }
           ]
         },
-        { role: 'Сотрудник', price: '2 900 ₽', meta: 'базовая цена' },
+        { role: 'Сотрудник', comparisonId: 'kep-employee', price: '2 900 ₽', meta: 'базовая цена', priceSource: { label: 'Астрал Подпись ↗', href: 'https://astral.ru/products/astral-et/' }, priceCheckedAt: 'октябрь 2026' },
         {
           role: 'Физлицо',
+          comparisonId: 'kep-person',
+          baseTariffId: 'initial',
+          priceSource: { label: 'Астрал Подпись ↗', href: 'https://astral.ru/products/astral-et/' },
+          priceCheckedAt: 'октябрь 2026',
           price: '2 900 ₽',
           meta: 'Базис · 4 тарифа',
           detailLabel: 'Тариф',
           tariffs: [
             { name: 'Для врачей', price: '1 500 ₽', includes: ['Специализированное предложение для медицинских работников'] },
-            { name: 'Базис', price: '2 900 ₽', includes: ['Базовая КЭП для электронных документов и цифровых сервисов'] },
+            { name: 'Базис', tariffId: 'initial', price: '2 900 ₽', includes: ['Базовая КЭП для электронных документов и цифровых сервисов'] },
             { name: 'ЕГАИС', price: '2 900 ₽', includes: ['Специализированный сценарий работы с ЕГАИС'] },
             { name: 'Универсальный', price: '6 000 ₽', includes: ['Расширенные сценарии применения, включая участие в торгах'] }
           ]
@@ -2937,15 +2999,18 @@ const competitors = {
         },
         {
           title: 'Астрал Доверенность',
+          comparisonId: 'mchd',
+          priceSource: { label: 'Астрал Доверенность ↗', href: 'https://astral.ru/products/mchd/' },
+          priceCheckedAt: 'октябрь 2026',
           price: 'Стоимость: от 1 690 ₽',
           description: 'Самостоятельный сервис для создания, регистрации и управления машиночитаемыми доверенностями — от одной МЧД до годовых и безлимитных пакетов.',
           meta: '4 пакета',
           detailLabel: 'Пакет',
           tariffs: [
-            { name: '1 МЧД', price: '1 690 ₽', includes: ['Одна машиночитаемая доверенность'] },
-            { name: 'Базовый', price: '4 000 ₽', includes: ['До 5 МЧД от одной организации'] },
+          { name: '1 МЧД', comparisonId: 'mchd-1', price: '1 690 ₽', includes: ['Одна машиночитаемая доверенность'] },
+          { name: 'Базовый', comparisonId: 'mchd-5', price: '4 000 ₽', includes: ['До 5 МЧД от одной организации'] },
             { name: 'Расширенный', price: '10 500 ₽', includes: ['Расширенный годовой пакет'] },
-            { name: 'Премиальный', price: 'от 44 000 ₽', includes: ['Безлимитный выпуск МЧД'] }
+          { name: 'Премиальный', comparisonId: 'mchd-unlimited', price: 'от 44 000 ₽', includes: ['Безлимитный выпуск МЧД'] }
           ]
         },
         {
@@ -2956,12 +3021,12 @@ const competitors = {
       ],
       addonsTitle: 'СКЗИ и носители',
       addons: [
-        { title: 'Рутокен Lite', price: '2 450 ₽', condition: 'Базовый защищённый USB-носитель для хранения ключа электронной подписи' },
-        { title: 'Рутокен ЭЦП 3.0', price: '3 200 ₽', condition: 'Криптотокен со встроенной криптографией: ключ создаётся и хранится внутри устройства' },
-        { title: 'Рутокен ЭЦП 3.0 NFC 3100', price: '4 000 ₽', condition: 'NFC-носитель, сертификат ФСБ', source: { label: 'Страница Рутокен ЭЦП 3.0 ↗', href: 'https://astral.ru/products/rutoken-etsp-3-0/' } },
+        { title: 'Рутокен Lite', comparisonId: 'rutoken-lite', price: '2 450 ₽', condition: 'Базовый защищённый USB-носитель для хранения ключа электронной подписи', source: { label: 'Астрал Подпись ↗', href: 'https://astral.ru/products/astral-et/' }, checkedAt: 'октябрь 2026' },
+        { title: 'Рутокен ЭЦП 3.0', comparisonId: 'rutoken-ecp3', price: '3 200 ₽', condition: 'Криптотокен со встроенной криптографией: ключ создаётся и хранится внутри устройства', source: { label: 'Астрал Подпись ↗', href: 'https://astral.ru/products/astral-et/' }, checkedAt: 'октябрь 2026' },
+        { title: 'Рутокен ЭЦП 3.0 NFC 3100', comparisonId: 'rutoken-ecp3-nfc', price: '4 000 ₽', condition: 'NFC-носитель, сертификат ФСБ', source: { label: 'Страница Рутокен ЭЦП 3.0 ↗', href: 'https://astral.ru/products/rutoken-etsp-3-0/' }, checkedAt: 'октябрь 2026' },
         { title: 'JaCarta-2 SE', price: '2 350 ₽', condition: 'Защищённый носитель со встроенной криптографией; применяется в том числе для специализированных сценариев, включая ЕГАИС' },
         { title: 'КриптоПро CSP 5.0, встроенная лицензия', price: '1 000 ₽', condition: 'Лицензия связана с сертификатом и позволяет работать с КЭП без отдельной лицензии КриптоПро для конкретного рабочего места' },
-        { title: 'КриптоПро CSP 5.0, годовая лицензия', price: '2 500 ₽', condition: 'Отдельная лицензия на 12 месяцев, одно рабочее место, любое количество сертификатов', source: { label: 'Страница КриптоПро CSP 5.0 ↗', href: 'https://astral.ru/products/cryptopro/' } },
+        { title: 'КриптоПро CSP 5.0, годовая лицензия', comparisonId: 'csp-annual', price: '2 500 ₽', condition: 'Отдельная лицензия на 12 месяцев, одно рабочее место, любое количество сертификатов', source: { label: 'Страница КриптоПро CSP 5.0 ↗', href: 'https://astral.ru/products/cryptopro/' }, checkedAt: 'октябрь 2026' },
         { title: 'КриптоПро CSP 5.0, бессрочная лицензия', price: '4 700 ₽', condition: 'Отдельная бессрочная лицензия, одно рабочее место, любое количество сертификатов', source: { label: 'Страница КриптоПро CSP 5.0 ↗', href: 'https://astral.ru/products/cryptopro/' } }
       ],
       promotionsEmptyNote: 'На дату среза публичные акции и специальные предложения по КЭП на официальных ресурсах Астрала не найдены.',
@@ -3336,11 +3401,16 @@ const kontur = {
     baseOffers: [
       {
         role: 'Руководитель / ИП',
+        comparisonId: 'kep-leader',
+        baseTariffId: 'initial',
+        comparisonTerm: '15 месяцев',
+        priceSource: { label: 'КЭП для руководителей и ИП ↗', href: 'https://ca.kontur.ru/certificate/fns' },
+        priceCheckedAt: '22.10.2026',
         price: '4 000 ₽',
         meta: '15 месяцев · 4 варианта',
         detailLabel: 'Вариант',
         tariffs: [
-          { name: 'Для базовых задач', price: '4 000 ₽ / 15 мес.', includes: ['Сопровождение получения бесплатной КЭП УЦ ФНС', 'управление сертификатами', 'автонастройка и поддержка'] },
+          { name: 'Для базовых задач', tariffId: 'initial', price: '4 000 ₽ / 15 мес.', includes: ['Сопровождение получения бесплатной КЭП УЦ ФНС', 'управление сертификатами', 'автонастройка и поддержка'] },
           { name: 'Для торгов', price: '5 900 ₽ / 15 мес.', includes: ['Базовые возможности', 'консультации по участию в торгах'] },
           { name: 'Универсальная', price: '7 900 ₽ / 15 мес.', includes: ['Расширенное сопровождение', 'торги', 'отчётность', 'возможность приобретения доступов к ЭТП'] },
           { name: 'Универсальная 2.0', price: '15 500 ₽ / 30 мес.', includes: ['Два сертификата КЭП УЦ ФНС по 15 месяцев. Второй можно оформить онлайн, если первый заканчивается или требуется его замена. Повторная оплата пакета не нужна.'] }
@@ -3348,11 +3418,16 @@ const kontur = {
       },
       {
         role: 'Сотрудник',
+        comparisonId: 'kep-employee',
+        baseTariffId: 'initial',
+        comparisonTerm: '12 месяцев',
+        priceSource: { label: 'КЭП для сотрудников ↗', href: 'https://ca.kontur.ru/certificate/employees' },
+        priceCheckedAt: '22.10.2026',
         price: '4 000 ₽',
         meta: '12 месяцев · 4 варианта',
         detailLabel: 'Вариант',
         tariffs: [
-          { name: 'Для базовых задач', price: '4 000 ₽ / 12 мес.', includes: ['КЭП физлица', 'управление сертификатами организации', 'настройка и поддержка'] },
+          { name: 'Для базовых задач', tariffId: 'initial', price: '4 000 ₽ / 12 мес.', includes: ['КЭП физлица', 'управление сертификатами организации', 'настройка и поддержка'] },
           { name: 'Для торгов', price: '6 900 ₽ / 12 мес.', includes: ['КЭП сотрудника', 'экспертное сопровождение участия в торгах'] },
           { name: 'Универсальная', price: '7 900 ₽ / 12 мес.', includes: ['Расширенный набор сценариев', 'консультации по торгам', 'три перевыпуска по условиям тарифа'] },
           { name: 'Мобильная подпись', price: '4 000 ₽ / 12 мес.', includes: ['Подписание со смартфона', 'поддерживаемые мобильные сервисы Контура'] }
@@ -3360,11 +3435,16 @@ const kontur = {
       },
       {
         role: 'Физлицо',
+        comparisonId: 'kep-person',
+        baseTariffId: 'initial',
+        comparisonTerm: '12 месяцев',
+        priceSource: { label: 'КЭП для физлиц ↗', href: 'https://ca.kontur.ru/certificate/private' },
+        priceCheckedAt: '22.10.2026',
         price: '2 400 ₽',
         meta: '12 месяцев · 2 варианта',
         detailLabel: 'Вариант',
         tariffs: [
-          { name: 'Для личных целей', price: '2 400 ₽ / 12 мес.', includes: ['КЭП для личных документов', 'Росреестра и других личных задач', 'настройка и поддержка'] },
+          { name: 'Для личных целей', tariffId: 'initial', price: '2 400 ₽ / 12 мес.', includes: ['КЭП для личных документов', 'Росреестра и других личных задач', 'настройка и поддержка'] },
           { name: 'Подписка на 24 месяца', price: '4 400 ₽ / 24 мес.', includes: ['КЭП для личных задач', 'неограниченный перевыпуск в течение двух лет по условиям тарифа'] }
         ]
       }
@@ -3372,17 +3452,20 @@ const kontur = {
     otherOffers: [
       {
         title: 'Контур.Доверенность',
+        comparisonId: 'mchd',
+        priceSource: { label: 'Тарифы Контур.Доверенности ↗', href: 'https://kontur.ru/mchd/price?p=1210' },
+        priceCheckedAt: '22.10.2026',
         price: 'Стоимость: от 1 566 ₽',
         description: 'Создание и управление МЧД с пакетной оплатой по количеству доверенностей. Для интеграции предусмотрены отдельные API-лицензии.',
         meta: '6 пакетов + API',
         detailLabel: 'Пакет / тариф',
         tariffs: [
-          { name: '1 МЧД', price: '1 566 ₽', includes: ['Одна доверенность'] },
+          { name: '1 МЧД', comparisonId: 'mchd-1', price: '1 566 ₽', includes: ['Одна доверенность'] },
           { name: '2 МЧД', price: '2 610 ₽', includes: ['Две доверенности в пакете'] },
           { name: '3 МЧД', price: '3 298 ₽', includes: ['Пакет из трёх МЧД'] },
-          { name: '5 МЧД', price: '4 698 ₽', includes: ['Пакет из пяти МЧД'] },
+          { name: '5 МЧД', comparisonId: 'mchd-5', price: '4 698 ₽', includes: ['Пакет из пяти МЧД'] },
           { name: '10 МЧД', price: '7 925 ₽', includes: ['Пакет из десяти МЧД'] },
-          { name: 'Безлимит', price: '49 851 ₽', includes: ['Выпуск МЧД без ограничения количества по условиям тарифа'] },
+          { name: 'Безлимит', comparisonId: 'mchd-unlimited', price: '49 851 ₽', includes: ['Выпуск МЧД без ограничения количества по условиям тарифа'] },
           { name: 'API — Основной', price: '155 000 ₽ / год', includes: ['Интеграция операций с МЧД в информационную систему'] },
           { name: 'API + SDK — Расширенный', price: '191 000 ₽ / год', includes: ['API и инструменты интеграции, включая SDK'] }
         ]
@@ -3418,6 +3501,7 @@ const kontur = {
     addons: [
       {
         title: 'КриптоПро CSP',
+        comparisonId: 'csp-certificate',
         price: '1 800 ₽',
         condition: 'Опция к тарифу «КЭП для личных целей ФЛ»; лицензия встроена в сертификат.',
         priceDate: '26.10.2026',
@@ -3428,6 +3512,7 @@ const kontur = {
       },
       {
         title: 'КриптоПро CSP 5.0',
+        comparisonId: 'csp-annual',
         price: '1 850 ₽',
         condition: 'Отдельная лицензия на 1 рабочее место, 1 год.',
         priceDate: '21.04.2026',
@@ -3438,6 +3523,7 @@ const kontur = {
       },
       {
         title: 'КриптоПро CSP 5.0',
+        comparisonId: 'csp-perpetual',
         price: '3 700 ₽',
         condition: 'Отдельная лицензия на 1 рабочее место, бессрочно.',
         priceDate: '21.04.2026',
@@ -3448,6 +3534,7 @@ const kontur = {
       },
       {
         title: 'Рутокен Lite',
+        comparisonId: 'rutoken-lite',
         price: '2 250 ₽',
         priceInfo: {
           text: 'Для клиентов на территории Москвы и Московской области — 2 750 ₽. Для остальных регионов — 2 250 ₽.',
@@ -3465,6 +3552,7 @@ const kontur = {
       },
       {
         title: 'Рутокен ЭЦП 3.0',
+        comparisonId: 'rutoken-ecp3',
         price: '2 950 ₽',
         condition: 'Криптотокен со встроенным СКЗИ.',
         priceDate: '21.04.2026',
@@ -3475,6 +3563,7 @@ const kontur = {
       },
       {
         title: 'Рутокен ЭЦП 3.0 NFC',
+        comparisonId: 'rutoken-ecp3-nfc',
         price: '3 900 ₽',
         condition: 'Мобильное подписание через NFC в совместимых приложениях.',
         priceDate: '21.04.2026',
@@ -3820,244 +3909,143 @@ const kontur = {
   }
 };
 
-const source = (label, href) => ({ label, href });
+const players = [
+  { key: 'kontur', name: 'Контур', accent: true, route: '#kontur', profile: kontur },
+  { key: 'osnovanie', name: 'Основание', route: '#competitor/osnovanie', profile: competitors.osnovanie },
+  { key: 'tenzor', name: 'Тензор / Saby', route: '#competitor/tenzor', profile: competitors.tenzor },
+  { key: 'taxcom', name: 'Такском', route: '#competitor/taxcom', profile: competitors.taxcom },
+  { key: 'astral', name: 'Калуга Астрал', route: '#competitor/astral', profile: competitors.astral }
+];
 
-const confirmed = (price, details = {}) => ({
-  status: 'confirmed',
-  price,
-  offerType: details.offerType ?? 'Публичный тариф',
-  included: details.included ?? '',
-  term: details.term ?? '',
-  region: details.region ?? '',
-  source: details.source,
-  checkedAt: details.checkedAt,
-  comparable: details.comparable === true,
-  comparabilityNote: details.comparabilityNote ?? ''
+const criteria = [
+  {
+    key: 'base',
+    title: 'Базовые КЭП',
+    rows: [
+      { key: 'kep-leader', role: 'leader', product: 'КЭП руководителя / ИП', source: 'base', comparableWithKontur: ['osnovanie', 'tenzor', 'taxcom', 'astral'] },
+      { key: 'kep-employee', role: 'employee', product: 'КЭП сотрудника', source: 'base', comparableWithKontur: ['osnovanie', 'tenzor', 'taxcom', 'astral'] },
+      { key: 'kep-person', role: 'person', product: 'КЭП физлица', source: 'base', comparableWithKontur: ['osnovanie', 'tenzor', 'taxcom', 'astral'] }
+    ],
+    analysis: 'По стартовым ценам Контур находится в верхней части диапазона сравниваемых УЦ. Для сотрудников его цена — на верхней границе, на уровне Тензора. Для руководителей и ИП — ниже Основания, но выше Такскома и Астрала. По КЭП физлица Контур находится в средней части диапазона.'
+  },
+  {
+    key: 'mchd',
+    title: 'МЧД',
+    rows: [
+      { key: 'mchd-1', product: '1 МЧД', source: 'tariff', parent: 'mchd', comparableWithKontur: [] },
+      { key: 'mchd-5', product: 'Пакет 5 МЧД', source: 'tariff', parent: 'mchd', comparableWithKontur: [] },
+      { key: 'mchd-unlimited', product: 'Безлимитный тариф', source: 'tariff', parent: 'mchd', comparableWithKontur: [] }
+    ],
+    analysis: 'По опубликованным ценам Контур дороже Тензора для разового и пакетного предложения, но дешевле Такскома для пакета 5 МЧД и безлимитного тарифа. Сроки лицензий и состав операций отличаются, поэтому это не оценка ценового преимущества предложения в целом.'
+  },
+  {
+    key: 'addons',
+    title: 'СКЗИ И НОСИТЕЛИ',
+    rows: [
+      { key: 'csp-annual', product: 'КриптоПро CSP 5.0, отдельная годовая лицензия', source: 'addon', comparableWithKontur: ['taxcom', 'astral'] },
+      { key: 'rutoken-lite', product: 'Рутокен Lite', source: 'addon', comparableWithKontur: [] },
+      { key: 'rutoken-ecp3', product: 'Рутокен ЭЦП 3.0', source: 'addon', comparableWithKontur: ['taxcom'] },
+      { key: 'rutoken-ecp3-nfc', product: 'Рутокен ЭЦП 3.0 NFC', source: 'addon', comparableWithKontur: [] }
+    ],
+    analysis: 'По отдельной годовой лицензии КриптоПро CSP Контур находится на уровне Такскома и ниже Астрала. Рутокен ЭЦП 3.0 у Контура дешевле Такскома на 50 ₽; цены на Рутокен Lite и NFC сопоставлять напрямую нельзя из-за различий регионов и моделей.'
+  }
+];
+
+const exactPrice = (value) => {
+  const text = String(value ?? '').trim();
+  if (!text || /от\s|[–—-]/i.test(text)) return null;
+  const digits = text.replace(/[^\d]/g, '');
+  return digits ? Number(digits) : null;
+};
+
+const uniqueLinks = (links) => links.filter((link, index, all) => link?.href && all.findIndex((item) => item?.href === link.href) === index);
+const sourceOf = (item, parent) => item?.source ?? item?.priceSource ?? parent?.priceSource ?? null;
+
+function resolveBase(profile, key) {
+  const item = profile.productsV2?.baseOffers?.find((offer) => offer.comparisonId === key);
+  if (!item) return null;
+  const tariff = item.tariffs?.find((candidate) => candidate.tariffId === item.baseTariffId) ?? item.tariffs?.[0];
+  const tariffPrice = String(tariff?.price ?? item.price).split('/')[0].trim();
+  return { item: tariff ?? item, parent: item, price: tariffPrice, offerType: item.role, included: tariff?.includes?.join(' · '), term: item.comparisonTerm, source: sourceOf(tariff, item), checkedAt: tariff?.priceCheckedAt ?? tariff?.checkedAt ?? item.priceCheckedAt ?? item.checkedAt, region: tariff?.region ?? item.region, research: item.comparisonStatus === 'research', reason: item.comparisonStatus === 'research' ? profile.productsV2.baseNote : '' };
+}
+
+function resolveTariff(profile, parentKey, key) {
+  const parent = profile.productsV2?.otherOffers?.find((offer) => offer.comparisonId === parentKey);
+  const item = parent?.tariffs?.find((tariff) => tariff.comparisonId === key);
+  if (!item) return null;
+  return { item, parent, price: item.price, offerType: parent.title, included: item.includes?.join(' · '), term: item.comparisonTerm, source: sourceOf(item, parent), checkedAt: item.priceCheckedAt ?? item.checkedAt ?? parent.priceCheckedAt, region: item.region ?? parent.region };
+}
+
+function resolveAddon(profile, key) {
+  const item = profile.productsV2?.addons?.find((addon) => addon.comparisonId === key);
+  if (!item) return null;
+  return { item, parent: item, price: item.price, offerType: item.title, included: item.condition, source: sourceOf(item), checkedAt: item.priceCheckedAt ?? item.checkedAt, region: item.region };
+}
+
+function resolveProfilePrice(profile, row) {
+  if (row.source === 'base') return resolveBase(profile, row.key);
+  if (row.source === 'tariff') return resolveTariff(profile, row.parent, row.key);
+  return resolveAddon(profile, row.key);
+}
+
+function buildCell(player, row) {
+  const resolved = resolveProfilePrice(player.profile, row);
+  if (!resolved) return { missing: true, reason: 'Цена или отдельная позиция не опубликована в актуальном профиле УЦ.' };
+  return {
+    price: exactPrice(resolved.price),
+    priceDisplay: resolved.price,
+    offerType: resolved.offerType,
+    included: resolved.included,
+    term: resolved.term,
+    region: resolved.region,
+    source: resolved.source,
+    checkedAt: resolved.checkedAt,
+    reason: resolved.reason,
+    research: resolved.research === true,
+    comparable: player.key === 'kontur' || row.comparableWithKontur.includes(player.key)
+  };
+}
+
+function buildAnalysis(group) {
+  if (group.analysis) return group.analysis;
+  const statements = (group.analysisRules ?? []).flatMap((rule) => {
+    const row = group.rows.find((item) => item.key === rule.row);
+    const konturCell = row?.cells.kontur;
+    const competitorCell = row?.cells[rule.player];
+    if (!Number.isFinite(konturCell?.price) || !Number.isFinite(competitorCell?.price) || !competitorCell.comparable) return [];
+    return [rule.template(`${Math.abs(competitorCell.price - konturCell.price).toLocaleString('ru-RU')} ₽`)];
+  });
+  return statements.length ? statements.join(' ') : 'Для этого блока не установлены подтверждённые сопоставимые цены: сравнение требует совпадения сценария, срока, комплектации и региональных условий.';
+}
+
+const groups = criteria.map((group) => {
+  const rows = group.rows.map((row) => ({
+    ...row,
+    cells: Object.fromEntries(players.map((player) => [player.key, buildCell(player, row)]))
+  }));
+  return { ...group, rows, analysis: buildAnalysis({ ...group, rows }) };
 });
 
-const status = (label, reason, details = {}) => ({
-  status: label,
-  reason,
-  offerType: details.offerType ?? '',
-  source: details.source,
-  checkedAt: details.checkedAt
-});
-
-const konturSource = source('УЦ Контур ↗', 'https://ca.kontur.ru/');
-const konturPriceSource = source('Прайс-лист ООО «Сертум-Про» от 21.04.2026 ↗', 'https://ca.kontur.ru/Files/userfiles/file/instruction/kontur_price.pdf');
-const konturMchdSource = source('Тарифы Контур.Доверенности ↗', 'https://kontur.ru/mchd/price?p=1210');
-const tenzorSource = source('Публичные тарифы Тензора ↗', 'https://tensor.ru/uc');
-const taxcomSource = source('Прейскурант УЦ Такском от 03.08.2026 ↗', 'https://taxcom.ru/upload/price/price_all.pdf');
-const astralKepSource = source('Астрал Подпись ↗', 'https://astral.ru/products/astral-et/');
-const astralCryptoSource = source('КриптоПро CSP 5.0 в Астрале ↗', 'https://astral.ru/products/cryptopro/');
-const astralTokenSource = source('Рутокен ЭЦП 3.0 в Астрале ↗', 'https://astral.ru/products/rutoken-etsp-3-0/');
-
-const notConfirmed = (reason = 'Последняя публичная цена не подтверждена.') => status('Не подтверждено', reason);
-const notPublished = (reason = 'Текущая цена на официальной витрине не опубликована.') => status('Не опубликована', reason);
-const notResearched = () => status('Не исследовано', 'Услуга не исследовалась как отдельная сопоставимая позиция.');
+function methodologySources() {
+  return players.map((player) => ({
+    name: player.name,
+    links: uniqueLinks(groups.flatMap((group) => group.rows.map((row) => row.cells[player.key].source)))
+  })).filter((group) => group.links.length);
+}
 
 const comparison = {
   title: 'Контур и конкуренты',
   lead: 'Где Контур дешевле, где дороже и что входит в стоимость предложения.',
   updatedAt: 'октябрь 2026',
-  players: [
-    { key: 'kontur', name: 'Контур', accent: true },
-    { key: 'osnovanie', name: 'Основание' },
-    { key: 'tenzor', name: 'Тензор / Saby' },
-    { key: 'taxcom', name: 'Такском' },
-    { key: 'astral', name: 'Калуга Астрал' }
-  ],
-  groups: [
-    {
-      title: 'БАЗОВЫЕ КЭП',
-      rows: [
-        {
-          product: 'КЭП руководителя / ИП',
-          cells: {
-            kontur: confirmed(4000, { offerType: 'Сопровождение получения КЭП УЦ ФНС', included: 'Сопровождение, управление сертификатами, настройка и поддержка', term: '15 месяцев', source: source('КЭП для руководителей и ИП ↗', 'https://ca.kontur.ru/certificate/fns'), checkedAt: '22.10.2026', comparabilityNote: 'Сравнение требует совпадения срока и состава сопровождения.' }),
-            osnovanie: notConfirmed('Текущая публичная тарифная линия не подтверждена.'),
-            tenzor: confirmed(4000, { offerType: 'Получение подписи ФНС', included: 'Получение КЭП руководителя / ИП', source: tenzorSource, checkedAt: '15.09.2026', comparabilityNote: 'Срок и состав сопровождения не раскрыты полностью.' }),
-            taxcom: confirmed(3950, { offerType: 'Сопровождение получения КЭП УЦ ФНС', included: 'Получение через доверенное лицо', source: taxcomSource, checkedAt: '03.08.2026', comparabilityNote: 'Срок и состав сопровождения отличаются от тарифа Контура.' }),
-            astral: confirmed(2400, { offerType: 'Сопровождение получения КЭП УЦ ФНС', included: 'Получение через доверенное лицо', term: '15 месяцев', source: source('КЭП ФНС в Астрале ↗', 'https://astral.ru/products/kep-v-fns/'), checkedAt: 'октябрь 2026', comparable: true })
-          }
-        },
-        {
-          product: 'КЭП сотрудника',
-          cells: {
-            kontur: confirmed(4000, { offerType: 'Базовая КЭП сотрудника', included: 'Управление сертификатами, настройка и поддержка', term: '12 месяцев', source: source('КЭП для сотрудников ↗', 'https://ca.kontur.ru/certificate/employees'), checkedAt: '22.10.2026', comparabilityNote: 'Состав базовых тарифов различается.' }),
-            osnovanie: notConfirmed('Последний исследовательский диапазон не подтверждён как актуальный прайс.'),
-            tenzor: confirmed(4000, { offerType: 'Базовая КЭП сотрудника', source: tenzorSource, checkedAt: '15.09.2026', comparabilityNote: 'Срок и состав тарифа не раскрыты полностью.' }),
-            taxcom: confirmed(3000, { offerType: 'Базовая КЭП сотрудника', included: 'КЭП физлица для сотрудника', source: taxcomSource, checkedAt: '03.08.2026', comparabilityNote: 'Состав тарифа отличается от Контура.' }),
-            astral: confirmed(2900, { offerType: 'Базовая КЭП сотрудника', source: astralKepSource, checkedAt: 'октябрь 2026', comparabilityNote: 'Срок и состав тарифа не раскрыты полностью.' })
-          }
-        },
-        {
-          product: 'КЭП физлица',
-          cells: {
-            kontur: confirmed(2400, { offerType: 'КЭП для личных целей', included: 'Настройка и поддержка', term: '12 месяцев', source: source('КЭП для физлиц ↗', 'https://ca.kontur.ru/certificate/private'), checkedAt: '22.10.2026', comparabilityNote: 'Состав сервисов в тарифах различается.' }),
-            osnovanie: notConfirmed('Последний исследовательский диапазон не подтверждён как актуальный прайс.'),
-            tenzor: confirmed(2000, { offerType: 'Базовая КЭП физлица', source: tenzorSource, checkedAt: '15.09.2026', comparabilityNote: 'Срок и состав тарифа не раскрыты полностью.' }),
-            taxcom: confirmed(2000, { offerType: 'Стандартная КЭП', term: '1 год', source: taxcomSource, checkedAt: '03.08.2026', comparabilityNote: 'Состав тарифа отличается от Контура.' }),
-            astral: confirmed(2900, { offerType: 'Тариф «Базис»', source: astralKepSource, checkedAt: 'октябрь 2026', comparabilityNote: 'Состав тарифа отличается от Контура.' })
-          }
-        }
-      ]
-    },
-    {
-      title: 'МЧД',
-      rows: [
-        {
-          product: '1 МЧД',
-          cells: {
-            kontur: confirmed(1566, { offerType: 'Контур.Доверенность', included: 'Одна доверенность', source: konturMchdSource, checkedAt: '22.10.2026', comparabilityNote: 'Срок и набор операций у разных сервисов раскрыты не одинаково.' }),
-            osnovanie: notConfirmed(),
-            tenzor: confirmed(1100, { offerType: 'МЧД', included: '1 регистрация МЧД', source: tenzorSource, checkedAt: '15.09.2026', comparabilityNote: 'Срок и набор операций не подтверждены как сопоставимые.' }),
-            taxcom: confirmed(1500, { offerType: 'Управление доверенностями', included: 'Лицензия на 1 год', source: taxcomSource, checkedAt: '03.08.2026', comparabilityNote: 'Период и состав отличаются.' }),
-            astral: confirmed(1690, { offerType: 'Астрал Доверенность', included: 'Одна машиночитаемая доверенность', source: source('Астрал Доверенность ↗', 'https://astral.ru/products/mchd/'), checkedAt: 'октябрь 2026', comparabilityNote: 'Период и состав не раскрыты как сопоставимые.' })
-          }
-        },
-        {
-          product: 'Пакет 3 МЧД',
-          cells: {
-            kontur: confirmed(3298, { offerType: 'Контур.Доверенность', included: 'Пакет из трёх МЧД', source: konturMchdSource, checkedAt: '22.10.2026', comparabilityNote: 'Срок и набор операций у разных сервисов раскрыты не одинаково.' }),
-            osnovanie: notConfirmed(),
-            tenzor: confirmed(2700, { offerType: 'МЧД', included: '3 регистрации МЧД', source: tenzorSource, checkedAt: '15.09.2026', comparabilityNote: 'Срок и набор операций не подтверждены как сопоставимые.' }),
-            taxcom: notPublished('Отдельный пакет на 3 МЧД в текущем прейскуранте не опубликован.'),
-            astral: notPublished('Отдельный пакет на 3 МЧД на изученной витрине не опубликован.')
-          }
-        },
-        {
-          product: 'Пакет 5 МЧД',
-          cells: {
-            kontur: confirmed(4698, { offerType: 'Контур.Доверенность', included: 'Пакет из пяти МЧД', source: konturMchdSource, checkedAt: '22.10.2026', comparabilityNote: 'Срок и набор операций у разных сервисов раскрыты не одинаково.' }),
-            osnovanie: notConfirmed(),
-            tenzor: confirmed(3800, { offerType: 'МЧД', included: '5 регистраций МЧД', source: tenzorSource, checkedAt: '15.09.2026', comparabilityNote: 'Срок и набор операций не подтверждены как сопоставимые.' }),
-            taxcom: confirmed(5000, { offerType: 'Управление доверенностями', included: 'Лицензия на 1 год', source: taxcomSource, checkedAt: '03.08.2026', comparabilityNote: 'Период и состав отличаются.' }),
-            astral: confirmed(4000, { offerType: 'Тариф «Базовый»', included: 'До 5 МЧД от одной организации', source: source('Астрал Доверенность ↗', 'https://astral.ru/products/mchd/'), checkedAt: 'октябрь 2026', comparabilityNote: 'Период и набор операций не раскрыты как сопоставимые.' })
-          }
-        },
-        {
-          product: 'Пакет 10 МЧД',
-          cells: {
-            kontur: confirmed(7925, { offerType: 'Контур.Доверенность', included: 'Пакет из десяти МЧД', source: konturMchdSource, checkedAt: '22.10.2026', comparabilityNote: 'Срок и набор операций у разных сервисов раскрыты не одинаково.' }),
-            osnovanie: notConfirmed(),
-            tenzor: confirmed(6500, { offerType: 'МЧД', included: '10 регистраций МЧД', source: tenzorSource, checkedAt: '15.09.2026', comparabilityNote: 'Срок и набор операций не подтверждены как сопоставимые.' }),
-            taxcom: confirmed(8000, { offerType: 'Управление доверенностями', included: 'Лицензия на 1 год', source: taxcomSource, checkedAt: '03.08.2026', comparabilityNote: 'Период и состав отличаются.' }),
-            astral: notPublished('Отдельный пакет на 10 МЧД на изученной витрине не опубликован.')
-          }
-        },
-        {
-          product: 'Безлимитный тариф',
-          cells: {
-            kontur: confirmed(49851, { offerType: 'Контур.Доверенность', included: 'Выпуск МЧД без ограничения количества по условиям тарифа', source: konturMchdSource, checkedAt: '22.10.2026', comparabilityNote: 'Срок и набор операций у разных сервисов раскрыты не одинаково.' }),
-            osnovanie: notConfirmed(),
-            tenzor: confirmed(45000, { offerType: 'МЧД', included: 'Безлимитный пакет МЧД', source: tenzorSource, checkedAt: '15.09.2026', comparabilityNote: 'Период и набор операций не подтверждены как сопоставимые.' }),
-            taxcom: confirmed(85000, { offerType: 'Управление доверенностями', included: 'Лицензия на 1 год', source: taxcomSource, checkedAt: '03.08.2026', comparabilityNote: 'Период и состав отличаются.' }),
-            astral: confirmed(44000, { offerType: 'Тариф «Премиальный»', included: 'Безлимитный выпуск МЧД', source: source('Астрал Доверенность ↗', 'https://astral.ru/products/mchd/'), checkedAt: 'октябрь 2026', comparabilityNote: 'Цена указана «от»; состав пакета отличается.' })
-          }
-        }
-      ]
-    },
-    {
-      title: 'ПО И НОСИТЕЛИ',
-      rows: [
-        {
-          product: 'КриптоПро CSP 5.0, отдельная годовая лицензия',
-          cells: {
-            kontur: confirmed(1850, { offerType: 'Отдельная лицензия', term: '1 год · 1 рабочее место', source: konturPriceSource, checkedAt: '21.04.2026', comparable: true }),
-            osnovanie: notConfirmed(),
-            tenzor: notConfirmed('Цена показана на странице конкурента, но отдельный актуальный первичный источник не сохранён.'),
-            taxcom: confirmed(1850, { offerType: 'Отдельная лицензия', term: '1 год', source: taxcomSource, checkedAt: '03.08.2026', comparable: true }),
-            astral: confirmed(2500, { offerType: 'Отдельная лицензия', term: '12 месяцев · 1 рабочее место', source: astralCryptoSource, checkedAt: 'октябрь 2026', comparable: true })
-          }
-        },
-        {
-          product: 'КриптоПро CSP 5.0, отдельная бессрочная лицензия',
-          cells: {
-            kontur: confirmed(3700, { offerType: 'Отдельная лицензия', term: 'Бессрочно · 1 рабочее место', source: konturPriceSource, checkedAt: '21.04.2026', comparable: true }),
-            osnovanie: notConfirmed(),
-            tenzor: notConfirmed('Цена показана на странице конкурента, но отдельный актуальный первичный источник не сохранён.'),
-            taxcom: notPublished('Бессрочная отдельная лицензия в текущем прейскуранте не опубликована.'),
-            astral: confirmed(4700, { offerType: 'Отдельная лицензия', term: 'Бессрочно · 1 рабочее место', source: astralCryptoSource, checkedAt: 'октябрь 2026', comparable: true })
-          }
-        },
-        {
-          product: 'КриптоПро CSP, встроенная в сертификат лицензия',
-          cells: {
-            kontur: confirmed(1800, { offerType: 'Опция к КЭП физлица', included: 'Лицензия встроена в сертификат', source: konturPriceSource, checkedAt: '26.10.2026', comparabilityNote: 'Базовые тарифы сертификатов различаются.' }),
-            osnovanie: notConfirmed(),
-            tenzor: notPublished(),
-            taxcom: notPublished(),
-            astral: confirmed(1000, { offerType: 'Опция к сертификату', included: 'Лицензия связана с сертификатом', source: astralCryptoSource, checkedAt: 'октябрь 2026', comparabilityNote: 'Базовые тарифы сертификатов различаются.' })
-          }
-        },
-        {
-          product: 'Рутокен Lite',
-          cells: {
-            kontur: confirmed(2250, { offerType: 'Защищённый USB-носитель', included: 'Для подписания нужно программное СКЗИ', region: 'Москва и МО — 2 750 ₽; остальные регионы — 2 250 ₽', source: konturPriceSource, checkedAt: '21.04.2026', comparable: true }),
-            osnovanie: notConfirmed(),
-            tenzor: notConfirmed('Цена показана на странице конкурента, но отдельный актуальный первичный источник не сохранён.'),
-            taxcom: confirmed(2250, { offerType: 'Защищённый USB-носитель', included: 'Для подписания требуется программное СКЗИ', source: taxcomSource, checkedAt: '03.08.2026', comparable: true }),
-            astral: confirmed(2450, { offerType: 'Защищённый USB-носитель', included: 'Носитель для хранения ключа электронной подписи', source: astralTokenSource, checkedAt: 'октябрь 2026', comparable: true })
-          }
-        },
-        {
-          product: 'Рутокен ЭЦП 3.0',
-          cells: {
-            kontur: confirmed(2950, { offerType: 'Криптотокен', included: 'Встроенное СКЗИ', source: konturPriceSource, checkedAt: '21.04.2026', comparable: true }),
-            osnovanie: notConfirmed(),
-            tenzor: notConfirmed('Цена показана на странице конкурента, но отдельный актуальный первичный источник не сохранён.'),
-            taxcom: confirmed(3000, { offerType: 'Криптотокен', included: 'Подпись формируется на самом носителе', source: taxcomSource, checkedAt: '03.08.2026', comparable: true }),
-            astral: confirmed(3200, { offerType: 'Криптотокен', included: 'Ключ создаётся и хранится в устройстве', source: astralTokenSource, checkedAt: 'октябрь 2026', comparable: true })
-          }
-        },
-        {
-          product: 'Рутокен ЭЦП 3.0 NFC',
-          cells: {
-            kontur: confirmed(3900, { offerType: 'Криптотокен NFC', included: 'Мобильное подписание через NFC', source: konturPriceSource, checkedAt: '21.04.2026', comparable: true }),
-            osnovanie: notConfirmed(),
-            tenzor: notConfirmed('Цена показана на странице конкурента, но отдельный актуальный первичный источник не сохранён.'),
-            taxcom: confirmed(3900, { offerType: 'Криптотокен NFC', included: 'Поддержка мобильного подписания через NFC', source: taxcomSource, checkedAt: '03.08.2026', comparable: true }),
-            astral: confirmed(4000, { offerType: 'Рутокен ЭЦП 3.0 NFC 3100', included: 'NFC-носитель, сертификат ФСБ', source: astralTokenSource, checkedAt: 'октябрь 2026', comparabilityNote: 'Указана другая модель носителя.' })
-          }
-        }
-      ]
-    },
-    {
-      title: 'ДОПОЛНИТЕЛЬНЫЕ УСЛУГИ',
-      rows: [
-        { product: 'Настройка рабочего места', cells: { kontur: status('Включено в тариф', 'Входит в отдельные базовые тарифы КЭП; отдельная цена не опубликована.', { source: konturSource, checkedAt: '22.10.2026' }), osnovanie: notConfirmed(), tenzor: notPublished(), taxcom: notPublished(), astral: notPublished() } },
-        { product: 'Дистанционное продление', cells: { kontur: notPublished('Отдельная публичная цена не опубликована; возможность зависит от условий сценария.'), osnovanie: notConfirmed(), tenzor: notPublished(), taxcom: confirmed(3950, { offerType: 'Удалённый перевыпуск КЭП УЦ ФНС', source: taxcomSource, checkedAt: '03.08.2026', comparabilityNote: 'Условия услуги отличаются от базового продления Контура.' }), astral: confirmed(3500, { offerType: 'Удалённый перевыпуск КЭП УЦ ФНС', source: source('КЭП ФНС в Астрале ↗', 'https://astral.ru/products/kep-v-fns/'), checkedAt: 'октябрь 2026', comparabilityNote: 'Цена указана «от», условия услуги отличаются.' }) } },
-        { product: 'Срочный выпуск', cells: { kontur: notResearched(), osnovanie: notResearched(), tenzor: notResearched(), taxcom: notResearched(), astral: notResearched() } },
-        { product: 'Выездное обслуживание', cells: { kontur: notPublished(), osnovanie: notPublished(), tenzor: notPublished(), taxcom: notPublished(), astral: notPublished() } },
-        { product: 'Доставка', cells: { kontur: notPublished(), osnovanie: notPublished(), tenzor: notPublished(), taxcom: notPublished(), astral: notPublished() } }
-      ]
-    },
-    {
-      title: 'СТОИМОСТЬ РЕШЕНИЯ ПОД КЛЮЧ',
-      rows: [
-        { product: 'КЭП сотрудника + СКЗИ + носитель + настройка', cells: { kontur: notConfirmed('Итог не рассчитан: часть компонентов зависит от выбранного сценария и может уже входить в тариф.'), osnovanie: notConfirmed(), tenzor: notConfirmed(), taxcom: notConfirmed(), astral: notConfirmed() } },
-        { product: 'КЭП физлица + СКЗИ + носитель + настройка', cells: { kontur: notConfirmed('Итог не рассчитан: часть компонентов зависит от выбранного сценария и может уже входить в тариф.'), osnovanie: notConfirmed(), tenzor: notConfirmed(), taxcom: notConfirmed(), astral: notConfirmed() } }
-      ]
-    }
-  ],
-  analysis: {
-    cheaper: 'По подтверждённым сопоставимым отдельным лицензиям и носителям Контур не дороже Такскома: годовая лицензия КриптоПро CSP и Рутокен Lite стоят одинаково, Рутокен ЭЦП 3.0 — на 50 ₽ дешевле. По сопоставимым отдельным лицензиям КриптоПро CSP и носителям Контур дешевле Астрала на 200–1 000 ₽.',
-    higher: 'Подтверждённых сопоставимых позиций, где Контур дороже, в текущей матрице нет. Это не означает, что таких предложений не существует: по базовым КЭП, МЧД и решениям «под ключ» состав и срок тарифов часто не совпадают.'
-  },
+  players,
+  groups,
   methodology: {
     reading: [
-      'Сравнение показывает цену только при подтверждённом тарифе и раскрытом источнике. Неподтверждённая цена не заменяется нулём или старым исследовательским значением.',
-      'Разница к Контру рассчитывается только при совпадающих продукте, сроке, комплектации и существенных условиях. Базовая цена сертификата не равна полной стоимости решения.',
-      'Регион, состав тарифа, необходимость СКЗИ и носителя могут менять итоговую стоимость. Статусы «Не опубликована», «Не подтверждено» и «Не исследовано» не означают отсутствия услуги.'
+      'Цены наследуются из актуальных продуктовых профилей УЦ. После изменения тарифа в профиле и пересборки страницы соответствующая ячейка сравнения обновляется автоматически.',
+      'Разница к Контру рассчитывается только для подтверждённых сопоставимых предложений: сценарий, срок, комплектация и регион должны совпадать. Базовая цена сертификата не равна полной стоимости решения.',
+      'Прочерк означает, что цена или отдельная позиция не опубликована в текущем профиле УЦ. Это не означает отсутствия услуги.'
     ],
-    sources: [
-      { name: 'Контур и Сертум-Про', links: [konturSource, konturPriceSource, konturMchdSource] },
-      { name: 'Такском', links: [taxcomSource] },
-      { name: 'Тензор / Saby', links: [tenzorSource] },
-      { name: 'Калуга Астрал', links: [astralKepSource, astralCryptoSource, astralTokenSource] },
-      { name: 'УЦ «Основание»', links: [source('Сайт УЦ «Основание» ↗', 'https://uc-osnovanie.ru/')] }
-    ]
+    sources: methodologySources()
   }
 };
 
@@ -4256,7 +4244,11 @@ const publishedCompetitors = () => competitorList.filter((item) => (
 
 function competitorMenu() {
   const menuItems = publishedCompetitors();
-  return `<details class="nav-menu"><summary>Конкуренты</summary><div>${menuItems.map((item) => `<a href="#competitor/${item.slug}">${esc(item.shortName)}</a>`).join('')}</div></details>`;
+  const [route] = (location.hash.replace(/^#/, '') || 'market').split('?');
+  const [, currentSlug] = route.split('/');
+  const current = route.startsWith('competitor/') ? menuItems.find((item) => item.slug === currentSlug) : null;
+  const label = current?.shortName ?? 'Конкуренты';
+  return `<details class="nav-menu${current ? ' is-current' : ''}"><summary>${esc(label)}</summary><div>${menuItems.map((item) => `<a class="${item.slug === currentSlug ? 'active' : ''}" href="#competitor/${item.slug}">${esc(item.shortName)}</a>`).join('')}</div></details>`;
 }
 
 function closeCompetitorMenus(except = null) {
@@ -4279,9 +4271,9 @@ const section = (eyebrow, title, body, className = '') => `<section class="${cla
 
 const kpis = (items = []) => `<div class="kpi-grid">${items.map((item) => `<article class="kpi"><p>${esc(item.label)}</p><strong>${esc(item.value)}</strong>${item.note ? `<small>${esc(item.note)}</small>` : ''}</article>`).join('')}</div>`;
 
-function conclusions(items = [], label = 'Вывод Radar') {
+function conclusions(items = []) {
   if (!items.length) return '';
-  return `<div class="conclusion-grid">${items.map((item, index) => `<article class="conclusion"><span>${String(index + 1).padStart(2, '0')}</span><p class="conclusion-label">${esc(label)}</p><h3>${esc(item.title)}</h3><p><b>Основание.</b> ${esc(item.fact)}</p><p><b>Значение.</b> ${esc(item.implication ?? item.meaning)}</p></article>`).join('')}</div>`;
+  return `<div class="conclusion-grid">${items.map((item) => `<article class="analysis-note conclusion"><h3>${esc(item.title)}</h3><p><b>Основание.</b> ${esc(item.fact)}</p><p><b>Значение.</b> ${esc(item.implication ?? item.meaning)}</p></article>`).join('')}</div>`;
 }
 
 function renderMarketOld() {
@@ -4298,7 +4290,7 @@ function renderMarketOld() {
       <div class="callout"><b>Что важно.</b> ${esc(market.hero.interpretation)}</div>
     </section>
     ${section('Ключевые показатели', 'Рынок в одном срезе', kpis(market.kpis))}
-    ${section('Выводы для команды', 'Что означает текущий срез', conclusions(market.conclusions, 'Рынок'))}
+    ${section('Выводы для команды', 'Что означает текущий срез', conclusions(market.conclusions))}
     ${section('Структура рынка', 'Государственный и коммерческий сегменты', `<div class="contours">${market.contours.map((item) => `<article class="contour"><div><h3>${esc(item.label)}</h3><strong>${item.value.toLocaleString('ru-RU')} млн</strong><p>${esc(item.note)}</p></div><div class="bar"><i style="width:${item.share}%"></i></div><b>${String(item.share).replace('.', ',')}%</b></article>`).join('')}</div>`)}
     ${section('Карта игроков', 'Крупнейшие УЦ по выпуску КЭП', `<div class="table-wrap"><table><thead><tr><th>№</th><th>УЦ</th><th>Выпуск</th><th>Доля raw</th><th>г/г</th></tr></thead><tbody>${market.players.map((item) => `<tr><td>${item.rank}</td><td>${linkTo(item)}</td><td>${esc(item.issued)}</td><td>${esc(item.share)}</td><td class="${item.yoy.startsWith('+') ? 'positive' : ''}">${esc(item.yoy)}</td></tr>`).join('')}</tbody></table></div>`)}
     ${section('Конкуренты MVP', 'Шесть профилей для сравнения', `<div class="competitor-grid">${competitorCards}</div>`)}
@@ -4686,10 +4678,6 @@ function marketSignalRows(signals) {
   return signals.length ? [signals] : [];
 }
 
-function comparisonPrice(value) {
-  return `${Number(value).toLocaleString('ru-RU')} ₽`;
-}
-
 function comparisonCellTooltip(cell, product) {
   const lines = [];
   if (cell.offerType) lines.push(`<span class="tooltip-title">${esc(cell.offerType)}</span>`);
@@ -4697,9 +4685,10 @@ function comparisonCellTooltip(cell, product) {
   if (cell.term) lines.push(`<span class="tooltip-link-line"><b>Срок:</b> ${esc(cell.term)}</span>`);
   if (cell.region) lines.push(`<span class="tooltip-link-line"><b>Регион:</b> ${esc(cell.region)}</span>`);
   if (cell.reason) lines.push(`<span class="tooltip-note">${esc(cell.reason)}</span>`);
+  if (cell.research) lines.push('<span class="tooltip-note">Цена относится к исследовательскому срезу и не приравнивается к подтверждённому федеральному тарифу.</span>');
   if (cell.comparabilityNote) lines.push(`<span class="tooltip-note"><b>Сопоставимость:</b> ${esc(cell.comparabilityNote)}</span>`);
   if (cell.checkedAt) lines.push(`<span class="tooltip-note">Проверено: ${esc(cell.checkedAt)}.</span>`);
-  if (cell.source) lines.push(`<span class="tooltip-link-line">${externalLink(cell.source)}</span>`);
+  if (cell.source) lines.push(`<span class="tooltip-link-line">${cell.source.href ? externalLink(cell.source) : esc(cell.source.label)}</span>`);
   if (!lines.length) return '';
   return infoTip(lines.join(''), `Условия цены «${product}»`);
 }
@@ -4707,27 +4696,38 @@ function comparisonCellTooltip(cell, product) {
 function comparisonDelta(cell, konturCell) {
   if (!Number.isFinite(cell.price) || !Number.isFinite(konturCell?.price) || !cell.comparable || !konturCell.comparable) return '';
   const delta = cell.price - konturCell.price;
-  if (delta === 0) return '<small class="comparison-delta is-same">Та же цена</small>';
-  const prefix = delta > 0 ? '+' : '−';
-  return `<small class="comparison-delta ${delta > 0 ? 'is-higher' : 'is-lower'}">${prefix}${Math.abs(delta).toLocaleString('ru-RU')} ₽ к Контуру</small>`;
+  if (delta === 0) return '<small class="comparison-delta is-same">= 0 ₽</small>';
+  const isHigher = delta > 0;
+  return `<small class="comparison-delta ${isHigher ? 'is-higher' : 'is-lower'}">${isHigher ? '▲' : '▼'} ${Math.abs(delta).toLocaleString('ru-RU')} ₽</small>`;
 }
 
-function renderComparisonCell(cell, konturCell, product, isKontur) {
-  const tooltip = comparisonCellTooltip(cell, product);
-  if (!Number.isFinite(cell.price)) {
-    return `<td class="comparison-cell comparison-status-cell${isKontur ? ' comparison-kontur-cell' : ''}"><span class="comparison-status">${esc(cell.status ?? '—')}</span>${tooltip}</td>`;
+function comparisonBaseOfferHref(player, row) {
+  return row.role ? `${player.route}?role=${encodeURIComponent(row.role)}` : '';
+}
+
+function renderComparisonCell(cell, konturCell, product, player, row) {
+  const isKontur = player.accent;
+  const isBasePrice = row.source === 'base';
+  const tooltip = isBasePrice ? '' : comparisonCellTooltip(cell, product);
+  if (!cell.priceDisplay) {
+    return `<td class="comparison-cell comparison-status-cell${isKontur ? ' comparison-kontur-cell' : ''}"><span class="comparison-status">—</span>${tooltip}</td>`;
   }
-  return `<td class="comparison-cell${isKontur ? ' comparison-kontur-cell' : ''}"><span class="comparison-price">${esc(comparisonPrice(cell.price))}${tooltip}</span>${isKontur ? '' : comparisonDelta(cell, konturCell)}</td>`;
+  const href = comparisonBaseOfferHref(player, row);
+  const price = href
+    ? `<a class="comparison-price-link" href="${esc(href)}">${esc(cell.priceDisplay)}</a>`
+    : `<span class="comparison-price">${esc(cell.priceDisplay)}</span>`;
+  return `<td class="comparison-cell${isKontur ? ' comparison-kontur-cell' : ''}"><span class="comparison-price-row">${price}${tooltip}</span>${isKontur ? '' : comparisonDelta(cell, konturCell)}</td>`;
 }
 
 function renderComparison() {
   const headers = comparison.players.map((player) => `<th scope="col" class="${player.accent ? 'comparison-kontur-head' : ''}">${esc(player.name)}</th>`).join('');
-  const groups = comparison.groups.map((group) => `<tbody><tr class="comparison-group"><th colspan="${comparison.players.length + 1}" scope="colgroup">${esc(group.title)}</th></tr>${group.rows.map((row) => {
+  const legend = `<div class="comparison-legend" aria-label="Легенда сравнения цен"><span class="is-lower">▼ конкурент дешевле Контура</span><span class="is-higher">▲ конкурент дороже Контура</span><span class="is-same">= одинаковая цена</span></div>`;
+  const basePriceInfo = 'Сравниваются стартовые цены базовых предложений по каждой клиентской роли. Для руководителя/ИП — стоимость сопровождения получения КЭП УЦ ФНС. Состав тарифа, срок действия, регион и источник цены могут различаться. Подробности доступны на страницах УЦ';
+  const groups = comparison.groups.map((group) => `<section class="comparison-mini-block"><h3>${textWithInfo(group.title, group.key === 'base' ? info(basePriceInfo, 'Как читать стартовые цены') : '')}</h3><div class="comparison-table-wrap table-wrap"><table class="comparison-table"><thead><tr><th scope="col" class="comparison-product">Продукт / услуга</th>${headers}</tr></thead><tbody>${group.rows.map((row) => {
     const konturCell = row.cells.kontur;
-    return `<tr><th scope="row" class="comparison-product">${esc(row.product)}</th>${comparison.players.map((player) => renderComparisonCell(row.cells[player.key], konturCell, row.product, player.accent)).join('')}</tr>`;
-  }).join('')}</tbody>`).join('');
-  const analysis = `<section class="comparison-analysis"><p class="eyebrow">ВЫВОД RADAR</p><div class="analysis-note"><p><b>Где Контур выигрывает по цене.</b> ${esc(comparison.analysis.cheaper)}</p><p><b>Где Контур уступает по цене.</b> ${esc(comparison.analysis.higher)}</p></div></section>`;
-  const matrix = `<p class="comparison-period">Срез цен: ${esc(comparison.updatedAt)}. Разница к Контру показана только для подтверждённых сопоставимых предложений.</p><div class="comparison-table-wrap table-wrap"><table class="comparison-table"><thead><tr><th scope="col" class="comparison-product">Продукт / услуга</th>${headers}</tr></thead>${groups}</table></div>${analysis}`;
+    return `<tr><th scope="row" class="comparison-product">${esc(row.product)}</th>${comparison.players.map((player) => renderComparisonCell(row.cells[player.key], konturCell, row.product, player, row)).join('')}</tr>`;
+  }).join('')}</tbody></table></div><div class="analysis-note comparison-analysis"><p>${esc(group.analysis)}</p></div></section>`).join('');
+  const matrix = `${legend}${groups}`;
   layout(`<section class="comparison-hero"><p class="eyebrow">СРАВНЕНИЕ КОНКУРЕНТОВ</p><h1>${esc(comparison.title)}</h1><p class="lead">${esc(comparison.lead)}</p></section>${section('ЦЕНЫ', 'Цены и состав предложения', matrix, 'comparison-section')}${renderCompactMethodology(comparison.methodology)}`, 'comparison');
 }
 
@@ -4834,10 +4834,14 @@ function renderProductsV2(competitor, className = '') {
   const base = baseOffers.length ? `
     <h3 class="competitor-subheading product-subheading">${textWithInfo('Базовые КЭП', data.baseNoteEmbedded ? infoWithEmbeddedSource(data.baseNoteEmbedded, 'Применимость прейскуранта') : info(data.baseNote, 'Методика цены'))}</h3>
     <div class="${baseClass}">${baseOffers.map((offer, index) => {
-      const key = `base-${index}`;
+      const roleKey = offer.comparisonId?.replace(/^kep-/, '') ?? String(index);
+      const key = `base-${competitor.slug}-${roleKey}`;
       const hasDetails = offer.tariffs?.length > 0;
-      return `<article class="product-card" data-product-card="${key}"><h4>${esc(offer.role)}</h4><strong>${esc(offer.price)}</strong><div class="product-card-actions"><span>${esc(offer.meta ?? '')}</span>${hasDetails ? `<button class="secondary-action inline-disclosure" type="button" data-product-index="${key}">Подробнее ↓</button>` : ''}</div></article>`;
-    }).join('')}</div>${baseOffers.map((offer, index) => offer.tariffs?.length ? renderTariffPanel(offer, `base-${index}`) : '').join('')}` : '';
+      return `<article class="product-card" data-product-card="${key}" data-base-role="${esc(roleKey)}"><h4>${esc(offer.role)}</h4><strong>${esc(offer.price)}</strong><div class="product-card-actions"><span>${esc(offer.meta ?? '')}</span>${hasDetails ? `<button class="secondary-action inline-disclosure" type="button" data-product-index="${key}">Подробнее ↓</button>` : ''}</div></article>`;
+    }).join('')}</div>${baseOffers.map((offer, index) => {
+      const roleKey = offer.comparisonId?.replace(/^kep-/, '') ?? String(index);
+      return offer.tariffs?.length ? renderTariffPanel(offer, `base-${competitor.slug}-${roleKey}`) : '';
+    }).join('')}` : '';
   const other = data.otherOffers?.length ? `
     <h3 class="competitor-subheading product-subheading">Другие продукты и решения</h3>
     <div class="product-card-grid product-card-grid-${Math.min(data.otherOffers.length, 3)}">${data.otherOffers.map((offer, index) => {
@@ -4848,10 +4852,13 @@ function renderProductsV2(competitor, className = '') {
     }).join('')}</div>${data.otherOffers.map((offer, index) => offer.tariffs?.length ? renderTariffPanel(offer, `other-${index}`) : '').join('')}` : '';
   const addonsKey = `${competitor.slug}-addons`;
   const addonsSummary = data.addons?.length ? `${formatAddonCount(data.addons.length)}${data.addonsSummary ? ` · ${data.addonsSummary}` : ''}` : '';
+  const addonsPositionTooltip = data.addonsPositionInfo
+    ? infoWithEmbeddedSource(data.addonsPositionInfo, 'Источники и применимость цен')
+    : '';
   const addons = data.addons?.length ? `
     <div class="product-addons"><h3 class="competitor-subheading product-subheading">${textWithInfo(data.addonsTitle ?? 'Дополнения к КЭП', data.addonsInfo ? infoWithEmbeddedSource(data.addonsInfo, 'Условия стоимости носителей') : '')}</h3>
       <div class="product-addons-summary"><p>${esc(addonsSummary)}</p><button class="secondary-action inline-disclosure" type="button" data-product-addons-toggle="${esc(addonsKey)}">Подробнее ↓</button></div>
-      <div class="table-wrap product-addon-table product-addon-panel" data-product-addons-panel="${esc(addonsKey)}" hidden><table><thead><tr><th>Позиция</th><th>Цена</th><th>Условие</th></tr></thead><tbody>${data.addons.map((item) => `<tr><td>${textWithInfo(item.title, item.source ? infoWithSource('Стоимость и условия позиции опубликованы на официальной странице.', item.source, `Источник «${item.title}»`) : '')}</td><td>${renderAddonPrice(item)}</td><td>${esc(item.condition)}</td></tr>`).join('')}</tbody></table>${data.addonsTableNote ? `<p class="product-addon-note">${esc(data.addonsTableNote)}</p>` : ''}</div>
+      <div class="table-wrap product-addon-table product-addon-panel" data-product-addons-panel="${esc(addonsKey)}" hidden><table><thead><tr><th>${textWithInfo('Позиция', addonsPositionTooltip)}</th><th>Цена</th><th>Условие</th></tr></thead><tbody>${data.addons.map((item) => `<tr><td>${textWithInfo(item.title, addonsPositionTooltip ? '' : item.source ? infoWithSource('Стоимость и условия позиции опубликованы на официальной странице.', item.source, `Источник «${item.title}»`) : '')}</td><td>${renderAddonPrice(item)}</td><td>${esc(item.condition)}</td></tr>`).join('')}</tbody></table>${data.addonsTableNote ? `<p class="product-addon-note">${esc(data.addonsTableNote)}</p>` : ''}</div>
     </div>` : '';
   const promotions = data.promotions?.length ? `
     <h3 class="competitor-subheading product-subheading">Акции и специальные предложения</h3>
@@ -5513,7 +5520,7 @@ function renderCompetitor(competitor) {
       <h1>${esc(competitor.brandName)}</h1>
       <p class="lead">${esc(competitor.positioning.summary)}</p>
     </section>
-    ${section('Выводы для команды', 'Конкурентный профиль в двух тезисах', conclusions(competitor.conclusions, competitor.shortName))}
+    ${section('Выводы для команды', 'Конкурентный профиль в двух тезисах', conclusions(competitor.conclusions))}
     ${competitor.marketPosition?.length ? section('Рыночная позиция', 'Масштаб и положение', kpis(competitor.marketPosition)) : ''}
     ${section('Профиль', 'Компания и статус', `<div class="profile-grid">${competitor.profile.map((item) => `<article><p>${esc(item.label)}</p><strong>${item.href ? `<a href="${esc(item.href)}" target="_blank" rel="noreferrer">${esc(item.value)}</a>` : esc(item.value)}</strong></article>`).join('')}</div>`)}
     ${renderPositioning(competitor)}
@@ -5563,12 +5570,35 @@ function competitorMethodologyFold(competitor) {
 
 function render(resetScroll = false) {
   if (resetScroll) window.scrollTo(0, 0);
-  const route = location.hash.replace(/^#/, '') || 'market';
+  const [route, query = ''] = (location.hash.replace(/^#/, '') || 'market').split('?');
+  const requestedRole = new URLSearchParams(query).get('role');
   const [, slug] = route.split('/');
-  if (route === 'kontur') return renderKontur();
-  if (route === 'comparison') return renderComparison();
-  if (route.startsWith('competitor/') && competitors[slug]) return renderCompetitor(competitors[slug]);
-  renderMarket();
+  if (route === 'kontur') renderKontur();
+  else if (route === 'comparison') renderComparison();
+  else if (route.startsWith('competitor/') && competitors[slug]) renderCompetitor(competitors[slug]);
+  else renderMarket();
+  if (requestedRole && (route === 'kontur' || route.startsWith('competitor/'))) {
+    requestAnimationFrame(() => openBaseOffer(requestedRole));
+  }
+}
+
+function openBaseOffer(role) {
+  const card = document.querySelector(`[data-base-role="${CSS.escape(role)}"]`);
+  const button = card?.querySelector('[data-product-index]');
+  const key = button?.dataset.productIndex;
+  const panel = key ? document.querySelector(`[data-product-panel="${CSS.escape(key)}"]`) : null;
+  if (!card) return;
+  document.querySelectorAll('[data-product-card]').forEach((item) => item.classList.remove('selected'));
+  document.querySelectorAll('[data-product-index]').forEach((item) => { item.textContent = 'Подробнее ↓'; });
+  document.querySelectorAll('[data-product-panel]').forEach((item) => { item.hidden = true; });
+  card.classList.add('selected');
+  if (button && panel) {
+    button.textContent = 'Скрыть ↑';
+    panel.hidden = false;
+  }
+  const headerHeight = document.querySelector('.topbar')?.getBoundingClientRect().height ?? 0;
+  const top = card.getBoundingClientRect().top + window.scrollY - headerHeight - 16;
+  window.scrollTo({ top: Math.max(0, top), behavior: 'smooth' });
 }
 
 function positionFinancialKonturTooltip(trigger) {
