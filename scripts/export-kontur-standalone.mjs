@@ -3,11 +3,12 @@ import { join } from 'node:path';
 
 const root = process.cwd();
 const dist = join(root, 'dist');
-const [main, market, competitors, kontur, xlsx, styles, konturLogo] = await Promise.all([
+const [main, market, competitors, kontur, comparison, xlsx, styles, konturLogo] = await Promise.all([
   readFile(join(dist, 'src', 'main.js'), 'utf8'),
   readFile(join(dist, 'src', 'data', 'market.js'), 'utf8'),
   readFile(join(dist, 'src', 'data', 'competitors.js'), 'utf8'),
   readFile(join(dist, 'src', 'data', 'kontur.js'), 'utf8'),
+  readFile(join(dist, 'src', 'data', 'comparison.js'), 'utf8'),
   readFile(join(dist, 'src', 'xlsx.js'), 'utf8'),
   readFile(join(dist, 'src', 'styles.css'), 'utf8'),
   readFile(join(dist, 'src', 'assets', 'competitors', 'kontur.png')),
@@ -17,7 +18,7 @@ const inlineModule = (source) => source
   .replace(/^import[^;]+;\s*/gm, '')
   .replace(/\bexport\s+/g, '');
 
-const script = `location.hash = '#kontur';\n${inlineModule(market)}\n${inlineModule(competitors)}\n${inlineModule(kontur)}\n${inlineModule(xlsx)}\n${inlineModule(main)}`
+const script = `location.hash = '#kontur';\n${inlineModule(market)}\n${inlineModule(competitors)}\n${inlineModule(kontur)}\n${inlineModule(comparison)}\n${inlineModule(xlsx)}\n${inlineModule(main)}`
   .replaceAll('./src/assets/competitors/kontur.png', `data:image/png;base64,${konturLogo.toString('base64')}`)
   .replace(/<\/script/gi, '<\\/script');
 

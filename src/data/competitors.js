@@ -85,6 +85,12 @@ export const competitors = {
         { name: 'Официальный сайт УЦ «Основание»', links: [{ label: 'Сайт Основания ↗', href: 'https://uc-osnovanie.ru/' }] },
         { name: 'ФНС России — официальный реестр доверенных лиц УЦ ФНС', links: [{ label: 'ФНС России ↗', href: 'https://www.nalog.gov.ru/rn77/related_activities/ucfns/dlucfns/' }] },
         { name: 'Контур.Фокус — АО «Аналитический Центр»', links: [{ label: 'Контур.Фокус ↗', href: 'https://focus.kontur.ru/' }] },
+        { name: 'СКЗИ и носители — УЦ «Основание»', links: [
+          { label: 'Прайс Ивановского филиала ↗', href: 'https://xn--b1aahn2beei.xn--p1ai/prays-list_uc' },
+          { label: 'JaCarta PKI/ГОСТ ↗', href: 'https://uc-osnovanie.ru/uslugi/tokeny-dlya-ep/jacarta/' },
+          { label: 'Форма заказа JaCarta ↗', href: 'https://uc-osnovanie.ru/tokenPreapplication/?partnerId=1&source=uc&tariffId=929' },
+          { label: 'Цены КриптоПро — исторический период ↗', href: 'https://t.me/ucosnovanie/840' }
+        ] },
         { name: 'Публичные мероприятия УЦ «Основание»', links: [
           { label: 'УЦ «Основание» ↗', href: 'https://t.me/ucosnovanie/1714' },
           { label: 'PKI-Форум ↗', href: 'https://pki-forum.ru/program' }
@@ -202,7 +208,23 @@ export const competitors = {
           description: 'НЭП для внутренних документов и бизнес-процессов: облачный вариант или подпись на носителе, получение онлайн или очно.'
         }
       ],
-      addons: [],
+      addonsTitle: 'СКЗИ и носители',
+      addonsPositionInfo: {
+        before: 'Цены и условия КриптоПро CSP 5.0 и Рутокенов приведены по ',
+        linkText: 'прайсу Ивановского филиала',
+        source: { href: 'https://xn--b1aahn2beei.xn--p1ai/prays-list_uc' },
+        after: '. Дата актуализации прайса и применимость цен в других регионах не подтверждены. JaCarta PKI/ГОСТ — по ',
+        extraSources: [
+          { text: 'официальной странице Основания', href: 'https://uc-osnovanie.ru/uslugi/tokeny-dlya-ep/jacarta/', after: '.' }
+        ]
+      },
+      addons: [
+        { title: 'КриптоПро CSP 5.0', price: '1 850 ₽', condition: 'Отдельная лицензия на 1 рабочее место, 1 год', source: { label: 'Прайс Ивановского филиала ↗', href: 'https://xn--b1aahn2beei.xn--p1ai/prays-list_uc' }, historicalSource: { label: 'Цены КриптоПро — исторический период ↗', href: 'https://t.me/ucosnovanie/840' }, checkedAt: '28.10.2026' },
+        { title: 'КриптоПро CSP 5.0', price: '3 700 ₽', condition: 'Отдельная лицензия на 1 рабочее место, бессрочно', source: { label: 'Прайс Ивановского филиала ↗', href: 'https://xn--b1aahn2beei.xn--p1ai/prays-list_uc' }, historicalSource: { label: 'Цены КриптоПро — исторический период ↗', href: 'https://t.me/ucosnovanie/840' }, checkedAt: '28.10.2026' },
+        { title: 'Рутокен Lite 128 КБ', price: '2 050 ₽', condition: 'Защищённый USB-носитель, сертификат ФСТЭК', source: { label: 'Прайс Ивановского филиала ↗', href: 'https://xn--b1aahn2beei.xn--p1ai/prays-list_uc' }, checkedAt: '28.10.2026' },
+        { title: 'Рутокен ЭЦП 3.0', price: '3 100 ₽', condition: 'Модификация 3220, встроенное СКЗИ, сертификат ФСБ', source: { label: 'Прайс Ивановского филиала ↗', href: 'https://xn--b1aahn2beei.xn--p1ai/prays-list_uc' }, checkedAt: '28.10.2026' },
+        { title: 'JaCarta PKI/ГОСТ', price: '5 100 ₽', condition: 'Для ЭТП Казахстана; ЭП выпускает УЦ «Гамма», доставка отдельно', source: { label: 'Страница JaCarta PKI/ГОСТ ↗', href: 'https://uc-osnovanie.ru/uslugi/tokeny-dlya-ep/jacarta/' }, additionalSource: { label: 'Форма заказа JaCarta ↗', href: 'https://uc-osnovanie.ru/tokenPreapplication/?partnerId=1&source=uc&tariffId=929' }, checkedAt: '28.10.2026' }
+      ],
       promotions: [
         {
           label: 'СПЕЦПРЕДЛОЖЕНИЕ',

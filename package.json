@@ -7,10 +7,13 @@
     "build": "node scripts/build.mjs",
     "export:tenzor": "node scripts/export-tenzor-standalone.mjs",
     "export:taxcom": "node scripts/export-taxcom-standalone.mjs",
+    "export:astral": "node scripts/export-astral-standalone.mjs",
+    "export:osnovanie": "node scripts/export-competitor-standalone.mjs",
     "export:kontur": "node scripts/export-kontur-standalone.mjs",
+    "export:comparison": "node scripts/export-comparison-standalone.mjs",
     "export:market": "node scripts/export-standalone.mjs",
-    "export:all": "npm run build && npm run export:market && npm run export:kontur && npm run export:tenzor && npm run export:taxcom && npm run export:astral && node scripts/export-competitor-standalone.mjs",
+    "export:all": "npm run build && npm run export:market && npm run export:comparison && npm run export:kontur && npm run export:tenzor && npm run export:taxcom && npm run export:astral && npm run export:osnovanie",
     "serve": "node scripts/serve.mjs",
-    "check": "node --check src/main.js && node --check src/data/market.js && node --check src/data/competitors.js"
+    "check": "node --check src/main.js && node --check src/data/market.js && node --check src/data/competitors.js && node --check src/data/comparison.js"
   }
 }

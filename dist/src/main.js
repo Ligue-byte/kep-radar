@@ -1,6 +1,7 @@
 import { market } from './data/market.js';
 import { competitors, competitorList } from './data/competitors.js';
 import { kontur } from './data/kontur.js';
+import { comparison } from './data/comparison.js';
 import { downloadXlsx } from './xlsx.js';
 
 const app = document.querySelector('#app');
@@ -33,7 +34,7 @@ function layout(content, current) {
   app.innerHTML = `
     <header class="topbar">
       <a class="logo" href="#market">РАДАР <span>РЫНКА УЦ</span></a>
-      <nav><a class="${current === 'market' ? 'active' : ''}" href="#market">Рынок</a><a class="${current === 'kontur' ? 'active' : ''}" href="#kontur">Контур</a>${competitorMenu()}</nav>
+      <nav><a class="${current === 'market' ? 'active' : ''}" href="#market">Рынок</a><a class="${current === 'kontur' ? 'active' : ''}" href="#kontur">Контур</a><a class="${current === 'comparison' ? 'active' : ''}" href="#comparison">Сравнение УЦ</a>${competitorMenu()}</nav>
     </header>
     <main>${content}</main>
     <footer>${current === 'market' ? 'Данные за январь–июнь 2026 · методика, ограничения и источники доступны для проверки' : 'MVP · срез 1П 2026 · факты, расчёты и аналитические выводы разделены'}</footer>`;
@@ -450,6 +451,51 @@ function marketSignalRows(signals) {
   return signals.length ? [signals] : [];
 }
 
+function comparisonPrice(value) {
+  return `${Number(value).toLocaleString('ru-RU')} ₽`;
+}
+
+function comparisonCellTooltip(cell, product) {
+  const lines = [];
+  if (cell.offerType) lines.push(`<span class="tooltip-title">${esc(cell.offerType)}</span>`);
+  if (cell.included) lines.push(`<span class="tooltip-link-line"><b>Состав:</b> ${esc(cell.included)}</span>`);
+  if (cell.term) lines.push(`<span class="tooltip-link-line"><b>Срок:</b> ${esc(cell.term)}</span>`);
+  if (cell.region) lines.push(`<span class="tooltip-link-line"><b>Регион:</b> ${esc(cell.region)}</span>`);
+  if (cell.reason) lines.push(`<span class="tooltip-note">${esc(cell.reason)}</span>`);
+  if (cell.comparabilityNote) lines.push(`<span class="tooltip-note"><b>Сопоставимость:</b> ${esc(cell.comparabilityNote)}</span>`);
+  if (cell.checkedAt) lines.push(`<span class="tooltip-note">Проверено: ${esc(cell.checkedAt)}.</span>`);
+  if (cell.source) lines.push(`<span class="tooltip-link-line">${externalLink(cell.source)}</span>`);
+  if (!lines.length) return '';
+  return infoTip(lines.join(''), `Условия цены «${product}»`);
+}
+
+function comparisonDelta(cell, konturCell) {
+  if (!Number.isFinite(cell.price) || !Number.isFinite(konturCell?.price) || !cell.comparable || !konturCell.comparable) return '';
+  const delta = cell.price - konturCell.price;
+  if (delta === 0) return '<small class="comparison-delta is-same">Та же цена</small>';
+  const prefix = delta > 0 ? '+' : '−';
+  return `<small class="comparison-delta ${delta > 0 ? 'is-higher' : 'is-lower'}">${prefix}${Math.abs(delta).toLocaleString('ru-RU')} ₽ к Контуру</small>`;
+}
+
+function renderComparisonCell(cell, konturCell, product, isKontur) {
+  const tooltip = comparisonCellTooltip(cell, product);
+  if (!Number.isFinite(cell.price)) {
+    return `<td class="comparison-cell comparison-status-cell${isKontur ? ' comparison-kontur-cell' : ''}"><span class="comparison-status">${esc(cell.status ?? '—')}</span>${tooltip}</td>`;
+  }
+  return `<td class="comparison-cell${isKontur ? ' comparison-kontur-cell' : ''}"><span class="comparison-price">${esc(comparisonPrice(cell.price))}${tooltip}</span>${isKontur ? '' : comparisonDelta(cell, konturCell)}</td>`;
+}
+
+function renderComparison() {
+  const headers = comparison.players.map((player) => `<th scope="col" class="${player.accent ? 'comparison-kontur-head' : ''}">${esc(player.name)}</th>`).join('');
+  const groups = comparison.groups.map((group) => `<tbody><tr class="comparison-group"><th colspan="${comparison.players.length + 1}" scope="colgroup">${esc(group.title)}</th></tr>${group.rows.map((row) => {
+    const konturCell = row.cells.kontur;
+    return `<tr><th scope="row" class="comparison-product">${esc(row.product)}</th>${comparison.players.map((player) => renderComparisonCell(row.cells[player.key], konturCell, row.product, player.accent)).join('')}</tr>`;
+  }).join('')}</tbody>`).join('');
+  const analysis = `<section class="comparison-analysis"><p class="eyebrow">ВЫВОД RADAR</p><div class="analysis-note"><p><b>Где Контур выигрывает по цене.</b> ${esc(comparison.analysis.cheaper)}</p><p><b>Где Контур уступает по цене.</b> ${esc(comparison.analysis.higher)}</p></div></section>`;
+  const matrix = `<p class="comparison-period">Срез цен: ${esc(comparison.updatedAt)}. Разница к Контру показана только для подтверждённых сопоставимых предложений.</p><div class="comparison-table-wrap table-wrap"><table class="comparison-table"><thead><tr><th scope="col" class="comparison-product">Продукт / услуга</th>${headers}</tr></thead>${groups}</table></div>${analysis}`;
+  layout(`<section class="comparison-hero"><p class="eyebrow">СРАВНЕНИЕ КОНКУРЕНТОВ</p><h1>${esc(comparison.title)}</h1><p class="lead">${esc(comparison.lead)}</p></section>${section('ЦЕНЫ', 'Цены и состав предложения', matrix, 'comparison-section')}${renderCompactMethodology(comparison.methodology)}`, 'comparison');
+}
+
 function renderMarket() {
   activeRankingMode = 'all';
   activeFinancialMetric = 'revenue';
@@ -567,10 +613,13 @@ function renderProductsV2(competitor, className = '') {
     }).join('')}</div>${data.otherOffers.map((offer, index) => offer.tariffs?.length ? renderTariffPanel(offer, `other-${index}`) : '').join('')}` : '';
   const addonsKey = `${competitor.slug}-addons`;
   const addonsSummary = data.addons?.length ? `${formatAddonCount(data.addons.length)}${data.addonsSummary ? ` · ${data.addonsSummary}` : ''}` : '';
+  const addonsPositionTooltip = data.addonsPositionInfo
+    ? infoWithEmbeddedSource(data.addonsPositionInfo, 'Источники и применимость цен')
+    : '';
   const addons = data.addons?.length ? `
     <div class="product-addons"><h3 class="competitor-subheading product-subheading">${textWithInfo(data.addonsTitle ?? 'Дополнения к КЭП', data.addonsInfo ? infoWithEmbeddedSource(data.addonsInfo, 'Условия стоимости носителей') : '')}</h3>
       <div class="product-addons-summary"><p>${esc(addonsSummary)}</p><button class="secondary-action inline-disclosure" type="button" data-product-addons-toggle="${esc(addonsKey)}">Подробнее ↓</button></div>
-      <div class="table-wrap product-addon-table product-addon-panel" data-product-addons-panel="${esc(addonsKey)}" hidden><table><thead><tr><th>Позиция</th><th>Цена</th><th>Условие</th></tr></thead><tbody>${data.addons.map((item) => `<tr><td>${textWithInfo(item.title, item.source ? infoWithSource('Стоимость и условия позиции опубликованы на официальной странице.', item.source, `Источник «${item.title}»`) : '')}</td><td>${renderAddonPrice(item)}</td><td>${esc(item.condition)}</td></tr>`).join('')}</tbody></table>${data.addonsTableNote ? `<p class="product-addon-note">${esc(data.addonsTableNote)}</p>` : ''}</div>
+      <div class="table-wrap product-addon-table product-addon-panel" data-product-addons-panel="${esc(addonsKey)}" hidden><table><thead><tr><th>${textWithInfo('Позиция', addonsPositionTooltip)}</th><th>Цена</th><th>Условие</th></tr></thead><tbody>${data.addons.map((item) => `<tr><td>${textWithInfo(item.title, addonsPositionTooltip ? '' : item.source ? infoWithSource('Стоимость и условия позиции опубликованы на официальной странице.', item.source, `Источник «${item.title}»`) : '')}</td><td>${renderAddonPrice(item)}</td><td>${esc(item.condition)}</td></tr>`).join('')}</tbody></table>${data.addonsTableNote ? `<p class="product-addon-note">${esc(data.addonsTableNote)}</p>` : ''}</div>
     </div>` : '';
   const promotions = data.promotions?.length ? `
     <h3 class="competitor-subheading product-subheading">Акции и специальные предложения</h3>
@@ -1285,6 +1334,7 @@ function render(resetScroll = false) {
   const route = location.hash.replace(/^#/, '') || 'market';
   const [, slug] = route.split('/');
   if (route === 'kontur') return renderKontur();
+  if (route === 'comparison') return renderComparison();
   if (route.startsWith('competitor/') && competitors[slug]) return renderCompetitor(competitors[slug]);
   renderMarket();
 }
