@@ -8,6 +8,8 @@ const esc = (value = '') => String(value).replace(/[&<>"']/g, (char) => ({ '&': 
 const linkTo = (item, label = item.name) => item.href ? `<a href="${esc(item.href)}">${esc(label)}</a>` : esc(label);
 let activeRankingMode = 'all';
 let activeFinancialMetric = 'revenue';
+let activeKonturCategoryYear;
+let activeKonturCategoryMode = 'quarters';
 
 // The Market navigation is the public entry point for competitor profiles.
 // Keep incomplete legacy profiles out of every Market navigation surface until
@@ -19,6 +21,12 @@ const publishedCompetitors = () => competitorList.filter((item) => (
 function competitorMenu() {
   const menuItems = publishedCompetitors();
   return `<details class="nav-menu"><summary>Конкуренты</summary><div>${menuItems.map((item) => `<a href="#competitor/${item.slug}">${esc(item.shortName)}</a>`).join('')}</div></details>`;
+}
+
+function closeCompetitorMenus(except = null) {
+  document.querySelectorAll('.nav-menu[open]').forEach((menu) => {
+    if (menu !== except) menu.removeAttribute('open');
+  });
 }
 
 function layout(content, current) {
@@ -445,7 +453,12 @@ function marketSignalRows(signals) {
 function renderMarket() {
   activeRankingMode = 'all';
   activeFinancialMetric = 'revenue';
-  const heroCards = market.hero.cards.map((card) => `<article class="hero-card ${esc(card.id)}"><div><h2>${textWithInfo(card.title, card.info ? info(card.info) : '')}</h2>${card.subtitle ? `<p class="hero-card-subtitle">${esc(card.subtitle)}</p>` : ''}</div><div class="hero-card-metrics"><p><strong>${esc(card.volume)}</strong> <span>${esc(card.unit)}</span></p><b>${esc(card.growth)}</b></div>${card.share ? `<p class="hero-card-share">${esc(card.share)}</p>` : ''}${card.shares ? `<ul>${card.shares.map((share) => `<li>${esc(share)}</li>`).join('')}</ul>` : ''}</article>`).join('');
+  const heroCards = market.hero.cards.map((card) => {
+    const content = `<div><h2>${textWithInfo(card.title, card.info ? info(card.info) : '')}</h2>${card.subtitle ? `<p class="hero-card-subtitle">${esc(card.subtitle)}</p>` : ''}</div><div class="hero-card-metrics"><p><strong>${esc(card.volume)}</strong> <span>${esc(card.unit)}</span></p><b>${esc(card.growth)}</b></div>${card.share ? `<p class="hero-card-share">${esc(card.share)}</p>` : ''}${card.shares ? `<ul>${card.shares.map((share) => `<li>${esc(share)}</li>`).join('')}</ul>` : ''}`;
+    return card.href
+      ? `<a class="hero-card ${esc(card.id)}" href="${esc(card.href)}">${content}</a>`
+      : `<article class="hero-card ${esc(card.id)}">${content}</article>`;
+  }).join('');
 
   const structureBars = ['previous', 'current'].map((period) => `<article class="market-share-row"><div class="share-period"><b>${esc(market.period[period])}</b></div><div class="share-bar" aria-label="Структура рынка за ${esc(market.period[period])}">${market.structure.segments.map((segment) => `<div class="segment ${esc(segment.id)}" style="width:${segment[period].share}%"><span>${String(segment[period].share).replace('.', ',')}%</span></div>`).join('')}</div><div class="share-legend">${market.structure.segments.map((segment) => `<p><i class="${esc(segment.id)}"></i><span>${textWithInfo(segment.name, segment.info ? info(segment.info) : '')}</span><b>${esc(segment[period].volume)}${period === 'current' ? ` · ${esc(segment.growth)}` : ''}</b>${period === 'current' ? `<em>${esc(segment.change)}</em>` : ''}</p>`).join('')}</div></article>`).join('');
 
@@ -524,6 +537,15 @@ function formatAddonCount(count) {
   return `${count} ${word}`;
 }
 
+function renderAddonPrice(item) {
+  const tooltip = !item.priceInfo
+    ? ''
+    : typeof item.priceInfo === 'string'
+      ? info(item.priceInfo, `Уточнение цены «${item.title}»`)
+      : infoWithSource(item.priceInfo.text, item.priceInfo.source, `Уточнение цены «${item.title}»`);
+  return inlineInfo(esc(item.price), tooltip);
+}
+
 function renderProductsV2(competitor, className = '') {
   const data = competitor.productsV2;
   const baseOffers = data.baseOffers ?? [];
@@ -548,7 +570,7 @@ function renderProductsV2(competitor, className = '') {
   const addons = data.addons?.length ? `
     <div class="product-addons"><h3 class="competitor-subheading product-subheading">${textWithInfo(data.addonsTitle ?? 'Дополнения к КЭП', data.addonsInfo ? infoWithEmbeddedSource(data.addonsInfo, 'Условия стоимости носителей') : '')}</h3>
       <div class="product-addons-summary"><p>${esc(addonsSummary)}</p><button class="secondary-action inline-disclosure" type="button" data-product-addons-toggle="${esc(addonsKey)}">Подробнее ↓</button></div>
-      <div class="table-wrap product-addon-table product-addon-panel" data-product-addons-panel="${esc(addonsKey)}" hidden><table><thead><tr><th>Позиция</th><th>Цена</th><th>Условие</th></tr></thead><tbody>${data.addons.map((item) => `<tr><td>${esc(item.title)}</td><td>${esc(item.price)}</td><td>${esc(item.condition)}</td></tr>`).join('')}</tbody></table>${data.addonsTableNote ? `<p class="product-addon-note">${esc(data.addonsTableNote)}</p>` : ''}</div>
+      <div class="table-wrap product-addon-table product-addon-panel" data-product-addons-panel="${esc(addonsKey)}" hidden><table><thead><tr><th>Позиция</th><th>Цена</th><th>Условие</th></tr></thead><tbody>${data.addons.map((item) => `<tr><td>${textWithInfo(item.title, item.source ? infoWithSource('Стоимость и условия позиции опубликованы на официальной странице.', item.source, `Источник «${item.title}»`) : '')}</td><td>${renderAddonPrice(item)}</td><td>${esc(item.condition)}</td></tr>`).join('')}</tbody></table>${data.addonsTableNote ? `<p class="product-addon-note">${esc(data.addonsTableNote)}</p>` : ''}</div>
     </div>` : '';
   const promotions = data.promotions?.length ? `
     <h3 class="competitor-subheading product-subheading">Акции и специальные предложения</h3>
@@ -720,7 +742,10 @@ function renderReputation(competitor) {
 function renderPresenceV2(competitor, className = '') {
   const data = competitor.presenceV2 ?? {};
   const reputation = data.reputation ?? {};
-  const renderEvent = (item) => `<article class="presence-event"><div><time>${esc(item.date)}</time>${item.status ? `<span class="status-conditional">${esc(item.status)}</span>` : ''}</div><h4>${esc(item.title)}</h4><p>${esc(item.description)}</p>${item.source ? `<a class="presence-event-source" href="${esc(item.source.href)}" target="_blank" rel="noreferrer">${esc(item.source.label ?? 'Источник')} ↗</a>` : ''}</article>`;
+  const renderEvent = (item) => {
+    const tags = item.tags?.length ? item.tags.slice(0, 2) : (item.status ? [item.status] : []);
+    return `<article class="presence-event"><div><time>${esc(item.date)}</time>${tags.map((tag) => `<span class="status-conditional">${esc(tag)}</span>`).join('')}</div><h4>${esc(item.title)}</h4><p>${esc(item.description)}</p>${item.source ? `<a class="presence-event-source" href="${esc(item.source.href)}" target="_blank" rel="noreferrer">${esc(item.source.label ?? 'Источник')} ↗</a>` : ''}</article>`;
+  };
   const renderExpert = (item) => `<article><strong>${esc(item.name)}</strong><p>${esc(item.position)}</p></article>`;
   const asOf = data.asOf ? new Date(`${data.asOf}T00:00:00`) : new Date();
   asOf.setHours(0, 0, 0, 0);
@@ -745,9 +770,7 @@ function renderPresenceV2(competitor, className = '') {
       if (aFuture !== bFuture) return aFuture ? -1 : 1;
       return aFuture ? aDate - bDate : bDate - aDate;
     });
-  const visibleEvents = data.showAllEvents ? eventItems : eventItems.slice(0, 2);
-  const extraEvents = data.showAllEvents ? [] : eventItems.slice(2);
-  const events = `${visibleEvents.map(renderEvent).join('')}${extraEvents.length ? `<div class="presence-more" data-presence-more="events" hidden>${extraEvents.map(renderEvent).join('')}</div><button class="secondary-action inline-disclosure presence-more-toggle" type="button" data-presence-more-toggle="events" data-presence-more-count="${eventItems.length}">Показать еще ↓</button>` : ''}`;
+  const events = eventItems.map(renderEvent).join('');
   const expertItems = (data.publicExperts ?? []).slice().sort((a, b) => (a.order ?? 0) - (b.order ?? 0));
   const experts = expertItems.map(renderExpert).join('');
   const expertCount = Math.max(1, Math.min(expertItems.length, 4));
@@ -850,21 +873,235 @@ function renderCompetitorMarketPositionV2(competitor) {
   return section('РЫНОЧНАЯ ПОЗИЦИЯ', 'Масштаб и динамика', `<div class="competitor-period">Сравнение: ${esc(data.period)}</div><div class="competitor-kpi-grid">${kpisMarkup}</div><div class="competitor-growth"><h3>Темпы роста выпуска</h3><div class="growth-chart">${growthMarkup}</div></div>${renderRadarAnalysis(data.conclusion)}<h3 class="competitor-subheading">Другие показатели масштаба</h3><div class="competitor-scale-grid competitor-scale-grid-${scaleCount}">${scaleMarkup}</div>`);
 }
 
-function renderKonturCategories(data) {
-  const maxValue = Math.max(...data.series.flatMap((series) => series.values));
-  const legend = data.series.map((series) => `<p><i class="${esc(series.id)}"></i><b>${esc(series.label)}</b></p>`).join('');
-  const quarters = data.periods.map((period, periodIndex) => {
+function konturCategoryYearData(data, year) {
+  return data.years.find((item) => item.year === Number(year));
+}
+
+function hasKonturCategoryValues(data, quarter) {
+  return data.series.every((series) => Number.isFinite(quarter?.[series.id]));
+}
+
+function konturCategoryQuarters(data, year) {
+  const source = konturCategoryYearData(data, year)?.quarters ?? [];
+  const byQuarter = new Map(source.map((item) => [item.quarter, item]));
+  const result = [];
+  for (let quarter = 1; quarter <= 4; quarter += 1) {
+    const item = byQuarter.get(quarter);
+    if (!hasKonturCategoryValues(data, item)) break;
+    result.push(item);
+  }
+  return result;
+}
+
+function konturCategoryYoY(current, previous) {
+  return Number.isFinite(current) && Number.isFinite(previous) && previous !== 0 ? current / previous - 1 : null;
+}
+
+function konturCategoryPeriodLabel(year, quarterCount) {
+  const labels = ['Январь–март', 'Январь–июнь', 'Январь–сентябрь', 'Январь–декабрь'];
+  return quarterCount ? `${labels[quarterCount - 1]} ${year}` : `${year}`;
+}
+
+function konturCategorySummary(data, year) {
+  const quarters = konturCategoryQuarters(data, year);
+  const previousYear = Number(year) - 1;
+  const previous = konturCategoryQuarters(data, previousYear);
+  const previousByQuarter = new Map(previous.map((item) => [item.quarter, item]));
+  const values = Object.fromEntries(data.series.map((series) => [series.id, quarters.reduce((sum, item) => sum + item[series.id], 0)]));
+  const previousValues = Object.fromEntries(data.series.map((series) => {
+    const matching = quarters.map((item) => previousByQuarter.get(item.quarter));
+    const hasComparable = matching.length === quarters.length && matching.every((item) => hasKonturCategoryValues(data, item));
+    return [series.id, hasComparable ? matching.reduce((sum, item) => sum + item[series.id], 0) : null];
+  }));
+  const total = Object.values(values).reduce((sum, value) => sum + value, 0);
+  const previousTotal = Object.values(previousValues).every(Number.isFinite)
+    ? Object.values(previousValues).reduce((sum, value) => sum + value, 0)
+    : null;
+  return {
+    year: Number(year),
+    previousYear,
+    quarters,
+    previousByQuarter,
+    period: konturCategoryPeriodLabel(year, quarters.length),
+    previousPeriod: previousTotal === null ? null : konturCategoryPeriodLabel(previousYear, quarters.length),
+    values,
+    previousValues,
+    total,
+    previousTotal
+  };
+}
+
+function formatKonturCategoryYoY(value) {
+  if (!Number.isFinite(value)) return null;
+  const percent = `${Math.abs(value * 100).toFixed(1).replace('.', ',')}%`;
+  if (value > 0.00005) return { tone: 'positive', text: `▲ +${percent}` };
+  if (value < -0.00005) return { tone: 'negative', text: `▼ −${percent}` };
+  return { tone: 'neutral', text: '0,0%' };
+}
+
+function formatKonturCategoryAbsolutePercent(value) {
+  return `${Math.abs(value * 100).toFixed(1).replace('.', ',')}%`;
+}
+
+function renderKonturCategoryChange(value) {
+  const display = formatKonturCategoryYoY(value);
+  return display ? `<span class="kontur-category-change is-${display.tone}">${esc(display.text)}</span>` : '';
+}
+
+function konturCategoryCaption(summary, mode) {
+  const comparison = summary.previousTotal === null ? `${summary.year}` : `${summary.year} к ${summary.previousYear}`;
+  return `${mode === 'years' ? 'Накопительная' : 'Поквартальная'} динамика · ${comparison}`;
+}
+
+function renderKonturCategoryQuarterChart(data, summary) {
+  const values = summary.quarters.flatMap((quarter) => data.series.map((series) => quarter[series.id]));
+  const maxValue = Math.max(...values, 1);
+  const quarters = summary.quarters.map((quarter) => {
+    const priorQuarter = summary.previousByQuarter.get(quarter.quarter);
     const bars = data.series.map((series) => {
-      const value = series.values[periodIndex];
-      const height = Math.max(12, value / maxValue * 100);
-      return `<div class="kontur-category-bar ${esc(series.id)}" title="${esc(series.label)} — ${value.toLocaleString('ru-RU')}"><b>${value.toLocaleString('ru-RU')}</b><i style="height:${height}%"></i></div>`;
+      const value = quarter[series.id];
+      const height = value / maxValue * 100;
+      return `<div class="kontur-category-bar ${esc(series.id)}" style="--kontur-category-bar-height:${height}%" title="${esc(series.label)} — ${value.toLocaleString('ru-RU')}"><div class="kontur-category-bar-plot"><b>${value.toLocaleString('ru-RU')}</b><i></i></div></div>`;
     }).join('');
-    const changes = periodIndex === 0
-      ? '<p class="kontur-category-base">База сравнения</p>'
-      : `<div class="kontur-category-changes">${data.series.map((series) => `<p><span>${esc(series.label.replace('КЭП ', ''))}</span><b>${esc(series.changes[periodIndex])}</b></p>`).join('')}</div>`;
-    return `<article class="kontur-category-period"><div class="kontur-category-bars">${bars}</div><h4>${esc(period)}</h4>${changes}</article>`;
+    const changes = data.series.map((series) => renderKonturCategoryChange(konturCategoryYoY(quarter[series.id], priorQuarter?.[series.id]))).join('');
+    return `<article class="kontur-category-period"><div class="kontur-category-bars">${bars}</div><h4>${['I', 'II', 'III', 'IV'][quarter.quarter - 1]} кв. ${summary.year}</h4><div class="kontur-category-changes">${changes}</div></article>`;
   }).join('');
-  return `<div class="kontur-category-heading"><h3 class="competitor-subheading">${textWithInfo(data.title, info(data.tooltip, data.title), 'title-info-tail')}</h3><p>${esc(data.caption)}</p></div><div class="kontur-category-legend">${legend}</div><div class="kontur-category-chart" role="img" aria-label="Поквартальная динамика КЭП физлиц и КЭП ФНС за 2026 год">${quarters}</div><p class="kontur-category-source">${esc(data.sourceNote)}</p>${renderRadarAnalysis(data.conclusion)}`;
+  return `<div class="kontur-category-chart" role="img" aria-label="Поквартальная динамика КЭП физлиц и КЭП ФНС за ${summary.year} год">${quarters}</div>`;
+}
+
+function renderKonturCategoryYearChart(data, summary) {
+  const categoryValues = data.series.flatMap((series) => [summary.values[series.id], summary.previousValues[series.id]].filter(Number.isFinite));
+  const maxValue = Math.max(...categoryValues, 1);
+  const groups = data.series.map((series) => {
+    const current = summary.values[series.id];
+    const previous = summary.previousValues[series.id];
+    const priorBar = Number.isFinite(previous)
+      ? `<div class="kontur-category-bar ${esc(series.id)} is-previous has-year" style="--kontur-category-bar-height:${previous / maxValue * 100}%" title="${summary.previousYear}: ${previous.toLocaleString('ru-RU')}"><div class="kontur-category-bar-plot"><b>${previous.toLocaleString('ru-RU')}</b><i></i></div><small>${summary.previousYear}</small></div>`
+      : '';
+    return `<article class="kontur-category-year-group"><div class="kontur-category-bars"><i class="kontur-category-zero-line" aria-hidden="true"></i>${priorBar}<div class="kontur-category-bar ${esc(series.id)} has-year" style="--kontur-category-bar-height:${current / maxValue * 100}%" title="${summary.year}: ${current.toLocaleString('ru-RU')}"><div class="kontur-category-bar-plot"><b>${current.toLocaleString('ru-RU')}</b><i></i></div><small>${summary.year}</small></div></div><h4>${esc(series.label)}</h4>${renderKonturCategoryChange(konturCategoryYoY(current, previous))}</article>`;
+  }).join('');
+  const comparison = summary.previousPeriod
+    ? `${summary.previousPeriod} → ${summary.period}`
+    : summary.period;
+  return `<p class="kontur-category-year-comparison">${esc(comparison)}</p><div class="kontur-category-chart kontur-category-chart-years" role="img" aria-label="Накопительная динамика КЭП физлиц и КЭП ФНС за ${summary.year} год">${groups}</div>`;
+}
+
+function konturCategoryQuarterAnalysis(data, summary) {
+  const latest = summary.quarters.at(-1);
+  const previous = latest ? summary.previousByQuarter.get(latest.quarter) : null;
+  const individualChange = konturCategoryYoY(latest?.individuals, previous?.individuals);
+  const fnsChange = konturCategoryYoY(latest?.fns, previous?.fns);
+  if (![individualChange, fnsChange].every(Number.isFinite)) return '';
+  const latestQuarter = ['I', 'II', 'III', 'IV'][latest.quarter - 1];
+  const earlierFnsChanges = summary.quarters.slice(0, -1).map((quarter) => konturCategoryYoY(quarter.fns, summary.previousByQuarter.get(quarter.quarter)?.fns)).filter(Number.isFinite);
+  const priorIndividualChange = summary.quarters.length > 1
+    ? konturCategoryYoY(summary.quarters.at(-2).individuals, summary.previousByQuarter.get(summary.quarters.at(-2).quarter)?.individuals)
+    : null;
+  const individualText = individualChange > 0 && Number.isFinite(priorIndividualChange) && individualChange > priorIndividualChange
+    ? `рост КЭП физлиц ускорился до ${formatKonturCategoryAbsolutePercent(individualChange)} год к году`
+    : `динамика КЭП физлиц составила ${formatKonturCategoryYoY(individualChange).text}`;
+  const fnsRecovered = fnsChange > 0 && earlierFnsChanges.length > 0 && earlierFnsChanges.every((value) => value < 0);
+  const fnsText = fnsRecovered
+    ? `КЭП ФНС перешли к росту (${formatKonturCategoryYoY(fnsChange).text.slice(2)}) после снижения в ${earlierFnsChanges.length === 2 ? 'первых двух кварталах' : 'предыдущих кварталах'}`
+    : `динамика КЭП ФНС составила ${formatKonturCategoryYoY(fnsChange).text}`;
+  return `В ${latestQuarter} квартале ${summary.year} года ${individualText}, а ${fnsText}.`;
+}
+
+function konturCategoryYearAnalysis(data, summary) {
+  const totalChange = konturCategoryYoY(summary.total, summary.previousTotal);
+  const individualChange = konturCategoryYoY(summary.values.individuals, summary.previousValues.individuals);
+  const fnsChange = konturCategoryYoY(summary.values.fns, summary.previousValues.fns);
+  if (![totalChange, individualChange, fnsChange].every(Number.isFinite)) return '';
+  const totalVerb = totalChange >= 0 ? 'выросло' : 'снизилось';
+  const drivers = individualChange >= 0 && fnsChange < 0
+    ? `Рост обеспечили КЭП физлиц (${formatKonturCategoryYoY(individualChange).text}), тогда как количество КЭП ФНС снизилось на ${formatKonturCategoryAbsolutePercent(fnsChange)}.`
+    : `КЭП физлиц изменились на ${formatKonturCategoryYoY(individualChange).text}, КЭП ФНС — на ${formatKonturCategoryYoY(fnsChange).text}.`;
+  return `За ${summary.period.toLowerCase()} года суммарное количество КЭП ${totalVerb} на ${formatKonturCategoryAbsolutePercent(totalChange)} год к году. ${drivers}`;
+}
+
+function konturCategoryAnalysis(data, summary, mode) {
+  return mode === 'years'
+    ? konturCategoryYearAnalysis(data, summary)
+    : konturCategoryQuarterAnalysis(data, summary);
+}
+
+function konturCategoryExportRows(data) {
+  const years = [...data.years].sort((a, b) => a.year - b.year);
+  const quarterly = [];
+  const cumulative = [];
+  years.forEach(({ year }) => {
+    const quarters = konturCategoryQuarters(data, year);
+    const previousByQuarter = new Map(konturCategoryQuarters(data, year - 1).map((item) => [item.quarter, item]));
+    quarters.forEach((quarter, index) => {
+      const previous = previousByQuarter.get(quarter.quarter);
+      quarterly.push({
+        year,
+        quarter: `Q${quarter.quarter}`,
+        individuals: quarter.individuals,
+        fns: quarter.fns,
+        individualsYoy: konturCategoryYoY(quarter.individuals, previous?.individuals),
+        fnsYoy: konturCategoryYoY(quarter.fns, previous?.fns)
+      });
+
+      const currentToDate = quarters.slice(0, index + 1);
+      const matchingPrevious = currentToDate.map((item) => previousByQuarter.get(item.quarter));
+      const comparable = matchingPrevious.length === currentToDate.length && matchingPrevious.every((item) => hasKonturCategoryValues(data, item));
+      const individuals = currentToDate.reduce((sum, item) => sum + item.individuals, 0);
+      const fns = currentToDate.reduce((sum, item) => sum + item.fns, 0);
+      const previousIndividuals = comparable ? matchingPrevious.reduce((sum, item) => sum + item.individuals, 0) : null;
+      const previousFns = comparable ? matchingPrevious.reduce((sum, item) => sum + item.fns, 0) : null;
+      const total = individuals + fns;
+      const previousTotal = Number.isFinite(previousIndividuals) && Number.isFinite(previousFns)
+        ? previousIndividuals + previousFns
+        : null;
+      cumulative.push({
+        year,
+        period: konturCategoryPeriodLabel(year, index + 1),
+        individuals,
+        fns,
+        total,
+        individualsYoy: konturCategoryYoY(individuals, previousIndividuals),
+        fnsYoy: konturCategoryYoY(fns, previousFns),
+        totalYoy: konturCategoryYoY(total, previousTotal)
+      });
+    });
+  });
+  return { quarterly, cumulative };
+}
+
+function downloadKonturCategories(data) {
+  const rows = konturCategoryExportRows(data);
+  downloadXlsx({
+    filename: 'Контур_КЭП_по_категориям.xlsx',
+    sheets: [
+      { sheetName: 'По кварталам', columns: [{ key: 'year', label: 'Год', type: 'integer', autoWidth: true }, { key: 'quarter', label: 'Квартал', type: 'text', autoWidth: true }, { key: 'individuals', label: 'КЭП физлиц', type: 'number', autoWidth: true }, { key: 'fns', label: 'КЭП ФНС', type: 'number', autoWidth: true }, { key: 'individualsYoy', label: 'YoY КЭП физлиц', type: 'signedPercent', conditional: 'signedPercent', autoWidth: true }, { key: 'fnsYoy', label: 'YoY КЭП ФНС', type: 'signedPercent', conditional: 'signedPercent', autoWidth: true }], rows: rows.quarterly },
+      { sheetName: 'По годам', columns: [{ key: 'year', label: 'Год', type: 'integer', autoWidth: true }, { key: 'period', label: 'Период', type: 'text', autoWidth: true }, { key: 'individuals', label: 'КЭП физлиц', type: 'number', autoWidth: true }, { key: 'fns', label: 'КЭП ФНС', type: 'number', autoWidth: true }, { key: 'total', label: 'Всего КЭП', type: 'number', autoWidth: true }, { key: 'individualsYoy', label: 'YoY КЭП физлиц', type: 'signedPercent', conditional: 'signedPercent', autoWidth: true }, { key: 'fnsYoy', label: 'YoY КЭП ФНС', type: 'signedPercent', conditional: 'signedPercent', autoWidth: true }, { key: 'totalYoy', label: 'YoY всего', type: 'signedPercent', conditional: 'signedPercent', autoWidth: true }], rows: rows.cumulative }
+    ]
+  });
+}
+
+function renderKonturCategoriesContent(data) {
+  const availableYears = [...data.years].map((item) => item.year).sort((a, b) => a - b);
+  if (!availableYears.includes(activeKonturCategoryYear)) activeKonturCategoryYear = data.defaultYear ?? availableYears.at(-1);
+  const summary = konturCategorySummary(data, activeKonturCategoryYear);
+  const mode = activeKonturCategoryMode;
+  const legend = data.series.map((series) => `<p><i class="${esc(series.id)}"></i><b>${esc(series.label)}</b></p>`).join('');
+  const chart = mode === 'years'
+    ? renderKonturCategoryYearChart(data, summary)
+    : renderKonturCategoryQuarterChart(data, summary);
+  const noComparison = summary.previousTotal === null
+    ? '<p class="kontur-category-no-comparison">Данные предыдущего года для сравнения отсутствуют.</p>'
+    : '';
+  return `<div class="kontur-category-heading"><div><h3 class="competitor-subheading">${textWithInfo(data.title, info(data.tooltip, data.title), 'title-info-tail')}</h3><p>${esc(konturCategoryCaption(summary, mode))}</p></div><label class="kontur-category-year-label">Год<select data-kontur-category-year aria-label="Год для КЭП по категориям">${availableYears.map((year) => `<option value="${year}"${year === summary.year ? ' selected' : ''}>${year}</option>`).join('')}</select></label></div><div class="kontur-category-toolbar"><div class="ranking-tabs" role="group" aria-label="Режим отображения КЭП по категориям"><button class="${mode === 'quarters' ? 'active' : ''}" type="button" data-kontur-category-mode="quarters">По кварталам</button><button class="${mode === 'years' ? 'active' : ''}" type="button" data-kontur-category-mode="years">По годам</button></div><button class="ranking-download" type="button" data-kontur-category-download>Скачать XLSX ↓</button></div><div class="kontur-category-legend">${legend}</div>${chart}${noComparison}<p class="kontur-category-source">${esc(data.sourceNote)}</p>${renderRadarAnalysis(konturCategoryAnalysis(data, summary, mode))}`;
+}
+
+function renderKonturCategories(data) {
+  return `<div class="kontur-categories" data-kontur-categories>${renderKonturCategoriesContent(data)}</div>`;
+}
+
+function refreshKonturCategories() {
+  const root = document.querySelector('[data-kontur-categories]');
+  if (root) root.innerHTML = renderKonturCategoriesContent(kontur.marketComparison.categories);
 }
 
 function renderKonturMarketPosition() {
@@ -890,6 +1127,7 @@ function renderKontur() {
     ${renderSales(kontur)}
     ${renderJourneyV2(kontur, 'competitor-zone competitor-zone-journey')}
     ${renderFunctionalityV2(kontur, 'competitor-zone competitor-zone-functionality')}
+    ${renderPresenceV2(kontur, 'competitor-zone competitor-zone-presence')}
     ${competitorMethodologyFold(kontur)}
   </div>`, 'kontur');
 }
@@ -1012,6 +1250,10 @@ function methodology() {
 }
 
 function renderCompactMethodology(data) {
+  const renderMethodologyLink = (link) => {
+    const label = String(link.label ?? link.name ?? '').replace(/\s*↗$/u, '');
+    return `<a href="${esc(link.href)}" target="_blank" rel="noreferrer">${esc(label)}&nbsp;<span class="source-arrow">↗</span></a>`;
+  };
   const sourceRows = (data.sources ?? [])
     .filter((source) => source.links?.length > 0 || source.documents?.length > 0 || source.internal)
     .map((source) => {
@@ -1023,9 +1265,9 @@ function renderCompactMethodology(data) {
       }
       if (source.links.length === 1) {
         const link = source.links[0];
-        return `<div class="method-source-row"><strong><a href="${esc(link.href)}" target="_blank" rel="noreferrer">${esc(source.name)} <span class="source-arrow">↗</span></a></strong></div>`;
+        return `<div class="method-source-row"><strong><a href="${esc(link.href)}" target="_blank" rel="noreferrer">${esc(source.name)}&nbsp;<span class="source-arrow">↗</span></a></strong></div>`;
       }
-      return `<div class="method-source-row"><strong>${esc(source.name)}</strong><span>${source.links.map((link) => externalLink(link)).join(' · ')}</span></div>`;
+      return `<div class="method-source-row"><strong>${esc(source.name)}</strong><span>${source.links.map(renderMethodologyLink).join(' · ')}</span></div>`;
     })
     .join('');
   return `<section class="collapsible-section"><details class="fold-section methodology-fold"><summary><span><span class="eyebrow">ИСТОЧНИКИ И МЕТОДИКА</span><strong>Как читать данные и откуда информация</strong></span><i>Открыть ↓</i></summary><div class="fold-content compact-methodology"><div class="method-reading"><p class="method-subheading">ИНТЕРПРЕТАЦИЯ ПОКАЗАТЕЛЕЙ</p><ul>${(data.reading ?? []).map((item) => `<li>${esc(item)}</li>`).join('')}</ul></div><div class="method-sources-block"><h3>ИСТОЧНИКИ</h3><div class="method-sources-compact">${sourceRows}</div></div></div></details></section>`;
@@ -1237,6 +1479,7 @@ document.addEventListener('keydown', (event) => {
   const infoTrigger = event.target.closest('[data-info-tip]');
   const group = event.target.closest('[data-financial-player]');
   if (event.key === 'Escape') {
+    closeCompetitorMenus();
     closeInfoTips();
     hideFinancialGroupTooltip();
     return;
@@ -1254,7 +1497,21 @@ document.addEventListener('keydown', (event) => {
 
 window.addEventListener('hashchange', () => render(true));
 document.addEventListener('click', (event) => {
-  if (event.target.closest('.nav-menu a')) event.target.closest('.nav-menu').removeAttribute('open');
+  const menu = event.target.closest('.nav-menu');
+  const menuSummary = event.target.closest('.nav-menu summary');
+  if (menuSummary) {
+    event.preventDefault();
+    const shouldOpen = !menu.open;
+    closeCompetitorMenus(menu);
+    menu.toggleAttribute('open', shouldOpen);
+    return;
+  }
+
+  if (menu) {
+    if (event.target.closest('a')) menu.removeAttribute('open');
+  } else {
+    closeCompetitorMenus();
+  }
 
   const infoTrigger = event.target.closest('[data-info-tip]');
   if (infoTrigger) {
@@ -1292,6 +1549,15 @@ document.addEventListener('click', (event) => {
 
   const financialDownload = event.target.closest('[data-financial-download]');
   if (financialDownload) downloadFinancials('revenue');
+
+  const konturCategoryMode = event.target.closest('[data-kontur-category-mode]');
+  if (konturCategoryMode) {
+    activeKonturCategoryMode = konturCategoryMode.dataset.konturCategoryMode;
+    refreshKonturCategories();
+  }
+
+  const konturCategoryDownload = event.target.closest('[data-kontur-category-download]');
+  if (konturCategoryDownload) downloadKonturCategories(kontur.marketComparison.categories);
 
   const signalButton = event.target.closest('[data-signal-index]');
   if (signalButton) {
@@ -1347,15 +1613,6 @@ document.addEventListener('click', (event) => {
     if (more) {
       more.hidden = !more.hidden;
       competitorEventsToggle.textContent = more.hidden ? `Все изменения (${competitorEventsToggle.dataset.competitorEventsCount}) ↓` : 'Скрыть ↑';
-    }
-  }
-
-  const presenceMoreToggle = event.target.closest('[data-presence-more-toggle]');
-  if (presenceMoreToggle) {
-    const more = document.querySelector(`[data-presence-more="${presenceMoreToggle.dataset.presenceMoreToggle}"]`);
-    if (more) {
-      more.hidden = !more.hidden;
-      presenceMoreToggle.textContent = more.hidden ? 'Показать еще ↓' : 'Скрыть ↑';
     }
   }
 
@@ -1424,5 +1681,12 @@ document.addEventListener('click', (event) => {
       if (label) label.textContent = details.open ? 'Скрыть ↑' : 'Открыть ↓';
     });
   }
+});
+
+document.addEventListener('change', (event) => {
+  const yearSelect = event.target.closest('[data-kontur-category-year]');
+  if (!yearSelect) return;
+  activeKonturCategoryYear = Number(yearSelect.value);
+  refreshKonturCategories();
 });
 render(true);

@@ -236,11 +236,12 @@ td a { color: var(--navy); font-weight: 700; }
 .product-addons { display: flow-root; }
 .product-addon-panel { margin-top: 12px; }
 .product-addon-panel[hidden] { display: none; }
-.product-addon-table table { table-layout: fixed; background: white; }
-.product-addon-table th, .product-addon-table td { vertical-align: middle; }
-.product-addon-table th:nth-child(1), .product-addon-table td:nth-child(1) { width: 30%; }
-.product-addon-table th:nth-child(2), .product-addon-table td:nth-child(2) { width: 18%; white-space: nowrap; }
-.product-addon-table th:nth-child(3), .product-addon-table td:nth-child(3) { text-align: left; }
+.product-addon-table table { width: 100%; min-width: 620px; table-layout: fixed; background: white; }
+.product-addon-table th, .product-addon-table td { vertical-align: middle; white-space: normal; overflow-wrap: break-word; }
+.product-addon-table th:nth-child(1), .product-addon-table td:nth-child(1) { width: 32%; }
+.product-addon-table th:nth-child(2), .product-addon-table td:nth-child(2) { width: 18%; }
+.product-addon-table th:nth-child(3), .product-addon-table td:nth-child(3) { width: 50%; text-align: left; }
+.product-addon-table .info-inline { flex-wrap: nowrap; max-width: 100%; }
 .product-addon-note { margin: 14px 0 0; color: var(--muted); font-size: 13px; line-height: 1.45; }
 .promo-grid { display: grid; gap: 12px; }
 .promo-grid-3 { grid-template-columns: repeat(3, 1fr); }
@@ -451,6 +452,8 @@ footer { background: var(--navy); color: #dce7ed; padding: 28px max(24px, calc((
 .market-hero-v2 .hero-conclusion { padding: 15px 18px; line-height: 1.45; }
 .hero-cascade { display: grid; gap: 10px; align-content: center; }
 .hero-card { min-height: 126px; padding: 18px 22px; background: var(--soft); color: var(--navy); display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 8px 18px; align-items: start; border: 1px solid transparent; }
+.hero-card[href] { text-decoration: none; cursor: pointer; }
+.hero-card[href]:hover, .hero-card[href]:focus-visible { border-color: currentColor; outline: 0; }
 .hero-card h2 { margin: 0; font-size: 18px; letter-spacing: -.02em; }
 .hero-card-subtitle { margin: 3px 0 0; font-size: 11px; font-weight: 700; opacity: .76; }
 .hero-card-metrics { text-align: right; }
@@ -560,27 +563,59 @@ footer { background: var(--navy); color: #dce7ed; padding: 28px max(24px, calc((
 .competitor-scale-grid a { color: var(--navy); }
 
 /* Kontur: internal product categories remain visually separate from market KPIs. */
-.kontur-category-heading { margin-top: 32px; }
+.kontur-categories { margin-top: 32px; }
+.kontur-category-heading { display: flex; align-items: flex-start; justify-content: space-between; gap: 20px; }
 .kontur-category-heading .competitor-subheading { margin: 0 0 8px; }
-.kontur-category-heading > p, .kontur-category-source { margin: 0; color: var(--muted); font-size: 13px; }
-.kontur-category-legend { display: flex; flex-wrap: wrap; gap: 12px 24px; margin: 18px 0 8px; }
+.kontur-category-heading > div > p, .kontur-category-source, .kontur-category-year-comparison, .kontur-category-no-comparison { margin: 0; color: var(--muted); font-size: 13px; }
+.kontur-category-year-label { display: flex; align-items: center; gap: 8px; color: var(--muted); font-size: 13px; font-weight: 700; white-space: nowrap; }
+.kontur-category-year-label select { min-height: 34px; padding: 6px 28px 6px 10px; border: 1px solid var(--line); border-radius: 4px; background: white; color: var(--navy); font: inherit; font-weight: 800; }
+.kontur-category-toolbar { display: flex; align-items: center; justify-content: space-between; gap: 16px; margin-top: 16px; }
+.kontur-category-toolbar .ranking-download { margin-left: auto; }
+.kontur-category-legend { display: flex; flex-wrap: wrap; gap: 12px 24px; margin: 16px 0 10px; }
 .kontur-category-legend p { display: flex; align-items: center; gap: 9px; margin: 0; color: var(--navy); font-size: 13px; }
-.kontur-category-legend i { width: 11px; height: 11px; flex: 0 0 auto; margin-top: 3px; background: var(--orange); }
-.kontur-category-legend i.fns { background: var(--competitor); }
-.kontur-category-chart { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); max-width: 900px; min-height: 252px; padding: 14px 12px 10px; overflow: hidden; background: var(--soft); border-bottom: 1px solid var(--line); }
-.kontur-category-period { position: relative; display: grid; grid-template-rows: 156px auto 1fr; min-width: 0; padding: 0 24px; }
-.kontur-category-period:not(:last-child)::after { content: ''; position: absolute; top: 10px; right: 0; bottom: 10px; border-right: 1px dashed #aebbc4; }
-.kontur-category-bars { display: flex; align-items: end; justify-content: center; gap: 16px; height: 156px; }
-.kontur-category-bar { display: flex; flex: 1 1 0; flex-direction: column; justify-content: end; align-items: center; min-width: 0; height: 100%; gap: 5px; }
-.kontur-category-bar b { color: var(--navy); font-size: 13px; font-weight: 800; white-space: nowrap; }
-.kontur-category-bar i { display: block; width: 100%; min-height: 4px; background: var(--orange); }
-.kontur-category-bar.fns i { background: #829caf; }
-.kontur-category-period h4 { margin: 8px 0 6px; color: var(--navy); text-align: center; font-size: 13px; }
-.kontur-category-changes { display: grid; gap: 2px; padding: 0 4px; }
-.kontur-category-changes p { display: flex; justify-content: space-between; gap: 8px; margin: 0; color: var(--muted); font-size: 12px; }
-.kontur-category-changes b { color: var(--green); font-size: 13px; white-space: nowrap; }
-.kontur-category-base { align-self: start; margin: 0; color: var(--muted); text-align: center; font-size: 12px; }
-.kontur-category-source { margin-top: 10px; }
+.kontur-category-legend i { width: 11px; height: 11px; flex: 0 0 auto; background: var(--orange); }
+.kontur-category-legend i.fns { background: #829caf; }
+.kontur-category-chart { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); max-width: 900px; min-height: 218px; padding: 12px 12px 10px; overflow: hidden; background: var(--soft); border-bottom: 1px solid var(--line); }
+.kontur-category-period { position: relative; display: grid; grid-template-rows: 148px auto 24px; min-width: 0; padding: 0 22px; }
+.kontur-category-period:not(:last-child)::after { content: ''; position: absolute; top: 8px; right: 0; bottom: 8px; border-right: 1px dashed #aebbc4; }
+.kontur-category-bars { position: relative; display: flex; align-items: end; justify-content: center; gap: 14px; height: 148px; }
+.kontur-category-bar { position: relative; flex: 0 1 66px; min-width: 0; height: 100%; }
+.kontur-category-bar-plot { position: relative; height: calc(100% - 24px); margin-top: 24px; }
+.kontur-category-bar b { position: absolute; z-index: 2; right: 50%; bottom: calc(var(--kontur-category-bar-height) + 5px); transform: translateX(50%); color: var(--navy); font-size: 13px; font-weight: 800; white-space: nowrap; }
+.kontur-category-bar-plot > i { position: absolute; z-index: 1; right: 0; bottom: 0; left: 0; display: block; height: var(--kontur-category-bar-height); background: var(--orange); }
+.kontur-category-bar.fns .kontur-category-bar-plot > i { background: #829caf; }
+.kontur-category-bar.is-previous { opacity: .46; }
+.kontur-category-bar.has-year { display: grid; grid-template-rows: 1fr 14px; gap: 5px; }
+.kontur-category-bar.has-year .kontur-category-bar-plot { height: auto; margin-top: 24px; }
+.kontur-category-bar small { align-self: end; min-height: 14px; color: var(--muted); font-size: 11px; line-height: 1; text-align: center; }
+.kontur-category-zero-line { position: absolute; z-index: 0; right: 0; bottom: 19px; left: 0; height: 1px; background: var(--line); }
+.kontur-category-period h4, .kontur-category-year-group h4 { margin: 8px 0 5px; color: var(--navy); text-align: center; font-size: 13px; }
+.kontur-category-changes { display: grid; grid-template-columns: repeat(2, 66px); justify-content: center; gap: 14px; }
+.kontur-category-change { display: block; text-align: center; font-size: 12px; font-weight: 800; white-space: nowrap; }
+.kontur-category-change.is-positive { color: var(--green); }
+.kontur-category-change.is-negative { color: #be453e; }
+.kontur-category-change.is-neutral { color: var(--muted); }
+.kontur-category-source { margin-top: 14px; font-size: 12px; }
+.kontur-category-year-comparison { margin: 0 0 10px; }
+.kontur-category-no-comparison { margin-top: 12px; }
+.kontur-category-chart-years { grid-template-columns: repeat(2, minmax(0, 1fr)); min-height: 206px; max-width: 640px; }
+.kontur-category-year-group { display: grid; grid-template-rows: 148px auto 24px; min-width: 0; padding: 0 28px; }
+.kontur-category-year-group + .kontur-category-year-group { border-left: 1px dashed #aebbc4; }
+.kontur-category-year-group .kontur-category-bars { gap: 24px; }
+.kontur-category-year-group .kontur-category-bar { flex: 0 0 74px; }
+
+@media (max-width: 680px) {
+  .kontur-category-heading { flex-direction: column; gap: 12px; }
+  .kontur-category-toolbar { align-items: flex-start; flex-direction: column; }
+  .kontur-category-toolbar .ranking-download { margin-left: 0; }
+  .kontur-category-chart { grid-template-columns: 1fr; min-height: 0; }
+  .kontur-category-period { min-height: 204px; padding: 10px 0; }
+  .kontur-category-period:not(:last-child)::after { top: auto; right: 12px; bottom: 0; left: 12px; border-top: 1px dashed #aebbc4; border-right: 0; }
+  .kontur-category-bars { max-width: 220px; margin: auto; }
+  .kontur-category-chart-years { grid-template-columns: 1fr; }
+  .kontur-category-year-group { min-height: 200px; padding: 10px 0; }
+  .kontur-category-year-group + .kontur-category-year-group { border-top: 1px dashed #aebbc4; border-left: 0; }
+}
 
 /* Keep competitor card labels as legible as the corresponding Market cards. */
 .competitor-kpi p,
@@ -854,8 +889,7 @@ footer { background: var(--navy); color: #dce7ed; padding: 28px max(24px, calc((
 .competitor-events-more { margin-top: 12px; }
 .competitor-events-more .signal-card { min-height: 0; }
 .competitor-events-more .signal-actions { margin-top: 18px; padding-top: 0; }
-.competitor-events-toggle, .presence-more-toggle { margin-top: 16px; }
-.presence-more { margin-top: 14px; }
+.competitor-events-toggle { margin-top: 16px; }
 .signal-actions a, .signal-panel a { color: var(--orange); font-size: 13px; font-weight: 700; }
 .signal-card.placeholder { justify-content: center; background: #fafafa; border-style: dashed; color: var(--muted); }
 .signal-card.placeholder h3 { color: #7b858d; }
@@ -930,7 +964,7 @@ footer { background: var(--navy); color: #dce7ed; padding: 28px max(24px, calc((
   .journey-stage { grid-column: span 2; }
   .journey-stage:nth-child(4), .journey-stage:nth-child(5) { grid-column: span 3; }
   .signal-row { grid-template-columns: repeat(2, 1fr); }
-  .method-sources-compact { grid-template-columns: 1fr; }
+  .method-sources-compact { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .signal-row-three .signal-card:last-child { grid-column: 1/-1; width: calc(50% - 6px); justify-self: center; }
   .competitor-meta { grid-template-columns: repeat(2, minmax(0, 1fr)); row-gap: 18px; }
   .competitor-meta > div:nth-child(odd) { padding-left: 0; border-left: 0; }
@@ -999,6 +1033,7 @@ footer { background: var(--navy); color: #dce7ed; padding: 28px max(24px, calc((
 }
 
 @media (max-width: 680px) {
+  .method-sources-compact { grid-template-columns: 1fr; }
   .competitor-event-row { grid-template-columns: 1fr; }
   .competitor-event-row.signal-row-three .signal-card:last-child { grid-column: auto; width: auto; justify-self: stretch; }
   .market-signal-row { grid-template-columns: 1fr; }
@@ -1047,7 +1082,7 @@ const market = {
     cards: [
       { id: 'total', title: 'Весь рынок', volume: '9,91 млн', unit: 'сертификатов', growth: '+19,4%' },
       { id: 'commercial', title: 'Коммерческие УЦ', volume: '3,629 млн', unit: 'сертификатов', growth: '+12,7%', share: '36,6% всего рынка' },
-      { id: 'kontur', title: 'Контур', subtitle: 'СКБ Контур + Сертум-Про', volume: '459 тыс.', unit: 'сертификатов', growth: '+8,5%', shares: ['12,6% коммерческих УЦ', '4,6% всего рынка'], info: 'Доля по выпускам не равна доле клиентов или выручки.' }
+      { id: 'kontur', title: 'Контур', subtitle: 'СКБ Контур + Сертум-Про', volume: '459 тыс.', unit: 'сертификатов', growth: '+8,5%', shares: ['12,6% коммерческих УЦ', '4,6% всего рынка'], info: 'Доля по выпускам не равна доле клиентов или выручки.', href: '#kontur' }
     ]
   },
   structure: {
@@ -1087,7 +1122,7 @@ const market = {
       { name: 'ИИТ / Госключ', type: 'iit', volume: 2.266, previous: 1.130, display: '2,266 млн', growth: '+100,5%', stateInfo: 'АО «ИнфоТеКС Интернет Траст» является коммерческой организацией, но в этом срезе учитывается вместе с государственными УЦ, поскольку выпускает квалифицированные сертификаты для Госключа.' },
       { name: 'Федеральное казначейство', type: 'state', volume: 1.335, previous: 1.180, display: '1,335 млн', growth: '+13,1%' },
       { name: 'АйТи Мониторинг', type: 'commercial', volume: 1.123, previous: 0.847, display: '1,123 млн', growth: '+32,6%' },
-      { name: 'Контур', type: 'commercial', accent: true, volume: 0.459, previous: 0.423, display: '459 тыс.', growth: '+8,5%', breakdown: 'СКБ Контур — 249 тыс. сертификатов · Сертум-Про — 210 тыс. сертификатов.' },
+      { name: 'Контур', type: 'commercial', accent: true, volume: 0.459, previous: 0.423, display: '459 тыс.', growth: '+8,5%', breakdown: 'СКБ Контур — 249 тыс. сертификатов · Сертум-Про — 210 тыс. сертификатов.', href: '#kontur' },
       { name: 'СберКорус', type: 'commercial', volume: 0.402, previous: 0.329, display: '402 тыс.', growth: '+22,2%' },
       { name: 'Модум', type: 'commercial', volume: 0.336, previous: null, display: '336 тыс.', growth: '—' },
       { name: 'Тензор / Saby', type: 'commercial', volume: 0.239, previous: 0.206, display: '239 тыс.', growth: '+16,0%', href: '#competitor/tenzor' },
@@ -1153,7 +1188,7 @@ const market = {
     intro: 'Количество переданных МЧД используется как индикатор инфраструктурной активности. Оно не равно числу уникальных доверенностей или клиентов.',
     konturTransferred: '1 506 856', konturRequested: '2 144 830',
     transferred: [
-      { name: 'Контур', shortName: 'Контур', value: 1506856, accent: true, breakdown: 'СКБ Контур — 1 338 304 МЧД · Сертум-Про — 168 552 МЧД.' },
+      { name: 'Контур', shortName: 'Контур', value: 1506856, accent: true, breakdown: 'СКБ Контур — 1 338 304 МЧД · Сертум-Про — 168 552 МЧД.', href: '#kontur' },
       { name: 'ООО «Компания «Тензор»', shortName: 'Тензор', value: 816034, href: '#competitor/tenzor' },
       { name: 'ООО «ОПЕРАТОР-ЦРПТ»', shortName: 'ОПЕРАТОР-ЦРПТ', value: 579978 },
       { name: 'ООО «1С-СОФТ»', shortName: '1С-СОФТ', value: 510121 },
@@ -2843,8 +2878,8 @@ const competitors = {
         { role: 'Сотрудник', price: '2 900 ₽', meta: 'базовая цена' },
         {
           role: 'Физлицо',
-          price: '1 500–6 000 ₽',
-          meta: '4 тарифа',
+          price: '2 900 ₽',
+          meta: 'Базис · 4 тарифа',
           detailLabel: 'Тариф',
           tariffs: [
             { name: 'Для врачей', price: '1 500 ₽', includes: ['Специализированное предложение для медицинских работников'] },
@@ -2890,8 +2925,11 @@ const competitors = {
       addons: [
         { title: 'Рутокен Lite', price: '2 450 ₽', condition: 'Базовый защищённый USB-носитель для хранения ключа электронной подписи' },
         { title: 'Рутокен ЭЦП 3.0', price: '3 200 ₽', condition: 'Криптотокен со встроенной криптографией: ключ создаётся и хранится внутри устройства' },
+        { title: 'Рутокен ЭЦП 3.0 NFC 3100', price: '4 000 ₽', condition: 'NFC-носитель, сертификат ФСБ', source: { label: 'Страница Рутокен ЭЦП 3.0 ↗', href: 'https://astral.ru/products/rutoken-etsp-3-0/' } },
         { title: 'JaCarta-2 SE', price: '2 350 ₽', condition: 'Защищённый носитель со встроенной криптографией; применяется в том числе для специализированных сценариев, включая ЕГАИС' },
-        { title: 'КриптоПро CSP 5.0, встроенная лицензия', price: '1 000 ₽', condition: 'Лицензия связана с сертификатом и позволяет работать с КЭП без отдельной лицензии КриптоПро для конкретного рабочего места' }
+        { title: 'КриптоПро CSP 5.0, встроенная лицензия', price: '1 000 ₽', condition: 'Лицензия связана с сертификатом и позволяет работать с КЭП без отдельной лицензии КриптоПро для конкретного рабочего места' },
+        { title: 'КриптоПро CSP 5.0, годовая лицензия', price: '2 500 ₽', condition: 'Отдельная лицензия на 12 месяцев, одно рабочее место, любое количество сертификатов', source: { label: 'Страница КриптоПро CSP 5.0 ↗', href: 'https://astral.ru/products/cryptopro/' } },
+        { title: 'КриптоПро CSP 5.0, бессрочная лицензия', price: '4 700 ₽', condition: 'Отдельная бессрочная лицензия, одно рабочее место, любое количество сертификатов', source: { label: 'Страница КриптоПро CSP 5.0 ↗', href: 'https://astral.ru/products/cryptopro/' } }
       ],
       promotionsEmptyNote: 'На дату среза публичные акции и специальные предложения по КЭП на официальных ресурсах Астрала не найдены.',
       analysis: 'Астрал сочетает розничную КЭП с отдельными продуктовыми контурами для 1С, МЧД и корпоративного выпуска. Для организаций предложение масштабируется от отдельного сертификата к централизованному управлению выпуском и полномочиями.'
@@ -2947,8 +2985,8 @@ const competitors = {
         },
         mobileSignature: {
           status: 'unconfirmed',
-          description: 'Не подтверждена возможность подписывать документы со смартфона КЭП, выпущенной УЦ «Калуга Астрал».',
-          sources: [{ href: 'https://astral.ru/products/astral-et/' }]
+          description: 'Астрал продаёт Рутокен ЭЦП 3.0 NFC, но возможность подписывать документы со смартфона КЭП, выпущенной УЦ «Калуга Астрал», не подтверждена.',
+          sources: [{ href: 'https://astral.ru/products/astral-et/' }, { href: 'https://astral.ru/products/rutoken-etsp-3-0/' }]
         }
       },
       organization: {
@@ -3026,6 +3064,7 @@ const competitors = {
         ] },
         { name: 'Внутренний документ «КЭП дневник покупки»', links: [{ label: 'Google Sheets ↗', href: 'https://docs.google.com/spreadsheets/d/1mQyQpnhwI7PVCHVHnA_pJ2r-7yOJ5SZf_2kloaZg1d4/edit?gid=444945529#gid=444945529' }] },
         { name: 'Электронная подпись и КЭП ФНС', links: [{ label: 'Астрал Подпись ↗', href: 'https://astral.ru/products/astral-et/' }, { label: 'КЭП ФНС ↗', href: 'https://astral.ru/products/kep-v-fns/' }] },
+        { name: 'СКЗИ и носители', links: [{ label: 'Рутокен ЭЦП 3.0 ↗', href: 'https://astral.ru/products/rutoken-etsp-3-0/' }, { label: 'КриптоПро CSP 5.0 ↗', href: 'https://astral.ru/products/cryptopro/' }] },
         { name: 'Корпоративные решения', links: [{ label: 'КЦР ↗', href: 'https://astral.ru/products/kcr/' }] },
         { name: 'API и МЧД', links: [{ label: 'API УКЭП ↗', href: 'https://platform.astral.ru/service/signingDocuments' }, { label: 'API МЧД ↗', href: 'https://platform.astral.ru/service/dov' }] },
         { name: 'Профессиональное присутствие и представители', links: [{ label: 'ФНС России ↗', href: 'https://www.nalog.gov.ru/rn40/news/seminar/16610504/' }, { label: 'Программа мероприятия по ЭПД ↗', href: 'https://1c-o.ru/blog/1c-meropriyatiya/epd-s-1-sentyabrya-2026-perehod-bez-riskov' }, { label: '1С-Рарус ↗', href: 'https://rarus-soft.ru/press/events/398930/' }] }
@@ -3076,15 +3115,31 @@ const kontur = {
     categories: {
       title: 'КЭП по категориям',
       tooltip: 'Данные внутреннего продуктового учёта Контура, без НЭП и DSS. КЭП физлиц включают сертификаты сотрудников организаций. КЭП ФНС — сертификаты руководителей и ИП, оформленные с помощью Контура и выпускаемые УЦ ФНС. Показатели используются как внутренний продуктовый срез и могут отличаться от публичной рыночной статистики по периметру учёта.',
-      caption: 'Поквартальная динамика 2026 · внутренние продуктовые данные Контура',
-      sourceNote: 'Данные за январь–сентябрь 2026, без НЭП и DSS.',
+      sourceNote: 'Источник: внутренние продуктовые данные Контура · без НЭП и DSS.',
+      defaultYear: 2026,
       series: [
-        { id: 'individuals', label: 'КЭП физлиц', description: 'включая сотрудников организаций', values: [216756, 226359, 339128], changes: ['—', '+4,4%', '+49,8%'] },
-        { id: 'fns', label: 'КЭП ФНС', description: 'сертификаты руководителей и ИП, оформленные с помощью Контура', values: [52172, 61490, 69190], changes: ['—', '+17,9%', '+12,5%'] }
+        { id: 'individuals', label: 'КЭП физлиц' },
+        { id: 'fns', label: 'КЭП ФНС' }
       ],
-      total: { label: 'Всего', values: [268928, 287849, 408318], changes: ['—', '+7,0%', '+41,9%'] },
-      periods: ['I кв. 2026', 'II кв. 2026', 'III кв. 2026'],
-      conclusion: 'В III квартале основной прирост обеспечили КЭП физлиц: +112,8 тыс. (+49,8%) к предыдущему кварталу. Количество оформленных КЭП ФНС увеличилось на 7,7 тыс. (+12,5%).'
+      years: [
+        {
+          year: 2025,
+          quarters: [
+            { quarter: 1, individuals: 198667, fns: 61037 },
+            { quarter: 2, individuals: 199589, fns: 71710 },
+            { quarter: 3, individuals: 230040, fns: 60029 },
+            { quarter: 4, individuals: 219670, fns: 51662 }
+          ]
+        },
+        {
+          year: 2026,
+          quarters: [
+            { quarter: 1, individuals: 216756, fns: 52172 },
+            { quarter: 2, individuals: 226359, fns: 61490 },
+            { quarter: 3, individuals: 339128, fns: 69190 }
+          ]
+        }
+      ]
     },
     scale: [
       {
@@ -3326,7 +3381,76 @@ const kontur = {
         ]
       }
     ],
-    addons: [],
+    addonsTitle: 'СКЗИ и носители',
+    addons: [
+      {
+        title: 'КриптоПро CSP',
+        price: '1 800 ₽',
+        condition: 'Опция к тарифу «КЭП для личных целей ФЛ»; лицензия встроена в сертификат.',
+        priceDate: '26.10.2026',
+        priceSource: {
+          label: 'Внутренняя проверка онлайн-заказа КЭП физлица, 26.10.2026',
+          internal: true
+        }
+      },
+      {
+        title: 'КриптоПро CSP 5.0',
+        price: '1 850 ₽',
+        condition: 'Отдельная лицензия на 1 рабочее место, 1 год.',
+        priceDate: '21.04.2026',
+        priceSource: {
+          label: 'Прайс-лист УЦ от 21.04.2026, часть 1',
+          href: 'https://ca.kontur.ru/Files/userfiles/file/instruction/kontur_price.pdf'
+        }
+      },
+      {
+        title: 'КриптоПро CSP 5.0',
+        price: '3 700 ₽',
+        condition: 'Отдельная лицензия на 1 рабочее место, бессрочно.',
+        priceDate: '21.04.2026',
+        priceSource: {
+          label: 'Прайс-лист УЦ от 21.04.2026, часть 1',
+          href: 'https://ca.kontur.ru/Files/userfiles/file/instruction/kontur_price.pdf'
+        }
+      },
+      {
+        title: 'Рутокен Lite',
+        price: '2 250 ₽',
+        priceInfo: {
+          text: 'Для клиентов на территории Москвы и Московской области — 2 750 ₽. Для остальных регионов — 2 250 ₽.',
+          source: {
+            label: 'Прайс-лист ООО «Сертум-Про» от 21.04.2026, часть 1, стр. 24 ↗',
+            href: 'https://ca.kontur.ru/Files/userfiles/file/instruction/kontur_price.pdf'
+          }
+        },
+        condition: 'Защищённый USB-носитель; для подписания нужно программное СКЗИ.',
+        priceDate: '21.04.2026',
+        priceSource: {
+          label: 'Прайс-лист УЦ от 21.04.2026, часть 1',
+          href: 'https://ca.kontur.ru/Files/userfiles/file/instruction/kontur_price.pdf'
+        }
+      },
+      {
+        title: 'Рутокен ЭЦП 3.0',
+        price: '2 950 ₽',
+        condition: 'Криптотокен со встроенным СКЗИ.',
+        priceDate: '21.04.2026',
+        priceSource: {
+          label: 'Прайс-лист УЦ от 21.04.2026, часть 1',
+          href: 'https://ca.kontur.ru/Files/userfiles/file/instruction/kontur_price.pdf'
+        }
+      },
+      {
+        title: 'Рутокен ЭЦП 3.0 NFC',
+        price: '3 900 ₽',
+        condition: 'Мобильное подписание через NFC в совместимых приложениях.',
+        priceDate: '21.04.2026',
+        priceSource: {
+          label: 'Прайс-лист УЦ от 21.04.2026, часть 1',
+          href: 'https://ca.kontur.ru/Files/userfiles/file/instruction/kontur_price.pdf'
+        }
+      }
+    ],
     promotions: [
       {
         label: 'СПЕЦПРЕДЛОЖЕНИЕ',
@@ -3456,6 +3580,102 @@ const kontur = {
     },
     focus: 'Контур объединяет мобильное подписание без токена и через NFC с корпоративным управлением КЭП и МЧД: КЦР и API встраивают выпуск и обслуживание сертификатов в рабочие процессы организаций.'
   },
+  presenceV2: {
+    asOf: '2026-10-26',
+    events: [
+      {
+        eventDate: '2026-10-08',
+        date: '8 окт 2026',
+        tags: ['СПИКЕР'],
+        title: 'Форум «Цифровые решения»',
+        description: 'Контур представил практику мобильного подписания электронных перевозочных документов через «Госключ» и обсудил барьеры применения ЭП в логистике.',
+        source: { label: 'Контур', href: 'https://kontur.ru/press/news/88713-kontur_ot_imperativa_v_primenenii_epd_k_udobstvu_podpisaniya_dokumentov' }
+      },
+      {
+        eventDate: '2026-09-15',
+        date: '15–17 сен 2026',
+        tags: ['СПИКЕР'],
+        title: 'PKI-Форум Россия 2026',
+        description: 'Контур представил доклады о трансграничном признании электронной подписи и долговременном хранении и проверке подписанных документов.',
+        source: { label: 'PKI-Форум', href: 'https://pki-forum.ru/materials' }
+      },
+      {
+        eventDate: '2026-06-10',
+        date: '10 июн 2026',
+        tags: ['ОРГАНИЗАТОР', 'СПИКЕР'],
+        title: 'Конференция «Искусство бизнеса»',
+        description: 'Контур обсудил компрометацию ключей ЭП, ответственность владельцев сертификатов и УЦ, а также меры снижения рисков.',
+        source: { label: 'Контур', href: 'https://kontur.ru/press/news/86375-cifrovoy_perimetr_edo' }
+      }
+    ],
+    reputation: {
+      rating: '≈4,8 / 5',
+      ratingsCount: '4 687 оценок · 3 055 текстовых отзывов',
+      ratingTooltip: 'Средневзвешенный рейтинг 28 независимых наборов Яндекс Карт и 2ГИС, собранных в октябре 2026: 21 адрес в 17 городах. Часть карточек без адреса, даты индексации различаются. Оценки относятся к разным услугам; выборка не охватывает всю сеть.',
+      complaintsState: 'identified',
+      complaintThemes: [
+        {
+          title: 'Поддержка и решение проблем с ЭП',
+          text: 'Задержки поддержки при неработающей ЭП; в отдельных случаях проблему удавалось решить только в офисе.',
+          confirmedEpisodes: 10
+        },
+        {
+          title: 'Мобильная подпись и совместимость',
+          text: 'Жалобы на несовместимость токенов и сертификатов, ошибки настройки и мобильного подписания.',
+          confirmedEpisodes: 8
+        },
+        {
+          title: 'Выдача подписи и оформление',
+          text: 'Сложности записи, согласования требований и получения сертификата или токена.',
+          confirmedEpisodes: 5
+        },
+        {
+          title: 'Стоимость и дополнительные услуги',
+          text: 'Претензии к дополнительным услугам, стоимости носителей и платным условиям мобильного подписания.',
+          confirmedEpisodes: 4
+        }
+      ],
+      research: {
+        workbook: 'Kontur_reputation_reviews_verified_2026-10-26.xlsx',
+        collectedAt: 'октябрь 2026',
+        ratingSets: 28,
+        yandexSets: 12,
+        yandexRatingsCount: 2687,
+        twoGisSets: 16,
+        twoGisRatingsCount: 2000,
+        addresses: 21,
+        cities: 17,
+        weightedRating: 4.77333,
+        negativeEpisodes: 29,
+        complaintCorpus: {
+          yandexAndTwoGis: 20,
+          ruStoreKonturSignature: 9,
+          excludedTheme: { title: 'МЧД и полномочия', confirmedEpisodes: 2 }
+        }
+      }
+    },
+    publicExperts: [
+      {
+        name: 'Дмитрий Покрышкин',
+        position: 'Руководитель направления веб-сервисов для электронной подписи и информационной безопасности · УЦ, КЭП и цифровое подписание.',
+        order: 1,
+        source: { href: 'https://kontur.ru/about/management' }
+      },
+      {
+        name: 'Сергей Лапшин',
+        position: 'Менеджер продукта КЦР Контура · корпоративное управление сертификатами и безопасность ключей ЭП.',
+        order: 2,
+        source: { href: 'https://kontur.ru/press/news/86375-cifrovoy_perimetr_edo' }
+      },
+      {
+        name: 'Иван Быков',
+        position: 'Ведущий эксперт УЦ Контура в сфере электронной подписи · законодательство, КЭП и МЧД.',
+        order: 3,
+        source: { href: 'https://ca.kontur.ru/articles/88680-vypustit_mchd' }
+      }
+    ],
+    analysis: 'Контур представлен в профессиональной повестке безопасности ЭП и цифрового подписания. При высоких оценках центров в изученных отзывах повторяются сложности с технической поддержкой и мобильной подписью. Масштаб этих проблем среди всех клиентов неизвестен.'
+  },
   events: [
     {
       date: 'ИЮН 2026',
@@ -3504,94 +3724,64 @@ const kontur = {
   ],
   methodologyV2: {
     reading: [
-      'События отобраны за 12 месяцев относительно 19 октября 2026 года; даты публикаций используются как рабочие даты изменения, если дата запуска отдельно не подтверждена.',
-      'Выпуск КЭП, использование «Госключа» и продажи МЧД относятся к разным продуктовым сценариям и не суммируются в единый показатель деятельности УЦ.'
+      'Рыночная статистика выпуска КЭП и внутренний продуктовый учёт Контура имеют разный периметр. Их показатели нельзя напрямую сопоставлять или суммировать.'
     ],
     sources: [
-      { name: 'Официальные публикации Контура и Диадока', links: [
-        { label: 'NFC-подписание для сотрудников ↗', href: 'https://kontur.ru/press/news/86553-podpisyvat_dokumenty_na_telefone_s_pomoshchyu_nfc_tokenov' },
-        { label: '«Госключ» через API Диадока ↗', href: 'https://www.diadoc.ru/articles/86081-gosklyuch_v_api_diadoka' },
-        { label: 'Подписание через «Госключ» ↗', href: 'https://www.diadoc.ru/articles/84046-dokumenty_iz_diadoka' },
-        { label: 'Мобильная подпись с КриптоПро ↗', href: 'https://kontur.ru/press/news/85817-udostoveryayushchiy_centr_pri_uchastii_kriptopro' },
-        { label: 'Обновления Контур.Доверенности ↗', href: 'https://kontur.ru/press/news/86334-obnovleniya_v_servisah_kontura' }
-      ] },
-      { name: 'Масштаб Контура', links: [
-        { label: 'Сайт Контура ↗', href: 'https://kontur.ru/about' },
-        { label: 'Сайт УЦ Контура ↗', href: 'https://ca.kontur.ru/systems/obmosreg' },
-        { label: 'Публикация о сети выдачи ↗', href: 'https://kontur.ru/press/news/54820-uc_kontura_vypustil_18_mln_sertifikatov' }
-      ] },
-      { name: 'Официальный сайт и предложение УЦ Контура', links: [
-        { label: 'Главная страница УЦ ↗', href: 'https://ca.kontur.ru/' },
-        { label: 'О центре УЦ ↗', href: 'https://ca.kontur.ru/about' }
-      ] },
-      { name: 'Предложения для клиентских сегментов', links: [
-        { label: 'КЭП для физлиц ↗', href: 'https://ca.kontur.ru/certificate/51' },
-        { label: 'Получение КЭП УЦ ФНС ↗', href: 'https://ca.kontur.ru/certificate/fns' },
-        { label: 'Сертификаты УЦ ФНС ↗', href: 'https://ca.kontur.ru/sc-certificates-fns' }
-      ] },
-      { name: 'Специализированные применения электронной подписи', links: [
-        { label: 'КЭП и МЧД для ЭПД ↗', href: 'https://ca.kontur.ru/articles/83753-elektronnaya_podpis_i_mchd_dlya_podpisaniya_etrn' },
-        { label: 'КЭП и МЧД для грузоперевозчика ↗', href: 'https://ca.kontur.ru/articles/84894-elektronnaya_podpis_i_mchd_dlya_gruzoperevozchika' },
-        { label: 'ЭП для торгов ↗', href: 'https://ca.kontur.ru/articles/elektronnaya-podpis-dlya-torgov' },
-        { label: 'Онлайн-контракт ↗', href: 'https://ca.kontur.ru/systems/onlinecontract' },
-        { label: 'АлкоЕГАИС ↗', href: 'https://ca.kontur.ru/systems/egais' },
-        { label: 'КЭП для кадастровых инженеров ↗', href: 'https://ca.kontur.ru/ep-kadastrovyi-injener' },
-        { label: 'ЭП для адвокатов ↗', href: 'https://ca.kontur.ru/podpis-dlya-advokata' },
-        { label: 'КЭП для главных бухгалтеров ↗', href: 'https://ca.kontur.ru/podpis-dlya-glavbuha' }
-      ] },
-      { name: 'Корпоративный центр регистрации', links: [
-        { label: 'Решения для корпоративных клиентов ↗', href: 'https://ca.kontur.ru/korporativnim-klientam' },
-        { label: 'Выпуск сертификатов сотрудникам ↗', href: 'https://ca.kontur.ru/korporativnim-klientam/vipusk' }
-      ] },
-      { name: 'Функциональность и корпоративный контур', links: [
-        { label: 'Работа с сертификатами организации ↗', href: 'https://support.kontur.ru/ca/80916-rabota_s_sertifikatami_organizacii' },
-        { label: 'Выпуск нового сертификата КЭП ↗', href: 'https://support.kontur.ru/ca/38743-vypusk_novogo_sertifikata_kep' },
-        { label: 'Обновление сертификата КЭП ↗', href: 'https://support.kontur.ru/ca/38744-obnovlenie_sertifikata_kep' },
-        { label: 'API КЦР ↗', href: 'https://ca.kontur.ru/korporativnim-klientam/api' },
-        { label: 'API Контур.Доверенности ↗', href: 'https://kontur.ru/mchd/api' },
-        { label: 'Возможности Контур.Доверенности ↗', href: 'https://support.kontur.ru/mchd/38893-vozmozhnosti_mchd' }
-      ] },
-      { name: 'Клиентские кейсы КЦР', links: [
-        { label: 'Кейсы УЦ Контура ↗', href: 'https://ca.kontur.ru/responses' },
-        { label: 'Hilti Russia ↗', href: 'https://ca.kontur.ru/articles/84710-sokratili_oformlenie_i_poluchenie_sertifikatov' },
-        { label: 'РЖД Бизнес Актив ↗', href: 'https://ca.kontur.ru/articles/84660-dostupen_vypusk_sertifikatov_elektronnyh_podpisey' },
-        { label: 'ООО «СОЛАР СЕКЬЮРИТИ» ↗', href: 'https://ca.kontur.ru/articles/84717-vydavali_kep_na_rabochih_mestah_za_15_minut' },
-        { label: 'Стройтранснефтегаз ↗', href: 'https://ca.kontur.ru/articles/84723-uvelichili_kolichestvo_sertifikatov_ep' }
-      ] },
-      { name: 'Официальные тарифы КЭП Контура', links: [
-        { label: 'КЭП для руководителей и ИП ↗', href: 'https://ca.kontur.ru/certificate/fns' },
-        { label: 'КЭП для сотрудников ↗', href: 'https://ca.kontur.ru/certificate/employees' },
-        { label: 'КЭП для физлиц ↗', href: 'https://ca.kontur.ru/certificate/private' }
-      ] },
-      { name: 'Контур.Доверенность и API', links: [
-        { label: 'Пакеты МЧД ↗', href: 'https://kontur.ru/mchd/price?p=1210' },
-        { label: 'API Контур.Доверенности ↗', href: 'https://kontur.ru/mchd/api' }
-      ] },
-      { name: 'Корпоративный центр регистрации', links: [
-        { label: 'Тарифы и возможности КЦР ↗', href: 'https://ca.kontur.ru/korporativnim-klientam' }
+      { name: 'Внутренний документ «Конкурентный анализ КЭП»', links: [
+        { label: 'Google Sheets ↗', href: 'https://docs.google.com/spreadsheets/d/1DH1GR1PkLCfFp8jVYk-sDcFaSCtdHBwrp1JfqmmMwoE/edit?gid=0#gid=0' }
       ] },
       { name: 'Контур.Крипто', links: [
-        { label: 'Тарифы Контур.Крипто ↗', href: 'https://crypto.kontur.ru/' }
+        { label: 'Контур.Крипто ↗', href: 'https://crypto.kontur.ru/' }
       ] },
-      { name: 'Специальные предложения УЦ', links: [
-        { label: 'Универсальная КЭП и сервисы в подарок ↗', href: 'https://ca.kontur.ru/certificate/158' },
-        { label: 'КЭП + МЧД для главного бухгалтера ↗', href: 'https://ca.kontur.ru/podpis-dlya-glavbuha' },
-        { label: 'КЭП + МЧД: предложение после перехода ↗', href: 'https://kontur-ep.ru/kep-mchd' }
+      { name: 'ФНС России — реестр доверенных лиц УЦ ФНС', links: [
+        { label: 'ФНС России ↗', href: 'https://www.nalog.gov.ru/rn77/related_activities/ucfns/dlucfns/' }
       ] },
-      { name: 'Покупка и продление КЭП', links: [
-        { label: 'Подбор и онлайн-оформление КЭП ↗', href: 'https://support.kontur.ru/ca/86928-podbor_tarifa' },
-        { label: 'Обновление КЭП физлица ↗', href: 'https://support.kontur.ru/ca/38744-obnovlenie_sertifikata_kep' },
-        { label: 'Перевыпуск КЭП ФНС ↗', href: 'https://support.kontur.ru/ca/45132-perevypusk_sertifikata_kep_v_fns' }
+      { name: 'ГИР БО ФНС России — бухгалтерская отчётность', links: [
+        { label: 'СКБ Контур ↗', href: 'https://bo.nalog.gov.ru/organizations-card/3446248' },
+        { label: 'Сертум-Про ↗', href: 'https://bo.nalog.gov.ru/organizations-card/4654206' }
       ] },
-      { name: 'Партнёрские и реферальные продажи', links: [
-        { label: 'Партнёрская программа УЦ ↗', href: 'https://kontur.ru/partnership/online/ca' },
+      { name: 'Официальный сайт УЦ Контура и масштаб компании', links: [
+        { label: 'УЦ Контура ↗', href: 'https://ca.kontur.ru/' },
+        { label: 'О компании ↗', href: 'https://kontur.ru/about' }
+      ] },
+      { name: 'Корпоративный центр регистрации и клиентские кейсы', links: [
+        { label: 'КЦР ↗', href: 'https://ca.kontur.ru/korporativnim-klientam' },
+        { label: 'Корпоративный выпуск ↗', href: 'https://ca.kontur.ru/korporativnim-klientam/vipusk' },
+        { label: 'Клиентские кейсы ↗', href: 'https://ca.kontur.ru/responses' }
+      ] },
+      { name: 'Контур.Доверенность и API', links: [
+        { label: 'Тарифы и пакеты МЧД ↗', href: 'https://kontur.ru/mchd/price?p=1210' },
+        { label: 'API Контур.Доверенности ↗', href: 'https://kontur.ru/mchd/api' },
+        { label: 'API КЦР ↗', href: 'https://ca.kontur.ru/korporativnim-klientam/api' }
+      ] },
+      { name: 'Продукты, тарифы и специальные предложения КЭП', links: [
+        { label: 'КЭП для руководителей и ИП ↗', href: 'https://ca.kontur.ru/certificate/fns' },
+        { label: 'КЭП для сотрудников ↗', href: 'https://ca.kontur.ru/certificate/employees' },
+        { label: 'КЭП для физлиц ↗', href: 'https://ca.kontur.ru/certificate/private' },
+        { label: 'Универсальная КЭП и сервисы ↗', href: 'https://ca.kontur.ru/certificate/158' },
+        { label: 'КЭП и МЧД для главбуха ↗', href: 'https://ca.kontur.ru/podpis-dlya-glavbuha' },
+        { label: 'Прайс-лист УЦ от 21.04.2026 (часть 1) ↗', href: 'https://ca.kontur.ru/Files/userfiles/file/instruction/kontur_price.pdf' },
+        { label: 'Документы УЦ ↗', href: 'https://ca.kontur.ru/about/documents/48' }
+      ] },
+      { name: 'Онлайн-покупка и партнёрские продажи', links: [
+        { label: 'Оформление заказа ↗', href: 'https://support.kontur.ru/ca/86928-podbor_tarifa' },
+        { label: 'Продление КЭП ↗', href: 'https://support.kontur.ru/ca/38744-obnovlenie_sertifikata_kep' },
+        { label: 'Реферальная программа ↗', href: 'https://kontur.ru/partnership/online/ca' },
         { label: 'Официальные представители ↗', href: 'https://kontur.ru/partnership/sclegal' },
-        { label: 'Сервисные центры ↗', href: 'https://support.kontur.ru/partner/38979-etap_2_prisvoenie_koda_partnera' },
-        { label: 'Расчёт реферального вознаграждения в 2026 году ↗', href: 'https://kontur.ru/partnership/blog/85723-pravila_rascheta_voznagrazhdeniya_referalnoy_programmy' }
+        { label: 'Условия вознаграждения ↗', href: 'https://kontur.ru/partnership/blog/85723-pravila_rascheta_voznagrazhdeniya_referalnoy_programmy' }
       ] },
-      { name: 'Внутренняя проверка онлайн-заказа КЭП физлица, 26.10.2026', internal: true },
-      { name: 'Официальные прайс-листы дополнительных услуг', links: [
-        { label: 'Документы и прайс-листы УЦ ↗', href: 'https://ca.kontur.ru/about/documents' }
+      { name: 'Мобильная электронная подпись', links: [
+        { label: 'Подписание без токена ↗', href: 'https://kontur.ru/press/news/85817-udostoveryayushchiy_centr_pri_uchastii_kriptopro' },
+        { label: 'Подписание через NFC ↗', href: 'https://kontur.ru/press/news/86553-podpisyvat_dokumenty_na_telefone_s_pomoshchyu_nfc_tokenov' }
+      ] },
+      { name: 'Профессиональное присутствие Контура', links: [
+        { label: 'Форум «Цифровые решения» ↗', href: 'https://kontur.ru/press/news/88713-kontur_ot_imperativa_v_primenenii_epd_k_udobstvu_podpisaniya_dokumentov' },
+        { label: 'PKI-Форум Россия 2026 ↗', href: 'https://pki-forum.ru/materials' },
+        { label: 'Конференция «Искусство бизнеса» ↗', href: 'https://kontur.ru/press/news/86375-cifrovoy_perimetr_edo' }
+      ] },
+      { name: 'Публичные представители Контура', links: [
+        { label: 'Эксперты Контура ↗', href: 'https://kontur.ru/about/management' },
+        { label: 'Экспертиза по КЭП и МЧД ↗', href: 'https://ca.kontur.ru/articles/88680-vypustit_mchd' }
       ] }
     ]
   }
@@ -3683,12 +3873,55 @@ const styleFor = (column, total = false) => {
     number: 2,
     percent: 3,
     signedPercent: 4,
-    signedNumber: 5
+    signedNumber: 5,
+    integer: 11
   }[column.type] ?? 0;
-  return total ? base + 5 : base;
+  return total && base <= 5 ? base + 5 : base;
 };
 
-function createWorkbook({ sheetName, columns, rows }) {
+const workbookStyles = `<?xml version="1.0" encoding="UTF-8" standalone="yes"?><styleSheet xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main"><numFmts count="1"><numFmt numFmtId="165" formatCode="0.0%"/></numFmts><fonts count="2"><font><sz val="11"/><color rgb="FF20242B"/><name val="Arial"/></font><font><b/><sz val="11"/><color rgb="FFFFFFFF"/><name val="Arial"/></font></fonts><fills count="3"><fill><patternFill patternType="none"/></fill><fill><patternFill patternType="gray125"/></fill><fill><patternFill patternType="solid"><fgColor rgb="FF123955"/><bgColor indexed="64"/></patternFill></fill></fills><borders count="1"><border><left/><right/><top/><bottom/><diagonal/></border></borders><cellStyleXfs count="1"><xf numFmtId="0" fontId="0" fillId="0" borderId="0"/></cellStyleXfs><cellXfs count="12"><xf numFmtId="0" fontId="0" fillId="0" borderId="0" xfId="0"/><xf numFmtId="0" fontId="1" fillId="2" borderId="0" applyFont="1" applyFill="1" applyAlignment="1"><alignment horizontal="center" vertical="center"/></xf><xf numFmtId="3" fontId="0" fillId="0" borderId="0" applyNumberFormat="1"/><xf numFmtId="165" fontId="0" fillId="0" borderId="0" applyNumberFormat="1"/><xf numFmtId="165" fontId="0" fillId="0" borderId="0" applyNumberFormat="1"/><xf numFmtId="3" fontId="0" fillId="0" borderId="0" applyNumberFormat="1"/><xf numFmtId="0" fontId="1" fillId="0" borderId="0" applyFont="1"/><xf numFmtId="3" fontId="1" fillId="0" borderId="0" applyFont="1" applyNumberFormat="1"/><xf numFmtId="165" fontId="1" fillId="0" borderId="0" applyFont="1" applyNumberFormat="1"/><xf numFmtId="165" fontId="1" fillId="0" borderId="0" applyFont="1" applyNumberFormat="1"/><xf numFmtId="3" fontId="1" fillId="0" borderId="0" applyFont="1" applyNumberFormat="1"/><xf numFmtId="1" fontId="0" fillId="0" borderId="0" applyNumberFormat="1"/></cellXfs><cellStyles count="1"><cellStyle name="Обычный" xfId="0" builtinId="0"/></cellStyles><dxfs count="2"><dxf><font><color rgb="FF008A68"/></font></dxf><dxf><font><color rgb="FFBE453E"/></font></dxf></dxfs></styleSheet>`;
+
+function createWorkbook({ sheetName, columns, rows, freezeHeader = true }) {
+  const worksheet = createWorksheet(columns, rows, { freezeHeader });
+
+  return createZip([
+    { name: '[Content_Types].xml', content: '<?xml version="1.0" encoding="UTF-8" standalone="yes"?><Types xmlns="http://schemas.openxmlformats.org/package/2006/content-types"><Default Extension="rels" ContentType="application/vnd.openxmlformats-package.relationships+xml"/><Default Extension="xml" ContentType="application/xml"/><Override PartName="/xl/workbook.xml" ContentType="application/vnd.openxmlformats-officedocument.spreadsheetml.sheet.main+xml"/><Override PartName="/xl/worksheets/sheet1.xml" ContentType="application/vnd.openxmlformats-officedocument.spreadsheetml.worksheet+xml"/><Override PartName="/xl/styles.xml" ContentType="application/vnd.openxmlformats-officedocument.spreadsheetml.styles+xml"/></Types>' },
+    { name: '_rels/.rels', content: '<?xml version="1.0" encoding="UTF-8" standalone="yes"?><Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships"><Relationship Id="rId1" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/officeDocument" Target="xl/workbook.xml"/></Relationships>' },
+    { name: 'xl/workbook.xml', content: `<?xml version="1.0" encoding="UTF-8" standalone="yes"?><workbook xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships"><sheets><sheet name="${xmlEscape(sheetName)}" sheetId="1" r:id="rId1"/></sheets></workbook>` },
+    { name: 'xl/_rels/workbook.xml.rels', content: '<?xml version="1.0" encoding="UTF-8" standalone="yes"?><Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships"><Relationship Id="rId1" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/worksheet" Target="worksheets/sheet1.xml"/><Relationship Id="rId2" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/styles" Target="styles.xml"/></Relationships>' },
+    { name: 'xl/worksheets/sheet1.xml', content: worksheet },
+    { name: 'xl/styles.xml', content: workbookStyles }
+  ]);
+}
+
+function createXlsxBytes({ sheetName, columns, rows, sheets }) {
+  return sheets?.length
+    ? createMultiSheetWorkbook(sheets)
+    : createWorkbook({ sheetName, columns, rows });
+}
+
+function columnWidth(column, rows) {
+  if (!column.autoWidth) return column.width ?? 16;
+  const contentWidth = Math.max(
+    String(column.label ?? '').length,
+    ...rows.map((row) => String(row[column.key] ?? '').length)
+  );
+  return Math.max(column.minWidth ?? 10, Math.min(column.maxWidth ?? 30, contentWidth + 2));
+}
+
+function conditionalFormatting(columns, lastRow) {
+  if (lastRow < 2) return '';
+  let priority = 1;
+  return columns.map((column, index) => {
+    if (column.conditional !== 'signedPercent') return '';
+    const range = `${columnName(index)}2:${columnName(index)}${lastRow}`;
+    const result = `<conditionalFormatting sqref="${range}"><cfRule type="cellIs" dxfId="0" priority="${priority}" operator="greaterThan"><formula>0</formula></cfRule><cfRule type="cellIs" dxfId="1" priority="${priority + 1}" operator="lessThan"><formula>0</formula></cfRule></conditionalFormatting>`;
+    priority += 2;
+    return result;
+  }).join('');
+}
+
+function createWorksheet(columns, rows, { freezeHeader = true } = {}) {
   const header = `<row r="1" ht="24" customHeight="1">${columns.map((column, index) => cell(`${columnName(index)}1`, column.label, 1)).join('')}</row>`;
   const body = rows.map((row, rowIndex) => {
     const currentRow = rowIndex + 2;
@@ -3699,26 +3932,28 @@ function createWorkbook({ sheetName, columns, rows }) {
     )).join('')}</row>`;
   }).join('');
   const lastRow = rows.length + 1;
-  const widths = columns.map((column, index) => `<col min="${index + 1}" max="${index + 1}" width="${column.width ?? 16}" customWidth="1"/>`).join('');
-  const worksheet = `<?xml version="1.0" encoding="UTF-8" standalone="yes"?><worksheet xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main"><dimension ref="A1:${columnName(columns.length - 1)}${lastRow}"/><sheetViews><sheetView workbookViewId="0"><selection activeCell="A1" sqref="A1"/></sheetView></sheetViews><sheetFormatPr defaultRowHeight="18"/><cols>${widths}</cols><sheetData>${header}${body}</sheetData><autoFilter ref="A1:${columnName(columns.length - 1)}${lastRow}"/></worksheet>`;
-  const styles = `<?xml version="1.0" encoding="UTF-8" standalone="yes"?><styleSheet xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main"><numFmts count="4"><numFmt numFmtId="164" formatCode="#\,##0"/><numFmt numFmtId="165" formatCode="0.0%"/><numFmt numFmtId="166" formatCode="+0.0%;-0.0%;0.0%"/><numFmt numFmtId="167" formatCode="+#\,##0;-#\,##0;0"/></numFmts><fonts count="2"><font><sz val="11"/><color rgb="FF20242B"/><name val="Arial"/></font><font><b/><sz val="11"/><color rgb="FFFFFFFF"/><name val="Arial"/></font></fonts><fills count="3"><fill><patternFill patternType="none"/></fill><fill><patternFill patternType="gray125"/></fill><fill><patternFill patternType="solid"><fgColor rgb="FF123955"/><bgColor indexed="64"/></patternFill></fill></fills><borders count="1"><border><left/><right/><top/><bottom/><diagonal/></border></borders><cellStyleXfs count="1"><xf numFmtId="0" fontId="0" fillId="0" borderId="0"/></cellStyleXfs><cellXfs count="11"><xf numFmtId="0" fontId="0" fillId="0" borderId="0" xfId="0"/><xf numFmtId="0" fontId="1" fillId="2" borderId="0" applyFont="1" applyFill="1" applyAlignment="1"><alignment horizontal="center" vertical="center"/></xf><xf numFmtId="164" fontId="0" fillId="0" borderId="0" applyNumberFormat="1"/><xf numFmtId="165" fontId="0" fillId="0" borderId="0" applyNumberFormat="1"/><xf numFmtId="166" fontId="0" fillId="0" borderId="0" applyNumberFormat="1"/><xf numFmtId="167" fontId="0" fillId="0" borderId="0" applyNumberFormat="1"/><xf numFmtId="0" fontId="1" fillId="0" borderId="0" applyFont="1"/><xf numFmtId="164" fontId="1" fillId="0" borderId="0" applyFont="1" applyNumberFormat="1"/><xf numFmtId="165" fontId="1" fillId="0" borderId="0" applyFont="1" applyNumberFormat="1"/><xf numFmtId="166" fontId="1" fillId="0" borderId="0" applyFont="1" applyNumberFormat="1"/><xf numFmtId="167" fontId="1" fillId="0" borderId="0" applyFont="1" applyNumberFormat="1"/></cellXfs><cellStyles count="1"><cellStyle name="Обычный" xfId="0" builtinId="0"/></cellStyles></styleSheet>`;
+  const widths = columns.map((column, index) => `<col min="${index + 1}" max="${index + 1}" width="${columnWidth(column, rows)}" customWidth="1"/>`).join('');
+  const sheetView = freezeHeader
+    ? '<sheetViews><sheetView workbookViewId="0"><pane ySplit="1" topLeftCell="A2" activePane="bottomLeft" state="frozen"/><selection pane="bottomLeft" activeCell="A2" sqref="A2"/></sheetView></sheetViews>'
+    : '<sheetViews><sheetView workbookViewId="0"><selection activeCell="A1" sqref="A1"/></sheetView></sheetViews>';
+  return `<?xml version="1.0" encoding="UTF-8" standalone="yes"?><worksheet xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main"><dimension ref="A1:${columnName(columns.length - 1)}${lastRow}"/>${sheetView}<sheetFormatPr defaultRowHeight="18"/><cols>${widths}</cols><sheetData>${header}${body}</sheetData><autoFilter ref="A1:${columnName(columns.length - 1)}${lastRow}"/>${conditionalFormatting(columns, lastRow)}</worksheet>`;
+}
 
+function createMultiSheetWorkbook(sheets) {
+  const sheetNodes = sheets.map((sheet, index) => `<sheet name="${xmlEscape(sheet.sheetName)}" sheetId="${index + 1}" r:id="rId${index + 1}"/>`).join('');
+  const worksheetRels = sheets.map((sheet, index) => `<Relationship Id="rId${index + 1}" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/worksheet" Target="worksheets/sheet${index + 1}.xml"/>`).join('');
   return createZip([
-    { name: '[Content_Types].xml', content: '<?xml version="1.0" encoding="UTF-8" standalone="yes"?><Types xmlns="http://schemas.openxmlformats.org/package/2006/content-types"><Default Extension="rels" ContentType="application/vnd.openxmlformats-package.relationships+xml"/><Default Extension="xml" ContentType="application/xml"/><Override PartName="/xl/workbook.xml" ContentType="application/vnd.openxmlformats-officedocument.spreadsheetml.sheet.main+xml"/><Override PartName="/xl/worksheets/sheet1.xml" ContentType="application/vnd.openxmlformats-officedocument.spreadsheetml.worksheet+xml"/><Override PartName="/xl/styles.xml" ContentType="application/vnd.openxmlformats-officedocument.spreadsheetml.styles+xml"/></Types>' },
+    { name: '[Content_Types].xml', content: `<?xml version="1.0" encoding="UTF-8" standalone="yes"?><Types xmlns="http://schemas.openxmlformats.org/package/2006/content-types"><Default Extension="rels" ContentType="application/vnd.openxmlformats-package.relationships+xml"/><Default Extension="xml" ContentType="application/xml"/><Override PartName="/xl/workbook.xml" ContentType="application/vnd.openxmlformats-officedocument.spreadsheetml.sheet.main+xml"/><Override PartName="/xl/styles.xml" ContentType="application/vnd.openxmlformats-officedocument.spreadsheetml.styles+xml"/>${sheets.map((sheet, index) => `<Override PartName="/xl/worksheets/sheet${index + 1}.xml" ContentType="application/vnd.openxmlformats-officedocument.spreadsheetml.worksheet+xml"/>`).join('')}</Types>` },
     { name: '_rels/.rels', content: '<?xml version="1.0" encoding="UTF-8" standalone="yes"?><Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships"><Relationship Id="rId1" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/officeDocument" Target="xl/workbook.xml"/></Relationships>' },
-    { name: 'xl/workbook.xml', content: `<?xml version="1.0" encoding="UTF-8" standalone="yes"?><workbook xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships"><sheets><sheet name="${xmlEscape(sheetName)}" sheetId="1" r:id="rId1"/></sheets></workbook>` },
-    { name: 'xl/_rels/workbook.xml.rels', content: '<?xml version="1.0" encoding="UTF-8" standalone="yes"?><Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships"><Relationship Id="rId1" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/worksheet" Target="worksheets/sheet1.xml"/><Relationship Id="rId2" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/styles" Target="styles.xml"/></Relationships>' },
-    { name: 'xl/worksheets/sheet1.xml', content: worksheet },
-    { name: 'xl/styles.xml', content: styles }
+    { name: 'xl/workbook.xml', content: `<?xml version="1.0" encoding="UTF-8" standalone="yes"?><workbook xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships"><sheets>${sheetNodes}</sheets></workbook>` },
+    { name: 'xl/_rels/workbook.xml.rels', content: `<?xml version="1.0" encoding="UTF-8" standalone="yes"?><Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships">${worksheetRels}<Relationship Id="rId${sheets.length + 1}" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/styles" Target="styles.xml"/></Relationships>` },
+    ...sheets.map((sheet, index) => ({ name: `xl/worksheets/sheet${index + 1}.xml`, content: createWorksheet(sheet.columns, sheet.rows, sheet) })),
+    { name: 'xl/styles.xml', content: workbookStyles }
   ]);
 }
 
-function createXlsxBytes({ sheetName, columns, rows }) {
-  return createWorkbook({ sheetName, columns, rows });
-}
-
-function downloadXlsx({ filename, sheetName, columns, rows }) {
-  const workbook = createXlsxBytes({ sheetName, columns, rows });
+function downloadXlsx({ filename, sheetName, columns, rows, sheets }) {
+  const workbook = createXlsxBytes({ sheetName, columns, rows, sheets });
   const blob = new Blob([workbook], { type: 'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet' });
   const url = URL.createObjectURL(blob);
   const link = document.createElement('a');
@@ -3735,6 +3970,8 @@ const esc = (value = '') => String(value).replace(/[&<>"']/g, (char) => ({ '&': 
 const linkTo = (item, label = item.name) => item.href ? `<a href="${esc(item.href)}">${esc(label)}</a>` : esc(label);
 let activeRankingMode = 'all';
 let activeFinancialMetric = 'revenue';
+let activeKonturCategoryYear;
+let activeKonturCategoryMode = 'quarters';
 
 // The Market navigation is the public entry point for competitor profiles.
 // Keep incomplete legacy profiles out of every Market navigation surface until
@@ -3746,6 +3983,12 @@ const publishedCompetitors = () => competitorList.filter((item) => (
 function competitorMenu() {
   const menuItems = publishedCompetitors();
   return `<details class="nav-menu"><summary>Конкуренты</summary><div>${menuItems.map((item) => `<a href="#competitor/${item.slug}">${esc(item.shortName)}</a>`).join('')}</div></details>`;
+}
+
+function closeCompetitorMenus(except = null) {
+  document.querySelectorAll('.nav-menu[open]').forEach((menu) => {
+    if (menu !== except) menu.removeAttribute('open');
+  });
 }
 
 function layout(content, current) {
@@ -4172,7 +4415,12 @@ function marketSignalRows(signals) {
 function renderMarket() {
   activeRankingMode = 'all';
   activeFinancialMetric = 'revenue';
-  const heroCards = market.hero.cards.map((card) => `<article class="hero-card ${esc(card.id)}"><div><h2>${textWithInfo(card.title, card.info ? info(card.info) : '')}</h2>${card.subtitle ? `<p class="hero-card-subtitle">${esc(card.subtitle)}</p>` : ''}</div><div class="hero-card-metrics"><p><strong>${esc(card.volume)}</strong> <span>${esc(card.unit)}</span></p><b>${esc(card.growth)}</b></div>${card.share ? `<p class="hero-card-share">${esc(card.share)}</p>` : ''}${card.shares ? `<ul>${card.shares.map((share) => `<li>${esc(share)}</li>`).join('')}</ul>` : ''}</article>`).join('');
+  const heroCards = market.hero.cards.map((card) => {
+    const content = `<div><h2>${textWithInfo(card.title, card.info ? info(card.info) : '')}</h2>${card.subtitle ? `<p class="hero-card-subtitle">${esc(card.subtitle)}</p>` : ''}</div><div class="hero-card-metrics"><p><strong>${esc(card.volume)}</strong> <span>${esc(card.unit)}</span></p><b>${esc(card.growth)}</b></div>${card.share ? `<p class="hero-card-share">${esc(card.share)}</p>` : ''}${card.shares ? `<ul>${card.shares.map((share) => `<li>${esc(share)}</li>`).join('')}</ul>` : ''}`;
+    return card.href
+      ? `<a class="hero-card ${esc(card.id)}" href="${esc(card.href)}">${content}</a>`
+      : `<article class="hero-card ${esc(card.id)}">${content}</article>`;
+  }).join('');
 
   const structureBars = ['previous', 'current'].map((period) => `<article class="market-share-row"><div class="share-period"><b>${esc(market.period[period])}</b></div><div class="share-bar" aria-label="Структура рынка за ${esc(market.period[period])}">${market.structure.segments.map((segment) => `<div class="segment ${esc(segment.id)}" style="width:${segment[period].share}%"><span>${String(segment[period].share).replace('.', ',')}%</span></div>`).join('')}</div><div class="share-legend">${market.structure.segments.map((segment) => `<p><i class="${esc(segment.id)}"></i><span>${textWithInfo(segment.name, segment.info ? info(segment.info) : '')}</span><b>${esc(segment[period].volume)}${period === 'current' ? ` · ${esc(segment.growth)}` : ''}</b>${period === 'current' ? `<em>${esc(segment.change)}</em>` : ''}</p>`).join('')}</div></article>`).join('');
 
@@ -4251,6 +4499,15 @@ function formatAddonCount(count) {
   return `${count} ${word}`;
 }
 
+function renderAddonPrice(item) {
+  const tooltip = !item.priceInfo
+    ? ''
+    : typeof item.priceInfo === 'string'
+      ? info(item.priceInfo, `Уточнение цены «${item.title}»`)
+      : infoWithSource(item.priceInfo.text, item.priceInfo.source, `Уточнение цены «${item.title}»`);
+  return inlineInfo(esc(item.price), tooltip);
+}
+
 function renderProductsV2(competitor, className = '') {
   const data = competitor.productsV2;
   const baseOffers = data.baseOffers ?? [];
@@ -4275,7 +4532,7 @@ function renderProductsV2(competitor, className = '') {
   const addons = data.addons?.length ? `
     <div class="product-addons"><h3 class="competitor-subheading product-subheading">${textWithInfo(data.addonsTitle ?? 'Дополнения к КЭП', data.addonsInfo ? infoWithEmbeddedSource(data.addonsInfo, 'Условия стоимости носителей') : '')}</h3>
       <div class="product-addons-summary"><p>${esc(addonsSummary)}</p><button class="secondary-action inline-disclosure" type="button" data-product-addons-toggle="${esc(addonsKey)}">Подробнее ↓</button></div>
-      <div class="table-wrap product-addon-table product-addon-panel" data-product-addons-panel="${esc(addonsKey)}" hidden><table><thead><tr><th>Позиция</th><th>Цена</th><th>Условие</th></tr></thead><tbody>${data.addons.map((item) => `<tr><td>${esc(item.title)}</td><td>${esc(item.price)}</td><td>${esc(item.condition)}</td></tr>`).join('')}</tbody></table>${data.addonsTableNote ? `<p class="product-addon-note">${esc(data.addonsTableNote)}</p>` : ''}</div>
+      <div class="table-wrap product-addon-table product-addon-panel" data-product-addons-panel="${esc(addonsKey)}" hidden><table><thead><tr><th>Позиция</th><th>Цена</th><th>Условие</th></tr></thead><tbody>${data.addons.map((item) => `<tr><td>${textWithInfo(item.title, item.source ? infoWithSource('Стоимость и условия позиции опубликованы на официальной странице.', item.source, `Источник «${item.title}»`) : '')}</td><td>${renderAddonPrice(item)}</td><td>${esc(item.condition)}</td></tr>`).join('')}</tbody></table>${data.addonsTableNote ? `<p class="product-addon-note">${esc(data.addonsTableNote)}</p>` : ''}</div>
     </div>` : '';
   const promotions = data.promotions?.length ? `
     <h3 class="competitor-subheading product-subheading">Акции и специальные предложения</h3>
@@ -4447,7 +4704,10 @@ function renderReputation(competitor) {
 function renderPresenceV2(competitor, className = '') {
   const data = competitor.presenceV2 ?? {};
   const reputation = data.reputation ?? {};
-  const renderEvent = (item) => `<article class="presence-event"><div><time>${esc(item.date)}</time>${item.status ? `<span class="status-conditional">${esc(item.status)}</span>` : ''}</div><h4>${esc(item.title)}</h4><p>${esc(item.description)}</p>${item.source ? `<a class="presence-event-source" href="${esc(item.source.href)}" target="_blank" rel="noreferrer">${esc(item.source.label ?? 'Источник')} ↗</a>` : ''}</article>`;
+  const renderEvent = (item) => {
+    const tags = item.tags?.length ? item.tags.slice(0, 2) : (item.status ? [item.status] : []);
+    return `<article class="presence-event"><div><time>${esc(item.date)}</time>${tags.map((tag) => `<span class="status-conditional">${esc(tag)}</span>`).join('')}</div><h4>${esc(item.title)}</h4><p>${esc(item.description)}</p>${item.source ? `<a class="presence-event-source" href="${esc(item.source.href)}" target="_blank" rel="noreferrer">${esc(item.source.label ?? 'Источник')} ↗</a>` : ''}</article>`;
+  };
   const renderExpert = (item) => `<article><strong>${esc(item.name)}</strong><p>${esc(item.position)}</p></article>`;
   const asOf = data.asOf ? new Date(`${data.asOf}T00:00:00`) : new Date();
   asOf.setHours(0, 0, 0, 0);
@@ -4472,9 +4732,7 @@ function renderPresenceV2(competitor, className = '') {
       if (aFuture !== bFuture) return aFuture ? -1 : 1;
       return aFuture ? aDate - bDate : bDate - aDate;
     });
-  const visibleEvents = data.showAllEvents ? eventItems : eventItems.slice(0, 2);
-  const extraEvents = data.showAllEvents ? [] : eventItems.slice(2);
-  const events = `${visibleEvents.map(renderEvent).join('')}${extraEvents.length ? `<div class="presence-more" data-presence-more="events" hidden>${extraEvents.map(renderEvent).join('')}</div><button class="secondary-action inline-disclosure presence-more-toggle" type="button" data-presence-more-toggle="events" data-presence-more-count="${eventItems.length}">Показать еще ↓</button>` : ''}`;
+  const events = eventItems.map(renderEvent).join('');
   const expertItems = (data.publicExperts ?? []).slice().sort((a, b) => (a.order ?? 0) - (b.order ?? 0));
   const experts = expertItems.map(renderExpert).join('');
   const expertCount = Math.max(1, Math.min(expertItems.length, 4));
@@ -4577,21 +4835,235 @@ function renderCompetitorMarketPositionV2(competitor) {
   return section('РЫНОЧНАЯ ПОЗИЦИЯ', 'Масштаб и динамика', `<div class="competitor-period">Сравнение: ${esc(data.period)}</div><div class="competitor-kpi-grid">${kpisMarkup}</div><div class="competitor-growth"><h3>Темпы роста выпуска</h3><div class="growth-chart">${growthMarkup}</div></div>${renderRadarAnalysis(data.conclusion)}<h3 class="competitor-subheading">Другие показатели масштаба</h3><div class="competitor-scale-grid competitor-scale-grid-${scaleCount}">${scaleMarkup}</div>`);
 }
 
-function renderKonturCategories(data) {
-  const maxValue = Math.max(...data.series.flatMap((series) => series.values));
-  const legend = data.series.map((series) => `<p><i class="${esc(series.id)}"></i><b>${esc(series.label)}</b></p>`).join('');
-  const quarters = data.periods.map((period, periodIndex) => {
+function konturCategoryYearData(data, year) {
+  return data.years.find((item) => item.year === Number(year));
+}
+
+function hasKonturCategoryValues(data, quarter) {
+  return data.series.every((series) => Number.isFinite(quarter?.[series.id]));
+}
+
+function konturCategoryQuarters(data, year) {
+  const source = konturCategoryYearData(data, year)?.quarters ?? [];
+  const byQuarter = new Map(source.map((item) => [item.quarter, item]));
+  const result = [];
+  for (let quarter = 1; quarter <= 4; quarter += 1) {
+    const item = byQuarter.get(quarter);
+    if (!hasKonturCategoryValues(data, item)) break;
+    result.push(item);
+  }
+  return result;
+}
+
+function konturCategoryYoY(current, previous) {
+  return Number.isFinite(current) && Number.isFinite(previous) && previous !== 0 ? current / previous - 1 : null;
+}
+
+function konturCategoryPeriodLabel(year, quarterCount) {
+  const labels = ['Январь–март', 'Январь–июнь', 'Январь–сентябрь', 'Январь–декабрь'];
+  return quarterCount ? `${labels[quarterCount - 1]} ${year}` : `${year}`;
+}
+
+function konturCategorySummary(data, year) {
+  const quarters = konturCategoryQuarters(data, year);
+  const previousYear = Number(year) - 1;
+  const previous = konturCategoryQuarters(data, previousYear);
+  const previousByQuarter = new Map(previous.map((item) => [item.quarter, item]));
+  const values = Object.fromEntries(data.series.map((series) => [series.id, quarters.reduce((sum, item) => sum + item[series.id], 0)]));
+  const previousValues = Object.fromEntries(data.series.map((series) => {
+    const matching = quarters.map((item) => previousByQuarter.get(item.quarter));
+    const hasComparable = matching.length === quarters.length && matching.every((item) => hasKonturCategoryValues(data, item));
+    return [series.id, hasComparable ? matching.reduce((sum, item) => sum + item[series.id], 0) : null];
+  }));
+  const total = Object.values(values).reduce((sum, value) => sum + value, 0);
+  const previousTotal = Object.values(previousValues).every(Number.isFinite)
+    ? Object.values(previousValues).reduce((sum, value) => sum + value, 0)
+    : null;
+  return {
+    year: Number(year),
+    previousYear,
+    quarters,
+    previousByQuarter,
+    period: konturCategoryPeriodLabel(year, quarters.length),
+    previousPeriod: previousTotal === null ? null : konturCategoryPeriodLabel(previousYear, quarters.length),
+    values,
+    previousValues,
+    total,
+    previousTotal
+  };
+}
+
+function formatKonturCategoryYoY(value) {
+  if (!Number.isFinite(value)) return null;
+  const percent = `${Math.abs(value * 100).toFixed(1).replace('.', ',')}%`;
+  if (value > 0.00005) return { tone: 'positive', text: `▲ +${percent}` };
+  if (value < -0.00005) return { tone: 'negative', text: `▼ −${percent}` };
+  return { tone: 'neutral', text: '0,0%' };
+}
+
+function formatKonturCategoryAbsolutePercent(value) {
+  return `${Math.abs(value * 100).toFixed(1).replace('.', ',')}%`;
+}
+
+function renderKonturCategoryChange(value) {
+  const display = formatKonturCategoryYoY(value);
+  return display ? `<span class="kontur-category-change is-${display.tone}">${esc(display.text)}</span>` : '';
+}
+
+function konturCategoryCaption(summary, mode) {
+  const comparison = summary.previousTotal === null ? `${summary.year}` : `${summary.year} к ${summary.previousYear}`;
+  return `${mode === 'years' ? 'Накопительная' : 'Поквартальная'} динамика · ${comparison}`;
+}
+
+function renderKonturCategoryQuarterChart(data, summary) {
+  const values = summary.quarters.flatMap((quarter) => data.series.map((series) => quarter[series.id]));
+  const maxValue = Math.max(...values, 1);
+  const quarters = summary.quarters.map((quarter) => {
+    const priorQuarter = summary.previousByQuarter.get(quarter.quarter);
     const bars = data.series.map((series) => {
-      const value = series.values[periodIndex];
-      const height = Math.max(12, value / maxValue * 100);
-      return `<div class="kontur-category-bar ${esc(series.id)}" title="${esc(series.label)} — ${value.toLocaleString('ru-RU')}"><b>${value.toLocaleString('ru-RU')}</b><i style="height:${height}%"></i></div>`;
+      const value = quarter[series.id];
+      const height = value / maxValue * 100;
+      return `<div class="kontur-category-bar ${esc(series.id)}" style="--kontur-category-bar-height:${height}%" title="${esc(series.label)} — ${value.toLocaleString('ru-RU')}"><div class="kontur-category-bar-plot"><b>${value.toLocaleString('ru-RU')}</b><i></i></div></div>`;
     }).join('');
-    const changes = periodIndex === 0
-      ? '<p class="kontur-category-base">База сравнения</p>'
-      : `<div class="kontur-category-changes">${data.series.map((series) => `<p><span>${esc(series.label.replace('КЭП ', ''))}</span><b>${esc(series.changes[periodIndex])}</b></p>`).join('')}</div>`;
-    return `<article class="kontur-category-period"><div class="kontur-category-bars">${bars}</div><h4>${esc(period)}</h4>${changes}</article>`;
+    const changes = data.series.map((series) => renderKonturCategoryChange(konturCategoryYoY(quarter[series.id], priorQuarter?.[series.id]))).join('');
+    return `<article class="kontur-category-period"><div class="kontur-category-bars">${bars}</div><h4>${['I', 'II', 'III', 'IV'][quarter.quarter - 1]} кв. ${summary.year}</h4><div class="kontur-category-changes">${changes}</div></article>`;
   }).join('');
-  return `<div class="kontur-category-heading"><h3 class="competitor-subheading">${textWithInfo(data.title, info(data.tooltip, data.title), 'title-info-tail')}</h3><p>${esc(data.caption)}</p></div><div class="kontur-category-legend">${legend}</div><div class="kontur-category-chart" role="img" aria-label="Поквартальная динамика КЭП физлиц и КЭП ФНС за 2026 год">${quarters}</div><p class="kontur-category-source">${esc(data.sourceNote)}</p>${renderRadarAnalysis(data.conclusion)}`;
+  return `<div class="kontur-category-chart" role="img" aria-label="Поквартальная динамика КЭП физлиц и КЭП ФНС за ${summary.year} год">${quarters}</div>`;
+}
+
+function renderKonturCategoryYearChart(data, summary) {
+  const categoryValues = data.series.flatMap((series) => [summary.values[series.id], summary.previousValues[series.id]].filter(Number.isFinite));
+  const maxValue = Math.max(...categoryValues, 1);
+  const groups = data.series.map((series) => {
+    const current = summary.values[series.id];
+    const previous = summary.previousValues[series.id];
+    const priorBar = Number.isFinite(previous)
+      ? `<div class="kontur-category-bar ${esc(series.id)} is-previous has-year" style="--kontur-category-bar-height:${previous / maxValue * 100}%" title="${summary.previousYear}: ${previous.toLocaleString('ru-RU')}"><div class="kontur-category-bar-plot"><b>${previous.toLocaleString('ru-RU')}</b><i></i></div><small>${summary.previousYear}</small></div>`
+      : '';
+    return `<article class="kontur-category-year-group"><div class="kontur-category-bars"><i class="kontur-category-zero-line" aria-hidden="true"></i>${priorBar}<div class="kontur-category-bar ${esc(series.id)} has-year" style="--kontur-category-bar-height:${current / maxValue * 100}%" title="${summary.year}: ${current.toLocaleString('ru-RU')}"><div class="kontur-category-bar-plot"><b>${current.toLocaleString('ru-RU')}</b><i></i></div><small>${summary.year}</small></div></div><h4>${esc(series.label)}</h4>${renderKonturCategoryChange(konturCategoryYoY(current, previous))}</article>`;
+  }).join('');
+  const comparison = summary.previousPeriod
+    ? `${summary.previousPeriod} → ${summary.period}`
+    : summary.period;
+  return `<p class="kontur-category-year-comparison">${esc(comparison)}</p><div class="kontur-category-chart kontur-category-chart-years" role="img" aria-label="Накопительная динамика КЭП физлиц и КЭП ФНС за ${summary.year} год">${groups}</div>`;
+}
+
+function konturCategoryQuarterAnalysis(data, summary) {
+  const latest = summary.quarters.at(-1);
+  const previous = latest ? summary.previousByQuarter.get(latest.quarter) : null;
+  const individualChange = konturCategoryYoY(latest?.individuals, previous?.individuals);
+  const fnsChange = konturCategoryYoY(latest?.fns, previous?.fns);
+  if (![individualChange, fnsChange].every(Number.isFinite)) return '';
+  const latestQuarter = ['I', 'II', 'III', 'IV'][latest.quarter - 1];
+  const earlierFnsChanges = summary.quarters.slice(0, -1).map((quarter) => konturCategoryYoY(quarter.fns, summary.previousByQuarter.get(quarter.quarter)?.fns)).filter(Number.isFinite);
+  const priorIndividualChange = summary.quarters.length > 1
+    ? konturCategoryYoY(summary.quarters.at(-2).individuals, summary.previousByQuarter.get(summary.quarters.at(-2).quarter)?.individuals)
+    : null;
+  const individualText = individualChange > 0 && Number.isFinite(priorIndividualChange) && individualChange > priorIndividualChange
+    ? `рост КЭП физлиц ускорился до ${formatKonturCategoryAbsolutePercent(individualChange)} год к году`
+    : `динамика КЭП физлиц составила ${formatKonturCategoryYoY(individualChange).text}`;
+  const fnsRecovered = fnsChange > 0 && earlierFnsChanges.length > 0 && earlierFnsChanges.every((value) => value < 0);
+  const fnsText = fnsRecovered
+    ? `КЭП ФНС перешли к росту (${formatKonturCategoryYoY(fnsChange).text.slice(2)}) после снижения в ${earlierFnsChanges.length === 2 ? 'первых двух кварталах' : 'предыдущих кварталах'}`
+    : `динамика КЭП ФНС составила ${formatKonturCategoryYoY(fnsChange).text}`;
+  return `В ${latestQuarter} квартале ${summary.year} года ${individualText}, а ${fnsText}.`;
+}
+
+function konturCategoryYearAnalysis(data, summary) {
+  const totalChange = konturCategoryYoY(summary.total, summary.previousTotal);
+  const individualChange = konturCategoryYoY(summary.values.individuals, summary.previousValues.individuals);
+  const fnsChange = konturCategoryYoY(summary.values.fns, summary.previousValues.fns);
+  if (![totalChange, individualChange, fnsChange].every(Number.isFinite)) return '';
+  const totalVerb = totalChange >= 0 ? 'выросло' : 'снизилось';
+  const drivers = individualChange >= 0 && fnsChange < 0
+    ? `Рост обеспечили КЭП физлиц (${formatKonturCategoryYoY(individualChange).text}), тогда как количество КЭП ФНС снизилось на ${formatKonturCategoryAbsolutePercent(fnsChange)}.`
+    : `КЭП физлиц изменились на ${formatKonturCategoryYoY(individualChange).text}, КЭП ФНС — на ${formatKonturCategoryYoY(fnsChange).text}.`;
+  return `За ${summary.period.toLowerCase()} года суммарное количество КЭП ${totalVerb} на ${formatKonturCategoryAbsolutePercent(totalChange)} год к году. ${drivers}`;
+}
+
+function konturCategoryAnalysis(data, summary, mode) {
+  return mode === 'years'
+    ? konturCategoryYearAnalysis(data, summary)
+    : konturCategoryQuarterAnalysis(data, summary);
+}
+
+function konturCategoryExportRows(data) {
+  const years = [...data.years].sort((a, b) => a.year - b.year);
+  const quarterly = [];
+  const cumulative = [];
+  years.forEach(({ year }) => {
+    const quarters = konturCategoryQuarters(data, year);
+    const previousByQuarter = new Map(konturCategoryQuarters(data, year - 1).map((item) => [item.quarter, item]));
+    quarters.forEach((quarter, index) => {
+      const previous = previousByQuarter.get(quarter.quarter);
+      quarterly.push({
+        year,
+        quarter: `Q${quarter.quarter}`,
+        individuals: quarter.individuals,
+        fns: quarter.fns,
+        individualsYoy: konturCategoryYoY(quarter.individuals, previous?.individuals),
+        fnsYoy: konturCategoryYoY(quarter.fns, previous?.fns)
+      });
+
+      const currentToDate = quarters.slice(0, index + 1);
+      const matchingPrevious = currentToDate.map((item) => previousByQuarter.get(item.quarter));
+      const comparable = matchingPrevious.length === currentToDate.length && matchingPrevious.every((item) => hasKonturCategoryValues(data, item));
+      const individuals = currentToDate.reduce((sum, item) => sum + item.individuals, 0);
+      const fns = currentToDate.reduce((sum, item) => sum + item.fns, 0);
+      const previousIndividuals = comparable ? matchingPrevious.reduce((sum, item) => sum + item.individuals, 0) : null;
+      const previousFns = comparable ? matchingPrevious.reduce((sum, item) => sum + item.fns, 0) : null;
+      const total = individuals + fns;
+      const previousTotal = Number.isFinite(previousIndividuals) && Number.isFinite(previousFns)
+        ? previousIndividuals + previousFns
+        : null;
+      cumulative.push({
+        year,
+        period: konturCategoryPeriodLabel(year, index + 1),
+        individuals,
+        fns,
+        total,
+        individualsYoy: konturCategoryYoY(individuals, previousIndividuals),
+        fnsYoy: konturCategoryYoY(fns, previousFns),
+        totalYoy: konturCategoryYoY(total, previousTotal)
+      });
+    });
+  });
+  return { quarterly, cumulative };
+}
+
+function downloadKonturCategories(data) {
+  const rows = konturCategoryExportRows(data);
+  downloadXlsx({
+    filename: 'Контур_КЭП_по_категориям.xlsx',
+    sheets: [
+      { sheetName: 'По кварталам', columns: [{ key: 'year', label: 'Год', type: 'integer', autoWidth: true }, { key: 'quarter', label: 'Квартал', type: 'text', autoWidth: true }, { key: 'individuals', label: 'КЭП физлиц', type: 'number', autoWidth: true }, { key: 'fns', label: 'КЭП ФНС', type: 'number', autoWidth: true }, { key: 'individualsYoy', label: 'YoY КЭП физлиц', type: 'signedPercent', conditional: 'signedPercent', autoWidth: true }, { key: 'fnsYoy', label: 'YoY КЭП ФНС', type: 'signedPercent', conditional: 'signedPercent', autoWidth: true }], rows: rows.quarterly },
+      { sheetName: 'По годам', columns: [{ key: 'year', label: 'Год', type: 'integer', autoWidth: true }, { key: 'period', label: 'Период', type: 'text', autoWidth: true }, { key: 'individuals', label: 'КЭП физлиц', type: 'number', autoWidth: true }, { key: 'fns', label: 'КЭП ФНС', type: 'number', autoWidth: true }, { key: 'total', label: 'Всего КЭП', type: 'number', autoWidth: true }, { key: 'individualsYoy', label: 'YoY КЭП физлиц', type: 'signedPercent', conditional: 'signedPercent', autoWidth: true }, { key: 'fnsYoy', label: 'YoY КЭП ФНС', type: 'signedPercent', conditional: 'signedPercent', autoWidth: true }, { key: 'totalYoy', label: 'YoY всего', type: 'signedPercent', conditional: 'signedPercent', autoWidth: true }], rows: rows.cumulative }
+    ]
+  });
+}
+
+function renderKonturCategoriesContent(data) {
+  const availableYears = [...data.years].map((item) => item.year).sort((a, b) => a - b);
+  if (!availableYears.includes(activeKonturCategoryYear)) activeKonturCategoryYear = data.defaultYear ?? availableYears.at(-1);
+  const summary = konturCategorySummary(data, activeKonturCategoryYear);
+  const mode = activeKonturCategoryMode;
+  const legend = data.series.map((series) => `<p><i class="${esc(series.id)}"></i><b>${esc(series.label)}</b></p>`).join('');
+  const chart = mode === 'years'
+    ? renderKonturCategoryYearChart(data, summary)
+    : renderKonturCategoryQuarterChart(data, summary);
+  const noComparison = summary.previousTotal === null
+    ? '<p class="kontur-category-no-comparison">Данные предыдущего года для сравнения отсутствуют.</p>'
+    : '';
+  return `<div class="kontur-category-heading"><div><h3 class="competitor-subheading">${textWithInfo(data.title, info(data.tooltip, data.title), 'title-info-tail')}</h3><p>${esc(konturCategoryCaption(summary, mode))}</p></div><label class="kontur-category-year-label">Год<select data-kontur-category-year aria-label="Год для КЭП по категориям">${availableYears.map((year) => `<option value="${year}"${year === summary.year ? ' selected' : ''}>${year}</option>`).join('')}</select></label></div><div class="kontur-category-toolbar"><div class="ranking-tabs" role="group" aria-label="Режим отображения КЭП по категориям"><button class="${mode === 'quarters' ? 'active' : ''}" type="button" data-kontur-category-mode="quarters">По кварталам</button><button class="${mode === 'years' ? 'active' : ''}" type="button" data-kontur-category-mode="years">По годам</button></div><button class="ranking-download" type="button" data-kontur-category-download>Скачать XLSX ↓</button></div><div class="kontur-category-legend">${legend}</div>${chart}${noComparison}<p class="kontur-category-source">${esc(data.sourceNote)}</p>${renderRadarAnalysis(konturCategoryAnalysis(data, summary, mode))}`;
+}
+
+function renderKonturCategories(data) {
+  return `<div class="kontur-categories" data-kontur-categories>${renderKonturCategoriesContent(data)}</div>`;
+}
+
+function refreshKonturCategories() {
+  const root = document.querySelector('[data-kontur-categories]');
+  if (root) root.innerHTML = renderKonturCategoriesContent(kontur.marketComparison.categories);
 }
 
 function renderKonturMarketPosition() {
@@ -4617,6 +5089,7 @@ function renderKontur() {
     ${renderSales(kontur)}
     ${renderJourneyV2(kontur, 'competitor-zone competitor-zone-journey')}
     ${renderFunctionalityV2(kontur, 'competitor-zone competitor-zone-functionality')}
+    ${renderPresenceV2(kontur, 'competitor-zone competitor-zone-presence')}
     ${competitorMethodologyFold(kontur)}
   </div>`, 'kontur');
 }
@@ -4739,6 +5212,10 @@ function methodology() {
 }
 
 function renderCompactMethodology(data) {
+  const renderMethodologyLink = (link) => {
+    const label = String(link.label ?? link.name ?? '').replace(/\s*↗$/u, '');
+    return `<a href="${esc(link.href)}" target="_blank" rel="noreferrer">${esc(label)}&nbsp;<span class="source-arrow">↗</span></a>`;
+  };
   const sourceRows = (data.sources ?? [])
     .filter((source) => source.links?.length > 0 || source.documents?.length > 0 || source.internal)
     .map((source) => {
@@ -4750,9 +5227,9 @@ function renderCompactMethodology(data) {
       }
       if (source.links.length === 1) {
         const link = source.links[0];
-        return `<div class="method-source-row"><strong><a href="${esc(link.href)}" target="_blank" rel="noreferrer">${esc(source.name)} <span class="source-arrow">↗</span></a></strong></div>`;
+        return `<div class="method-source-row"><strong><a href="${esc(link.href)}" target="_blank" rel="noreferrer">${esc(source.name)}&nbsp;<span class="source-arrow">↗</span></a></strong></div>`;
       }
-      return `<div class="method-source-row"><strong>${esc(source.name)}</strong><span>${source.links.map((link) => externalLink(link)).join(' · ')}</span></div>`;
+      return `<div class="method-source-row"><strong>${esc(source.name)}</strong><span>${source.links.map(renderMethodologyLink).join(' · ')}</span></div>`;
     })
     .join('');
   return `<section class="collapsible-section"><details class="fold-section methodology-fold"><summary><span><span class="eyebrow">ИСТОЧНИКИ И МЕТОДИКА</span><strong>Как читать данные и откуда информация</strong></span><i>Открыть ↓</i></summary><div class="fold-content compact-methodology"><div class="method-reading"><p class="method-subheading">ИНТЕРПРЕТАЦИЯ ПОКАЗАТЕЛЕЙ</p><ul>${(data.reading ?? []).map((item) => `<li>${esc(item)}</li>`).join('')}</ul></div><div class="method-sources-block"><h3>ИСТОЧНИКИ</h3><div class="method-sources-compact">${sourceRows}</div></div></div></details></section>`;
@@ -4964,6 +5441,7 @@ document.addEventListener('keydown', (event) => {
   const infoTrigger = event.target.closest('[data-info-tip]');
   const group = event.target.closest('[data-financial-player]');
   if (event.key === 'Escape') {
+    closeCompetitorMenus();
     closeInfoTips();
     hideFinancialGroupTooltip();
     return;
@@ -4981,7 +5459,21 @@ document.addEventListener('keydown', (event) => {
 
 window.addEventListener('hashchange', () => render(true));
 document.addEventListener('click', (event) => {
-  if (event.target.closest('.nav-menu a')) event.target.closest('.nav-menu').removeAttribute('open');
+  const menu = event.target.closest('.nav-menu');
+  const menuSummary = event.target.closest('.nav-menu summary');
+  if (menuSummary) {
+    event.preventDefault();
+    const shouldOpen = !menu.open;
+    closeCompetitorMenus(menu);
+    menu.toggleAttribute('open', shouldOpen);
+    return;
+  }
+
+  if (menu) {
+    if (event.target.closest('a')) menu.removeAttribute('open');
+  } else {
+    closeCompetitorMenus();
+  }
 
   const infoTrigger = event.target.closest('[data-info-tip]');
   if (infoTrigger) {
@@ -5019,6 +5511,15 @@ document.addEventListener('click', (event) => {
 
   const financialDownload = event.target.closest('[data-financial-download]');
   if (financialDownload) downloadFinancials('revenue');
+
+  const konturCategoryMode = event.target.closest('[data-kontur-category-mode]');
+  if (konturCategoryMode) {
+    activeKonturCategoryMode = konturCategoryMode.dataset.konturCategoryMode;
+    refreshKonturCategories();
+  }
+
+  const konturCategoryDownload = event.target.closest('[data-kontur-category-download]');
+  if (konturCategoryDownload) downloadKonturCategories(kontur.marketComparison.categories);
 
   const signalButton = event.target.closest('[data-signal-index]');
   if (signalButton) {
@@ -5074,15 +5575,6 @@ document.addEventListener('click', (event) => {
     if (more) {
       more.hidden = !more.hidden;
       competitorEventsToggle.textContent = more.hidden ? `Все изменения (${competitorEventsToggle.dataset.competitorEventsCount}) ↓` : 'Скрыть ↑';
-    }
-  }
-
-  const presenceMoreToggle = event.target.closest('[data-presence-more-toggle]');
-  if (presenceMoreToggle) {
-    const more = document.querySelector(`[data-presence-more="${presenceMoreToggle.dataset.presenceMoreToggle}"]`);
-    if (more) {
-      more.hidden = !more.hidden;
-      presenceMoreToggle.textContent = more.hidden ? 'Показать еще ↓' : 'Скрыть ↑';
     }
   }
 
@@ -5151,6 +5643,13 @@ document.addEventListener('click', (event) => {
       if (label) label.textContent = details.open ? 'Скрыть ↑' : 'Открыть ↓';
     });
   }
+});
+
+document.addEventListener('change', (event) => {
+  const yearSelect = event.target.closest('[data-kontur-category-year]');
+  if (!yearSelect) return;
+  activeKonturCategoryYear = Number(yearSelect.value);
+  refreshKonturCategories();
 });
 render(true);
 </script>

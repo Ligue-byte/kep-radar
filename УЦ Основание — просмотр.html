@@ -236,23 +236,26 @@ td a { color: var(--navy); font-weight: 700; }
 .product-addons { display: flow-root; }
 .product-addon-panel { margin-top: 12px; }
 .product-addon-panel[hidden] { display: none; }
-.product-addon-table table { table-layout: fixed; background: white; }
-.product-addon-table th, .product-addon-table td { vertical-align: middle; }
-.product-addon-table th:nth-child(1), .product-addon-table td:nth-child(1) { width: 30%; }
-.product-addon-table th:nth-child(2), .product-addon-table td:nth-child(2) { width: 18%; white-space: nowrap; }
-.product-addon-table th:nth-child(3), .product-addon-table td:nth-child(3) { text-align: left; }
+.product-addon-table table { width: 100%; min-width: 620px; table-layout: fixed; background: white; }
+.product-addon-table th, .product-addon-table td { vertical-align: middle; white-space: normal; overflow-wrap: break-word; }
+.product-addon-table th:nth-child(1), .product-addon-table td:nth-child(1) { width: 32%; }
+.product-addon-table th:nth-child(2), .product-addon-table td:nth-child(2) { width: 18%; }
+.product-addon-table th:nth-child(3), .product-addon-table td:nth-child(3) { width: 50%; text-align: left; }
+.product-addon-table .info-inline { flex-wrap: nowrap; max-width: 100%; }
 .product-addon-note { margin: 14px 0 0; color: var(--muted); font-size: 13px; line-height: 1.45; }
 .promo-grid { display: grid; gap: 12px; }
 .promo-grid-3 { grid-template-columns: repeat(3, 1fr); }
 .promo-grid-2 { grid-template-columns: repeat(2, 1fr); }
 .promo-grid-1 { grid-template-columns: 1fr; }
 .promo-grid article { padding: 21px 22px; background: var(--competitor-soft); border: 1px solid transparent; }
-.promo-grid span { color: var(--muted); font-size: 11px; font-weight: 800; letter-spacing: .08em; }
+.promo-grid > article > span { color: var(--muted); font-size: 11px; font-weight: 800; letter-spacing: .08em; }
 .promo-grid h4 { margin: 10px 0 8px; color: var(--navy); font-size: 20px; line-height: 1.2; }
 .promo-grid strong { display: block; color: var(--navy); font-size: 24px; line-height: 1.12; letter-spacing: -.035em; }
+.promo-grid strong .promo-price-with-info { display: inline-flex; align-items: center; gap: 8px; color: inherit; font: inherit; letter-spacing: inherit; }
 .promo-grid p { margin: 12px 0 0; color: var(--muted); font-size: 14px; line-height: 1.45; }
 .promo-grid small { display: block; margin-top: 10px; color: var(--muted); font-size: 12px; }
 .promo-grid .promo-note { margin-top: 7px; font-size: 14px; font-weight: 400; line-height: 1.45; }
+.info-tip .source-link { white-space: nowrap; }
 .product-empty-state { padding: 21px 22px; background: var(--competitor-soft); border: 1px solid transparent; color: var(--muted); font-size: 14px; line-height: 1.45; }
 .sales-module { display: grid; grid-template-columns: 1.1fr .9fr; gap: 28px; align-items: start; }
 .sales-column + .sales-column { padding-left: 28px; border-left: 1px solid var(--line); }
@@ -403,7 +406,10 @@ footer { background: var(--navy); color: #dce7ed; padding: 28px max(24px, calc((
 }
 
 @media (max-width: 680px) {
-  .topbar { min-height: 64px; padding-top: 14px; padding-bottom: 14px; }
+  .topbar { min-height: 64px; gap: 14px; padding-top: 14px; padding-bottom: 14px; }
+  .logo { font-size: 18px; }
+  nav { gap: 14px; }
+  nav > a, .nav-menu summary { font-size: 13px; }
   .hero { padding-top: 58px; }
   .competitor-grid, .three-column, .two-column, .commercial-strip, .profile-grid, .facts, .mchd-columns, .reputation, .product-card-grid-2, .product-card-grid-3, .promo-grid-2, .promo-grid-3 { grid-template-columns: 1fr; }
   .group-cards, .demographics, .event-grid, .mchd-group, .competitor-kpi-grid, .competitor-scale-grid, .positioning-segments, .positioning-scenarios, .positioning-trust, .positioning-proof-grid { grid-template-columns:1fr; }.hero-metrics { grid-template-columns:1fr; }.mchd-row { grid-template-columns:22px minmax(100px, 1fr) minmax(60px, 1fr) 72px 48px; gap:6px; }.mchd-row p, .mchd-row b, .mchd-share { font-size:11px; }.stacked-chart { grid-template-columns:1fr; }.driver-note { grid-column:auto; }
@@ -414,8 +420,18 @@ footer { background: var(--navy); color: #dce7ed; padding: 28px max(24px, calc((
 }
 
 @media (max-width: 440px) {
+  .topbar { gap: 10px; padding-right: 16px; padding-left: 16px; }
+  nav { gap: 10px; }
+  nav > a, .nav-menu summary { font-size: 12px; }
+  .kontur-category-chart { grid-template-columns: 1fr; height: auto; }
+  .kontur-category-period { min-height: 230px; padding: 12px 0; }
+  .kontur-category-period:not(:last-child)::after { top: auto; right: 12px; bottom: 0; left: 12px; border-top: 1px dashed #aebbc4; border-right: 0; }
+  .kontur-category-bars { max-width: 210px; height: 138px; margin: auto; }
+}
+
+@media (max-width: 440px) {
   main { padding-left: 16px; padding-right: 16px; }
-  .logo { font-size: 18px; }
+  .logo { font-size: 16px; }
   nav { gap: 14px; }
   .nav-menu > div { right: -8px; width: 230px; }
   .kpi-grid { grid-template-columns: 1fr; }
@@ -436,6 +452,8 @@ footer { background: var(--navy); color: #dce7ed; padding: 28px max(24px, calc((
 .market-hero-v2 .hero-conclusion { padding: 15px 18px; line-height: 1.45; }
 .hero-cascade { display: grid; gap: 10px; align-content: center; }
 .hero-card { min-height: 126px; padding: 18px 22px; background: var(--soft); color: var(--navy); display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 8px 18px; align-items: start; border: 1px solid transparent; }
+.hero-card[href] { text-decoration: none; cursor: pointer; }
+.hero-card[href]:hover, .hero-card[href]:focus-visible { border-color: currentColor; outline: 0; }
 .hero-card h2 { margin: 0; font-size: 18px; letter-spacing: -.02em; }
 .hero-card-subtitle { margin: 3px 0 0; font-size: 11px; font-weight: 700; opacity: .76; }
 .hero-card-metrics { text-align: right; }
@@ -451,16 +469,14 @@ footer { background: var(--navy); color: #dce7ed; padding: 28px max(24px, calc((
 .hero-card.kontur { width: 87%; margin-left: 13%; background: var(--orange); color: white; }
 .hero-card.kontur h2 { color: white; }
 .hero-card.kontur .hero-card-metrics > b { color: white; }
-.hero-card.kontur .info-tip [role="tooltip"] { right: calc(100% + 10px); left: auto; top: 50%; bottom: auto; width: 260px; transform: translateY(-50%); }
-
-.info-inline { display: inline-flex; align-items: center; gap: 7px; }
-.info-tip { position: relative; display: inline-flex; flex: 0 0 auto; margin: 0; outline: none; }
+.info-inline { display: inline-flex; align-items: center; gap: 8px; }
+.info-tip { position: relative; display: inline-flex; flex: 0 0 auto; margin: 0; outline: none; line-height: 1; }
 .info-tip > span:first-child { display: grid; place-items: center; width: 17px; height: 17px; border: 1px solid currentColor; border-radius: 50%; font-size: 10px; font-style: normal; font-weight: 800; opacity: .75; cursor: help; }
-.info-tip [role="tooltip"] { position: absolute; z-index: 30; left: 50%; bottom: calc(100% + 9px); width: 290px; padding: 11px 13px; transform: translateX(-50%); background: #fff; border: 1px solid var(--line); box-shadow: 0 12px 35px #12395524; color: var(--ink); font-size: 12px; font-weight: 400; line-height: 1.4; text-align: left; text-transform: none; letter-spacing: 0; visibility: hidden; opacity: 0; pointer-events: none; }
+.info-tip [role="tooltip"] { position: fixed; z-index: 30; top: var(--info-tooltip-y, 12px); left: var(--info-tooltip-x, 12px); width: min(290px, calc(100vw - 24px)); padding: 11px 13px; background: #fff; border: 1px solid var(--line); box-shadow: 0 12px 35px #12395524; color: var(--ink); font-size: 12px; font-weight: 400; line-height: 1.4; text-align: left; text-transform: none; letter-spacing: 0; visibility: hidden; opacity: 0; pointer-events: none; }
 .info-tip [role="tooltip"] a { color: var(--ink); text-decoration: underline; }
 .info-tip [role="tooltip"] a { white-space: nowrap; }
 .info-tip [role="tooltip"] .source-arrow { color: var(--ink); }
-.info-tip:hover [role="tooltip"], .info-tip:focus [role="tooltip"] { visibility: visible; opacity: 1; pointer-events: auto; }
+.info-tip.is-open [role="tooltip"] { visibility: visible; opacity: 1; pointer-events: auto; }
 
 .market-section { padding: 58px 0; }
 .ranking-section { padding-bottom: 36px; }
@@ -498,9 +514,10 @@ footer { background: var(--navy); color: #dce7ed; padding: 28px max(24px, calc((
 .competitor-hero-main { display: block; }
 .competitor-hero-title-row { position: relative; min-height: 0; padding-right: 244px; }
 .competitor-hero-title-row h1 { margin-bottom: 0; }
-.competitor-hero-v2 .competitor-logo { position: absolute; top: 50%; right: 0; width: 220px; height: 130px; display: flex; align-items: center; justify-content: flex-end; transform: translateY(-50%); overflow: visible; }
-.competitor-hero-v2 .competitor-logo img { width: auto; height: auto; max-width: 100%; max-height: 100%; object-fit: contain; object-position: center right; }
-.competitor-hero-v2 .competitor-logo.is-symbol img { max-width: 96px; max-height: 96px; }
+.competitor-hero-v2 .competitor-logo { position: absolute; top: 50%; right: 0; display: flex; align-items: center; justify-content: center; transform: translateY(-50%); overflow: visible; }
+.competitor-hero-v2 .competitor-logo.is-symbol { width: 96px; height: 96px; }
+.competitor-hero-v2 .competitor-logo.is-full { width: 220px; height: 130px; justify-content: flex-end; }
+.competitor-hero-v2 .competitor-logo img { width: 100%; height: 100%; object-fit: contain; object-position: center; }
 .competitor-hero-v2 .competitor-logo.is-full img { max-width: 200px; max-height: 80px; }
 .competitor-hero-v2 h1 { margin-bottom: 0; font-size: clamp(42px, 4.5vw, 60px); line-height: 1.02; }
 .competitor-hero-title-row { margin-bottom: 20px; }
@@ -511,6 +528,10 @@ footer { background: var(--navy); color: #dce7ed; padding: 28px max(24px, calc((
 .competitor-meta > div + div { border-left: 1px solid #cbd9df; }
 .competitor-meta p, .competitor-kpi p, .competitor-scale-grid p { margin: 0 0 10px; color: var(--muted); font-size: 13px; }
 .competitor-meta strong { color: var(--navy); font-size: 15px; line-height: 1.35; }
+.competitor-meta-identities { display: grid; grid-column: span 2; gap: 8px; }
+.competitor-meta-identity-head, .competitor-meta-identity-row { display: grid; grid-template-columns: minmax(0, 1fr) minmax(104px, .45fr); gap: 20px; align-items: start; }
+.competitor-meta-identity-head p { margin-bottom: 0; }
+.competitor-meta-identity-row strong { display: block; }
 .competitor-meta .is-status strong { display: inline-flex; align-items: flex-start; gap: 8px; }
 .competitor-meta .is-status strong::before { content: ''; width: 7px; height: 7px; flex: 0 0 auto; margin-top: 6px; border-radius: 50%; background: var(--orange); }
 .competitor-meta a { color: var(--navy); }
@@ -540,6 +561,61 @@ footer { background: var(--navy); color: #dce7ed; padding: 28px max(24px, calc((
 .competitor-scale-values strong small { display: block; margin-top: 5px; font-size: 12px; font-weight: 600; letter-spacing: 0; }
 .competitor-scale-grid small { display: block; margin-top: 8px; color: var(--muted); font-size: 13px; }
 .competitor-scale-grid a { color: var(--navy); }
+
+/* Kontur: internal product categories remain visually separate from market KPIs. */
+.kontur-categories { margin-top: 32px; }
+.kontur-category-heading { display: flex; align-items: flex-start; justify-content: space-between; gap: 20px; }
+.kontur-category-heading .competitor-subheading { margin: 0 0 8px; }
+.kontur-category-heading > div > p, .kontur-category-source, .kontur-category-year-comparison, .kontur-category-no-comparison { margin: 0; color: var(--muted); font-size: 13px; }
+.kontur-category-year-label { display: flex; align-items: center; gap: 8px; color: var(--muted); font-size: 13px; font-weight: 700; white-space: nowrap; }
+.kontur-category-year-label select { min-height: 34px; padding: 6px 28px 6px 10px; border: 1px solid var(--line); border-radius: 4px; background: white; color: var(--navy); font: inherit; font-weight: 800; }
+.kontur-category-toolbar { display: flex; align-items: center; justify-content: space-between; gap: 16px; margin-top: 16px; }
+.kontur-category-toolbar .ranking-download { margin-left: auto; }
+.kontur-category-legend { display: flex; flex-wrap: wrap; gap: 12px 24px; margin: 16px 0 10px; }
+.kontur-category-legend p { display: flex; align-items: center; gap: 9px; margin: 0; color: var(--navy); font-size: 13px; }
+.kontur-category-legend i { width: 11px; height: 11px; flex: 0 0 auto; background: var(--orange); }
+.kontur-category-legend i.fns { background: #829caf; }
+.kontur-category-chart { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); max-width: 900px; min-height: 218px; padding: 12px 12px 10px; overflow: hidden; background: var(--soft); border-bottom: 1px solid var(--line); }
+.kontur-category-period { position: relative; display: grid; grid-template-rows: 148px auto 24px; min-width: 0; padding: 0 22px; }
+.kontur-category-period:not(:last-child)::after { content: ''; position: absolute; top: 8px; right: 0; bottom: 8px; border-right: 1px dashed #aebbc4; }
+.kontur-category-bars { position: relative; display: flex; align-items: end; justify-content: center; gap: 14px; height: 148px; }
+.kontur-category-bar { position: relative; flex: 0 1 66px; min-width: 0; height: 100%; }
+.kontur-category-bar-plot { position: relative; height: calc(100% - 24px); margin-top: 24px; }
+.kontur-category-bar b { position: absolute; z-index: 2; right: 50%; bottom: calc(var(--kontur-category-bar-height) + 5px); transform: translateX(50%); color: var(--navy); font-size: 13px; font-weight: 800; white-space: nowrap; }
+.kontur-category-bar-plot > i { position: absolute; z-index: 1; right: 0; bottom: 0; left: 0; display: block; height: var(--kontur-category-bar-height); background: var(--orange); }
+.kontur-category-bar.fns .kontur-category-bar-plot > i { background: #829caf; }
+.kontur-category-bar.is-previous { opacity: .46; }
+.kontur-category-bar.has-year { display: grid; grid-template-rows: 1fr 14px; gap: 5px; }
+.kontur-category-bar.has-year .kontur-category-bar-plot { height: auto; margin-top: 24px; }
+.kontur-category-bar small { align-self: end; min-height: 14px; color: var(--muted); font-size: 11px; line-height: 1; text-align: center; }
+.kontur-category-zero-line { position: absolute; z-index: 0; right: 0; bottom: 19px; left: 0; height: 1px; background: var(--line); }
+.kontur-category-period h4, .kontur-category-year-group h4 { margin: 8px 0 5px; color: var(--navy); text-align: center; font-size: 13px; }
+.kontur-category-changes { display: grid; grid-template-columns: repeat(2, 66px); justify-content: center; gap: 14px; }
+.kontur-category-change { display: block; text-align: center; font-size: 12px; font-weight: 800; white-space: nowrap; }
+.kontur-category-change.is-positive { color: var(--green); }
+.kontur-category-change.is-negative { color: #be453e; }
+.kontur-category-change.is-neutral { color: var(--muted); }
+.kontur-category-source { margin-top: 14px; font-size: 12px; }
+.kontur-category-year-comparison { margin: 0 0 10px; }
+.kontur-category-no-comparison { margin-top: 12px; }
+.kontur-category-chart-years { grid-template-columns: repeat(2, minmax(0, 1fr)); min-height: 206px; max-width: 640px; }
+.kontur-category-year-group { display: grid; grid-template-rows: 148px auto 24px; min-width: 0; padding: 0 28px; }
+.kontur-category-year-group + .kontur-category-year-group { border-left: 1px dashed #aebbc4; }
+.kontur-category-year-group .kontur-category-bars { gap: 24px; }
+.kontur-category-year-group .kontur-category-bar { flex: 0 0 74px; }
+
+@media (max-width: 680px) {
+  .kontur-category-heading { flex-direction: column; gap: 12px; }
+  .kontur-category-toolbar { align-items: flex-start; flex-direction: column; }
+  .kontur-category-toolbar .ranking-download { margin-left: 0; }
+  .kontur-category-chart { grid-template-columns: 1fr; min-height: 0; }
+  .kontur-category-period { min-height: 204px; padding: 10px 0; }
+  .kontur-category-period:not(:last-child)::after { top: auto; right: 12px; bottom: 0; left: 12px; border-top: 1px dashed #aebbc4; border-right: 0; }
+  .kontur-category-bars { max-width: 220px; margin: auto; }
+  .kontur-category-chart-years { grid-template-columns: 1fr; }
+  .kontur-category-year-group { min-height: 200px; padding: 10px 0; }
+  .kontur-category-year-group + .kontur-category-year-group { border-top: 1px dashed #aebbc4; border-left: 0; }
+}
 
 /* Keep competitor card labels as legible as the corresponding Market cards. */
 .competitor-kpi p,
@@ -590,6 +666,10 @@ footer { background: var(--navy); color: #dce7ed; padding: 28px max(24px, calc((
 .positioning-scenarios-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 .positioning-scenarios-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 .positioning-scenarios-4 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.positioning-scenarios-balanced { grid-template-columns: repeat(6, minmax(0, 1fr)); }
+.positioning-scenarios-balanced > article { grid-column: span 2; }
+.positioning-scenarios-balanced.positioning-scenarios-remainder-1 > article:last-child { grid-column: 1 / -1; }
+.positioning-scenarios-balanced.positioning-scenarios-remainder-2 > article:nth-last-child(-n + 2) { grid-column: span 3; }
 .positioning-scenarios article { padding: 16px 18px; background: var(--competitor-soft); }
 .positioning-scenarios h4 { margin-bottom: 7px; font-size: 16px; }
 .positioning-scenarios p { font-size: 14px; line-height: 1.4; }
@@ -670,7 +750,70 @@ footer { background: var(--navy); color: #dce7ed; padding: 28px max(24px, calc((
 .ranking-table tr.is-kontur td:nth-child(2), .ranking-table tr.is-kontur td:nth-child(2) a { color: var(--orange); font-size: 14px; font-weight: 700; }
 .ranking-table td:nth-child(3) .info-tip [role="tooltip"] { right: 0; left: auto; width: 260px; transform: none; }
 
+.financial-section { overflow: visible; }
+.financial-section > .eyebrow { margin-bottom: 8px; }
+.financial-section > h2 { margin-bottom: 10px; }
+.financial-meta-row { display: flex; align-items: center; justify-content: space-between; gap: 24px; margin: 0 0 16px; }
+.financial-period { margin: 0; white-space: nowrap; }
+.financial-chart-title { margin: 0 0 8px; color: var(--navy); font-size: 15px; font-weight: 700; }
+.financial-chart-shell { position: relative; }
+.financial-chart-scroll { overflow-x: auto; padding: 8px 0 0; }
+.financial-chart { position: relative; display: grid; grid-template-columns: repeat(var(--financial-player-count), 110px); justify-content: center; min-width: 1100px; padding: 0 0 4px; background: #fff; }
+.financial-chart-grid { position: absolute; top: 0; right: 8px; left: 8px; height: var(--financial-chart-height); pointer-events: none; }
+.financial-grid-line { position: absolute; right: 0; left: 0; border-top: 1px solid #dce1e5; }
+.financial-grid-line.is-zero { border-top: 2px solid #829caf; }
+.financial-chart-player { display: grid; grid-template-rows: var(--financial-chart-height) 25px 17px; min-width: 0; padding: 0; cursor: pointer; }
+.financial-chart-player:focus-visible { outline: 2px solid var(--orange); outline-offset: -2px; }
+.financial-bars { position: relative; display: grid; grid-template-columns: repeat(3, 18px); column-gap: 8px; align-items: stretch; width: 70px; min-width: 70px; margin: 0 auto; }
+.financial-hover-zone { position: absolute; right: -14px; bottom: calc(var(--financial-negative-height) + 1px); left: -14px; z-index: 0; height: var(--financial-hover-height); }
+.financial-bar { position: relative; z-index: 1; display: flex; align-items: center; justify-content: center; width: 18px; min-width: 18px; padding: 0; outline-offset: 2px; }
+.financial-bar:focus-visible { outline: 2px solid var(--orange); }
+.financial-bar:not(.is-placeholder)::after { position: absolute; top: 0; right: -5px; bottom: 0; left: -5px; content: ''; }
+.financial-bar i { position: absolute; bottom: calc(var(--financial-negative-height) + 1px); left: 50%; z-index: 1; display: block; width: 18px; height: var(--financial-bar-size); margin-left: -9px; background: #9db8c9; }
+.financial-bar.financial-year-2024 i { background: #aeb5bc; }
+.financial-bar.financial-year-2025 i { background: var(--navy); }
+.financial-bar > span { position: absolute; bottom: calc(var(--financial-negative-height) + var(--financial-bar-size) + 6px); left: 50%; z-index: 2; color: var(--navy); font-size: 11px; font-weight: 700; line-height: 1.1; white-space: nowrap; transform: translateX(-50%); }
+.financial-bar.is-negative i { top: var(--financial-positive-height); bottom: auto; background: var(--navy); }
+.financial-bar.is-negative > span { top: calc(var(--financial-positive-height) + var(--financial-bar-size) + 6px); bottom: auto; }
+.financial-chart-player h3 { margin: 5px 0 0; color: var(--navy); font-size: 13px; font-weight: 400; line-height: 1.2; text-align: center; white-space: nowrap; }
+.financial-chart-player h3 a { color: inherit; font-weight: 400; text-decoration: none; }
+.financial-chart-player h3 a:hover, .financial-chart-player h3 a:focus-visible { text-decoration: underline; }
+.financial-chart-player.is-kontur h3, .financial-chart-player.is-kontur h3 a { color: var(--orange); font-weight: 700; }
+.financial-player-name { display: inline-flex; align-items: center; justify-content: center; gap: 6px; }
+.financial-cagr { align-self: end; margin: 0; color: var(--navy); font-size: 12px; font-weight: 400; line-height: 1.2; text-align: center; }
+.financial-cagr.is-positive { color: var(--green); }
+.financial-legend { display: flex; grid-column: 1 / -1; justify-content: center; gap: 18px; margin-top: 4px; color: var(--muted); font-size: 12px; }
+.financial-legend span { display: inline-flex; align-items: center; gap: 6px; }
+.financial-legend .financial-cagr-key { margin-left: 10px; white-space: nowrap; }
+.financial-legend i { display: block; width: 10px; height: 10px; background: #9db8c9; }
+.financial-legend .financial-year-2024 { background: #aeb5bc; }
+.financial-legend .financial-year-2025 { background: var(--navy); }
+.financial-footnotes { display: grid; gap: 3px; margin: 8px 0 0; color: var(--muted); font-size: 12px; line-height: 1.4; }
+.financial-footnotes p { margin: 0; }
+.financial-footnotes a { color: var(--navy); font-weight: 600; text-decoration: none; }
+.financial-footnotes a:hover, .financial-footnotes a:focus-visible { text-decoration: underline; }
+.financial-footnotes a span { color: var(--orange); }
+.financial-kontur-tooltip [role="tooltip"] { position: fixed; top: var(--financial-tooltip-top, 12px); bottom: auto; left: var(--financial-tooltip-left, 12px); z-index: 60; width: min(320px, calc(100vw - 24px)); transform: none; }
+.financial-kontur-tooltip [role="tooltip"] .tooltip-link-line { display: block; margin: 5px 0 0; white-space: normal; }
+.financial-group-tooltip { position: fixed; top: var(--financial-tooltip-top, 12px); left: var(--financial-tooltip-left, 12px); z-index: 70; width: min(250px, calc(100vw - 24px)); padding: 13px 14px; background: var(--navy); color: white; pointer-events: none; box-shadow: 0 8px 24px rgba(18, 57, 85, .2); }
+.financial-group-tooltip > strong { display: block; font-size: 14px; line-height: 1.25; }
+.financial-group-tooltip > p { margin: 3px 0 8px; color: #c9d8e2; font-size: 12px; }
+.financial-group-tooltip ul { display: grid; gap: 5px; margin: 0; padding: 0; list-style: none; }
+.financial-group-tooltip li, .financial-group-tooltip > div { display: flex; align-items: center; justify-content: space-between; gap: 16px; font-size: 12px; }
+.financial-group-tooltip li span { display: inline-flex; align-items: center; gap: 6px; color: #dce7ed; }
+.financial-group-tooltip li i { width: 8px; height: 8px; background: #9db8c9; }
+.financial-group-tooltip li .financial-year-2024 { background: #aeb5bc; }
+.financial-group-tooltip li .financial-year-2025 { background: #dce7ed; }
+.financial-group-tooltip li b, .financial-group-tooltip > div b { color: white; font-weight: 700; text-align: right; }
+.financial-group-tooltip > div { margin-top: 10px; padding-top: 9px; border-top: 1px solid rgba(220, 231, 237, .36); }
+.financial-group-tooltip > div span { color: #dce7ed; }
+.info-tip [role="tooltip"] .tooltip-title, .info-tip [role="tooltip"] .tooltip-link-line, .info-tip [role="tooltip"] .tooltip-note { display: block; }
+.info-tip [role="tooltip"] .tooltip-title { margin-bottom: 6px; font-weight: 600; }
+.info-tip [role="tooltip"] .tooltip-link-line { margin: 3px 0; }
+.info-tip [role="tooltip"] .tooltip-note { margin-top: 7px; }
+
 .mchd-summary-v2 { display: grid; grid-template-columns: 1.3fr 1fr; gap: 12px; margin: 22px 0 26px; }
+.mchd-section > h2 { max-width: none; white-space: nowrap; }
 .mchd-summary-v2 article { padding: 21px 23px; background: var(--soft); }
 .mchd-summary-v2 article:first-child { border-top: 3px solid var(--orange); }
 .mchd-summary-v2 p { margin-bottom: 7px; color: var(--muted); font-size: 13px; }
@@ -746,8 +889,7 @@ footer { background: var(--navy); color: #dce7ed; padding: 28px max(24px, calc((
 .competitor-events-more { margin-top: 12px; }
 .competitor-events-more .signal-card { min-height: 0; }
 .competitor-events-more .signal-actions { margin-top: 18px; padding-top: 0; }
-.competitor-events-toggle, .presence-more-toggle { margin-top: 16px; }
-.presence-more { margin-top: 14px; }
+.competitor-events-toggle { margin-top: 16px; }
 .signal-actions a, .signal-panel a { color: var(--orange); font-size: 13px; font-weight: 700; }
 .signal-card.placeholder { justify-content: center; background: #fafafa; border-style: dashed; color: var(--muted); }
 .signal-card.placeholder h3 { color: #7b858d; }
@@ -812,6 +954,7 @@ footer { background: var(--navy); color: #dce7ed; padding: 28px max(24px, calc((
 .method-source-row:nth-child(7):last-child { grid-column: 1 / -1; }
 
 @media (max-width: 1100px) {
+  .mchd-section > h2 { white-space: normal; }
   .market-hero-v2 { grid-template-columns: minmax(0, 1fr) minmax(380px, .85fr); gap: 28px; }
   .market-hero-v2 h1 { font-size: 44px; }
   .competitor-hero-v2 h1 { font-size: 44px; }
@@ -821,7 +964,7 @@ footer { background: var(--navy); color: #dce7ed; padding: 28px max(24px, calc((
   .journey-stage { grid-column: span 2; }
   .journey-stage:nth-child(4), .journey-stage:nth-child(5) { grid-column: span 3; }
   .signal-row { grid-template-columns: repeat(2, 1fr); }
-  .method-sources-compact { grid-template-columns: 1fr; }
+  .method-sources-compact { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .signal-row-three .signal-card:last-child { grid-column: 1/-1; width: calc(50% - 6px); justify-self: center; }
   .competitor-meta { grid-template-columns: repeat(2, minmax(0, 1fr)); row-gap: 18px; }
   .competitor-meta > div:nth-child(odd) { padding-left: 0; border-left: 0; }
@@ -833,6 +976,11 @@ footer { background: var(--navy); color: #dce7ed; padding: 28px max(24px, calc((
   .positioning-segments-balanced > article:last-child:nth-child(odd) { grid-column: 1 / -1; }
   .positioning-segments-1, .positioning-scenarios-1 { grid-template-columns: minmax(0, 420px); }
   .positioning-scenarios-2, .positioning-scenarios-3, .positioning-scenarios-4 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .positioning-scenarios.positioning-scenarios-balanced { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .positioning-scenarios-balanced > article,
+  .positioning-scenarios-balanced.positioning-scenarios-remainder-1 > article:last-child,
+  .positioning-scenarios-balanced.positioning-scenarios-remainder-2 > article:nth-last-child(-n + 2) { grid-column: auto; }
+  .positioning-scenarios-balanced > article:last-child:nth-child(odd) { grid-column: 1 / -1; }
   .positioning-proof-grid { grid-template-columns: repeat(2, 1fr); }
   .share-legend { gap: 8px; }
   .share-legend p { font-size: 11px; }
@@ -885,26 +1033,37 @@ footer { background: var(--navy); color: #dce7ed; padding: 28px max(24px, calc((
 }
 
 @media (max-width: 680px) {
+  .method-sources-compact { grid-template-columns: 1fr; }
+  .competitor-event-row { grid-template-columns: 1fr; }
+  .competitor-event-row.signal-row-three .signal-card:last-child { grid-column: auto; width: auto; justify-self: stretch; }
   .market-signal-row { grid-template-columns: 1fr; }
   .market-signal-row.signal-row-three .signal-card:last-child { grid-column: auto; }
   .team-conclusions { grid-template-columns: 1fr; }
   .team-card:last-child:nth-child(odd) { grid-column: auto; }
   .ranking-head { align-items: flex-start; flex-direction: column; gap: 10px; }
+  .financial-meta-row { align-items: flex-start; flex-direction: column; gap: 8px; }
+  .financial-period { white-space: normal; }
   .ranking-actions { width: auto; justify-content: flex-start; gap: 26px; }
   .ranking-tabs { max-width: 100%; overflow-x: auto; }
   .ranking-tabs button { padding-right: 14px; padding-left: 14px; white-space: nowrap; }
   .ranking-table { overflow-x: auto; }
   .ranking-table table { min-width: 820px; }
   .competitor-hero-title-row { display: flex; flex-direction: column; align-items: flex-start; gap: 18px; padding-right: 0; }
-  .competitor-hero-v2 .competitor-logo { position: static; width: 100%; height: auto; justify-self: start; justify-content: flex-start; transform: none; }
-  .competitor-hero-v2 .competitor-logo.is-symbol img { max-width: 88px; max-height: 88px; }
-  .competitor-hero-v2 .competitor-logo.is-full img { max-width: 180px; max-height: 70px; }
+  .competitor-hero-v2 .competitor-logo { position: static; justify-self: start; transform: none; }
+  .competitor-hero-v2 .competitor-logo.is-symbol { width: 88px; height: 88px; }
+  .competitor-hero-v2 .competitor-logo.is-full { width: 180px; height: 70px; justify-content: flex-start; }
   .journey-context { align-items: flex-start; flex-direction: column; }
   .journey-detail-content { grid-template-columns: 1fr; }
   .presence-experts { grid-template-columns: 1fr; }
   .competitor-meta { grid-template-columns: 1fr; }
   .competitor-meta > div { padding: 14px 0 0; border-left: 0; border-top: 1px solid #cbd9df; }
   .competitor-meta > div:first-child { padding-top: 0; border-top: 0; }
+  .competitor-meta-identities { grid-column: auto; }
+  .competitor-meta-identity-head { display: block; }
+  .competitor-meta-identity-head p:last-child { display: none; }
+  .competitor-meta-identity-row { grid-template-columns: 1fr; gap: 2px; }
+  .competitor-meta-identity-row strong + strong { color: var(--muted); font-size: 13px; font-weight: 600; }
+  .competitor-meta-identity-row strong + strong::before { content: attr(data-label) ': '; }
   .positioning-segments, .positioning-segments.positioning-segments-balanced, .positioning-scenarios, .positioning-advantages, .positioning-proof-grid { grid-template-columns: 1fr; }
   .competitor-scale-grid article + article { border-top: 1px solid var(--line); border-left: 0; }
 }
@@ -923,7 +1082,7 @@ const market = {
     cards: [
       { id: 'total', title: 'Весь рынок', volume: '9,91 млн', unit: 'сертификатов', growth: '+19,4%' },
       { id: 'commercial', title: 'Коммерческие УЦ', volume: '3,629 млн', unit: 'сертификатов', growth: '+12,7%', share: '36,6% всего рынка' },
-      { id: 'kontur', title: 'Контур', subtitle: 'СКБ Контур + Сертум-Про', volume: '459 тыс.', unit: 'сертификатов', growth: '+8,5%', shares: ['12,6% коммерческих УЦ', '4,6% всего рынка'], info: 'Доля по выпускам не равна доле клиентов или выручки.' }
+      { id: 'kontur', title: 'Контур', subtitle: 'СКБ Контур + Сертум-Про', volume: '459 тыс.', unit: 'сертификатов', growth: '+8,5%', shares: ['12,6% коммерческих УЦ', '4,6% всего рынка'], info: 'Доля по выпускам не равна доле клиентов или выручки.', href: '#kontur' }
     ]
   },
   structure: {
@@ -963,19 +1122,73 @@ const market = {
       { name: 'ИИТ / Госключ', type: 'iit', volume: 2.266, previous: 1.130, display: '2,266 млн', growth: '+100,5%', stateInfo: 'АО «ИнфоТеКС Интернет Траст» является коммерческой организацией, но в этом срезе учитывается вместе с государственными УЦ, поскольку выпускает квалифицированные сертификаты для Госключа.' },
       { name: 'Федеральное казначейство', type: 'state', volume: 1.335, previous: 1.180, display: '1,335 млн', growth: '+13,1%' },
       { name: 'АйТи Мониторинг', type: 'commercial', volume: 1.123, previous: 0.847, display: '1,123 млн', growth: '+32,6%' },
-      { name: 'Контур', type: 'commercial', accent: true, volume: 0.459, previous: 0.423, display: '459 тыс.', growth: '+8,5%', breakdown: 'СКБ Контур — 249 тыс. сертификатов · Сертум-Про — 210 тыс. сертификатов.' },
+      { name: 'Контур', type: 'commercial', accent: true, volume: 0.459, previous: 0.423, display: '459 тыс.', growth: '+8,5%', breakdown: 'СКБ Контур — 249 тыс. сертификатов · Сертум-Про — 210 тыс. сертификатов.', href: '#kontur' },
       { name: 'СберКорус', type: 'commercial', volume: 0.402, previous: 0.329, display: '402 тыс.', growth: '+22,2%' },
       { name: 'Модум', type: 'commercial', volume: 0.336, previous: null, display: '336 тыс.', growth: '—' },
       { name: 'Тензор / Saby', type: 'commercial', volume: 0.239, previous: 0.206, display: '239 тыс.', growth: '+16,0%', href: '#competitor/tenzor' },
       { name: 'Аналитический центр', type: 'commercial', volume: 0.235, previous: 0.207, display: '235 тыс.', growth: '+13,5%', href: '#competitor/osnovanie' }
     ]
   },
+  financials: {
+    period: 'Сравнение: 2023–2025',
+    intro: 'Финансовые результаты компаний и групп по всем направлениям деятельности, не только КЭП.',
+    summaryLine: 'Сравнение: 2023 → 2025 · Выручка, млрд ₽ · Все направления бизнеса, не только КЭП',
+    methodologyNote: 'Росэлторг показан только за 2023–2024 годы: данные за 2025 год отсутствуют. ИнфоТеКС ИТ / Госключ не включён из-за отсутствия сопоставимого трёхлетнего ряда финансовых показателей.',
+    metrics: {
+      revenue: {
+        label: 'Выручка',
+        chartTitle: 'Выручка, млрд ₽',
+        analysis: 'Среди игроков с полным трёхлетним рядом быстрее всего росла выручка Тензора / Saby (+27,9% CAGR), опережая Контур (+20,7%). СберКорус показал снижение выручки (−9,6%).',
+        players: [
+          {
+            name: 'Контур', accent: true, values: [30327.153, 36127.157, 44187.298],
+            legalEntity: 'АО «ПФ «СКБ Контур» + ООО «Сертум-Про»', inn: '6663003127; 6673240328',
+            infoIntro: 'Выручка Контура рассчитана как сумма выручки СКБ Контур и Сертум-Про по данным бухгалтерской отчётности ФНС.',
+            infoLines: [
+              { label: 'СКБ Контур — ИНН 6663003127 ↗', href: 'https://bo.nalog.gov.ru/organizations-card/3446248' },
+              { label: 'Сертум-Про — ИНН 6673240328 ↗', href: 'https://bo.nalog.gov.ru/organizations-card/4654206' }
+            ],
+            sources: [
+              { href: 'https://bo.nalog.gov.ru/organizations-card/3446248' },
+              { href: 'https://bo.nalog.gov.ru/organizations-card/4654206' }
+            ]
+          },
+          { name: 'Тензор / Saby', values: [13738.132, 17469.325, 22473.444], source: { label: 'Тензор / Saby', href: 'https://bo.nalog.gov.ru/organizations-card/6530703' }, info: 'ООО «КОМПАНИЯ «ТЕНЗОР» · ИНН 7605016030. Показатель отдельного юридического лица, не консолидированной группы.' },
+          { name: 'Росэлторг', values: [3639.257, 4634.712, null], info: 'АО «ЕЭТП» · ИНН 7707704692. Показатель отдельного юридического лица; данные за 2025 год отсутствуют.' },
+          { name: 'СберКорус', values: [3478.241, 3321.198, 2843.942], source: { label: 'СберКорус', href: 'https://bo.nalog.gov.ru/organizations-card/3321887' }, info: 'ООО «СБЕРКОРУС» · ИНН 7801392271. Показатель отдельного юридического лица.' },
+          { name: 'Такском', values: [2544.754, 2591.676, 2715.383], source: { label: 'Такском', href: 'https://bo.nalog.gov.ru/organizations-card/6624212' }, info: 'ООО «ТАКСКОМ» · ИНН 7704211201. Показатель отдельного юридического лица.' },
+          { name: 'Модум', values: [1644.053, 2100.457, 1905.026], source: { label: 'Модум', href: 'https://bo.nalog.gov.ru/organizations-card/10332264' }, info: 'ООО «МОДУМ» · ИНН 7716866347. Показатель отдельного юридического лица.' },
+          { name: 'Калуга Астрал', values: [902.822, 1210.43, 1175.859], source: { label: 'Калуга Астрал', href: 'https://bo.nalog.gov.ru/organizations-card/5757619' }, info: 'АО «КАЛУГА АСТРАЛ» · ИНН 4029017981. Показатель отдельного юридического лица.' },
+          { name: 'Основание', values: [496.896, 589.351, 619.543], source: { label: 'Основание', href: 'https://bo.nalog.gov.ru/organizations-card/91472' }, info: 'АО «АНАЛИТИЧЕСКИЙ ЦЕНТР» · ИНН 5260270696. Показатель отдельного юридического лица.' },
+          { name: 'ITCom', values: [321.169, 460.629, 393.75], source: { label: 'ITCom', href: 'https://bo.nalog.gov.ru/organizations-card/9907342' }, info: 'ООО «АЙТИКОМ» · ИНН 7714407563. Показатель отдельного юридического лица.' },
+          { name: 'АйТи Мониторинг', values: [113.945, 140.709, 165.294], source: { label: 'АйТи Мониторинг', href: 'https://bo.nalog.gov.ru/organizations-card/9110927' }, info: 'ООО «АЙТИ МОНИТОРИНГ» · ИНН 2311187588. Показатель отдельного юридического лица.' }
+        ]
+      },
+      profit: {
+        label: 'Чистая прибыль',
+        chartTitle: 'Чистая прибыль, млн ₽',
+        note: 'Контур не включён во вкладку чистой прибыли: сопоставимый подтверждённый показатель по группе отсутствует.',
+        analysis: 'Финансовые результаты игроков разнонаправленны: Тензор и Калуга Астрал увеличили чистую прибыль, СберКорус перешёл к убытку, а АйТи Мониторинг нарастил убыток. Сопоставимой прибыли группы Контур для оценки её позиции нет.',
+        players: [
+          { name: 'Тензор / Saby', values: [904.502, 1466.521, 4150.878], source: { label: 'Тензор / Saby', href: 'https://bo.nalog.gov.ru/organizations-card/6530703' }, info: 'ООО «КОМПАНИЯ «ТЕНЗОР» · ИНН 7605016030. Чистая прибыль отдельного юридического лица.' },
+          { name: 'Росэлторг', values: [757.018, 1018.723, null], info: 'АО «ЕЭТП» · ИНН 7707704692. Чистая прибыль отдельного юридического лица; данные за 2025 год отсутствуют.' },
+          { name: 'СберКорус', values: [29.39, 207.118, -307.633], source: { label: 'СберКорус', href: 'https://bo.nalog.gov.ru/organizations-card/3321887' }, info: 'ООО «СБЕРКОРУС» · ИНН 7801392271. Чистая прибыль или убыток отдельного юридического лица.' },
+          { name: 'Такском', values: [43.653, 43.666, 71.403], source: { label: 'Такском', href: 'https://bo.nalog.gov.ru/organizations-card/6624212' }, info: 'ООО «ТАКСКОМ» · ИНН 7704211201. Чистая прибыль отдельного юридического лица.' },
+          { name: 'Модум', values: [null, 1813.769, 1441.434], source: { label: 'Модум', href: 'https://bo.nalog.gov.ru/organizations-card/10332264' }, info: 'ООО «МОДУМ» · ИНН 7716866347. Точная чистая прибыль за 2023 год не подтверждена, поэтому CAGR не рассчитывается.' },
+          { name: 'Калуга Астрал', values: [5.387, 29.186, 189.1], source: { label: 'Калуга Астрал', href: 'https://bo.nalog.gov.ru/organizations-card/5757619' }, info: 'АО «КАЛУГА АСТРАЛ» · ИНН 4029017981. Чистая прибыль отдельного юридического лица.' },
+          { name: 'Основание', values: [86.036, 35.282, 49.614], source: { label: 'Основание', href: 'https://bo.nalog.gov.ru/organizations-card/91472' }, info: 'АО «АНАЛИТИЧЕСКИЙ ЦЕНТР» · ИНН 5260270696. Чистая прибыль отдельного юридического лица.' },
+          { name: 'ITCom', values: [13.091, 10.817, 12.795], source: { label: 'ITCom', href: 'https://bo.nalog.gov.ru/organizations-card/9907342' }, info: 'ООО «АЙТИКОМ» · ИНН 7714407563. Чистая прибыль отдельного юридического лица.' },
+          { name: 'АйТи Мониторинг', values: [18.38, -99.032, -169.698], source: { label: 'АйТи Мониторинг', href: 'https://bo.nalog.gov.ru/organizations-card/9110927' }, info: 'ООО «АЙТИ МОНИТОРИНГ» · ИНН 2311187588. Чистая прибыль или убыток отдельного юридического лица.' }
+        ]
+      }
+    }
+  },
   mchd: {
     asOf: '21.06.2026',
     intro: 'Количество переданных МЧД используется как индикатор инфраструктурной активности. Оно не равно числу уникальных доверенностей или клиентов.',
     konturTransferred: '1 506 856', konturRequested: '2 144 830',
     transferred: [
-      { name: 'Контур', shortName: 'Контур', value: 1506856, accent: true, breakdown: 'СКБ Контур — 1 338 304 МЧД · Сертум-Про — 168 552 МЧД.' },
+      { name: 'Контур', shortName: 'Контур', value: 1506856, accent: true, breakdown: 'СКБ Контур — 1 338 304 МЧД · Сертум-Про — 168 552 МЧД.', href: '#kontur' },
       { name: 'ООО «Компания «Тензор»', shortName: 'Тензор', value: 816034, href: '#competitor/tenzor' },
       { name: 'ООО «ОПЕРАТОР-ЦРПТ»', shortName: 'ОПЕРАТОР-ЦРПТ', value: 579978 },
       { name: 'ООО «1С-СОФТ»', shortName: '1С-СОФТ', value: 510121 },
@@ -1037,14 +1250,18 @@ const market = {
     reading: [
       'Выпуск КЭП — количество сертификатов, а не число клиентов или выручка.',
       'Доли считаются по выпускам внутри выбранного среза; ИИТ / Госключ выделен как отдельный аналитический сегмент. Контур = СКБ Контур + Сертум-Про.',
-      'Переданные МЧД — индикатор инфраструктурной активности, а не число уникальных МЧД и не рыночная доля.'
+      'Переданные МЧД — индикатор инфраструктурной активности, а не число уникальных МЧД и не рыночная доля.',
+      'В экономическом срезе Контур показан как сумма выручки СКБ Контур и Сертум-Про без исключения внутригрупповых оборотов; остальные показатели — преимущественно по отдельным юридическим лицам из ГИР БО ФНС. Финансовые результаты относятся ко всем направлениям деятельности и не равны экономике КЭП.',
+      'ИнфоТеКС ИТ / Госключ не включён в экономический срез из-за отсутствия сопоставимого трёхлетнего ряда финансовых показателей.'
     ],
     sources: [
       { name: 'Telegram-канал «Об ЭП и УЦ»', links: [{ label: 'Telegram ↗', href: 'https://t.me/ep_uc' }] },
       { name: 'Telegram-канал «ЭДО для бизнеса»', links: [{ label: 'Telegram ↗', href: 'https://t.me/EDOB2B' }] },
       { name: 'ФНС России — количество юридических лиц', links: [{ label: 'ФНС России ↗', href: 'https://www.nalog.gov.ru/rn77/related_activities/statistics_and_analytics/regstats/' }] },
       { name: 'ФНС России — количество ИП и КФХ', links: [{ label: 'ФНС России ↗', href: 'https://www.nalog.gov.ru/rn77/related_activities/statistics_and_analytics/regstats/' }] },
-      { name: 'ФНС России — количество самозанятых / НПД', links: [{ label: 'ФНС России ↗', href: 'https://geochecki-vpd.nalog.gov.ru/self-employment' }] }
+      { name: 'ФНС России — количество самозанятых / НПД', links: [{ label: 'ФНС России ↗', href: 'https://geochecki-vpd.nalog.gov.ru/self-employment' }] },
+      { name: 'ГИР БО ФНС России — бухгалтерская отчетность', links: [{ label: 'ГИР БО ФНС ↗', href: 'https://bo.nalog.gov.ru/' }] },
+      { name: 'СКБ Контур — официальные публикации группы', links: [{ label: 'Контур ↗', href: 'https://kontur.ru/about/news' }] }
     ]
   }
 };
@@ -2063,8 +2280,8 @@ const competitors = {
       },
       baseOffers: [
         { role: 'Руководитель / ИП', price: '3 950 ₽', meta: '2 варианта', detailLabel: 'Вариант', tariffs: [
-          { name: 'Первичное получение', price: '3 950 ₽', includes: ['Сопровождение оформления КЭП ФНС через доверенное лицо'] },
-          { name: 'Удалённый перевыпуск', price: '3 950 ₽', includes: ['Сопровождение перевыпуска КЭП ФНС без посещения инспекции'] }
+          { name: 'Первичное получение', price: '3 950 ₽', includes: ['Сопровождение получения бесплатной КЭП УЦ ФНС через доверенное лицо'] },
+          { name: 'Удалённый перевыпуск', price: '3 950 ₽', includes: ['Сопровождение удалённого перевыпуска бесплатной КЭП УЦ ФНС без визита в инспекцию'] }
         ] },
         { role: 'Сотрудник', price: '3 000 ₽', meta: '3 варианта', detailLabel: 'Вариант', tariffs: [
           { name: 'Базовая КЭП', price: '3 000 ₽', includes: ['КЭП физического лица для сотрудника'] },
@@ -2282,7 +2499,7 @@ const competitors = {
     },
     methodologyV2: {
       reading: [
-        'Стоимость КЭП руководителя или ИП у Такском — услуга сопровождения получения сертификата УЦ ФНС через доверенных лиц, а не цена выпуска сертификата самим Такском.',
+        '3 950 ₽ — стоимость сопровождения получения или перевыпуска КЭП УЦ ФНС в Такскоме. Сам сертификат выпускается бесплатно. Токен и ПО при необходимости оплачиваются отдельно.',
         'Доступность онлайн-заявки, удалённого перевыпуска и других цифровых операций не подтверждает полностью самостоятельную покупку. Контрольная покупка Такском не проводилась.'
       ],
       sources: [
@@ -2661,8 +2878,8 @@ const competitors = {
         { role: 'Сотрудник', price: '2 900 ₽', meta: 'базовая цена' },
         {
           role: 'Физлицо',
-          price: '1 500–6 000 ₽',
-          meta: '4 тарифа',
+          price: '2 900 ₽',
+          meta: 'Базис · 4 тарифа',
           detailLabel: 'Тариф',
           tariffs: [
             { name: 'Для врачей', price: '1 500 ₽', includes: ['Специализированное предложение для медицинских работников'] },
@@ -2708,8 +2925,11 @@ const competitors = {
       addons: [
         { title: 'Рутокен Lite', price: '2 450 ₽', condition: 'Базовый защищённый USB-носитель для хранения ключа электронной подписи' },
         { title: 'Рутокен ЭЦП 3.0', price: '3 200 ₽', condition: 'Криптотокен со встроенной криптографией: ключ создаётся и хранится внутри устройства' },
+        { title: 'Рутокен ЭЦП 3.0 NFC 3100', price: '4 000 ₽', condition: 'NFC-носитель, сертификат ФСБ', source: { label: 'Страница Рутокен ЭЦП 3.0 ↗', href: 'https://astral.ru/products/rutoken-etsp-3-0/' } },
         { title: 'JaCarta-2 SE', price: '2 350 ₽', condition: 'Защищённый носитель со встроенной криптографией; применяется в том числе для специализированных сценариев, включая ЕГАИС' },
-        { title: 'КриптоПро CSP 5.0, встроенная лицензия', price: '1 000 ₽', condition: 'Лицензия связана с сертификатом и позволяет работать с КЭП без отдельной лицензии КриптоПро для конкретного рабочего места' }
+        { title: 'КриптоПро CSP 5.0, встроенная лицензия', price: '1 000 ₽', condition: 'Лицензия связана с сертификатом и позволяет работать с КЭП без отдельной лицензии КриптоПро для конкретного рабочего места' },
+        { title: 'КриптоПро CSP 5.0, годовая лицензия', price: '2 500 ₽', condition: 'Отдельная лицензия на 12 месяцев, одно рабочее место, любое количество сертификатов', source: { label: 'Страница КриптоПро CSP 5.0 ↗', href: 'https://astral.ru/products/cryptopro/' } },
+        { title: 'КриптоПро CSP 5.0, бессрочная лицензия', price: '4 700 ₽', condition: 'Отдельная бессрочная лицензия, одно рабочее место, любое количество сертификатов', source: { label: 'Страница КриптоПро CSP 5.0 ↗', href: 'https://astral.ru/products/cryptopro/' } }
       ],
       promotionsEmptyNote: 'На дату среза публичные акции и специальные предложения по КЭП на официальных ресурсах Астрала не найдены.',
       analysis: 'Астрал сочетает розничную КЭП с отдельными продуктовыми контурами для 1С, МЧД и корпоративного выпуска. Для организаций предложение масштабируется от отдельного сертификата к централизованному управлению выпуском и полномочиями.'
@@ -2765,8 +2985,8 @@ const competitors = {
         },
         mobileSignature: {
           status: 'unconfirmed',
-          description: 'Не подтверждена возможность подписывать документы со смартфона КЭП, выпущенной УЦ «Калуга Астрал».',
-          sources: [{ href: 'https://astral.ru/products/astral-et/' }]
+          description: 'Астрал продаёт Рутокен ЭЦП 3.0 NFC, но возможность подписывать документы со смартфона КЭП, выпущенной УЦ «Калуга Астрал», не подтверждена.',
+          sources: [{ href: 'https://astral.ru/products/astral-et/' }, { href: 'https://astral.ru/products/rutoken-etsp-3-0/' }]
         }
       },
       organization: {
@@ -2844,6 +3064,7 @@ const competitors = {
         ] },
         { name: 'Внутренний документ «КЭП дневник покупки»', links: [{ label: 'Google Sheets ↗', href: 'https://docs.google.com/spreadsheets/d/1mQyQpnhwI7PVCHVHnA_pJ2r-7yOJ5SZf_2kloaZg1d4/edit?gid=444945529#gid=444945529' }] },
         { name: 'Электронная подпись и КЭП ФНС', links: [{ label: 'Астрал Подпись ↗', href: 'https://astral.ru/products/astral-et/' }, { label: 'КЭП ФНС ↗', href: 'https://astral.ru/products/kep-v-fns/' }] },
+        { name: 'СКЗИ и носители', links: [{ label: 'Рутокен ЭЦП 3.0 ↗', href: 'https://astral.ru/products/rutoken-etsp-3-0/' }, { label: 'КриптоПро CSP 5.0 ↗', href: 'https://astral.ru/products/cryptopro/' }] },
         { name: 'Корпоративные решения', links: [{ label: 'КЦР ↗', href: 'https://astral.ru/products/kcr/' }] },
         { name: 'API и МЧД', links: [{ label: 'API УКЭП ↗', href: 'https://platform.astral.ru/service/signingDocuments' }, { label: 'API МЧД ↗', href: 'https://platform.astral.ru/service/dov' }] },
         { name: 'Профессиональное присутствие и представители', links: [{ label: 'ФНС России ↗', href: 'https://www.nalog.gov.ru/rn40/news/seminar/16610504/' }, { label: 'Программа мероприятия по ЭПД ↗', href: 'https://1c-o.ru/blog/1c-meropriyatiya/epd-s-1-sentyabrya-2026-perehod-bez-riskov' }, { label: '1С-Рарус ↗', href: 'https://rarus-soft.ru/press/events/398930/' }] }
@@ -2940,12 +3161,55 @@ const styleFor = (column, total = false) => {
     number: 2,
     percent: 3,
     signedPercent: 4,
-    signedNumber: 5
+    signedNumber: 5,
+    integer: 11
   }[column.type] ?? 0;
-  return total ? base + 5 : base;
+  return total && base <= 5 ? base + 5 : base;
 };
 
-function createWorkbook({ sheetName, columns, rows }) {
+const workbookStyles = `<?xml version="1.0" encoding="UTF-8" standalone="yes"?><styleSheet xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main"><numFmts count="1"><numFmt numFmtId="165" formatCode="0.0%"/></numFmts><fonts count="2"><font><sz val="11"/><color rgb="FF20242B"/><name val="Arial"/></font><font><b/><sz val="11"/><color rgb="FFFFFFFF"/><name val="Arial"/></font></fonts><fills count="3"><fill><patternFill patternType="none"/></fill><fill><patternFill patternType="gray125"/></fill><fill><patternFill patternType="solid"><fgColor rgb="FF123955"/><bgColor indexed="64"/></patternFill></fill></fills><borders count="1"><border><left/><right/><top/><bottom/><diagonal/></border></borders><cellStyleXfs count="1"><xf numFmtId="0" fontId="0" fillId="0" borderId="0"/></cellStyleXfs><cellXfs count="12"><xf numFmtId="0" fontId="0" fillId="0" borderId="0" xfId="0"/><xf numFmtId="0" fontId="1" fillId="2" borderId="0" applyFont="1" applyFill="1" applyAlignment="1"><alignment horizontal="center" vertical="center"/></xf><xf numFmtId="3" fontId="0" fillId="0" borderId="0" applyNumberFormat="1"/><xf numFmtId="165" fontId="0" fillId="0" borderId="0" applyNumberFormat="1"/><xf numFmtId="165" fontId="0" fillId="0" borderId="0" applyNumberFormat="1"/><xf numFmtId="3" fontId="0" fillId="0" borderId="0" applyNumberFormat="1"/><xf numFmtId="0" fontId="1" fillId="0" borderId="0" applyFont="1"/><xf numFmtId="3" fontId="1" fillId="0" borderId="0" applyFont="1" applyNumberFormat="1"/><xf numFmtId="165" fontId="1" fillId="0" borderId="0" applyFont="1" applyNumberFormat="1"/><xf numFmtId="165" fontId="1" fillId="0" borderId="0" applyFont="1" applyNumberFormat="1"/><xf numFmtId="3" fontId="1" fillId="0" borderId="0" applyFont="1" applyNumberFormat="1"/><xf numFmtId="1" fontId="0" fillId="0" borderId="0" applyNumberFormat="1"/></cellXfs><cellStyles count="1"><cellStyle name="Обычный" xfId="0" builtinId="0"/></cellStyles><dxfs count="2"><dxf><font><color rgb="FF008A68"/></font></dxf><dxf><font><color rgb="FFBE453E"/></font></dxf></dxfs></styleSheet>`;
+
+function createWorkbook({ sheetName, columns, rows, freezeHeader = true }) {
+  const worksheet = createWorksheet(columns, rows, { freezeHeader });
+
+  return createZip([
+    { name: '[Content_Types].xml', content: '<?xml version="1.0" encoding="UTF-8" standalone="yes"?><Types xmlns="http://schemas.openxmlformats.org/package/2006/content-types"><Default Extension="rels" ContentType="application/vnd.openxmlformats-package.relationships+xml"/><Default Extension="xml" ContentType="application/xml"/><Override PartName="/xl/workbook.xml" ContentType="application/vnd.openxmlformats-officedocument.spreadsheetml.sheet.main+xml"/><Override PartName="/xl/worksheets/sheet1.xml" ContentType="application/vnd.openxmlformats-officedocument.spreadsheetml.worksheet+xml"/><Override PartName="/xl/styles.xml" ContentType="application/vnd.openxmlformats-officedocument.spreadsheetml.styles+xml"/></Types>' },
+    { name: '_rels/.rels', content: '<?xml version="1.0" encoding="UTF-8" standalone="yes"?><Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships"><Relationship Id="rId1" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/officeDocument" Target="xl/workbook.xml"/></Relationships>' },
+    { name: 'xl/workbook.xml', content: `<?xml version="1.0" encoding="UTF-8" standalone="yes"?><workbook xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships"><sheets><sheet name="${xmlEscape(sheetName)}" sheetId="1" r:id="rId1"/></sheets></workbook>` },
+    { name: 'xl/_rels/workbook.xml.rels', content: '<?xml version="1.0" encoding="UTF-8" standalone="yes"?><Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships"><Relationship Id="rId1" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/worksheet" Target="worksheets/sheet1.xml"/><Relationship Id="rId2" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/styles" Target="styles.xml"/></Relationships>' },
+    { name: 'xl/worksheets/sheet1.xml', content: worksheet },
+    { name: 'xl/styles.xml', content: workbookStyles }
+  ]);
+}
+
+function createXlsxBytes({ sheetName, columns, rows, sheets }) {
+  return sheets?.length
+    ? createMultiSheetWorkbook(sheets)
+    : createWorkbook({ sheetName, columns, rows });
+}
+
+function columnWidth(column, rows) {
+  if (!column.autoWidth) return column.width ?? 16;
+  const contentWidth = Math.max(
+    String(column.label ?? '').length,
+    ...rows.map((row) => String(row[column.key] ?? '').length)
+  );
+  return Math.max(column.minWidth ?? 10, Math.min(column.maxWidth ?? 30, contentWidth + 2));
+}
+
+function conditionalFormatting(columns, lastRow) {
+  if (lastRow < 2) return '';
+  let priority = 1;
+  return columns.map((column, index) => {
+    if (column.conditional !== 'signedPercent') return '';
+    const range = `${columnName(index)}2:${columnName(index)}${lastRow}`;
+    const result = `<conditionalFormatting sqref="${range}"><cfRule type="cellIs" dxfId="0" priority="${priority}" operator="greaterThan"><formula>0</formula></cfRule><cfRule type="cellIs" dxfId="1" priority="${priority + 1}" operator="lessThan"><formula>0</formula></cfRule></conditionalFormatting>`;
+    priority += 2;
+    return result;
+  }).join('');
+}
+
+function createWorksheet(columns, rows, { freezeHeader = true } = {}) {
   const header = `<row r="1" ht="24" customHeight="1">${columns.map((column, index) => cell(`${columnName(index)}1`, column.label, 1)).join('')}</row>`;
   const body = rows.map((row, rowIndex) => {
     const currentRow = rowIndex + 2;
@@ -2956,26 +3220,28 @@ function createWorkbook({ sheetName, columns, rows }) {
     )).join('')}</row>`;
   }).join('');
   const lastRow = rows.length + 1;
-  const widths = columns.map((column, index) => `<col min="${index + 1}" max="${index + 1}" width="${column.width ?? 16}" customWidth="1"/>`).join('');
-  const worksheet = `<?xml version="1.0" encoding="UTF-8" standalone="yes"?><worksheet xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main"><dimension ref="A1:${columnName(columns.length - 1)}${lastRow}"/><sheetViews><sheetView workbookViewId="0"><selection activeCell="A1" sqref="A1"/></sheetView></sheetViews><sheetFormatPr defaultRowHeight="18"/><cols>${widths}</cols><sheetData>${header}${body}</sheetData><autoFilter ref="A1:${columnName(columns.length - 1)}${lastRow}"/></worksheet>`;
-  const styles = `<?xml version="1.0" encoding="UTF-8" standalone="yes"?><styleSheet xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main"><numFmts count="4"><numFmt numFmtId="164" formatCode="#\,##0"/><numFmt numFmtId="165" formatCode="0.0%"/><numFmt numFmtId="166" formatCode="+0.0%;-0.0%;0.0%"/><numFmt numFmtId="167" formatCode="+#\,##0;-#\,##0;0"/></numFmts><fonts count="2"><font><sz val="11"/><color rgb="FF20242B"/><name val="Arial"/></font><font><b/><sz val="11"/><color rgb="FFFFFFFF"/><name val="Arial"/></font></fonts><fills count="3"><fill><patternFill patternType="none"/></fill><fill><patternFill patternType="gray125"/></fill><fill><patternFill patternType="solid"><fgColor rgb="FF123955"/><bgColor indexed="64"/></patternFill></fill></fills><borders count="1"><border><left/><right/><top/><bottom/><diagonal/></border></borders><cellStyleXfs count="1"><xf numFmtId="0" fontId="0" fillId="0" borderId="0"/></cellStyleXfs><cellXfs count="11"><xf numFmtId="0" fontId="0" fillId="0" borderId="0" xfId="0"/><xf numFmtId="0" fontId="1" fillId="2" borderId="0" applyFont="1" applyFill="1" applyAlignment="1"><alignment horizontal="center" vertical="center"/></xf><xf numFmtId="164" fontId="0" fillId="0" borderId="0" applyNumberFormat="1"/><xf numFmtId="165" fontId="0" fillId="0" borderId="0" applyNumberFormat="1"/><xf numFmtId="166" fontId="0" fillId="0" borderId="0" applyNumberFormat="1"/><xf numFmtId="167" fontId="0" fillId="0" borderId="0" applyNumberFormat="1"/><xf numFmtId="0" fontId="1" fillId="0" borderId="0" applyFont="1"/><xf numFmtId="164" fontId="1" fillId="0" borderId="0" applyFont="1" applyNumberFormat="1"/><xf numFmtId="165" fontId="1" fillId="0" borderId="0" applyFont="1" applyNumberFormat="1"/><xf numFmtId="166" fontId="1" fillId="0" borderId="0" applyFont="1" applyNumberFormat="1"/><xf numFmtId="167" fontId="1" fillId="0" borderId="0" applyFont="1" applyNumberFormat="1"/></cellXfs><cellStyles count="1"><cellStyle name="Обычный" xfId="0" builtinId="0"/></cellStyles></styleSheet>`;
+  const widths = columns.map((column, index) => `<col min="${index + 1}" max="${index + 1}" width="${columnWidth(column, rows)}" customWidth="1"/>`).join('');
+  const sheetView = freezeHeader
+    ? '<sheetViews><sheetView workbookViewId="0"><pane ySplit="1" topLeftCell="A2" activePane="bottomLeft" state="frozen"/><selection pane="bottomLeft" activeCell="A2" sqref="A2"/></sheetView></sheetViews>'
+    : '<sheetViews><sheetView workbookViewId="0"><selection activeCell="A1" sqref="A1"/></sheetView></sheetViews>';
+  return `<?xml version="1.0" encoding="UTF-8" standalone="yes"?><worksheet xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main"><dimension ref="A1:${columnName(columns.length - 1)}${lastRow}"/>${sheetView}<sheetFormatPr defaultRowHeight="18"/><cols>${widths}</cols><sheetData>${header}${body}</sheetData><autoFilter ref="A1:${columnName(columns.length - 1)}${lastRow}"/>${conditionalFormatting(columns, lastRow)}</worksheet>`;
+}
 
+function createMultiSheetWorkbook(sheets) {
+  const sheetNodes = sheets.map((sheet, index) => `<sheet name="${xmlEscape(sheet.sheetName)}" sheetId="${index + 1}" r:id="rId${index + 1}"/>`).join('');
+  const worksheetRels = sheets.map((sheet, index) => `<Relationship Id="rId${index + 1}" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/worksheet" Target="worksheets/sheet${index + 1}.xml"/>`).join('');
   return createZip([
-    { name: '[Content_Types].xml', content: '<?xml version="1.0" encoding="UTF-8" standalone="yes"?><Types xmlns="http://schemas.openxmlformats.org/package/2006/content-types"><Default Extension="rels" ContentType="application/vnd.openxmlformats-package.relationships+xml"/><Default Extension="xml" ContentType="application/xml"/><Override PartName="/xl/workbook.xml" ContentType="application/vnd.openxmlformats-officedocument.spreadsheetml.sheet.main+xml"/><Override PartName="/xl/worksheets/sheet1.xml" ContentType="application/vnd.openxmlformats-officedocument.spreadsheetml.worksheet+xml"/><Override PartName="/xl/styles.xml" ContentType="application/vnd.openxmlformats-officedocument.spreadsheetml.styles+xml"/></Types>' },
+    { name: '[Content_Types].xml', content: `<?xml version="1.0" encoding="UTF-8" standalone="yes"?><Types xmlns="http://schemas.openxmlformats.org/package/2006/content-types"><Default Extension="rels" ContentType="application/vnd.openxmlformats-package.relationships+xml"/><Default Extension="xml" ContentType="application/xml"/><Override PartName="/xl/workbook.xml" ContentType="application/vnd.openxmlformats-officedocument.spreadsheetml.sheet.main+xml"/><Override PartName="/xl/styles.xml" ContentType="application/vnd.openxmlformats-officedocument.spreadsheetml.styles+xml"/>${sheets.map((sheet, index) => `<Override PartName="/xl/worksheets/sheet${index + 1}.xml" ContentType="application/vnd.openxmlformats-officedocument.spreadsheetml.worksheet+xml"/>`).join('')}</Types>` },
     { name: '_rels/.rels', content: '<?xml version="1.0" encoding="UTF-8" standalone="yes"?><Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships"><Relationship Id="rId1" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/officeDocument" Target="xl/workbook.xml"/></Relationships>' },
-    { name: 'xl/workbook.xml', content: `<?xml version="1.0" encoding="UTF-8" standalone="yes"?><workbook xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships"><sheets><sheet name="${xmlEscape(sheetName)}" sheetId="1" r:id="rId1"/></sheets></workbook>` },
-    { name: 'xl/_rels/workbook.xml.rels', content: '<?xml version="1.0" encoding="UTF-8" standalone="yes"?><Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships"><Relationship Id="rId1" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/worksheet" Target="worksheets/sheet1.xml"/><Relationship Id="rId2" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/styles" Target="styles.xml"/></Relationships>' },
-    { name: 'xl/worksheets/sheet1.xml', content: worksheet },
-    { name: 'xl/styles.xml', content: styles }
+    { name: 'xl/workbook.xml', content: `<?xml version="1.0" encoding="UTF-8" standalone="yes"?><workbook xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships"><sheets>${sheetNodes}</sheets></workbook>` },
+    { name: 'xl/_rels/workbook.xml.rels', content: `<?xml version="1.0" encoding="UTF-8" standalone="yes"?><Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships">${worksheetRels}<Relationship Id="rId${sheets.length + 1}" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/styles" Target="styles.xml"/></Relationships>` },
+    ...sheets.map((sheet, index) => ({ name: `xl/worksheets/sheet${index + 1}.xml`, content: createWorksheet(sheet.columns, sheet.rows, sheet) })),
+    { name: 'xl/styles.xml', content: workbookStyles }
   ]);
 }
 
-function createXlsxBytes({ sheetName, columns, rows }) {
-  return createWorkbook({ sheetName, columns, rows });
-}
-
-function downloadXlsx({ filename, sheetName, columns, rows }) {
-  const workbook = createXlsxBytes({ sheetName, columns, rows });
+function downloadXlsx({ filename, sheetName, columns, rows, sheets }) {
+  const workbook = createXlsxBytes({ sheetName, columns, rows, sheets });
   const blob = new Blob([workbook], { type: 'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet' });
   const url = URL.createObjectURL(blob);
   const link = document.createElement('a');
@@ -2991,6 +3257,9 @@ const app = document.querySelector('#app');
 const esc = (value = '') => String(value).replace(/[&<>"']/g, (char) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#039;' })[char]);
 const linkTo = (item, label = item.name) => item.href ? `<a href="${esc(item.href)}">${esc(label)}</a>` : esc(label);
 let activeRankingMode = 'all';
+let activeFinancialMetric = 'revenue';
+let activeKonturCategoryYear;
+let activeKonturCategoryMode = 'quarters';
 
 // The Market navigation is the public entry point for competitor profiles.
 // Keep incomplete legacy profiles out of every Market navigation surface until
@@ -3004,11 +3273,17 @@ function competitorMenu() {
   return `<details class="nav-menu"><summary>Конкуренты</summary><div>${menuItems.map((item) => `<a href="#competitor/${item.slug}">${esc(item.shortName)}</a>`).join('')}</div></details>`;
 }
 
+function closeCompetitorMenus(except = null) {
+  document.querySelectorAll('.nav-menu[open]').forEach((menu) => {
+    if (menu !== except) menu.removeAttribute('open');
+  });
+}
+
 function layout(content, current) {
   app.innerHTML = `
     <header class="topbar">
       <a class="logo" href="#market">РАДАР <span>РЫНКА УЦ</span></a>
-      <nav><a class="${current === 'market' ? 'active' : ''}" href="#market">Рынок</a>${competitorMenu()}</nav>
+      <nav><a class="${current === 'market' ? 'active' : ''}" href="#market">Рынок</a><a class="${current === 'kontur' ? 'active' : ''}" href="#kontur">Контур</a>${competitorMenu()}</nav>
     </header>
     <main>${content}</main>
     <footer>${current === 'market' ? 'Данные за январь–июнь 2026 · методика, ограничения и источники доступны для проверки' : 'MVP · срез 1П 2026 · факты, расчёты и аналитические выводы разделены'}</footer>`;
@@ -3057,13 +3332,15 @@ function renderMarketMchd() {
     <div class="mchd-columns">${mchdTable(market.mchd.transferred, 'Передано на хранение')}${mchdTable(market.mchd.requested, 'Запрошено из реестра')}</div>`);
 }
 
-const info = (text, label = 'Пояснение') => `<span class="info-tip" tabindex="0" aria-label="${esc(label)}"><span>i</span><span role="tooltip">${esc(text)}</span></span>`;
+const infoTip = (content, label) => `<span class="info-tip" data-info-tip tabindex="0" role="button" aria-expanded="false" aria-label="${esc(label)}"><span aria-hidden="true">i</span><span role="tooltip">${content}</span></span>`;
+const info = (text, label = 'Пояснение') => infoTip(esc(text), label);
 const externalLink = (source) => `<a href="${esc(source.href)}"${source.href.startsWith('http') ? ' target="_blank" rel="noreferrer"' : ''}>${esc(source.label ?? source.name)}</a>`;
+const embeddedSourceLink = (source) => `<a class="source-link" href="${esc(source.href)}" target="_blank" rel="noreferrer">${esc(source.text)}&nbsp;<span class="source-arrow">↗</span></a>`;
 const infoWithEmbeddedSource = (item, label) => {
   const embedded = item.infoEmbedded ?? item;
-  return `<span class="info-tip" tabindex="0" aria-label="${esc(label)}"><span>i</span><span role="tooltip">${esc(embedded.before)}<a href="${esc(embedded.source.href)}" target="_blank" rel="noreferrer">${esc(embedded.linkText)} <span class="source-arrow">↗</span></a>${esc(embedded.after ?? '')}${(embedded.extraSources ?? []).map((source) => ` <a href="${esc(source.href)}" target="_blank" rel="noreferrer">${esc(source.text)} <span class="source-arrow">↗</span></a>${esc(source.after ?? '')}`).join('')}</span></span>`;
+  return infoTip(`${esc(embedded.before)}${embeddedSourceLink({ text: embedded.linkText, href: embedded.source.href })}${esc(embedded.after ?? '')}${(embedded.extraSources ?? []).map((source) => ` ${embeddedSourceLink(source)}${esc(source.after ?? '')}`).join('')}`, label);
 };
-const infoWithSource = (text, source, label = 'Пояснение') => `<span class="info-tip" tabindex="0" aria-label="${esc(label)}"><span>i</span><span role="tooltip">${esc(text)} ${externalLink(source)}</span></span>`;
+const infoWithSource = (text, source, label = 'Пояснение') => infoTip(`${esc(text)} ${externalLink(source)}`, label);
 const inlineInfo = (content, tooltip, className = '') => tooltip ? `<span class="info-inline${className ? ` ${className}` : ''}"><span>${content}</span>${tooltip}</span>` : content;
 const textWithInfo = (text, tooltip, className = '') => {
   if (!tooltip) return esc(text);
@@ -3071,6 +3348,9 @@ const textWithInfo = (text, tooltip, className = '') => {
   const lastWord = words.pop();
   return `${words.length ? `${esc(words.join(' '))} ` : ''}${inlineInfo(esc(lastWord), tooltip, className)}`;
 };
+const promoPriceWithInfo = (price, tooltip) => tooltip
+  ? `<span class="promo-price-with-info">${esc(price)}${tooltip}</span>`
+  : esc(price);
 
 function formatVolumeChange(value) {
   if (!Number.isFinite(value)) return '—';
@@ -3166,6 +3446,174 @@ function renderRankingAnalysis(mode = activeRankingMode) {
   return renderRadarAnalysis(market.ranking.analysis?.[mode]);
 }
 
+function formatFinancialValue(value) {
+  if (!Number.isFinite(value)) return '—';
+  const sign = value < 0 ? '−' : '';
+  const absolute = Math.abs(value);
+  if (absolute >= 1000) return `${sign}${(absolute / 1000).toFixed(1).replace('.', ',')} млрд ₽`;
+  return `${sign}${absolute.toFixed(1).replace('.', ',')} млн ₽`;
+}
+
+function formatFinancialTooltipValue(value, metricKey) {
+  if (metricKey === 'revenue') {
+    const sign = value < 0 ? '−' : '';
+    const digits = (Math.abs(value) / 1000).toFixed(3).replace('.', ',');
+    return `${sign}${digits} млрд ₽`;
+  }
+  return formatFinancialValue(value);
+}
+
+function formatFinancialPercent(value) {
+  const sign = value > 0 ? '+' : value < 0 ? '−' : '';
+  return `${sign}${Math.abs(value * 100).toFixed(1).replace('.', ',')}%`;
+}
+
+function financialChange(values) {
+  const previous = values[1];
+  const current = values[2];
+  if (!Number.isFinite(previous) || !Number.isFinite(current)) return '—';
+  if (previous >= 0 && current < 0) return 'Переход к убытку';
+  if (previous < 0 && current < 0) return formatFinancialValue(current - previous);
+  if (previous === 0) return '—';
+  return formatFinancialPercent(current / previous - 1);
+}
+
+function financialCagr(values) {
+  const start = values[0];
+  const end = values[2];
+  if (!Number.isFinite(start) || !Number.isFinite(end) || start <= 0 || end <= 0) return '—';
+  return formatFinancialPercent((end / start) ** 0.5 - 1);
+}
+
+function financialCagrLabel(values) {
+  return financialCagr(values);
+}
+
+function formatFinancialChartValue(value, metricKey) {
+  const absolute = Math.abs(value);
+  const sign = value < 0 ? '−' : '';
+  if (metricKey === 'revenue') {
+    return `${sign}${(absolute / 1000).toFixed(1).replace('.', ',')}`;
+  }
+  return `${sign}${absolute.toFixed(1).replace('.', ',')}`;
+}
+
+function financialChartPlayerName(player) {
+  return player.name === 'Тензор / Saby' ? 'Тензор' : player.name;
+}
+
+function financialGroupTooltipContent(player, metricKey) {
+  const years = ['2023', '2024', '2025'];
+  const values = player.values.map((value, index) => `<li><span><i class="financial-year-${years[index]}"></i>${years[index]}</span><b>${Number.isFinite(value) ? esc(formatFinancialTooltipValue(value, metricKey)) : 'Нет данных'}</b></li>`).join('');
+  const cagr = financialCagr(player.values);
+  const cagrText = player.name === 'Росэлторг' && metricKey === 'revenue' ? 'Не рассчитан' : cagr === '—' ? 'Не рассчитан' : cagr;
+  return `<strong>${esc(player.name)}</strong><p>${esc(metricKey === 'revenue' ? 'Выручка, млрд ₽' : 'Чистая прибыль, млн ₽')}</p><ul>${values}</ul><div><span>CAGR 2023–2025</span><b>${esc(cagrText)}</b></div>`;
+}
+
+function financialPlayerTooltip(player) {
+  if (!player.accent || !player.infoLines?.length) return '';
+  return `<span class="info-tip financial-kontur-tooltip" tabindex="0" aria-label="Финансовый периметр ${esc(player.name)}" data-financial-kontur-tooltip><span>i</span><span role="tooltip"><span class="tooltip-title">${esc(player.infoIntro)}</span>${player.infoLines.map((line) => `<a class="tooltip-link-line" href="${esc(line.href)}" target="_blank" rel="noreferrer">${esc(line.label)}</a>`).join('')}</span></span>`;
+}
+
+function financialPlayerName(player) {
+  const name = player.source?.href
+    ? `<a href="${esc(player.source.href)}" target="_blank" rel="noreferrer">${esc(player.name)}</a>`
+    : esc(player.name);
+  return `<span class="financial-player-name">${name}${financialPlayerTooltip(player)}</span>`;
+}
+
+function renderFinancialChart(metricKey = activeFinancialMetric) {
+  const metric = market.financials.metrics[metricKey];
+  const values = metric.players.flatMap((player) => player.values.filter(Number.isFinite));
+  const observedPositiveMax = Math.max(...values.filter((value) => value > 0), 1);
+  const positiveMax = observedPositiveMax * 1.12;
+  const negativeMax = Math.max(...values.filter((value) => value < 0).map(Math.abs), 0);
+  const hasNegative = negativeMax > 0;
+  const chartHeight = 360;
+  const positiveHeight = hasNegative ? Math.round(chartHeight * positiveMax / (positiveMax + negativeMax)) : chartHeight;
+  const negativeHeight = hasNegative ? chartHeight - positiveHeight : 0;
+  const chartStyle = `--financial-positive-height:${positiveHeight}px;--financial-negative-height:${negativeHeight}px;--financial-chart-height:${chartHeight}px;`;
+  const years = ['2023', '2024', '2025'];
+  const grid = [0, .25, .5, .75, 1].map((ratio, index) => `<i class="financial-grid-line${index === 0 ? ' is-zero' : ''}" style="bottom:${negativeHeight + positiveHeight * ratio}px"></i>`).join('');
+  const players = metric.players.map((player, playerIndex) => {
+    const barSizes = player.values.map((value) => {
+      if (!Number.isFinite(value)) return 0;
+      return value < 0 ? Math.abs(value) / negativeMax * negativeHeight : value / positiveMax * positiveHeight;
+    });
+    const bars = player.values.map((value, index) => {
+      if (!Number.isFinite(value)) return `<div class="financial-bar is-placeholder" aria-hidden="true"></div>`;
+      const isNegative = value < 0;
+      const size = barSizes[index];
+      const tooltip = `${player.name} · ${years[index]} · ${formatFinancialTooltipValue(value, metricKey)}`;
+      return `<div class="financial-bar ${isNegative ? 'is-negative' : ''} financial-year-${years[index]}" style="--financial-bar-size:${size}px" tabindex="0" title="${esc(tooltip)}" aria-label="${esc(tooltip)}"><span>${esc(formatFinancialChartValue(value, metricKey))}</span><i></i></div>`;
+    }).join('');
+    const hoverHeight = Math.max(90, ...barSizes);
+    const cagr = financialCagr(player.values);
+    const cagrLabel = player.name === 'Росэлторг' && metricKey === 'revenue' ? '—*' : financialCagrLabel(player.values);
+    return `<article class="financial-chart-player${player.accent ? ' is-kontur' : ''}" data-financial-player="${playerIndex}" tabindex="0" role="button" aria-expanded="false" aria-label="Финансовые показатели: ${esc(player.name)}"><div class="financial-bars"><span class="financial-hover-zone" data-financial-hover-zone aria-hidden="true" style="--financial-hover-height:${hoverHeight}px"></span>${bars}</div><h3>${financialPlayerName({ ...player, name: financialChartPlayerName(player) })}</h3><p class="financial-cagr${cagr.startsWith('+') ? ' is-positive' : ''}">${esc(cagrLabel)}</p></article>`;
+  }).join('');
+  const footnotes = metricKey === 'revenue' ? `<div class="financial-footnotes"><p>* Для Росэлторга CAGR за 2023–2025 годы не рассчитан: отсутствуют данные за 2025 год.</p><p>Источник: <a href="https://bo.nalog.gov.ru/" target="_blank" rel="noreferrer">ГИР БО ФНС России <span aria-hidden="true">↗</span></a></p></div>` : '';
+  return `<div class="financial-chart-shell" data-financial-chart-shell data-financial-metric="${esc(metricKey)}"><div class="financial-chart-title">${esc(metric.chartTitle)}</div><div class="financial-chart-scroll"><div class="financial-chart" style="${chartStyle}--financial-player-count:${metric.players.length};"><div class="financial-chart-grid" aria-hidden="true">${grid}</div>${players}<div class="financial-legend" aria-label="Легенда годов"><span><i class="financial-year-2023"></i>2023</span><span><i class="financial-year-2024"></i>2024</span><span><i class="financial-year-2025"></i>2025</span><span class="financial-cagr-key">CAGR 2023–2025 — среднегодовой темп роста выручки</span></div></div></div><div class="financial-group-tooltip" data-financial-group-tooltip role="tooltip" hidden></div></div>${footnotes}`;
+}
+
+function financialExportChange(values) {
+  const previous = values[1];
+  const current = values[2];
+  if (!Number.isFinite(previous) || !Number.isFinite(current)) return '—';
+  if (previous >= 0 && current < 0) return 'Переход к убытку';
+  if (previous < 0 && current < 0) return `${current - previous} млн ₽`;
+  if (previous === 0) return '—';
+  return current / previous - 1;
+}
+
+function financialExportMeta(player) {
+  if (player.legalEntity || player.inn) return { legalEntity: player.legalEntity ?? '', inn: player.inn ?? '' };
+  const [legalEntity] = String(player.info ?? '').split('. ');
+  const inn = String(player.info ?? '').match(/ИНН\s+(\d+)/)?.[1] ?? '';
+  return { legalEntity, inn };
+}
+
+function downloadFinancials(metricKey = activeFinancialMetric) {
+  const metric = market.financials.metrics[metricKey];
+  downloadXlsx({
+    filename: `Экономический_срез_${metric.label}_2023-2025.xlsx`,
+    sheetName: metric.label,
+    columns: [
+      { key: 'name', label: 'Игрок', type: 'text', width: 24 },
+      { key: 'legalEntity', label: 'Юридическое лицо / финансовый периметр', type: 'text', width: 50 },
+      { key: 'inn', label: 'ИНН', type: 'text', width: 16 },
+      { key: 'year2023', label: '2023', type: 'number', width: 16 },
+      { key: 'year2024', label: '2024', type: 'number', width: 16 },
+      { key: 'year2025', label: '2025', type: 'number', width: 16 },
+      { key: 'change', label: 'Изменение 2025/2024', type: 'signedPercent', width: 24 },
+      { key: 'cagr', label: 'CAGR 2023–2025', type: 'signedPercent', width: 19 },
+      { key: 'source', label: 'Источник', type: 'text', width: 56 }
+    ],
+    rows: metric.players.map((player) => {
+      const meta = financialExportMeta(player);
+      return {
+        name: player.name,
+        legalEntity: meta.legalEntity,
+        inn: meta.inn,
+        year2023: Number.isFinite(player.values[0]) ? player.values[0] : '',
+        year2024: Number.isFinite(player.values[1]) ? player.values[1] : '',
+        year2025: Number.isFinite(player.values[2]) ? player.values[2] : '',
+        change: financialExportChange(player.values),
+        cagr: financialCagr(player.values) === '—' ? '' : (player.values[2] / player.values[0]) ** .5 - 1,
+        source: player.sources?.map((source) => source.href).join('\n') || player.source?.href || '—'
+      };
+    })
+  });
+}
+
+function renderFinancialAnalysis(metricKey = activeFinancialMetric) {
+  return renderRadarAnalysis(market.financials.metrics[metricKey].analysis);
+}
+
+function renderFinancialSnapshot(metricKey = activeFinancialMetric) {
+  return `${renderFinancialChart(metricKey)}${renderFinancialAnalysis(metricKey)}`;
+}
+
 function renderMchdRankingRow(item, index, maxValue, totalValue) {
   const volume = esc(item.value.toLocaleString('ru-RU'));
   const volumeMarkup = item.breakdown
@@ -3254,7 +3702,13 @@ function marketSignalRows(signals) {
 
 function renderMarket() {
   activeRankingMode = 'all';
-  const heroCards = market.hero.cards.map((card) => `<article class="hero-card ${esc(card.id)}"><div><h2>${textWithInfo(card.title, card.info ? info(card.info) : '')}</h2>${card.subtitle ? `<p class="hero-card-subtitle">${esc(card.subtitle)}</p>` : ''}</div><div class="hero-card-metrics"><p><strong>${esc(card.volume)}</strong> <span>${esc(card.unit)}</span></p><b>${esc(card.growth)}</b></div>${card.share ? `<p class="hero-card-share">${esc(card.share)}</p>` : ''}${card.shares ? `<ul>${card.shares.map((share) => `<li>${esc(share)}</li>`).join('')}</ul>` : ''}</article>`).join('');
+  activeFinancialMetric = 'revenue';
+  const heroCards = market.hero.cards.map((card) => {
+    const content = `<div><h2>${textWithInfo(card.title, card.info ? info(card.info) : '')}</h2>${card.subtitle ? `<p class="hero-card-subtitle">${esc(card.subtitle)}</p>` : ''}</div><div class="hero-card-metrics"><p><strong>${esc(card.volume)}</strong> <span>${esc(card.unit)}</span></p><b>${esc(card.growth)}</b></div>${card.share ? `<p class="hero-card-share">${esc(card.share)}</p>` : ''}${card.shares ? `<ul>${card.shares.map((share) => `<li>${esc(share)}</li>`).join('')}</ul>` : ''}`;
+    return card.href
+      ? `<a class="hero-card ${esc(card.id)}" href="${esc(card.href)}">${content}</a>`
+      : `<article class="hero-card ${esc(card.id)}">${content}</article>`;
+  }).join('');
 
   const structureBars = ['previous', 'current'].map((period) => `<article class="market-share-row"><div class="share-period"><b>${esc(market.period[period])}</b></div><div class="share-bar" aria-label="Структура рынка за ${esc(market.period[period])}">${market.structure.segments.map((segment) => `<div class="segment ${esc(segment.id)}" style="width:${segment[period].share}%"><span>${String(segment[period].share).replace('.', ',')}%</span></div>`).join('')}</div><div class="share-legend">${market.structure.segments.map((segment) => `<p><i class="${esc(segment.id)}"></i><span>${textWithInfo(segment.name, segment.info ? info(segment.info) : '')}</span><b>${esc(segment[period].volume)}${period === 'current' ? ` · ${esc(segment.growth)}` : ''}</b>${period === 'current' ? `<em>${esc(segment.change)}</em>` : ''}</p>`).join('')}</div></article>`).join('');
 
@@ -3264,6 +3718,8 @@ function renderMarket() {
 
   const comparisonPeriod = 'Сравнение: Янв–июнь 2025 → Янв–июнь 2026';
   const ranking = `<p class="market-period ranking-period">${comparisonPeriod}</p><div class="ranking-head"><div class="ranking-tabs" role="group" aria-label="Срез рейтинга"><button class="active" type="button" data-ranking="all">Все</button><button type="button" data-ranking="commercial">Коммерческие</button><button type="button" data-ranking="state">Государственные</button></div><div class="ranking-actions"><div class="ranking-meta">${inlineInfo(`<b data-ranking-top10>${esc(market.ranking.slices.all.meta)}</b>`, info(market.ranking.info, 'Как читать рейтинг'))}</div><button class="ranking-download" type="button" data-ranking-download>Скачать XLSX ↓</button></div></div><div class="ranking-table"><table><thead><tr><th>№</th><th>Игрок</th><th>Объем</th><th>Доля</th><th>Динамика</th></tr></thead><tbody data-ranking-body>${renderRankingRows()}</tbody></table></div><div data-ranking-analysis>${renderRankingAnalysis('all')}</div>`;
+
+  const financials = `<div class="financial-meta-row"><p class="market-period financial-period">${esc(market.financials.summaryLine)}</p><button class="ranking-download" type="button" data-financial-download>Скачать XLSX ↓</button></div><div data-financial-snapshot>${renderFinancialSnapshot('revenue')}</div>`;
 
   const mchdMax = market.mchd.transferred[0].value;
   const mchdTotal = market.mchd.transferred.reduce((sum, item) => sum + item.value, market.mchd.portalFnsValue);
@@ -3288,7 +3744,8 @@ function renderMarket() {
     ${section('СТРУКТУРА РЫНКА', 'Какие сегменты обеспечили рост рынка', `<div class="structure-visual">${structureBars}</div>${renderRadarAnalysis(market.structure.conclusion)}`, 'market-section')}
     ${section('КОНТУР НА РЫНКЕ', 'Динамика выпуска и доли', `<p class="market-period">${comparisonPeriod}</p>${growth}${shares}${renderRadarAnalysis(market.konturPosition.conclusion)}`, 'market-section')}
     ${section('ИГРОКИ РЫНКА', 'Как меняется рынок', ranking, 'market-section ranking-section')}
-    ${section('МЧД', 'Где сосредоточена активность инфраструктуры МЧД', mchd, 'market-section')}
+    ${section('ЭКОНОМИЧЕСКИЙ СРЕЗ', 'Как меняется выручка игроков', financials, 'market-section financial-section')}
+    ${section('МЧД', 'Где сосредоточена активность инфраструктуры МЧД', mchd, 'market-section mchd-section')}
     <section class="market-section signals-section"><div class="section-heading"><div><p class="eyebrow">СИГНАЛЫ РЫНКА</p><h2>Что меняется в регуляторике и у конкурентов</h2></div><p>Актуально на ${esc(market.period.updatedAt)}</p></div>${signals}</section>
     ${teamConclusions ? section('ВЫВОДЫ ДЛЯ КОМАНДЫ', 'Что учитывать в работе с рынком', teamConclusions, 'market-section') : ''}
     <section class="collapsible-section">${demographics}</section>
@@ -3330,6 +3787,15 @@ function formatAddonCount(count) {
   return `${count} ${word}`;
 }
 
+function renderAddonPrice(item) {
+  const tooltip = !item.priceInfo
+    ? ''
+    : typeof item.priceInfo === 'string'
+      ? info(item.priceInfo, `Уточнение цены «${item.title}»`)
+      : infoWithSource(item.priceInfo.text, item.priceInfo.source, `Уточнение цены «${item.title}»`);
+  return inlineInfo(esc(item.price), tooltip);
+}
+
 function renderProductsV2(competitor, className = '') {
   const data = competitor.productsV2;
   const baseOffers = data.baseOffers ?? [];
@@ -3354,11 +3820,11 @@ function renderProductsV2(competitor, className = '') {
   const addons = data.addons?.length ? `
     <div class="product-addons"><h3 class="competitor-subheading product-subheading">${textWithInfo(data.addonsTitle ?? 'Дополнения к КЭП', data.addonsInfo ? infoWithEmbeddedSource(data.addonsInfo, 'Условия стоимости носителей') : '')}</h3>
       <div class="product-addons-summary"><p>${esc(addonsSummary)}</p><button class="secondary-action inline-disclosure" type="button" data-product-addons-toggle="${esc(addonsKey)}">Подробнее ↓</button></div>
-      <div class="table-wrap product-addon-table product-addon-panel" data-product-addons-panel="${esc(addonsKey)}" hidden><table><thead><tr><th>Позиция</th><th>Цена</th><th>Условие</th></tr></thead><tbody>${data.addons.map((item) => `<tr><td>${esc(item.title)}</td><td>${esc(item.price)}</td><td>${esc(item.condition)}</td></tr>`).join('')}</tbody></table>${data.addonsTableNote ? `<p class="product-addon-note">${esc(data.addonsTableNote)}</p>` : ''}</div>
+      <div class="table-wrap product-addon-table product-addon-panel" data-product-addons-panel="${esc(addonsKey)}" hidden><table><thead><tr><th>Позиция</th><th>Цена</th><th>Условие</th></tr></thead><tbody>${data.addons.map((item) => `<tr><td>${textWithInfo(item.title, item.source ? infoWithSource('Стоимость и условия позиции опубликованы на официальной странице.', item.source, `Источник «${item.title}»`) : '')}</td><td>${renderAddonPrice(item)}</td><td>${esc(item.condition)}</td></tr>`).join('')}</tbody></table>${data.addonsTableNote ? `<p class="product-addon-note">${esc(data.addonsTableNote)}</p>` : ''}</div>
     </div>` : '';
   const promotions = data.promotions?.length ? `
     <h3 class="competitor-subheading product-subheading">Акции и специальные предложения</h3>
-    <div class="promo-grid promo-grid-${Math.min(data.promotions.length, 3)}">${data.promotions.map((promo) => `<article><span>${esc(promo.label)}</span><h4>${esc(promo.title)}</h4><strong>${esc(promo.value)}</strong><p>${esc(promo.description)}</p>${promo.note ? `<p class="promo-note">${esc(promo.note)}</p>` : ''}</article>`).join('')}</div>` : data.promotionsEmptyNote ? `
+    <div class="promo-grid promo-grid-${Math.min(data.promotions.length, 3)}">${data.promotions.map((promo) => `<article><span>${esc(promo.label)}</span><h4>${esc(promo.title)}</h4><strong>${promoPriceWithInfo(promo.value, promo.valueInfo ? infoWithEmbeddedSource(promo.valueInfo, `Пояснение цены «${promo.title}»`) : '')}</strong><p>${esc(promo.description)}</p>${promo.note ? `<p class="promo-note">${esc(promo.note)}</p>` : ''}</article>`).join('')}</div>` : data.promotionsEmptyNote ? `
     <h3 class="competitor-subheading product-subheading">Акции и специальные предложения</h3>
     <div class="product-empty-state">${esc(data.promotionsEmptyNote)}</div>` : '';
   const analysis = renderRadarAnalysis(data.analysis);
@@ -3443,7 +3909,10 @@ function renderJourneyV2(competitor, className = '') {
   const contextParts = noResearch
     ? [researchContext.scenario, researchContext.period]
     : ['Контрольная покупка', researchContext.scenario, researchContext.period];
-  const context = `<div class="journey-context"><p>${contextParts.filter(Boolean).map(esc).join(' · ')}</p><span class="${contextStatusClass}">${esc(statusLabel)}</span></div>`;
+  const defaultContextLabel = contextParts.filter(Boolean).join(' · ');
+  const contextLabel = researchContext.contextLabel
+    ?? (noResearch && !defaultContextLabel ? 'Консультация и контрольная покупка не проводились' : defaultContextLabel);
+  const context = `<div class="journey-context"><p>${esc(contextLabel)}</p><span class="${contextStatusClass}">${esc(statusLabel)}</span></div>`;
   const stagesList = data.journeyStages ?? [];
   const stages = !noResearch && stagesList.length ? `<div class="journey-stage-grid">${stagesList.map(renderJourneyStage).join('')}</div>` : '';
   const panels = noResearch ? '' : stagesList.map(renderJourneyPanel).join('');
@@ -3523,7 +3992,10 @@ function renderReputation(competitor) {
 function renderPresenceV2(competitor, className = '') {
   const data = competitor.presenceV2 ?? {};
   const reputation = data.reputation ?? {};
-  const renderEvent = (item) => `<article class="presence-event"><div><time>${esc(item.date)}</time>${item.status ? `<span class="status-conditional">${esc(item.status)}</span>` : ''}</div><h4>${esc(item.title)}</h4><p>${esc(item.description)}</p>${item.source ? `<a class="presence-event-source" href="${esc(item.source.href)}" target="_blank" rel="noreferrer">${esc(item.source.label ?? 'Источник')} ↗</a>` : ''}</article>`;
+  const renderEvent = (item) => {
+    const tags = item.tags?.length ? item.tags.slice(0, 2) : (item.status ? [item.status] : []);
+    return `<article class="presence-event"><div><time>${esc(item.date)}</time>${tags.map((tag) => `<span class="status-conditional">${esc(tag)}</span>`).join('')}</div><h4>${esc(item.title)}</h4><p>${esc(item.description)}</p>${item.source ? `<a class="presence-event-source" href="${esc(item.source.href)}" target="_blank" rel="noreferrer">${esc(item.source.label ?? 'Источник')} ↗</a>` : ''}</article>`;
+  };
   const renderExpert = (item) => `<article><strong>${esc(item.name)}</strong><p>${esc(item.position)}</p></article>`;
   const asOf = data.asOf ? new Date(`${data.asOf}T00:00:00`) : new Date();
   asOf.setHours(0, 0, 0, 0);
@@ -3548,9 +4020,7 @@ function renderPresenceV2(competitor, className = '') {
       if (aFuture !== bFuture) return aFuture ? -1 : 1;
       return aFuture ? aDate - bDate : bDate - aDate;
     });
-  const visibleEvents = data.showAllEvents ? eventItems : eventItems.slice(0, 2);
-  const extraEvents = data.showAllEvents ? [] : eventItems.slice(2);
-  const events = `${visibleEvents.map(renderEvent).join('')}${extraEvents.length ? `<div class="presence-more" data-presence-more="events" hidden>${extraEvents.map(renderEvent).join('')}</div><button class="secondary-action inline-disclosure presence-more-toggle" type="button" data-presence-more-toggle="events" data-presence-more-count="${eventItems.length}">Показать еще ↓</button>` : ''}`;
+  const events = eventItems.map(renderEvent).join('');
   const expertItems = (data.publicExperts ?? []).slice().sort((a, b) => (a.order ?? 0) - (b.order ?? 0));
   const experts = expertItems.map(renderExpert).join('');
   const expertCount = Math.max(1, Math.min(expertItems.length, 4));
@@ -3600,7 +4070,10 @@ function renderPositioningV2(competitor) {
   const segmentLayout = segmentCount >= 5
     ? `positioning-segments-balanced positioning-segments-remainder-${segmentCount % 3}`
     : `positioning-segments-${segmentCount}`;
-  const scenarioCount = Math.max(1, Math.min(data.scenarios.length, 4));
+  const scenarioCount = data.scenarios?.length ?? 0;
+  const scenarioLayout = scenarioCount >= 5
+    ? `positioning-scenarios-balanced positioning-scenarios-remainder-${scenarioCount % 3}`
+    : `positioning-scenarios-${Math.max(1, scenarioCount)}`;
   const segments = segmentsData.map((item) => `<article><h4>${esc(item.title)}</h4><p>${esc(item.text)}${item.note ? ` ${esc(item.note)}` : ''}</p></article>`).join('');
   const scenarios = data.scenarios.map((item) => `<article><h4>${esc(item.title)}</h4><p>${esc(item.text)}</p></article>`).join('');
   const advantages = data.advantages.map((item) => `<article><h4>${esc(item.title)}</h4><p>${esc(item.text)}</p></article>`).join('');
@@ -3615,15 +4088,21 @@ function renderPositioningV2(competitor) {
     <div class="positioning-intro"><h3>Позиционирование</h3><p>${textWithInfo(data.positioning.text, positioningInfo, 'positioning-info-tail')}</p></div>
     <div class="positioning-offer-row"><div class="positioning-value"><p class="positioning-label">ЦЕННОСТНОЕ ПРЕДЛОЖЕНИЕ</p><p>${esc(data.value.text)}</p></div>${renderRadarAnalysis(differentiation, 'positioning-analysis')}</div>
     <h3 class="competitor-subheading">Целевые сегменты</h3><div class="positioning-segments ${segmentLayout}">${segments}</div>
-    <h3 class="competitor-subheading">Выделенные сценарии</h3><div class="positioning-scenarios positioning-scenarios-${scenarioCount}">${scenarios}</div>
+    ${scenarioCount ? `<h3 class="competitor-subheading">Выделенные сценарии</h3><div class="positioning-scenarios ${scenarioLayout}">${scenarios}</div>` : ''}
     <div class="positioning-trust-module"><h3 class="positioning-trust-heading">Преимущества и аргументы доверия</h3><div class="positioning-trust"><div class="positioning-advantages"><h4>Заявленные преимущества</h4>${advantages}</div><div class="positioning-proof"><h4>Аргументы доверия</h4><div class="positioning-proof-grid positioning-proof-grid-${trustCount}">${trust}</div>${clients}</div></div></div>`);
 }
 
 function renderCompetitorProfileV2(competitor) {
   return `<div class="competitor-meta">${competitor.profile.map((item) => {
-    const isStatus = item.label === 'Доверенное лицо УЦ ФНС';
+    if (item.pairs?.length) {
+      return `<div class="competitor-meta-identities"><div class="competitor-meta-identity-head"><p>${esc(item.label)}</p><p>ИНН</p></div>${item.pairs.map((pair) => `<div class="competitor-meta-identity-row"><strong>${esc(pair.value)}</strong><strong data-label="ИНН">${esc(pair.inn)}</strong></div>`).join('')}</div>`;
+    }
+    const isStatus = item.status || item.label === 'Доверенное лицо УЦ ФНС';
     const statusValue = isStatus && item.value === 'Да' ? 'Доверенное лицо УЦ ФНС' : isStatus && item.value === 'Нет' ? 'Не является доверенным лицом УЦ ФНС' : item.value;
-    return `<div class="${isStatus ? 'is-status' : ''}"><p>${esc(isStatus ? 'Статус' : item.label)}</p><strong>${item.href ? `<a href="${esc(item.href)}" target="_blank" rel="noreferrer">${esc(statusValue)} ↗</a>` : esc(statusValue)}</strong></div>`;
+    const value = item.href
+      ? `<a href="${esc(item.href)}" target="_blank" rel="noreferrer">${esc(statusValue)} ↗</a>`
+      : esc(statusValue).replace(/\n/g, '<br>');
+    return `<div class="${isStatus ? 'is-status' : ''}"><p>${esc(isStatus ? 'Статус' : item.label)}</p><strong>${value}</strong></div>`;
   }).join('')}</div>`;
 }
 
@@ -3642,6 +4121,265 @@ function renderCompetitorMarketPositionV2(competitor) {
   const kpisMarkup = data.kpis.map((item, index) => `<article class="competitor-kpi ${index === 0 ? 'is-primary' : ''}"><p>${textWithInfo(item.label, item.info ? info(item.info, item.label) : '')}</p><strong>${esc(item.value)}</strong><small>${esc(item.note)}</small></article>`).join('');
   const growthMarkup = data.growth.map((item) => `<div class="growth-row ${esc(item.id)}"><p>${esc(item.label)}</p><div><i style="width:${item.value / maxGrowth * 100}%"></i></div><b>${esc(item.display)}</b></div>`).join('');
   return section('РЫНОЧНАЯ ПОЗИЦИЯ', 'Масштаб и динамика', `<div class="competitor-period">Сравнение: ${esc(data.period)}</div><div class="competitor-kpi-grid">${kpisMarkup}</div><div class="competitor-growth"><h3>Темпы роста выпуска</h3><div class="growth-chart">${growthMarkup}</div></div>${renderRadarAnalysis(data.conclusion)}<h3 class="competitor-subheading">Другие показатели масштаба</h3><div class="competitor-scale-grid competitor-scale-grid-${scaleCount}">${scaleMarkup}</div>`);
+}
+
+function konturCategoryYearData(data, year) {
+  return data.years.find((item) => item.year === Number(year));
+}
+
+function hasKonturCategoryValues(data, quarter) {
+  return data.series.every((series) => Number.isFinite(quarter?.[series.id]));
+}
+
+function konturCategoryQuarters(data, year) {
+  const source = konturCategoryYearData(data, year)?.quarters ?? [];
+  const byQuarter = new Map(source.map((item) => [item.quarter, item]));
+  const result = [];
+  for (let quarter = 1; quarter <= 4; quarter += 1) {
+    const item = byQuarter.get(quarter);
+    if (!hasKonturCategoryValues(data, item)) break;
+    result.push(item);
+  }
+  return result;
+}
+
+function konturCategoryYoY(current, previous) {
+  return Number.isFinite(current) && Number.isFinite(previous) && previous !== 0 ? current / previous - 1 : null;
+}
+
+function konturCategoryPeriodLabel(year, quarterCount) {
+  const labels = ['Январь–март', 'Январь–июнь', 'Январь–сентябрь', 'Январь–декабрь'];
+  return quarterCount ? `${labels[quarterCount - 1]} ${year}` : `${year}`;
+}
+
+function konturCategorySummary(data, year) {
+  const quarters = konturCategoryQuarters(data, year);
+  const previousYear = Number(year) - 1;
+  const previous = konturCategoryQuarters(data, previousYear);
+  const previousByQuarter = new Map(previous.map((item) => [item.quarter, item]));
+  const values = Object.fromEntries(data.series.map((series) => [series.id, quarters.reduce((sum, item) => sum + item[series.id], 0)]));
+  const previousValues = Object.fromEntries(data.series.map((series) => {
+    const matching = quarters.map((item) => previousByQuarter.get(item.quarter));
+    const hasComparable = matching.length === quarters.length && matching.every((item) => hasKonturCategoryValues(data, item));
+    return [series.id, hasComparable ? matching.reduce((sum, item) => sum + item[series.id], 0) : null];
+  }));
+  const total = Object.values(values).reduce((sum, value) => sum + value, 0);
+  const previousTotal = Object.values(previousValues).every(Number.isFinite)
+    ? Object.values(previousValues).reduce((sum, value) => sum + value, 0)
+    : null;
+  return {
+    year: Number(year),
+    previousYear,
+    quarters,
+    previousByQuarter,
+    period: konturCategoryPeriodLabel(year, quarters.length),
+    previousPeriod: previousTotal === null ? null : konturCategoryPeriodLabel(previousYear, quarters.length),
+    values,
+    previousValues,
+    total,
+    previousTotal
+  };
+}
+
+function formatKonturCategoryYoY(value) {
+  if (!Number.isFinite(value)) return null;
+  const percent = `${Math.abs(value * 100).toFixed(1).replace('.', ',')}%`;
+  if (value > 0.00005) return { tone: 'positive', text: `▲ +${percent}` };
+  if (value < -0.00005) return { tone: 'negative', text: `▼ −${percent}` };
+  return { tone: 'neutral', text: '0,0%' };
+}
+
+function formatKonturCategoryAbsolutePercent(value) {
+  return `${Math.abs(value * 100).toFixed(1).replace('.', ',')}%`;
+}
+
+function renderKonturCategoryChange(value) {
+  const display = formatKonturCategoryYoY(value);
+  return display ? `<span class="kontur-category-change is-${display.tone}">${esc(display.text)}</span>` : '';
+}
+
+function konturCategoryCaption(summary, mode) {
+  const comparison = summary.previousTotal === null ? `${summary.year}` : `${summary.year} к ${summary.previousYear}`;
+  return `${mode === 'years' ? 'Накопительная' : 'Поквартальная'} динамика · ${comparison}`;
+}
+
+function renderKonturCategoryQuarterChart(data, summary) {
+  const values = summary.quarters.flatMap((quarter) => data.series.map((series) => quarter[series.id]));
+  const maxValue = Math.max(...values, 1);
+  const quarters = summary.quarters.map((quarter) => {
+    const priorQuarter = summary.previousByQuarter.get(quarter.quarter);
+    const bars = data.series.map((series) => {
+      const value = quarter[series.id];
+      const height = value / maxValue * 100;
+      return `<div class="kontur-category-bar ${esc(series.id)}" style="--kontur-category-bar-height:${height}%" title="${esc(series.label)} — ${value.toLocaleString('ru-RU')}"><div class="kontur-category-bar-plot"><b>${value.toLocaleString('ru-RU')}</b><i></i></div></div>`;
+    }).join('');
+    const changes = data.series.map((series) => renderKonturCategoryChange(konturCategoryYoY(quarter[series.id], priorQuarter?.[series.id]))).join('');
+    return `<article class="kontur-category-period"><div class="kontur-category-bars">${bars}</div><h4>${['I', 'II', 'III', 'IV'][quarter.quarter - 1]} кв. ${summary.year}</h4><div class="kontur-category-changes">${changes}</div></article>`;
+  }).join('');
+  return `<div class="kontur-category-chart" role="img" aria-label="Поквартальная динамика КЭП физлиц и КЭП ФНС за ${summary.year} год">${quarters}</div>`;
+}
+
+function renderKonturCategoryYearChart(data, summary) {
+  const categoryValues = data.series.flatMap((series) => [summary.values[series.id], summary.previousValues[series.id]].filter(Number.isFinite));
+  const maxValue = Math.max(...categoryValues, 1);
+  const groups = data.series.map((series) => {
+    const current = summary.values[series.id];
+    const previous = summary.previousValues[series.id];
+    const priorBar = Number.isFinite(previous)
+      ? `<div class="kontur-category-bar ${esc(series.id)} is-previous has-year" style="--kontur-category-bar-height:${previous / maxValue * 100}%" title="${summary.previousYear}: ${previous.toLocaleString('ru-RU')}"><div class="kontur-category-bar-plot"><b>${previous.toLocaleString('ru-RU')}</b><i></i></div><small>${summary.previousYear}</small></div>`
+      : '';
+    return `<article class="kontur-category-year-group"><div class="kontur-category-bars"><i class="kontur-category-zero-line" aria-hidden="true"></i>${priorBar}<div class="kontur-category-bar ${esc(series.id)} has-year" style="--kontur-category-bar-height:${current / maxValue * 100}%" title="${summary.year}: ${current.toLocaleString('ru-RU')}"><div class="kontur-category-bar-plot"><b>${current.toLocaleString('ru-RU')}</b><i></i></div><small>${summary.year}</small></div></div><h4>${esc(series.label)}</h4>${renderKonturCategoryChange(konturCategoryYoY(current, previous))}</article>`;
+  }).join('');
+  const comparison = summary.previousPeriod
+    ? `${summary.previousPeriod} → ${summary.period}`
+    : summary.period;
+  return `<p class="kontur-category-year-comparison">${esc(comparison)}</p><div class="kontur-category-chart kontur-category-chart-years" role="img" aria-label="Накопительная динамика КЭП физлиц и КЭП ФНС за ${summary.year} год">${groups}</div>`;
+}
+
+function konturCategoryQuarterAnalysis(data, summary) {
+  const latest = summary.quarters.at(-1);
+  const previous = latest ? summary.previousByQuarter.get(latest.quarter) : null;
+  const individualChange = konturCategoryYoY(latest?.individuals, previous?.individuals);
+  const fnsChange = konturCategoryYoY(latest?.fns, previous?.fns);
+  if (![individualChange, fnsChange].every(Number.isFinite)) return '';
+  const latestQuarter = ['I', 'II', 'III', 'IV'][latest.quarter - 1];
+  const earlierFnsChanges = summary.quarters.slice(0, -1).map((quarter) => konturCategoryYoY(quarter.fns, summary.previousByQuarter.get(quarter.quarter)?.fns)).filter(Number.isFinite);
+  const priorIndividualChange = summary.quarters.length > 1
+    ? konturCategoryYoY(summary.quarters.at(-2).individuals, summary.previousByQuarter.get(summary.quarters.at(-2).quarter)?.individuals)
+    : null;
+  const individualText = individualChange > 0 && Number.isFinite(priorIndividualChange) && individualChange > priorIndividualChange
+    ? `рост КЭП физлиц ускорился до ${formatKonturCategoryAbsolutePercent(individualChange)} год к году`
+    : `динамика КЭП физлиц составила ${formatKonturCategoryYoY(individualChange).text}`;
+  const fnsRecovered = fnsChange > 0 && earlierFnsChanges.length > 0 && earlierFnsChanges.every((value) => value < 0);
+  const fnsText = fnsRecovered
+    ? `КЭП ФНС перешли к росту (${formatKonturCategoryYoY(fnsChange).text.slice(2)}) после снижения в ${earlierFnsChanges.length === 2 ? 'первых двух кварталах' : 'предыдущих кварталах'}`
+    : `динамика КЭП ФНС составила ${formatKonturCategoryYoY(fnsChange).text}`;
+  return `В ${latestQuarter} квартале ${summary.year} года ${individualText}, а ${fnsText}.`;
+}
+
+function konturCategoryYearAnalysis(data, summary) {
+  const totalChange = konturCategoryYoY(summary.total, summary.previousTotal);
+  const individualChange = konturCategoryYoY(summary.values.individuals, summary.previousValues.individuals);
+  const fnsChange = konturCategoryYoY(summary.values.fns, summary.previousValues.fns);
+  if (![totalChange, individualChange, fnsChange].every(Number.isFinite)) return '';
+  const totalVerb = totalChange >= 0 ? 'выросло' : 'снизилось';
+  const drivers = individualChange >= 0 && fnsChange < 0
+    ? `Рост обеспечили КЭП физлиц (${formatKonturCategoryYoY(individualChange).text}), тогда как количество КЭП ФНС снизилось на ${formatKonturCategoryAbsolutePercent(fnsChange)}.`
+    : `КЭП физлиц изменились на ${formatKonturCategoryYoY(individualChange).text}, КЭП ФНС — на ${formatKonturCategoryYoY(fnsChange).text}.`;
+  return `За ${summary.period.toLowerCase()} года суммарное количество КЭП ${totalVerb} на ${formatKonturCategoryAbsolutePercent(totalChange)} год к году. ${drivers}`;
+}
+
+function konturCategoryAnalysis(data, summary, mode) {
+  return mode === 'years'
+    ? konturCategoryYearAnalysis(data, summary)
+    : konturCategoryQuarterAnalysis(data, summary);
+}
+
+function konturCategoryExportRows(data) {
+  const years = [...data.years].sort((a, b) => a.year - b.year);
+  const quarterly = [];
+  const cumulative = [];
+  years.forEach(({ year }) => {
+    const quarters = konturCategoryQuarters(data, year);
+    const previousByQuarter = new Map(konturCategoryQuarters(data, year - 1).map((item) => [item.quarter, item]));
+    quarters.forEach((quarter, index) => {
+      const previous = previousByQuarter.get(quarter.quarter);
+      quarterly.push({
+        year,
+        quarter: `Q${quarter.quarter}`,
+        individuals: quarter.individuals,
+        fns: quarter.fns,
+        individualsYoy: konturCategoryYoY(quarter.individuals, previous?.individuals),
+        fnsYoy: konturCategoryYoY(quarter.fns, previous?.fns)
+      });
+
+      const currentToDate = quarters.slice(0, index + 1);
+      const matchingPrevious = currentToDate.map((item) => previousByQuarter.get(item.quarter));
+      const comparable = matchingPrevious.length === currentToDate.length && matchingPrevious.every((item) => hasKonturCategoryValues(data, item));
+      const individuals = currentToDate.reduce((sum, item) => sum + item.individuals, 0);
+      const fns = currentToDate.reduce((sum, item) => sum + item.fns, 0);
+      const previousIndividuals = comparable ? matchingPrevious.reduce((sum, item) => sum + item.individuals, 0) : null;
+      const previousFns = comparable ? matchingPrevious.reduce((sum, item) => sum + item.fns, 0) : null;
+      const total = individuals + fns;
+      const previousTotal = Number.isFinite(previousIndividuals) && Number.isFinite(previousFns)
+        ? previousIndividuals + previousFns
+        : null;
+      cumulative.push({
+        year,
+        period: konturCategoryPeriodLabel(year, index + 1),
+        individuals,
+        fns,
+        total,
+        individualsYoy: konturCategoryYoY(individuals, previousIndividuals),
+        fnsYoy: konturCategoryYoY(fns, previousFns),
+        totalYoy: konturCategoryYoY(total, previousTotal)
+      });
+    });
+  });
+  return { quarterly, cumulative };
+}
+
+function downloadKonturCategories(data) {
+  const rows = konturCategoryExportRows(data);
+  downloadXlsx({
+    filename: 'Контур_КЭП_по_категориям.xlsx',
+    sheets: [
+      { sheetName: 'По кварталам', columns: [{ key: 'year', label: 'Год', type: 'integer', autoWidth: true }, { key: 'quarter', label: 'Квартал', type: 'text', autoWidth: true }, { key: 'individuals', label: 'КЭП физлиц', type: 'number', autoWidth: true }, { key: 'fns', label: 'КЭП ФНС', type: 'number', autoWidth: true }, { key: 'individualsYoy', label: 'YoY КЭП физлиц', type: 'signedPercent', conditional: 'signedPercent', autoWidth: true }, { key: 'fnsYoy', label: 'YoY КЭП ФНС', type: 'signedPercent', conditional: 'signedPercent', autoWidth: true }], rows: rows.quarterly },
+      { sheetName: 'По годам', columns: [{ key: 'year', label: 'Год', type: 'integer', autoWidth: true }, { key: 'period', label: 'Период', type: 'text', autoWidth: true }, { key: 'individuals', label: 'КЭП физлиц', type: 'number', autoWidth: true }, { key: 'fns', label: 'КЭП ФНС', type: 'number', autoWidth: true }, { key: 'total', label: 'Всего КЭП', type: 'number', autoWidth: true }, { key: 'individualsYoy', label: 'YoY КЭП физлиц', type: 'signedPercent', conditional: 'signedPercent', autoWidth: true }, { key: 'fnsYoy', label: 'YoY КЭП ФНС', type: 'signedPercent', conditional: 'signedPercent', autoWidth: true }, { key: 'totalYoy', label: 'YoY всего', type: 'signedPercent', conditional: 'signedPercent', autoWidth: true }], rows: rows.cumulative }
+    ]
+  });
+}
+
+function renderKonturCategoriesContent(data) {
+  const availableYears = [...data.years].map((item) => item.year).sort((a, b) => a - b);
+  if (!availableYears.includes(activeKonturCategoryYear)) activeKonturCategoryYear = data.defaultYear ?? availableYears.at(-1);
+  const summary = konturCategorySummary(data, activeKonturCategoryYear);
+  const mode = activeKonturCategoryMode;
+  const legend = data.series.map((series) => `<p><i class="${esc(series.id)}"></i><b>${esc(series.label)}</b></p>`).join('');
+  const chart = mode === 'years'
+    ? renderKonturCategoryYearChart(data, summary)
+    : renderKonturCategoryQuarterChart(data, summary);
+  const noComparison = summary.previousTotal === null
+    ? '<p class="kontur-category-no-comparison">Данные предыдущего года для сравнения отсутствуют.</p>'
+    : '';
+  return `<div class="kontur-category-heading"><div><h3 class="competitor-subheading">${textWithInfo(data.title, info(data.tooltip, data.title), 'title-info-tail')}</h3><p>${esc(konturCategoryCaption(summary, mode))}</p></div><label class="kontur-category-year-label">Год<select data-kontur-category-year aria-label="Год для КЭП по категориям">${availableYears.map((year) => `<option value="${year}"${year === summary.year ? ' selected' : ''}>${year}</option>`).join('')}</select></label></div><div class="kontur-category-toolbar"><div class="ranking-tabs" role="group" aria-label="Режим отображения КЭП по категориям"><button class="${mode === 'quarters' ? 'active' : ''}" type="button" data-kontur-category-mode="quarters">По кварталам</button><button class="${mode === 'years' ? 'active' : ''}" type="button" data-kontur-category-mode="years">По годам</button></div><button class="ranking-download" type="button" data-kontur-category-download>Скачать XLSX ↓</button></div><div class="kontur-category-legend">${legend}</div>${chart}${noComparison}<p class="kontur-category-source">${esc(data.sourceNote)}</p>${renderRadarAnalysis(konturCategoryAnalysis(data, summary, mode))}`;
+}
+
+function renderKonturCategories(data) {
+  return `<div class="kontur-categories" data-kontur-categories>${renderKonturCategoriesContent(data)}</div>`;
+}
+
+function refreshKonturCategories() {
+  const root = document.querySelector('[data-kontur-categories]');
+  if (root) root.innerHTML = renderKonturCategoriesContent(kontur.marketComparison.categories);
+}
+
+function renderKonturMarketPosition() {
+  const data = kontur.marketComparison;
+  const maxGrowth = Math.max(...data.growth.map((item) => item.value));
+  const kpis = data.kpis.map((item, index) => `<article class="competitor-kpi ${index === 0 ? 'is-primary' : ''}"><p>${esc(item.label)}</p><strong>${esc(item.value)}</strong><small>${esc(item.note)}</small></article>`).join('');
+  const growth = data.growth.map((item) => `<div class="growth-row ${esc(item.id)}"><p>${esc(item.label)}</p><div><i style="width:${item.value / maxGrowth * 100}%"></i></div><b>${esc(item.display)}</b></div>`).join('');
+  const scale = data.scale.map((item) => `<article><p>${textWithInfo(item.label, item.infoEmbedded ? infoWithEmbeddedSource(item, item.label) : item.info ? item.source ? infoWithSource(item.info, item.source, item.label) : info(item.info, item.label) : '')}</p><strong>${esc(item.value)}</strong>${item.note ? `<small>${esc(item.note)}</small>` : ''}</article>`).join('');
+  const scaleCount = Math.max(1, Math.min(data.scale.length, 3));
+  return section('РЫНОЧНАЯ ПОЗИЦИЯ', 'Масштаб и динамика', `<div class="competitor-period">Сравнение: ${esc(data.period)}</div><div class="competitor-kpi-grid">${kpis}</div><div class="competitor-growth"><h3>Темпы роста выпуска</h3><div class="growth-chart">${growth}</div></div>${renderRadarAnalysis(data.conclusion)}${renderKonturCategories(data.categories)}<h3 class="competitor-subheading">Другие показатели масштаба</h3><div class="competitor-scale-grid competitor-scale-grid-${scaleCount}">${scale}</div>`);
+}
+
+function renderKontur() {
+  return layout(`<div class="competitor-page kontur-page">
+    <section class="hero compact competitor-hero-v2">
+      <a class="back" href="#market">← К обзору рынка</a><div class="competitor-hero-main"><p class="eyebrow">${esc(kontur.hero.eyebrow)}</p><div class="competitor-hero-title-row"><h1>${esc(kontur.brandName)}</h1>${renderCompetitorLogo(kontur.logo)}</div><p class="lead">${esc(kontur.hero.summary)}</p></div>
+      ${renderCompetitorProfileV2(kontur)}
+    </section>
+    ${renderKonturMarketPosition()}
+    ${renderCompetitorEvents(kontur, 'competitor-zone competitor-zone-events')}
+    ${renderPositioningV2(kontur)}
+    ${renderProductsV2(kontur, 'competitor-zone competitor-zone-products')}
+    ${renderSales(kontur)}
+    ${renderJourneyV2(kontur, 'competitor-zone competitor-zone-journey')}
+    ${renderFunctionalityV2(kontur, 'competitor-zone competitor-zone-functionality')}
+    ${renderPresenceV2(kontur, 'competitor-zone competitor-zone-presence')}
+    ${competitorMethodologyFold(kontur)}
+  </div>`, 'kontur');
 }
 
 function renderRadarAnalysis(text, className = '') {
@@ -3691,16 +4429,29 @@ function competitorEventDetails(event, group) {
 
 function renderCompetitorEventRow(events, offset, group) {
   const rowClass = events.length === 3 ? 'signal-row-three' : events.length === 1 ? 'signal-row-one' : 'signal-row-two';
-  return `<div class="signal-row ${rowClass} competitor-event-row">${events.map((event, index) => renderCompetitorEvent(event, offset + index, group)).join('')}</div><div class="signal-panel" data-competitor-event-panel="${group}" hidden></div>`;
+  return `<div class="signal-row ${rowClass} competitor-event-row">${events.map((event, index) => renderCompetitorEvent(event, event.sourceIndex ?? offset + index, group)).join('')}</div><div class="signal-panel" data-competitor-event-panel="${group}" hidden></div>`;
 }
 
 function renderCompetitorEvents(competitor, className = '') {
-  const events = competitor.events?.filter((event) => event.title && event.summary && event.sources?.[0]) ?? [];
+  const parseEventDate = (value) => {
+    if (!value) return null;
+    const normalized = /^\d{4}-\d{2}$/.test(value) ? `${value}-01` : value;
+    const date = new Date(`${normalized}T00:00:00`);
+    return Number.isNaN(date.getTime()) ? null : date;
+  };
+  const asOf = parseEventDate(competitor.asOf);
+  const twelveMonthsAgo = asOf ? new Date(asOf) : null;
+  if (twelveMonthsAgo) twelveMonthsAgo.setFullYear(twelveMonthsAgo.getFullYear() - 1);
+  const events = (competitor.events ?? [])
+    .map((event, sourceIndex) => ({ ...event, sourceIndex, parsedEventDate: parseEventDate(event.eventDate) }))
+    .filter((event) => event.title && event.summary && event.sources?.[0])
+    .filter((event) => !asOf || !event.eventDate || (event.parsedEventDate && event.parsedEventDate >= twelveMonthsAgo && event.parsedEventDate <= asOf))
+    .sort((a, b) => (b.parsedEventDate?.getTime() ?? 0) - (a.parsedEventDate?.getTime() ?? 0));
   if (!events.length) return '';
   const visibleEvents = events.slice(0, 3);
   const firstRow = renderCompetitorEventRow(visibleEvents, 0, 'first');
   const extraEvents = events.slice(3);
-  const more = extraEvents.length ? `<div class="competitor-events-more" data-competitor-events-more hidden>${renderCompetitorEventRow(extraEvents, 3, 'extra')}</div><button class="secondary-action inline-disclosure competitor-events-toggle" type="button" data-competitor-events-toggle data-competitor-events-count="${events.length}">Все изменения ↓</button>` : '';
+  const more = extraEvents.length ? `<div class="competitor-events-more" data-competitor-events-more hidden>${renderCompetitorEventRow(extraEvents, 3, 'extra')}</div><button class="secondary-action inline-disclosure competitor-events-toggle" type="button" data-competitor-events-toggle data-competitor-events-count="${events.length}">Все изменения (${events.length}) ↓</button>` : '';
   return section('СОБЫТИЯ И ВАЖНЫЕ ИЗМЕНЕНИЯ', `Что меняется у ${competitor.eventsName ?? competitor.shortName}`, `${firstRow}${more}`, className);
 }
 
@@ -3749,6 +4500,10 @@ function methodology() {
 }
 
 function renderCompactMethodology(data) {
+  const renderMethodologyLink = (link) => {
+    const label = String(link.label ?? link.name ?? '').replace(/\s*↗$/u, '');
+    return `<a href="${esc(link.href)}" target="_blank" rel="noreferrer">${esc(label)}&nbsp;<span class="source-arrow">↗</span></a>`;
+  };
   const sourceRows = (data.sources ?? [])
     .filter((source) => source.links?.length > 0 || source.documents?.length > 0 || source.internal)
     .map((source) => {
@@ -3760,9 +4515,9 @@ function renderCompactMethodology(data) {
       }
       if (source.links.length === 1) {
         const link = source.links[0];
-        return `<div class="method-source-row"><strong><a href="${esc(link.href)}" target="_blank" rel="noreferrer">${esc(source.name)} <span class="source-arrow">↗</span></a></strong></div>`;
+        return `<div class="method-source-row"><strong><a href="${esc(link.href)}" target="_blank" rel="noreferrer">${esc(source.name)}&nbsp;<span class="source-arrow">↗</span></a></strong></div>`;
       }
-      return `<div class="method-source-row"><strong>${esc(source.name)}</strong><span>${source.links.map((link) => externalLink(link)).join(' · ')}</span></div>`;
+      return `<div class="method-source-row"><strong>${esc(source.name)}</strong><span>${source.links.map(renderMethodologyLink).join(' · ')}</span></div>`;
     })
     .join('');
   return `<section class="collapsible-section"><details class="fold-section methodology-fold"><summary><span><span class="eyebrow">ИСТОЧНИКИ И МЕТОДИКА</span><strong>Как читать данные и откуда информация</strong></span><i>Открыть ↓</i></summary><div class="fold-content compact-methodology"><div class="method-reading"><p class="method-subheading">ИНТЕРПРЕТАЦИЯ ПОКАЗАТЕЛЕЙ</p><ul>${(data.reading ?? []).map((item) => `<li>${esc(item)}</li>`).join('')}</ul></div><div class="method-sources-block"><h3>ИСТОЧНИКИ</h3><div class="method-sources-compact">${sourceRows}</div></div></div></details></section>`;
@@ -3779,13 +4534,244 @@ function render(resetScroll = false) {
   if (resetScroll) window.scrollTo(0, 0);
   const route = location.hash.replace(/^#/, '') || 'market';
   const [, slug] = route.split('/');
+  if (route === 'kontur') return renderKontur();
   if (route.startsWith('competitor/') && competitors[slug]) return renderCompetitor(competitors[slug]);
   renderMarket();
 }
 
+function positionFinancialKonturTooltip(trigger) {
+  const tooltip = trigger?.querySelector('[role="tooltip"]');
+  if (!tooltip) return;
+  const triggerRect = trigger.getBoundingClientRect();
+  const tooltipRect = tooltip.getBoundingClientRect();
+  const viewportPadding = 12;
+  const left = Math.max(viewportPadding, Math.min(
+    triggerRect.left + triggerRect.width / 2 - tooltipRect.width / 2,
+    window.innerWidth - tooltipRect.width - viewportPadding
+  ));
+  const opensBelow = triggerRect.top - tooltipRect.height - viewportPadding < 0;
+  const top = opensBelow
+    ? Math.min(window.innerHeight - tooltipRect.height - viewportPadding, triggerRect.bottom + 10)
+    : triggerRect.top - tooltipRect.height - 10;
+  tooltip.style.setProperty('--financial-tooltip-left', `${left}px`);
+  tooltip.style.setProperty('--financial-tooltip-top', `${Math.max(viewportPadding, top)}px`);
+}
+
+function financialPlayerFromTrigger(trigger) {
+  const shell = trigger?.closest('[data-financial-chart-shell]');
+  const metric = market.financials.metrics[shell?.dataset.financialMetric];
+  const player = metric?.players[Number(trigger?.dataset.financialPlayer)];
+  return { shell, metric, player };
+}
+
+function positionFinancialGroupTooltip(trigger, tooltip, point = {}) {
+  if (!trigger || !tooltip) return;
+  const triggerRect = trigger.getBoundingClientRect();
+  const tooltipRect = tooltip.getBoundingClientRect();
+  const viewportPadding = 12;
+  const anchorX = Number.isFinite(point.clientX) ? point.clientX : triggerRect.left + triggerRect.width / 2;
+  const anchorY = Number.isFinite(point.clientY) ? point.clientY : triggerRect.top + triggerRect.height / 2;
+  const left = Math.max(viewportPadding, Math.min(
+    anchorX + 14,
+    window.innerWidth - tooltipRect.width - viewportPadding
+  ));
+  const opensBelow = anchorY - tooltipRect.height - viewportPadding < 0;
+  const top = opensBelow
+    ? Math.min(window.innerHeight - tooltipRect.height - viewportPadding, anchorY + 14)
+    : anchorY - tooltipRect.height - 14;
+  tooltip.style.setProperty('--financial-tooltip-left', `${left}px`);
+  tooltip.style.setProperty('--financial-tooltip-top', `${Math.max(viewportPadding, top)}px`);
+}
+
+function showFinancialGroupTooltip(trigger, point) {
+  const { shell, metric, player } = financialPlayerFromTrigger(trigger);
+  const tooltip = shell?.querySelector('[data-financial-group-tooltip]');
+  if (!tooltip || !metric || !player) return;
+  tooltip.innerHTML = financialGroupTooltipContent(player, shell.dataset.financialMetric);
+  tooltip.hidden = false;
+  tooltip.dataset.financialPlayer = trigger.dataset.financialPlayer;
+  document.querySelectorAll('[data-financial-player]').forEach((item) => item.setAttribute('aria-expanded', String(item === trigger)));
+  positionFinancialGroupTooltip(trigger, tooltip, point);
+}
+
+function hideFinancialGroupTooltip(shell = document.querySelector('[data-financial-chart-shell]')) {
+  const tooltip = shell?.querySelector('[data-financial-group-tooltip]');
+  if (!tooltip) return;
+  tooltip.hidden = true;
+  delete tooltip.dataset.financialPlayer;
+  shell.querySelectorAll('[data-financial-player]').forEach((item) => item.setAttribute('aria-expanded', 'false'));
+}
+
+function financialHoverZone(target) {
+  return target?.closest?.('[data-financial-hover-zone], .financial-bar:not(.is-placeholder)');
+}
+
+function closeInfoTip(trigger) {
+  trigger.classList.remove('is-open');
+  trigger.setAttribute('aria-expanded', 'false');
+}
+
+function closeInfoTips(except = null) {
+  document.querySelectorAll('[data-info-tip].is-open').forEach((trigger) => {
+    if (trigger !== except) closeInfoTip(trigger);
+  });
+}
+
+function positionInfoTip(trigger) {
+  const tooltip = trigger.querySelector('[role="tooltip"]');
+  const icon = trigger.firstElementChild;
+  if (!tooltip || !icon) return;
+
+  const inset = 12;
+  const gap = 12;
+  const viewportWidth = window.innerWidth;
+  const viewportHeight = window.innerHeight;
+  const anchor = icon.getBoundingClientRect();
+  const width = Math.min(290, viewportWidth - inset * 2);
+  tooltip.style.width = `${width}px`;
+  const { height } = tooltip.getBoundingClientRect();
+  const clamp = (value, min, max) => Math.min(Math.max(value, min), max);
+  const centeredX = clamp(anchor.left + anchor.width / 2 - width / 2, inset, viewportWidth - width - inset);
+  const centeredY = clamp(anchor.top + anchor.height / 2 - height / 2, inset, viewportHeight - height - inset);
+  const place = (x, y) => {
+    tooltip.style.setProperty('--info-tooltip-x', `${Math.round(x)}px`);
+    tooltip.style.setProperty('--info-tooltip-y', `${Math.round(y)}px`);
+  };
+
+  if (viewportWidth <= 680) {
+    if (anchor.top - gap - height >= inset) return place(centeredX, anchor.top - gap - height);
+    return place(centeredX, clamp(anchor.bottom + gap, inset, viewportHeight - height - inset));
+  }
+  if (anchor.right + gap + width <= viewportWidth - inset) return place(anchor.right + gap, centeredY);
+  if (anchor.left - gap - width >= inset) return place(anchor.left - gap - width, centeredY);
+  if (anchor.top - gap - height >= inset) return place(centeredX, anchor.top - gap - height);
+  place(centeredX, clamp(anchor.bottom + gap, inset, viewportHeight - height - inset));
+}
+
+function openInfoTip(trigger) {
+  closeInfoTips(trigger);
+  trigger.classList.add('is-open');
+  trigger.setAttribute('aria-expanded', 'true');
+  positionInfoTip(trigger);
+}
+
+document.addEventListener('pointerover', (event) => {
+  const infoTrigger = event.target.closest('[data-info-tip]');
+  if (infoTrigger && event.pointerType !== 'touch') openInfoTip(infoTrigger);
+  const trigger = event.target.closest('[data-financial-kontur-tooltip]');
+  if (trigger) positionFinancialKonturTooltip(trigger);
+  const zone = financialHoverZone(event.target);
+  const group = zone?.closest('[data-financial-player]');
+  if (group) showFinancialGroupTooltip(group, event);
+});
+
+document.addEventListener('pointerout', (event) => {
+  const infoTrigger = event.target.closest('[data-info-tip]');
+  if (infoTrigger && event.pointerType !== 'touch' && !infoTrigger.contains(event.relatedTarget)) closeInfoTip(infoTrigger);
+  if (event.pointerType === 'touch') return;
+  const zone = financialHoverZone(event.target);
+  const group = zone?.closest('[data-financial-player]');
+  const nextGroup = financialHoverZone(event.relatedTarget)?.closest('[data-financial-player]');
+  if (!group || nextGroup === group) return;
+  const shell = group.closest('[data-financial-chart-shell]');
+  const tooltip = shell?.querySelector('[data-financial-group-tooltip]');
+  if (tooltip?.dataset.financialPlayer === group.dataset.financialPlayer) hideFinancialGroupTooltip(shell);
+});
+
+document.addEventListener('pointerup', (event) => {
+  if (event.pointerType !== 'touch') return;
+  const zone = financialHoverZone(event.target);
+  const group = zone?.closest('[data-financial-player]');
+  if (group) showFinancialGroupTooltip(group, event);
+  else hideFinancialGroupTooltip();
+});
+
+document.addEventListener('pointermove', (event) => {
+  const zone = financialHoverZone(event.target);
+  const group = zone?.closest('[data-financial-player]');
+  const tooltip = group?.closest('[data-financial-chart-shell]')?.querySelector('[data-financial-group-tooltip]');
+  if (group && tooltip?.dataset.financialPlayer === group.dataset.financialPlayer) positionFinancialGroupTooltip(group, tooltip, event);
+});
+
+document.addEventListener('focusin', (event) => {
+  const infoTrigger = event.target.closest('[data-info-tip]');
+  if (infoTrigger) openInfoTip(infoTrigger);
+  const trigger = event.target.closest('[data-financial-kontur-tooltip]');
+  if (trigger) positionFinancialKonturTooltip(trigger);
+  const group = event.target.closest('[data-financial-player]');
+  if (group && !event.target.closest('a, [data-financial-kontur-tooltip]')) showFinancialGroupTooltip(group);
+});
+
+document.addEventListener('focusout', (event) => {
+  const infoTrigger = event.target.closest('[data-info-tip]');
+  if (infoTrigger && !infoTrigger.contains(event.relatedTarget)) closeInfoTip(infoTrigger);
+  const group = event.target.closest('[data-financial-player]');
+  const nextGroup = event.relatedTarget?.closest?.('[data-financial-player]');
+  if (!group || nextGroup === group) return;
+  const shell = group.closest('[data-financial-chart-shell]');
+  const tooltip = shell?.querySelector('[data-financial-group-tooltip]');
+  if (tooltip?.dataset.financialPlayer === group.dataset.financialPlayer) hideFinancialGroupTooltip(shell);
+});
+
+window.addEventListener('resize', () => {
+  document.querySelectorAll('[data-info-tip].is-open').forEach(positionInfoTip);
+  document.querySelectorAll('[data-financial-kontur-tooltip]').forEach(positionFinancialKonturTooltip);
+  const tooltip = document.querySelector('[data-financial-group-tooltip]:not([hidden])');
+  const trigger = tooltip ? document.querySelector(`[data-financial-player="${tooltip.dataset.financialPlayer}"]`) : null;
+  if (tooltip && trigger) positionFinancialGroupTooltip(trigger, tooltip);
+});
+
+window.addEventListener('scroll', () => {
+  document.querySelectorAll('[data-info-tip].is-open').forEach(positionInfoTip);
+}, true);
+
+document.addEventListener('keydown', (event) => {
+  const infoTrigger = event.target.closest('[data-info-tip]');
+  const group = event.target.closest('[data-financial-player]');
+  if (event.key === 'Escape') {
+    closeCompetitorMenus();
+    closeInfoTips();
+    hideFinancialGroupTooltip();
+    return;
+  }
+  if (infoTrigger && ['Enter', ' '].includes(event.key)) {
+    event.preventDefault();
+    if (infoTrigger.classList.contains('is-open')) closeInfoTip(infoTrigger);
+    else openInfoTip(infoTrigger);
+    return;
+  }
+  if (!group || !['Enter', ' '].includes(event.key)) return;
+  event.preventDefault();
+  showFinancialGroupTooltip(group);
+});
+
 window.addEventListener('hashchange', () => render(true));
 document.addEventListener('click', (event) => {
-  if (event.target.closest('.nav-menu a')) event.target.closest('.nav-menu').removeAttribute('open');
+  const menu = event.target.closest('.nav-menu');
+  const menuSummary = event.target.closest('.nav-menu summary');
+  if (menuSummary) {
+    event.preventDefault();
+    const shouldOpen = !menu.open;
+    closeCompetitorMenus(menu);
+    menu.toggleAttribute('open', shouldOpen);
+    return;
+  }
+
+  if (menu) {
+    if (event.target.closest('a')) menu.removeAttribute('open');
+  } else {
+    closeCompetitorMenus();
+  }
+
+  const infoTrigger = event.target.closest('[data-info-tip]');
+  if (infoTrigger) {
+    if (event.target.closest('a')) return;
+    event.preventDefault();
+    if (infoTrigger.classList.contains('is-open')) closeInfoTip(infoTrigger);
+    else openInfoTip(infoTrigger);
+    return;
+  }
+  closeInfoTips();
 
   const rankingButton = event.target.closest('[data-ranking]');
   if (rankingButton) {
@@ -3802,6 +4788,26 @@ document.addEventListener('click', (event) => {
 
   const rankingDownload = event.target.closest('[data-ranking-download]');
   if (rankingDownload) downloadRanking();
+
+  const financialMetricButton = event.target.closest('[data-financial-metric]');
+  if (financialMetricButton) {
+    activeFinancialMetric = financialMetricButton.dataset.financialMetric;
+    document.querySelectorAll('[data-financial-metric]').forEach((button) => button.classList.toggle('active', button === financialMetricButton));
+    const snapshot = document.querySelector('[data-financial-snapshot]');
+    if (snapshot) snapshot.innerHTML = renderFinancialSnapshot(activeFinancialMetric);
+  }
+
+  const financialDownload = event.target.closest('[data-financial-download]');
+  if (financialDownload) downloadFinancials('revenue');
+
+  const konturCategoryMode = event.target.closest('[data-kontur-category-mode]');
+  if (konturCategoryMode) {
+    activeKonturCategoryMode = konturCategoryMode.dataset.konturCategoryMode;
+    refreshKonturCategories();
+  }
+
+  const konturCategoryDownload = event.target.closest('[data-kontur-category-download]');
+  if (konturCategoryDownload) downloadKonturCategories(kontur.marketComparison.categories);
 
   const signalButton = event.target.closest('[data-signal-index]');
   if (signalButton) {
@@ -3823,8 +4829,9 @@ document.addEventListener('click', (event) => {
   const competitorEventButton = event.target.closest('[data-competitor-event-index]');
   if (competitorEventButton) {
     const index = Number(competitorEventButton.dataset.competitorEventIndex);
-    const [, slug] = location.hash.replace(/^#/, '').split('/');
-    const competitor = competitors[slug];
+    const route = location.hash.replace(/^#/, '');
+    const [, slug] = route.split('/');
+    const competitor = route === 'kontur' ? kontur : competitors[slug];
     const item = competitor?.events?.[index];
     const card = competitorEventButton.closest('[data-competitor-event-card]');
     const wasSelected = card?.classList.contains('selected');
@@ -3855,16 +4862,7 @@ document.addEventListener('click', (event) => {
     const more = document.querySelector('[data-competitor-events-more]');
     if (more) {
       more.hidden = !more.hidden;
-      competitorEventsToggle.textContent = more.hidden ? 'Все изменения ↓' : 'Скрыть ↑';
-    }
-  }
-
-  const presenceMoreToggle = event.target.closest('[data-presence-more-toggle]');
-  if (presenceMoreToggle) {
-    const more = document.querySelector(`[data-presence-more="${presenceMoreToggle.dataset.presenceMoreToggle}"]`);
-    if (more) {
-      more.hidden = !more.hidden;
-      presenceMoreToggle.textContent = more.hidden ? 'Показать еще ↓' : 'Скрыть ↑';
+      competitorEventsToggle.textContent = more.hidden ? `Все изменения (${competitorEventsToggle.dataset.competitorEventsCount}) ↓` : 'Скрыть ↑';
     }
   }
 
@@ -3933,6 +4931,13 @@ document.addEventListener('click', (event) => {
       if (label) label.textContent = details.open ? 'Скрыть ↑' : 'Открыть ↓';
     });
   }
+});
+
+document.addEventListener('change', (event) => {
+  const yearSelect = event.target.closest('[data-kontur-category-year]');
+  if (!yearSelect) return;
+  activeKonturCategoryYear = Number(yearSelect.value);
+  refreshKonturCategories();
 });
 render(true);
 </script>

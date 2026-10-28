@@ -8,7 +8,7 @@ export const market = {
     cards: [
       { id: 'total', title: 'Весь рынок', volume: '9,91 млн', unit: 'сертификатов', growth: '+19,4%' },
       { id: 'commercial', title: 'Коммерческие УЦ', volume: '3,629 млн', unit: 'сертификатов', growth: '+12,7%', share: '36,6% всего рынка' },
-      { id: 'kontur', title: 'Контур', subtitle: 'СКБ Контур + Сертум-Про', volume: '459 тыс.', unit: 'сертификатов', growth: '+8,5%', shares: ['12,6% коммерческих УЦ', '4,6% всего рынка'], info: 'Доля по выпускам не равна доле клиентов или выручки.' }
+      { id: 'kontur', title: 'Контур', subtitle: 'СКБ Контур + Сертум-Про', volume: '459 тыс.', unit: 'сертификатов', growth: '+8,5%', shares: ['12,6% коммерческих УЦ', '4,6% всего рынка'], info: 'Доля по выпускам не равна доле клиентов или выручки.', href: '#kontur' }
     ]
   },
   structure: {
@@ -48,7 +48,7 @@ export const market = {
       { name: 'ИИТ / Госключ', type: 'iit', volume: 2.266, previous: 1.130, display: '2,266 млн', growth: '+100,5%', stateInfo: 'АО «ИнфоТеКС Интернет Траст» является коммерческой организацией, но в этом срезе учитывается вместе с государственными УЦ, поскольку выпускает квалифицированные сертификаты для Госключа.' },
       { name: 'Федеральное казначейство', type: 'state', volume: 1.335, previous: 1.180, display: '1,335 млн', growth: '+13,1%' },
       { name: 'АйТи Мониторинг', type: 'commercial', volume: 1.123, previous: 0.847, display: '1,123 млн', growth: '+32,6%' },
-      { name: 'Контур', type: 'commercial', accent: true, volume: 0.459, previous: 0.423, display: '459 тыс.', growth: '+8,5%', breakdown: 'СКБ Контур — 249 тыс. сертификатов · Сертум-Про — 210 тыс. сертификатов.' },
+      { name: 'Контур', type: 'commercial', accent: true, volume: 0.459, previous: 0.423, display: '459 тыс.', growth: '+8,5%', breakdown: 'СКБ Контур — 249 тыс. сертификатов · Сертум-Про — 210 тыс. сертификатов.', href: '#kontur' },
       { name: 'СберКорус', type: 'commercial', volume: 0.402, previous: 0.329, display: '402 тыс.', growth: '+22,2%' },
       { name: 'Модум', type: 'commercial', volume: 0.336, previous: null, display: '336 тыс.', growth: '—' },
       { name: 'Тензор / Saby', type: 'commercial', volume: 0.239, previous: 0.206, display: '239 тыс.', growth: '+16,0%', href: '#competitor/tenzor' },
@@ -114,7 +114,7 @@ export const market = {
     intro: 'Количество переданных МЧД используется как индикатор инфраструктурной активности. Оно не равно числу уникальных доверенностей или клиентов.',
     konturTransferred: '1 506 856', konturRequested: '2 144 830',
     transferred: [
-      { name: 'Контур', shortName: 'Контур', value: 1506856, accent: true, breakdown: 'СКБ Контур — 1 338 304 МЧД · Сертум-Про — 168 552 МЧД.' },
+      { name: 'Контур', shortName: 'Контур', value: 1506856, accent: true, breakdown: 'СКБ Контур — 1 338 304 МЧД · Сертум-Про — 168 552 МЧД.', href: '#kontur' },
       { name: 'ООО «Компания «Тензор»', shortName: 'Тензор', value: 816034, href: '#competitor/tenzor' },
       { name: 'ООО «ОПЕРАТОР-ЦРПТ»', shortName: 'ОПЕРАТОР-ЦРПТ', value: 579978 },
       { name: 'ООО «1С-СОФТ»', shortName: '1С-СОФТ', value: 510121 },

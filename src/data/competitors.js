@@ -1610,8 +1610,8 @@ export const competitors = {
         { role: 'Сотрудник', price: '2 900 ₽', meta: 'базовая цена' },
         {
           role: 'Физлицо',
-          price: '1 500–6 000 ₽',
-          meta: '4 тарифа',
+          price: '2 900 ₽',
+          meta: 'Базис · 4 тарифа',
           detailLabel: 'Тариф',
           tariffs: [
             { name: 'Для врачей', price: '1 500 ₽', includes: ['Специализированное предложение для медицинских работников'] },
@@ -1657,8 +1657,11 @@ export const competitors = {
       addons: [
         { title: 'Рутокен Lite', price: '2 450 ₽', condition: 'Базовый защищённый USB-носитель для хранения ключа электронной подписи' },
         { title: 'Рутокен ЭЦП 3.0', price: '3 200 ₽', condition: 'Криптотокен со встроенной криптографией: ключ создаётся и хранится внутри устройства' },
+        { title: 'Рутокен ЭЦП 3.0 NFC 3100', price: '4 000 ₽', condition: 'NFC-носитель, сертификат ФСБ', source: { label: 'Страница Рутокен ЭЦП 3.0 ↗', href: 'https://astral.ru/products/rutoken-etsp-3-0/' } },
         { title: 'JaCarta-2 SE', price: '2 350 ₽', condition: 'Защищённый носитель со встроенной криптографией; применяется в том числе для специализированных сценариев, включая ЕГАИС' },
-        { title: 'КриптоПро CSP 5.0, встроенная лицензия', price: '1 000 ₽', condition: 'Лицензия связана с сертификатом и позволяет работать с КЭП без отдельной лицензии КриптоПро для конкретного рабочего места' }
+        { title: 'КриптоПро CSP 5.0, встроенная лицензия', price: '1 000 ₽', condition: 'Лицензия связана с сертификатом и позволяет работать с КЭП без отдельной лицензии КриптоПро для конкретного рабочего места' },
+        { title: 'КриптоПро CSP 5.0, годовая лицензия', price: '2 500 ₽', condition: 'Отдельная лицензия на 12 месяцев, одно рабочее место, любое количество сертификатов', source: { label: 'Страница КриптоПро CSP 5.0 ↗', href: 'https://astral.ru/products/cryptopro/' } },
+        { title: 'КриптоПро CSP 5.0, бессрочная лицензия', price: '4 700 ₽', condition: 'Отдельная бессрочная лицензия, одно рабочее место, любое количество сертификатов', source: { label: 'Страница КриптоПро CSP 5.0 ↗', href: 'https://astral.ru/products/cryptopro/' } }
       ],
       promotionsEmptyNote: 'На дату среза публичные акции и специальные предложения по КЭП на официальных ресурсах Астрала не найдены.',
       analysis: 'Астрал сочетает розничную КЭП с отдельными продуктовыми контурами для 1С, МЧД и корпоративного выпуска. Для организаций предложение масштабируется от отдельного сертификата к централизованному управлению выпуском и полномочиями.'
@@ -1714,8 +1717,8 @@ export const competitors = {
         },
         mobileSignature: {
           status: 'unconfirmed',
-          description: 'Не подтверждена возможность подписывать документы со смартфона КЭП, выпущенной УЦ «Калуга Астрал».',
-          sources: [{ href: 'https://astral.ru/products/astral-et/' }]
+          description: 'Астрал продаёт Рутокен ЭЦП 3.0 NFC, но возможность подписывать документы со смартфона КЭП, выпущенной УЦ «Калуга Астрал», не подтверждена.',
+          sources: [{ href: 'https://astral.ru/products/astral-et/' }, { href: 'https://astral.ru/products/rutoken-etsp-3-0/' }]
         }
       },
       organization: {
@@ -1793,6 +1796,7 @@ export const competitors = {
         ] },
         { name: 'Внутренний документ «КЭП дневник покупки»', links: [{ label: 'Google Sheets ↗', href: 'https://docs.google.com/spreadsheets/d/1mQyQpnhwI7PVCHVHnA_pJ2r-7yOJ5SZf_2kloaZg1d4/edit?gid=444945529#gid=444945529' }] },
         { name: 'Электронная подпись и КЭП ФНС', links: [{ label: 'Астрал Подпись ↗', href: 'https://astral.ru/products/astral-et/' }, { label: 'КЭП ФНС ↗', href: 'https://astral.ru/products/kep-v-fns/' }] },
+        { name: 'СКЗИ и носители', links: [{ label: 'Рутокен ЭЦП 3.0 ↗', href: 'https://astral.ru/products/rutoken-etsp-3-0/' }, { label: 'КриптоПро CSP 5.0 ↗', href: 'https://astral.ru/products/cryptopro/' }] },
         { name: 'Корпоративные решения', links: [{ label: 'КЦР ↗', href: 'https://astral.ru/products/kcr/' }] },
         { name: 'API и МЧД', links: [{ label: 'API УКЭП ↗', href: 'https://platform.astral.ru/service/signingDocuments' }, { label: 'API МЧД ↗', href: 'https://platform.astral.ru/service/dov' }] },
         { name: 'Профессиональное присутствие и представители', links: [{ label: 'ФНС России ↗', href: 'https://www.nalog.gov.ru/rn40/news/seminar/16610504/' }, { label: 'Программа мероприятия по ЭПД ↗', href: 'https://1c-o.ru/blog/1c-meropriyatiya/epd-s-1-sentyabrya-2026-perehod-bez-riskov' }, { label: '1С-Рарус ↗', href: 'https://rarus-soft.ru/press/events/398930/' }] }
