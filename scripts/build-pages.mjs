@@ -1,5 +1,5 @@
 import './build.mjs';
-import { readFile, writeFile, rm } from 'node:fs/promises';
+import { readFile, writeFile, rm, cp } from 'node:fs/promises';
 import { kontur } from '../src/data/kontur.js';
 import { checkAnalysisLabels } from './check-analysis-labels.mjs';
 
@@ -28,5 +28,6 @@ delete publicKontur.marketComparison.categories;
 await writeFile('dist/src/data/kontur.js', `export const kontur = ${JSON.stringify(publicKontur, null, 2)};\n`);
 await rm('dist/src/data/comparison.js');
 await writeFile('dist/.nojekyll', '');
+await cp('reviews', 'dist/reviews', { recursive: true });
 await checkAnalysisLabels(['dist/index.html', 'dist/src/main.js']);
 console.log('Built GitHub Pages release without comparison and Kontur categories.');
