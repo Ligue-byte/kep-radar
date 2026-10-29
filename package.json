@@ -5,6 +5,7 @@
   "type": "module",
   "scripts": {
     "build": "node scripts/build.mjs",
+    "build:pages": "node scripts/build-pages.mjs",
     "export:tenzor": "node scripts/export-tenzor-standalone.mjs",
     "export:taxcom": "node scripts/export-taxcom-standalone.mjs",
     "export:astral": "node scripts/export-astral-standalone.mjs",
