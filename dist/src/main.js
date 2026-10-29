@@ -478,29 +478,37 @@ function comparisonDelta(cell, konturCell) {
   return `<small class="comparison-delta ${isHigher ? 'is-higher' : 'is-lower'}">${isHigher ? '▲' : '▼'} ${Math.abs(delta).toLocaleString('ru-RU')} ₽</small>`;
 }
 
-function comparisonBaseOfferHref(player, row) {
-  return row.role ? `${player.route}?role=${encodeURIComponent(row.role)}` : '';
+function comparisonOfferHref(player, row) {
+  if (row.role) return `${player.route}?role=${encodeURIComponent(row.role)}`;
+  if (row.parent && row.source === 'tariff') {
+    return `${player.route}?offer=${encodeURIComponent(row.parent)}&tariff=${encodeURIComponent(row.key)}`;
+  }
+  return '';
 }
 
 function renderComparisonCell(cell, konturCell, product, player, row) {
   const isKontur = player.accent;
-  const isBasePrice = row.source === 'base';
-  const tooltip = isBasePrice ? '' : comparisonCellTooltip(cell, product);
+  const suppressCellInfo = row.source === 'base' || row.parent === 'mchd';
+  const tooltip = suppressCellInfo ? '' : comparisonCellTooltip(cell, product);
   if (!cell.priceDisplay) {
     return `<td class="comparison-cell comparison-status-cell${isKontur ? ' comparison-kontur-cell' : ''}"><span class="comparison-status">—</span>${tooltip}</td>`;
   }
-  const href = comparisonBaseOfferHref(player, row);
+  const href = comparisonOfferHref(player, row);
   const price = href
     ? `<a class="comparison-price-link" href="${esc(href)}">${esc(cell.priceDisplay)}</a>`
     : `<span class="comparison-price">${esc(cell.priceDisplay)}</span>`;
-  return `<td class="comparison-cell${isKontur ? ' comparison-kontur-cell' : ''}"><span class="comparison-price-row">${price}${tooltip}</span>${isKontur ? '' : comparisonDelta(cell, konturCell)}</td>`;
+  const delta = row.parent === 'mchd' ? '' : comparisonDelta(cell, konturCell);
+  return `<td class="comparison-cell${isKontur ? ' comparison-kontur-cell' : ''}"><span class="comparison-price-row">${price}${tooltip}</span>${isKontur ? '' : delta}</td>`;
 }
 
 function renderComparison() {
   const headers = comparison.players.map((player) => `<th scope="col" class="${player.accent ? 'comparison-kontur-head' : ''}">${esc(player.name)}</th>`).join('');
   const legend = `<div class="comparison-legend" aria-label="Легенда сравнения цен"><span class="is-lower">▼ конкурент дешевле Контура</span><span class="is-higher">▲ конкурент дороже Контура</span><span class="is-same">= одинаковая цена</span></div>`;
-  const basePriceInfo = 'Сравниваются стартовые цены базовых предложений по каждой клиентской роли. Для руководителя/ИП — стоимость сопровождения получения КЭП УЦ ФНС. Состав тарифа, срок действия, регион и источник цены могут различаться. Подробности доступны на страницах УЦ';
-  const groups = comparison.groups.map((group) => `<section class="comparison-mini-block"><h3>${textWithInfo(group.title, group.key === 'base' ? info(basePriceInfo, 'Как читать стартовые цены') : '')}</h3><div class="comparison-table-wrap table-wrap"><table class="comparison-table"><thead><tr><th scope="col" class="comparison-product">Продукт / услуга</th>${headers}</tr></thead><tbody>${group.rows.map((row) => {
+  const groupInfo = {
+    base: 'Сравниваются стартовые цены базовых предложений по каждой клиентской роли. Для руководителя/ИП — стоимость сопровождения получения КЭП УЦ ФНС. Состав тарифа, срок действия, регион и источник цены могут различаться. Подробности доступны на страницах УЦ',
+    mchd: 'Сравниваются опубликованные цены на 1 МЧД, пакет из 5 МЧД и безлимитный тариф. Сроки лицензий, состав операций и ограничения по организациям могут различаться. Цена не означает одинаковый состав услуги'
+  };
+  const groups = comparison.groups.map((group) => `<section class="comparison-mini-block"><h3>${textWithInfo(group.title, groupInfo[group.key] ? info(groupInfo[group.key], `Как читать цены «${group.title}»`) : '')}</h3><div class="comparison-table-wrap table-wrap"><table class="comparison-table"><thead><tr><th scope="col" class="comparison-product">Продукт / услуга</th>${headers}</tr></thead><tbody>${group.rows.map((row) => {
     const konturCell = row.cells.kontur;
     return `<tr><th scope="row" class="comparison-product">${esc(row.product)}</th>${comparison.players.map((player) => renderComparisonCell(row.cells[player.key], konturCell, row.product, player, row)).join('')}</tr>`;
   }).join('')}</tbody></table></div><div class="analysis-note comparison-analysis"><p>${esc(group.analysis)}</p></div></section>`).join('');
@@ -581,7 +589,7 @@ function renderOffers(competitor) {
 }
 
 function renderTariffPanel(offer, key) {
-  const rows = offer.tariffs.map((tariff) => `<tr><td>${esc(tariff.name)}</td><td>${esc(tariff.price)}</td><td>${esc((tariff.includes ?? []).join(' · '))}</td></tr>`).join('');
+  const rows = offer.tariffs.map((tariff) => `<tr${tariff.comparisonId ? ` data-product-tariff="${esc(tariff.comparisonId)}"` : ''}><td>${esc(tariff.name)}</td><td>${esc(tariff.price)}</td><td>${esc((tariff.includes ?? []).join(' · '))}</td></tr>`).join('');
   return `<div class="product-detail-panel" data-product-panel="${key}" hidden>
     <div class="product-detail-head"><h4>${esc(offer.role ?? offer.title)}</h4></div>
     <div class="table-wrap product-tariff-table"><table><thead><tr><th>${esc(offer.detailLabel ?? 'Тариф')}</th><th>Цена</th><th>Состав и отличия</th></tr></thead><tbody>${rows}</tbody></table></div>
@@ -625,7 +633,7 @@ function renderProductsV2(competitor, className = '') {
       const key = `other-${index}`;
       const hasDetails = offer.tariffs?.length > 0;
       const [costLabel, ...costValue] = offer.price.split(':');
-      return `<article class="product-card product-card-secondary" data-product-card="${key}"><h4>${esc(offer.title)}</h4><p class="product-cost"><span>${esc(`${costLabel}:`)}</span> <strong>${esc(costValue.join(':').trim())}</strong></p><p class="product-description">${esc(offer.description)}</p><div class="product-card-actions"><span>${esc(offer.meta ?? '')}</span>${hasDetails ? `<button class="secondary-action inline-disclosure" type="button" data-product-index="${key}">Подробнее ↓</button>` : ''}</div></article>`;
+      return `<article class="product-card product-card-secondary" data-product-card="${key}"${offer.comparisonId ? ` data-product-offer="${esc(offer.comparisonId)}"` : ''}><h4>${esc(offer.title)}</h4><p class="product-cost"><span>${esc(`${costLabel}:`)}</span> <strong>${esc(costValue.join(':').trim())}</strong></p><p class="product-description">${esc(offer.description)}</p><div class="product-card-actions"><span>${esc(offer.meta ?? '')}</span>${hasDetails ? `<button class="secondary-action inline-disclosure" type="button" data-product-index="${key}">Подробнее ↓</button>` : ''}</div></article>`;
     }).join('')}</div>${data.otherOffers.map((offer, index) => offer.tariffs?.length ? renderTariffPanel(offer, `other-${index}`) : '').join('')}` : '';
   const addonsKey = `${competitor.slug}-addons`;
   const addonsSummary = data.addons?.length ? `${formatAddonCount(data.addons.length)}${data.addonsSummary ? ` · ${data.addonsSummary}` : ''}` : '';
@@ -1348,15 +1356,32 @@ function competitorMethodologyFold(competitor) {
 function render(resetScroll = false) {
   if (resetScroll) window.scrollTo(0, 0);
   const [route, query = ''] = (location.hash.replace(/^#/, '') || 'market').split('?');
-  const requestedRole = new URLSearchParams(query).get('role');
+  const params = new URLSearchParams(query);
+  const requestedRole = params.get('role');
+  const requestedOffer = params.get('offer');
+  const requestedTariff = params.get('tariff');
   const [, slug] = route.split('/');
   if (route === 'kontur') renderKontur();
   else if (route === 'comparison') renderComparison();
   else if (route.startsWith('competitor/') && competitors[slug]) renderCompetitor(competitors[slug]);
   else renderMarket();
-  if (requestedRole && (route === 'kontur' || route.startsWith('competitor/'))) {
-    requestAnimationFrame(() => openBaseOffer(requestedRole));
+  if (route === 'kontur' || route.startsWith('competitor/')) {
+    if (requestedOffer) requestAnimationFrame(() => openComparedOffer(requestedOffer, requestedTariff));
+    else if (requestedRole) requestAnimationFrame(() => openBaseOffer(requestedRole));
   }
+}
+
+function resetProductDisclosure() {
+  document.querySelectorAll('[data-product-card]').forEach((item) => item.classList.remove('selected'));
+  document.querySelectorAll('[data-product-index]').forEach((item) => { item.textContent = 'Подробнее ↓'; });
+  document.querySelectorAll('[data-product-panel]').forEach((item) => { item.hidden = true; });
+  document.querySelectorAll('[data-product-tariff]').forEach((item) => item.classList.remove('selected'));
+}
+
+function scrollToProductTarget(target) {
+  const headerHeight = document.querySelector('.topbar')?.getBoundingClientRect().height ?? 0;
+  const top = target.getBoundingClientRect().top + window.scrollY - headerHeight - 16;
+  window.scrollTo({ top: Math.max(0, top), behavior: 'smooth' });
 }
 
 function openBaseOffer(role) {
@@ -1365,17 +1390,32 @@ function openBaseOffer(role) {
   const key = button?.dataset.productIndex;
   const panel = key ? document.querySelector(`[data-product-panel="${CSS.escape(key)}"]`) : null;
   if (!card) return;
-  document.querySelectorAll('[data-product-card]').forEach((item) => item.classList.remove('selected'));
-  document.querySelectorAll('[data-product-index]').forEach((item) => { item.textContent = 'Подробнее ↓'; });
-  document.querySelectorAll('[data-product-panel]').forEach((item) => { item.hidden = true; });
+  resetProductDisclosure();
   card.classList.add('selected');
   if (button && panel) {
     button.textContent = 'Скрыть ↑';
     panel.hidden = false;
   }
-  const headerHeight = document.querySelector('.topbar')?.getBoundingClientRect().height ?? 0;
-  const top = card.getBoundingClientRect().top + window.scrollY - headerHeight - 16;
-  window.scrollTo({ top: Math.max(0, top), behavior: 'smooth' });
+  scrollToProductTarget(card);
+}
+
+function openComparedOffer(offerId, tariffId = '') {
+  const card = document.querySelector(`[data-product-offer="${CSS.escape(offerId)}"]`);
+  if (!card) return;
+  const button = card.querySelector('[data-product-index]');
+  const key = button?.dataset.productIndex;
+  const panel = key ? document.querySelector(`[data-product-panel="${CSS.escape(key)}"]`) : null;
+  resetProductDisclosure();
+  card.classList.add('selected');
+  if (button && panel) {
+    button.textContent = 'Скрыть ↑';
+    panel.hidden = false;
+  }
+  const tariffRow = tariffId
+    ? panel?.querySelector(`[data-product-tariff="${CSS.escape(tariffId)}"]`)
+    : null;
+  if (tariffRow) tariffRow.classList.add('selected');
+  scrollToProductTarget(tariffRow ?? card);
 }
 
 function positionFinancialKonturTooltip(trigger) {

@@ -143,6 +143,8 @@ td a { color: var(--navy); font-weight: 700; }
 .comparison-delta.is-higher { color: var(--green); }
 .comparison-delta.is-lower { color: #c64545; }
 .comparison-delta.is-same { color: var(--muted); }
+.product-tariff-table tr.selected td { background: var(--orange-soft); }
+.product-tariff-table tr.selected td:first-child { box-shadow: inset 3px 0 0 var(--orange); }
 .comparison-analysis { margin-top: 16px; }
 .comparison-analysis p { margin: 0; }
 .comparison-legend { display: flex; flex-wrap: wrap; gap: 8px 18px; margin: 0 0 18px; color: var(--muted); font-size: 12px; font-weight: 700; }
