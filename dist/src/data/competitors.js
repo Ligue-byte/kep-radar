@@ -85,6 +85,7 @@ export const competitors = {
         { name: 'Официальный сайт УЦ «Основание»', links: [{ label: 'Сайт Основания ↗', href: 'https://uc-osnovanie.ru/' }] },
         { name: 'ФНС России — официальный реестр доверенных лиц УЦ ФНС', links: [{ label: 'ФНС России ↗', href: 'https://www.nalog.gov.ru/rn77/related_activities/ucfns/dlucfns/' }] },
         { name: 'Контур.Фокус — АО «Аналитический Центр»', links: [{ label: 'Контур.Фокус ↗', href: 'https://focus.kontur.ru/' }] },
+        { name: 'Основание.МЧД и региональная цена заполнения', links: [{ label: 'Основание.МЧД ↗', href: 'https://uc-osnovanie.ru/mchd/' }, { label: 'Прайс Иркутского филиала на сайте агента ↗', href: 'https://ed2inteh.ru/services/e-sign/' }] },
         { name: 'СКЗИ и носители — УЦ «Основание»', links: [
           { label: 'Прайс Ивановского филиала ↗', href: 'https://xn--b1aahn2beei.xn--p1ai/prays-list_uc' },
           { label: 'JaCarta PKI/ГОСТ ↗', href: 'https://uc-osnovanie.ru/uslugi/tokeny-dlya-ep/jacarta/' },
@@ -221,6 +222,30 @@ export const competitors = {
           title: 'Неквалифицированная электронная подпись',
           price: 'Стоимость: цена не раскрыта',
           description: 'НЭП для внутренних документов и бизнес-процессов: облачный вариант или подпись на носителе, получение онлайн или очно.'
+        },
+        {
+          title: 'МЧД',
+          fullName: 'Основание.МЧД',
+          comparisonId: 'mchd',
+          comparisonTariffId: 'mchd-1',
+          excludePriceDelta: true,
+          price: 'Стоимость: 735 ₽',
+          priceStatus: 'Региональная цена услуги заполнения МЧД',
+          priceSource: { label: 'Прайс Иркутского филиала УЦ «Основание» ↗', href: 'https://ed2inteh.ru/services/e-sign/' },
+          priceInfoEmbedded: {
+            before: 'Заполнение МЧД по прайсу ',
+            linkText: 'Иркутского филиала УЦ «Основание»',
+            source: { href: 'https://ed2inteh.ru/services/e-sign/' },
+            after: '. Цена для других регионов не подтверждена.'
+          },
+          region: 'Иркутский филиал',
+          priceCheckedAt: '30.10.2026',
+          checkedAt: '30.10.2026',
+          description: 'Создание, подписание, загрузка и отзыв МЧД в личном кабинете; проверка доверенностей доступна без авторизации. Для корпоративных клиентов предусмотрен API',
+          source: { href: 'https://uc-osnovanie.ru/mchd/' },
+          researchNote: '735 ₽ — цена услуги заполнения МЧД в прайсе Иркутского филиала, опубликованном агентом ООО «Инфотех». Это не подтверждённая федеральная тарифная линейка «Основание.МЧД». Цена опубликована с региональным tooltip, без расчёта delta; пакеты и безлимит не подтверждены.',
+          researchSource: { href: 'https://ed2inteh.ru/services/e-sign/' },
+          publisherRoleSource: { href: 'https://ed2inteh.ru/about/' }
         }
       ],
       addonsTitle: 'СКЗИ и носители',

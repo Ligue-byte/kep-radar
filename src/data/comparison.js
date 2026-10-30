@@ -23,12 +23,13 @@ const criteria = [
   {
     key: 'mchd',
     title: 'МЧД',
+    differenceBasis: 'published',
     rows: [
       { key: 'mchd-1', product: '1 МЧД', source: 'tariff', parent: 'mchd', comparableWithKontur: [] },
       { key: 'mchd-5', product: 'Пакет 5 МЧД', source: 'tariff', parent: 'mchd', comparableWithKontur: [] },
       { key: 'mchd-unlimited', product: 'Безлимитный тариф', source: 'tariff', parent: 'mchd', comparableWithKontur: [] }
     ],
-    analysis: 'Тензор предлагает минимальные опубликованные фиксированные цены на 1 и 5 МЧД. Контур дороже Тензора во всех трёх категориях, но дешевле Такскома по пакету 5 МЧД и безлимиту. У Астрала безлимит начинается от 44 000 ₽. Сроки лицензий и состав операций различаются; сопоставимость предложений требует уточнения.'
+    analysis: 'Контур дороже Тензора во всех трёх категориях, но дешевле Такскома по пакету 5 МЧД и безлимиту. Минимально заявленная цена безлимита Астрала — 44 000 ₽, на 5 851 ₽ ниже Контура. У Основания указана региональная цена заполнения МЧД. Сроки лицензий и состав операций могут различаться; разница цен не означает одинаковый состав услуги.'
   },
   {
     key: 'addons',
@@ -63,9 +64,13 @@ function resolveBase(profile, key) {
 
 function resolveTariff(profile, parentKey, key) {
   const parent = profile.productsV2?.otherOffers?.find((offer) => offer.comparisonId === parentKey);
-  const item = parent?.tariffs?.find((tariff) => tariff.comparisonId === key);
+  const item = parent?.tariffs?.find((tariff) => tariff.comparisonId === key)
+    ?? (parent?.comparisonTariffId === key ? parent : null);
   if (!item) return null;
-  return { item, parent, price: item.price, offerType: parent.title, included: item.includes?.join(' · '), term: item.comparisonTerm, source: sourceOf(item, parent), checkedAt: item.priceCheckedAt ?? item.checkedAt ?? parent.priceCheckedAt, region: item.region ?? parent.region };
+  const sourcePrice = String(item.price).replace(/^Стоимость:\s*/u, '');
+  const priceIsMinimum = /^от\s+/iu.test(String(sourcePrice));
+  const price = String(sourcePrice).replace(/^от\s+/iu, '');
+  return { item, parent, price, sourcePrice, priceIsMinimum, offerType: parent.title, included: item.includes?.join(' · '), term: item.comparisonTerm, source: item.priceSource ?? sourceOf(item, parent), checkedAt: item.priceCheckedAt ?? item.checkedAt ?? parent.priceCheckedAt, region: item.region ?? parent.region, priceInfoEmbedded: item.priceInfoEmbedded ?? parent.priceInfoEmbedded, excludePriceDelta: item.excludePriceDelta ?? parent.excludePriceDelta };
 }
 
 function resolveAddon(profile, key) {
@@ -86,6 +91,10 @@ function buildCell(player, row) {
   return {
     price: exactPrice(resolved.price),
     priceDisplay: resolved.price,
+    sourcePrice: resolved.sourcePrice ?? resolved.price,
+    priceIsMinimum: resolved.priceIsMinimum === true,
+    priceInfoEmbedded: resolved.priceInfoEmbedded,
+    excludePriceDelta: resolved.excludePriceDelta === true,
     offerType: resolved.offerType,
     included: resolved.included,
     term: resolved.term,
@@ -113,6 +122,7 @@ function buildAnalysis(group) {
 const groups = criteria.map((group) => {
   const rows = group.rows.map((row) => ({
     ...row,
+    differenceBasis: group.differenceBasis,
     cells: Object.fromEntries(players.map((player) => [player.key, buildCell(player, row)]))
   }));
   return { ...group, rows, analysis: buildAnalysis({ ...group, rows }) };
@@ -134,7 +144,7 @@ export const comparison = {
   methodology: {
     reading: [
       'Цены наследуются из актуальных продуктовых профилей УЦ. После изменения тарифа в профиле и пересборки страницы соответствующая ячейка сравнения обновляется автоматически.',
-      'Разница к Контру рассчитывается только для подтверждённых сопоставимых предложений: сценарий, срок, комплектация и регион должны совпадать. Базовая цена сертификата не равна полной стоимости решения.',
+      'В блоках КЭП и СКЗИ разница к Контуру рассчитывается для подтверждённых сопоставимых предложений. В МЧД сравниваются опубликованные цены, включая минимально заявленные: в таблице они показаны без приставки «от», с маркером выше или ниже цены Контура. Разница относится к указанным суммам и не подтверждает одинаковый состав услуг или окончательную стоимость заказа. Для прочерков разница не рассчитывается. Базовая цена сертификата не равна полной стоимости решения.',
       'Прочерк означает, что цена или отдельная позиция не опубликована в текущем профиле УЦ. Это не означает отсутствия услуги.',
       'Прочерк означает отсутствие подтверждённой цены в текущем продуктовом профиле УЦ, а не отсутствие услуги. Для сравнения МЧД учитываются различия в сроках лицензий, составе операций, ограничениях и единицах тарификации.'
     ],

@@ -144,7 +144,7 @@ td a { color: var(--navy); font-weight: 700; }
 .comparison-price-link { text-decoration: none; }
 .comparison-price-link:hover,
 .comparison-price-link:focus-visible { color: var(--orange); text-decoration: underline; text-underline-offset: 3px; }
-.comparison-status-cell { text-align: left; }
+.comparison-status-cell { text-align: right; }
 .comparison-status { display: inline-flex; align-items: center; gap: 7px; color: var(--muted); font-size: 12px; font-weight: 600; line-height: 1.35; }
 .comparison-delta { display: block; margin-top: 4px; color: var(--muted); font-size: 11px; font-weight: 500; line-height: 1.25; }
 .comparison-delta.is-higher { color: var(--green); }
@@ -1398,6 +1398,7 @@ const competitors = {
         { name: 'Официальный сайт УЦ «Основание»', links: [{ label: 'Сайт Основания ↗', href: 'https://uc-osnovanie.ru/' }] },
         { name: 'ФНС России — официальный реестр доверенных лиц УЦ ФНС', links: [{ label: 'ФНС России ↗', href: 'https://www.nalog.gov.ru/rn77/related_activities/ucfns/dlucfns/' }] },
         { name: 'Контур.Фокус — АО «Аналитический Центр»', links: [{ label: 'Контур.Фокус ↗', href: 'https://focus.kontur.ru/' }] },
+        { name: 'Основание.МЧД и региональная цена заполнения', links: [{ label: 'Основание.МЧД ↗', href: 'https://uc-osnovanie.ru/mchd/' }, { label: 'Прайс Иркутского филиала на сайте агента ↗', href: 'https://ed2inteh.ru/services/e-sign/' }] },
         { name: 'СКЗИ и носители — УЦ «Основание»', links: [
           { label: 'Прайс Ивановского филиала ↗', href: 'https://xn--b1aahn2beei.xn--p1ai/prays-list_uc' },
           { label: 'JaCarta PKI/ГОСТ ↗', href: 'https://uc-osnovanie.ru/uslugi/tokeny-dlya-ep/jacarta/' },
@@ -1534,6 +1535,30 @@ const competitors = {
           title: 'Неквалифицированная электронная подпись',
           price: 'Стоимость: цена не раскрыта',
           description: 'НЭП для внутренних документов и бизнес-процессов: облачный вариант или подпись на носителе, получение онлайн или очно.'
+        },
+        {
+          title: 'МЧД',
+          fullName: 'Основание.МЧД',
+          comparisonId: 'mchd',
+          comparisonTariffId: 'mchd-1',
+          excludePriceDelta: true,
+          price: 'Стоимость: 735 ₽',
+          priceStatus: 'Региональная цена услуги заполнения МЧД',
+          priceSource: { label: 'Прайс Иркутского филиала УЦ «Основание» ↗', href: 'https://ed2inteh.ru/services/e-sign/' },
+          priceInfoEmbedded: {
+            before: 'Заполнение МЧД по прайсу ',
+            linkText: 'Иркутского филиала УЦ «Основание»',
+            source: { href: 'https://ed2inteh.ru/services/e-sign/' },
+            after: '. Цена для других регионов не подтверждена.'
+          },
+          region: 'Иркутский филиал',
+          priceCheckedAt: '30.10.2026',
+          checkedAt: '30.10.2026',
+          description: 'Создание, подписание, загрузка и отзыв МЧД в личном кабинете; проверка доверенностей доступна без авторизации. Для корпоративных клиентов предусмотрен API',
+          source: { href: 'https://uc-osnovanie.ru/mchd/' },
+          researchNote: '735 ₽ — цена услуги заполнения МЧД в прайсе Иркутского филиала, опубликованном агентом ООО «Инфотех». Это не подтверждённая федеральная тарифная линейка «Основание.МЧД». Цена опубликована с региональным tooltip, без расчёта delta; пакеты и безлимит не подтверждены.',
+          researchSource: { href: 'https://ed2inteh.ru/services/e-sign/' },
+          publisherRoleSource: { href: 'https://ed2inteh.ru/about/' }
         }
       ],
       addonsTitle: 'СКЗИ и носители',
@@ -3933,12 +3958,13 @@ const criteria = [
   {
     key: 'mchd',
     title: 'МЧД',
+    differenceBasis: 'published',
     rows: [
       { key: 'mchd-1', product: '1 МЧД', source: 'tariff', parent: 'mchd', comparableWithKontur: [] },
       { key: 'mchd-5', product: 'Пакет 5 МЧД', source: 'tariff', parent: 'mchd', comparableWithKontur: [] },
       { key: 'mchd-unlimited', product: 'Безлимитный тариф', source: 'tariff', parent: 'mchd', comparableWithKontur: [] }
     ],
-    analysis: 'Тензор предлагает минимальные опубликованные фиксированные цены на 1 и 5 МЧД. Контур дороже Тензора во всех трёх категориях, но дешевле Такскома по пакету 5 МЧД и безлимиту. У Астрала безлимит начинается от 44 000 ₽. Сроки лицензий и состав операций различаются; сопоставимость предложений требует уточнения.'
+    analysis: 'Контур дороже Тензора во всех трёх категориях, но дешевле Такскома по пакету 5 МЧД и безлимиту. Минимально заявленная цена безлимита Астрала — 44 000 ₽, на 5 851 ₽ ниже Контура. У Основания указана региональная цена заполнения МЧД. Сроки лицензий и состав операций могут различаться; разница цен не означает одинаковый состав услуги.'
   },
   {
     key: 'addons',
@@ -3973,9 +3999,13 @@ function resolveBase(profile, key) {
 
 function resolveTariff(profile, parentKey, key) {
   const parent = profile.productsV2?.otherOffers?.find((offer) => offer.comparisonId === parentKey);
-  const item = parent?.tariffs?.find((tariff) => tariff.comparisonId === key);
+  const item = parent?.tariffs?.find((tariff) => tariff.comparisonId === key)
+    ?? (parent?.comparisonTariffId === key ? parent : null);
   if (!item) return null;
-  return { item, parent, price: item.price, offerType: parent.title, included: item.includes?.join(' · '), term: item.comparisonTerm, source: sourceOf(item, parent), checkedAt: item.priceCheckedAt ?? item.checkedAt ?? parent.priceCheckedAt, region: item.region ?? parent.region };
+  const sourcePrice = String(item.price).replace(/^Стоимость:\s*/u, '');
+  const priceIsMinimum = /^от\s+/iu.test(String(sourcePrice));
+  const price = String(sourcePrice).replace(/^от\s+/iu, '');
+  return { item, parent, price, sourcePrice, priceIsMinimum, offerType: parent.title, included: item.includes?.join(' · '), term: item.comparisonTerm, source: item.priceSource ?? sourceOf(item, parent), checkedAt: item.priceCheckedAt ?? item.checkedAt ?? parent.priceCheckedAt, region: item.region ?? parent.region, priceInfoEmbedded: item.priceInfoEmbedded ?? parent.priceInfoEmbedded, excludePriceDelta: item.excludePriceDelta ?? parent.excludePriceDelta };
 }
 
 function resolveAddon(profile, key) {
@@ -3996,6 +4026,10 @@ function buildCell(player, row) {
   return {
     price: exactPrice(resolved.price),
     priceDisplay: resolved.price,
+    sourcePrice: resolved.sourcePrice ?? resolved.price,
+    priceIsMinimum: resolved.priceIsMinimum === true,
+    priceInfoEmbedded: resolved.priceInfoEmbedded,
+    excludePriceDelta: resolved.excludePriceDelta === true,
     offerType: resolved.offerType,
     included: resolved.included,
     term: resolved.term,
@@ -4023,6 +4057,7 @@ function buildAnalysis(group) {
 const groups = criteria.map((group) => {
   const rows = group.rows.map((row) => ({
     ...row,
+    differenceBasis: group.differenceBasis,
     cells: Object.fromEntries(players.map((player) => [player.key, buildCell(player, row)]))
   }));
   return { ...group, rows, analysis: buildAnalysis({ ...group, rows }) };
@@ -4044,7 +4079,7 @@ const comparison = {
   methodology: {
     reading: [
       'Цены наследуются из актуальных продуктовых профилей УЦ. После изменения тарифа в профиле и пересборки страницы соответствующая ячейка сравнения обновляется автоматически.',
-      'Разница к Контру рассчитывается только для подтверждённых сопоставимых предложений: сценарий, срок, комплектация и регион должны совпадать. Базовая цена сертификата не равна полной стоимости решения.',
+      'В блоках КЭП и СКЗИ разница к Контуру рассчитывается для подтверждённых сопоставимых предложений. В МЧД сравниваются опубликованные цены, включая минимально заявленные: в таблице они показаны без приставки «от», с маркером выше или ниже цены Контура. Разница относится к указанным суммам и не подтверждает одинаковый состав услуг или окончательную стоимость заказа. Для прочерков разница не рассчитывается. Базовая цена сертификата не равна полной стоимости решения.',
       'Прочерк означает, что цена или отдельная позиция не опубликована в текущем профиле УЦ. Это не означает отсутствия услуги.',
       'Прочерк означает отсутствие подтверждённой цены в текущем продуктовом профиле УЦ, а не отсутствие услуги. Для сравнения МЧД учитываются различия в сроках лицензий, составе операций, ограничениях и единицах тарификации.'
     ],
@@ -4696,8 +4731,10 @@ function comparisonCellTooltip(cell, product) {
   return infoTip(lines.join(''), `Условия цены «${product}»`);
 }
 
-function comparisonDelta(cell, konturCell) {
-  if (!Number.isFinite(cell.price) || !Number.isFinite(konturCell?.price) || !cell.comparable || !konturCell.comparable) return '';
+function comparisonDelta(cell, konturCell, differenceBasis) {
+  if (cell.excludePriceDelta || konturCell?.excludePriceDelta) return '';
+  if (!Number.isFinite(cell.price) || !Number.isFinite(konturCell?.price)) return '';
+  if (differenceBasis !== 'published' && (!cell.comparable || !konturCell.comparable)) return '';
   const delta = cell.price - konturCell.price;
   if (delta === 0) return '<small class="comparison-delta is-same">= 0 ₽</small>';
   const isHigher = delta > 0;
@@ -4715,7 +4752,9 @@ function comparisonOfferHref(player, row) {
 function renderComparisonCell(cell, konturCell, product, player, row) {
   const isKontur = player.accent;
   const suppressCellInfo = row.source === 'base' || row.parent === 'mchd';
-  const tooltip = suppressCellInfo ? '' : comparisonCellTooltip(cell, product);
+  const tooltip = cell.priceInfoEmbedded
+    ? infoWithEmbeddedSource(cell.priceInfoEmbedded, `Условия цены «${product}»`)
+    : suppressCellInfo ? '' : comparisonCellTooltip(cell, product);
   if (!cell.priceDisplay) {
     return `<td class="comparison-cell comparison-status-cell${isKontur ? ' comparison-kontur-cell' : ''}"><span class="comparison-status">—</span>${tooltip}</td>`;
   }
@@ -4723,7 +4762,7 @@ function renderComparisonCell(cell, konturCell, product, player, row) {
   const price = href
     ? `<a class="comparison-price-link" href="${esc(href)}">${esc(cell.priceDisplay)}</a>`
     : `<span class="comparison-price">${esc(cell.priceDisplay)}</span>`;
-  const delta = row.parent === 'mchd' ? '' : comparisonDelta(cell, konturCell);
+  const delta = comparisonDelta(cell, konturCell, row.differenceBasis);
   return `<td class="comparison-cell${isKontur ? ' comparison-kontur-cell' : ''}"><span class="comparison-price-row">${price}${tooltip}</span>${isKontur ? '' : delta}</td>`;
 }
 
@@ -4732,7 +4771,7 @@ function renderComparison() {
   const legend = `<div class="comparison-legend" aria-label="Легенда сравнения цен"><span class="is-lower">▼ конкурент дешевле Контура</span><span class="is-higher">▲ конкурент дороже Контура</span><span class="is-same">= одинаковая цена</span></div>`;
   const groupInfo = {
     base: 'Сравниваются стартовые цены базовых предложений по каждой клиентской роли. Для руководителя/ИП — стоимость сопровождения получения КЭП УЦ ФНС. Состав тарифа, срок действия, регион и источник цены могут различаться. Подробности доступны на страницах УЦ',
-    mchd: 'Сравниваются опубликованные цены на 1 МЧД, пакет из 5 МЧД и безлимитный тариф. Сроки лицензий, состав операций и ограничения по организациям могут различаться. Цена не означает одинаковый состав услуги'
+    mchd: 'Сравниваются опубликованные цены на 1 МЧД, пакет из 5 МЧД и безлимитный тариф, включая минимально заявленные цены без приставки «от». Под ценами показана разница в рублях относительно Контура. Сроки лицензий, состав операций и ограничения по организациям могут различаться. Разница относится к указанным суммам и не означает одинаковый состав услуги или окончательную стоимость заказа'
   };
   const groups = comparison.groups.map((group) => `<section class="comparison-mini-block"><h3>${textWithInfo(group.title, groupInfo[group.key] ? info(groupInfo[group.key], `Как читать цены «${group.title}»`) : '')}</h3><div class="comparison-table-wrap table-wrap"><table class="comparison-table"><thead><tr><th scope="col" class="comparison-product">Продукт / услуга</th>${headers}</tr></thead><tbody>${group.rows.map((row) => {
     const konturCell = row.cells.kontur;
@@ -4859,7 +4898,8 @@ function renderProductsV2(competitor, className = '') {
       const key = `other-${index}`;
       const hasDetails = offer.tariffs?.length > 0;
       const [costLabel, ...costValue] = offer.price.split(':');
-      return `<article class="product-card product-card-secondary" data-product-card="${key}"${offer.comparisonId ? ` data-product-offer="${esc(offer.comparisonId)}"` : ''}><h4>${esc(offer.title)}</h4><p class="product-cost"><span>${esc(`${costLabel}:`)}</span> <strong>${esc(costValue.join(':').trim())}</strong></p><p class="product-description">${esc(offer.description)}</p><div class="product-card-actions"><span>${esc(offer.meta ?? '')}</span>${hasDetails ? `<button class="secondary-action inline-disclosure" type="button" data-product-index="${key}">Подробнее ↓</button>` : ''}</div></article>`;
+      const priceTooltip = offer.priceInfoEmbedded ? infoWithEmbeddedSource(offer.priceInfoEmbedded, `Условия цены «${offer.title}»`) : '';
+      return `<article class="product-card product-card-secondary" data-product-card="${key}"${offer.comparisonId ? ` data-product-offer="${esc(offer.comparisonId)}"` : ''}><h4>${esc(offer.title)}</h4><p class="product-cost"><span>${esc(`${costLabel}:`)}</span> <strong>${inlineInfo(esc(costValue.join(':').trim()), priceTooltip)}</strong></p><p class="product-description">${esc(offer.description)}</p><div class="product-card-actions"><span>${esc(offer.meta ?? '')}</span>${hasDetails ? `<button class="secondary-action inline-disclosure" type="button" data-product-index="${key}">Подробнее ↓</button>` : ''}</div></article>`;
     }).join('')}</div>${data.otherOffers.map((offer, index) => offer.tariffs?.length ? renderTariffPanel(offer, `other-${index}`) : '').join('')}` : '';
   const addonsKey = `${competitor.slug}-addons`;
   const addonsSummary = data.addons?.length ? `${formatAddonCount(data.addons.length)}${data.addonsSummary ? ` · ${data.addonsSummary}` : ''}` : '';

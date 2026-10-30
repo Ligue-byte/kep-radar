@@ -470,8 +470,10 @@ function comparisonCellTooltip(cell, product) {
   return infoTip(lines.join(''), `Условия цены «${product}»`);
 }
 
-function comparisonDelta(cell, konturCell) {
-  if (!Number.isFinite(cell.price) || !Number.isFinite(konturCell?.price) || !cell.comparable || !konturCell.comparable) return '';
+function comparisonDelta(cell, konturCell, differenceBasis) {
+  if (cell.excludePriceDelta || konturCell?.excludePriceDelta) return '';
+  if (!Number.isFinite(cell.price) || !Number.isFinite(konturCell?.price)) return '';
+  if (differenceBasis !== 'published' && (!cell.comparable || !konturCell.comparable)) return '';
   const delta = cell.price - konturCell.price;
   if (delta === 0) return '<small class="comparison-delta is-same">= 0 ₽</small>';
   const isHigher = delta > 0;
@@ -489,7 +491,9 @@ function comparisonOfferHref(player, row) {
 function renderComparisonCell(cell, konturCell, product, player, row) {
   const isKontur = player.accent;
   const suppressCellInfo = row.source === 'base' || row.parent === 'mchd';
-  const tooltip = suppressCellInfo ? '' : comparisonCellTooltip(cell, product);
+  const tooltip = cell.priceInfoEmbedded
+    ? infoWithEmbeddedSource(cell.priceInfoEmbedded, `Условия цены «${product}»`)
+    : suppressCellInfo ? '' : comparisonCellTooltip(cell, product);
   if (!cell.priceDisplay) {
     return `<td class="comparison-cell comparison-status-cell${isKontur ? ' comparison-kontur-cell' : ''}"><span class="comparison-status">—</span>${tooltip}</td>`;
   }
@@ -497,7 +501,7 @@ function renderComparisonCell(cell, konturCell, product, player, row) {
   const price = href
     ? `<a class="comparison-price-link" href="${esc(href)}">${esc(cell.priceDisplay)}</a>`
     : `<span class="comparison-price">${esc(cell.priceDisplay)}</span>`;
-  const delta = row.parent === 'mchd' ? '' : comparisonDelta(cell, konturCell);
+  const delta = comparisonDelta(cell, konturCell, row.differenceBasis);
   return `<td class="comparison-cell${isKontur ? ' comparison-kontur-cell' : ''}"><span class="comparison-price-row">${price}${tooltip}</span>${isKontur ? '' : delta}</td>`;
 }
 
@@ -506,7 +510,7 @@ function renderComparison() {
   const legend = `<div class="comparison-legend" aria-label="Легенда сравнения цен"><span class="is-lower">▼ конкурент дешевле Контура</span><span class="is-higher">▲ конкурент дороже Контура</span><span class="is-same">= одинаковая цена</span></div>`;
   const groupInfo = {
     base: 'Сравниваются стартовые цены базовых предложений по каждой клиентской роли. Для руководителя/ИП — стоимость сопровождения получения КЭП УЦ ФНС. Состав тарифа, срок действия, регион и источник цены могут различаться. Подробности доступны на страницах УЦ',
-    mchd: 'Сравниваются опубликованные цены на 1 МЧД, пакет из 5 МЧД и безлимитный тариф. Сроки лицензий, состав операций и ограничения по организациям могут различаться. Цена не означает одинаковый состав услуги'
+    mchd: 'Сравниваются опубликованные цены на 1 МЧД, пакет из 5 МЧД и безлимитный тариф, включая минимально заявленные цены без приставки «от». Под ценами показана разница в рублях относительно Контура. Сроки лицензий, состав операций и ограничения по организациям могут различаться. Разница относится к указанным суммам и не означает одинаковый состав услуги или окончательную стоимость заказа'
   };
   const groups = comparison.groups.map((group) => `<section class="comparison-mini-block"><h3>${textWithInfo(group.title, groupInfo[group.key] ? info(groupInfo[group.key], `Как читать цены «${group.title}»`) : '')}</h3><div class="comparison-table-wrap table-wrap"><table class="comparison-table"><thead><tr><th scope="col" class="comparison-product">Продукт / услуга</th>${headers}</tr></thead><tbody>${group.rows.map((row) => {
     const konturCell = row.cells.kontur;
@@ -633,7 +637,8 @@ function renderProductsV2(competitor, className = '') {
       const key = `other-${index}`;
       const hasDetails = offer.tariffs?.length > 0;
       const [costLabel, ...costValue] = offer.price.split(':');
-      return `<article class="product-card product-card-secondary" data-product-card="${key}"${offer.comparisonId ? ` data-product-offer="${esc(offer.comparisonId)}"` : ''}><h4>${esc(offer.title)}</h4><p class="product-cost"><span>${esc(`${costLabel}:`)}</span> <strong>${esc(costValue.join(':').trim())}</strong></p><p class="product-description">${esc(offer.description)}</p><div class="product-card-actions"><span>${esc(offer.meta ?? '')}</span>${hasDetails ? `<button class="secondary-action inline-disclosure" type="button" data-product-index="${key}">Подробнее ↓</button>` : ''}</div></article>`;
+      const priceTooltip = offer.priceInfoEmbedded ? infoWithEmbeddedSource(offer.priceInfoEmbedded, `Условия цены «${offer.title}»`) : '';
+      return `<article class="product-card product-card-secondary" data-product-card="${key}"${offer.comparisonId ? ` data-product-offer="${esc(offer.comparisonId)}"` : ''}><h4>${esc(offer.title)}</h4><p class="product-cost"><span>${esc(`${costLabel}:`)}</span> <strong>${inlineInfo(esc(costValue.join(':').trim()), priceTooltip)}</strong></p><p class="product-description">${esc(offer.description)}</p><div class="product-card-actions"><span>${esc(offer.meta ?? '')}</span>${hasDetails ? `<button class="secondary-action inline-disclosure" type="button" data-product-index="${key}">Подробнее ↓</button>` : ''}</div></article>`;
     }).join('')}</div>${data.otherOffers.map((offer, index) => offer.tariffs?.length ? renderTariffPanel(offer, `other-${index}`) : '').join('')}` : '';
   const addonsKey = `${competitor.slug}-addons`;
   const addonsSummary = data.addons?.length ? `${formatAddonCount(data.addons.length)}${data.addonsSummary ? ` · ${data.addonsSummary}` : ''}` : '';
