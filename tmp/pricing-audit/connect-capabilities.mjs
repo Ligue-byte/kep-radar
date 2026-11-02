@@ -1,0 +1,32 @@
+import {readFile,writeFile} from 'node:fs/promises';
+const mock=await readFile('tmp/pricing-audit/create-capabilities-mockup.mjs','utf8');
+let rows=mock.slice(mock.indexOf('const rows=['),mock.indexOf('const cells=')).replace('const rows=','const capabilityRows=');
+rows=rows.replace("key:'mobile',group:'user',title:'Мобильная ЭП без токена'","key:'mobileWithoutToken',group:'user',title:'Мобильная КЭП без токена'");
+let data=await readFile('src/data/comparison.js','utf8');
+data=data.replace('const criteria = [',rows+'\nconst criteria = [');
+data=data.replace('  groups,\n','  groups,\n  capabilityRows,\n  capabilityAnalysis: \'У Контура подтверждены КЭП с ключом в смартфоне и NFC-подписание, а также корпоративное управление сертификатами и МЧД. Для сравнения важны приложения, роли пользователей и технические требования. Рекомендации по численности компании не означают запрета подключения.\',\n');
+data=data.replace('links: uniqueLinks(groups.flatMap((group) => group.rows.map((row) => row.cells[player.key].source)))','links: uniqueLinks([...groups.flatMap((group) => group.rows.map((row) => row.cells[player.key].source)), ...capabilityRows.flatMap(row => player.profile.functionalityV2[row.group][row.key]?.sources ?? [])])');
+data=data.replace("    reading: [","    reading: [\n      'Возможности наследуются из functionalityV2 профилей. Сценарии КЭП без токена и NFC разделены. «Не подтверждено» означает недостаток данных; рекомендации по численности организации не считаются техническим запретом. Публичная документация не заменяет фактическую проверку продукта.',");
+await writeFile('src/data/comparison.js',data);
+let fn=mock.slice(mock.indexOf('function standardInfo'),mock.indexOf('\nlet html='));
+fn=fn.replace('const featureHtml=', 'const featureHtml=');
+fn=fn.replace(/<div class="analysis-note"><p>.*?<\/p><\/div>/,'<div class="analysis-note"><p>${esc(comparison.capabilityAnalysis)}</p></div>');
+fn=fn.replaceAll('prototype-','capabilities-').replaceAll('capabilities-mockup','capabilities');
+fn=fn.replace("'Сводка по текущим", "'Сводка по текущим");
+const prefix=`function renderCapabilitiesComparison() {\nconst players=comparison.players;\nconst rows=comparison.capabilityRows;\nconst labels=functionalityStatus;\nconst symbols={available:'✓',conditional:'◐',unconfirmed:'—'};\nconst cells=rows.map(row=>players.map(player=>{const d=player.profile.functionalityV2[row.group][row.key];return {status:d.status,name:d.solutionName??'',note:d.comparisonNote??d.description,detail:d.description,sources:d.sources??[],profileRoute:player.route};}));\n`;
+fn=prefix+fn+'\nreturn featureHtml;\n}\n';
+let main=await readFile('src/main.js','utf8');
+main=main.replace('function renderComparison() {',fn+'\nfunction renderComparison() {');
+main=main.replace("matrix, 'comparison-section')}${renderCompactMethodology(comparison.methodology)}","matrix, 'comparison-section')}${renderCapabilitiesComparison()}${renderCompactMethodology(comparison.methodology)}");
+await writeFile('src/main.js',main);
+let css=mock.slice(mock.indexOf('.prototype-capabilities {'),mock.indexOf('</style></head>'));
+css=css.replaceAll('prototype-','capabilities-').replaceAll('capabilities-capabilities','capabilities-comparison');
+// Match the class emitted by the renderer.
+fn='';
+let style=await readFile('src/styles.css','utf8');
+await writeFile('src/styles.css',style+'\n/* Verified UC capability comparison. */\n'+css+'\n');
+// Renderer and CSS use a single consistent section class.
+main=await readFile('src/main.js','utf8');
+await writeFile('src/main.js',main.replaceAll('capabilities-capabilities','capabilities-comparison'));
+await writeFile('tmp/pricing-audit/create-capabilities-mockup.mjs',`import {readFile,writeFile} from 'node:fs/promises';\nlet html=await readFile('Сравнение УЦ — просмотр.html','utf8');\nhtml=html.replace('</body>',\`<script>document.title='Макет — возможности и решения УЦ';requestAnimationFrame(()=>{const el=document.getElementById('capabilities');if(el)window.scrollBy(0,el.getBoundingClientRect().top-document.querySelector('.topbar').getBoundingClientRect().height-16)});</script></body>\`);\nawait writeFile('Макет — возможности и решения УЦ.html',html);\nconsole.log('Mockup mirrors production comparison');\n`);
+console.log('Comparison connected to profile capability data');

@@ -1,0 +1,9 @@
+{
+  "results": [
+    "Desktop: 8 rows, 40 cells, current profiles, status details and no page overflow",
+    "390px: local horizontal scroll, readable competitor column and tooltip below fixed header",
+    "All seven HTML files: five profile routes, 40 comparison cells, 1440/768/390px checked",
+    "Navigation between profile and comparison retains mockup; no JavaScript errors"
+  ],
+  "errors": []
+}

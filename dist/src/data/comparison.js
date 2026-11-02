@@ -9,14 +9,26 @@ const players = [
   { key: 'astral', name: 'Калуга Астрал', route: '#competitor/astral', profile: competitors.astral }
 ];
 
+const capabilityRows=[
+  {key:'personalAccount',group:'user',title:'Личный кабинет клиента',scope:'Для пользователя',help:'Сравнивается обычный кабинет клиента УЦ без покупки КЦР, Корпоративного УЦ или ТУС. Учитываются самостоятельные заявки, сертификаты, сроки и обновление. Функции корпоративного администратора здесь не учитываются.'},
+  {key:'remoteIssuance',group:'user',title:'Выпуск КЭП без визита',help:'Сравнивается получение новой КЭП без посещения УЦ, в том числе для клиента без действующей подписи. Биометрия — способ подтверждения личности при выпуске, не подписание каждого документа. ЕБС — Единая биометрическая система; для этого способа биометрия должна быть зарегистрирована заранее. КЭП Госключа оформляется отдельно.'},
+  {key:'remoteRenewal',group:'user',title:'Дистанционное продление',help:'Сравнивается обновление имеющейся КЭП. Онлайн-продление не подтверждает возможность первого получения без визита. Перевыпуск КЭП ФНС — отдельная процедура, её условия нельзя переносить на КЭП физлица.'},
+  {key:'mobileWithoutToken',group:'user',title:'Мобильная КЭП без токена',help:'Сравнивается КЭП с ключом на смартфоне без физического токена. КЭП на компьютере, облачная НЭП и подписание через Госключ — другие сценарии. Наличие этого способа само по себе не означает превосходства продукта: важны задачи клиента и поддерживаемые приложения.'},
+  {key:'nfc',group:'user',title:'Подписание через NFC',help:'Сравнивается действующий сценарий подписания со смартфона через NFC-токен. Продажа носителя не подтверждает поддержку сценария.'},
+  {key:'certificateManagement',group:'organization',title:'Корпоративный выпуск и управление',scope:'Для организаций',help:'КЦР, Корпоративный УЦ и ТУС сопоставляются по операциям выпуска и управления сертификатами. Названия не означают одинаковую техническую реализацию.'},
+  {key:'apiIntegrations',group:'organization',title:'API и интеграции',help:'Сравниваются подтверждённые операции с сертификатами и МЧД, автоматизируемые из систем организации, и условия доступа.'},
+  {key:'mchd',group:'organization',title:'МЧД и полномочия',help:'Сравниваются операции и управление полномочиями. Цены сервисов представлены в отдельной таблице выше.'}
+];
+
 const criteria = [
   {
     key: 'base',
     title: 'Базовые КЭП',
+    differenceBasis: 'published',
     rows: [
-      { key: 'kep-leader', role: 'leader', product: 'КЭП руководителя / ИП', source: 'base', comparableWithKontur: ['osnovanie', 'tenzor', 'taxcom', 'astral'] },
-      { key: 'kep-employee', role: 'employee', product: 'КЭП сотрудника', source: 'base', comparableWithKontur: ['osnovanie', 'tenzor', 'taxcom', 'astral'] },
-      { key: 'kep-person', role: 'person', product: 'КЭП физлица', source: 'base', comparableWithKontur: ['osnovanie', 'tenzor', 'taxcom', 'astral'] }
+      { key: 'kep-leader', role: 'leader', product: 'КЭП руководителя / ИП', source: 'base', comparableWithKontur: [] },
+      { key: 'kep-employee', role: 'employee', product: 'КЭП сотрудника', source: 'base', comparableWithKontur: [] },
+      { key: 'kep-person', role: 'person', product: 'КЭП физлица', source: 'base', comparableWithKontur: [] }
     ],
     analysis: 'По стартовым ценам Контур находится в верхней части диапазона сравниваемых УЦ. Для сотрудников его цена — на верхней границе, на уровне Тензора. Для руководителей и ИП — ниже Основания, но выше Такскома и Астрала. По КЭП физлица Контур находится в средней части диапазона.'
   },
@@ -33,14 +45,15 @@ const criteria = [
   },
   {
     key: 'addons',
-    title: 'СКЗИ И НОСИТЕЛИ',
+    title: 'СКЗИ и носители',
+    differenceBasis: 'published',
     rows: [
       { key: 'csp-annual', product: 'КриптоПро CSP 5.0, отдельная годовая лицензия', source: 'addon', comparableWithKontur: ['taxcom', 'astral'] },
       { key: 'rutoken-lite', product: 'Рутокен Lite', source: 'addon', comparableWithKontur: [] },
       { key: 'rutoken-ecp3', product: 'Рутокен ЭЦП 3.0', source: 'addon', comparableWithKontur: ['taxcom'] },
       { key: 'rutoken-ecp3-nfc', product: 'Рутокен ЭЦП 3.0 NFC', source: 'addon', comparableWithKontur: [] }
     ],
-    analysis: 'По отдельной годовой лицензии КриптоПро CSP Контур находится на уровне Такскома и ниже Астрала. Рутокен ЭЦП 3.0 у Контура дешевле Такскома на 50 ₽; цены на Рутокен Lite и NFC сопоставлять напрямую нельзя из-за различий регионов и моделей.'
+    analysis: 'Годовая лицензия КриптоПро CSP у Контура стоит столько же, сколько у Основания, Тензора и Такскома, и на 650 ₽ дешевле Астрала. Опубликованная цена Рутокен ЭЦП 3.0 у Контура ниже остальных представленных УЦ. По NFC-носителю Контур находится на уровне Тензора и Такскома. Разница относится к опубликованным ценам; регион, версия и модификация носителя могут различаться.'
   }
 ];
 
@@ -52,14 +65,25 @@ const exactPrice = (value) => {
 };
 
 const uniqueLinks = (links) => links.filter((link, index, all) => link?.href && all.findIndex((item) => item?.href === link.href) === index);
-const sourceOf = (item, parent) => item?.source ?? item?.priceSource ?? parent?.priceSource ?? null;
+const sourceOf = (item, parent) => item?.priceSource ?? item?.source ?? parent?.priceSource ?? parent?.source ?? null;
+
+function regionalPriceContext(item, parent, fallbackInfo) {
+  const source = sourceOf(item, parent);
+  const priceInfo = item?.priceInfo ?? parent?.priceInfo ?? fallbackInfo;
+  return {
+    region: item && Object.hasOwn(item, 'region') ? item.region : parent?.region,
+    regionStatus: item?.regionStatus ?? parent?.regionStatus,
+    priceInfo: priceInfo && typeof priceInfo === 'object' ? { ...priceInfo, source: priceInfo.source ?? source } : priceInfo,
+    priceInfoEmbedded: item?.priceInfoEmbedded ?? parent?.priceInfoEmbedded
+  };
+}
 
 function resolveBase(profile, key) {
   const item = profile.productsV2?.baseOffers?.find((offer) => offer.comparisonId === key);
   if (!item) return null;
   const tariff = item.tariffs?.find((candidate) => candidate.tariffId === item.baseTariffId) ?? item.tariffs?.[0];
   const tariffPrice = String(tariff?.price ?? item.price).split('/')[0].trim();
-  return { item: tariff ?? item, parent: item, price: tariffPrice, offerType: item.role, included: tariff?.includes?.join(' · '), term: item.comparisonTerm, source: sourceOf(tariff, item), checkedAt: tariff?.priceCheckedAt ?? tariff?.checkedAt ?? item.priceCheckedAt ?? item.checkedAt, region: tariff?.region ?? item.region, research: item.comparisonStatus === 'research', reason: item.comparisonStatus === 'research' ? profile.productsV2.baseNote : '' };
+  return { item: tariff ?? item, parent: item, price: tariffPrice, offerType: item.role, included: tariff?.includes?.join(' · '), term: tariff?.comparisonTerm ?? item.comparisonTerm, source: sourceOf(tariff, item), checkedAt: tariff?.priceCheckedAt ?? tariff?.checkedAt ?? item.priceCheckedAt ?? item.checkedAt, ...regionalPriceContext(tariff, item), research: item.comparisonStatus === 'research', reason: item.comparisonStatus === 'research' ? profile.productsV2.baseNote : '' };
 }
 
 function resolveTariff(profile, parentKey, key) {
@@ -70,13 +94,18 @@ function resolveTariff(profile, parentKey, key) {
   const sourcePrice = String(item.price).replace(/^Стоимость:\s*/u, '');
   const priceIsMinimum = /^от\s+/iu.test(String(sourcePrice));
   const price = String(sourcePrice).replace(/^от\s+/iu, '');
-  return { item, parent, price, sourcePrice, priceIsMinimum, offerType: parent.title, included: item.includes?.join(' · '), term: item.comparisonTerm, source: item.priceSource ?? sourceOf(item, parent), checkedAt: item.priceCheckedAt ?? item.checkedAt ?? parent.priceCheckedAt, region: item.region ?? parent.region, priceInfoEmbedded: item.priceInfoEmbedded ?? parent.priceInfoEmbedded, excludePriceDelta: item.excludePriceDelta ?? parent.excludePriceDelta };
+  return { item, parent, price, sourcePrice, priceIsMinimum, offerType: parent.title, included: item.includes?.join(' · '), term: item.comparisonTerm ?? parent.comparisonTerm, source: sourceOf(item, parent), checkedAt: item.priceCheckedAt ?? item.checkedAt ?? parent.priceCheckedAt, ...regionalPriceContext(item, parent), excludePriceDelta: item.excludePriceDelta ?? parent.excludePriceDelta };
 }
 
 function resolveAddon(profile, key) {
   const item = profile.productsV2?.addons?.find((addon) => addon.comparisonId === key);
   if (!item) return null;
-  return { item, parent: item, price: item.price, offerType: item.title, included: item.condition, source: sourceOf(item), checkedAt: item.priceCheckedAt ?? item.checkedAt, region: item.region };
+  const sourcePrice = String(item.price).trim();
+  const priceIsMinimum = /^от\s+/iu.test(sourcePrice);
+  const price = sourcePrice.replace(/^от\s+/iu, '');
+  const source = sourceOf(item);
+  const fallbackInfo = profile.productsV2.addonsPriceInfo ?? (item.region && item.regionStatus !== 'moscow_mo' ? { text: `Региональная цена: ${item.region}.`, source } : null);
+  return { item, parent: item, price, sourcePrice, priceIsMinimum, offerType: item.title, included: item.condition, source, checkedAt: item.priceCheckedAt ?? item.checkedAt ?? item.priceDate, ...regionalPriceContext(item, null, fallbackInfo), excludePriceDelta: item.excludePriceDelta };
 }
 
 function resolveProfilePrice(profile, row) {
@@ -94,11 +123,13 @@ function buildCell(player, row) {
     sourcePrice: resolved.sourcePrice ?? resolved.price,
     priceIsMinimum: resolved.priceIsMinimum === true,
     priceInfoEmbedded: resolved.priceInfoEmbedded,
+    priceInfo: resolved.priceInfo,
     excludePriceDelta: resolved.excludePriceDelta === true,
     offerType: resolved.offerType,
     included: resolved.included,
     term: resolved.term,
     region: resolved.region,
+    regionStatus: resolved.regionStatus,
     source: resolved.source,
     checkedAt: resolved.checkedAt,
     reason: resolved.reason,
@@ -131,7 +162,7 @@ const groups = criteria.map((group) => {
 function methodologySources() {
   return players.map((player) => ({
     name: player.name,
-    links: uniqueLinks(groups.flatMap((group) => group.rows.map((row) => row.cells[player.key].source)))
+    links: uniqueLinks([...groups.flatMap((group) => group.rows.map((row) => row.cells[player.key].source)), ...capabilityRows.flatMap(row => player.profile.functionalityV2[row.group][row.key]?.sources ?? [])])
   })).filter((group) => group.links.length);
 }
 
@@ -141,10 +172,14 @@ export const comparison = {
   updatedAt: 'октябрь 2026',
   players,
   groups,
+  capabilityRows,
+  capabilityAnalysis: 'Корпоративный выпуск и API представлены у всех пяти УЦ, поэтому сами по себе не выделяют Контур. Более существенное различие — получение подписи без визита: Основание и Тензор предлагают идентификацию по заранее зарегистрированной биометрии; Контур и Астрал описывают выпуск с действующей КЭП или КЭП Госключа, которую сначала нужно оформить отдельно. У Такскома подтверждён дистанционный перевыпуск, а получение новой КЭП без визита требует уточнения. Контур и Тензор также предлагают КЭП с ключом на смартфоне, но использовать её можно в определённых приложениях. Таким образом, преимущество для клиента определяется числом шагов до первой подписи и возможностью работать в нужной системе, а не просто наличием ЛК, API или подписания без токена.',
   methodology: {
     reading: [
+      'Возможности наследуются из functionalityV2 профилей. Сценарии КЭП без токена и NFC разделены. «Не подтверждено» означает недостаток данных; рекомендации по численности организации не считаются техническим запретом. Публичная документация не заменяет фактическую проверку продукта.',
       'Цены наследуются из актуальных продуктовых профилей УЦ. После изменения тарифа в профиле и пересборки страницы соответствующая ячейка сравнения обновляется автоматически.',
-      'В блоках КЭП и СКЗИ разница к Контуру рассчитывается для подтверждённых сопоставимых предложений. В МЧД сравниваются опубликованные цены, включая минимально заявленные: в таблице они показаны без приставки «от», с маркером выше или ниже цены Контура. Разница относится к указанным суммам и не подтверждает одинаковый состав услуг или окончательную стоимость заказа. Для прочерков разница не рассчитывается. Базовая цена сертификата не равна полной стоимости решения.',
+      'В КЭП, МЧД и СКЗИ с носителями маркер показывает разницу опубликованных сумм с Контуром. Срок, состав, регион и модификация могут различаться; разница не означает одинаковый комплект или окончательную стоимость заказа. Минимально заявленные цены показаны без приставки «от». Для прочерков и услуги заполнения МЧД Основания разница не рассчитывается.',
+      'В первую очередь используются цены Москвы и Московской области. При отсутствии подтверждённой московской цены допускается региональная; региональная замена и отсутствие указанного региона раскрываются в tooltip. Основные суммы и пояснения наследуются из профилей УЦ.',
       'Прочерк означает, что цена или отдельная позиция не опубликована в текущем профиле УЦ. Это не означает отсутствия услуги.',
       'Прочерк означает отсутствие подтверждённой цены в текущем продуктовом профиле УЦ, а не отсутствие услуги. Для сравнения МЧД учитываются различия в сроках лицензий, составе операций, ограничениях и единицах тарификации.'
     ],

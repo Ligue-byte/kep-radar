@@ -1,0 +1,721 @@
+{
+  "checkedAt": "2026-11-02",
+  "status": "research_only_not_connected_to_ui",
+  "sourceFile": "research/market/kep-observations-2026-11-02.json",
+  "periods": [
+    {
+      "id": "kep-2025-q2",
+      "periodStart": "2025-04-01",
+      "periodEnd": "2025-06-30",
+      "periodKind": "quarter",
+      "unit": "certificates",
+      "approximate": true,
+      "verification": "calculated_from_visually_transcribed_sources",
+      "inputSeries": [
+        "kep-2025-h1",
+        "kep-2025-q1"
+      ],
+      "calculation": "end - start",
+      "marketTotal": 4400000,
+      "players": [
+        {
+          "entityId": "analytical-center",
+          "value": 112000
+        },
+        {
+          "entityId": "atlas-kart",
+          "value": 258000
+        },
+        {
+          "entityId": "fns",
+          "value": 1510000
+        },
+        {
+          "entityId": "iit",
+          "value": 575000
+        },
+        {
+          "entityId": "it-monitoring",
+          "value": 465000
+        },
+        {
+          "entityId": "sbercorus",
+          "value": 179000
+        },
+        {
+          "entityId": "sertum-pro",
+          "value": 103000
+        },
+        {
+          "entityId": "skb-kontur",
+          "value": 110000
+        },
+        {
+          "entityId": "tenzor",
+          "value": 100000
+        },
+        {
+          "entityId": "treasury",
+          "value": 640000
+        }
+      ],
+      "entitiesWithoutBothInputs": [],
+      "note": "Разность округлённых опубликованных итогов. Отсутствующая строка не считается нулём. Состав источника и его ограничения сохраняются."
+    },
+    {
+      "id": "kep-2025-q3",
+      "periodStart": "2025-07-01",
+      "periodEnd": "2025-09-30",
+      "periodKind": "quarter",
+      "unit": "certificates",
+      "approximate": true,
+      "verification": "calculated_from_visually_transcribed_sources",
+      "inputSeries": [
+        "kep-2025-09-ytd",
+        "kep-2025-h1"
+      ],
+      "calculation": "end - start",
+      "marketTotal": 4900000,
+      "players": [
+        {
+          "entityId": "analytical-center",
+          "value": 120000
+        },
+        {
+          "entityId": "atlas-kart",
+          "value": 251000
+        },
+        {
+          "entityId": "fns",
+          "value": 1430000
+        },
+        {
+          "entityId": "iit",
+          "value": 970000
+        },
+        {
+          "entityId": "it-monitoring",
+          "value": 523000
+        },
+        {
+          "entityId": "sbercorus",
+          "value": 197000
+        },
+        {
+          "entityId": "sertum-pro",
+          "value": 110000
+        },
+        {
+          "entityId": "skb-kontur",
+          "value": 132000
+        },
+        {
+          "entityId": "tenzor",
+          "value": 120000
+        },
+        {
+          "entityId": "treasury",
+          "value": 680000
+        }
+      ],
+      "entitiesWithoutBothInputs": [],
+      "note": "Разность округлённых опубликованных итогов. Отсутствующая строка не считается нулём. Состав источника и его ограничения сохраняются."
+    },
+    {
+      "id": "kep-2026-q2",
+      "periodStart": "2026-04-01",
+      "periodEnd": "2026-06-30",
+      "periodKind": "quarter",
+      "unit": "certificates",
+      "approximate": true,
+      "verification": "calculated_from_visually_transcribed_sources",
+      "inputSeries": [
+        "kep-2026-h1",
+        "kep-2026-q1"
+      ],
+      "calculation": "end - start",
+      "marketTotal": 5210000,
+      "players": [
+        {
+          "entityId": "analytical-center",
+          "value": 97000
+        },
+        {
+          "entityId": "fns",
+          "value": 1412000
+        },
+        {
+          "entityId": "iit",
+          "value": 1202000
+        },
+        {
+          "entityId": "it-monitoring",
+          "value": 623000
+        },
+        {
+          "entityId": "modum",
+          "value": 243000
+        },
+        {
+          "entityId": "sbercorus",
+          "value": 179000
+        },
+        {
+          "entityId": "sertum-pro",
+          "value": 104000
+        },
+        {
+          "entityId": "skb-kontur",
+          "value": 129000
+        },
+        {
+          "entityId": "tenzor",
+          "value": 117000
+        },
+        {
+          "entityId": "treasury",
+          "value": 635000
+        }
+      ],
+      "entitiesWithoutBothInputs": [],
+      "note": "Разность округлённых опубликованных итогов. Отсутствующая строка не считается нулём. Состав источника и его ограничения сохраняются."
+    },
+    {
+      "id": "kep-2026-q3",
+      "periodStart": "2026-07-01",
+      "periodEnd": "2026-09-30",
+      "periodKind": "quarter",
+      "unit": "certificates",
+      "approximate": true,
+      "verification": "calculated_from_visually_transcribed_sources",
+      "inputSeries": [
+        "kep-2026-09-ytd",
+        "kep-2026-h1"
+      ],
+      "calculation": "end - start",
+      "marketTotal": 6010000,
+      "players": [
+        {
+          "entityId": "analytical-center",
+          "value": 41000
+        },
+        {
+          "entityId": "fns",
+          "value": 1760000
+        },
+        {
+          "entityId": "iit",
+          "value": 1524000
+        },
+        {
+          "entityId": "it-monitoring",
+          "value": 617000
+        },
+        {
+          "entityId": "modum",
+          "value": 230000
+        },
+        {
+          "entityId": "sbercorus",
+          "value": 219000
+        },
+        {
+          "entityId": "sertum-pro",
+          "value": 143000
+        },
+        {
+          "entityId": "skb-kontur",
+          "value": 206000
+        },
+        {
+          "entityId": "tenzor",
+          "value": 180000
+        },
+        {
+          "entityId": "treasury",
+          "value": 635000
+        }
+      ],
+      "entitiesWithoutBothInputs": [],
+      "note": "Разность округлённых опубликованных итогов. Отсутствующая строка не считается нулём. Состав источника и его ограничения сохраняются."
+    },
+    {
+      "id": "kep-2025-q4",
+      "periodStart": "2025-10-01",
+      "periodEnd": "2025-12-31",
+      "periodKind": "quarter",
+      "unit": "certificates",
+      "approximate": true,
+      "verification": "calculated_from_visually_transcribed_sources",
+      "inputSeries": [
+        "kep-2025-year",
+        "kep-2025-09-ytd"
+      ],
+      "calculation": "end - start",
+      "marketTotal": 5100000,
+      "players": [
+        {
+          "entityId": "analytical-center",
+          "value": 151000
+        },
+        {
+          "entityId": "atlas-kart",
+          "value": 244000
+        },
+        {
+          "entityId": "fns",
+          "value": 1300000
+        },
+        {
+          "entityId": "iit",
+          "value": 1200000
+        },
+        {
+          "entityId": "it-monitoring",
+          "value": 690000
+        },
+        {
+          "entityId": "sbercorus",
+          "value": 214000
+        },
+        {
+          "entityId": "sertum-pro",
+          "value": 109000
+        },
+        {
+          "entityId": "skb-kontur",
+          "value": 119000
+        },
+        {
+          "entityId": "tenzor",
+          "value": 122000
+        },
+        {
+          "entityId": "treasury",
+          "value": 740000
+        }
+      ],
+      "entitiesWithoutBothInputs": [],
+      "note": "Разность округлённых опубликованных итогов. Отсутствующая строка не считается нулём. Состав источника и его ограничения сохраняются."
+    },
+    {
+      "id": "kep-2025-06-derived",
+      "periodStart": "2025-06-01",
+      "periodEnd": "2025-06-30",
+      "periodKind": "month",
+      "unit": "certificates",
+      "approximate": true,
+      "verification": "calculated_from_visually_transcribed_sources",
+      "inputSeries": [
+        "kep-2025-h1",
+        "kep-2025-05-ytd"
+      ],
+      "calculation": "end - start",
+      "marketTotal": 1500000,
+      "players": [
+        {
+          "entityId": "analytical-center",
+          "value": 37000
+        },
+        {
+          "entityId": "atlas-kart",
+          "value": 79000
+        },
+        {
+          "entityId": "fns",
+          "value": 500000
+        },
+        {
+          "entityId": "iit",
+          "value": 244000
+        },
+        {
+          "entityId": "it-monitoring",
+          "value": 151000
+        },
+        {
+          "entityId": "sbercorus",
+          "value": 54000
+        },
+        {
+          "entityId": "sertum-pro",
+          "value": 34000
+        },
+        {
+          "entityId": "skb-kontur",
+          "value": 37000
+        },
+        {
+          "entityId": "tenzor",
+          "value": 33000
+        },
+        {
+          "entityId": "treasury",
+          "value": 217000
+        }
+      ],
+      "entitiesWithoutBothInputs": [],
+      "note": "Разность округлённых опубликованных итогов. Отсутствующая строка не считается нулём. Состав источника и его ограничения сохраняются."
+    },
+    {
+      "id": "kep-2026-02-players-derived",
+      "periodStart": "2026-02-01",
+      "periodEnd": "2026-02-28",
+      "periodKind": "month",
+      "unit": "certificates",
+      "approximate": true,
+      "verification": "calculated_from_visually_transcribed_sources",
+      "inputSeries": [
+        "kep-2026-02-ytd",
+        "kep-2026-01"
+      ],
+      "calculation": "end - start",
+      "marketTotal": 1520000,
+      "players": [
+        {
+          "entityId": "analytical-center",
+          "value": 47400
+        },
+        {
+          "entityId": "fns",
+          "value": 423000
+        },
+        {
+          "entityId": "iit",
+          "value": 323000
+        },
+        {
+          "entityId": "it-monitoring",
+          "value": 160700
+        },
+        {
+          "entityId": "sbercorus",
+          "value": 107600
+        },
+        {
+          "entityId": "skb-kontur",
+          "value": 40300
+        },
+        {
+          "entityId": "tbank",
+          "value": 31400
+        },
+        {
+          "entityId": "tenzor",
+          "value": 40900
+        },
+        {
+          "entityId": "treasury",
+          "value": 222000
+        }
+      ],
+      "entitiesWithoutBothInputs": [
+        "atlas-kart",
+        "sertum-pro"
+      ],
+      "note": "Разность округлённых опубликованных итогов. Отсутствующая строка не считается нулём. Состав источника и его ограничения сохраняются."
+    },
+    {
+      "id": "kep-2026-07-market-derived",
+      "periodStart": "2026-07-01",
+      "periodEnd": "2026-07-31",
+      "periodKind": "month",
+      "unit": "certificates",
+      "approximate": true,
+      "verification": "calculated_from_visually_transcribed_sources",
+      "inputSeries": [
+        "kep-2026-07-ytd",
+        "kep-2026-h1"
+      ],
+      "calculation": "end - start",
+      "marketTotal": 1770000,
+      "players": [
+        {
+          "entityId": "analytical-center",
+          "value": 13000
+        },
+        {
+          "entityId": "fns",
+          "value": 520000
+        },
+        {
+          "entityId": "iit",
+          "value": 434000
+        },
+        {
+          "entityId": "it-monitoring",
+          "value": 197000
+        },
+        {
+          "entityId": "modum",
+          "value": 77000
+        },
+        {
+          "entityId": "sbercorus",
+          "value": 68000
+        },
+        {
+          "entityId": "sertum-pro",
+          "value": 37000
+        },
+        {
+          "entityId": "skb-kontur",
+          "value": 55000
+        },
+        {
+          "entityId": "tenzor",
+          "value": 48000
+        },
+        {
+          "entityId": "treasury",
+          "value": 205000
+        }
+      ],
+      "entitiesWithoutBothInputs": [],
+      "note": "Разность округлённых опубликованных итогов. Отсутствующая строка не считается нулём. Состав источника и его ограничения сохраняются."
+    },
+    {
+      "id": "kep-2025-09-market-derived",
+      "periodStart": "2025-09-01",
+      "periodEnd": "2025-09-30",
+      "periodKind": "month",
+      "unit": "certificates",
+      "approximate": true,
+      "verification": "calculated_from_visually_transcribed_sources",
+      "inputSeries": [
+        "kep-2025-09-ytd",
+        "kep-2025-08-ytd"
+      ],
+      "calculation": "end - start",
+      "marketTotal": 1600000,
+      "players": [
+        {
+          "entityId": "analytical-center",
+          "value": 41000
+        },
+        {
+          "entityId": "atlas-kart",
+          "value": 83000
+        },
+        {
+          "entityId": "fns",
+          "value": 500000
+        },
+        {
+          "entityId": "iit",
+          "value": 310000
+        },
+        {
+          "entityId": "it-monitoring",
+          "value": 180000
+        },
+        {
+          "entityId": "sbercorus",
+          "value": 69000
+        },
+        {
+          "entityId": "sertum-pro",
+          "value": 38000
+        },
+        {
+          "entityId": "skb-kontur",
+          "value": 39000
+        },
+        {
+          "entityId": "tenzor",
+          "value": 39000
+        },
+        {
+          "entityId": "treasury",
+          "value": 230000
+        }
+      ],
+      "entitiesWithoutBothInputs": [],
+      "note": "Разность округлённых опубликованных итогов. Отсутствующая строка не считается нулём. Состав источника и его ограничения сохраняются."
+    },
+    {
+      "id": "kep-2025-11-ytd-derived",
+      "periodStart": "2025-01-01",
+      "periodEnd": "2025-11-30",
+      "periodKind": "cumulative",
+      "unit": "certificates",
+      "approximate": true,
+      "verification": "calculated_from_visually_transcribed_sources",
+      "inputSeries": [
+        "kep-2025-year",
+        "kep-2025-12"
+      ],
+      "calculation": "end - start",
+      "marketTotal": 16220000,
+      "players": [
+        {
+          "entityId": "analytical-center",
+          "value": 417000
+        },
+        {
+          "entityId": "atlas-kart",
+          "value": 916000
+        },
+        {
+          "entityId": "fns",
+          "value": 4988000
+        },
+        {
+          "entityId": "iit",
+          "value": 2841000
+        },
+        {
+          "entityId": "it-monitoring",
+          "value": 1784000
+        },
+        {
+          "entityId": "sbercorus",
+          "value": 660000
+        },
+        {
+          "entityId": "sertum-pro",
+          "value": 387000
+        },
+        {
+          "entityId": "skb-kontur",
+          "value": 428000
+        },
+        {
+          "entityId": "tenzor",
+          "value": 406000
+        },
+        {
+          "entityId": "treasury",
+          "value": 2310000
+        }
+      ],
+      "entitiesWithoutBothInputs": [],
+      "note": "Разность округлённых опубликованных итогов. Отсутствующая строка не считается нулём. Состав источника и его ограничения сохраняются."
+    },
+    {
+      "id": "kep-2025-11-derived",
+      "periodStart": "2025-11-01",
+      "periodEnd": "2025-11-30",
+      "periodKind": "month",
+      "unit": "certificates",
+      "approximate": true,
+      "verification": "calculated_from_visually_transcribed_sources",
+      "inputSeries": [
+        "kep-2025-11-ytd-derived",
+        "kep-2025-10-ytd"
+      ],
+      "calculation": "end - start",
+      "marketTotal": 1320000,
+      "players": [
+        {
+          "entityId": "analytical-center",
+          "value": 45000
+        },
+        {
+          "entityId": "atlas-kart",
+          "value": 80000
+        },
+        {
+          "entityId": "fns",
+          "value": 338000
+        },
+        {
+          "entityId": "iit",
+          "value": 391000
+        },
+        {
+          "entityId": "it-monitoring",
+          "value": 204000
+        },
+        {
+          "entityId": "sbercorus",
+          "value": 49000
+        },
+        {
+          "entityId": "sertum-pro",
+          "value": 34000
+        },
+        {
+          "entityId": "skb-kontur",
+          "value": 37000
+        },
+        {
+          "entityId": "tenzor",
+          "value": 39000
+        },
+        {
+          "entityId": "treasury",
+          "value": 210000
+        }
+      ],
+      "entitiesWithoutBothInputs": [],
+      "note": "Разность округлённых опубликованных итогов. Отсутствующая строка не считается нулём. Состав источника и его ограничения сохраняются."
+    },
+    {
+      "id": "kep-2026-06-derived",
+      "periodStart": "2026-06-01",
+      "periodEnd": "2026-06-30",
+      "periodKind": "month",
+      "unit": "certificates",
+      "approximate": true,
+      "verification": "calculated_from_visually_transcribed_sources",
+      "inputSeries": [
+        "kep-2026-h1",
+        "kep-2026-05-ytd"
+      ],
+      "calculation": "end - start",
+      "marketTotal": 1730000,
+      "players": [
+        {
+          "entityId": "analytical-center",
+          "value": 13000
+        },
+        {
+          "entityId": "fns",
+          "value": 464000
+        },
+        {
+          "entityId": "iit",
+          "value": 436000
+        },
+        {
+          "entityId": "it-monitoring",
+          "value": 226000
+        },
+        {
+          "entityId": "modum",
+          "value": 77000
+        },
+        {
+          "entityId": "sbercorus",
+          "value": 65000
+        },
+        {
+          "entityId": "sertum-pro",
+          "value": 35000
+        },
+        {
+          "entityId": "skb-kontur",
+          "value": 47000
+        },
+        {
+          "entityId": "tenzor",
+          "value": 42000
+        },
+        {
+          "entityId": "treasury",
+          "value": 195000
+        }
+      ],
+      "entitiesWithoutBothInputs": [],
+      "note": "Расчётный июнь по опорному полугодовому итогу; исходные округлённые числа не исправлялись."
+    }
+  ],
+  "notes": [
+    "Расчётные периоды не заменяют прямые наблюдения источника.",
+    "Июнь 2025 и ноябрь 2025 рассчитаны отдельно: у первого конфликт подписи, во втором числа на слайде скрыты.",
+    "Февраль 2026 содержит только пересечение игроков двух исходных рейтингов; у Сертум-Про нет исходной строки за январь в топ-10.",
+    "Для июля 2026 сохранена расчётная альтернатива месячного итога рынка из-за ошибки единицы на слайде."
+  ],
+  "methodology": "docs/MARKET_PAGE_METHOD.md#приоритет-периодов-и-итоги-рейтинга-кэп"
+}

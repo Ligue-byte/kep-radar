@@ -1,0 +1,187 @@
+{
+  "checkedAt": "2026-11-02",
+  "navigation": [
+    {
+      "entry": "Market HTML",
+      "from": "market",
+      "player": "kontur",
+      "result": "six profile axes match current source data"
+    },
+    {
+      "entry": "Market HTML",
+      "from": "market",
+      "player": "osnovanie",
+      "result": "six profile axes match current source data"
+    },
+    {
+      "entry": "Market HTML",
+      "from": "market",
+      "player": "tenzor",
+      "result": "six profile axes match current source data"
+    },
+    {
+      "entry": "Market HTML",
+      "from": "market",
+      "player": "taxcom",
+      "result": "six profile axes match current source data"
+    },
+    {
+      "entry": "Market HTML",
+      "from": "market",
+      "player": "astral",
+      "result": "six profile axes match current source data"
+    },
+    {
+      "entry": "Market HTML",
+      "from": "comparison",
+      "player": "kontur",
+      "result": "six profile axes match current source data"
+    },
+    {
+      "entry": "Market HTML",
+      "from": "comparison",
+      "player": "osnovanie",
+      "result": "six profile axes match current source data"
+    },
+    {
+      "entry": "Market HTML",
+      "from": "comparison",
+      "player": "tenzor",
+      "result": "six profile axes match current source data"
+    },
+    {
+      "entry": "Market HTML",
+      "from": "comparison",
+      "player": "taxcom",
+      "result": "six profile axes match current source data"
+    },
+    {
+      "entry": "Market HTML",
+      "from": "comparison",
+      "player": "astral",
+      "result": "six profile axes match current source data"
+    },
+    {
+      "entry": "Comparison HTML",
+      "from": "market",
+      "player": "kontur",
+      "result": "six profile axes match current source data"
+    },
+    {
+      "entry": "Comparison HTML",
+      "from": "market",
+      "player": "osnovanie",
+      "result": "six profile axes match current source data"
+    },
+    {
+      "entry": "Comparison HTML",
+      "from": "market",
+      "player": "tenzor",
+      "result": "six profile axes match current source data"
+    },
+    {
+      "entry": "Comparison HTML",
+      "from": "market",
+      "player": "taxcom",
+      "result": "six profile axes match current source data"
+    },
+    {
+      "entry": "Comparison HTML",
+      "from": "market",
+      "player": "astral",
+      "result": "six profile axes match current source data"
+    },
+    {
+      "entry": "Comparison HTML",
+      "from": "comparison",
+      "player": "kontur",
+      "result": "six profile axes match current source data"
+    },
+    {
+      "entry": "Comparison HTML",
+      "from": "comparison",
+      "player": "osnovanie",
+      "result": "six profile axes match current source data"
+    },
+    {
+      "entry": "Comparison HTML",
+      "from": "comparison",
+      "player": "tenzor",
+      "result": "six profile axes match current source data"
+    },
+    {
+      "entry": "Comparison HTML",
+      "from": "comparison",
+      "player": "taxcom",
+      "result": "six profile axes match current source data"
+    },
+    {
+      "entry": "Comparison HTML",
+      "from": "comparison",
+      "player": "astral",
+      "result": "six profile axes match current source data"
+    },
+    {
+      "entry": "Built site",
+      "from": "market",
+      "player": "kontur",
+      "result": "six profile axes match current source data"
+    },
+    {
+      "entry": "Built site",
+      "from": "market",
+      "player": "osnovanie",
+      "result": "six profile axes match current source data"
+    },
+    {
+      "entry": "Built site",
+      "from": "market",
+      "player": "tenzor",
+      "result": "six profile axes match current source data"
+    },
+    {
+      "entry": "Built site",
+      "from": "market",
+      "player": "taxcom",
+      "result": "six profile axes match current source data"
+    },
+    {
+      "entry": "Built site",
+      "from": "market",
+      "player": "astral",
+      "result": "six profile axes match current source data"
+    },
+    {
+      "entry": "Built site",
+      "from": "comparison",
+      "player": "kontur",
+      "result": "six profile axes match current source data"
+    },
+    {
+      "entry": "Built site",
+      "from": "comparison",
+      "player": "osnovanie",
+      "result": "six profile axes match current source data"
+    },
+    {
+      "entry": "Built site",
+      "from": "comparison",
+      "player": "tenzor",
+      "result": "six profile axes match current source data"
+    },
+    {
+      "entry": "Built site",
+      "from": "comparison",
+      "player": "taxcom",
+      "result": "six profile axes match current source data"
+    },
+    {
+      "entry": "Built site",
+      "from": "comparison",
+      "player": "astral",
+      "result": "six profile axes match current source data"
+    }
+  ],
+  "errors": [],
+  "existingPreview": "No reachable preview on 4399; built site tested on isolated local port"
+}

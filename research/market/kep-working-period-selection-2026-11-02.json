@@ -1,0 +1,435 @@
+{
+  "updatedAt": "2026-11-02",
+  "status": "research_selection_not_yet_connected_to_ui",
+  "methodology": "docs/MARKET_PAGE_METHOD.md#приоритет-периодов-и-итоги-рейтинга-кэп",
+  "observationsFile": "research/market/kep-observations-2026-11-02.json",
+  "observationsSha256": "b4abb63d6e55a0681701fb33f00d9838320dc5a494b92e533d69e5c1b16a06ca",
+  "derivedPeriodsFile": "research/market/kep-derived-periods-2026-11-02.json",
+  "derivedPeriodsSha256": "460fa843b82962f13da1561584ef27989aa33f0242e8322354f8ca8b6f11e2a2",
+  "halfYearSelections": [
+    {
+      "year": 2025,
+      "anchorPeriodSeriesId": "kep-2025-h1",
+      "monthlyJuneSeriesId": "kep-2025-06-derived",
+      "monthlyJuneVerification": "derived_approximate",
+      "monthlyJuneMarketTotal": 1500000,
+      "monthlyJuneSumAvailableUcValues": 1386000,
+      "monthlyJuneUcCount": 10,
+      "sourceMonthlySideValuesSelected": false
+    },
+    {
+      "year": 2026,
+      "anchorPeriodSeriesId": "kep-2026-h1",
+      "monthlyJuneSeriesId": "kep-2026-06-derived",
+      "monthlyJuneVerification": "derived_approximate",
+      "monthlyJuneMarketTotal": 1730000,
+      "monthlyJuneSumAvailableUcValues": 1600000,
+      "monthlyJuneUcCount": 10,
+      "sourceMonthlySideValuesSelected": false
+    }
+  ],
+  "sourceRankingRollups": [
+    {
+      "seriesId": "kep-2025-h1",
+      "sourceUcRowCount": 10,
+      "sumDisplayedUcValues": 7597000,
+      "top10ForCalculation": 7597000,
+      "top10Reported": 7600000,
+      "differenceFromReported": -3000,
+      "top10ShareOfMarket": 0.9153012048192771,
+      "status": "calculated_from_ten_source_uc_rows"
+    },
+    {
+      "seriesId": "kep-2026-h1",
+      "sourceUcRowCount": 10,
+      "sumDisplayedUcValues": 9075000,
+      "top10ForCalculation": 9075000,
+      "top10Reported": 9070000,
+      "differenceFromReported": 5000,
+      "top10ShareOfMarket": 0.9157416750756812,
+      "status": "calculated_from_ten_source_uc_rows"
+    },
+    {
+      "seriesId": "kep-2026-06",
+      "sourceUcRowCount": 10,
+      "sumDisplayedUcValues": 1599000,
+      "top10ForCalculation": 1599000,
+      "top10Reported": 1600000,
+      "differenceFromReported": -1000,
+      "top10ShareOfMarket": 0.9242774566473988,
+      "status": "calculated_from_ten_source_uc_rows"
+    },
+    {
+      "seriesId": "kep-2025-year",
+      "sourceUcRowCount": 10,
+      "sumDisplayedUcValues": 17019000,
+      "top10ForCalculation": 17019000,
+      "top10Reported": 17000000,
+      "differenceFromReported": 19000,
+      "top10ShareOfMarket": 0.93,
+      "status": "calculated_from_ten_source_uc_rows"
+    },
+    {
+      "seriesId": "kep-2025-12",
+      "sourceUcRowCount": 10,
+      "sumDisplayedUcValues": 1882000,
+      "top10ForCalculation": 1882000,
+      "top10Reported": 1900000,
+      "differenceFromReported": -18000,
+      "top10ShareOfMarket": 0.9048076923076923,
+      "status": "calculated_from_ten_source_uc_rows"
+    },
+    {
+      "seriesId": "kep-2025-01",
+      "sourceUcRowCount": 10,
+      "sumDisplayedUcValues": 1027000,
+      "top10ForCalculation": 1027000,
+      "top10Reported": 1030000,
+      "differenceFromReported": -3000,
+      "top10ShareOfMarket": 0.950925925925926,
+      "status": "calculated_from_ten_source_uc_rows"
+    },
+    {
+      "seriesId": "kep-2025-02-ytd",
+      "sourceUcRowCount": 10,
+      "sumDisplayedUcValues": 2217000,
+      "top10ForCalculation": 2217000,
+      "top10Reported": 2200000,
+      "differenceFromReported": 17000,
+      "top10ShareOfMarket": 0.92375,
+      "status": "calculated_from_ten_source_uc_rows"
+    },
+    {
+      "seriesId": "kep-2025-02",
+      "sourceUcRowCount": 10,
+      "sumDisplayedUcValues": 1206000,
+      "top10ForCalculation": 1206000,
+      "top10Reported": 1200000,
+      "differenceFromReported": 6000,
+      "top10ShareOfMarket": 0.8614285714285714,
+      "status": "calculated_from_ten_source_uc_rows"
+    },
+    {
+      "seriesId": "kep-2025-q1",
+      "sourceUcRowCount": 10,
+      "sumDisplayedUcValues": 3545000,
+      "top10ForCalculation": 3545000,
+      "top10Reported": 3500000,
+      "differenceFromReported": 45000,
+      "top10ShareOfMarket": 0.908974358974359,
+      "status": "calculated_from_ten_source_uc_rows"
+    },
+    {
+      "seriesId": "kep-2025-03",
+      "sourceUcRowCount": 10,
+      "sumDisplayedUcValues": 1333000,
+      "top10ForCalculation": 1333000,
+      "top10Reported": 1330000,
+      "differenceFromReported": 3000,
+      "top10ShareOfMarket": 0.8769736842105263,
+      "status": "calculated_from_ten_source_uc_rows"
+    },
+    {
+      "seriesId": "kep-2025-04-ytd",
+      "sourceUcRowCount": 10,
+      "sumDisplayedUcValues": 4968000,
+      "top10ForCalculation": 4968000,
+      "top10Reported": 4900000,
+      "differenceFromReported": 68000,
+      "top10ShareOfMarket": 0.911559633027523,
+      "status": "calculated_from_ten_source_uc_rows"
+    },
+    {
+      "seriesId": "kep-2025-04",
+      "sourceUcRowCount": 10,
+      "sumDisplayedUcValues": 1433000,
+      "top10ForCalculation": 1433000,
+      "top10Reported": 1430000,
+      "differenceFromReported": 3000,
+      "top10ShareOfMarket": 0.9245161290322581,
+      "status": "calculated_from_ten_source_uc_rows"
+    },
+    {
+      "seriesId": "kep-2025-05-ytd",
+      "sourceUcRowCount": 10,
+      "sumDisplayedUcValues": 6211000,
+      "top10ForCalculation": 6211000,
+      "top10Reported": 6200000,
+      "differenceFromReported": 11000,
+      "top10ShareOfMarket": 0.9133823529411764,
+      "status": "calculated_from_ten_source_uc_rows"
+    },
+    {
+      "seriesId": "kep-2025-05",
+      "sourceUcRowCount": 10,
+      "sumDisplayedUcValues": 1243000,
+      "top10ForCalculation": 1243000,
+      "top10Reported": 1240000,
+      "differenceFromReported": 3000,
+      "top10ShareOfMarket": 0.9276119402985075,
+      "status": "calculated_from_ten_source_uc_rows"
+    },
+    {
+      "seriesId": "kep-2025-07-ytd",
+      "sourceUcRowCount": 10,
+      "sumDisplayedUcValues": 9125000,
+      "top10ForCalculation": 9125000,
+      "top10Reported": 9100000,
+      "differenceFromReported": 25000,
+      "top10ShareOfMarket": 0.9125,
+      "status": "calculated_from_ten_source_uc_rows"
+    },
+    {
+      "seriesId": "kep-2025-07",
+      "sourceUcRowCount": 10,
+      "sumDisplayedUcValues": 1529000,
+      "top10ForCalculation": 1529000,
+      "top10Reported": 1530000,
+      "differenceFromReported": -1000,
+      "top10ShareOfMarket": 0.9210843373493975,
+      "status": "calculated_from_ten_source_uc_rows"
+    },
+    {
+      "seriesId": "kep-2025-08-ytd",
+      "sourceUcRowCount": 10,
+      "sumDisplayedUcValues": 10601000,
+      "top10ForCalculation": 10601000,
+      "top10Reported": 10600000,
+      "differenceFromReported": 1000,
+      "top10ShareOfMarket": 0.9138793103448276,
+      "status": "calculated_from_ten_source_uc_rows"
+    },
+    {
+      "seriesId": "kep-2025-08",
+      "sourceUcRowCount": 10,
+      "sumDisplayedUcValues": 1476000,
+      "top10ForCalculation": 1476000,
+      "top10Reported": 1480000,
+      "differenceFromReported": -4000,
+      "top10ShareOfMarket": 0.9225,
+      "status": "calculated_from_ten_source_uc_rows"
+    },
+    {
+      "seriesId": "kep-2025-09-ytd",
+      "sourceUcRowCount": 10,
+      "sumDisplayedUcValues": 12130000,
+      "top10ForCalculation": 12130000,
+      "top10Reported": 12100000,
+      "differenceFromReported": 30000,
+      "top10ShareOfMarket": 0.918939393939394,
+      "status": "calculated_from_ten_source_uc_rows"
+    },
+    {
+      "seriesId": "kep-2025-09",
+      "sourceUcRowCount": 10,
+      "sumDisplayedUcValues": 1532000,
+      "top10ForCalculation": 1532000,
+      "top10Reported": null,
+      "differenceFromReported": null,
+      "top10ShareOfMarket": null,
+      "status": "calculated_from_ten_source_uc_rows"
+    },
+    {
+      "seriesId": "kep-2025-10-ytd",
+      "sourceUcRowCount": 10,
+      "sumDisplayedUcValues": 13710000,
+      "top10ForCalculation": 13710000,
+      "top10Reported": 13700000,
+      "differenceFromReported": 10000,
+      "top10ShareOfMarket": 0.9201342281879195,
+      "status": "calculated_from_ten_source_uc_rows"
+    },
+    {
+      "seriesId": "kep-2025-10",
+      "sourceUcRowCount": 10,
+      "sumDisplayedUcValues": 1584000,
+      "top10ForCalculation": 1584000,
+      "top10Reported": 1580000,
+      "differenceFromReported": 4000,
+      "top10ShareOfMarket": 0.9317647058823529,
+      "status": "calculated_from_ten_source_uc_rows"
+    },
+    {
+      "seriesId": "kep-2026-01",
+      "sourceUcRowCount": 10,
+      "sumDisplayedUcValues": 1291000,
+      "top10ForCalculation": 1291000,
+      "top10Reported": 1290000,
+      "differenceFromReported": 1000,
+      "top10ShareOfMarket": 0.9355072463768116,
+      "status": "calculated_from_ten_source_uc_rows"
+    },
+    {
+      "seriesId": "kep-2026-02-ytd",
+      "sourceUcRowCount": 10,
+      "sumDisplayedUcValues": 2698000,
+      "top10ForCalculation": 2698000,
+      "top10Reported": 2700000,
+      "differenceFromReported": -2000,
+      "top10ShareOfMarket": 0.9303448275862068,
+      "status": "calculated_from_ten_source_uc_rows"
+    },
+    {
+      "seriesId": "kep-2026-02",
+      "sourceUcRowCount": 0,
+      "sumDisplayedUcValues": null,
+      "top10ForCalculation": null,
+      "top10Reported": 1430000,
+      "differenceFromReported": null,
+      "top10ShareOfMarket": null,
+      "status": "incomplete_rows_not_a_full_top10"
+    },
+    {
+      "seriesId": "kep-2026-q1",
+      "sourceUcRowCount": 10,
+      "sumDisplayedUcValues": 4334000,
+      "top10ForCalculation": 4334000,
+      "top10Reported": 4330000,
+      "differenceFromReported": 4000,
+      "top10ShareOfMarket": 0.9221276595744681,
+      "status": "calculated_from_ten_source_uc_rows"
+    },
+    {
+      "seriesId": "kep-2026-03",
+      "sourceUcRowCount": 10,
+      "sumDisplayedUcValues": 1671000,
+      "top10ForCalculation": 1671000,
+      "top10Reported": 1670000,
+      "differenceFromReported": 1000,
+      "top10ShareOfMarket": 0.9283333333333333,
+      "status": "calculated_from_ten_source_uc_rows"
+    },
+    {
+      "seriesId": "kep-2026-04-ytd",
+      "sourceUcRowCount": 10,
+      "sumDisplayedUcValues": 6057500,
+      "top10ForCalculation": 6057500,
+      "top10Reported": 6060000,
+      "differenceFromReported": -2500,
+      "top10ShareOfMarket": 0.906811377245509,
+      "status": "calculated_from_ten_source_uc_rows"
+    },
+    {
+      "seriesId": "kep-2026-04",
+      "sourceUcRowCount": 10,
+      "sumDisplayedUcValues": 1723500,
+      "top10ForCalculation": 1723500,
+      "top10Reported": 1720000,
+      "differenceFromReported": 3500,
+      "top10ShareOfMarket": 0.9167553191489362,
+      "status": "calculated_from_ten_source_uc_rows"
+    },
+    {
+      "seriesId": "kep-2026-05-ytd",
+      "sourceUcRowCount": 10,
+      "sumDisplayedUcValues": 7475000,
+      "top10ForCalculation": 7475000,
+      "top10Reported": 7480000,
+      "differenceFromReported": -5000,
+      "top10ShareOfMarket": 0.9138141809290954,
+      "status": "calculated_from_ten_source_uc_rows"
+    },
+    {
+      "seriesId": "kep-2026-05",
+      "sourceUcRowCount": 10,
+      "sumDisplayedUcValues": 1417000,
+      "top10ForCalculation": 1417000,
+      "top10Reported": 1420000,
+      "differenceFromReported": -3000,
+      "top10ShareOfMarket": 0.9261437908496732,
+      "status": "calculated_from_ten_source_uc_rows"
+    },
+    {
+      "seriesId": "kep-2026-07-ytd",
+      "sourceUcRowCount": 10,
+      "sumDisplayedUcValues": 10729000,
+      "top10ForCalculation": 10729000,
+      "top10Reported": 10070000,
+      "differenceFromReported": 659000,
+      "top10ShareOfMarket": 0.9185787671232877,
+      "status": "calculated_from_ten_source_uc_rows"
+    },
+    {
+      "seriesId": "kep-2026-07",
+      "sourceUcRowCount": 10,
+      "sumDisplayedUcValues": 1639000,
+      "top10ForCalculation": 1639000,
+      "top10Reported": 1600000,
+      "differenceFromReported": 39000,
+      "top10ShareOfMarket": null,
+      "status": "calculated_from_ten_source_uc_rows"
+    },
+    {
+      "seriesId": "kep-2026-08-ytd",
+      "sourceUcRowCount": 10,
+      "sumDisplayedUcValues": 12693000,
+      "top10ForCalculation": 12693000,
+      "top10Reported": 12700000,
+      "differenceFromReported": -7000,
+      "top10ShareOfMarket": 0.9164620938628159,
+      "status": "calculated_from_ten_source_uc_rows"
+    },
+    {
+      "seriesId": "kep-2026-08",
+      "sourceUcRowCount": 10,
+      "sumDisplayedUcValues": 2007000,
+      "top10ForCalculation": 2007000,
+      "top10Reported": 2000000,
+      "differenceFromReported": 7000,
+      "top10ShareOfMarket": 0.9248847926267281,
+      "status": "calculated_from_ten_source_uc_rows"
+    },
+    {
+      "seriesId": "kep-2026-09-ytd",
+      "sourceUcRowCount": 10,
+      "sumDisplayedUcValues": 14630000,
+      "top10ForCalculation": 14630000,
+      "top10Reported": 14630000,
+      "differenceFromReported": 0,
+      "top10ShareOfMarket": 0.9189698492462312,
+      "status": "calculated_from_ten_source_uc_rows"
+    },
+    {
+      "seriesId": "kep-2026-09",
+      "sourceUcRowCount": 10,
+      "sumDisplayedUcValues": 1899000,
+      "top10ForCalculation": 1899000,
+      "top10Reported": 1900000,
+      "differenceFromReported": -1000,
+      "top10ShareOfMarket": 0.9263414634146342,
+      "status": "calculated_from_ten_source_uc_rows"
+    }
+  ],
+  "derivedQuarterRowSums": [
+    {
+      "seriesId": "kep-2025-q2",
+      "sumAvailableUcValues": 4052000,
+      "availableUcCount": 10,
+      "isConfirmedQuarterTop10": false
+    },
+    {
+      "seriesId": "kep-2025-q3",
+      "sumAvailableUcValues": 4533000,
+      "availableUcCount": 10,
+      "isConfirmedQuarterTop10": false
+    },
+    {
+      "seriesId": "kep-2026-q2",
+      "sumAvailableUcValues": 4741000,
+      "availableUcCount": 10,
+      "isConfirmedQuarterTop10": false
+    },
+    {
+      "seriesId": "kep-2026-q3",
+      "sumAvailableUcValues": 5555000,
+      "availableUcCount": 10,
+      "isConfirmedQuarterTop10": false
+    },
+    {
+      "seriesId": "kep-2025-q4",
+      "sumAvailableUcValues": 4889000,
+      "availableUcCount": 10,
+      "isConfirmedQuarterTop10": false
+    }
+  ]
+}

@@ -1,0 +1,581 @@
+{
+  "checkedAt": "2026-11-02",
+  "status": "research_extraction_checked_with_open_source_issues",
+  "sourceSeriesCount": 37,
+  "sourcePlayerValueCount": 360,
+  "derivedPeriodCount": 12,
+  "canonicalWorkbook": "Radar_Data_Mapping_MVP.xlsx",
+  "canonicalSheet": "10_Контроль_рынка",
+  "halfYearPlayerMatches": [
+    {
+      "seriesId": "kep-2025-h1",
+      "entityId": "fns",
+      "canonicalCell": "C5",
+      "value": 2770000
+    },
+    {
+      "seriesId": "kep-2025-h1",
+      "entityId": "treasury",
+      "canonicalCell": "C7",
+      "value": 1180000
+    },
+    {
+      "seriesId": "kep-2025-h1",
+      "entityId": "iit",
+      "canonicalCell": "C6",
+      "value": 1130000
+    },
+    {
+      "seriesId": "kep-2025-h1",
+      "entityId": "it-monitoring",
+      "canonicalCell": "C8",
+      "value": 847000
+    },
+    {
+      "seriesId": "kep-2025-h1",
+      "entityId": "atlas-kart",
+      "canonicalCell": "C15",
+      "value": 505000
+    },
+    {
+      "seriesId": "kep-2025-h1",
+      "entityId": "sbercorus",
+      "canonicalCell": "C9",
+      "value": 329000
+    },
+    {
+      "seriesId": "kep-2025-h1",
+      "entityId": "skb-kontur",
+      "canonicalCell": "C11",
+      "value": 218000
+    },
+    {
+      "seriesId": "kep-2025-h1",
+      "entityId": "analytical-center",
+      "canonicalCell": "C13",
+      "value": 207000
+    },
+    {
+      "seriesId": "kep-2025-h1",
+      "entityId": "tenzor",
+      "canonicalCell": "C12",
+      "value": 206000
+    },
+    {
+      "seriesId": "kep-2025-h1",
+      "entityId": "sertum-pro",
+      "canonicalCell": "C14",
+      "value": 205000
+    },
+    {
+      "seriesId": "kep-2026-h1",
+      "entityId": "fns",
+      "canonicalCell": "E5",
+      "value": 2680000
+    },
+    {
+      "seriesId": "kep-2026-h1",
+      "entityId": "iit",
+      "canonicalCell": "E6",
+      "value": 2266000
+    },
+    {
+      "seriesId": "kep-2026-h1",
+      "entityId": "treasury",
+      "canonicalCell": "E7",
+      "value": 1335000
+    },
+    {
+      "seriesId": "kep-2026-h1",
+      "entityId": "it-monitoring",
+      "canonicalCell": "E8",
+      "value": 1123000
+    },
+    {
+      "seriesId": "kep-2026-h1",
+      "entityId": "sbercorus",
+      "canonicalCell": "E9",
+      "value": 402000
+    },
+    {
+      "seriesId": "kep-2026-h1",
+      "entityId": "modum",
+      "canonicalCell": "E10",
+      "value": 336000
+    },
+    {
+      "seriesId": "kep-2026-h1",
+      "entityId": "skb-kontur",
+      "canonicalCell": "E11",
+      "value": 249000
+    },
+    {
+      "seriesId": "kep-2026-h1",
+      "entityId": "tenzor",
+      "canonicalCell": "E12",
+      "value": 239000
+    },
+    {
+      "seriesId": "kep-2026-h1",
+      "entityId": "analytical-center",
+      "canonicalCell": "E13",
+      "value": 235000
+    },
+    {
+      "seriesId": "kep-2026-h1",
+      "entityId": "sertum-pro",
+      "canonicalCell": "E14",
+      "value": 210000
+    }
+  ],
+  "halfYearMarketTotalsMatch": true,
+  "sourceFilesAndHashesVerified": true,
+  "roundingDiagnostics": [
+    {
+      "seriesId": "kep-2025-h1",
+      "sumDisplayedPlayerValues": 7597000,
+      "top10Reported": 7600000,
+      "difference": -3000,
+      "note": "Диагностика расхождения, не автоматическая корректировка источника."
+    },
+    {
+      "seriesId": "kep-2026-h1",
+      "sumDisplayedPlayerValues": 9075000,
+      "top10Reported": 9070000,
+      "difference": 5000,
+      "note": "Диагностика расхождения, не автоматическая корректировка источника."
+    },
+    {
+      "seriesId": "kep-2026-06",
+      "sumDisplayedPlayerValues": 1599000,
+      "top10Reported": 1600000,
+      "difference": -1000,
+      "note": "Диагностика расхождения, не автоматическая корректировка источника."
+    },
+    {
+      "seriesId": "kep-2025-year",
+      "sumDisplayedPlayerValues": 17019000,
+      "top10Reported": 17000000,
+      "difference": 19000,
+      "note": "Диагностика расхождения, не автоматическая корректировка источника."
+    },
+    {
+      "seriesId": "kep-2025-12",
+      "sumDisplayedPlayerValues": 1882000,
+      "top10Reported": 1900000,
+      "difference": -18000,
+      "note": "Диагностика расхождения, не автоматическая корректировка источника."
+    },
+    {
+      "seriesId": "kep-2025-01",
+      "sumDisplayedPlayerValues": 1027000,
+      "top10Reported": 1030000,
+      "difference": -3000,
+      "note": "Диагностика расхождения, не автоматическая корректировка источника."
+    },
+    {
+      "seriesId": "kep-2025-02-ytd",
+      "sumDisplayedPlayerValues": 2217000,
+      "top10Reported": 2200000,
+      "difference": 17000,
+      "note": "Диагностика расхождения, не автоматическая корректировка источника."
+    },
+    {
+      "seriesId": "kep-2025-02",
+      "sumDisplayedPlayerValues": 1206000,
+      "top10Reported": 1200000,
+      "difference": 6000,
+      "note": "Диагностика расхождения, не автоматическая корректировка источника."
+    },
+    {
+      "seriesId": "kep-2025-q1",
+      "sumDisplayedPlayerValues": 3545000,
+      "top10Reported": 3500000,
+      "difference": 45000,
+      "note": "Диагностика расхождения, не автоматическая корректировка источника."
+    },
+    {
+      "seriesId": "kep-2025-03",
+      "sumDisplayedPlayerValues": 1333000,
+      "top10Reported": 1330000,
+      "difference": 3000,
+      "note": "Диагностика расхождения, не автоматическая корректировка источника."
+    },
+    {
+      "seriesId": "kep-2025-04-ytd",
+      "sumDisplayedPlayerValues": 4968000,
+      "top10Reported": 4900000,
+      "difference": 68000,
+      "note": "Диагностика расхождения, не автоматическая корректировка источника."
+    },
+    {
+      "seriesId": "kep-2025-04",
+      "sumDisplayedPlayerValues": 1433000,
+      "top10Reported": 1430000,
+      "difference": 3000,
+      "note": "Диагностика расхождения, не автоматическая корректировка источника."
+    },
+    {
+      "seriesId": "kep-2025-05-ytd",
+      "sumDisplayedPlayerValues": 6211000,
+      "top10Reported": 6200000,
+      "difference": 11000,
+      "note": "Диагностика расхождения, не автоматическая корректировка источника."
+    },
+    {
+      "seriesId": "kep-2025-05",
+      "sumDisplayedPlayerValues": 1243000,
+      "top10Reported": 1240000,
+      "difference": 3000,
+      "note": "Диагностика расхождения, не автоматическая корректировка источника."
+    },
+    {
+      "seriesId": "kep-2025-07-ytd",
+      "sumDisplayedPlayerValues": 9125000,
+      "top10Reported": 9100000,
+      "difference": 25000,
+      "note": "Диагностика расхождения, не автоматическая корректировка источника."
+    },
+    {
+      "seriesId": "kep-2025-07",
+      "sumDisplayedPlayerValues": 1529000,
+      "top10Reported": 1530000,
+      "difference": -1000,
+      "note": "Диагностика расхождения, не автоматическая корректировка источника."
+    },
+    {
+      "seriesId": "kep-2025-08-ytd",
+      "sumDisplayedPlayerValues": 10601000,
+      "top10Reported": 10600000,
+      "difference": 1000,
+      "note": "Диагностика расхождения, не автоматическая корректировка источника."
+    },
+    {
+      "seriesId": "kep-2025-08",
+      "sumDisplayedPlayerValues": 1476000,
+      "top10Reported": 1480000,
+      "difference": -4000,
+      "note": "Диагностика расхождения, не автоматическая корректировка источника."
+    },
+    {
+      "seriesId": "kep-2025-09-ytd",
+      "sumDisplayedPlayerValues": 12130000,
+      "top10Reported": 12100000,
+      "difference": 30000,
+      "note": "Диагностика расхождения, не автоматическая корректировка источника."
+    },
+    {
+      "seriesId": "kep-2025-10-ytd",
+      "sumDisplayedPlayerValues": 13710000,
+      "top10Reported": 13700000,
+      "difference": 10000,
+      "note": "Диагностика расхождения, не автоматическая корректировка источника."
+    },
+    {
+      "seriesId": "kep-2025-10",
+      "sumDisplayedPlayerValues": 1584000,
+      "top10Reported": 1580000,
+      "difference": 4000,
+      "note": "Диагностика расхождения, не автоматическая корректировка источника."
+    },
+    {
+      "seriesId": "kep-2026-01",
+      "sumDisplayedPlayerValues": 1291000,
+      "top10Reported": 1290000,
+      "difference": 1000,
+      "note": "Диагностика расхождения, не автоматическая корректировка источника."
+    },
+    {
+      "seriesId": "kep-2026-02-ytd",
+      "sumDisplayedPlayerValues": 2698000,
+      "top10Reported": 2700000,
+      "difference": -2000,
+      "note": "Диагностика расхождения, не автоматическая корректировка источника."
+    },
+    {
+      "seriesId": "kep-2026-q1",
+      "sumDisplayedPlayerValues": 4334000,
+      "top10Reported": 4330000,
+      "difference": 4000,
+      "note": "Диагностика расхождения, не автоматическая корректировка источника."
+    },
+    {
+      "seriesId": "kep-2026-03",
+      "sumDisplayedPlayerValues": 1671000,
+      "top10Reported": 1670000,
+      "difference": 1000,
+      "note": "Диагностика расхождения, не автоматическая корректировка источника."
+    },
+    {
+      "seriesId": "kep-2026-04-ytd",
+      "sumDisplayedPlayerValues": 6057500,
+      "top10Reported": 6060000,
+      "difference": -2500,
+      "note": "Диагностика расхождения, не автоматическая корректировка источника."
+    },
+    {
+      "seriesId": "kep-2026-04",
+      "sumDisplayedPlayerValues": 1723500,
+      "top10Reported": 1720000,
+      "difference": 3500,
+      "note": "Диагностика расхождения, не автоматическая корректировка источника."
+    },
+    {
+      "seriesId": "kep-2026-05-ytd",
+      "sumDisplayedPlayerValues": 7475000,
+      "top10Reported": 7480000,
+      "difference": -5000,
+      "note": "Диагностика расхождения, не автоматическая корректировка источника."
+    },
+    {
+      "seriesId": "kep-2026-05",
+      "sumDisplayedPlayerValues": 1417000,
+      "top10Reported": 1420000,
+      "difference": -3000,
+      "note": "Диагностика расхождения, не автоматическая корректировка источника."
+    },
+    {
+      "seriesId": "kep-2026-07-ytd",
+      "sumDisplayedPlayerValues": 10729000,
+      "top10Reported": 10070000,
+      "difference": 659000,
+      "note": "Диагностика расхождения, не автоматическая корректировка источника."
+    },
+    {
+      "seriesId": "kep-2026-07",
+      "sumDisplayedPlayerValues": 1639000,
+      "top10Reported": 1600000,
+      "difference": 39000,
+      "note": "Диагностика расхождения, не автоматическая корректировка источника."
+    },
+    {
+      "seriesId": "kep-2026-08-ytd",
+      "sumDisplayedPlayerValues": 12693000,
+      "top10Reported": 12700000,
+      "difference": -7000,
+      "note": "Диагностика расхождения, не автоматическая корректировка источника."
+    },
+    {
+      "seriesId": "kep-2026-08",
+      "sumDisplayedPlayerValues": 2007000,
+      "top10Reported": 2000000,
+      "difference": 7000,
+      "note": "Диагностика расхождения, не автоматическая корректировка источника."
+    },
+    {
+      "seriesId": "kep-2026-09-ytd",
+      "sumDisplayedPlayerValues": 14630000,
+      "top10Reported": 14630000,
+      "difference": 0,
+      "note": "Диагностика расхождения, не автоматическая корректировка источника."
+    },
+    {
+      "seriesId": "kep-2026-09",
+      "sumDisplayedPlayerValues": 1899000,
+      "top10Reported": 1900000,
+      "difference": -1000,
+      "note": "Диагностика расхождения, не автоматическая корректировка источника."
+    }
+  ],
+  "monthlyCumulativeDiagnostics": [
+    {
+      "month": "2025-02",
+      "sourceMonthlyTotal": 1400000,
+      "differenceOfCumulativeTotals": 1320000,
+      "discrepancy": 80000,
+      "interpretation": "Показатели округлены в источнике; ненулевое расхождение сохраняется для проверки и не устраняется подгонкой."
+    },
+    {
+      "month": "2025-03",
+      "sourceMonthlyTotal": 1520000,
+      "differenceOfCumulativeTotals": 1500000,
+      "discrepancy": 20000,
+      "interpretation": "Показатели округлены в источнике; ненулевое расхождение сохраняется для проверки и не устраняется подгонкой."
+    },
+    {
+      "month": "2025-04",
+      "sourceMonthlyTotal": 1550000,
+      "differenceOfCumulativeTotals": 1550000,
+      "discrepancy": 0,
+      "interpretation": "Показатели округлены в источнике; ненулевое расхождение сохраняется для проверки и не устраняется подгонкой."
+    },
+    {
+      "month": "2025-05",
+      "sourceMonthlyTotal": 1340000,
+      "differenceOfCumulativeTotals": 1350000,
+      "discrepancy": -10000,
+      "interpretation": "Показатели округлены в источнике; ненулевое расхождение сохраняется для проверки и не устраняется подгонкой."
+    },
+    {
+      "month": "2025-07",
+      "sourceMonthlyTotal": 1660000,
+      "differenceOfCumulativeTotals": 1700000,
+      "discrepancy": -40000,
+      "interpretation": "Показатели округлены в источнике; ненулевое расхождение сохраняется для проверки и не устраняется подгонкой."
+    },
+    {
+      "month": "2025-08",
+      "sourceMonthlyTotal": 1600000,
+      "differenceOfCumulativeTotals": 1600000,
+      "discrepancy": 0,
+      "interpretation": "Показатели округлены в источнике; ненулевое расхождение сохраняется для проверки и не устраняется подгонкой."
+    },
+    {
+      "month": "2025-10",
+      "sourceMonthlyTotal": 1700000,
+      "differenceOfCumulativeTotals": 1700000,
+      "discrepancy": 0,
+      "interpretation": "Показатели округлены в источнике; ненулевое расхождение сохраняется для проверки и не устраняется подгонкой."
+    },
+    {
+      "month": "2026-02",
+      "sourceMonthlyTotal": 1550000,
+      "differenceOfCumulativeTotals": 1520000,
+      "discrepancy": 30000,
+      "interpretation": "Показатели округлены в источнике; ненулевое расхождение сохраняется для проверки и не устраняется подгонкой."
+    },
+    {
+      "month": "2026-03",
+      "sourceMonthlyTotal": 1800000,
+      "differenceOfCumulativeTotals": 1800000,
+      "discrepancy": 0,
+      "interpretation": "Показатели округлены в источнике; ненулевое расхождение сохраняется для проверки и не устраняется подгонкой."
+    },
+    {
+      "month": "2026-04",
+      "sourceMonthlyTotal": 1880000,
+      "differenceOfCumulativeTotals": 1980000,
+      "discrepancy": -100000,
+      "interpretation": "Показатели округлены в источнике; ненулевое расхождение сохраняется для проверки и не устраняется подгонкой."
+    },
+    {
+      "month": "2026-05",
+      "sourceMonthlyTotal": 1530000,
+      "differenceOfCumulativeTotals": 1500000,
+      "discrepancy": 30000,
+      "interpretation": "Показатели округлены в источнике; ненулевое расхождение сохраняется для проверки и не устраняется подгонкой."
+    },
+    {
+      "month": "2026-06",
+      "sourceMonthlyTotal": 1730000,
+      "differenceOfCumulativeTotals": 1730000,
+      "discrepancy": 0,
+      "interpretation": "Показатели округлены в источнике; ненулевое расхождение сохраняется для проверки и не устраняется подгонкой."
+    },
+    {
+      "month": "2026-08",
+      "sourceMonthlyTotal": 2170000,
+      "differenceOfCumulativeTotals": 2170000,
+      "discrepancy": 0,
+      "interpretation": "Показатели округлены в источнике; ненулевое расхождение сохраняется для проверки и не устраняется подгонкой."
+    },
+    {
+      "month": "2026-09",
+      "sourceMonthlyTotal": 2050000,
+      "differenceOfCumulativeTotals": 2070000,
+      "discrepancy": -20000,
+      "interpretation": "Показатели округлены в источнике; ненулевое расхождение сохраняется для проверки и не устраняется подгонкой."
+    }
+  ],
+  "quarterArithmeticChecks": [
+    {
+      "year": 2025,
+      "quarterCount": 4,
+      "sumQuarterTotals": 18300000,
+      "cumulativeReference": "kep-2025-year",
+      "cumulativeValue": 18300000,
+      "note": "Арифметическая сверка расчёта, не независимое подтверждение точности исходных чисел."
+    },
+    {
+      "year": 2026,
+      "quarterCount": 3,
+      "sumQuarterTotals": 15920000,
+      "cumulativeReference": "kep-2026-09-ytd",
+      "cumulativeValue": 15920000,
+      "note": "Арифметическая сверка расчёта, не независимое подтверждение точности исходных чисел."
+    }
+  ],
+  "unresolvedSourceIssues": [
+    {
+      "sourceImage": "image3.png",
+      "issue": "У первой строки месячные значения подписаны «в мае», в нижнем итоге указан июнь. Месяц значений в скобках не установлен.",
+      "candidatePlayerValues": {
+        "fns": 497000,
+        "treasury": 222000,
+        "iit": 244000,
+        "it-monitoring": 151000,
+        "atlas-kart": 79000,
+        "sbercorus": 54000,
+        "skb-kontur": 37000,
+        "analytical-center": 37000,
+        "tenzor": 33000,
+        "sertum-pro": 34000
+      },
+      "footerMonth": "июнь",
+      "footerMarketTotal": 1500000,
+      "footerTop10": 1390000,
+      "publishAsMonthly": false,
+      "digitCheckedAgainst": "research/market/telegram/ep_uc/photos/photo_1569@02-07-2025_10-00-05.jpg"
+    },
+    {
+      "sourceImage": "telegram-4100",
+      "issue": "Конфликт подписи месяца в нижнем итоге девятимесячного слайда: указан август при сентябрьских строках.",
+      "candidateMarketTotal": 1650000,
+      "candidateTop10": 1530000,
+      "publishAsMonthlyTotal": false
+    },
+    {
+      "sourceImage": "research/market/telegram/ep_uc/photos/photo_1782@03-12-2025_10-20-37.jpg",
+      "messageUrl": "https://t.me/ep_uc/4332",
+      "issue": "В ноябрьском слайде значения закрыты автором. Восстановление возможно только расчётом из других сопоставимых периодов с явным признаком derived, без попытки восстановления скрытого изображения."
+    },
+    {
+      "sourceImage": "telegram-4850",
+      "issue": "Квартальные итоги 2026 исключают АТЛАС-КАРТ. Границы исходной статистики после прекращения аккредитации нужно явно учитывать при интерпретации динамики. Правила Radar автоматически не изменялись."
+    },
+    {
+      "sourceImage": "telegram-5340",
+      "issue": "Июль 2026: итог топ-10 напечатан 10,07 млн, сумма отображённых строк 10,729 млн. Месячный итог рынка напечатан 1,77 тыс.; его единица не согласуется с остальными значениями.",
+      "candidateMonthlyMarketTotalAsPrinted": 1770,
+      "publishAsMonthlyTotal": false
+    }
+  ],
+  "note": "Действующая страница и канонические определения не изменены. Месячные исходные и расчётные значения не объявляются взаимозаменяемыми.",
+  "workingPeriodSelection": "research/market/kep-working-period-selection-2026-11-02.json",
+  "appliedUserMethodology": "docs/MARKET_PAGE_METHOD.md#приоритет-периодов-и-итоги-рейтинга-кэп",
+  "acceptedTop10Checks": [
+    {
+      "seriesId": "kep-2025-h1",
+      "calculatedTop10": 7597000,
+      "sourceFooter": 7600000,
+      "passed": true
+    },
+    {
+      "seriesId": "kep-2026-h1",
+      "calculatedTop10": 9075000,
+      "sourceFooter": 9070000,
+      "passed": true
+    },
+    {
+      "seriesId": "kep-2026-07-ytd",
+      "calculatedTop10": 10729000,
+      "sourceFooter": 10070000,
+      "passed": true
+    }
+  ],
+  "halfYearJuneChecks": [
+    {
+      "seriesId": "kep-2025-06-derived",
+      "marketTotal": 1500000,
+      "ucRows": 10,
+      "passed": true
+    },
+    {
+      "seriesId": "kep-2026-06-derived",
+      "marketTotal": 1730000,
+      "ucRows": 10,
+      "passed": true
+    }
+  ],
+  "rawObservationsUnchanged": true
+}

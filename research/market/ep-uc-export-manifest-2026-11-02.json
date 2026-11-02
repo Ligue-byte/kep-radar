@@ -1,0 +1,14 @@
+{
+  "exportedAt": "2026-11-02",
+  "channel": "ep_uc",
+  "channelName": "Об ЭП и УЦ",
+  "channelType": "public_channel",
+  "requestedPeriodStart": "2025-01-01",
+  "lastMessageDate": "2026-11-02T10:45:10",
+  "messageCount": 1777,
+  "photoReferences": 1157,
+  "availablePhotoFiles": 1157,
+  "jsonPath": "research/market/telegram/ep_uc/result.json",
+  "jsonSha256": "3d514911a84462bbc5d92ee0ac22ddd3f7881f281dc179e20bcb250a3180c09a",
+  "note": "Локальный исходный экспорт указанного публичного канала. HTML/JSON и фотографии хранятся в игнорируемой Git папке; в UI не подключены."
+}

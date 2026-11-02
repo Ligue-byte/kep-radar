@@ -1,0 +1,269 @@
+// Throwaway interactive preview. Facts come exclusively from the embedded research data.
+const periodData = JSON.parse(document.getElementById('period-data').textContent);
+const periodSeries = new Map([...periodData.observations, ...periodData.derived].map(s => [s.id, s]));
+const periodSourceMap = new Map(periodData.sources.map(s => [s.id, s]));
+const periodState = { year: null, months: [], slice: 'all' };
+const periodRoot = document.getElementById('period-app');
+const roman = ['I', 'II', 'III', 'IV'];
+const shortMonths = ['Январь', 'Февраль', 'Март', 'Апрель', 'Май', 'Июнь', 'Июль', 'Август', 'Сентябрь', 'Октябрь', 'Ноябрь', 'Декабрь'];
+const endMonths = ['март', 'июнь', 'сентябрь', 'декабрь'];
+const pe = value => String(value ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#039;' })[c]);
+const validNumber = x => typeof x === 'number' && Number.isFinite(x);
+const pnum = x => validNumber(x) ? x.toLocaleString('ru-RU') : '—';
+const ppct = x => validNumber(x) ? (x * 100).toLocaleString('ru-RU', { minimumFractionDigits: 1, maximumFractionDigits: 1 }) + '%' : '—';
+const deltaPct = (a,b) => validNumber(a) && validNumber(b) && b !== 0 ? a / b - 1 : null;
+const signed = (v, percent = false) => validNumber(v) ? (v > 0 ? '+' : v < 0 ? '−' : '') + (percent ? ppct(Math.abs(v)) : pnum(Math.abs(v))) : '—';
+const volumeLabel = v => validNumber(v) ? (v / 1e6).toLocaleString('ru-RU', { maximumFractionDigits: 3 }) + ' млн' : '—';
+const prefixId = (year,q) => q === 1 ? `kep-${year}-q1` : q === 2 ? `kep-${year}-h1` : q === 3 ? `kep-${year}-09-ytd` : `kep-${year}-year`;
+const availableQuarters = year => [1,2,3,4].filter(q => periodSeries.has(prefixId(year,q)));
+const availableYears = [...new Set(periodData.observations.map(s => Number(s.periodStart.slice(0,4))))].sort((a,b)=>b-a);
+
+function sourceIds(series, seen = new Set()) {
+  if (!series || seen.has(series.id)) return [];
+  seen.add(series.id);
+  return series.inputSeries ? [...new Set(series.inputSeries.flatMap(id => sourceIds(periodSeries.get(id), seen)))] : [series.sourceImage];
+}
+function plainSnapshot(s) {
+  return s ? { values: Object.fromEntries(s.players.map(p => [p.entityId,p.value])), market: s.marketTotal, sources: sourceIds(s), direct: true, complete: s.players.length === 10, note: s.sourceIssue ?? s.sourceScopeNote ?? s.note ?? '' } : null;
+}
+function selectedSnapshot(year, selected) {
+  const qs = [...selected].sort();
+  if (!qs.length || qs.some(q=>!availableQuarters(year).includes(q))) return null;
+  const consecutive = qs.every((q,i)=>!i || q===qs[i-1]+1);
+  if (consecutive) {
+    const end = plainSnapshot(periodSeries.get(prefixId(year,qs.at(-1))));
+    if (qs[0]===1) return end; // The published half-year is the anchor, never a sum of monthly values.
+    const start = plainSnapshot(periodSeries.get(prefixId(year,qs[0]-1)));
+    if (!end || !start) return null;
+    const keys=[...new Set([...Object.keys(end.values),...Object.keys(start.values)])];
+    return { values:Object.fromEntries(keys.map(k=>[k,validNumber(end.values[k])&&validNumber(start.values[k])?end.values[k]-start.values[k]:null])), market:end.market-start.market, sources:[...new Set([...end.sources,...start.sources])], direct:false, complete:keys.every(k=>validNumber(end.values[k])&&validNumber(start.values[k])) };
+  }
+  const parts=qs.map(q=>selectedSnapshot(year,[q]));
+  const keys=[...new Set(parts.flatMap(p=>Object.keys(p.values)))];
+  return { values:Object.fromEntries(keys.map(k=>[k,parts.every(p=>validNumber(p.values[k]))?parts.reduce((sum,p)=>sum+p.values[k],0):null])), market:parts.reduce((sum,p)=>sum+p.market,0), sources:[...new Set(parts.flatMap(p=>p.sources))], direct:false, complete:parts.every(p=>p.complete)&&keys.every(k=>parts.every(p=>validNumber(p.values[k]))) };
+}
+function periodLabel(year,qs) {
+  const sorted=[...qs].sort();
+  if(sorted.length===1) return `${roman[sorted[0]-1]} квартал ${year}`;
+  if(sorted.length===4) return `Январь–декабрь ${year}`;
+  if(sorted[0]===1 && sorted.every((q,i)=>q===i+1)) return `Январь–${endMonths[sorted.at(-1)-1]} ${year}`;
+  return `${sorted.map(q=>roman[q-1]).join(', ')} ${sorted.length===1?'квартал':'кварталы'} ${year}`;
+}
+function baseline() { return {year:periodState.year===null?null:periodState.year-1,months:[...periodState.months]}; }
+function sliceSnapshot(s,slice) {
+  if(!s) return null;
+  const v=s.values;
+  const publicIds=['fns','treasury','iit'];
+  const publicVolume=publicIds.every(id=>validNumber(v[id]))?publicIds.reduce((sum,id)=>sum+v[id],0):null;
+  const denominator=slice==='all'?s.market:slice==='state'?publicVolume:validNumber(publicVolume)&&validNumber(s.market)?s.market-publicVolume:null;
+  const entries=Object.entries(v).filter(([id])=>id!=='skb-kontur'&&id!=='sertum-pro'&&(slice==='all'||(slice==='state'?periodData.entities[id].segment!=='commercial':periodData.entities[id].segment==='commercial')));
+  if(slice!=='state') entries.push(['kontur',validNumber(v['skb-kontur'])&&validNumber(v['sertum-pro'])?v['skb-kontur']+v['sertum-pro']:null]);
+  const values=Object.fromEntries(entries);
+  const other=slice!=='state'&&s.complete&&validNumber(denominator)&&Object.values(values).every(validNumber)?denominator-Object.values(values).reduce((sum,n)=>sum+n,0):null;
+  return {values,denominator,other:validNumber(other)&&other>=0?other:null,source:s};
+}
+function viewData() {
+  const b=baseline();
+  const currentRaw=monthsSnapshot(periodState.year,periodState.months);
+  const baseRaw=monthsSnapshot(b.year,b.months);
+  return {baseline:b,currentRaw,baseRaw,current:sliceSnapshot(currentRaw,periodState.slice),base:sliceSnapshot(baseRaw,periodState.slice)};
+}
+const nameFor = id => id==='kontur'?'Контур':periodData.entities[id]?.label??periodData.entities[id]?.name??id;
+const tipFor = id => id==='kontur'?'СКБ Контур + Сертум-Про':id==='iit'?'Отдельный аналитический сегмент ИИТ / Госключ; в этой вкладке учитывается вместе с государственными УЦ.':'';
+function otherUcTooltip(view) {
+  const current=view.current;
+  const known=Object.values(current.values).reduce((sum,value)=>sum+(validNumber(value)?value:0),0);
+  const base=periodState.slice==='commercial'?'объём коммерческих УЦ':'весь рынок';
+  return `${monthsLabel(periodState.year,periodState.months)}: ${base} (${pnum(current.denominator)}) минус выпуски УЦ, показанных отдельными строками (${pnum(known)}), — ${pnum(current.other)} сертификатов. Состав группы «Другие УЦ» между периодами может меняться. Поэтому её динамика отражает как изменение выпуска, так и изменение состава группы. Отсутствующая строка УЦ не означает нулевой выпуск.`;
+}
+function periodPlayerName(row,view) {
+  if(row.id!=='other')return pe(row.name);
+  return `<div class="period-player-info"><span>${pe(row.name)}</span><details class="ranking-coverage-info ranking-row-info"><summary aria-label="Как рассчитаны Другие УЦ">i</summary><span role="tooltip">${pe(otherUcTooltip(view))}</span></details></div>`;
+}
+function tableRows(view) {
+  const c=view.current,b=view.base;
+  if(!c)return [];
+  const ids=Object.keys(c.values).filter(id=>validNumber(c.values[id])).sort((a,z)=>c.values[z]-c.values[a]||nameFor(a).localeCompare(nameFor(z),'ru'));
+  const rows=ids.map(id=>({id,name:nameFor(id),current:c.values[id]??null,previous:b?.values[id]??null}));
+  if(validNumber(c.other)) rows.push({id:'other',name:'Другие УЦ',current:c.other,previous:b?.other??null});
+  rows.push({id:'total',name:'Итого',current:c.denominator,previous:b?.denominator??null});
+  return rows.map(r=>({...r,share:validNumber(r.current)&&validNumber(c.denominator)&&c.denominator!==0?r.current/c.denominator:null,growth:deltaPct(r.current,r.previous),change:validNumber(r.current)&&validNumber(r.previous)?r.current-r.previous:null}));
+}
+function rankingCoverage(view) {
+  const s=view.currentRaw;
+  const values=Object.values(s?.values??{});
+  const sum=values.reduce((total,value)=>total+(validNumber(value)?value:0),0);
+  const share=s?.complete&&values.length>0&&values.every(validNumber)&&validNumber(s.market)&&s.market>0&&sum<=s.market?sum/s.market:null;
+  const note=!validNumber(share)?'Доля не рассчитана: нет полного набора сопоставимых значений УЦ или итога всего рынка.':s.direct?'Доля топ-10 во всём рынке: сумма опубликованных выпусков каждого из десяти УЦ, делённая на весь рынок выбранного периода. СКБ Контур и Сертум-Про учтены до объединения в одну строку.':'Доля УЦ с сопоставимыми расчётными значениями во всём рынке выбранного периода. Расчёт по границам периодов не подтверждает, что это топ-10 именно этого диапазона.';
+  return {share,note};
+}
+function monthSnapshot(year,month) {
+  const ym=`${year}-${String(month).padStart(2,'0')}`;
+  const selected=month===6?periodData.june[year]:month===11&&year===2025?'kep-2025-11-derived':`kep-${ym}`;
+  const s=periodSeries.get(selected);
+  let result=plainSnapshot(s);
+  if(year===2026&&month===2&&result){const partial=plainSnapshot(periodSeries.get('kep-2026-02-players-derived'));result={...result,values:partial.values,complete:false,sources:[...new Set([...result.sources,...partial.sources])]};}
+  return result;
+}
+// Available dates come from the collected facts, never from a hardcoded quarter.
+const previewToday=new Date();
+const monthNumbers=Array.from({length:12},(_,i)=>i+1);
+function availableMonths(year) {
+  return monthNumbers.filter(m=>{
+    if(year>previewToday.getFullYear()||year===previewToday.getFullYear()&&m>previewToday.getMonth()+1)return false;
+    const s=monthSnapshot(year,m);
+    return s&&(validNumber(s.market)||Object.values(s.values).some(validNumber));
+  });
+}
+const defaultYear=availableYears.find(y=>availableMonths(y).length);
+periodState.year=defaultYear??null;
+periodState.months=defaultYear?availableMonths(defaultYear):[];
+function quarterMonths(year,q) {return availableMonths(year).filter(m=>Math.ceil(m/3)===q);}
+function cumulativeSnapshot(year,m) {
+  if(!m)return null;
+  const candidates=[...periodSeries.values()].filter(s=>s.periodStart===`${year}-01-01`&&Number(s.periodEnd.slice(5,7))===m);
+  return plainSnapshot(candidates.find(s=>s.id===prefixId(year,m/3))??candidates[0]);
+}
+function mergeSnapshots(parts,note) {
+  if(parts.some(p=>!p))return null;
+  const keys=[...new Set(parts.flatMap(p=>Object.keys(p.values)))];
+  return {values:Object.fromEntries(keys.map(k=>[k,parts.every(p=>validNumber(p.values[k]))?parts.reduce((sum,p)=>sum+p.values[k],0):null])),market:parts.every(p=>validNumber(p.market))?parts.reduce((sum,p)=>sum+p.market,0):null,sources:[...new Set(parts.flatMap(p=>p.sources))],direct:false,complete:parts.every(p=>p.complete)&&keys.every(k=>parts.every(p=>validNumber(p.values[k]))),note:[note,...parts.map(p=>p.note)].filter(Boolean).join(' ')};
+}
+function monthsSnapshot(year,selected) {
+  const ms=[...selected].sort((a,b)=>a-b);
+  if(!ms.length||year===null||ms.some(m=>!availableMonths(year).includes(m)))return null;
+  const consecutive=ms.every((m,i)=>!i||m===ms[i-1]+1);
+  if(consecutive&&ms.length===1)return monthSnapshot(year,ms[0]);
+  if(consecutive){
+    const end=cumulativeSnapshot(year,ms.at(-1));
+    if(ms[0]===1&&end)return end; // Published H1 remains authoritative.
+    const start=cumulativeSnapshot(year,ms[0]-1);
+    if(end&&start){
+      const keys=[...new Set([...Object.keys(end.values),...Object.keys(start.values)])];
+      return {values:Object.fromEntries(keys.map(k=>[k,validNumber(end.values[k])&&validNumber(start.values[k])&&end.values[k]>=start.values[k]?end.values[k]-start.values[k]:null])),market:validNumber(end.market)&&validNumber(start.market)?end.market-start.market:null,sources:[...new Set([...end.sources,...start.sources])],direct:false,complete:end.complete&&start.complete&&keys.every(k=>validNumber(end.values[k])&&validNumber(start.values[k])&&end.values[k]>=start.values[k]),note:'Расчётный период: разность сопоставимых накопительных итогов.'};
+    }
+    return mergeSnapshots(ms.map(m=>monthSnapshot(year,m)),'Сумма выбранных месячных значений.');
+  }
+  const runs=[];
+  for(const m of ms){if(!runs.length||m!==runs.at(-1).at(-1)+1)runs.push([]);runs.at(-1).push(m);}
+  return mergeSnapshots(runs.map(run=>monthsSnapshot(year,run)),'Сумма выбранных непересекающихся периодов.');
+}
+function monthsLabel(year,months) {
+  const ms=[...months].sort((a,b)=>a-b);
+  if(!ms.length)return 'Период не задан';
+  if(ms.length===1)return `${shortMonths[ms[0]-1]} ${year}`;
+  if(ms.length===3&&ms[0]%3===1&&ms[2]===ms[0]+2&&ms[1]===ms[0]+1)return `${roman[Math.floor((ms[0]-1)/3)]} квартал ${year}`;
+  if(ms.every((m,i)=>!i||m===ms[i-1]+1))return `${shortMonths[ms[0]-1]}–${shortMonths[ms.at(-1)-1].toLocaleLowerCase('ru-RU')} ${year}`;
+  return `${ms.map(m=>shortMonths[m-1].toLocaleLowerCase('ru-RU')).join(', ')} ${year}`;
+}
+function selectMonths(year,months,checked) {
+  const next=periodState.year===year?periodState.months:[];
+  periodState.months=checked?[...new Set([...next,...months])].sort((a,b)=>a-b):next.filter(m=>!months.includes(m));
+  periodState.year=periodState.months.length?year:null;
+}
+function exportRows(current,previous,currentLabel,previousLabel,note='') {
+  const keys=Object.keys(current?.values??{}).filter(id=>validNumber(current.values[id])).sort((a,b)=>current.values[b]-current.values[a]||nameFor(a).localeCompare(nameFor(b),'ru'));
+  const rows=keys.map(id=>({player:nameFor(id),current:current?.values[id]??null,previous:previous?.values[id]??null}));
+  if(validNumber(current?.other))rows.push({player:'Другие УЦ',current:current.other,previous:previous?.other??null});
+  rows.push({player:'Итого',current:current?.denominator??null,previous:previous?.denominator??null,total:true});
+  return rows.map(r=>({...r,total:false,period:currentLabel,basePeriod:previousLabel,change:validNumber(r.current)&&validNumber(r.previous)?r.current-r.previous:null,growth:deltaPct(r.current,r.previous),share:validNumber(r.current)&&current?.denominator?r.current/current.denominator:null,note:[note,current?.source.note,previous?.source.note,!validNumber(r.current)?'Нет подтверждённого значения выбранного игрока.':''].filter(Boolean).join(' '),sources:[...(current?.source.sources??[]),...(previous?.source.sources??[])].map(id=>periodSourceMap.get(id)?.messageUrl).filter(Boolean).filter((v,i,a)=>a.indexOf(v)===i).join(' ')}));
+}
+function periodExportSpec() {
+  const v=viewData();
+  if(!periodState.months.length)return null;
+  const currentLabel=monthsLabel(periodState.year,periodState.months),baseLabel=monthsLabel(v.baseline.year,v.baseline.months);
+  const quarterRows=exportRows(v.current,v.base,currentLabel,baseLabel,'Приблизительные значения. Итог диапазона по накопительным источникам.');
+  const quarters=[...new Set(periodState.months.map(m=>Math.ceil(m/3)))];
+  if(quarters.length>1)quarters.forEach(q=>{const ms=periodState.months.filter(m=>Math.ceil(m/3)===q);quarterRows.push(...exportRows(sliceSnapshot(monthsSnapshot(periodState.year,ms),periodState.slice),sliceSnapshot(monthsSnapshot(v.baseline.year,ms),periodState.slice),monthsLabel(periodState.year,ms),monthsLabel(v.baseline.year,ms),'Только выбранные месяцы квартала.'));});
+  const months=periodState.months;
+  const baseMonths=v.baseline.months;
+  const monthRows=months.flatMap((m,i)=>exportRows(sliceSnapshot(monthSnapshot(periodState.year,m),periodState.slice),sliceSnapshot(monthSnapshot(v.baseline.year,baseMonths[i]),periodState.slice),`${shortMonths[m-1]} ${periodState.year}`,`${shortMonths[baseMonths[i]-1]} ${v.baseline.year}`,m===6||baseMonths[i]===6?'Июнь — расчёт: полугодие минус январь–май.':m===11||baseMonths[i]===11?'Ноябрь 2025 рассчитан по году, декабрю и октябрю.':'Исходные месячные значения; могут отличаться от разностей накопительных итогов.'));
+  const columns=[{key:'period',label:'Период',width:28},{key:'player',label:'Игрок',width:30},{key:'current',label:'Выпуск',type:'number',width:19},{key:'share',label:'Доля',type:'percent',width:14},{key:'basePeriod',label:'Период сравнения',width:28},{key:'previous',label:'Выпуск за период сравнения',type:'number',width:28},{key:'growth',label:'Динамика, %',type:'percent',width:14},{key:'change',label:'Изменение, сертификаты',type:'number',width:26},{key:'note',label:'Метод и ограничения',width:64},{key:'sources',label:'Источники',width:65}];
+  return {filename:`Рынок_КЭП_${periodState.year}_${months.map(m=>String(m).padStart(2,'0')).join('-')}.xlsx`,sheets:[{sheetName:'По годам и кварталам',columns,rows:quarterRows},{sheetName:'По месяцам',columns,rows:monthRows}]};
+}
+let periodPickerOpen = false;
+const expandedPeriodYears = new Set();
+const expandedPeriodQuarters = new Set();
+const periodChevron = '<svg class="period-chevron" viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="m5 7.5 5 5 5-5"/></svg>';
+
+function compactPeriodLabel() {
+  return monthsLabel(periodState.year,periodState.months);
+}
+function periodPicker() {
+  return `<div class="simple-picker"><span class="simple-picker-label" id="period-picker-label">Период</span><button id="period-picker-toggle" class="simple-picker-toggle" type="button" aria-labelledby="period-picker-label period-picker-value" aria-controls="period-picker-panel" aria-expanded="${periodPickerOpen}"><span id="period-picker-value">${compactPeriodLabel()}</span><span class="picker-chevron" aria-hidden="true">${periodChevron}</span></button>
+  ${periodPickerOpen?`<div class="simple-picker-panel" id="period-picker-panel" role="group" aria-label="Выбор года, кварталов и месяцев"><div class="simple-picker-tree">${availableYears.map(year=>{
+    const available=availableMonths(year),active=periodState.year===year,all=active&&available.every(m=>periodState.months.includes(m)),expanded=expandedPeriodYears.has(year);
+    return `<div class="simple-year"><div class="simple-year-row"><button type="button" class="year-expander" data-expand-year="${year}" aria-label="${expanded?'Свернуть':'Развернуть'} ${year} год" aria-expanded="${expanded}">${periodChevron}</button><label><input id="year-${year}" type="checkbox" data-select-year="${year}"${all?' checked':''}><span>${year}</span></label></div>
+    ${expanded?`<div class="simple-quarter-list">${[1,2,3,4].map(q=>{
+      const ms=quarterMonths(year,q),enabled=ms.length>0,key=`${year}-${q}`,open=expandedPeriodQuarters.has(key),checked=active&&enabled&&ms.every(m=>periodState.months.includes(m));
+      return `<div class="simple-quarter"><div class="simple-quarter-row ${enabled?'':'quarter-unavailable'}"><button type="button" class="year-expander" data-expand-quarter="${key}" aria-label="${open?'Свернуть':'Развернуть'} ${roman[q-1]} квартал ${year}" aria-expanded="${open}"${enabled?'':' disabled'}>${periodChevron}</button><label><input id="quarter-${year}-${q}" type="checkbox" data-select-quarter="${q}" data-year="${year}"${checked?' checked':''}${enabled?'':' disabled'}><span>${roman[q-1]} квартал</span>${enabled?'':'<small>нет данных</small>'}</label></div>${open&&enabled?`<div class="simple-month-list">${[q*3-2,q*3-1,q*3].map(m=>`<label class="${ms.includes(m)?'':'quarter-unavailable'}"><input id="month-${year}-${m}" type="checkbox" data-select-month="${m}" data-year="${year}"${active&&periodState.months.includes(m)?' checked':''}${ms.includes(m)?'':' disabled'}><span>${shortMonths[m-1]}</span>${ms.includes(m)?'':'<small>нет данных</small>'}</label>`).join('')}</div>`:''}</div>`;
+    }).join('')}</div>`:''}</div>`;
+  }).join('')}</div><div class="simple-picker-footer"><span>Сравнение — с теми же месяцами прошлого года.</span><button type="button" data-picker-done>Готово</button></div></div>`:''}</div>`;
+}
+function periodRender() {
+  if(!periodState.months.length){
+    periodRoot.innerHTML=`<div class="simple-period-line">${periodPicker()}</div><p class="simple-empty-period" role="status">Период не задан. Выберите год, квартал или месяцы.</p>`;
+    return;
+  }
+  const v=viewData(),c=v.current;
+  const currentLabel=monthsLabel(periodState.year,periodState.months),baseLabel=monthsLabel(v.baseline.year,v.baseline.months);
+  const selectedSources=[...new Set([...(v.currentRaw?.sources??[]),...(v.baseRaw?.sources??[])])];
+  const rows=tableRows(v);
+  const coverage=rankingCoverage(v);
+  periodRoot.innerHTML=`<div class="simple-period-line">${periodPicker()}<p class="simple-comparison" aria-live="polite"><span>Сравнение:</span> ${pe(baseLabel)} <span aria-hidden="true">→</span> <b>${pe(currentLabel)}</b></p></div>
+  ${!v.baseRaw?`<p class="simple-missing-comparison">За ${v.baseline.year} год пока нет данных для сравнения. Значения ${periodState.year} года показаны, динамика не рассчитана.</p>`:''}
+  <div class="ranking-head"><div class="ranking-tabs" role="group" aria-label="Срез рейтинга">${[['all','Все'],['commercial','Коммерческие'],['state','Государственные']].map(([id,label])=>`<button type="button" data-slice="${id}" aria-pressed="${periodState.slice===id}" class="${periodState.slice===id?'active':''}">${label}</button>`).join('')}</div><div class="ranking-actions"><div class="ranking-meta"><b data-ranking-coverage>${validNumber(coverage.share)?`${ppct(coverage.share)} рынка`:'Доля не рассчитана'}</b><details class="ranking-coverage-info"><summary aria-label="Как рассчитана доля рейтинга">i</summary><span role="tooltip">${pe(coverage.note)}</span></details></div><button type="button" class="ranking-download" data-export>Скачать XLSX ↓</button></div></div>
+  <div class="period-table-scroll ranking-table"><table class="period-table"><thead><tr><th scope="col">№</th><th scope="col">Игрок</th><th scope="col">${pe(currentLabel)}</th><th scope="col">Доля</th><th scope="col" class="period-dynamics-heading">Динамика · <span>${pe(baseLabel)}</span></th></tr></thead><tbody>${rows.map((r,i)=>`<tr class="${r.id==='kontur'?'is-kontur':r.id==='total'?'is-total':''}"><td>${['total','other'].includes(r.id)?'':i+1}</td><td${tipFor(r.id)?` title="${pe(tipFor(r.id))}"`:''}>${periodPlayerName(r,v)}</td><td>${pnum(r.current)}</td><td>${ppct(r.share)}</td><td><span class="delta"><b class="${r.growth>0?'positive':''}">${signed(r.growth,true)}</b><small>${signed(r.change)}</small></span></td></tr>`).join('')}</tbody></table></div>
+  <p class="period-source-note">Количество сертификатов, приблизительные значения. Прочерк означает отсутствие сопоставимого значения. «Другие УЦ» — остаток после известных строк каждого периода.</p>
+  <details class="period-method"><summary>Источники и расчёт периодов</summary><ul><li>Выбирается один год и доступные кварталы или месяцы внутри него. Стрелки раскрывают список, галочки меняют выбор. Сравнение — с теми же месяцами прошлого года. По умолчанию выбран последний доступный период с начала года.</li><li>Для января–июня используется опубликованный полугодовой итог. Июнь рассчитывается как полугодие минус январь–май. Диапазоны рассчитываются по сопоставимым накопительным итогам, отдельные месяцы — по месячным данным. Ряды могут расходиться из-за округления и состава учёта.</li><li>Сумма рейтинга считается по опубликованным значениям отдельных УЦ. СКБ Контур и Сертум-Про объединяются один раз. Отсутствующие значения не заменяются нулями.</li><li>Состав рейтинга меняется. Источник исключил АТЛАС-КАРТ после прекращения аккредитации в феврале 2026. Расхождения и расчётные значения отмечены в XLSX.</li><li>Публикации выбранных периодов: ${selectedSources.map(id=>periodSourceMap.get(id)).filter(s=>s?.messageUrl).map(s=>`<a href="${pe(s.messageUrl)}" target="_blank" rel="noreferrer">${pe(s.publishedAt?.slice(0,10)??s.id)} ↗</a>`).join(', ')}.</li></ul></details>`;
+  for(const input of periodRoot.querySelectorAll('[data-select-year]')) {
+    const year=Number(input.dataset.selectYear);
+    input.indeterminate=periodState.year===year&&periodState.months.length>0&&periodState.months.length<availableMonths(year).length;
+  }
+  for(const input of periodRoot.querySelectorAll('[data-select-quarter]')){
+    const ms=quarterMonths(Number(input.dataset.year),Number(input.dataset.selectQuarter));
+    const count=periodState.year===Number(input.dataset.year)?ms.filter(m=>periodState.months.includes(m)).length:0;
+    input.indeterminate=count>0&&count<ms.length;
+  }
+}
+
+function restorePickerFocus(id) { if(id)document.getElementById(id)?.focus({preventScroll:true}); }
+periodRoot.addEventListener('toggle',event=>{
+  const details=event.target;
+  if(!details.matches('.ranking-row-info')||!details.open)return;
+  const anchor=details.querySelector('summary').getBoundingClientRect();
+  const tooltip=details.querySelector('[role="tooltip"]');
+  const bounds=tooltip.getBoundingClientRect();
+  tooltip.style.left=`${Math.max(12,Math.min(anchor.left,document.documentElement.clientWidth-bounds.width-12))}px`;
+  tooltip.style.top=`${Math.max(12,Math.min(anchor.top-bounds.height-8,document.documentElement.clientHeight-bounds.height-12))}px`;
+},true);
+periodRoot.addEventListener('click',event=>{
+  if(event.target.closest('#period-picker-toggle')){periodPickerOpen=!periodPickerOpen;periodRender();restorePickerFocus('period-picker-toggle');return;}
+  const expand=event.target.closest('[data-expand-year]');
+  if(expand){const y=Number(expand.dataset.expandYear);if(expandedPeriodYears.has(y))expandedPeriodYears.delete(y);else expandedPeriodYears.add(y);periodRender();return;}
+  const expandQuarter=event.target.closest('[data-expand-quarter]');
+  if(expandQuarter){const key=expandQuarter.dataset.expandQuarter;if(expandedPeriodQuarters.has(key))expandedPeriodQuarters.delete(key);else expandedPeriodQuarters.add(key);periodRender();return;}
+  if(event.target.closest('[data-picker-done]')){periodPickerOpen=false;periodRender();restorePickerFocus('period-picker-toggle');return;}
+  const slice=event.target.closest('[data-slice]');
+  if(slice){periodState.slice=slice.dataset.slice;periodPickerOpen=false;periodRender();return;}
+  if(event.target.closest('[data-export]')){const spec=periodExportSpec();if(spec)downloadXlsx(spec);return;}
+});
+periodRoot.addEventListener('change',event=>{
+  const input=event.target,focusId=input.id;
+  if(input.matches('[data-select-year]')){
+    const year=Number(input.dataset.selectYear);selectMonths(year,availableMonths(year),input.checked);
+  }else if(input.matches('[data-select-quarter]')){
+    const year=Number(input.dataset.year),q=Number(input.dataset.selectQuarter);
+    selectMonths(year,quarterMonths(year,q),input.checked);
+  }else if(input.matches('[data-select-month]')){
+    selectMonths(Number(input.dataset.year),[Number(input.dataset.selectMonth)],input.checked);
+  }else return;
+  periodRender();restorePickerFocus(focusId);
+});
+document.addEventListener('click',event=>{
+  if(periodPickerOpen&&!event.target.closest('.simple-picker')){periodPickerOpen=false;periodRender();}
+});
+document.addEventListener('keydown',event=>{
+  if(event.key==='Escape'&&periodPickerOpen){periodPickerOpen=false;periodRender();restorePickerFocus('period-picker-toggle');}
+});
+periodRender();

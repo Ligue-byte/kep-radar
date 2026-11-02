@@ -1,0 +1,707 @@
+{
+  "status": "Applied to profiles and comparison; standalone HTML synchronized",
+  "rows": [
+    {
+      "key": "personalAccount",
+      "group": "user",
+      "title": "Личный кабинет клиента",
+      "scope": "Для пользователя",
+      "help": "Сравнивается обычный кабинет клиента УЦ без покупки КЦР, Корпоративного УЦ или ТУС. Учитываются самостоятельные заявки, сертификаты, сроки и обновление. Функции корпоративного администратора здесь не учитываются."
+    },
+    {
+      "key": "remoteIssuance",
+      "group": "user",
+      "title": "Выпуск КЭП без визита",
+      "help": "Сравнивается получение новой КЭП без посещения УЦ, в том числе для клиента без действующей подписи. Биометрия — способ подтверждения личности при выпуске, не подписание каждого документа. ЕБС — Единая биометрическая система; для этого способа биометрия должна быть зарегистрирована заранее. КЭП Госключа оформляется отдельно."
+    },
+    {
+      "key": "remoteRenewal",
+      "group": "user",
+      "title": "Дистанционное продление",
+      "help": "Сравнивается обновление имеющейся КЭП. Онлайн-продление не подтверждает возможность первого получения без визита. Перевыпуск КЭП ФНС — отдельная процедура, её условия нельзя переносить на КЭП физлица."
+    },
+    {
+      "key": "mobileWithoutToken",
+      "group": "user",
+      "title": "Мобильная КЭП без токена",
+      "help": "Сравнивается КЭП с ключом на смартфоне без физического токена. КЭП на компьютере, облачная НЭП и подписание через Госключ — другие сценарии. Наличие этого способа само по себе не означает превосходства продукта: важны задачи клиента и поддерживаемые приложения."
+    },
+    {
+      "key": "nfc",
+      "group": "user",
+      "title": "Подписание через NFC",
+      "help": "Сравнивается действующий сценарий подписания со смартфона через NFC-токен. Продажа носителя не подтверждает поддержку сценария."
+    },
+    {
+      "key": "certificateManagement",
+      "group": "organization",
+      "title": "Корпоративный выпуск и управление",
+      "scope": "Для организаций",
+      "help": "КЦР, Корпоративный УЦ и ТУС сопоставляются по операциям выпуска и управления сертификатами. Названия не означают одинаковую техническую реализацию."
+    },
+    {
+      "key": "apiIntegrations",
+      "group": "organization",
+      "title": "API и интеграции",
+      "help": "Сравниваются подтверждённые операции с сертификатами и МЧД, автоматизируемые из систем организации, и условия доступа."
+    },
+    {
+      "key": "mchd",
+      "group": "organization",
+      "title": "МЧД и полномочия",
+      "help": "Сравниваются операции и управление полномочиями. Цены сервисов представлены в отдельной таблице выше."
+    }
+  ],
+  "players": [
+    {
+      "key": "kontur",
+      "name": "Контур"
+    },
+    {
+      "key": "osnovanie",
+      "name": "Основание"
+    },
+    {
+      "key": "tenzor",
+      "name": "Тензор / Saby"
+    },
+    {
+      "key": "taxcom",
+      "name": "Такском"
+    },
+    {
+      "key": "astral",
+      "name": "Калуга Астрал"
+    }
+  ],
+  "cells": [
+    [
+      {
+        "status": "available",
+        "description": "Заполнение и отслеживание заявок, просмотр действующих и архивных сертификатов и сроков их действия, запуск перевыпуска.",
+        "sources": [
+          {
+            "href": "https://support.kontur.ru/ca/38743-vypusk_novogo_sertifikata_kep",
+            "label": "Личный кабинет и получение КЭП ↗"
+          },
+          {
+            "href": "https://support.kontur.ru/ca/38744-obnovlenie_sertifikata_kep",
+            "label": "Обновление сертификата ↗"
+          }
+        ],
+        "comparisonNote": "Заявки, статусы, сертификаты и заявки на обновление.",
+        "scope": "standard-client-without-corporate-solution",
+        "profileRoute": "#kontur"
+      },
+      {
+        "status": "available",
+        "value": "Личный кабинет",
+        "description": "Заявки и сертификаты; подача заявления на отзыв сертификата АО «Аналитический Центр» через кабинет. При утрате или неисправности носителя инструкция предусматривает очное обращение.",
+        "comparisonNote": "Заявки, сертификаты и заявление на отзыв сертификата своего УЦ.",
+        "checkedAt": "2026-11-02",
+        "sources": [
+          {
+            "href": "https://uc-osnovanie.ru/longread/",
+            "label": "Официальная документация ↗"
+          }
+        ],
+        "scope": "standard-client-without-corporate-solution",
+        "profileRoute": "#competitor/osnovanie"
+      },
+      {
+        "status": "available",
+        "description": "Заявки на выпуск и продление, просмотр сертификатов и сроков, самостоятельная заявка на отзыв с дальнейшей обработкой УЦ.",
+        "comparisonNote": "Заявки на выпуск и продление, сертификаты, заявление на отзыв.",
+        "checkedAt": "2026-11-02",
+        "sources": [
+          {
+            "href": "https://saby.ru/help/ep/kep/order",
+            "label": "Официальная документация ↗"
+          },
+          {
+            "href": "https://saby.ru/help/ep/kep/del",
+            "label": "Официальная документация ↗"
+          }
+        ],
+        "scope": "standard-client-without-corporate-solution",
+        "profileRoute": "#competitor/tenzor"
+      },
+      {
+        "status": "available",
+        "description": "Список действующих и истёкших сертификатов, предупреждения о сроках и переход к выпуску или перевыпуску через Мастер выпуска. Самостоятельный отзыв в обычном кабинете не подтверждён.",
+        "sources": [
+          {
+            "href": "https://lk.taxcom.ru/Content/Instruct/5__aboncert_list_export__.htm",
+            "label": "Официальная документация ↗"
+          },
+          {
+            "href": "https://lk.taxcom.ru/Content/Instruct/2_1_1_4___priv_cert_________print.htm",
+            "label": "Официальная документация ↗"
+          }
+        ],
+        "comparisonNote": "Сертификаты, сроки действия и переход к выпуску или перевыпуску.",
+        "checkedAt": "2026-11-02",
+        "scope": "standard-client-without-corporate-solution",
+        "profileRoute": "#competitor/taxcom"
+      },
+      {
+        "status": "available",
+        "description": "Обычный кабинет Астрал Подписи: оформление заявления, получение, установка и проверка сертификата, онлайн-продление при выполнении условий. Для отзыва инструкция предусматривает заявление в обслуживающую организацию или по электронной почте. Функции администратора КЦР сюда не относятся.",
+        "sources": [
+          {
+            "href": "https://astral.ru/help/astral-podpis/",
+            "label": "Личный кабинет Астрал Подписи ↗"
+          },
+          {
+            "href": "https://astral.ru/products/astral-et/",
+            "label": "Онлайн-выпуск и продление ↗"
+          }
+        ],
+        "comparisonNote": "Заявление, получение и проверка сертификата; онлайн-продление с условиями.",
+        "checkedAt": "2026-11-02",
+        "scope": "standard-client-without-corporate-solution",
+        "profileRoute": "#competitor/astral"
+      }
+    ],
+    [
+      {
+        "status": "conditional",
+        "description": "При действующей КЭП либо КЭП Госключа; заявление и запрос подписываются электронно, данные проходят проверку.",
+        "comparisonNote": "При действующей КЭП либо КЭП Госключа; заявление и запрос подписываются электронно, данные проходят проверку.",
+        "sources": [
+          {
+            "href": "https://support.kontur.ru/ca/38743-vypusk_novogo_sertifikata_kep",
+            "label": "Получение КЭП ↗"
+          }
+        ],
+        "checkedAt": "2026-11-02",
+        "profileRoute": "#kontur"
+      },
+      {
+        "status": "conditional",
+        "description": "По биометрии, без действующей КЭП. Нужны подтверждённая биометрия в Единой биометрической системе (ЕБС) и учётная запись Госуслуг.",
+        "comparisonNote": "По биометрии, без действующей КЭП. Нужны подтверждённая биометрия в ЕБС и учётная запись Госуслуг.",
+        "sources": [
+          {
+            "href": "https://uc-osnovanie.ru/longread/",
+            "label": "Получение КЭП ↗"
+          }
+        ],
+        "checkedAt": "2026-11-02",
+        "profileRoute": "#competitor/osnovanie"
+      },
+      {
+        "status": "conditional",
+        "description": "По биометрии либо действующей КЭП, в том числе другого УЦ. После идентификации заявку проверяет сотрудник УЦ.",
+        "comparisonNote": "По биометрии либо действующей КЭП, в том числе другого УЦ. После идентификации заявку проверяет сотрудник УЦ.",
+        "sources": [
+          {
+            "href": "https://saby.ru/help/ep/kep/order/biometr",
+            "label": "Получение КЭП ↗"
+          },
+          {
+            "href": "https://saby.ru/help/ep/kep/order",
+            "label": "Способы получения КЭП ↗"
+          }
+        ],
+        "checkedAt": "2026-11-02",
+        "profileRoute": "#competitor/tenzor"
+      },
+      {
+        "status": "unconfirmed",
+        "description": "Дистанционный выпуск новой КЭП не установлен; подтверждён онлайн-перевыпуск.",
+        "comparisonNote": "Дистанционный выпуск новой КЭП не установлен; подтверждён онлайн-перевыпуск.",
+        "sources": [
+          {
+            "href": "https://taxcom.ru/centr/obn-el-pdps/",
+            "label": "Получение КЭП ↗"
+          }
+        ],
+        "checkedAt": "2026-11-02",
+        "profileRoute": "#competitor/taxcom"
+      },
+      {
+        "status": "conditional",
+        "description": "При действующей КЭП либо КЭП Госключа; заявление оформляется в Астрал Подписи.",
+        "comparisonNote": "При действующей КЭП либо КЭП Госключа; заявление оформляется в Астрал Подписи.",
+        "sources": [
+          {
+            "href": "https://astral.ru/products/astral-et/",
+            "label": "Получение КЭП ↗"
+          }
+        ],
+        "checkedAt": "2026-11-02",
+        "profileRoute": "#competitor/astral"
+      }
+    ],
+    [
+      {
+        "status": "conditional",
+        "description": "В личном кабинете с действующей КЭП либо Госключом и успешной проверкой данных.",
+        "comparisonNote": "В личном кабинете с действующей КЭП либо Госключом и успешной проверкой данных.",
+        "sources": [
+          {
+            "href": "https://support.kontur.ru/ca/38744-obnovlenie_sertifikata_kep",
+            "label": "Продление КЭП ↗"
+          }
+        ],
+        "checkedAt": "2026-11-02",
+        "profileRoute": "#kontur"
+      },
+      {
+        "status": "conditional",
+        "description": "Удалённо до окончания действия ЭП; заявление подписывается действующей подписью.",
+        "comparisonNote": "Удалённо до окончания действия ЭП; заявление подписывается действующей подписью.",
+        "sources": [
+          {
+            "href": "https://uc-osnovanie.ru/longread/",
+            "label": "Продление КЭП ↗"
+          }
+        ],
+        "checkedAt": "2026-11-02",
+        "profileRoute": "#competitor/osnovanie"
+      },
+      {
+        "status": "conditional",
+        "description": "До окончания действия КЭП; в Saby или на сайте УЦ. Мобильная КЭП — через приложение.",
+        "comparisonNote": "До окончания действия КЭП; в Saby или на сайте УЦ. Мобильная КЭП — через приложение.",
+        "sources": [
+          {
+            "href": "https://saby.ru/help/ep/kep/prolong",
+            "label": "Продление КЭП ↗"
+          }
+        ],
+        "checkedAt": "2026-11-02",
+        "profileRoute": "#competitor/tenzor"
+      },
+      {
+        "status": "conditional",
+        "description": "Через Мастер выпуска; для описанного сценария отчётности — при неизменных реквизитах.",
+        "comparisonNote": "Через Мастер выпуска; для описанного сценария отчётности — при неизменных реквизитах.",
+        "sources": [
+          {
+            "href": "https://taxcom.ru/centr/obn-el-pdps/",
+            "label": "Продление КЭП ↗"
+          }
+        ],
+        "checkedAt": "2026-11-02",
+        "profileRoute": "#competitor/taxcom"
+      },
+      {
+        "status": "conditional",
+        "description": "Онлайн с действующей КЭП либо КЭП Госключа.",
+        "comparisonNote": "Онлайн с действующей КЭП либо КЭП Госключа.",
+        "sources": [
+          {
+            "href": "https://astral.ru/products/astral-et/",
+            "label": "Продление КЭП ↗"
+          }
+        ],
+        "checkedAt": "2026-11-02",
+        "profileRoute": "#competitor/astral"
+      }
+    ],
+    [
+      {
+        "description": "Ключ на смартфоне; Диадок, регистрация бизнеса Контур.Банка и «Электронная сделка».",
+        "comparisonNote": "Ключ на смартфоне; Диадок, регистрация бизнеса Контур.Банка и «Электронная сделка».",
+        "checkedAt": "2026-11-02",
+        "sources": [
+          {
+            "href": "https://ca.kontur.ru/ep-na-mobilnom-telefone",
+            "label": "Официальная документация ↗"
+          }
+        ],
+        "status": "conditional",
+        "solutionName": "Контур.Подпись",
+        "profileRoute": "#kontur"
+      },
+      {
+        "description": "Подтверждена работа с внешним носителем; КЭП без токена не установлена.",
+        "comparisonNote": "Подтверждена работа с внешним носителем; КЭП без токена не установлена.",
+        "checkedAt": "2026-11-02",
+        "sources": [
+          {
+            "href": "https://uc-osnovanie.ru/docs/Rukovodstvo_Moj_klyuch_V_00.02.pdf",
+            "label": "Официальная документация ↗"
+          }
+        ],
+        "status": "unconfirmed",
+        "solutionName": "Мой ключ",
+        "profileRoute": "#competitor/osnovanie"
+      },
+      {
+        "description": "Для сотрудников: ключ в смартфоне, выпущенная на телефон КЭП используется в Saby.",
+        "comparisonNote": "Для сотрудников: ключ в смартфоне, выпущенная на телефон КЭП используется в Saby.",
+        "checkedAt": "2026-11-02",
+        "sources": [
+          {
+            "href": "https://saby.ru/help/ep/mep",
+            "label": "Официальная документация ↗"
+          }
+        ],
+        "status": "conditional",
+        "solutionName": "Saby",
+        "profileRoute": "#competitor/tenzor"
+      },
+      {
+        "description": "КЭП с ключом на смартфоне без токена не подтверждена. Такском-Ручка отдельно поддерживает КЭП с ключом на компьютере и облачную НЭП; это другие сценарии, не доказательство мобильной КЭП.",
+        "comparisonNote": "КЭП с ключом на смартфоне не подтверждена. КЭП на компьютере и облачная НЭП — другие сценарии.",
+        "checkedAt": "2026-11-02",
+        "sources": [
+          {
+            "href": "https://taxcom.ru/support/mobilniy-fayler/",
+            "label": "Официальная документация ↗"
+          },
+          {
+            "href": "https://taxcom.ru/support/etoken/",
+            "label": "Официальная документация ↗"
+          },
+          {
+            "href": "https://taxcom.ru/upload/instructions/t-sign_rukovodstvo_polzovatelja_v1_2.pdf",
+            "label": "Сценарии Такском-Ручки ↗"
+          }
+        ],
+        "status": "unconfirmed",
+        "solutionName": "",
+        "profileRoute": "#competitor/taxcom"
+      },
+      {
+        "description": "КЭП без токена не установлена; мобильная УНЭП — отдельный сценарий.",
+        "comparisonNote": "КЭП без токена не установлена; мобильная УНЭП — отдельный сценарий.",
+        "checkedAt": "2026-11-02",
+        "sources": [
+          {
+            "href": "https://platform.astral.ru/news",
+            "label": "Официальная документация ↗"
+          }
+        ],
+        "status": "unconfirmed",
+        "solutionName": "",
+        "profileRoute": "#competitor/astral"
+      }
+    ],
+    [
+      {
+        "description": "Подписание в Диадоке и Логистике; ключ на токене. Нужен смартфон с NFC.",
+        "comparisonNote": "Подписание в Диадоке и Логистике; ключ на токене. Нужен смартфон с NFC.",
+        "checkedAt": "2026-11-02",
+        "sources": [
+          {
+            "href": "https://ca.kontur.ru/ep-na-mobilnom-telefone",
+            "label": "Официальная документация ↗"
+          }
+        ],
+        "status": "conditional",
+        "solutionName": "Контур.Подпись + Рутокен ЭЦП 3.0 NFC",
+        "profileRoute": "#kontur"
+      },
+      {
+        "description": "Подписание с NFC-токеном на Android 7+; устройство должно поддерживать NFC.",
+        "comparisonNote": "Подписание с NFC-токеном на Android 7+; устройство должно поддерживать NFC.",
+        "checkedAt": "2026-11-02",
+        "sources": [
+          {
+            "href": "https://uc-osnovanie.ru/docs/Rukovodstvo_Moj_klyuch_V_00.02.pdf",
+            "label": "Официальная документация ↗"
+          },
+          {
+            "href": "https://www.rutoken.ru/partners/tech/osnovanie.html",
+            "label": "Официальная документация ↗"
+          }
+        ],
+        "status": "conditional",
+        "solutionName": "Мой ключ",
+        "profileRoute": "#competitor/osnovanie"
+      },
+      {
+        "description": "Подключение имеющейся подписи к телефону; для руководителей и ИП — основной мобильный вариант.",
+        "comparisonNote": "Подключение имеющейся подписи к телефону; для руководителей и ИП — основной мобильный вариант.",
+        "checkedAt": "2026-11-02",
+        "sources": [
+          {
+            "href": "https://saby.ru/help/ep/mep/nfc",
+            "label": "Официальная документация ↗"
+          },
+          {
+            "href": "https://saby.ru/help/ep/mep",
+            "label": "Официальная документация ↗"
+          }
+        ],
+        "status": "conditional",
+        "solutionName": "Saby + Рутокен NFC",
+        "profileRoute": "#competitor/tenzor"
+      },
+      {
+        "description": "Нужны NFC и ключ в формате ФКН; среди приложений Такскома подтверждён Файлер.",
+        "comparisonNote": "Нужны NFC и ключ в формате ФКН; среди приложений Такскома подтверждён Файлер.",
+        "checkedAt": "2026-11-02",
+        "sources": [
+          {
+            "href": "https://taxcom.ru/support/etoken/",
+            "label": "Официальная документация ↗"
+          }
+        ],
+        "status": "conditional",
+        "solutionName": "Такском-Файлер + Рутокен ЭЦП 3.0 NFC",
+        "profileRoute": "#competitor/taxcom"
+      },
+      {
+        "description": "Носитель продаётся; приложение и сценарий мобильного подписания КЭП Астрала не установлены.",
+        "comparisonNote": "Носитель продаётся; приложение и сценарий мобильного подписания КЭП Астрала не установлены.",
+        "checkedAt": "2026-11-02",
+        "sources": [
+          {
+            "href": "https://astral.ru/products/rutoken-etsp-3-0/",
+            "label": "Официальная документация ↗"
+          }
+        ],
+        "status": "unconfirmed",
+        "solutionName": "Рутокен ЭЦП 3.0 NFC",
+        "profileRoute": "#competitor/astral"
+      }
+    ],
+    [
+      {
+        "status": "available",
+        "solutionName": "Корпоративный центр регистрации (КЦР)",
+        "description": "Массовый выпуск КЭП и НЭП сотрудникам на рабочих местах, управление заявками, контроль сроков, перевыпуск и отзыв сертификатов через корпоративных администраторов.",
+        "sources": [
+          {
+            "label": "Корпоративный выпуск сертификатов ↗",
+            "href": "https://ca.kontur.ru/korporativnim-klientam/vipusk"
+          }
+        ],
+        "comparisonNote": "Массовый выпуск, контроль сроков, обновление и отзыв через администраторов.",
+        "profileRoute": "#kontur"
+      },
+      {
+        "status": "available",
+        "value": "КЦР",
+        "solutionName": "КЦР",
+        "title": "Массовый выпуск и управление сертификатами",
+        "description": "Массовый выпуск КЭП и НЭП сотрудникам с получением сертификатов на рабочих местах.",
+        "comparisonNote": "Массовый выпуск КЭП и НЭП на рабочих местах.",
+        "checkedAt": "2026-11-02",
+        "sources": [
+          {
+            "href": "https://uc-osnovanie.ru/uslugi/poluchit-ep/korporativnym-klientam/",
+            "label": "Официальная документация ↗"
+          }
+        ],
+        "profileRoute": "#competitor/osnovanie"
+      },
+      {
+        "status": "available",
+        "solutionName": "Корпоративный УЦ Saby",
+        "description": "Выпуск, продление и отзыв КЭП и НЭП через администраторов организации на инфраструктуре УЦ Тензора.",
+        "comparisonNote": "Выпуск, продление и отзыв ЭП через администраторов.",
+        "checkedAt": "2026-11-02",
+        "sources": [
+          {
+            "href": "https://saby.ru/help/ep/kuc",
+            "label": "Официальная документация ↗"
+          }
+        ],
+        "profileRoute": "#competitor/tenzor"
+      },
+      {
+        "status": "available",
+        "solutionName": "ТУС",
+        "description": "Выпуск сотрудникам, учёт сертификатов, контроль сроков и отзыв. ТУС рекомендован компаниям от 50 сотрудников; обязательный минимум подключения не подтверждён.",
+        "sources": [
+          {
+            "href": "https://taxcom.ru/centr/upravlenie-elektronnymi-podpisyami/",
+            "label": "Официальная документация ↗"
+          },
+          {
+            "href": "https://taxcom.ru/centr/korporativnye-resheniya-taxcom/",
+            "label": "Официальная документация ↗"
+          }
+        ],
+        "comparisonNote": "Выпуск, учёт и отзыв ЭП; рекомендован компаниям от 50 сотрудников.",
+        "checkedAt": "2026-11-02",
+        "profileRoute": "#competitor/taxcom"
+      },
+      {
+        "status": "available",
+        "solutionName": "Корпоративный центр регистрации (КЦР)",
+        "description": "Выпуск КЭП и НЭП внутри компании, единый учёт, контроль сроков и отзыв сертификатов через КЦР.",
+        "sources": [
+          {
+            "href": "https://astral.ru/products/kcr/",
+            "label": "Официальная документация ↗"
+          }
+        ],
+        "comparisonNote": "Выпуск внутри компании, учёт, сроки и отзыв сертификатов.",
+        "checkedAt": "2026-11-02",
+        "profileRoute": "#competitor/astral"
+      }
+    ],
+    [
+      {
+        "status": "available",
+        "description": "API КЦР автоматизирует создание заявок на КЭП из корпоративных систем, отслеживание статусов, обновление и отзыв сертификатов. API Контур.Доверенности — операции с МЧД.",
+        "sources": [
+          {
+            "label": "API КЦР ↗",
+            "href": "https://ca.kontur.ru/korporativnim-klientam/api"
+          },
+          {
+            "label": "API Контур.Доверенности ↗",
+            "href": "https://kontur.ru/mchd/api"
+          }
+        ],
+        "comparisonNote": "API КЦР — сертификаты; API Контур.Доверенности — МЧД.",
+        "profileRoute": "#kontur"
+      },
+      {
+        "status": "available",
+        "value": "API и интеграции",
+        "description": "Интеграция КЦР с системами организации для автоматизации выпуска, обновления и отзыва ЭП.",
+        "comparisonNote": "Выпуск, обновление и отзыв ЭП из корпоративных систем.",
+        "checkedAt": "2026-11-02",
+        "sources": [
+          {
+            "href": "https://uc-osnovanie.ru/uslugi/poluchit-ep/korporativnym-klientam/",
+            "label": "Официальная документация ↗"
+          }
+        ],
+        "solutionName": "API КЦР",
+        "profileRoute": "#competitor/osnovanie"
+      },
+      {
+        "status": "available",
+        "solutionName": "API SabyTrust и МЧД",
+        "description": "API SabyTrust формирует заявки на КЭП и требует тарифа «Корпоративный УЦ». Регистрация, получение и отзыв МЧД доступны отдельными методами API ЭДО; условия SabyTrust не переносятся автоматически на эти методы.",
+        "comparisonNote": "SabyTrust — заявки на КЭП; операции с МЧД — отдельные методы API.",
+        "checkedAt": "2026-11-02",
+        "sources": [
+          {
+            "href": "https://saby.ru/help/integration/api/trust",
+            "label": "Официальная документация ↗"
+          },
+          {
+            "href": "https://saby.ru/help/integration/api/powers",
+            "label": "Официальная документация ↗"
+          }
+        ],
+        "profileRoute": "#competitor/tenzor"
+      },
+      {
+        "status": "available",
+        "solutionName": "API УЦ",
+        "description": "Интеграция выпуска и управления ЭП с корпоративной системой. API УЦ рекомендован компаниям от 200 сотрудников с кастомизированной учётной системой; обязательный минимум подключения не установлен.",
+        "sources": [
+          {
+            "href": "https://taxcom.ru/centr/korporativnye-resheniya-taxcom/",
+            "label": "Официальная документация ↗"
+          }
+        ],
+        "comparisonNote": "Интеграция с корпоративной системой; рекомендован компаниям от 200 сотрудников.",
+        "checkedAt": "2026-11-02",
+        "profileRoute": "#competitor/taxcom"
+      },
+      {
+        "status": "available",
+        "solutionName": "API Астрал.Платформы",
+        "description": "API Астрал.Платформы для заявок на УКЭП и интеграции подписания. Подтверждена блокировка сертификата; полный набор методов требует документации. Операции с МЧД доступны через отдельный API.",
+        "sources": [
+          {
+            "href": "https://platform.astral.ru/service/signingDocuments",
+            "label": "Официальная документация ↗"
+          },
+          {
+            "href": "https://platform.astral.ru/service/dov",
+            "label": "Официальная документация ↗"
+          }
+        ],
+        "comparisonNote": "Заявки на УКЭП и интеграция подписания; отдельный API МЧД.",
+        "checkedAt": "2026-11-02",
+        "profileRoute": "#competitor/astral"
+      }
+    ],
+    [
+      {
+        "status": "available",
+        "solutionName": "Контур.Доверенность",
+        "description": "Создание, подписание, регистрация, отзыв и проверка МЧД. В КЦР контроль доверенностей и полномочий доступен на тарифе «Корпоративный +» или с модификатором «Управление МЧД».",
+        "sources": [
+          {
+            "label": "Возможности Контур.Доверенности ↗",
+            "href": "https://support.kontur.ru/mchd/38893-vozmozhnosti_mchd"
+          },
+          {
+            "label": "Условия функций МЧД в КЦР ↗",
+            "href": "https://ca.kontur.ru/korporativnim-klientam"
+          }
+        ],
+        "comparisonNote": "Создание, регистрация и отзыв; контроль полномочий в КЦР зависит от тарифа.",
+        "profileRoute": "#kontur"
+      },
+      {
+        "status": "available",
+        "value": "Основание.МЧД",
+        "solutionName": "Основание.МЧД",
+        "title": "МЧД и полномочия",
+        "description": "УЦ заявлял сервис оформления и управления «Основание.МЧД». Текущая доступность интерфейса и подробный состав операций не проверены; официальный анонс относится к 2024 году.",
+        "comparisonNote": "Сервис заявлен УЦ; текущая доступность и состав операций требуют уточнения.",
+        "checkedAt": "2026-11-02",
+        "sources": [
+          {
+            "href": "https://t.me/ucosnovanie/797",
+            "label": "Официальная документация ↗"
+          }
+        ],
+        "verificationScope": "official-announcement-2024; current-interface-unverified",
+        "profileRoute": "#competitor/osnovanie"
+      },
+      {
+        "status": "available",
+        "solutionName": "Saby МЧД",
+        "description": "Создание, регистрация, проверка, передоверие, отзыв и реестр МЧД.",
+        "comparisonNote": "Создание, регистрация, проверка, передоверие и отзыв МЧД.",
+        "checkedAt": "2026-11-02",
+        "sources": [
+          {
+            "href": "https://saby.ru/help/ep/mchd",
+            "label": "Официальная документация ↗"
+          },
+          {
+            "href": "https://saby.ru/edo/mchd",
+            "label": "Официальная документация ↗"
+          }
+        ],
+        "profileRoute": "#competitor/tenzor"
+      },
+      {
+        "status": "available",
+        "solutionName": "Управление доверенностями",
+        "description": "Создание, подписание, регистрация, отзыв и хранение МЧД, контроль сроков и статусов.",
+        "sources": [
+          {
+            "href": "https://taxcom.ru/baza-znaniy/elektronnaya-podpis/video/takskom-upravlenie-doverennostyami/",
+            "label": "Официальная документация ↗"
+          }
+        ],
+        "comparisonNote": "Создание, регистрация, отзыв и контроль статусов МЧД.",
+        "checkedAt": "2026-11-02",
+        "profileRoute": "#competitor/taxcom"
+      },
+      {
+        "status": "available",
+        "solutionName": "Астрал Доверенность",
+        "description": "Создание, подписание, регистрация и отзыв МЧД, контроль сроков и статусов, выбор полномочий. Автоматическая проверка полномочий подписанта отдельно подтверждена для API, но не для этого веб-интерфейса.",
+        "sources": [
+          {
+            "href": "https://astral.ru/products/astral-doverennost/",
+            "label": "Официальная документация ↗"
+          }
+        ],
+        "comparisonNote": "Создание, регистрация и отзыв МЧД; сроки, статусы и выбор полномочий.",
+        "checkedAt": "2026-11-02",
+        "profileRoute": "#competitor/astral"
+      }
+    ]
+  ]
+}

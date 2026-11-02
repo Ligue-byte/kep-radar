@@ -1,0 +1,78 @@
+.preview-marker { font-size: 13px; color: var(--muted); }
+.preview-context { padding: 38px 0 30px; }
+.preview-context h1 { max-width: 920px; font-size: 34px; line-height: 1.12; margin-bottom: 14px; }
+.preview-context > p:not(.eyebrow) { max-width: 850px; font-size: 16px; margin-bottom: 9px; }
+.preview-context > span { color: var(--muted); font-size: 13px; }
+.period-preview { padding-top: 38px; }
+.period-preview h2 { margin-bottom: 24px; }
+.period-panel { padding: 22px 24px; background: var(--soft); border: 1px solid var(--line); border-radius: 7px; }
+.period-controls { display: flex; flex-wrap: wrap; align-items: end; gap: 16px 28px; }
+.period-field { display: flex; flex-direction: column; gap: 7px; font-size: 12px; font-weight: 600; color: var(--muted); }
+.period-field select { min-height: 40px; min-width: 100px; border: 1px solid #cbd4da; border-radius: 5px; padding: 8px 28px 8px 11px; background: white; color: var(--navy); font: inherit; font-size: 14px; font-weight: 600; }
+.period-field.compare-mode select { min-width: 238px; }
+.period-quarters { margin: 0; padding: 0; border: 0; }
+.period-quarters legend { margin-bottom: 7px; color: var(--muted); font-size: 12px; font-weight: 600; }
+.quarter-buttons { display: flex; gap: 6px; }
+.quarter-buttons button { min-width: 48px; min-height: 40px; padding: 8px 13px; border: 1px solid #cbd4da; border-radius: 5px; color: var(--navy); background: white; cursor: pointer; font: inherit; font-size: 14px; font-weight: 600; }
+.quarter-buttons button[aria-pressed="true"] { background: var(--navy); border-color: var(--navy); color: white; }
+.quarter-buttons button:disabled { background: #eef0f2; color: #949ca4; border-color: #dce1e5; cursor: not-allowed; }
+.quarter-buttons button:not(:disabled):hover { border-color: var(--orange); }
+.period-reset { margin: 0 0 10px auto; border: 0; background: transparent; color: var(--muted); font: inherit; font-size: 13px; cursor: pointer; text-decoration: underline; text-underline-offset: 3px; }
+.manual-comparison { border-top: 1px solid var(--line); margin-top: 18px; padding-top: 18px; }
+.period-caption { margin: 16px 0 0; color: var(--navy); font-size: 14px; }
+.period-caption span { color: var(--muted); }
+.period-alert { margin: 12px 0 0; color: var(--navy); font-size: 13px; }
+.period-error { border-left: 3px solid var(--orange); padding-left: 12px; }
+.period-summary { display: grid; grid-template-columns: repeat(3,1fr); margin: 24px 0; border-bottom: 1px solid var(--line); padding-bottom: 20px; gap: 20px; }
+.period-summary article + article { border-left: 1px solid var(--line); padding-left: 24px; }
+.period-summary p { color: var(--muted); font-size: 12px; margin: 0 0 7px; }
+.period-summary strong { display: block; color: var(--navy); font-size: 27px; line-height: 1.15; letter-spacing: -.035em; }
+.period-summary small { display: block; margin-top: 6px; color: var(--muted); font-size: 12px; }
+.period-preview .ranking-head { margin-bottom: 13px; flex-wrap: wrap; }
+.period-preview .ranking-tabs button { padding: 8px 15px; }
+.period-preview .ranking-actions { margin-left: auto; }
+.period-table-scroll { overflow-x: auto; }
+.period-table { table-layout: fixed; width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; }
+.period-table th { font-size: 11px; font-weight: 600; color: var(--muted); padding: 8px 8px 11px; vertical-align: bottom; line-height: 1.35; }
+.period-table td { font-size: 13px; font-weight: 400; padding: 9px 8px; border-top: 1px solid var(--line); vertical-align: middle; color: var(--navy); line-height: 1.3; }
+.period-table th, .period-table td { text-align: right; }
+.period-table th:first-child, .period-table td:first-child { width: 4%; text-align: left; color: var(--muted); }
+.period-table th:nth-child(2), .period-table td:nth-child(2) { width: 29%; text-align: left; }
+.period-table td:nth-child(2) { font-size: 14px; }
+.period-table th:nth-child(3), .period-table th:nth-child(4) { width: 16%; }
+.period-table th:nth-child(5) { width: 11%; }
+.period-table th:last-child { width: 24%; }
+.period-table tr.is-kontur td:nth-child(2) { font-weight: 700; color: var(--orange); }
+.period-table tr.is-total td { font-weight: 700; border-top: 2px solid var(--line); padding-top: 13px; }
+.period-table .delta { display: flex; justify-content: flex-end; align-items: baseline; gap: 12px; }
+.period-table .delta b { font-weight: inherit; min-width: 60px; }
+.period-table .delta small { color: var(--muted); font-size: 11px; min-width: 65px; }
+.period-table .positive { color: var(--green); }
+.period-table small.missing { display: block; color: var(--muted); font-size: 11px; margin-top: 2px; }
+.period-source-note { color: var(--muted); font-size: 12px; margin: 14px 0 0; line-height: 1.5; }
+.period-method { margin-top: 25px; border-top: 1px solid var(--line); padding-top: 18px; color: var(--muted); font-size: 13px; }
+.period-method summary { color: var(--navy); cursor: pointer; font-weight: 600; }
+.period-method ul { padding-left: 20px; }
+.period-method li { margin: 9px 0; }
+.period-method a { text-underline-offset: 3px; }
+.export-hint { margin: 0; color: var(--muted); font-size: 12px; }
+.ranking-download:disabled { opacity: .5; cursor: not-allowed; }
+button:focus-visible,select:focus-visible,a:focus-visible,summary:focus-visible { outline: 2px solid var(--orange); outline-offset: 3px; }
+@media(max-width:760px) {
+  .topbar { min-height: 64px; padding: 0 20px; gap: 10px; }
+  .logo { font-size: 18px; }.preview-marker { font-size: 11px; }
+  main { padding-left: 20px; padding-right: 20px; }
+  .preview-context h1 { font-size: 27px; }.preview-context { padding-top: 26px; }
+  .period-panel { padding: 17px 15px; }.period-controls { gap: 15px 20px; }
+  .period-field.compare-mode { width: 100%; }.period-field.compare-mode select { width: 100%; min-width: 0; }
+  .period-reset { margin: 0; align-self: center; }
+  .period-summary { gap: 15px; }.period-summary strong { font-size: 23px; }
+  .period-summary article + article { padding-left: 14px; }
+  .period-preview .ranking-actions { width: 100%; justify-content: space-between; margin-top: 6px; }
+  .period-table { min-width: 740px; }.period-caption { font-size: 13px; }
+}
+@media(max-width:440px) {
+  .period-summary { grid-template-columns: 1fr; gap: 14px; }
+  .period-summary article + article { border-left: 0; padding-left: 0; border-top: 1px solid var(--line); padding-top: 14px; }
+  .period-preview .ranking-tabs { width: 100%; }.period-preview .ranking-tabs button { flex: 1; padding: 8px 10px; font-size: 12px; }
+}

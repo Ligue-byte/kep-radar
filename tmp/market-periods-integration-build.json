@@ -1,0 +1,22 @@
+{
+  "stage": "C:\\Users\\ligue\\Documents\\GitHub\\kep-radar\\tmp\\market-periods-build-ESjMNf",
+  "artifacts": [
+    "Рынок УЦ — просмотр.html",
+    "Сравнение УЦ — просмотр.html",
+    "УЦ Калуга Астрал — просмотр.html",
+    "УЦ Контур — просмотр.html",
+    "УЦ Основание — просмотр.html",
+    "УЦ Такском — просмотр.html",
+    "УЦ Тензор — просмотр.html"
+  ],
+  "exporters": [
+    "export-astral-standalone.mjs",
+    "export-comparison-standalone.mjs",
+    "export-competitor-standalone.mjs",
+    "export-kontur-standalone.mjs",
+    "export-standalone.mjs",
+    "export-taxcom-standalone.mjs",
+    "export-tenzor-standalone.mjs"
+  ],
+  "standaloneSmokeChecks": 7
+}

@@ -1,0 +1,10 @@
+import {readFile,writeFile} from 'node:fs/promises';
+const path='tmp/market-periods-simple-preview/app.js';
+let source=await readFile(path,'utf8');
+source=source.replace("${open?'⌄':'›'}",'${periodChevron}');
+source=source.replace('>Динамика<span>','>Динамика · <span>');
+source=source.replace('>${pe(r.name)}</td>','>${periodPlayerName(r,v)}</td>');
+await writeFile(path,source);
+await writeFile('tmp/market-periods-simple-preview/selector.js',source.slice(source.indexOf('let periodPickerOpen')));
+const checks='tmp/market-periods-simple-preview/verify.mjs';
+await writeFile(checks,(await readFile(checks,'utf8')).replace('/Динамика<span>','/Динамика · <span>'));

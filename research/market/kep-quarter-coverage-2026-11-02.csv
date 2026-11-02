@@ -1,0 +1,8 @@
+﻿year,quarter,marketTotal,method,seriesId,approximate
+2025,1,3900000,source,kep-2025-q1,True
+2025,2,4400000,difference,kep-2025-q2,True
+2025,3,4900000,difference,kep-2025-q3,True
+2025,4,5100000,difference,kep-2025-q4,True
+2026,1,4700000,source,kep-2026-q1,True
+2026,2,5210000,difference,kep-2026-q2,True
+2026,3,6010000,difference,kep-2026-q3,True

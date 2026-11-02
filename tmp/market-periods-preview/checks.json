@@ -1,0 +1,11 @@
+{
+  "periodSliceCombinations": 42,
+  "missingValuesPreserved": true,
+  "halfYearAnchor": true,
+  "juneXlsxPriority": true,
+  "customComparisonDurationGuard": true,
+  "previousQuarter": true,
+  "xlsxBytes": 166239,
+  "browserDesktopObserved": true,
+  "browserPreviousQuarterObserved": true
+}

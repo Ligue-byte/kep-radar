@@ -1,0 +1,25 @@
+﻿month,status,seriesId,note
+2025-01,source_transcribed,kep-2025-01,
+2025-02,source_transcribed,kep-2025-02,
+2025-03,source_transcribed,kep-2025-03,
+2025-04,source_transcribed,kep-2025-04,
+2025-05,source_transcribed,kep-2025-05,
+2025-06,calculated_from_half_year_priority,kep-2025-06-derived,По согласованному правилу: полугодие минус январь–май. Приблизительный расчёт; месячная подпись полугодового слайда не используется как опорное значение.
+2025-07,source_transcribed,kep-2025-07,
+2025-08,source_transcribed,kep-2025-08,
+2025-09,source_transcribed,kep-2025-09,"Строки игроков прочитаны; месячный итог рынка имеет конфликт подписи, есть расчётная альтернатива."
+2025-10,source_transcribed,kep-2025-10,
+2025-11,calculated_approximate,kep-2025-11-derived,"Числа скрыты автором; рассчитано по годовому, декабрьскому и октябрьскому итогам."
+2025-12,source_transcribed,kep-2025-12,
+2026-01,source_transcribed,kep-2026-01,
+2026-02,market_source_player_values_partial_calculation,kep-2026-02,Месячные строки игроков рассчитываются только при наличии обоих исходных значений.
+2026-03,source_transcribed,kep-2026-03,
+2026-04,source_transcribed,kep-2026-04,
+2026-05,source_transcribed,kep-2026-05,
+2026-06,calculated_from_half_year_priority,kep-2026-06-derived,По согласованному правилу: полугодие минус январь–май. Приблизительный расчёт; месячная подпись полугодового слайда не используется как опорное значение.
+2026-07,source_transcribed,kep-2026-07,Месячный итог рынка имеет неверную единицу; итог топ-10 конфликтует с суммой строк.
+2026-08,source_transcribed,kep-2026-08,
+2026-09,source_transcribed,kep-2026-09,
+2026-10,not_found_in_export_review,,Рейтинг за октябрь не найден при проверке экспорта по 2 ноября; это не нулевой выпуск.
+2026-11,current_incomplete_month,,
+2026-12,future_month,,

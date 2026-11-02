@@ -1,0 +1,20 @@
+{
+  "date": "2026-11-02",
+  "results": [
+    "Рынок УЦ — просмотр.html: all 50 matrix cells current",
+    "Сравнение УЦ — просмотр.html: all 50 matrix cells current",
+    "УЦ Контур — просмотр.html: all 50 matrix cells current",
+    "УЦ Основание — просмотр.html: all 50 matrix cells current",
+    "УЦ Тензор — просмотр.html: all 50 matrix cells current",
+    "УЦ Такском — просмотр.html: all 50 matrix cells current",
+    "УЦ Калуга Астрал — просмотр.html: all 50 matrix cells current",
+    "47 published price links open the correct selected role, tariff or addon",
+    "Tenzor tooltip source label, keyboard focus/Escape and base-offer deep link passed",
+    "Taxcom hover tooltip retains both clickable source links within viewport",
+    "768px tablet: all 50 cells, local scroll and page width passed",
+    "390px: Market navigation, local table scroll, price deep link, selected addon and tooltip bounds passed",
+    "Kontur and Osnovanie mobile catalogs have approved prices; no JavaScript page errors",
+    "Touch device: first tap opens tooltip, second tap closes it"
+  ],
+  "errors": []
+}

@@ -1,0 +1,186 @@
+{
+  "checkedAt": "2026-11-02",
+  "scope": "История КЭП: январь 2025 — сентябрь 2026; экспорт канала по 2 ноября 2026",
+  "status": "archive_downloaded_numeric_series_transcribed_with_open_source_issues",
+  "limitations": [
+    "Все числовые значения источника округлены. Для каждого расчётного периода сохранены входные наблюдения.",
+    "Топ-10 имеет разный состав по периодам. Отсутствующий игрок не считается нулём; у февраля 2026 нет месячных значений игроков на слайде.",
+    "Сохраняются конфликты подписей, скрытые автором значения ноября 2025 и противоречивые итоги июля 2026.",
+    "После февраля 2026 источник отдельно исключает АТЛАС-КАРТ из расчёта; сравнимость базы требует раскрытия.",
+    "Октябрь 2026 не найден среди отобранных рейтингов в экспорте по 2 ноября. Ноябрь ещё не завершён."
+  ],
+  "sources": [
+    {
+      "id": "telegram-3136",
+      "messageUrl": "https://t.me/ep_uc/3136",
+      "publishedAt": "2025-02-04T09:01:01",
+      "localImage": "research/market/telegram/ep_uc/photos/photo_1340@04-02-2025_09-01-01.jpg",
+      "status": "image_downloaded_visually_transcribed",
+      "sha256": "c8d460ad4bfb8b5c1847975b74fc156c6248af20e50afad183f71021be043cf9"
+    },
+    {
+      "id": "telegram-3185",
+      "messageUrl": "https://t.me/ep_uc/3185",
+      "publishedAt": "2025-03-04T10:00:06",
+      "localImage": "research/market/telegram/ep_uc/photos/photo_1358@04-03-2025_10-00-06.jpg",
+      "status": "image_downloaded_visually_transcribed",
+      "sha256": "b4bc1d08ee9728f849cb0eda214974f8f754c25f4747b03a2875f701d756976e"
+    },
+    {
+      "id": "telegram-3316",
+      "messageUrl": "https://t.me/ep_uc/3316",
+      "publishedAt": "2025-04-03T10:15:06",
+      "localImage": "research/market/telegram/ep_uc/photos/photo_1411@03-04-2025_10-15-06.jpg",
+      "status": "image_downloaded_visually_transcribed",
+      "sha256": "8b2aeed241e27ca5255dc901af64c33187bfa2ae29bef127490c6a232db05563"
+    },
+    {
+      "id": "telegram-3457",
+      "messageUrl": "https://t.me/ep_uc/3457",
+      "publishedAt": "2025-05-12T09:11:54",
+      "localImage": "research/market/telegram/ep_uc/photos/photo_1478@12-05-2025_09-11-54.jpg",
+      "status": "image_downloaded_visually_transcribed",
+      "sha256": "24666b05a3e9d1f1a3f92e9b5360302a478e4e0ca89747153004cc15e3c936f3"
+    },
+    {
+      "id": "telegram-3529",
+      "messageUrl": "https://t.me/ep_uc/3529",
+      "publishedAt": "2025-06-04T09:40:40",
+      "localImage": "research/market/telegram/ep_uc/photos/photo_1500@04-06-2025_09-40-40.jpg",
+      "status": "image_downloaded_visually_transcribed",
+      "sha256": "9e55508aa0a5471296751031539957530b220b96332e820943a3dd6d8588536f"
+    },
+    {
+      "id": "telegram-3827",
+      "messageUrl": "https://t.me/ep_uc/3827",
+      "publishedAt": "2025-08-04T09:55:18",
+      "localImage": "research/market/telegram/ep_uc/photos/photo_1613@04-08-2025_09-55-18.jpg",
+      "status": "image_downloaded_visually_transcribed",
+      "sha256": "9989f48f891b99f3cce4a5e485f90fc861f05b8c2da0fdc49ad49e7f04c2ef1b"
+    },
+    {
+      "id": "telegram-3959",
+      "messageUrl": "https://t.me/ep_uc/3959",
+      "publishedAt": "2025-09-04T09:56:08",
+      "localImage": "research/market/telegram/ep_uc/photos/photo_1664@04-09-2025_09-56-08.jpg",
+      "status": "image_downloaded_visually_transcribed",
+      "sha256": "e62f3a0ce85699b170fce8008d1434603d2dfa6b63d59caab2dac0baba513a9b"
+    },
+    {
+      "id": "telegram-4100",
+      "messageUrl": "https://t.me/ep_uc/4100",
+      "publishedAt": "2025-10-03T10:00:29",
+      "localImage": "research/market/telegram/ep_uc/photos/photo_1727@03-10-2025_10-00-29.jpg",
+      "status": "image_downloaded_visually_transcribed",
+      "sha256": "0e2abf9c63ae0c4a9ac6298bf79950a79baa75fc6c6110475491fb90ba5e0268"
+    },
+    {
+      "id": "telegram-4241",
+      "messageUrl": "https://t.me/ep_uc/4241",
+      "publishedAt": "2025-11-07T09:56:22",
+      "localImage": "research/market/telegram/ep_uc/photos/photo_1754@07-11-2025_09-56-22.jpg",
+      "status": "image_downloaded_visually_transcribed",
+      "sha256": "d5874f3fe0d9edb3849b7bc87e46c943bd975975ad4ed2b0716e421c0ea54393"
+    },
+    {
+      "id": "telegram-4571",
+      "messageUrl": "https://t.me/ep_uc/4571",
+      "publishedAt": "2026-02-05T10:00:49",
+      "localImage": "research/market/telegram/ep_uc/photos/photo_1870@05-02-2026_10-00-49.jpg",
+      "status": "image_downloaded_visually_transcribed",
+      "sha256": "3c18ab9d3206bbddf3e1d142616b8f44c7cf748aa0e58ecf6d454030bee607c1"
+    },
+    {
+      "id": "telegram-4697",
+      "messageUrl": "https://t.me/ep_uc/4697",
+      "publishedAt": "2026-03-05T10:21:36",
+      "localImage": "research/market/telegram/ep_uc/photos/photo_1950@05-03-2026_10-21-36.jpg",
+      "status": "image_downloaded_visually_transcribed",
+      "sha256": "7eecf51de83b60d05a10626fba9534548788ab3ad7893d94e3e246aa3f0647e4"
+    },
+    {
+      "id": "telegram-4850",
+      "messageUrl": "https://t.me/ep_uc/4850",
+      "publishedAt": "2026-04-07T10:18:16",
+      "localImage": "research/market/telegram/ep_uc/photos/photo_2040@07-04-2026_10-18-16.jpg",
+      "status": "image_downloaded_visually_transcribed",
+      "sha256": "27e757d0d16a0ff0e442e30942dbbaa441a7f2fb051d29d57275e44e949da4c0"
+    },
+    {
+      "id": "telegram-4478",
+      "messageUrl": "https://t.me/ep_uc/4478",
+      "publishedAt": "2026-01-13T10:00:53",
+      "localImage": "research/market/telegram/ep_uc/photos/photo_1824@13-01-2026_10-00-53.jpg",
+      "status": "image_downloaded_visually_transcribed",
+      "sha256": "a8aba035c385836ba29694b15b4376f4e7bb73837677ff7fc98e4d49cb1db31e"
+    },
+    {
+      "id": "telegram-4973",
+      "messageUrl": "https://t.me/ep_uc/4973",
+      "publishedAt": "2026-05-07T10:01:09",
+      "localImage": "research/market/telegram/ep_uc/photos/photo_2121@07-05-2026_10-01-09.jpg",
+      "status": "image_downloaded_visually_transcribed",
+      "sha256": "8b38fae2968dddb030590469cac5209500b3c80624a6265bf6c0ed962e518801"
+    },
+    {
+      "id": "telegram-5069",
+      "messageUrl": "https://t.me/ep_uc/5069",
+      "publishedAt": "2026-06-04T10:15:16",
+      "localImage": "research/market/telegram/ep_uc/photos/photo_2174@04-06-2026_10-15-16.jpg",
+      "status": "image_downloaded_visually_transcribed",
+      "sha256": "ef317cb5c7f77e03b60c14714ef9c74392ea2e21068a3d31e850be4e2d2c9256"
+    },
+    {
+      "id": "telegram-5340",
+      "messageUrl": "https://t.me/ep_uc/5340",
+      "publishedAt": "2026-08-06T10:25:11",
+      "localImage": "research/market/telegram/ep_uc/photos/photo_2297@06-08-2026_10-25-11.jpg",
+      "status": "image_downloaded_visually_transcribed",
+      "sha256": "bfbca39922bc6af4459a27db0be0aeaa1ea6623f9bc9dd73c1762c96ce9dabff"
+    },
+    {
+      "id": "telegram-5569",
+      "messageUrl": "https://t.me/ep_uc/5569",
+      "publishedAt": "2026-09-18T09:58:13",
+      "localImage": "research/market/telegram/ep_uc/photos/photo_2407@18-09-2026_09-58-13.jpg",
+      "status": "image_downloaded_visually_transcribed",
+      "sha256": "a73cdc02c3937fa08dc91b4e4f795616200315149f2e0500062c4c7d021612c2"
+    },
+    {
+      "id": "telegram-5686",
+      "messageUrl": "https://t.me/ep_uc/5686",
+      "publishedAt": "2026-10-09T09:59:56",
+      "localImage": "research/market/telegram/ep_uc/photos/photo_2474@09-10-2026_09-59-56.jpg",
+      "status": "image_downloaded_visually_transcribed",
+      "sha256": "ba7773a0df9b1b8a484c4d2a8ae4e5d682596aa7f9580e98d166a0a451ca948c"
+    },
+    {
+      "id": "telegram-5183",
+      "messageUrl": "https://t.me/ep_uc/5183",
+      "publishedAt": "2026-07-03T10:15:15",
+      "localImage": "research/market/telegram/ep_uc/photos/photo_2229@03-07-2026_10-15-15.jpg",
+      "status": "image_downloaded_visually_transcribed",
+      "sha256": "d5ec26c6b5ab64078cba617a310cb2642592217f7e910d9d0bc7343e2ca405a5"
+    },
+    {
+      "id": "telegram-3693",
+      "messageUrl": "https://t.me/ep_uc/3693",
+      "publishedAt": "2025-07-02T10:00:05",
+      "localImage": "research/market/telegram/ep_uc/photos/photo_1569@02-07-2025_10-00-05.jpg",
+      "status": "image_downloaded_visually_transcribed",
+      "sha256": "abcbe8b4b9f2b369ec2c5f197ece09b3f1aa659a3e597fe58986c66621421b91"
+    }
+  ],
+  "nextSteps": [
+    "Подключить согласованный рабочий набор периодов к блоку «Как меняется рынок» и его XLSX.",
+    "Для полугодий использовать опорные итоги, для июня — выбранный расчёт; для топ-10 — сумму строк источника.",
+    "Сохранить остальные оговорки и пропуски при отображении; не подставлять нули."
+  ],
+  "extractedObservations": "research/market/kep-observations-2026-11-02.json",
+  "coverageFile": "research/market/kep-month-coverage-2026-11-02.csv",
+  "checksFile": "research/market/kep-extraction-checks-2026-11-02.json",
+  "derivedPeriods": "research/market/kep-derived-periods-2026-11-02.json",
+  "exportManifest": "research/market/ep-uc-export-manifest-2026-11-02.json",
+  "workingSelection": "research/market/kep-working-period-selection-2026-11-02.json",
+  "methodology": "docs/MARKET_PAGE_METHOD.md#приоритет-периодов-и-итоги-рейтинга-кэп"
+}

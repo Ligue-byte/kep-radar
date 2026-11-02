@@ -1,0 +1,35 @@
+✔ Market mounts the approved period controller instead of its old static ranking (2.2756ms)
+✔ default period and preceding-year baseline share one comparable nine-month scope (6.1467ms)
+✔ published H1 anchors are preserved and June is calculated from H1 minus January-May (2.0347ms)
+✔ empty selection, missing prior year and one active year are supported without fabricated zeros (1.3739ms)
+✔ state slice has exactly its three players and no Other UCs in either export sheet (2.5866ms)
+✔ XLSX preserves selected months and places the comparison period and value after share (8.7694ms)
+✔ mounted table keeps profile links, contextual tooltips and one set of document listeners on remount (7.571ms)
+✖ inferred June, November and February player values retain calculation provenance in coverage and XLSX (2.0466ms)
+ℹ tests 8
+ℹ suites 0
+ℹ pass 7
+ℹ fail 1
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 37.6985
+
+✖ failing tests:
+
+test at tests\market-periods.test.mjs:85:1
+✖ inferred June, November and February player values retain calculation provenance in coverage and XLSX (2.0466ms)
+  AssertionError [ERR_ASSERTION]: The input did not match the regular expression /АТЛАС|Atlas|аккредитац/i. Input:
+  
+  'Приблизительные значения. Расчёт выбранного периода по исходным публикациям. Расчётный период: разность сопоставимых накопительных итогов. Расчётный период: разность сопоставимых накопительных итогов.'
+  
+      at TestContext.<anonymous> (file:///C:/Users/ligue/Documents/GitHub/kep-radar/tests/market-periods.test.mjs:99:10)
+      at async Test.run (node:internal/test_runner/test:1409:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 'Приблизительные значения. Расчёт выбранного периода по исходным публикациям. Расчётный период: разность сопоставимых накопительных итогов. Расчётный период: разность сопоставимых накопительных итогов.',
+    expected: /АТЛАС|Atlas|аккредитац/i,
+    operator: 'match',
+    diff: 'simple'
+  }

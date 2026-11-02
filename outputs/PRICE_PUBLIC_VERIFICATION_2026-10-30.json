@@ -1,0 +1,49 @@
+{
+  "checkedAt": "2026-10-30",
+  "status": "Public source evidence checked 2026-10-30; approved changes implemented 2026-11-02",
+  "osnovanie": {
+    "source": "https://api.uc-osnovanie.ru/api/tariffs",
+    "sourceHttpStatus": 200,
+    "sitePage": "https://uc-osnovanie.ru/uslugi/poluchit-ep/",
+    "orderCatalog": {
+      "url": "https://api.uc-osnovanie.ru/api/preapplications/products",
+      "method": "POST",
+      "purpose": "Read-only public product list used by the order form; no application submitted",
+      "body": { "partnerId": 1, "source": "uc" },
+      "httpStatus": 200
+    },
+    "region": null,
+    "regionStatus": "Not specified in the public price responses",
+    "prices": [
+      { "id": 681, "name": "Базовый ЮЛ", "priceRUB": 4200, "orderPriceRUB": { "ur": 4200, "ip": 4200 } },
+      { "id": 953, "name": "Стажер", "priceRUB": 3200, "orderPriceRUB": { "fl": 3200 } },
+      { "id": 909, "name": "Легкий АЦ", "priceRUB": 2550, "orderPriceRUB": { "fl": 2550 } },
+      { "id": 722, "name": "КриптоПро CSP 5.0, годовая лицензия", "priceRUB": 1850, "orderPriceRUB": { "fl": 1850, "ur": 1850, "ip": 1850 } },
+      { "id": 721, "name": "КриптоПро CSP 5.0, бессрочная лицензия", "priceRUB": 3700, "orderPriceRUB": { "fl": 3700, "ur": 3700, "ip": 3700 } },
+      { "id": 805, "name": "Рутокен Lite", "priceRUB": 2550, "orderPriceRUB": { "fl": 2550, "ur": 2550, "ip": 2550 } },
+      { "id": 799, "name": "Рутокен ЭЦП 3.0", "priceRUB": 3400, "orderPriceRUB": { "fl": 3400, "ur": 3400, "ip": 3400 } },
+      { "id": 929, "name": "JaCarta PKI/ГОСТ", "priceRUB": 5100, "orderPriceRUB": { "fl": 5100, "ur": 5100, "ip": 5100 }, "note": "Delivery paid separately" }
+    ]
+  },
+  "astralMchd": {
+    "source": "https://astral.ru/products/astral-doverennost/",
+    "sourceHttpStatus": 200,
+    "outdatedSource": "https://astral.ru/products/mchd/",
+    "outdatedSourceHttpStatus": 404,
+    "region": "Москва",
+    "regionSelection": "Selected Moscow (public city id 84) in a temporary session using the site's city selector; verified eligibleRegion=Москва in page structured data",
+    "defaultRegionObserved": "Волгоградская область",
+    "prices": [
+      { "name": "Одна МЧД", "priceRUB": 1690, "note": "Creation and issue by the provider's specialists" },
+      { "name": "Базовый на 1 год", "priceRUB": 4000, "quantity": 5, "note": "One organization; extra MChD at 450 RUB" },
+      { "name": "Расширенный на 1 год", "priceRUB": 10500, "quantity": 5, "note": "Different organizations; extra MChD at 450 RUB" },
+      { "name": "Премиальный на 1 год", "priceRUB": 44000, "minimumPrice": true, "note": "Unlimited; different organizations" }
+    ]
+  },
+  "tenzorRegionClarification": {
+    "publicSource": "https://tensor.ru/uc/tariffs",
+    "regionShownByPublicSource": "Москва",
+    "userClarification": "Цены Москвы и Московской области одинаковы; убрать фразу о неподтверждённой применимости к МО",
+    "basisOfMoscowOblastEquality": "User clarification in this chat; not attributed to wording of the public tariff page"
+  }
+}

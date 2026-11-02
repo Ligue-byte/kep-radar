@@ -1,0 +1,38 @@
+✔ Market mounts the approved period controller instead of its old static ranking (2.7435ms)
+✔ default period and preceding-year baseline share one comparable nine-month scope (8.5814ms)
+✔ published H1 anchors are preserved and June is calculated from H1 minus January-May (1.8915ms)
+✔ empty selection, missing prior year and one active year are supported without fabricated zeros (2.1834ms)
+✔ state slice has exactly its three players and no Other UCs in either export sheet (3.0723ms)
+✖ coverage switches between top-ten, commercial and government shares with distinct contextual tooltips (1.6423ms)
+✔ XLSX preserves selected months and places the comparison period and value after share (10.2582ms)
+✔ mounted table keeps profile links, contextual tooltips and one set of document listeners on remount (9.6386ms)
+✔ inferred June, November and February player values retain calculation provenance in coverage and XLSX (1.2214ms)
+ℹ tests 9
+ℹ suites 0
+ℹ pass 8
+ℹ fail 1
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 46.3579
+
+✖ failing tests:
+
+test at tests\market-periods.test.mjs:60:1
+✖ coverage switches between top-ten, commercial and government shares with distinct contextual tooltips (1.6423ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  + actual - expected
+  
+  + 0.9189698492462312
+  - 0.3592964824120603
+  
+      at TestContext.<anonymous> (file:///C:/Users/ligue/Documents/GitHub/kep-radar/tests/market-periods.test.mjs:67:10)
+      at async Test.run (node:internal/test_runner/test:1409:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 0.9189698492462312,
+    expected: 0.3592964824120603,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }

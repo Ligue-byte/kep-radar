@@ -1,3 +1,7 @@
+const konturPriceInfo = (href, text = 'Регион цены не указан.', label = 'Тарифы Контура ↗') => ({ text, source: { label, href } });
+const konturUnspecifiedPriceRegion = { region: null, regionStatus: 'unspecified' };
+const konturPriceListHref = 'https://ca.kontur.ru/Files/userfiles/file/instruction/kontur_price.pdf';
+
 export const kontur = {
   brandName: 'Контур',
   eventsName: 'Контура',
@@ -226,7 +230,7 @@ export const kontur = {
     baseOffers: [
       {
         role: 'Руководитель / ИП',
-        comparisonId: 'kep-leader',
+        comparisonId: 'kep-leader', ...konturUnspecifiedPriceRegion, priceInfo: konturPriceInfo('https://ca.kontur.ru/certificate/fns'),
         baseTariffId: 'initial',
         comparisonTerm: '15 месяцев',
         priceSource: { label: 'КЭП для руководителей и ИП ↗', href: 'https://ca.kontur.ru/certificate/fns' },
@@ -243,7 +247,7 @@ export const kontur = {
       },
       {
         role: 'Сотрудник',
-        comparisonId: 'kep-employee',
+        comparisonId: 'kep-employee', ...konturUnspecifiedPriceRegion, priceInfo: konturPriceInfo('https://ca.kontur.ru/certificate/employees'),
         baseTariffId: 'initial',
         comparisonTerm: '12 месяцев',
         priceSource: { label: 'КЭП для сотрудников ↗', href: 'https://ca.kontur.ru/certificate/employees' },
@@ -260,7 +264,7 @@ export const kontur = {
       },
       {
         role: 'Физлицо',
-        comparisonId: 'kep-person',
+        comparisonId: 'kep-person', ...konturUnspecifiedPriceRegion, priceInfo: konturPriceInfo('https://ca.kontur.ru/certificate/private'),
         baseTariffId: 'initial',
         comparisonTerm: '12 месяцев',
         priceSource: { label: 'КЭП для физлиц ↗', href: 'https://ca.kontur.ru/certificate/private' },
@@ -277,15 +281,15 @@ export const kontur = {
     otherOffers: [
       {
         title: 'Контур.Доверенность',
-        comparisonId: 'mchd',
-        priceSource: { label: 'Тарифы Контур.Доверенности ↗', href: 'https://kontur.ru/mchd/price?p=1210' },
+        comparisonId: 'mchd', ...konturUnspecifiedPriceRegion, priceInfo: konturPriceInfo('https://kontur.ru/mchd/price', 'Цена онлайн-тарифа. Регион не указан.', 'Тарифы сервиса ↗'),
+        priceSource: { label: 'Тарифы Контур.Доверенности ↗', href: 'https://kontur.ru/mchd/price' },
         priceCheckedAt: '22.10.2026',
         price: 'Стоимость: от 1 566 ₽',
         description: 'Создание и управление МЧД с пакетной оплатой по количеству доверенностей. Для интеграции предусмотрены отдельные API-лицензии.',
         meta: '6 пакетов + API',
         detailLabel: 'Пакет / тариф',
         tariffs: [
-          { name: '1 МЧД', comparisonId: 'mchd-1', price: '1 566 ₽', includes: ['Одна доверенность'] },
+          { name: '1 МЧД', comparisonId: 'mchd-1', priceInfo: konturPriceInfo('https://kontur.ru/mchd/price', 'Цена онлайн-тарифа. Регион не указан. Доступна только онлайн-оплата.', 'Тарифы сервиса ↗'), price: '1 566 ₽', includes: ['Одна доверенность'] },
           { name: '2 МЧД', price: '2 610 ₽', includes: ['Две доверенности в пакете'] },
           { name: '3 МЧД', price: '3 298 ₽', includes: ['Пакет из трёх МЧД'] },
           { name: '5 МЧД', comparisonId: 'mchd-5', price: '4 698 ₽', includes: ['Пакет из пяти МЧД'] },
@@ -323,10 +327,11 @@ export const kontur = {
       }
     ],
     addonsTitle: 'СКЗИ и носители',
+    addonsPriceInfo: konturPriceInfo(konturPriceListHref, 'Для отдельных лицензий CSP, Рутокен ЭЦП 3.0 и NFC отдельная цена Москвы и МО в прайсе не выделена. Наличие и возможность покупки уточняются в сервисном центре.', 'Прайс УЦ ↗'),
     addons: [
       {
         title: 'КриптоПро CSP',
-        comparisonId: 'csp-certificate',
+        comparisonId: 'csp-certificate', priceInfo: { text: 'Регион проверки цены не зафиксирован.', source: { label: 'Внутренняя проверка онлайн-заказа 26.10.2026', internal: true } }, ...konturUnspecifiedPriceRegion,
         price: '1 800 ₽',
         condition: 'Опция к тарифу «КЭП для личных целей ФЛ»; лицензия встроена в сертификат.',
         priceDate: '26.10.2026',
@@ -337,63 +342,63 @@ export const kontur = {
       },
       {
         title: 'КриптоПро CSP 5.0',
-        comparisonId: 'csp-annual',
+        comparisonId: 'csp-annual', ...konturUnspecifiedPriceRegion,
         price: '1 850 ₽',
         condition: 'Отдельная лицензия на 1 рабочее место, 1 год.',
         priceDate: '21.04.2026',
         priceSource: {
-          label: 'Прайс-лист УЦ от 21.04.2026, часть 1',
+          label: 'Прайс-лист АО «ПФ «СКБ Контур» от 21.04.2026, часть 1',
           href: 'https://ca.kontur.ru/Files/userfiles/file/instruction/kontur_price.pdf'
         }
       },
       {
         title: 'КриптоПро CSP 5.0',
-        comparisonId: 'csp-perpetual',
+        comparisonId: 'csp-perpetual', ...konturUnspecifiedPriceRegion,
         price: '3 700 ₽',
         condition: 'Отдельная лицензия на 1 рабочее место, бессрочно.',
         priceDate: '21.04.2026',
         priceSource: {
-          label: 'Прайс-лист УЦ от 21.04.2026, часть 1',
+          label: 'Прайс-лист АО «ПФ «СКБ Контур» от 21.04.2026, часть 1',
           href: 'https://ca.kontur.ru/Files/userfiles/file/instruction/kontur_price.pdf'
         }
       },
       {
         title: 'Рутокен Lite',
-        comparisonId: 'rutoken-lite',
-        price: '2 250 ₽',
+        comparisonId: 'rutoken-lite', region: 'Москва и Московская область', regionStatus: 'moscow_mo',
+        price: '2 750 ₽',
         priceInfo: {
-          text: 'Для клиентов на территории Москвы и Московской области — 2 750 ₽. Для остальных регионов — 2 250 ₽.',
+          text: 'Для Москвы и Московской области — 2 750 ₽. Для остальных регионов — 2 250 ₽.',
           source: {
-            label: 'Прайс-лист ООО «Сертум-Про» от 21.04.2026, часть 1, стр. 24 ↗',
+            label: 'Прайс УЦ ↗',
             href: 'https://ca.kontur.ru/Files/userfiles/file/instruction/kontur_price.pdf'
           }
         },
         condition: 'Защищённый USB-носитель; для подписания нужно программное СКЗИ.',
         priceDate: '21.04.2026',
         priceSource: {
-          label: 'Прайс-лист УЦ от 21.04.2026, часть 1',
+          label: 'Прайс-лист АО «ПФ «СКБ Контур» от 21.04.2026, часть 1',
           href: 'https://ca.kontur.ru/Files/userfiles/file/instruction/kontur_price.pdf'
         }
       },
       {
         title: 'Рутокен ЭЦП 3.0',
-        comparisonId: 'rutoken-ecp3',
+        comparisonId: 'rutoken-ecp3', ...konturUnspecifiedPriceRegion,
         price: '2 950 ₽',
         condition: 'Криптотокен со встроенным СКЗИ.',
         priceDate: '21.04.2026',
         priceSource: {
-          label: 'Прайс-лист УЦ от 21.04.2026, часть 1',
+          label: 'Прайс-лист АО «ПФ «СКБ Контур» от 21.04.2026, часть 1',
           href: 'https://ca.kontur.ru/Files/userfiles/file/instruction/kontur_price.pdf'
         }
       },
       {
         title: 'Рутокен ЭЦП 3.0 NFC',
-        comparisonId: 'rutoken-ecp3-nfc',
+        comparisonId: 'rutoken-ecp3-nfc', ...konturUnspecifiedPriceRegion,
         price: '3 900 ₽',
         condition: 'Мобильное подписание через NFC в совместимых приложениях.',
         priceDate: '21.04.2026',
         priceSource: {
-          label: 'Прайс-лист УЦ от 21.04.2026, часть 1',
+          label: 'Прайс-лист АО «ПФ «СКБ Контур» от 21.04.2026, часть 1',
           href: 'https://ca.kontur.ru/Files/userfiles/file/instruction/kontur_price.pdf'
         }
       }
@@ -472,60 +477,149 @@ export const kontur = {
     journeyStages: []
   },
   functionalityV2: {
-    user: {
-      personalAccount: {
-        status: 'available',
-        description: 'Заполнение и отслеживание заявок, просмотр действующих и архивных сертификатов и сроков их действия, запуск перевыпуска.',
-        sources: [
-          { label: 'Работа с сертификатами организации ↗', href: 'https://support.kontur.ru/ca/80916-rabota_s_sertifikatami_organizacii' }
-        ]
+    "user": {
+      "personalAccount": {
+        "status": "available",
+        "description": "Заполнение и отслеживание заявок, просмотр действующих и архивных сертификатов и сроков их действия, запуск перевыпуска.",
+        "sources": [
+          {
+            "href": "https://support.kontur.ru/ca/38743-vypusk_novogo_sertifikata_kep",
+            "label": "Личный кабинет и получение КЭП ↗"
+          },
+          {
+            "href": "https://support.kontur.ru/ca/38744-obnovlenie_sertifikata_kep",
+            "label": "Обновление сертификата ↗"
+          }
+        ],
+        "comparisonNote": "Заявки, статусы, сертификаты и заявки на обновление.",
+        "scope": "standard-client-without-corporate-solution"
       },
-      remoteScenarios: {
-        status: 'conditional',
-        description: 'КЭП физлица можно выпустить и перевыпустить без визита, если заявление и запрос подписаны действующей КЭП с совпадающими ФИО, СНИЛС и ИНН, а данные успешно прошли проверку в государственных системах.',
-        sources: [
-          { label: 'Выпуск нового сертификата КЭП ↗', href: 'https://support.kontur.ru/ca/38743-vypusk_novogo_sertifikata_kep' },
-          { label: 'Обновление сертификата КЭП ↗', href: 'https://support.kontur.ru/ca/38744-obnovlenie_sertifikata_kep' }
-        ]
+      "remoteScenarios": {
+        "status": "conditional",
+        "description": "КЭП физлица можно выпустить и обновить без визита при электронном подписании заявления и запроса действующей КЭП либо Госключом и успешной проверке данных. Для имеющегося сертификата должны совпадать ФИО, СНИЛС и ИНН с заявкой.",
+        "sources": [
+          {
+            "href": "https://support.kontur.ru/ca/38743-vypusk_novogo_sertifikata_kep",
+            "label": "Официальная документация ↗"
+          },
+          {
+            "href": "https://support.kontur.ru/ca/38744-obnovlenie_sertifikata_kep",
+            "label": "Официальная документация ↗"
+          }
+        ],
+        "comparisonNote": "Физлица: действующая КЭП либо Госключ, электронное подписание и проверка данных.",
+        "checkedAt": "2026-11-02"
       },
-      mobileSignature: {
-        status: 'conditional',
-        solutionName: 'Контур.Подпись',
-        description: 'Подписание со смартфона без токена в поддерживаемых сервисах Контура. Альтернативный сценарий — с NFC-токеном Рутокен ЭЦП 3.0 в совместимых мобильных приложениях.',
-        sources: [
-          { label: 'Мобильная ЭП без токена ↗', href: 'https://kontur.ru/press/news/85817-udostoveryayushchiy_centr_pri_uchastii_kriptopro' },
-          { label: 'Мобильная ЭП через NFC ↗', href: 'https://kontur.ru/press/news/86553-podpisyvat_dokumenty_na_telefone_s_pomoshchyu_nfc_tokenov' }
-        ]
+      "mobileSignature": {
+        "status": "conditional",
+        "solutionName": "Контур.Подпись",
+        "description": "Без токена — КЭП в Контур.Подписи для Диадока, регистрации бизнеса Контур.Банка и «Электронной сделки». Через Рутокен ЭЦП 3.0 NFC — подписание в Диадоке и Логистике; ключ остаётся на токене.",
+        "sources": [
+          {
+            "href": "https://ca.kontur.ru/ep-na-mobilnom-telefone",
+            "label": "Официальная документация ↗"
+          }
+        ],
+        "comparisonNote": "Без токена — КЭП в Контур.Подписи для Диадока, регистрации бизнеса Контур.Банка и «Электронной сделки». Через Рутокен ЭЦП 3.0 NFC — подписание в Диадоке и Логистике; ключ остаётся на токене.",
+        "checkedAt": "2026-11-02"
+      },
+      "mobileWithoutToken": {
+        "description": "Ключ на смартфоне; Диадок, регистрация бизнеса Контур.Банка и «Электронная сделка».",
+        "comparisonNote": "Ключ на смартфоне; Диадок, регистрация бизнеса Контур.Банка и «Электронная сделка».",
+        "checkedAt": "2026-11-02",
+        "sources": [
+          {
+            "href": "https://ca.kontur.ru/ep-na-mobilnom-telefone",
+            "label": "Официальная документация ↗"
+          }
+        ],
+        "status": "conditional",
+        "solutionName": "Контур.Подпись"
+      },
+      "nfc": {
+        "description": "Подписание в Диадоке и Логистике; ключ на токене. Нужен смартфон с NFC.",
+        "comparisonNote": "Подписание в Диадоке и Логистике; ключ на токене. Нужен смартфон с NFC.",
+        "checkedAt": "2026-11-02",
+        "sources": [
+          {
+            "href": "https://ca.kontur.ru/ep-na-mobilnom-telefone",
+            "label": "Официальная документация ↗"
+          }
+        ],
+        "status": "conditional",
+        "solutionName": "Контур.Подпись + Рутокен ЭЦП 3.0 NFC"
+      },
+      "remoteIssuance": {
+        "status": "conditional",
+        "description": "При действующей КЭП либо КЭП Госключа; заявление и запрос подписываются электронно, данные проходят проверку.",
+        "comparisonNote": "При действующей КЭП либо КЭП Госключа; заявление и запрос подписываются электронно, данные проходят проверку.",
+        "sources": [
+          {
+            "href": "https://support.kontur.ru/ca/38743-vypusk_novogo_sertifikata_kep",
+            "label": "Получение КЭП ↗"
+          }
+        ],
+        "checkedAt": "2026-11-02"
+      },
+      "remoteRenewal": {
+        "status": "conditional",
+        "description": "В личном кабинете с действующей КЭП либо Госключом и успешной проверкой данных.",
+        "comparisonNote": "В личном кабинете с действующей КЭП либо Госключом и успешной проверкой данных.",
+        "sources": [
+          {
+            "href": "https://support.kontur.ru/ca/38744-obnovlenie_sertifikata_kep",
+            "label": "Продление КЭП ↗"
+          }
+        ],
+        "checkedAt": "2026-11-02"
       }
     },
-    organization: {
-      certificateManagement: {
-        status: 'available',
-        solutionName: 'Корпоративный центр регистрации (КЦР)',
-        description: 'Массовый выпуск КЭП и НЭП сотрудникам на рабочих местах, управление заявками, контроль сроков, перевыпуск и отзыв сертификатов через корпоративных администраторов.',
-        sources: [
-          { label: 'Корпоративный выпуск сертификатов ↗', href: 'https://ca.kontur.ru/korporativnim-klientam/vipusk' }
-        ]
+    "organization": {
+      "certificateManagement": {
+        "status": "available",
+        "solutionName": "Корпоративный центр регистрации (КЦР)",
+        "description": "Массовый выпуск КЭП и НЭП сотрудникам на рабочих местах, управление заявками, контроль сроков, перевыпуск и отзыв сертификатов через корпоративных администраторов.",
+        "sources": [
+          {
+            "label": "Корпоративный выпуск сертификатов ↗",
+            "href": "https://ca.kontur.ru/korporativnim-klientam/vipusk"
+          }
+        ],
+        "comparisonNote": "Массовый выпуск, контроль сроков, обновление и отзыв через администраторов."
       },
-      apiIntegrations: {
-        status: 'available',
-        description: 'API КЦР автоматизирует создание заявок на КЭП из корпоративных систем, отслеживание статусов, обновление и отзыв сертификатов. API Контур.Доверенности — операции с МЧД.',
-        sources: [
-          { label: 'API КЦР ↗', href: 'https://ca.kontur.ru/korporativnim-klientam/api' },
-          { label: 'API Контур.Доверенности ↗', href: 'https://kontur.ru/mchd/api' }
-        ]
+      "apiIntegrations": {
+        "status": "available",
+        "description": "API КЦР автоматизирует создание заявок на КЭП из корпоративных систем, отслеживание статусов, обновление и отзыв сертификатов. API Контур.Доверенности — операции с МЧД.",
+        "sources": [
+          {
+            "label": "API КЦР ↗",
+            "href": "https://ca.kontur.ru/korporativnim-klientam/api"
+          },
+          {
+            "label": "API Контур.Доверенности ↗",
+            "href": "https://kontur.ru/mchd/api"
+          }
+        ],
+        "comparisonNote": "API КЦР — сертификаты; API Контур.Доверенности — МЧД."
       },
-      mchd: {
-        status: 'available',
-        solutionName: 'Контур.Доверенность',
-        description: 'Создание, подписание, регистрация, отзыв и проверка МЧД. В КЦР контроль доверенностей и полномочий доступен на тарифе «Корпоративный +» или с модификатором «Управление МЧД».',
-        sources: [
-          { label: 'Возможности Контур.Доверенности ↗', href: 'https://support.kontur.ru/mchd/38893-vozmozhnosti_mchd' },
-          { label: 'Условия функций МЧД в КЦР ↗', href: 'https://ca.kontur.ru/korporativnim-klientam' }
-        ]
+      "mchd": {
+        "status": "available",
+        "solutionName": "Контур.Доверенность",
+        "description": "Создание, подписание, регистрация, отзыв и проверка МЧД. В КЦР контроль доверенностей и полномочий доступен на тарифе «Корпоративный +» или с модификатором «Управление МЧД».",
+        "sources": [
+          {
+            "label": "Возможности Контур.Доверенности ↗",
+            "href": "https://support.kontur.ru/mchd/38893-vozmozhnosti_mchd"
+          },
+          {
+            "label": "Условия функций МЧД в КЦР ↗",
+            "href": "https://ca.kontur.ru/korporativnim-klientam"
+          }
+        ],
+        "comparisonNote": "Создание, регистрация и отзыв; контроль полномочий в КЦР зависит от тарифа."
       }
     },
-    focus: 'Контур объединяет мобильное подписание без токена и через NFC с корпоративным управлением КЭП и МЧД: КЦР и API встраивают выпуск и обслуживание сертификатов в рабочие процессы организаций.'
+    "focus": "Контур объединяет мобильное подписание без токена и через NFC с корпоративным управлением КЭП и МЧД: КЦР и API встраивают выпуск и обслуживание сертификатов в рабочие процессы организаций."
   },
   presenceV2: {
     asOf: '2026-10-26',
@@ -670,66 +764,219 @@ export const kontur = {
     }
   ],
   methodologyV2: {
-    reading: [
-      'Рыночная статистика выпуска КЭП и внутренний продуктовый учёт Контура имеют разный периметр. Их показатели нельзя напрямую сопоставлять или суммировать.'
+    "reading": [
+      "Рыночная статистика выпуска КЭП и внутренний продуктовый учёт Контура имеют разный периметр. Их показатели нельзя напрямую сопоставлять или суммировать."
     ],
-    sources: [
-      { name: 'Внутренний документ «Конкурентный анализ КЭП»', links: [
-        { label: 'Google Sheets ↗', href: 'https://docs.google.com/spreadsheets/d/1DH1GR1PkLCfFp8jVYk-sDcFaSCtdHBwrp1JfqmmMwoE/edit?gid=0#gid=0' }
-      ] },
-      { name: 'Контур.Крипто', links: [
-        { label: 'Контур.Крипто ↗', href: 'https://crypto.kontur.ru/' }
-      ] },
-      { name: 'ФНС России — реестр доверенных лиц УЦ ФНС', links: [
-        { label: 'ФНС России ↗', href: 'https://www.nalog.gov.ru/rn77/related_activities/ucfns/dlucfns/' }
-      ] },
-      { name: 'ГИР БО ФНС России — бухгалтерская отчётность', links: [
-        { label: 'СКБ Контур ↗', href: 'https://bo.nalog.gov.ru/organizations-card/3446248' },
-        { label: 'Сертум-Про ↗', href: 'https://bo.nalog.gov.ru/organizations-card/4654206' }
-      ] },
-      { name: 'Официальный сайт УЦ Контура и масштаб компании', links: [
-        { label: 'УЦ Контура ↗', href: 'https://ca.kontur.ru/' },
-        { label: 'О компании ↗', href: 'https://kontur.ru/about' }
-      ] },
-      { name: 'Корпоративный центр регистрации и клиентские кейсы', links: [
-        { label: 'КЦР ↗', href: 'https://ca.kontur.ru/korporativnim-klientam' },
-        { label: 'Корпоративный выпуск ↗', href: 'https://ca.kontur.ru/korporativnim-klientam/vipusk' },
-        { label: 'Клиентские кейсы ↗', href: 'https://ca.kontur.ru/responses' }
-      ] },
-      { name: 'Контур.Доверенность и API', links: [
-        { label: 'Тарифы и пакеты МЧД ↗', href: 'https://kontur.ru/mchd/price?p=1210' },
-        { label: 'API Контур.Доверенности ↗', href: 'https://kontur.ru/mchd/api' },
-        { label: 'API КЦР ↗', href: 'https://ca.kontur.ru/korporativnim-klientam/api' }
-      ] },
-      { name: 'Продукты, тарифы и специальные предложения КЭП', links: [
-        { label: 'КЭП для руководителей и ИП ↗', href: 'https://ca.kontur.ru/certificate/fns' },
-        { label: 'КЭП для сотрудников ↗', href: 'https://ca.kontur.ru/certificate/employees' },
-        { label: 'КЭП для физлиц ↗', href: 'https://ca.kontur.ru/certificate/private' },
-        { label: 'Универсальная КЭП и сервисы ↗', href: 'https://ca.kontur.ru/certificate/158' },
-        { label: 'КЭП и МЧД для главбуха ↗', href: 'https://ca.kontur.ru/podpis-dlya-glavbuha' },
-        { label: 'Прайс-лист УЦ от 21.04.2026 (часть 1) ↗', href: 'https://ca.kontur.ru/Files/userfiles/file/instruction/kontur_price.pdf' },
-        { label: 'Документы УЦ ↗', href: 'https://ca.kontur.ru/about/documents/48' }
-      ] },
-      { name: 'Онлайн-покупка и партнёрские продажи', links: [
-        { label: 'Оформление заказа ↗', href: 'https://support.kontur.ru/ca/86928-podbor_tarifa' },
-        { label: 'Продление КЭП ↗', href: 'https://support.kontur.ru/ca/38744-obnovlenie_sertifikata_kep' },
-        { label: 'Реферальная программа ↗', href: 'https://kontur.ru/partnership/online/ca' },
-        { label: 'Официальные представители ↗', href: 'https://kontur.ru/partnership/sclegal' },
-        { label: 'Условия вознаграждения ↗', href: 'https://kontur.ru/partnership/blog/85723-pravila_rascheta_voznagrazhdeniya_referalnoy_programmy' }
-      ] },
-      { name: 'Мобильная электронная подпись', links: [
-        { label: 'Подписание без токена ↗', href: 'https://kontur.ru/press/news/85817-udostoveryayushchiy_centr_pri_uchastii_kriptopro' },
-        { label: 'Подписание через NFC ↗', href: 'https://kontur.ru/press/news/86553-podpisyvat_dokumenty_na_telefone_s_pomoshchyu_nfc_tokenov' }
-      ] },
-      { name: 'Профессиональное присутствие Контура', links: [
-        { label: 'Форум «Цифровые решения» ↗', href: 'https://kontur.ru/press/news/88713-kontur_ot_imperativa_v_primenenii_epd_k_udobstvu_podpisaniya_dokumentov' },
-        { label: 'PKI-Форум Россия 2026 ↗', href: 'https://pki-forum.ru/materials' },
-        { label: 'Конференция «Искусство бизнеса» ↗', href: 'https://kontur.ru/press/news/86375-cifrovoy_perimetr_edo' }
-      ] },
-      { name: 'Публичные представители Контура', links: [
-        { label: 'Эксперты Контура ↗', href: 'https://kontur.ru/about/management' },
-        { label: 'Экспертиза по КЭП и МЧД ↗', href: 'https://ca.kontur.ru/articles/88680-vypustit_mchd' }
-      ] }
+    "sources": [
+      {
+        "name": "Внутренний документ «Конкурентный анализ КЭП»",
+        "links": [
+          {
+            "label": "Google Sheets ↗",
+            "href": "https://docs.google.com/spreadsheets/d/1DH1GR1PkLCfFp8jVYk-sDcFaSCtdHBwrp1JfqmmMwoE/edit?gid=0#gid=0"
+          }
+        ]
+      },
+      {
+        "name": "Контур.Крипто",
+        "links": [
+          {
+            "label": "Контур.Крипто ↗",
+            "href": "https://crypto.kontur.ru/"
+          }
+        ]
+      },
+      {
+        "name": "ФНС России — реестр доверенных лиц УЦ ФНС",
+        "links": [
+          {
+            "label": "ФНС России ↗",
+            "href": "https://www.nalog.gov.ru/rn77/related_activities/ucfns/dlucfns/"
+          }
+        ]
+      },
+      {
+        "name": "ГИР БО ФНС России — бухгалтерская отчётность",
+        "links": [
+          {
+            "label": "СКБ Контур ↗",
+            "href": "https://bo.nalog.gov.ru/organizations-card/3446248"
+          },
+          {
+            "label": "Сертум-Про ↗",
+            "href": "https://bo.nalog.gov.ru/organizations-card/4654206"
+          }
+        ]
+      },
+      {
+        "name": "Официальный сайт УЦ Контура и масштаб компании",
+        "links": [
+          {
+            "label": "УЦ Контура ↗",
+            "href": "https://ca.kontur.ru/"
+          },
+          {
+            "label": "О компании ↗",
+            "href": "https://kontur.ru/about"
+          }
+        ]
+      },
+      {
+        "name": "Корпоративный центр регистрации и клиентские кейсы",
+        "links": [
+          {
+            "label": "КЦР ↗",
+            "href": "https://ca.kontur.ru/korporativnim-klientam"
+          },
+          {
+            "label": "Корпоративный выпуск ↗",
+            "href": "https://ca.kontur.ru/korporativnim-klientam/vipusk"
+          },
+          {
+            "label": "Клиентские кейсы ↗",
+            "href": "https://ca.kontur.ru/responses"
+          }
+        ]
+      },
+      {
+        "name": "Контур.Доверенность и API",
+        "links": [
+          {
+            "label": "Тарифы и пакеты МЧД ↗",
+            "href": "https://kontur.ru/mchd/price"
+          },
+          {
+            "label": "API Контур.Доверенности ↗",
+            "href": "https://kontur.ru/mchd/api"
+          },
+          {
+            "label": "API КЦР ↗",
+            "href": "https://ca.kontur.ru/korporativnim-klientam/api"
+          }
+        ]
+      },
+      {
+        "name": "Продукты, тарифы и специальные предложения КЭП",
+        "links": [
+          {
+            "label": "КЭП для руководителей и ИП ↗",
+            "href": "https://ca.kontur.ru/certificate/fns"
+          },
+          {
+            "label": "КЭП для сотрудников ↗",
+            "href": "https://ca.kontur.ru/certificate/employees"
+          },
+          {
+            "label": "КЭП для физлиц ↗",
+            "href": "https://ca.kontur.ru/certificate/private"
+          },
+          {
+            "label": "Универсальная КЭП и сервисы ↗",
+            "href": "https://ca.kontur.ru/certificate/158"
+          },
+          {
+            "label": "КЭП и МЧД для главбуха ↗",
+            "href": "https://ca.kontur.ru/podpis-dlya-glavbuha"
+          },
+          {
+            "label": "Прайс-лист УЦ от 21.04.2026 (часть 1) ↗",
+            "href": "https://ca.kontur.ru/Files/userfiles/file/instruction/kontur_price.pdf"
+          },
+          {
+            "label": "Документы УЦ ↗",
+            "href": "https://ca.kontur.ru/about/documents/48"
+          }
+        ]
+      },
+      {
+        "name": "Онлайн-покупка и партнёрские продажи",
+        "links": [
+          {
+            "label": "Оформление заказа ↗",
+            "href": "https://support.kontur.ru/ca/86928-podbor_tarifa"
+          },
+          {
+            "label": "Продление КЭП ↗",
+            "href": "https://support.kontur.ru/ca/38744-obnovlenie_sertifikata_kep"
+          },
+          {
+            "label": "Реферальная программа ↗",
+            "href": "https://kontur.ru/partnership/online/ca"
+          },
+          {
+            "label": "Официальные представители ↗",
+            "href": "https://kontur.ru/partnership/sclegal"
+          },
+          {
+            "label": "Условия вознаграждения ↗",
+            "href": "https://kontur.ru/partnership/blog/85723-pravila_rascheta_voznagrazhdeniya_referalnoy_programmy"
+          }
+        ]
+      },
+      {
+        "name": "Мобильная электронная подпись",
+        "links": [
+          {
+            "label": "Подписание без токена ↗",
+            "href": "https://kontur.ru/press/news/85817-udostoveryayushchiy_centr_pri_uchastii_kriptopro"
+          },
+          {
+            "label": "Подписание через NFC ↗",
+            "href": "https://kontur.ru/press/news/86553-podpisyvat_dokumenty_na_telefone_s_pomoshchyu_nfc_tokenov"
+          }
+        ]
+      },
+      {
+        "name": "Профессиональное присутствие Контура",
+        "links": [
+          {
+            "label": "Форум «Цифровые решения» ↗",
+            "href": "https://kontur.ru/press/news/88713-kontur_ot_imperativa_v_primenenii_epd_k_udobstvu_podpisaniya_dokumentov"
+          },
+          {
+            "label": "PKI-Форум Россия 2026 ↗",
+            "href": "https://pki-forum.ru/materials"
+          },
+          {
+            "label": "Конференция «Искусство бизнеса» ↗",
+            "href": "https://kontur.ru/press/news/86375-cifrovoy_perimetr_edo"
+          }
+        ]
+      },
+      {
+        "name": "Публичные представители Контура",
+        "links": [
+          {
+            "label": "Эксперты Контура ↗",
+            "href": "https://kontur.ru/about/management"
+          },
+          {
+            "label": "Экспертиза по КЭП и МЧД ↗",
+            "href": "https://ca.kontur.ru/articles/88680-vypustit_mchd"
+          }
+        ]
+      },
+      {
+        "name": "Функциональность — проверка 02.11.2026",
+        "links": [
+          {
+            "href": "https://support.kontur.ru/ca/80916-rabota_s_sertifikatami_organizacii",
+            "label": "Официальная документация ↗"
+          },
+          {
+            "href": "https://support.kontur.ru/ca/38743-vypusk_novogo_sertifikata_kep",
+            "label": "Официальная документация ↗"
+          },
+          {
+            "href": "https://ca.kontur.ru/ep-na-mobilnom-telefone",
+            "label": "Официальная документация ↗"
+          },
+          {
+            "href": "https://support.kontur.ru/mchd/38893-vozmozhnosti_mchd",
+            "label": "Официальная документация ↗"
+          }
+        ]
+      }
     ]
   }
 };

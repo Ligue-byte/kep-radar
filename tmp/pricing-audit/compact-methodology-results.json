@@ -1,0 +1,26 @@
+{
+  "date": "2026-11-02",
+  "results": [
+    "1440px — Рынок УЦ — просмотр.html: compact header, sources, click, Enter and page width PASS",
+    "1440px — Сравнение УЦ — просмотр.html: compact header, sources, click, Enter and page width PASS",
+    "1440px — УЦ Контур — просмотр.html: compact header, sources, click, Enter and page width PASS",
+    "1440px — УЦ Основание — просмотр.html: compact header, sources, click, Enter and page width PASS",
+    "1440px — УЦ Тензор — просмотр.html: compact header, sources, click, Enter and page width PASS",
+    "1440px — УЦ Такском — просмотр.html: compact header, sources, click, Enter and page width PASS",
+    "1440px — УЦ Калуга Астрал — просмотр.html: compact header, sources, click, Enter and page width PASS",
+    "390px — Рынок УЦ — просмотр.html: compact header, sources, click, Enter and page width PASS",
+    "390px — Сравнение УЦ — просмотр.html: compact header, sources, click, Enter and page width PASS",
+    "390px — УЦ Контур — просмотр.html: compact header, sources, click, Enter and page width PASS",
+    "390px — УЦ Основание — просмотр.html: compact header, sources, click, Enter and page width PASS",
+    "390px — УЦ Тензор — просмотр.html: compact header, sources, click, Enter and page width PASS",
+    "390px — УЦ Такском — просмотр.html: compact header, sources, click, Enter and page width PASS",
+    "390px — УЦ Калуга Астрал — просмотр.html: compact header, sources, click, Enter and page width PASS",
+    "Market → #comparison: shared compact block PASS",
+    "Market → #kontur: shared compact block PASS",
+    "Market → #competitor/osnovanie: shared compact block PASS",
+    "Market → #competitor/tenzor: shared compact block PASS",
+    "Market → #competitor/taxcom: shared compact block PASS",
+    "Market → #competitor/astral: shared compact block PASS"
+  ],
+  "errors": []
+}
