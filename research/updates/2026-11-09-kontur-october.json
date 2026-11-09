@@ -1,0 +1,51 @@
+{
+  "date": "2026-11-09",
+  "scope": "working pages and Excel only; public comparison and categories remain hidden",
+  "userValues": {
+    "period": "October2026",
+    "individuals": 90300,
+    "fns": 15900
+  },
+  "source": {
+    "file": "C:/Users/ligue/Documents/Документы/КЭП/Копия 2026 Серты ФЛ и ФНС.xlsx",
+    "sheet": "Лист2",
+    "cells": [
+      "M5",
+      "M6"
+    ],
+    "note": "Values already present in source; stale nine-month import refreshed"
+  },
+  "yearToDate": {
+    "period": "January–October2026",
+    "individuals": 872543,
+    "fns": 198752,
+    "total": 1071295,
+    "comparable2025": {
+      "individuals": 703607,
+      "fns": 210742,
+      "total": 914349
+    }
+  },
+  "quarterly": "Only completed Q1–Q3 for2026; October does not create a completeQ4",
+  "archive": {
+    "market": "Working catalog exists",
+    "competitorProfiles": "Not implemented; A2 pending"
+  },
+  "verification": {
+    "tests": 29,
+    "entryFiles": 7,
+    "navigation": "Market,comparison,Kontur,four competitors",
+    "xlsx": "All3sheets match browser export",
+    "mobile": "passed"
+  },
+  "files": [
+    "outputs/Контур_КЭП_по_категориям_с_месяцами.xlsx",
+    "Рынок УЦ — просмотр.html",
+    "Сравнение УЦ — просмотр.html",
+    "УЦ Контур — просмотр.html",
+    "УЦ Основание — просмотр.html",
+    "УЦ Тензор — просмотр.html",
+    "УЦ Такском — просмотр.html",
+    "УЦ Калуга Астрал — просмотр.html"
+  ]
+}
