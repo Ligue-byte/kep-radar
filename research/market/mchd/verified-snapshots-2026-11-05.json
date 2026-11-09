@@ -1,0 +1,58 @@
+{
+  "status": "research_only_not_connected_to_market",
+  "checkedAt": "2026-11-05",
+  "source": "https://t.me/EDOB2B",
+  "method": "Manual transcription from publicly displayed source tables; evidence screenshots retained. Post publication date and table observation date are separate.",
+  "unit": "МЧД",
+  "scope": "Published top 10 nodes for each metric. Portal FNS uploads are a separate source footnote. This is not a verified exhaustive registry total or a unique-client measure.",
+  "requestedFootnote": "Без учёта МЧД, загруженных через сам узел; ** в исходных таблицах стоит у СКБ Контур.",
+  "snapshots": [
+    {
+      "asOf": "2025-07-16",
+      "publishedAt": "2025-07-17T07:38:33+00:00",
+      "sourceUrl": "https://t.me/EDOB2B/1158",
+      "evidence": "source-pages/edob2b-1158-table-observed.png",
+      "transferred": [["СКБ Контур",897463],["Тензор",411560],["1С-СОФТ",301279],["ОПЕРАТОР-ЦРПТ",277757],["Точка",68790],["ФТС России",49845],["Нотариальная палата",47951],["Калуга-Астрал",40805],["Айтиком",11821],["Такском",11671]],
+      "portalFnsTransferred": 704002,
+      "requested": [["СКБ Контур",661632],["1С-СОФТ",650087],["Тензор",628304],["Калуга-Астрал",230666],["Такском",216254],["Росалкогольтабакконтроль",209479],["Почта России",167380],["СБЕРКОРУС",159279],["Росстат",112783],["ЭДИВЕБ",38571]],
+      "notes": ["Сертум-Про отсутствует в опубликованном топ-10; это не означает нулевое значение. Сопоставимого полного итога группы Контур нет."]
+    },
+    {
+      "asOf": "2026-05-04",
+      "publishedAt": "2026-05-04T09:03:49+00:00",
+      "sourceUrl": "https://t.me/EDOB2B/1330",
+      "evidence": "source-pages/edob2b-1330-table-observed.png",
+      "transferred": [["СКБ Контур",1235101],["Тензор",735544],["ОПЕРАТОР-ЦРПТ",467821],["1С-СОФТ",462698],["Сертум-Про",149824],["Точка",96548],["Нотариальная палата",80351],["Калуга-Астрал",52455],["ФТС России",49845],["Казначейство России",31541]],
+      "portalFnsTransferred": 1082727,
+      "requested": [["СКБ Контур",1087582],["1С-СОФТ",1008344],["Тензор",918405],["Сертум-Про",735913],["Росстат",439113],["Калуга-Астрал",398352],["Такском",347963],["Росалкогольтабакконтроль",304720],["СБЕРКОРУС",283310],["Почта России",193118]]
+    },
+    {
+      "asOf": "2026-06-21",
+      "publishedAt": "2026-07-22T04:32:35+00:00",
+      "sourceUrl": "https://t.me/EDOB2B/1368",
+      "evidence": "source-pages/edob2b-1368-table-observed.png",
+      "transferred": [["СКБ Контур",1338304],["Тензор",816034],["ОПЕРАТОР-ЦРПТ",579978],["1С-СОФТ",510121],["Сертум-Про",168552],["Точка",100268],["Нотариальная палата",87739],["Калуга-Астрал",55888],["ФТС России",49845],["Казначейство России",35003]],
+      "portalFnsTransferred": 1180365,
+      "requested": [["СКБ Контур",1197929],["1С-СОФТ",1088808],["Тензор",999484],["Сертум-Про",946901],["Росстат",550960],["Калуга-Астрал",453238],["Такском",372321],["Росалкогольтабакконтроль",322440],["СБЕРКОРУС",296757],["Почта России",193118]],
+      "notes": ["Датировать июлем нельзя: таблица подписана 21.06.2026.","Текст поста сообщает о превышении 5 млн в реестре и 1,16 млн доверителей; эти сообщения не датированы той же датой и не заменяют базу таблицы."]
+    }
+  ],
+  "coverageJulyOctober2026": [
+    {"month":"2026-07","result":"Published post 1368 contains a June 21 snapshot, not July month-end data."},
+    {"month":"2026-08","result":"Post 1389 on September 1 reports about 10,000 daily new registrations at the start of August and about 37,000 at the end; not a monthly sum or node table.","sourceUrl":"https://t.me/EDOB2B/1389"},
+    {"month":"2026-09","result":"No newer comparable per-node statistical table found in reviewed public stream."},
+    {"month":"2026-10","result":"No newer comparable per-node statistical table found in reviewed public stream. Post 1412 is a service change, not a statistical snapshot.","sourceUrl":"https://t.me/EDOB2B/1412"}
+  ],
+  "additionalHistoricalCandidates": [
+    {"sourceUrl":"https://t.me/EDOB2B/1057","publishedAt":"2025-03-11T05:34:36+00:00","caption":"Статистика на начало марта 2025","status":"table_not_transcribed"},
+    {"sourceUrl":"https://t.me/EDOB2B/1250","publishedAt":"2025-11-20T05:29:01+00:00","caption":"Статистика на ноябрь 2025","status":"file_attachment_not_transcribed"}
+  ],
+  "comparisonConstraints": [
+    "Do not sum cumulative snapshots into month, quarter or year totals.",
+    "Differences between May 4 and June 21 describe those exact snapshot dates, not a calendar month or quarter.",
+    "Missing node values are unknown, not zero. Membership of top 10 changes.",
+    "Group СКБ Контур and Сертум-Про only when both source values are known, without double counting.",
+    "No comparable calendar-quarter endpoint pairs established by this research.",
+    "Reconcile counter semantics and scope before presenting differences as new registrations or requests in a period."
+  ]
+}

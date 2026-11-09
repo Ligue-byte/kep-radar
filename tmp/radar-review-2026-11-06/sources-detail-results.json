@@ -1,0 +1,88 @@
+[
+  {
+    "name": "kontur-new-mchd",
+    "url": "https://ca.kontur.ru/articles/88680-vypustit_mchd",
+    "final": "https://ca.kontur.ru/articles/88680-vypustit_mchd",
+    "bytes": 212847,
+    "type": "text/html; charset=utf-8",
+    "sha256": "808f2fe489febb8ff45d20f80f12e8e8bdd8df90bbc9c955ee7583711585d80c"
+  },
+  {
+    "name": "kontur-epd-forum",
+    "url": "https://kontur.ru/press/news/88713-kontur_ot_imperativa_v_primenenii_epd_k_udobstvu_podpisaniya_dokumentov",
+    "final": "https://kontur.ru/press/news/88713-kontur_ot_imperativa_v_primenenii_epd_k_udobstvu_podpisaniya_dokumentov",
+    "bytes": 194245,
+    "type": "text/html; charset=utf-8",
+    "sha256": "3db897814510a7a73d35c3bd3ddc917395fe3f905896eff2bcd68200d6142c8b"
+  },
+  {
+    "name": "kontur-articles",
+    "url": "https://ca.kontur.ru/articles",
+    "final": "https://ca.kontur.ru/articles",
+    "bytes": 188834,
+    "type": "text/html; charset=utf-8",
+    "sha256": "237379eecdb76d70e3187e45ba1cacd6b2fa2ccea74aa6411d7077a6cc9e76f0"
+  },
+  {
+    "name": "astral-status",
+    "url": "https://astral.ru/lp/status-servisov/",
+    "error": "<urlopen error Tunnel connection failed: 403 Forbidden>"
+  },
+  {
+    "name": "astral-letters",
+    "url": "https://astral.ru/lp/letters-oct/",
+    "error": "<urlopen error Tunnel connection failed: 403 Forbidden>"
+  },
+  {
+    "name": "astral-mintrans",
+    "url": "https://mintrans.gov.ru/press-center/news/13036",
+    "error": "<urlopen error Tunnel connection failed: 403 Forbidden>"
+  },
+  {
+    "name": "astral-tg-live",
+    "url": "https://t.me/s/gk_astral",
+    "final": "https://t.me/gk_astral",
+    "bytes": 9634,
+    "type": "text/html; charset=utf-8",
+    "sha256": "6a1616284dc168b2d117f2ac3c12a5c150025a4c20e7debdbe9afb100c723c07"
+  },
+  {
+    "name": "osnovanie-tg-live",
+    "url": "https://t.me/s/ucosnovanie",
+    "final": "https://t.me/s/ucosnovanie",
+    "bytes": 167717,
+    "type": "text/html; charset=utf-8",
+    "sha256": "007a129fea7fe7de9628bd4bb8a829687c40bbfb8649573702a7096381e8f78a"
+  },
+  {
+    "name": "ep-uc-prev-live",
+    "url": "https://t.me/s/ep_uc?before=5787",
+    "final": "https://t.me/s/ep_uc?before=5787",
+    "bytes": 133169,
+    "type": "text/html; charset=utf-8",
+    "sha256": "ee65649fc541a1d062fb547d47dcd2b739229faf252f680977bb34e8a92a4bc7"
+  },
+  {
+    "name": "edob2b-prev-live",
+    "url": "https://t.me/s/EDOB2B?before=1400",
+    "final": "https://t.me/s/EDOB2B?before=1400",
+    "bytes": 179520,
+    "type": "text/html; charset=utf-8",
+    "sha256": "db411595745b7b22cacbd8e0dfd5ef3d31902e2e0932aceb8e402f883deca91c"
+  },
+  {
+    "name": "fns-demography",
+    "url": "https://www.nalog.gov.ru/rn77/related_activities/statistics_and_analytics/regstats/",
+    "error": "<urlopen error Tunnel connection failed: 403 Forbidden>"
+  },
+  {
+    "name": "fns-npd",
+    "url": "https://geochecki-vpd.nalog.gov.ru/self-employment",
+    "error": "<urlopen error Tunnel connection failed: 403 Forbidden>"
+  },
+  {
+    "name": "fns-agents",
+    "url": "https://www.nalog.gov.ru/rn77/related_activities/ucfns/dlucfns/",
+    "error": "<urlopen error Tunnel connection failed: 403 Forbidden>"
+  }
+]

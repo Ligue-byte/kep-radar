@@ -66,7 +66,7 @@ test('coverage switches between top-ten, commercial and government shares with d
   const commercial=c.getCoverage();
   assert.equal(commercial.share,5720000/15920000);
   assert.match(commercial.note,/коммерческих УЦ/);
-  assert.match(commercial.note,/Январь–сентябрь 2026/);
+  assert.match(commercial.note,/I–III кварталы 2026/);
   c.setSlice('state');
   const government=c.getCoverage();
   assert.equal(government.share,6410000/15920000);
@@ -80,13 +80,35 @@ test('coverage switches between top-ten, commercial and government shares with d
   c.setSlice('commercial');
   assert.equal(c.getCoverage().share,3629000/9910000);
 });
-test('XLSX preserves selected months and places the comparison period and value after share',async()=>{
+test('XLSX uses flat month and quarter tables with year and previous-year values after share',async()=>{
   const c=await make();const spec=c.getExportSpec();
-  assert.deepEqual(spec.sheets[0].columns.map(x=>x.key),['period','player','current','share','basePeriod','previous','growth','change','note','sources']);
-  const row=spec.sheets[0].rows.find(r=>r.player==='Контур'&&r.period==='Январь–сентябрь 2026');
-  assert.equal(row.basePeriod,'Январь–сентябрь 2025');assert.equal(row.previous,665000);
+  assert.deepEqual(spec.sheets.map(s=>s.sheetName),['По месяцам','По кварталам']);
+  assert.deepEqual(spec.sheets[0].columns.map(x=>x.key),['year','quarter','month','player','current','share','previous','growth','change','sources','note']);
+  assert.deepEqual(spec.sheets[1].columns.map(x=>x.key),['year','quarter','player','current','share','previous','growth','change','sources','note']);
+  const row=spec.sheets[0].rows.find(r=>r.player==='ФНС России'&&r.month==='Январь');
+  assert.equal(row.year,2026);assert.equal(row.quarter,'I квартал');
+  c.setSelection(2026,[1]);assert.equal(row.previous,c.getRows().find(r=>r.id==='fns').previous);
+  assert.equal(spec.sheets[0].rows.find(r=>r.player==='Контур'&&r.month==='Январь').current,null);
+  assert.ok(spec.sheets[0].rows.every(r=>r.player!=='Итого'));
+  assert.deepEqual([...new Set(spec.sheets[0].rows.map(r=>r.month))],['Январь','Февраль','Март','Апрель','Май','Июнь','Июль','Август','Сентябрь']);
   c.setSelection(2026,[6]);
-  assert.ok(c.getExportSpec().sheets[1].rows.every(r=>r.period==='Июнь 2026'&&r.basePeriod==='Июнь 2025'));
+  assert.ok(c.getExportSpec().sheets[0].rows.every(r=>r.period==='Июнь 2026'&&r.basePeriod==='Июнь 2025'));
+  assert.match(c.getExportSpec().sheets[1].rows[0].note,/полностью выбранных кварталов/);
+});
+
+test('full calendar quarters have short labels while incomplete quarters keep month names',async()=>{
+  const c=await make(),originalDocument=globalThis.document;
+  globalThis.document={addEventListener:()=>{}};
+  const root={innerHTML:'',isConnected:true,querySelectorAll:()=>[],addEventListener:()=>{}};
+  try{
+    c.mount(root);
+    assert.match(root.innerHTML,/I–III кварталы 2026/);
+    c.setSelection(2026,[1,2,3,7,8,9]);assert.match(root.innerHTML,/I и III кварталы 2026/);
+    c.setSelection(2026,[1,2]);assert.match(root.innerHTML,/Январь–февраль 2026/);
+    c.setSelection(2026,[1,2,3,7,8]);assert.match(root.innerHTML,/I квартал, июль–август 2026/);
+    assert.equal(c.getExportSpec().sheets[1].rows.every(r=>r.quarter==='I квартал'),true);
+    c.mount(root,{reset:true});assert.deepEqual(c.getState().months,[1,2,3,4,5,6,7,8,9]);
+  }finally{globalThis.document=originalDocument;}
 });
 test('mounted table keeps profile links, contextual tooltips and one set of document listeners on remount',async()=>{
   const c=await make();const originalDocument=globalThis.document;let documentListeners=0;
@@ -115,9 +137,9 @@ test('inferred June, November and February player values retain calculation prov
   }
   c.setSelection(2026,[2]);
   assert.equal(c.getView().currentRaw.direct,false);
-  const rows=c.getExportSpec().sheets[1].rows;
+  const rows=c.getExportSpec().sheets[0].rows;
   assert.ok(rows.filter(r=>r.player==='ФНС России').every(r=>/расчёт/i.test(r.note)));
   assert.ok(rows.every(r=>!r.note.includes('Исходные месячные значения')));
   c.setSelection(2026,[2,3]);
-  assert.match(c.getExportSpec().sheets[0].rows[0].note,/АТЛАС|Atlas|аккредитац/i);
+  assert.ok(c.getExportSpec().sheets[0].rows.some(r=>/АТЛАС|Atlas|аккредитац/i.test(r.note)));
 });

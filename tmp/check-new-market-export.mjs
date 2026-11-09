@@ -1,0 +1,13 @@
+import {readFile,writeFile} from 'node:fs/promises';
+import {createMarketPeriods} from '../src/market-periods.js';
+import {marketPeriodsData} from '../src/data/market-periods.js';
+import {createXlsxBytes} from '../src/xlsx.js';
+const path='src/xlsx.js';
+const content=await readFile(path,'utf8');
+const old='<alignment horizontal="center" vertical="center"/>';
+if(content.includes(old))await writeFile(path,content.replace(old,'<alignment horizontal="center" vertical="center" wrapText="1"/>'));
+const controller=createMarketPeriods(marketPeriodsData,{now:new Date('2026-11-05T12:00:00Z')});
+const spec=controller.getExportSpec();
+await writeFile('outputs/Рынок КЭП — новая выгрузка.xlsx',createXlsxBytes(spec));
+await writeFile('tmp/new-market-export-spec.json',JSON.stringify(spec,null,2));
+console.log(JSON.stringify({file:'outputs/Рынок КЭП — новая выгрузка.xlsx',sheets:spec.sheets.map(s=>({name:s.sheetName,rows:s.rows.length,columns:s.columns.map(c=>c.label)}))}));

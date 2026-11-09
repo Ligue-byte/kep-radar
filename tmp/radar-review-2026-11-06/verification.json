@@ -1,0 +1,35 @@
+{
+  "output": "C:\\Users\\ligue\\Documents\\GitHub\\kep-radar\\outputs\\Радар — обновления на согласование 06.11.2026.xlsx",
+  "proposals": 6,
+  "confirmedProposals": 5,
+  "conditionalProposal": "U6",
+  "reviewedPages": 7,
+  "coverageRows": 25,
+  "formulaChecks": "passed",
+  "siteDataUnchanged": true,
+  "inspection": {
+    "recordCount": 1,
+    "truncated": false,
+    "metadata": {
+      "revision": "qelkqq",
+      "target": {
+        "id": "wb/g2qked",
+        "beforeLines": 0,
+        "afterLines": 0
+      },
+      "kind": {
+        "requested": "region",
+        "tokens": [
+          "region"
+        ]
+      },
+      "include": {
+        "tokens": []
+      },
+      "exclude": {
+        "tokens": []
+      },
+      "notices": []
+    }
+  }
+}

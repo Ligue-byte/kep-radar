@@ -1,0 +1,81 @@
+[
+  {
+    "name": "ep-uc-live",
+    "url": "https://t.me/s/ep_uc",
+    "final": "https://t.me/s/ep_uc",
+    "bytes": 165826,
+    "type": "text/html; charset=utf-8",
+    "sha256": "f24fb6ca68ad9df008c320fb893610ee8e0df800da02646ad26e9076721e0a2e"
+  },
+  {
+    "name": "edob2b-live",
+    "url": "https://t.me/s/EDOB2B",
+    "final": "https://t.me/s/EDOB2B",
+    "bytes": 171990,
+    "type": "text/html; charset=utf-8",
+    "sha256": "80f7f49d8ebff19c3b0283fc37c0cfeb004205254204fedfdd42a0d97d6a5a9f"
+  },
+  {
+    "name": "kontur-news",
+    "url": "https://ca.kontur.ru/news",
+    "error": "HTTP Error 404: Not Found"
+  },
+  {
+    "name": "kontur-tariffs",
+    "url": "https://ca.kontur.ru/price",
+    "error": "HTTP Error 404: Not Found"
+  },
+  {
+    "name": "kontur-pdf",
+    "url": "https://ca.kontur.ru/Files/userfiles/file/instruction/kontur_price.pdf",
+    "final": "https://ca.kontur.ru/Files/userfiles/file/instruction/kontur_price.pdf",
+    "bytes": 551220,
+    "type": "application/pdf",
+    "sha256": "dd023df089a3f8e032b20c0b3470c7f375dc0e163dd8df08bb195e6e479d375e"
+  },
+  {
+    "name": "tensor-tariffs",
+    "url": "https://tensor.ru/uc/tariffs",
+    "error": "<urlopen error Tunnel connection failed: 403 Forbidden>"
+  },
+  {
+    "name": "tensor-news",
+    "url": "https://saby.ru/news",
+    "error": "<urlopen error Tunnel connection failed: 403 Forbidden>"
+  },
+  {
+    "name": "osnovanie-news",
+    "url": "https://uc-osnovanie.ru/news/",
+    "error": "<urlopen error Tunnel connection failed: 403 Forbidden>"
+  },
+  {
+    "name": "osnovanie-tariffs",
+    "url": "https://api.uc-osnovanie.ru/api/tariffs",
+    "error": "<urlopen error Tunnel connection failed: 403 Forbidden>"
+  },
+  {
+    "name": "taxcom-news",
+    "url": "https://taxcom.ru/baza-znaniy/elektronnaya-podpis/novosti/",
+    "error": "<urlopen error Tunnel connection failed: 403 Forbidden>"
+  },
+  {
+    "name": "taxcom-price",
+    "url": "https://taxcom.ru/upload/price/price_77.pdf",
+    "error": "<urlopen error Tunnel connection failed: 403 Forbidden>"
+  },
+  {
+    "name": "astral-news",
+    "url": "https://astral.ru/news/",
+    "error": "<urlopen error Tunnel connection failed: 403 Forbidden>"
+  },
+  {
+    "name": "astral-kep",
+    "url": "https://astral.ru/products/astral-et/",
+    "error": "<urlopen error Tunnel connection failed: 403 Forbidden>"
+  },
+  {
+    "name": "astral-mchd",
+    "url": "https://astral.ru/products/astral-doverennost/",
+    "error": "<urlopen error Tunnel connection failed: 403 Forbidden>"
+  }
+]

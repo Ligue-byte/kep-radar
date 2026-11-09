@@ -1,0 +1,111 @@
+{
+  "reviewedAt": "2026-11-03",
+  "scope": "First signals archive and isolated preview; existing Market event data is not overwritten.",
+  "included": [
+    {
+      "id": "mchd-fields-1001",
+      "publishedAt": "2026-01-21",
+      "effectiveAt": "2026-02-01",
+      "verification": "migrated_from_existing_market",
+      "sourceNote": null,
+      "sources": [
+        {
+          "label": "Приказ Минцифры № 1001",
+          "href": "https://publication.pravo.gov.ru/document/0001202601210006"
+        },
+        {
+          "label": "Разъяснение Такском",
+          "href": "https://taxcom.ru/baza-znaniy/elektronnaya-podpis/novosti/mintsifry-rossii-izmenilo-trebovaniya-k-rekvizitam-mashinochitaemykh-doverennostey/"
+        }
+      ]
+    },
+    {
+      "id": "sfr-key-usage",
+      "publishedAt": "2026-08-05",
+      "effectiveAt": "2026-09-01",
+      "verification": "provider_publication_index_and_local_channel",
+      "sourceNote": "Разъяснение поставщика; прямой документ СФР в реестре пока не закреплён.",
+      "sources": [
+        {
+          "label": "Разъяснение Такском",
+          "href": "https://taxcom.ru/baza-znaniy/elektronnaya-podpis/novosti/s-1-sentyabrya-2026-goda-vstupayut-v-silu-novye-trebovaniya-sfr-k-elektronnoy-podpisi/"
+        },
+        {
+          "label": "Публикация «Об ЭП и УЦ»",
+          "href": "https://t.me/ep_uc/5478"
+        }
+      ]
+    },
+    {
+      "id": "mchd-unified-2027",
+      "publishedAt": "2026-08-04",
+      "effectiveAt": "2027-09-01",
+      "verification": "official_regional_publication_and_existing_act_link",
+      "sourceNote": null,
+      "sources": [
+        {
+          "label": "Федеральный закон № 315-ФЗ",
+          "href": "https://publication.pravo.gov.ru/document/0001202608040021"
+        },
+        {
+          "label": "Официальное сообщение о законе",
+          "href": "https://gz.admtyumen.ru/cms/articles.do?newsId=872"
+        }
+      ]
+    },
+    {
+      "id": "taxcom-epd-cases",
+      "publishedAt": "2026-09-24",
+      "effectiveAt": null,
+      "verification": "primary_vendor_page_opened",
+      "sourceNote": null,
+      "sources": [
+        {
+          "label": "Публикация Такском",
+          "href": "https://taxcom.ru/baza-znaniy/perevozochnye-dokumenty/novosti/takskom-podelilsya-keysami-perekhoda-na-epd-na-translogistike-sanktpeterburg/"
+        }
+      ]
+    },
+    {
+      "id": "fsb-355",
+      "publishedAt": "2026-10-16",
+      "effectiveAt": null,
+      "verification": "act_text_in_search_index_and_local_channel",
+      "sourceNote": "Официальный URL закреплён; текст акта сверялся по правовой публикации в поисковом индексе и локальному экспорту канала. Разные даты вступления в силу не перенесены в карточку.",
+      "sources": [
+        {
+          "label": "Приказ ФСБ № 355",
+          "href": "https://publication.pravo.gov.ru/document/0001202610160004"
+        },
+        {
+          "label": "Разбор «Об ЭП и УЦ»",
+          "href": "https://t.me/ep_uc/5764"
+        }
+      ]
+    },
+    {
+      "id": "fns-trusted-notaries",
+      "publishedAt": "2026-10-30",
+      "effectiveAt": null,
+      "verification": "primary_fns_page_opened",
+      "sourceNote": null,
+      "sources": [
+        {
+          "label": "Официальный перечень ФНС",
+          "href": "https://www.nalog.gov.ru/rn77/related_activities/ucfns/dlucfns/"
+        }
+      ]
+    }
+  ],
+  "excluded": [
+    {
+      "candidate": "Taxcom / Aktiv NFC announcement, 19 October",
+      "reason": "The indexed announcement returns a real 404 on the primary site. Not used as a verified new event."
+    },
+    {
+      "candidate": "Treasury paid certificates / bill 619-9",
+      "reason": "Only first-reading reporting was found; direct legislative record was not accessible. Not presented as enacted regulation."
+    }
+  ],
+  "legacySnapshots": 3
+}

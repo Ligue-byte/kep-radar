@@ -5,7 +5,7 @@ const konturPriceListHref = 'https://ca.kontur.ru/Files/userfiles/file/instructi
 export const kontur = {
   brandName: 'Контур',
   eventsName: 'Контура',
-  asOf: '2026-10-19',
+  asOf: "2026-11-09",
   logo: {
     src: './src/assets/competitors/kontur.png',
     alt: 'Иконка Удостоверяющего центра Контур',
@@ -27,89 +27,286 @@ export const kontur = {
     { label: 'Статус', value: 'Не является доверенным лицом УЦ ФНС', status: true }
   ],
   marketComparison: {
-    period: 'Янв–июнь 2025 → Янв–июнь 2026',
-    kpis: [
-      { label: 'Выпущено КЭП', value: '423 → 459 тыс.', note: '+36 тыс. (+8,5%)' },
-      { label: 'Место среди всех УЦ', value: '№ 6 → № 5', note: '+1 позиция' },
-      { label: 'Доля среди коммерческих УЦ', value: '13,1% → 12,6%', note: '−0,5 п.п.' }
-    ],
-    growth: [
-      { id: 'total', label: 'Весь рынок', value: 19.4, display: '+19,4%' },
-      { id: 'commercial', label: 'Коммерческие УЦ', value: 12.7, display: '+12,7%' },
-      { id: 'kontur', label: 'Контур', value: 8.5, display: '+8,5%' }
-    ],
-    conclusion: 'Контур увеличил выпуск КЭП на 8,5%, однако рос медленнее коммерческих УЦ (+12,7%) и рынка в целом (+19,4%). Несмотря на повышение позиции в рейтинге, доля Контура среди коммерческих УЦ сократилась с 13,1% до 12,6%.',
-    categories: {
-      title: 'КЭП по категориям',
-      tooltip: 'Данные внутреннего продуктового учёта Контура, без НЭП и DSS. КЭП физлиц включают сертификаты сотрудников организаций. КЭП ФНС — сертификаты руководителей и ИП, оформленные с помощью Контура и выпускаемые УЦ ФНС. Показатели используются как внутренний продуктовый срез и могут отличаться от публичной рыночной статистики по периметру учёта.',
-      sourceNote: 'Источник: внутренние продуктовые данные Контура · без НЭП и DSS.',
-      defaultYear: 2026,
-      series: [
-        { id: 'individuals', label: 'КЭП физлиц' },
-        { id: 'fns', label: 'КЭП ФНС' }
-      ],
-      years: [
-        {
-          year: 2025,
-          quarters: [
-            { quarter: 1, individuals: 198667, fns: 61037 },
-            { quarter: 2, individuals: 199589, fns: 71710 },
-            { quarter: 3, individuals: 230040, fns: 60029 },
-            { quarter: 4, individuals: 219670, fns: 51662 }
-          ]
-        },
-        {
-          year: 2026,
-          quarters: [
-            { quarter: 1, individuals: 216756, fns: 52172 },
-            { quarter: 2, individuals: 226359, fns: 61490 },
-            { quarter: 3, individuals: 339128, fns: 69190 }
-          ]
-        }
-      ]
+  "period": "Январь–сентябрь 2025 → Январь–сентябрь 2026",
+  "kpis": [
+    {
+      "label": "Выпущено КЭП",
+      "value": "665 → 808 тыс.",
+      "note": "+143 тыс. (+21,5%)"
     },
-    scale: [
+    {
+      "label": "Место среди всех УЦ",
+      "value": "№ 6 → № 5",
+      "note": "+1 позиция"
+    },
+    {
+      "label": "Доля среди коммерческих УЦ",
+      "value": "13,2% → 14,1%",
+      "note": "+0,9 п.п."
+    }
+  ],
+  "growth": [
+    {
+      "id": "total",
+      "label": "Весь рынок",
+      "value": 20.6,
+      "display": "+20,6%"
+    },
+    {
+      "id": "commercial",
+      "label": "Коммерческие УЦ",
+      "value": 13.5,
+      "display": "+13,5%"
+    },
+    {
+      "id": "kontur",
+      "label": "Контур",
+      "value": 21.5,
+      "display": "+21,5%"
+    }
+  ],
+  "conclusion": "За январь–сентябрь 2026 года Контур выпустил 808 тыс. КЭП — на 143 тыс., или 21,5%, больше, чем за те же месяцы 2025 года. Коммерческий сегмент за это время вырос на 13,5%, поэтому доля Контура в нём увеличилась с 13,2% до 14,1%. По темпу роста Контур уступает Тензору (+28,5%) и АйТи Мониторингу (+27,0%).",
+  "categories": {
+    "title": "КЭП по категориям",
+    "tooltip": "Данные внутреннего продуктового учёта Контура, без НЭП и DSS. КЭП физлиц включают сертификаты сотрудников организаций. КЭП ФНС — сертификаты руководителей и ИП, оформленные с помощью Контура и выпускаемые УЦ ФНС. Показатели используются как внутренний продуктовый срез и могут отличаться от публичной рыночной статистики по периметру учёта.",
+    "sourceNote": "Источник: внутренние продуктовые данные Контура · без НЭП и DSS.",
+    "defaultYear": 2026,
+    "series": [
       {
-        label: 'Клиентская база',
-        value: '3,1 млн+',
-        note: '2026 · все клиенты экосистемы',
-        infoEmbedded: {
-          before: 'Клиенты всей экосистемы Контура, использующие различные продукты компании. Это не количество клиентов УЦ. Методика подсчёта не раскрыта. ',
-          source: { href: 'https://kontur.ru/about' },
-          linkText: 'Данные с сайта Контура'
-        },
-        sources: [
-          { label: 'Сайт Контура ↗', href: 'https://kontur.ru/about' }
+        "id": "individuals",
+        "label": "КЭП физлиц"
+      },
+      {
+        "id": "fns",
+        "label": "КЭП ФНС"
+      }
+    ],
+    "years": [
+      {
+        "year": 2025,
+        "monthlySource": "2025 Серты ФЛ и ФНС.xlsx",
+        "months": [
+          {
+            "month": 1,
+            "individuals": 61347,
+            "fns": 18594
+          },
+          {
+            "month": 2,
+            "individuals": 65189,
+            "fns": 20299
+          },
+          {
+            "month": 3,
+            "individuals": 72131,
+            "fns": 22144
+          },
+          {
+            "month": 4,
+            "individuals": 70276,
+            "fns": 27243
+          },
+          {
+            "month": 5,
+            "individuals": 63033,
+            "fns": 21501
+          },
+          {
+            "month": 6,
+            "individuals": 66280,
+            "fns": 22966
+          },
+          {
+            "month": 7,
+            "individuals": 77217,
+            "fns": 20760
+          },
+          {
+            "month": 8,
+            "individuals": 80002,
+            "fns": 18617
+          },
+          {
+            "month": 9,
+            "individuals": 72821,
+            "fns": 20652
+          },
+          {
+            "month": 10,
+            "individuals": 75311,
+            "fns": 17966
+          },
+          {
+            "month": 11,
+            "individuals": 67983,
+            "fns": 14419
+          },
+          {
+            "month": 12,
+            "individuals": 76376,
+            "fns": 19277
+          }
+        ],
+        "quarters": [
+          {
+            "quarter": 1,
+            "individuals": 198667,
+            "fns": 61037
+          },
+          {
+            "quarter": 2,
+            "individuals": 199589,
+            "fns": 71710
+          },
+          {
+            "quarter": 3,
+            "individuals": 230040,
+            "fns": 60029
+          },
+          {
+            "quarter": 4,
+            "individuals": 219670,
+            "fns": 51662
+          }
         ]
       },
       {
-        label: 'Выручка компании',
-        value: '44,2 млрд ₽',
-        rawValue: 44.187,
-        note: '2025',
-        info: 'Сумма выручки двух компаний: АО «ПФ „СКБ Контур“» — около 40,3 млрд ₽; ООО «Сертум-Про» — около 3,9 млрд ₽. Общая выручка по всем продуктам и услугам, не только КЭП. Внутригрупповые расчёты не исключены.',
-        source: { label: 'ГИР БО ФНС России ↗', href: 'https://bo.nalog.gov.ru/' }
-      },
-      {
-        label: 'Сеть выдачи',
-        value: '6 000+',
-        note: 'центров обслуживания',
-        infoEmbedded: {
-          before: 'На сайте УЦ Контура заявлено более 6 000 центров обслуживания. В публикации компании за январь 2025 года аналогичный масштаб указан для офисов выдачи сертификатов ЭП. Точная актуальная структура сети не раскрыта. ',
-          source: { href: 'https://ca.kontur.ru/systems/obmosreg' },
-          linkText: 'Сайт УЦ Контура',
-          after: '; ',
-          extraSources: [
-            { href: 'https://kontur.ru/press/news/54820-uc_kontura_vypustil_18_mln_sertifikatov', text: 'официальная публикация Контура', after: '.' }
-          ]
-        },
-        sources: [
-          { label: 'Сайт УЦ Контура ↗', href: 'https://ca.kontur.ru/systems/obmosreg' },
-          { label: 'Официальная публикация Контура ↗', href: 'https://kontur.ru/press/news/54820-uc_kontura_vypustil_18_mln_sertifikatov' }
+        "year": 2026,
+        "monthlySource": "Копия 2026 Серты ФЛ и ФНС.xlsx",
+        "months": [
+  {
+    "month": 1,
+    "individuals": 56796,
+    "fns": 15023
+  },
+  {
+    "month": 2,
+    "individuals": 70254,
+    "fns": 17840
+  },
+  {
+    "month": 3,
+    "individuals": 89706,
+    "fns": 19309
+  },
+  {
+    "month": 4,
+    "individuals": 77408,
+    "fns": 23110
+  },
+  {
+    "month": 5,
+    "individuals": 69076,
+    "fns": 17639
+  },
+  {
+    "month": 6,
+    "individuals": 79875,
+    "fns": 20741
+  },
+  {
+    "month": 7,
+    "individuals": 89897,
+    "fns": 21828
+  },
+  {
+    "month": 8,
+    "individuals": 130336,
+    "fns": 26210
+  },
+  {
+    "month": 9,
+    "individuals": 118895,
+    "fns": 21152
+  },
+  {
+    "month": 10,
+    "individuals": 90300,
+    "fns": 15900
+  }
+],
+        "quarters": [
+          {
+            "quarter": 1,
+            "individuals": 216756,
+            "fns": 52172
+          },
+          {
+            "quarter": 2,
+            "individuals": 226359,
+            "fns": 61490
+          },
+          {
+            "quarter": 3,
+            "individuals": 339128,
+            "fns": 69190
+          }
         ]
       }
     ]
   },
+  "scale": [
+    {
+      "label": "Клиентская база",
+      "value": "3,1 млн+",
+      "note": "2026 · все клиенты экосистемы",
+      "infoEmbedded": {
+        "before": "Клиенты всей экосистемы Контура, использующие различные продукты компании. Это не количество клиентов УЦ. Методика подсчёта не раскрыта. ",
+        "source": {
+          "href": "https://kontur.ru/about"
+        },
+        "linkText": "Данные с сайта Контура"
+      },
+      "sources": [
+        {
+          "label": "Сайт Контура ↗",
+          "href": "https://kontur.ru/about"
+        }
+      ]
+    },
+    {
+      "label": "Выручка компании",
+      "value": "44,2 млрд ₽",
+      "rawValue": 44.187,
+      "note": "2025",
+      "info": "Сумма выручки двух компаний: АО «ПФ „СКБ Контур“» — около 40,3 млрд ₽; ООО «Сертум-Про» — около 3,9 млрд ₽. Общая выручка по всем продуктам и услугам, не только КЭП. Внутригрупповые расчёты не исключены.",
+      "source": {
+        "label": "ГИР БО ФНС России ↗",
+        "href": "https://bo.nalog.gov.ru/"
+      }
+    },
+    {
+      "label": "Сеть выдачи",
+      "value": "6 000+",
+      "note": "центров обслуживания",
+      "infoEmbedded": {
+        "before": "На сайте УЦ Контура заявлено более 6 000 центров обслуживания. В публикации компании за январь 2025 года аналогичный масштаб указан для офисов выдачи сертификатов ЭП. Точная актуальная структура сети не раскрыта. ",
+        "source": {
+          "href": "https://ca.kontur.ru/systems/obmosreg"
+        },
+        "linkText": "Сайт УЦ Контура",
+        "after": "; ",
+        "extraSources": [
+          {
+            "href": "https://kontur.ru/press/news/54820-uc_kontura_vypustil_18_mln_sertifikatov",
+            "text": "официальная публикация Контура",
+            "after": "."
+          }
+        ]
+      },
+      "sources": [
+        {
+          "label": "Сайт УЦ Контура ↗",
+          "href": "https://ca.kontur.ru/systems/obmosreg"
+        },
+        {
+          "label": "Официальная публикация Контура ↗",
+          "href": "https://kontur.ru/press/news/54820-uc_kontura_vypustil_18_mln_sertifikatov"
+        }
+      ]
+    }
+  ]
+},
   positioningV2: {
     positioning: {
       text: 'Коммерческий УЦ для частных лиц и организаций, сочетающий выпуск электронной подписи с сопровождением её использования и корпоративными решениями для работы с КЭП и МЧД.',
@@ -718,265 +915,341 @@ export const kontur = {
     analysis: 'Контур представлен в профессиональной повестке безопасности ЭП и цифрового подписания. При высоких оценках центров в изученных отзывах повторяются сложности с технической поддержкой и мобильной подписью. Масштаб этих проблем среди всех клиентов неизвестен.'
   },
   events: [
-    {
-      date: 'ИЮН 2026',
-      eventDate: '2026-06-26',
-      tags: ['НОВЫЙ СЦЕНАРИЙ'],
-      title: 'NFC-подписание для сотрудников',
-      summary: 'УЦ Контура и «Актив» расширили мобильное подписание через NFC-токен на сотрудников организаций. Ранее сценарий был доступен руководителям и ИП.',
-      details: 'Для подписания используются Контур.Диадок, Контур.Подпись и Рутокен ЭЦП 3.0 NFC. Сертификаты сотрудников можно оформить через УЦ Контура или Корпоративный центр регистрации.',
-      whyItMatters: 'Контур расширяет мобильное подписание на корпоративный сегмент, сохраняя аппаратное хранение ключа. Усиливается связь услуг УЦ с Диадоком.',
-      sources: [{ shortLabel: 'Контур', label: 'Контур — NFC-подписание для сотрудников ↗', href: 'https://kontur.ru/press/news/86553-podpisyvat_dokumenty_na_telefone_s_pomoshchyu_nfc_tokenov' }]
-    },
-    {
-      date: 'ИЮН 2026',
-      eventDate: '2026-06-03',
-      tags: ['НОВЫЙ СЦЕНАРИЙ'],
-      title: '«Госключ» появился в API Диадока',
-      summary: 'Диадок добавил в API подписание через «Госключ». Сотрудники могут подписывать документы со смартфона без токена в интеграционных решениях.',
-      details: 'С марта 2026 года подписание через «Госключ» доступно в веб-интерфейсе Диадока, с июня — через API.',
-      caveat: 'Сертификат выпускается в «Госключе», а не в УЦ Контура.',
-      whyItMatters: '«Госключ» расширяет сценарии мобильного подписания в Диадоке и может частично замещать спрос на платные сертификаты в поддерживаемых сценариях.',
-      sources: [
-        { shortLabel: 'Диадок', label: 'Диадок — «Госключ» через API ↗', href: 'https://www.diadoc.ru/articles/86081-gosklyuch_v_api_diadoka' },
-        { label: 'Диадок — подписание через «Госключ» ↗', href: 'https://www.diadoc.ru/articles/84046-dokumenty_iz_diadoka' }
-      ]
-    },
-    {
-      date: 'МАЙ 2026',
-      eventDate: '2026-05-21',
-      tags: ['ПРОДУКТ'],
-      title: 'Мобильная КЭП без токена',
-      summary: 'УЦ Контура совместно с КриптоПро внедрил электронную подпись на смартфоне без физического токена через приложение Контур.Подпись.',
-      details: 'Решение использует технологию «КриптоПро Ключ». На момент запуска подписание поддерживалось в мобильном Диадоке, сервисах Контур.Банка и Контур.Недвижимости.',
-      whyItMatters: 'Контур развивает альтернативу КЭП на аппаратном носителе и расширяет мобильное подписание внутри собственной экосистемы.',
-      sources: [{ shortLabel: 'Контур', label: 'Контур — мобильная подпись с КриптоПро ↗', href: 'https://kontur.ru/press/news/85817-udostoveryayushchiy_centr_pri_uchastii_kriptopro' }]
-    },
-    {
-      date: 'МАЙ 2026',
-      eventDate: '2026-05-08',
-      tags: ['НОВЫЙ КАНАЛ'],
-      title: 'Онлайн-покупка тарифа «1 МЧД»',
-      summary: 'Контур.Доверенность запустила самостоятельную покупку тарифа на одну МЧД без обращения к менеджеру.',
-      details: 'Партнёры могут направлять клиентов по реферальной ссылке; покупатель самостоятельно оформляет заказ.',
-      whyItMatters: 'Продажа единичной МЧД переходит в self-service, сокращая необходимость участия менеджера. Реферальный механизм поддерживает партнёрское привлечение.',
-      sources: [{ shortLabel: 'Контур', label: 'Контур — обновления Контур.Доверенности ↗', href: 'https://kontur.ru/press/news/86334-obnovleniya_v_servisah_kontura' }]
-    }
-  ],
-  methodologyV2: {
-    "reading": [
-      "Рыночная статистика выпуска КЭП и внутренний продуктовый учёт Контура имеют разный периметр. Их показатели нельзя напрямую сопоставлять или суммировать."
+  {
+    "id": "kontur-mobile-consignors-2026",
+    "eventDate": "2026-11-03",
+    "eventDateBasis": "publication",
+    "publishedAt": "2026-11-03",
+    "date": "НОЯ 2026",
+    "tags": [
+      "НОВЫЙ СЦЕНАРИЙ"
     ],
+    "title": "Контур расширил мобильное подписание на грузоотправителей",
+    "summary": "В Логистике от Контур.Диадока грузоотправители могут подписывать ЭТрН со смартфона — КЭП или УНЭП через Госключ.",
+    "details": "В Логистике от Контур.Диадока грузоотправители могут подписывать ЭТрН со смартфона — КЭП или УНЭП через Госключ.",
+    "whyItMatters": "Подписание становится доступно непосредственно на месте отгрузки. Для Контура это расширение применения мобильной ЭП в сегменте грузоотправителей.",
     "sources": [
       {
-        "name": "Внутренний документ «Конкурентный анализ КЭП»",
-        "links": [
-          {
-            "label": "Google Sheets ↗",
-            "href": "https://docs.google.com/spreadsheets/d/1DH1GR1PkLCfFp8jVYk-sDcFaSCtdHBwrp1JfqmmMwoE/edit?gid=0#gid=0"
-          }
-        ]
+        "shortLabel": "Контур",
+        "label": "Контур — мобильное подписание для грузоотправителей",
+        "href": "https://kontur.ru/press/news/89189-etrn_v_mobilnom_prilozhenii_logistiki_ot_konturdiadoka"
+      }
+    ]
+  },
+  {
+    "date": "ИЮН 2026",
+    "eventDate": "2026-06-26",
+    "tags": [
+      "НОВЫЙ СЦЕНАРИЙ"
+    ],
+    "title": "NFC-подписание для сотрудников",
+    "summary": "УЦ Контура и «Актив» расширили мобильное подписание через NFC-токен на сотрудников организаций. Ранее сценарий был доступен руководителям и ИП.",
+    "details": "Для подписания используются Контур.Диадок, Контур.Подпись и Рутокен ЭЦП 3.0 NFC. Сертификаты сотрудников можно оформить через УЦ Контура или Корпоративный центр регистрации.",
+    "whyItMatters": "Контур расширяет мобильное подписание на корпоративный сегмент, сохраняя аппаратное хранение ключа. Усиливается связь услуг УЦ с Диадоком.",
+    "sources": [
+      {
+        "shortLabel": "Контур",
+        "label": "Контур — NFC-подписание для сотрудников ↗",
+        "href": "https://kontur.ru/press/news/86553-podpisyvat_dokumenty_na_telefone_s_pomoshchyu_nfc_tokenov"
+      }
+    ]
+  },
+  {
+    "date": "ИЮН 2026",
+    "eventDate": "2026-06-03",
+    "tags": [
+      "НОВЫЙ СЦЕНАРИЙ"
+    ],
+    "title": "«Госключ» появился в API Диадока",
+    "summary": "Диадок добавил в API подписание через «Госключ». Сотрудники могут подписывать документы со смартфона без токена в интеграционных решениях.",
+    "details": "С марта 2026 года подписание через «Госключ» доступно в веб-интерфейсе Диадока, с июня — через API.",
+    "caveat": "Сертификат выпускается в «Госключе», а не в УЦ Контура.",
+    "whyItMatters": "«Госключ» расширяет сценарии мобильного подписания в Диадоке и может частично замещать спрос на платные сертификаты в поддерживаемых сценариях.",
+    "sources": [
+      {
+        "shortLabel": "Диадок",
+        "label": "Диадок — «Госключ» через API ↗",
+        "href": "https://www.diadoc.ru/articles/86081-gosklyuch_v_api_diadoka"
       },
       {
-        "name": "Контур.Крипто",
-        "links": [
-          {
-            "label": "Контур.Крипто ↗",
-            "href": "https://crypto.kontur.ru/"
-          }
-        ]
-      },
+        "label": "Диадок — подписание через «Госключ» ↗",
+        "href": "https://www.diadoc.ru/articles/84046-dokumenty_iz_diadoka"
+      }
+    ]
+  },
+  {
+    "date": "МАЙ 2026",
+    "eventDate": "2026-05-21",
+    "tags": [
+      "ПРОДУКТ"
+    ],
+    "title": "Мобильная КЭП без токена",
+    "summary": "УЦ Контура совместно с КриптоПро внедрил электронную подпись на смартфоне без физического токена через приложение Контур.Подпись.",
+    "details": "Решение использует технологию «КриптоПро Ключ». На момент запуска подписание поддерживалось в мобильном Диадоке, сервисах Контур.Банка и Контур.Недвижимости.",
+    "whyItMatters": "Контур развивает альтернативу КЭП на аппаратном носителе и расширяет мобильное подписание внутри собственной экосистемы.",
+    "sources": [
       {
-        "name": "ФНС России — реестр доверенных лиц УЦ ФНС",
-        "links": [
-          {
-            "label": "ФНС России ↗",
-            "href": "https://www.nalog.gov.ru/rn77/related_activities/ucfns/dlucfns/"
-          }
-        ]
-      },
+        "shortLabel": "Контур",
+        "label": "Контур — мобильная подпись с КриптоПро ↗",
+        "href": "https://kontur.ru/press/news/85817-udostoveryayushchiy_centr_pri_uchastii_kriptopro"
+      }
+    ]
+  },
+  {
+    "date": "МАЙ 2026",
+    "eventDate": "2026-05-08",
+    "tags": [
+      "НОВЫЙ КАНАЛ"
+    ],
+    "title": "Онлайн-покупка тарифа «1 МЧД»",
+    "summary": "Контур.Доверенность запустила самостоятельную покупку тарифа на одну МЧД без обращения к менеджеру.",
+    "details": "Партнёры могут направлять клиентов по реферальной ссылке; покупатель самостоятельно оформляет заказ.",
+    "whyItMatters": "Продажа единичной МЧД переходит в self-service, сокращая необходимость участия менеджера. Реферальный механизм поддерживает партнёрское привлечение.",
+    "sources": [
       {
-        "name": "ГИР БО ФНС России — бухгалтерская отчётность",
-        "links": [
-          {
-            "label": "СКБ Контур ↗",
-            "href": "https://bo.nalog.gov.ru/organizations-card/3446248"
-          },
-          {
-            "label": "Сертум-Про ↗",
-            "href": "https://bo.nalog.gov.ru/organizations-card/4654206"
-          }
-        ]
-      },
-      {
-        "name": "Официальный сайт УЦ Контура и масштаб компании",
-        "links": [
-          {
-            "label": "УЦ Контура ↗",
-            "href": "https://ca.kontur.ru/"
-          },
-          {
-            "label": "О компании ↗",
-            "href": "https://kontur.ru/about"
-          }
-        ]
-      },
-      {
-        "name": "Корпоративный центр регистрации и клиентские кейсы",
-        "links": [
-          {
-            "label": "КЦР ↗",
-            "href": "https://ca.kontur.ru/korporativnim-klientam"
-          },
-          {
-            "label": "Корпоративный выпуск ↗",
-            "href": "https://ca.kontur.ru/korporativnim-klientam/vipusk"
-          },
-          {
-            "label": "Клиентские кейсы ↗",
-            "href": "https://ca.kontur.ru/responses"
-          }
-        ]
-      },
-      {
-        "name": "Контур.Доверенность и API",
-        "links": [
-          {
-            "label": "Тарифы и пакеты МЧД ↗",
-            "href": "https://kontur.ru/mchd/price"
-          },
-          {
-            "label": "API Контур.Доверенности ↗",
-            "href": "https://kontur.ru/mchd/api"
-          },
-          {
-            "label": "API КЦР ↗",
-            "href": "https://ca.kontur.ru/korporativnim-klientam/api"
-          }
-        ]
-      },
-      {
-        "name": "Продукты, тарифы и специальные предложения КЭП",
-        "links": [
-          {
-            "label": "КЭП для руководителей и ИП ↗",
-            "href": "https://ca.kontur.ru/certificate/fns"
-          },
-          {
-            "label": "КЭП для сотрудников ↗",
-            "href": "https://ca.kontur.ru/certificate/employees"
-          },
-          {
-            "label": "КЭП для физлиц ↗",
-            "href": "https://ca.kontur.ru/certificate/private"
-          },
-          {
-            "label": "Универсальная КЭП и сервисы ↗",
-            "href": "https://ca.kontur.ru/certificate/158"
-          },
-          {
-            "label": "КЭП и МЧД для главбуха ↗",
-            "href": "https://ca.kontur.ru/podpis-dlya-glavbuha"
-          },
-          {
-            "label": "Прайс-лист УЦ от 21.04.2026 (часть 1) ↗",
-            "href": "https://ca.kontur.ru/Files/userfiles/file/instruction/kontur_price.pdf"
-          },
-          {
-            "label": "Документы УЦ ↗",
-            "href": "https://ca.kontur.ru/about/documents/48"
-          }
-        ]
-      },
-      {
-        "name": "Онлайн-покупка и партнёрские продажи",
-        "links": [
-          {
-            "label": "Оформление заказа ↗",
-            "href": "https://support.kontur.ru/ca/86928-podbor_tarifa"
-          },
-          {
-            "label": "Продление КЭП ↗",
-            "href": "https://support.kontur.ru/ca/38744-obnovlenie_sertifikata_kep"
-          },
-          {
-            "label": "Реферальная программа ↗",
-            "href": "https://kontur.ru/partnership/online/ca"
-          },
-          {
-            "label": "Официальные представители ↗",
-            "href": "https://kontur.ru/partnership/sclegal"
-          },
-          {
-            "label": "Условия вознаграждения ↗",
-            "href": "https://kontur.ru/partnership/blog/85723-pravila_rascheta_voznagrazhdeniya_referalnoy_programmy"
-          }
-        ]
-      },
-      {
-        "name": "Мобильная электронная подпись",
-        "links": [
-          {
-            "label": "Подписание без токена ↗",
-            "href": "https://kontur.ru/press/news/85817-udostoveryayushchiy_centr_pri_uchastii_kriptopro"
-          },
-          {
-            "label": "Подписание через NFC ↗",
-            "href": "https://kontur.ru/press/news/86553-podpisyvat_dokumenty_na_telefone_s_pomoshchyu_nfc_tokenov"
-          }
-        ]
-      },
-      {
-        "name": "Профессиональное присутствие Контура",
-        "links": [
-          {
-            "label": "Форум «Цифровые решения» ↗",
-            "href": "https://kontur.ru/press/news/88713-kontur_ot_imperativa_v_primenenii_epd_k_udobstvu_podpisaniya_dokumentov"
-          },
-          {
-            "label": "PKI-Форум Россия 2026 ↗",
-            "href": "https://pki-forum.ru/materials"
-          },
-          {
-            "label": "Конференция «Искусство бизнеса» ↗",
-            "href": "https://kontur.ru/press/news/86375-cifrovoy_perimetr_edo"
-          }
-        ]
-      },
-      {
-        "name": "Публичные представители Контура",
-        "links": [
-          {
-            "label": "Эксперты Контура ↗",
-            "href": "https://kontur.ru/about/management"
-          },
-          {
-            "label": "Экспертиза по КЭП и МЧД ↗",
-            "href": "https://ca.kontur.ru/articles/88680-vypustit_mchd"
-          }
-        ]
-      },
-      {
-        "name": "Функциональность — проверка 02.11.2026",
-        "links": [
-          {
-            "href": "https://support.kontur.ru/ca/80916-rabota_s_sertifikatami_organizacii",
-            "label": "Официальная документация ↗"
-          },
-          {
-            "href": "https://support.kontur.ru/ca/38743-vypusk_novogo_sertifikata_kep",
-            "label": "Официальная документация ↗"
-          },
-          {
-            "href": "https://ca.kontur.ru/ep-na-mobilnom-telefone",
-            "label": "Официальная документация ↗"
-          },
-          {
-            "href": "https://support.kontur.ru/mchd/38893-vozmozhnosti_mchd",
-            "label": "Официальная документация ↗"
-          }
-        ]
+        "shortLabel": "Контур",
+        "label": "Контур — обновления Контур.Доверенности ↗",
+        "href": "https://kontur.ru/press/news/86334-obnovleniya_v_servisah_kontura"
       }
     ]
   }
+],
+  methodologyV2: {
+  "reading": [
+    "Рыночная статистика выпуска КЭП и внутренний продуктовый учёт Контура имеют разный периметр. Их показатели нельзя напрямую сопоставлять или суммировать."
+  ],
+  "sources": [
+    {
+      "name": "Внутренний документ «Конкурентный анализ КЭП»",
+      "links": [
+        {
+          "label": "Google Sheets ↗",
+          "href": "https://docs.google.com/spreadsheets/d/1DH1GR1PkLCfFp8jVYk-sDcFaSCtdHBwrp1JfqmmMwoE/edit?gid=0#gid=0"
+        }
+      ]
+    },
+    {
+      "name": "Контур.Крипто",
+      "links": [
+        {
+          "label": "Контур.Крипто ↗",
+          "href": "https://crypto.kontur.ru/"
+        }
+      ]
+    },
+    {
+      "name": "ФНС России — реестр доверенных лиц УЦ ФНС",
+      "links": [
+        {
+          "label": "ФНС России ↗",
+          "href": "https://www.nalog.gov.ru/rn77/related_activities/ucfns/dlucfns/"
+        }
+      ]
+    },
+    {
+      "name": "ГИР БО ФНС России — бухгалтерская отчётность",
+      "links": [
+        {
+          "label": "СКБ Контур ↗",
+          "href": "https://bo.nalog.gov.ru/organizations-card/3446248"
+        },
+        {
+          "label": "Сертум-Про ↗",
+          "href": "https://bo.nalog.gov.ru/organizations-card/4654206"
+        }
+      ]
+    },
+    {
+      "name": "Официальный сайт УЦ Контура и масштаб компании",
+      "links": [
+        {
+          "label": "УЦ Контура ↗",
+          "href": "https://ca.kontur.ru/"
+        },
+        {
+          "label": "О компании ↗",
+          "href": "https://kontur.ru/about"
+        }
+      ]
+    },
+    {
+      "name": "Корпоративный центр регистрации и клиентские кейсы",
+      "links": [
+        {
+          "label": "КЦР ↗",
+          "href": "https://ca.kontur.ru/korporativnim-klientam"
+        },
+        {
+          "label": "Корпоративный выпуск ↗",
+          "href": "https://ca.kontur.ru/korporativnim-klientam/vipusk"
+        },
+        {
+          "label": "Клиентские кейсы ↗",
+          "href": "https://ca.kontur.ru/responses"
+        }
+      ]
+    },
+    {
+      "name": "Контур.Доверенность и API",
+      "links": [
+        {
+          "label": "Тарифы и пакеты МЧД ↗",
+          "href": "https://kontur.ru/mchd/price"
+        },
+        {
+          "label": "API Контур.Доверенности ↗",
+          "href": "https://kontur.ru/mchd/api"
+        },
+        {
+          "label": "API КЦР ↗",
+          "href": "https://ca.kontur.ru/korporativnim-klientam/api"
+        }
+      ]
+    },
+    {
+      "name": "Продукты, тарифы и специальные предложения КЭП",
+      "links": [
+        {
+          "label": "КЭП для руководителей и ИП ↗",
+          "href": "https://ca.kontur.ru/certificate/fns"
+        },
+        {
+          "label": "КЭП для сотрудников ↗",
+          "href": "https://ca.kontur.ru/certificate/employees"
+        },
+        {
+          "label": "КЭП для физлиц ↗",
+          "href": "https://ca.kontur.ru/certificate/private"
+        },
+        {
+          "label": "Универсальная КЭП и сервисы ↗",
+          "href": "https://ca.kontur.ru/certificate/158"
+        },
+        {
+          "label": "КЭП и МЧД для главбуха ↗",
+          "href": "https://ca.kontur.ru/podpis-dlya-glavbuha"
+        },
+        {
+          "label": "Прайс-лист УЦ от 21.04.2026 (часть 1) ↗",
+          "href": "https://ca.kontur.ru/Files/userfiles/file/instruction/kontur_price.pdf"
+        },
+        {
+          "label": "Документы УЦ ↗",
+          "href": "https://ca.kontur.ru/about/documents/48"
+        }
+      ]
+    },
+    {
+      "name": "Онлайн-покупка и партнёрские продажи",
+      "links": [
+        {
+          "label": "Оформление заказа ↗",
+          "href": "https://support.kontur.ru/ca/86928-podbor_tarifa"
+        },
+        {
+          "label": "Продление КЭП ↗",
+          "href": "https://support.kontur.ru/ca/38744-obnovlenie_sertifikata_kep"
+        },
+        {
+          "label": "Реферальная программа ↗",
+          "href": "https://kontur.ru/partnership/online/ca"
+        },
+        {
+          "label": "Официальные представители ↗",
+          "href": "https://kontur.ru/partnership/sclegal"
+        },
+        {
+          "label": "Условия вознаграждения ↗",
+          "href": "https://kontur.ru/partnership/blog/85723-pravila_rascheta_voznagrazhdeniya_referalnoy_programmy"
+        }
+      ]
+    },
+    {
+      "name": "Мобильная электронная подпись",
+      "links": [
+        {
+          "label": "Подписание без токена ↗",
+          "href": "https://kontur.ru/press/news/85817-udostoveryayushchiy_centr_pri_uchastii_kriptopro"
+        },
+        {
+          "label": "Подписание через NFC ↗",
+          "href": "https://kontur.ru/press/news/86553-podpisyvat_dokumenty_na_telefone_s_pomoshchyu_nfc_tokenov"
+        }
+      ]
+    },
+    {
+      "name": "Профессиональное присутствие Контура",
+      "links": [
+        {
+          "label": "Форум «Цифровые решения» ↗",
+          "href": "https://kontur.ru/press/news/88713-kontur_ot_imperativa_v_primenenii_epd_k_udobstvu_podpisaniya_dokumentov"
+        },
+        {
+          "label": "PKI-Форум Россия 2026 ↗",
+          "href": "https://pki-forum.ru/materials"
+        },
+        {
+          "label": "Конференция «Искусство бизнеса» ↗",
+          "href": "https://kontur.ru/press/news/86375-cifrovoy_perimetr_edo"
+        }
+      ]
+    },
+    {
+      "name": "Публичные представители Контура",
+      "links": [
+        {
+          "label": "Эксперты Контура ↗",
+          "href": "https://kontur.ru/about/management"
+        },
+        {
+          "label": "Экспертиза по КЭП и МЧД ↗",
+          "href": "https://ca.kontur.ru/articles/88680-vypustit_mchd"
+        }
+      ]
+    },
+    {
+      "name": "Функциональность — проверка 02.11.2026",
+      "links": [
+        {
+          "href": "https://support.kontur.ru/ca/80916-rabota_s_sertifikatami_organizacii",
+          "label": "Официальная документация ↗"
+        },
+        {
+          "href": "https://support.kontur.ru/ca/38743-vypusk_novogo_sertifikata_kep",
+          "label": "Официальная документация ↗"
+        },
+        {
+          "href": "https://ca.kontur.ru/ep-na-mobilnom-telefone",
+          "label": "Официальная документация ↗"
+        },
+        {
+          "href": "https://support.kontur.ru/mchd/38893-vozmozhnosti_mchd",
+          "label": "Официальная документация ↗"
+        }
+      ]
+    },
+    {
+      "name": "КЭП: январь–сентябрь 2025 и 2026",
+      "links": [
+        {
+          "label": "Срез 2025",
+          "href": "https://t.me/ep_uc/4100"
+        },
+        {
+          "label": "Срез 2026",
+          "href": "https://t.me/ep_uc/5686"
+        }
+      ]
+    },
+    {
+      "name": "Контур — мобильное подписание для грузоотправителей",
+      "links": [
+        {
+          "label": "Контур",
+          "href": "https://kontur.ru/press/news/89189-etrn_v_mobilnom_prilozhenii_logistiki_ot_konturdiadoka"
+        }
+      ]
+    }
+  ]
+}
 };

@@ -1,0 +1,16 @@
+{
+ "ep-uc-live":"https://t.me/s/ep_uc",
+ "edob2b-live":"https://t.me/s/EDOB2B",
+ "kontur-news":"https://ca.kontur.ru/news",
+ "kontur-tariffs":"https://ca.kontur.ru/price",
+ "kontur-pdf":"https://ca.kontur.ru/Files/userfiles/file/instruction/kontur_price.pdf",
+ "tensor-tariffs":"https://tensor.ru/uc/tariffs",
+ "tensor-news":"https://saby.ru/news",
+ "osnovanie-news":"https://uc-osnovanie.ru/news/",
+ "osnovanie-tariffs":"https://api.uc-osnovanie.ru/api/tariffs",
+ "taxcom-news":"https://taxcom.ru/baza-znaniy/elektronnaya-podpis/novosti/",
+ "taxcom-price":"https://taxcom.ru/upload/price/price_77.pdf",
+ "astral-news":"https://astral.ru/news/",
+ "astral-kep":"https://astral.ru/products/astral-et/",
+ "astral-mchd":"https://astral.ru/products/astral-doverennost/"
+}

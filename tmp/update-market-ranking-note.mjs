@@ -1,0 +1,15 @@
+import {readFile,writeFile} from 'node:fs/promises';
+const path='src/market-periods.js';
+let source=(await readFile(path,'utf8')).replaceAll('\r\n','\n');
+source=source.replace(/^  const selectedSources=.*\n/m,'');
+source=source.replace(/  <details class="period-method">[^\n]*<\/details>`;/,'`;');
+source=source.replace('<p class="period-source-note">Количество сертификатов, приблизительные значения. Прочерк означает отсутствие сопоставимого значения. «Другие УЦ» — остаток после известных строк каждого периода.</p>','<p class="period-source-note">Источник: <a href="https://t.me/ep_uc" target="_blank" rel="noreferrer">Telegram-канал «Об ЭП и УЦ»</a>, публикации за выбранные периоды. Показан выпуск квалифицированных сертификатов. «Другие УЦ» — удостоверяющие центры, не вошедшие в опубликованный топ-10. Прочерк означает отсутствие сопоставимых данных.</p>');
+source=source.replace('Отсутствующая строка УЦ не означает нулевой выпуск.`;','Отсутствующая строка УЦ не означает нулевой выпуск.${view.currentRaw.direct?\'\':\' Для расчётного диапазона состав показанных УЦ получен по исходным рейтингам; он не является подтверждённым топ-10 именно этого периода.\'}`;');
+if(source.includes('Источники и расчёт периодов')||source.includes('selectedSources'))throw new Error('The expanded methodology block was not removed');
+await writeFile(path,source);
+const doc='docs/MARKET_PAGE_METHOD.md';
+let method=await readFile(doc,'utf8');
+const note='\n**Подпись под рейтингом.** По согласованию от 3 ноября 2026 отдельный блок «Источники и расчёт периодов» не показывается. Под таблицей: «Источник: Telegram-канал „Об ЭП и УЦ“, публикации за выбранные периоды. Показан выпуск квалифицированных сертификатов. „Другие УЦ“ — удостоверяющие центры, не вошедшие в опубликованный топ-10. Прочерк означает отсутствие сопоставимых данных». Название канала — ссылка на `https://t.me/ep_uc`. Методы, ограничения и точные ссылки публикаций сохраняются в XLSX; tooltip расчётного диапазона уточняет, что состав не является подтверждённым топ-10 именно этого периода.\n\n';
+method=method.replace('### 5.5.',note+'### 5.5.');
+await writeFile(doc,method);
+console.log('Approved ranking note applied; expanded methodology removed; calculation caveat retained in tooltip and export.');

@@ -1,0 +1,129 @@
+{
+  "scope": "Без НЭП и DSS",
+  "years": [
+    {
+      "year": 2025,
+      "source": "2025 Серты ФЛ и ФНС.xlsx",
+      "sheet": "Лист1",
+      "months": [
+        {
+          "month": 1,
+          "individuals": 61347,
+          "fns": 18594
+        },
+        {
+          "month": 2,
+          "individuals": 65189,
+          "fns": 20299
+        },
+        {
+          "month": 3,
+          "individuals": 72131,
+          "fns": 22144
+        },
+        {
+          "month": 4,
+          "individuals": 70276,
+          "fns": 27243
+        },
+        {
+          "month": 5,
+          "individuals": 63033,
+          "fns": 21501
+        },
+        {
+          "month": 6,
+          "individuals": 66280,
+          "fns": 22966
+        },
+        {
+          "month": 7,
+          "individuals": 77217,
+          "fns": 20760
+        },
+        {
+          "month": 8,
+          "individuals": 80002,
+          "fns": 18617
+        },
+        {
+          "month": 9,
+          "individuals": 72821,
+          "fns": 20652
+        },
+        {
+          "month": 10,
+          "individuals": 75311,
+          "fns": 17966
+        },
+        {
+          "month": 11,
+          "individuals": 67983,
+          "fns": 14419
+        },
+        {
+          "month": 12,
+          "individuals": 76376,
+          "fns": 19277
+        }
+      ]
+    },
+    {
+      "year": 2026,
+      "source": "Копия 2026 Серты ФЛ и ФНС.xlsx",
+      "sheet": "Лист2",
+      "months": [
+        {
+          "month": 1,
+          "individuals": 56796,
+          "fns": 15023
+        },
+        {
+          "month": 2,
+          "individuals": 70254,
+          "fns": 17840
+        },
+        {
+          "month": 3,
+          "individuals": 89706,
+          "fns": 19309
+        },
+        {
+          "month": 4,
+          "individuals": 77408,
+          "fns": 23110
+        },
+        {
+          "month": 5,
+          "individuals": 69076,
+          "fns": 17639
+        },
+        {
+          "month": 6,
+          "individuals": 79875,
+          "fns": 20741
+        },
+        {
+          "month": 7,
+          "individuals": 89897,
+          "fns": 21828
+        },
+        {
+          "month": 8,
+          "individuals": 130336,
+          "fns": 26210
+        },
+        {
+          "month": 9,
+          "individuals": 118895,
+          "fns": 21152
+        },
+        {
+          "month": 10,
+          "individuals": 90300,
+          "fns": 15900
+        }
+      ]
+    }
+  ]
+}

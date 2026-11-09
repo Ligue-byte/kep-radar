@@ -1,0 +1,678 @@
+[
+  {
+    "text": "Электронный документооборот",
+    "href": "https://kontur.ru/products/docs?using=switcher&from=ca.kontur.ru"
+  },
+  {
+    "text": "Учет и отчетность",
+    "href": "https://kontur.ru/products/reporting?using=switcher&from=ca.kontur.ru"
+  },
+  {
+    "text": "Проверка контрагентов",
+    "href": "https://kontur.ru/products/check?using=switcher&from=ca.kontur.ru"
+  },
+  {
+    "text": "Торговля и кассы",
+    "href": "https://kontur.ru/products/retail?using=switcher&from=ca.kontur.ru"
+  },
+  {
+    "text": "Участие в закупках",
+    "href": "https://kontur.ru/products/trades?using=switcher&from=ca.kontur.ru"
+  },
+  {
+    "text": "Маркировка товаров",
+    "href": "https://kontur.ru/products/markirovka?using=switcher&from=ca.kontur.ru"
+  },
+  {
+    "text": "Сделки с недвижимостью",
+    "href": "https://kontur.ru/products/nedvizhimost?using=switcher&from=ca.kontur.ru"
+  },
+  {
+    "text": "Коммуникации",
+    "href": "https://kontur.ru/products/communications?using=switcher&from=ca.kontur.ru"
+  },
+  {
+    "text": "Банковские услуги",
+    "href": "https://kontur.ru/products/otkrytie-scheta?using=switcher&from=ca.kontur.ru"
+  },
+  {
+    "text": "Поиск клиентов",
+    "href": "https://kontur.ru/products/sales-and-marketing?using=switcher&from=ca.kontur.ru"
+  },
+  {
+    "text": "Информационная безопасность",
+    "href": "https://kontur.ru/products/information-security?using=switcher&from=ca.kontur.ru"
+  },
+  {
+    "text": "Электронные подписи",
+    "href": "https://kontur.ru/products/ep?using=switcher&from=ca.kontur.ru"
+  },
+  {
+    "text": "Ритейлу и поставщикам",
+    "href": "https://kontur.ru/products/suppliers?using=switcher&from=ca.kontur.ru"
+  },
+  {
+    "text": "Новому бизнесу",
+    "href": "https://kontur.ru/products/start?using=switcher&from=ca.kontur.ru"
+  },
+  {
+    "text": "Крупному бизнесу",
+    "href": "https://kontur.ru/products/big-business?using=switcher&from=ca.kontur.ru"
+  },
+  {
+    "text": "Работа с госсистемами",
+    "href": "https://kontur.ru/products/gis?using=switcher&from=ca.kontur.ru"
+  },
+  {
+    "text": "Транспортный ЭДО 2026",
+    "href": "https://kontur.ru/products/logistika?using=switcher&from=ca.kontur.ru"
+  },
+  {
+    "text": "Все продукты и решения",
+    "href": "https://kontur.ru/products?using=switcher&from=ca.kontur.ru"
+  },
+  {
+    "text": "",
+    "href": "/"
+  },
+  {
+    "text": "",
+    "href": "https://kontur.ru"
+  },
+  {
+    "text": "Удостоверяющий центр",
+    "href": "/"
+  },
+  {
+    "text": "Для руководителей и ИП",
+    "href": "/certificate/fns"
+  },
+  {
+    "text": "Для сотрудников",
+    "href": "/certificate/employees"
+  },
+  {
+    "text": "Для личных целей",
+    "href": "/certificate/private"
+  },
+  {
+    "text": "Корпоративным клиентам",
+    "href": "/korporativnim-klientam"
+  },
+  {
+    "text": "Помощь в торгах",
+    "href": "/services/etp"
+  },
+  {
+    "text": "Помощь в отчетности",
+    "href": "/uslugi"
+  },
+  {
+    "text": "Электронная подпись",
+    "href": "/certificate/fns"
+  },
+  {
+    "text": "Для руководителей и ИП",
+    "href": "/certificate/fns"
+  },
+  {
+    "text": "Для сотрудников",
+    "href": "/certificate/employees"
+  },
+  {
+    "text": "Для личных целей",
+    "href": "/certificate/private"
+  },
+  {
+    "text": "Корпоративным клиентам",
+    "href": "/korporativnim-klientam"
+  },
+  {
+    "text": "Консультации",
+    "href": "/services/etp"
+  },
+  {
+    "text": "Помощь в торгах",
+    "href": "/services/etp"
+  },
+  {
+    "text": "Помощь в отчетности",
+    "href": "/uslugi"
+  },
+  {
+    "text": "Электронная подпись",
+    "href": "/certificate/fns"
+  },
+  {
+    "text": "Для руководителей и ИП",
+    "href": "/certificate/fns"
+  },
+  {
+    "text": "Для сотрудников",
+    "href": "/certificate/employees"
+  },
+  {
+    "text": "Для личных целей",
+    "href": "/certificate/private"
+  },
+  {
+    "text": "Корпоративным клиентам",
+    "href": "/korporativnim-klientam"
+  },
+  {
+    "text": "Консультации",
+    "href": "/services/etp"
+  },
+  {
+    "text": "Помощь в торгах",
+    "href": "/services/etp"
+  },
+  {
+    "text": "Помощь в отчетности",
+    "href": "/uslugi"
+  },
+  {
+    "text": "Все продукты Контура",
+    "href": "https://kontur.ru/products"
+  },
+  {
+    "text": "Войти в сервис",
+    "href": "https://lk.ca.kontur.ru"
+  },
+  {
+    "text": "Купить",
+    "href": "https://ca.kontur.ru/form"
+  },
+  {
+    "text": "Купить",
+    "href": "https://ca.kontur.ru/form"
+  },
+  {
+    "text": "Войти",
+    "href": "https://lk.ca.kontur.ru"
+  },
+  {
+    "text": "Купить",
+    "href": "https://ca.kontur.ru/form"
+  },
+  {
+    "text": "Все",
+    "href": "https://ca.kontur.ru/articles"
+  },
+  {
+    "text": "Быть в курсе",
+    "href": "https://ca.kontur.ru/articles/byt-v-kurse"
+  },
+  {
+    "text": "Все про МЧД",
+    "href": "https://ca.kontur.ru/articles/vse-pro-mchd"
+  },
+  {
+    "text": "Справочник по МЧД",
+    "href": "https://ca.kontur.ru/articles/spravochnik-po-mchd"
+  },
+  {
+    "text": "Разбираться в основах",
+    "href": "https://ca.kontur.ru/articles/razbiratsya-v-osnovah"
+  },
+  {
+    "text": "ФНС",
+    "href": "https://ca.kontur.ru/articles/fns"
+  },
+  {
+    "text": "Электронная подпись",
+    "href": "https://ca.kontur.ru/articles/elektronnaya-podpis"
+  },
+  {
+    "text": "Торги",
+    "href": "https://ca.kontur.ru/articles/torgi"
+  },
+  {
+    "text": "Маркировка",
+    "href": "https://ca.kontur.ru/articles/markirovka"
+  },
+  {
+    "text": "Вести бизнес",
+    "href": "https://ca.kontur.ru/articles/vesti-biznes"
+  },
+  {
+    "text": "Настройка",
+    "href": "https://ca.kontur.ru/articles/nastroyka"
+  },
+  {
+    "text": "Кейсы",
+    "href": "https://ca.kontur.ru/articles/cases"
+  },
+  {
+    "text": "Инструкции для жизни",
+    "href": "https://ca.kontur.ru/articles/instrukcii-dlya-zhizni"
+  },
+  {
+    "text": "ИП",
+    "href": "https://ca.kontur.ru/articles/ip"
+  },
+  {
+    "text": "Календарь событий",
+    "href": "https://ca.kontur.ru/articles/obshchatsya-s-ekspertami"
+  },
+  {
+    "text": "Отчетность",
+    "href": "https://ca.kontur.ru/articles/otchetnost"
+  },
+  {
+    "text": "Корпоративный центр регистрации",
+    "href": "https://ca.kontur.ru/articles/korporativnyy-tsentr-registratsii"
+  },
+  {
+    "text": "",
+    "href": "https://ca.kontur.ru/articles/search"
+  },
+  {
+    "text": "",
+    "href": "https://ca.kontur.ru/articles/search"
+  },
+  {
+    "text": "Главная",
+    "href": "https://ca.kontur.ru/"
+  },
+  {
+    "text": "Журнал",
+    "href": "https://ca.kontur.ru/articles"
+  },
+  {
+    "text": "Разбираться в основах",
+    "href": "https://ca.kontur.ru/articles/razbiratsya-v-osnovah"
+  },
+  {
+    "text": "Вопрос эксперту",
+    "href": "https://ca.kontur.ru/articles/vopros-ekspertu"
+  },
+  {
+    "text": "Иван Быков      Ведущий эксперт в сфере электронной подписи",
+    "href": "https://ca.kontur.ru/articles/author-417-ivan_bykov"
+  },
+  {
+    "text": "Иван Быков      Ведущий эксперт в сфере электронной подписи",
+    "href": "https://ca.kontur.ru/articles/author-417-ivan_bykov"
+  },
+  {
+    "text": "рекламных предложений",
+    "href": "https://kontur.ru/about/policy/adv"
+  },
+  {
+    "text": "согласие",
+    "href": "https://kontur.ru/about/policy"
+  },
+  {
+    "text": "#Разбираться в основах",
+    "href": "https://ca.kontur.ru/articles/razbiratsya-v-osnovah"
+  },
+  {
+    "text": "#Вопрос эксперту",
+    "href": "https://ca.kontur.ru/articles/vopros-ekspertu"
+  },
+  {
+    "text": "#Все про МЧД",
+    "href": "https://ca.kontur.ru/articles/vse-pro-mchd"
+  },
+  {
+    "text": "#Руководитель",
+    "href": "https://ca.kontur.ru/articles/rukovoditel"
+  },
+  {
+    "text": "#Сотрудник",
+    "href": "https://ca.kontur.ru/articles/sotrudnik"
+  },
+  {
+    "text": "рекламных предложений",
+    "href": "https://kontur.ru/about/policy/adv"
+  },
+  {
+    "text": "согласие",
+    "href": "https://kontur.ru/about/policy"
+  },
+  {
+    "text": "→",
+    "href": "https://ca.kontur.ru/articles"
+  },
+  {
+    "text": "Все статьи",
+    "href": "https://ca.kontur.ru/articles"
+  },
+  {
+    "text": "Разбираться в основах",
+    "href": "https://ca.kontur.ru/articles/razbiratsya-v-osnovah"
+  },
+  {
+    "text": "Читать →",
+    "href": "https://ca.kontur.ru/articles/53731-peredavat_elektronnuyu_podpis_drugomu_licu"
+  },
+  {
+    "text": "Разбираться в основах",
+    "href": "https://ca.kontur.ru/articles/razbiratsya-v-osnovah"
+  },
+  {
+    "text": "Читать →",
+    "href": "https://ca.kontur.ru/articles/22692-kak_poluchit_elektronnuyu_podpis_v_mfc"
+  },
+  {
+    "text": "Разбираться в основах",
+    "href": "https://ca.kontur.ru/articles/razbiratsya-v-osnovah"
+  },
+  {
+    "text": "Читать →",
+    "href": "https://ca.kontur.ru/articles/39-kak_pravilno_ecp_ili_ep"
+  },
+  {
+    "text": "Разбираться в основах",
+    "href": "https://ca.kontur.ru/articles/razbiratsya-v-osnovah"
+  },
+  {
+    "text": "Читать →",
+    "href": "https://ca.kontur.ru/articles/elektronnaya-podpis-fizicheskie-litsa"
+  },
+  {
+    "text": "Разбираться в основах",
+    "href": "https://ca.kontur.ru/articles/razbiratsya-v-osnovah"
+  },
+  {
+    "text": "Читать →",
+    "href": "https://ca.kontur.ru/articles/80187-oshibki_v_rabote_s_elektronnoj_podpisyu"
+  },
+  {
+    "text": "Разбираться в основах",
+    "href": "https://ca.kontur.ru/articles/razbiratsya-v-osnovah"
+  },
+  {
+    "text": "Читать →",
+    "href": "https://ca.kontur.ru/articles/hranenie-elektronnyh-dokumentov"
+  },
+  {
+    "text": "Разбираться в основах",
+    "href": "https://ca.kontur.ru/articles/razbiratsya-v-osnovah"
+  },
+  {
+    "text": "Читать →",
+    "href": "https://ca.kontur.ru/articles/25216-mashinochitaemaya_doverennost"
+  },
+  {
+    "text": "Разбираться в основах",
+    "href": "https://ca.kontur.ru/articles/razbiratsya-v-osnovah"
+  },
+  {
+    "text": "Читать →",
+    "href": "https://ca.kontur.ru/articles/55655-poluchit_elektronnuyu_podpis_onlayn"
+  },
+  {
+    "text": "Разбираться в основах",
+    "href": "https://ca.kontur.ru/articles/razbiratsya-v-osnovah"
+  },
+  {
+    "text": "Читать →",
+    "href": "https://ca.kontur.ru/articles/55012-usilennaya_kvalificirovannaya_elektronnaya_podpis"
+  },
+  {
+    "text": "Разбираться в основах",
+    "href": "https://ca.kontur.ru/articles/razbiratsya-v-osnovah"
+  },
+  {
+    "text": "Читать →",
+    "href": "https://ca.kontur.ru/articles/80063-nekvalificirovannaya_elektronnaya_podpis"
+  },
+  {
+    "text": "Вести бизнес",
+    "href": "https://ca.kontur.ru/articles/vesti-biznes"
+  },
+  {
+    "text": "Читать →",
+    "href": "https://ca.kontur.ru/articles/55833-prodlit_elektronnuyu_podpis_onlajn"
+  },
+  {
+    "text": "Разбираться в основах",
+    "href": "https://ca.kontur.ru/articles/razbiratsya-v-osnovah"
+  },
+  {
+    "text": "Читать →",
+    "href": "https://ca.kontur.ru/articles/zabyl-parol-sertifikata-elektronnoy-podpisi"
+  },
+  {
+    "text": "Разбираться в основах",
+    "href": "https://ca.kontur.ru/articles/razbiratsya-v-osnovah"
+  },
+  {
+    "text": "Читать →",
+    "href": "https://ca.kontur.ru/articles/55123-podpisyvat_fayl_elektronnoy_podpisyu"
+  },
+  {
+    "text": "Разбираться в основах",
+    "href": "https://ca.kontur.ru/articles/razbiratsya-v-osnovah"
+  },
+  {
+    "text": "Читать →",
+    "href": "https://ca.kontur.ru/articles/38285-ustanovit_sertifikat_ep_na_kompyuter"
+  },
+  {
+    "text": "Разбираться в основах",
+    "href": "https://ca.kontur.ru/articles/razbiratsya-v-osnovah"
+  },
+  {
+    "text": "Читать →",
+    "href": "https://ca.kontur.ru/articles/80374-elektronnaya_podpis_dlya_mchd"
+  },
+  {
+    "text": "Разбираться в основах",
+    "href": "https://ca.kontur.ru/articles/razbiratsya-v-osnovah"
+  },
+  {
+    "text": "Читать →",
+    "href": "https://ca.kontur.ru/articles/53731-peredavat_elektronnuyu_podpis_drugomu_licu"
+  },
+  {
+    "text": "Разбираться в основах",
+    "href": "https://ca.kontur.ru/articles/razbiratsya-v-osnovah"
+  },
+  {
+    "text": "Читать →",
+    "href": "https://ca.kontur.ru/articles/22692-kak_poluchit_elektronnuyu_podpis_v_mfc"
+  },
+  {
+    "text": "Разбираться в основах",
+    "href": "https://ca.kontur.ru/articles/razbiratsya-v-osnovah"
+  },
+  {
+    "text": "Читать →",
+    "href": "https://ca.kontur.ru/articles/39-kak_pravilno_ecp_ili_ep"
+  },
+  {
+    "text": "Разбираться в основах",
+    "href": "https://ca.kontur.ru/articles/razbiratsya-v-osnovah"
+  },
+  {
+    "text": "Читать →",
+    "href": "https://ca.kontur.ru/articles/elektronnaya-podpis-fizicheskie-litsa"
+  },
+  {
+    "text": "Разбираться в основах",
+    "href": "https://ca.kontur.ru/articles/razbiratsya-v-osnovah"
+  },
+  {
+    "text": "Читать →",
+    "href": "https://ca.kontur.ru/articles/80187-oshibki_v_rabote_s_elektronnoj_podpisyu"
+  },
+  {
+    "text": "Разбираться в основах",
+    "href": "https://ca.kontur.ru/articles/razbiratsya-v-osnovah"
+  },
+  {
+    "text": "Читать →",
+    "href": "https://ca.kontur.ru/articles/hranenie-elektronnyh-dokumentov"
+  },
+  {
+    "text": "Разбираться в основах",
+    "href": "https://ca.kontur.ru/articles/razbiratsya-v-osnovah"
+  },
+  {
+    "text": "Читать →",
+    "href": "https://ca.kontur.ru/articles/25216-mashinochitaemaya_doverennost"
+  },
+  {
+    "text": "Разбираться в основах",
+    "href": "https://ca.kontur.ru/articles/razbiratsya-v-osnovah"
+  },
+  {
+    "text": "Читать →",
+    "href": "https://ca.kontur.ru/articles/55655-poluchit_elektronnuyu_podpis_onlayn"
+  },
+  {
+    "text": "Разбираться в основах",
+    "href": "https://ca.kontur.ru/articles/razbiratsya-v-osnovah"
+  },
+  {
+    "text": "Читать →",
+    "href": "https://ca.kontur.ru/articles/55012-usilennaya_kvalificirovannaya_elektronnaya_podpis"
+  },
+  {
+    "text": "Разбираться в основах",
+    "href": "https://ca.kontur.ru/articles/razbiratsya-v-osnovah"
+  },
+  {
+    "text": "Читать →",
+    "href": "https://ca.kontur.ru/articles/80063-nekvalificirovannaya_elektronnaya_podpis"
+  },
+  {
+    "text": "Вести бизнес",
+    "href": "https://ca.kontur.ru/articles/vesti-biznes"
+  },
+  {
+    "text": "Читать →",
+    "href": "https://ca.kontur.ru/articles/55833-prodlit_elektronnuyu_podpis_onlajn"
+  },
+  {
+    "text": "Разбираться в основах",
+    "href": "https://ca.kontur.ru/articles/razbiratsya-v-osnovah"
+  },
+  {
+    "text": "Читать →",
+    "href": "https://ca.kontur.ru/articles/zabyl-parol-sertifikata-elektronnoy-podpisi"
+  },
+  {
+    "text": "Разбираться в основах",
+    "href": "https://ca.kontur.ru/articles/razbiratsya-v-osnovah"
+  },
+  {
+    "text": "Читать →",
+    "href": "https://ca.kontur.ru/articles/55123-podpisyvat_fayl_elektronnoy_podpisyu"
+  },
+  {
+    "text": "Разбираться в основах",
+    "href": "https://ca.kontur.ru/articles/razbiratsya-v-osnovah"
+  },
+  {
+    "text": "Читать →",
+    "href": "https://ca.kontur.ru/articles/38285-ustanovit_sertifikat_ep_na_kompyuter"
+  },
+  {
+    "text": "Разбираться в основах",
+    "href": "https://ca.kontur.ru/articles/razbiratsya-v-osnovah"
+  },
+  {
+    "text": "Читать →",
+    "href": "https://ca.kontur.ru/articles/80374-elektronnaya_podpis_dlya_mchd"
+  },
+  {
+    "text": "",
+    "href": "https://kontur.ru"
+  },
+  {
+    "text": "Все продукты",
+    "href": "https://kontur.ru/products"
+  },
+  {
+    "text": "Партнерство",
+    "href": "https://kontur.ru/partnership"
+  },
+  {
+    "text": "О компании",
+    "href": "https://kontur.ru/about/info"
+  },
+  {
+    "text": "О центре",
+    "href": "/about"
+  },
+  {
+    "text": "Офисы обслуживания",
+    "href": "/federal"
+  },
+  {
+    "text": "Список площадок",
+    "href": "/systems"
+  },
+  {
+    "text": "Подбор сертификата",
+    "href": "/certificate"
+  },
+  {
+    "text": "Как получить",
+    "href": "/procedure"
+  },
+  {
+    "text": "Журнал",
+    "href": "/articles"
+  },
+  {
+    "text": "ЭП для адвоката",
+    "href": "/podpis-dlya-advokata"
+  },
+  {
+    "text": "ЭП для кадастрового инженера",
+    "href": "/ep-kadastrovyi-injener"
+  },
+  {
+    "text": "ЭП для мобильного телефона",
+    "href": "/ep-na-mobilnom-telefone"
+  },
+  {
+    "text": "Купить",
+    "href": "https://ca.kontur.ru/form"
+  },
+  {
+    "text": "8 800 500-50-80",
+    "href": "tel:88005005080"
+  },
+  {
+    "text": "Помощь",
+    "href": "https://ca.kontur.ru/support"
+  },
+  {
+    "text": "политикой обработки персональных данных",
+    "href": "https://kontur.ru/about/policy"
+  },
+  {
+    "text": "рекомендательные технологии",
+    "href": "https://kontur.ru/about/policy/recomendation"
+  },
+  {
+    "text": "внесено в реестр российских программ для ЭВМ и баз данных",
+    "href": "https://reestr.digital.gov.ru/reestr/310262/"
+  },
+  {
+    "text": "",
+    "href": "https://vk.com/skbkontur"
+  },
+  {
+    "text": "",
+    "href": "https://ok.ru/skbkontur"
+  },
+  {
+    "text": "",
+    "href": "https://www.youtube.com/@konturblog"
+  },
+  {
+    "text": "",
+    "href": "https://telegram.me/skbkontur_official"
+  },
+  {
+    "text": "Подробнее",
+    "href": "https://kontur.ru/about/policy/cookies"
+  }
+]

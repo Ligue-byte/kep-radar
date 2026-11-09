@@ -1,0 +1,84 @@
+{
+  "date": "2026-11-09",
+  "entries": [
+    {
+      "entry": "Рынок УЦ — просмотр.html",
+      "checked": [
+        "Market latest nine-month slice",
+        "Market catalog",
+        "Kontur October cumulative",
+        "Comparison to Kontur",
+        "four competitor profiles"
+      ],
+      "result": "passed"
+    },
+    {
+      "entry": "Сравнение УЦ — просмотр.html",
+      "checked": [
+        "Market latest nine-month slice",
+        "Market catalog",
+        "Kontur October cumulative",
+        "Comparison to Kontur",
+        "four competitor profiles"
+      ],
+      "result": "passed"
+    },
+    {
+      "entry": "УЦ Контур — просмотр.html",
+      "checked": [
+        "Market latest nine-month slice",
+        "Market catalog",
+        "Kontur October cumulative",
+        "Comparison to Kontur",
+        "four competitor profiles"
+      ],
+      "result": "passed"
+    },
+    {
+      "entry": "УЦ Основание — просмотр.html",
+      "checked": [
+        "Market latest nine-month slice",
+        "Market catalog",
+        "Kontur October cumulative",
+        "Comparison to Kontur",
+        "four competitor profiles"
+      ],
+      "result": "passed"
+    },
+    {
+      "entry": "УЦ Тензор — просмотр.html",
+      "checked": [
+        "Market latest nine-month slice",
+        "Market catalog",
+        "Kontur October cumulative",
+        "Comparison to Kontur",
+        "four competitor profiles"
+      ],
+      "result": "passed"
+    },
+    {
+      "entry": "УЦ Такском — просмотр.html",
+      "checked": [
+        "Market latest nine-month slice",
+        "Market catalog",
+        "Kontur October cumulative",
+        "Comparison to Kontur",
+        "four competitor profiles"
+      ],
+      "result": "passed"
+    },
+    {
+      "entry": "УЦ Калуга Астрал — просмотр.html",
+      "checked": [
+        "Market latest nine-month slice",
+        "Market catalog",
+        "Kontur October cumulative",
+        "Comparison to Kontur",
+        "four competitor profiles"
+      ],
+      "result": "passed"
+    }
+  ],
+  "errors": [],
+  "public": "Unchanged: comparison and Kontur categories remain excluded"
+}

@@ -1,0 +1,28 @@
+{
+  "date": "2026-11-09",
+  "status": "published",
+  "publicCommit": "e6226bbcda713fb604c46adeb8df829c599a69c9",
+  "sourceCommit": "6bae7c3225355bc8a885c3e2d1675f6fdad9f43f",
+  "pagesRun": "https://github.com/Ligue-byte/kep-radar-site/actions/runs/42609906722",
+  "checks": {
+    "buildPages": "passed",
+    "repositoryTests": "27 passed",
+    "browserPreparedRelease": "3 profiles, disclosures, signed growth and mobile width passed",
+    "liveHTTP": "200 for Kontur, Tenzor and Osnovanie"
+  },
+  "applied": [
+    "U1",
+    "U2 including final U2.6",
+    "U3",
+    "U4 final chat version",
+    "U5 final chat version"
+  ],
+  "notPublished": [
+    "U6 research-only",
+    "A2 pending",
+    "R1 pending"
+  ],
+  "reviewSheet": "https://docs.google.com/spreadsheets/d/1oa-QubX3hyzqpLXZiq3uiNLHn35OBPaO5c-piu8AQlo/edit",
+  "publicationColumns": "I:M; user comments and decisions unchanged",
+  "review": "Independent release review: no actionable findings"
+}

@@ -1,0 +1,10 @@
+import {readFile,writeFile} from 'node:fs/promises';
+const path='docs/MARKET_PAGE_METHOD.md';
+let text=await readFile(path,'utf8');
+text=text.replace('Опубликованный реестр research/market/signals/registry-2026-11-05-channel-review.json','Опубликованный реестр research/market/signals/registry-2026-11-06-epd.json');
+text=text.replace('снимки доступны в истории.','снимки сохраняются только во внутреннем реестре и не выводятся на сайте.');
+await writeFile(path,text);
+const contract='docs/contracts/MARKET_SIGNALS_PREVIEW_V2.md';
+text=await readFile(contract,'utf8');
+text=text.split('\n').map(line=>line.includes('«История события»')?'- История редакционных изменений и снимки прежних подборок хранятся только во внутренних данных. В UI не выводятся.':line).join('\n');
+await writeFile(contract,text);

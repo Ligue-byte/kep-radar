@@ -4,10 +4,14 @@ import { checkAnalysisLabels } from './check-analysis-labels.mjs';
 
 const root = process.cwd();
 const dist = join(root, 'dist');
-const [main, marketPeriods, periodsData, market, competitors, kontur, comparison, xlsx, styles, osnovanieLogo] = await Promise.all([
+const [main, marketPeriods, periodsData, marketSignals, signalsData, marketMchdModule, mchdData, market, competitors, kontur, comparison, xlsx, styles, osnovanieLogo] = await Promise.all([
   readFile(join(dist, 'src', 'main.js'), 'utf8'),
   readFile(join(dist, 'src', 'market-periods.js'), 'utf8'),
   readFile(join(dist, 'src', 'data', 'market-periods.js'), 'utf8'),
+  readFile(join(dist, 'src', 'market-signals.js'), 'utf8'),
+  readFile(join(dist, 'src', 'data', 'market-signals.js'), 'utf8'),
+  readFile(join(dist, 'src', 'market-mchd.js'), 'utf8'),
+  readFile(join(dist, 'src', 'data', 'market-mchd.js'), 'utf8'),
   readFile(join(dist, 'src', 'data', 'market.js'), 'utf8'),
   readFile(join(dist, 'src', 'data', 'competitors.js'), 'utf8'),
   readFile(join(dist, 'src', 'data', 'kontur.js'), 'utf8'),
@@ -21,7 +25,11 @@ const inlineModule = (source) => source
   .replace(/^import[^;]+;\s*/gm, '')
   .replace(/\bexport\s+/g, '');
 
-const script = `location.hash = '#competitor/osnovanie';\n${inlineModule(marketPeriods)}\n${inlineModule(periodsData)}\n${inlineModule(market)}\n${inlineModule(competitors)}\n${inlineModule(kontur)}\n${inlineModule(comparison)}\n${inlineModule(xlsx)}\n${inlineModule(main)}`
+const script = `location.hash = '#competitor/osnovanie';\n${inlineModule(marketPeriods)}\n${inlineModule(periodsData)}
+${inlineModule(marketSignals)}
+${inlineModule(signalsData)}
+${inlineModule(marketMchdModule)}
+${inlineModule(mchdData)}\n${inlineModule(market)}\n${inlineModule(competitors)}\n${inlineModule(kontur)}\n${inlineModule(comparison)}\n${inlineModule(xlsx)}\n${inlineModule(main)}`
   .replaceAll('./src/assets/competitors/osnovanie-normalized.png', `data:image/png;base64,${osnovanieLogo.toString('base64')}`)
   .replace(/<\/script/gi, '<\\/script');
 

@@ -1,0 +1,898 @@
+[
+  {
+    "text": "Электронный документооборот",
+    "href": "https://kontur.ru/products/docs?using=switcher&from=kontur.ru%2fpress"
+  },
+  {
+    "text": "Учет и отчетность",
+    "href": "https://kontur.ru/products/reporting?using=switcher&from=kontur.ru%2fpress"
+  },
+  {
+    "text": "Проверка контрагентов",
+    "href": "https://kontur.ru/products/check?using=switcher&from=kontur.ru%2fpress"
+  },
+  {
+    "text": "Торговля и кассы",
+    "href": "https://kontur.ru/products/retail?using=switcher&from=kontur.ru%2fpress"
+  },
+  {
+    "text": "Участие в закупках",
+    "href": "https://kontur.ru/products/trades?using=switcher&from=kontur.ru%2fpress"
+  },
+  {
+    "text": "Маркировка товаров",
+    "href": "https://kontur.ru/products/markirovka?using=switcher&from=kontur.ru%2fpress"
+  },
+  {
+    "text": "Сделки с недвижимостью",
+    "href": "https://kontur.ru/products/nedvizhimost?using=switcher&from=kontur.ru%2fpress"
+  },
+  {
+    "text": "Коммуникации",
+    "href": "https://kontur.ru/products/communications?using=switcher&from=kontur.ru%2fpress"
+  },
+  {
+    "text": "Банковские услуги",
+    "href": "https://kontur.ru/products/otkrytie-scheta?using=switcher&from=kontur.ru%2fpress"
+  },
+  {
+    "text": "Поиск клиентов",
+    "href": "https://kontur.ru/products/sales-and-marketing?using=switcher&from=kontur.ru%2fpress"
+  },
+  {
+    "text": "Информационная безопасность",
+    "href": "https://kontur.ru/products/information-security?using=switcher&from=kontur.ru%2fpress"
+  },
+  {
+    "text": "Электронные подписи",
+    "href": "https://kontur.ru/products/ep?using=switcher&from=kontur.ru%2fpress"
+  },
+  {
+    "text": "Ритейлу и поставщикам",
+    "href": "https://kontur.ru/products/suppliers?using=switcher&from=kontur.ru%2fpress"
+  },
+  {
+    "text": "Новому бизнесу",
+    "href": "https://kontur.ru/products/start?using=switcher&from=kontur.ru%2fpress"
+  },
+  {
+    "text": "Крупному бизнесу",
+    "href": "https://kontur.ru/products/big-business?using=switcher&from=kontur.ru%2fpress"
+  },
+  {
+    "text": "Работа с госсистемами",
+    "href": "https://kontur.ru/products/gis?using=switcher&from=kontur.ru%2fpress"
+  },
+  {
+    "text": "Транспортный ЭДО 2026",
+    "href": "https://kontur.ru/products/logistika?using=switcher&from=kontur.ru%2fpress"
+  },
+  {
+    "text": "Все продукты и решения",
+    "href": "https://kontur.ru/products?using=switcher&from=kontur.ru%2fpress"
+  },
+  {
+    "text": "",
+    "href": "/about"
+  },
+  {
+    "text": "",
+    "href": "https://kontur.ru"
+  },
+  {
+    "text": "О компании",
+    "href": "/about/info"
+  },
+  {
+    "text": "Люди",
+    "href": "/about/management"
+  },
+  {
+    "text": "Инвестиции",
+    "href": "/about/invest"
+  },
+  {
+    "text": "Лицензии",
+    "href": "/about/licences"
+  },
+  {
+    "text": "Программа поиска уязвимостей",
+    "href": "/about/security"
+  },
+  {
+    "text": "Брендбук",
+    "href": "/brandbook"
+  },
+  {
+    "text": "Участие в исследованиях",
+    "href": "/about/uchastie-v-issledovaniyah"
+  },
+  {
+    "text": "Для подрядчиков",
+    "href": "/about/podryad"
+  },
+  {
+    "text": "Наши закупки",
+    "href": "/about/zakupki"
+  },
+  {
+    "text": "Контур для общества",
+    "href": "/lp/kso"
+  },
+  {
+    "text": "Экспедиция Конюхова",
+    "href": "/lp/konyukhov/1"
+  },
+  {
+    "text": "Новости",
+    "href": "/press/news"
+  },
+  {
+    "text": "Пресс-центр",
+    "href": "/press"
+  },
+  {
+    "text": "Контакты",
+    "href": "/contacts"
+  },
+  {
+    "text": "Партнёрство",
+    "href": "/partnership"
+  },
+  {
+    "text": "Работа у нас",
+    "href": "/career"
+  },
+  {
+    "text": "Компания",
+    "href": "/about/info"
+  },
+  {
+    "text": "О компании",
+    "href": "/about/info"
+  },
+  {
+    "text": "Люди",
+    "href": "/about/management"
+  },
+  {
+    "text": "Инвестиции",
+    "href": "/about/invest"
+  },
+  {
+    "text": "Лицензии",
+    "href": "/about/licences"
+  },
+  {
+    "text": "Программа поиска уязвимостей",
+    "href": "/about/security"
+  },
+  {
+    "text": "Брендбук",
+    "href": "/brandbook"
+  },
+  {
+    "text": "Участие в исследованиях",
+    "href": "/about/uchastie-v-issledovaniyah"
+  },
+  {
+    "text": "Для подрядчиков",
+    "href": "/about/podryad"
+  },
+  {
+    "text": "Наши закупки",
+    "href": "/about/zakupki"
+  },
+  {
+    "text": "Контур для общества",
+    "href": "/lp/kso"
+  },
+  {
+    "text": "Экспедиция Конюхова",
+    "href": "/lp/konyukhov/1"
+  },
+  {
+    "text": "Новости",
+    "href": "/press/news"
+  },
+  {
+    "text": "Пресс-центр",
+    "href": "/press"
+  },
+  {
+    "text": "Контакты",
+    "href": "/contacts"
+  },
+  {
+    "text": "Партнёрство",
+    "href": "/partnership"
+  },
+  {
+    "text": "Работа у нас",
+    "href": "/career"
+  },
+  {
+    "text": "Компания",
+    "href": "/about/info"
+  },
+  {
+    "text": "О компании",
+    "href": "/about/info"
+  },
+  {
+    "text": "Люди",
+    "href": "/about/management"
+  },
+  {
+    "text": "Инвестиции",
+    "href": "/about/invest"
+  },
+  {
+    "text": "Лицензии",
+    "href": "/about/licences"
+  },
+  {
+    "text": "Программа поиска уязвимостей",
+    "href": "/about/security"
+  },
+  {
+    "text": "Брендбук",
+    "href": "/brandbook"
+  },
+  {
+    "text": "Участие в исследованиях",
+    "href": "/about/uchastie-v-issledovaniyah"
+  },
+  {
+    "text": "Для подрядчиков",
+    "href": "/about/podryad"
+  },
+  {
+    "text": "Наши закупки",
+    "href": "/about/zakupki"
+  },
+  {
+    "text": "Контур для общества",
+    "href": "/lp/kso"
+  },
+  {
+    "text": "Экспедиция Конюхова",
+    "href": "/lp/konyukhov/1"
+  },
+  {
+    "text": "Новости",
+    "href": "/press/news"
+  },
+  {
+    "text": "Пресс-центр",
+    "href": "/press"
+  },
+  {
+    "text": "Контакты",
+    "href": "/contacts"
+  },
+  {
+    "text": "Партнёрство",
+    "href": "/partnership"
+  },
+  {
+    "text": "Работа у нас",
+    "href": "/career"
+  },
+  {
+    "text": "Все продукты Контура",
+    "href": "https://kontur.ru/products"
+  },
+  {
+    "text": "Все",
+    "href": "https://kontur.ru/press/news"
+  },
+  {
+    "text": "О компании",
+    "href": "https://kontur.ru/press/news/company"
+  },
+  {
+    "text": "Продукты",
+    "href": "https://kontur.ru/press/news/development"
+  },
+  {
+    "text": "Цифровизация бизнеса",
+    "href": "https://kontur.ru/press/news/cifrovizaciya-biznesa"
+  },
+  {
+    "text": "Аналитика",
+    "href": "https://kontur.ru/press/news/analitica"
+  },
+  {
+    "text": "Устойчивое развитие",
+    "href": "https://kontur.ru/press/news/sustainable-development"
+  },
+  {
+    "text": "Мероприятия",
+    "href": "https://kontur.ru/press/news/meropriyatiya"
+  },
+  {
+    "text": "Компания",
+    "href": "https://kontur.ru/about"
+  },
+  {
+    "text": "Новости",
+    "href": "https://kontur.ru/press/news"
+  },
+  {
+    "text": "Продукты",
+    "href": "https://kontur.ru/press/news/development"
+  },
+  {
+    "text": "#Продукты",
+    "href": "https://kontur.ru/press/news/development"
+  },
+  {
+    "text": "#Главные новости",
+    "href": "https://kontur.ru/press/news/main"
+  },
+  {
+    "text": "→",
+    "href": "https://kontur.ru/press/news"
+  },
+  {
+    "text": "Все новости",
+    "href": "https://kontur.ru/press/news"
+  },
+  {
+    "text": "Продукты",
+    "href": "https://kontur.ru/press/news/development"
+  },
+  {
+    "text": "Читать →",
+    "href": "https://kontur.ru/press/news/89145-sovmestimost_s_aktualnoj_versiej_platformy_kommunikacij_express"
+  },
+  {
+    "text": "Продукты",
+    "href": "https://kontur.ru/press/news/development"
+  },
+  {
+    "text": "Читать →",
+    "href": "https://kontur.ru/press/news/89077-kontur_otel_obnovil_uchet_gostej"
+  },
+  {
+    "text": "Продукты",
+    "href": "https://kontur.ru/press/news/development"
+  },
+  {
+    "text": "Читать →",
+    "href": "https://kontur.ru/press/news/89042-podbirat_tendery_dlya_sdelok_stalo_proshhe"
+  },
+  {
+    "text": "Продукты",
+    "href": "https://kontur.ru/press/news/development"
+  },
+  {
+    "text": "Читать →",
+    "href": "https://kontur.ru/press/news/89021-avtomatizirovali_podtverzhdenie_postavok"
+  },
+  {
+    "text": "Продукты",
+    "href": "https://kontur.ru/press/news/development"
+  },
+  {
+    "text": "Читать →",
+    "href": "https://kontur.ru/press/news/88956-ii_assistent_konturfokusa_teper_proveryaet_i_ip_i_yurlic"
+  },
+  {
+    "text": "О компании",
+    "href": "https://kontur.ru/press/news/company"
+  },
+  {
+    "text": "Читать →",
+    "href": "https://kontur.ru/press/news/88932-oformit_sotrudnika_za_30_minut"
+  },
+  {
+    "text": "Продукты",
+    "href": "https://kontur.ru/press/news/development"
+  },
+  {
+    "text": "Читать →",
+    "href": "https://kontur.ru/press/news/88866-set_krasnoebeloe_podpisala_bolee_1_mln_epd"
+  },
+  {
+    "text": "Продукты",
+    "href": "https://kontur.ru/press/news/development"
+  },
+  {
+    "text": "Читать →",
+    "href": "https://kontur.ru/press/news/88859-v_elbe_poyavilsya_svoj_koshelek"
+  },
+  {
+    "text": "Продукты",
+    "href": "https://kontur.ru/press/news/development"
+  },
+  {
+    "text": "Читать →",
+    "href": "https://kontur.ru/press/news/88827-tolk_predlozhil_polzovatelyam_miro_podderzhku"
+  },
+  {
+    "text": "Мероприятия",
+    "href": "https://kontur.ru/press/news/meropriyatiya"
+  },
+  {
+    "text": "Читать →",
+    "href": "https://kontur.ru/press/news/88714-novye_vozmozhnosti_diadoka"
+  },
+  {
+    "text": "Продукты",
+    "href": "https://kontur.ru/press/news/development"
+  },
+  {
+    "text": "Читать →",
+    "href": "https://kontur.ru/press/news/88684-kontur_obespechil_obmen_25_mln_dokumentov"
+  },
+  {
+    "text": "Продукты",
+    "href": "https://kontur.ru/press/news/development"
+  },
+  {
+    "text": "Читать →",
+    "href": "https://kontur.ru/press/news/88669-s_elektronnymi_podpisyami_ot_kontura_mozhno_rabotat_na_600_ploshhadkax"
+  },
+  {
+    "text": "Продукты",
+    "href": "https://kontur.ru/press/news/development"
+  },
+  {
+    "text": "Читать →",
+    "href": "https://kontur.ru/press/news/88528-servis_logistika_ot_konturdiadoka_integrirovan_v_pooling"
+  },
+  {
+    "text": "Цифровизация бизнеса",
+    "href": "https://kontur.ru/press/news/cifrovizaciya-biznesa"
+  },
+  {
+    "text": "Читать →",
+    "href": "https://kontur.ru/press/news/88498-avtomatizaciya_logisticheskoj_otrasli_i_edo"
+  },
+  {
+    "text": "Продукты",
+    "href": "https://kontur.ru/press/news/development"
+  },
+  {
+    "text": "Читать →",
+    "href": "https://kontur.ru/press/news/88507-mozhno_ne_ukazyvat_pasportnye_dannye"
+  },
+  {
+    "text": "Продукты",
+    "href": "https://kontur.ru/press/news/development"
+  },
+  {
+    "text": "Читать →",
+    "href": "https://kontur.ru/press/news/89145-sovmestimost_s_aktualnoj_versiej_platformy_kommunikacij_express"
+  },
+  {
+    "text": "Продукты",
+    "href": "https://kontur.ru/press/news/development"
+  },
+  {
+    "text": "Читать →",
+    "href": "https://kontur.ru/press/news/89077-kontur_otel_obnovil_uchet_gostej"
+  },
+  {
+    "text": "Продукты",
+    "href": "https://kontur.ru/press/news/development"
+  },
+  {
+    "text": "Читать →",
+    "href": "https://kontur.ru/press/news/89042-podbirat_tendery_dlya_sdelok_stalo_proshhe"
+  },
+  {
+    "text": "Продукты",
+    "href": "https://kontur.ru/press/news/development"
+  },
+  {
+    "text": "Читать →",
+    "href": "https://kontur.ru/press/news/89021-avtomatizirovali_podtverzhdenie_postavok"
+  },
+  {
+    "text": "Продукты",
+    "href": "https://kontur.ru/press/news/development"
+  },
+  {
+    "text": "Читать →",
+    "href": "https://kontur.ru/press/news/88956-ii_assistent_konturfokusa_teper_proveryaet_i_ip_i_yurlic"
+  },
+  {
+    "text": "О компании",
+    "href": "https://kontur.ru/press/news/company"
+  },
+  {
+    "text": "Читать →",
+    "href": "https://kontur.ru/press/news/88932-oformit_sotrudnika_za_30_minut"
+  },
+  {
+    "text": "Продукты",
+    "href": "https://kontur.ru/press/news/development"
+  },
+  {
+    "text": "Читать →",
+    "href": "https://kontur.ru/press/news/88866-set_krasnoebeloe_podpisala_bolee_1_mln_epd"
+  },
+  {
+    "text": "Продукты",
+    "href": "https://kontur.ru/press/news/development"
+  },
+  {
+    "text": "Читать →",
+    "href": "https://kontur.ru/press/news/88859-v_elbe_poyavilsya_svoj_koshelek"
+  },
+  {
+    "text": "Продукты",
+    "href": "https://kontur.ru/press/news/development"
+  },
+  {
+    "text": "Читать →",
+    "href": "https://kontur.ru/press/news/88827-tolk_predlozhil_polzovatelyam_miro_podderzhku"
+  },
+  {
+    "text": "Мероприятия",
+    "href": "https://kontur.ru/press/news/meropriyatiya"
+  },
+  {
+    "text": "Читать →",
+    "href": "https://kontur.ru/press/news/88714-novye_vozmozhnosti_diadoka"
+  },
+  {
+    "text": "Продукты",
+    "href": "https://kontur.ru/press/news/development"
+  },
+  {
+    "text": "Читать →",
+    "href": "https://kontur.ru/press/news/88684-kontur_obespechil_obmen_25_mln_dokumentov"
+  },
+  {
+    "text": "Продукты",
+    "href": "https://kontur.ru/press/news/development"
+  },
+  {
+    "text": "Читать →",
+    "href": "https://kontur.ru/press/news/88669-s_elektronnymi_podpisyami_ot_kontura_mozhno_rabotat_na_600_ploshhadkax"
+  },
+  {
+    "text": "Продукты",
+    "href": "https://kontur.ru/press/news/development"
+  },
+  {
+    "text": "Читать →",
+    "href": "https://kontur.ru/press/news/88528-servis_logistika_ot_konturdiadoka_integrirovan_v_pooling"
+  },
+  {
+    "text": "Цифровизация бизнеса",
+    "href": "https://kontur.ru/press/news/cifrovizaciya-biznesa"
+  },
+  {
+    "text": "Читать →",
+    "href": "https://kontur.ru/press/news/88498-avtomatizaciya_logisticheskoj_otrasli_i_edo"
+  },
+  {
+    "text": "Продукты",
+    "href": "https://kontur.ru/press/news/development"
+  },
+  {
+    "text": "Читать →",
+    "href": "https://kontur.ru/press/news/88507-mozhno_ne_ukazyvat_pasportnye_dannye"
+  },
+  {
+    "text": "Компания",
+    "href": "/about"
+  },
+  {
+    "text": "Пресс-центр",
+    "href": "/press"
+  },
+  {
+    "text": "Контур для общества",
+    "href": "/lp/kso"
+  },
+  {
+    "text": "Наши закупки",
+    "href": "/about/zakupki"
+  },
+  {
+    "text": "Безопасность в сети",
+    "href": "/cybersecurity_for_users"
+  },
+  {
+    "text": "Технологический стек",
+    "href": "https://kontur.ru/files/userfiles/file/about/ispolzuemoe-po.pdf"
+  },
+  {
+    "text": "Контакты",
+    "href": "/contacts"
+  },
+  {
+    "text": "Работа у нас",
+    "href": "/career"
+  },
+  {
+    "text": "Вакансии",
+    "href": "/career/vacancies"
+  },
+  {
+    "text": "Кандидатам",
+    "href": "/career/vacancies/conditions"
+  },
+  {
+    "text": "Начинающим",
+    "href": "/education"
+  },
+  {
+    "text": "Стажировка в IT",
+    "href": "/education/internship"
+  },
+  {
+    "text": "Продукты",
+    "href": "/products"
+  },
+  {
+    "text": "Все продукты",
+    "href": "/products"
+  },
+  {
+    "text": "Крупному бизнесу",
+    "href": "/business/big"
+  },
+  {
+    "text": "Новым бизнесам",
+    "href": "/start"
+  },
+  {
+    "text": "Ритейлу",
+    "href": "/suppliers"
+  },
+  {
+    "text": "Маркировка",
+    "href": "/podval-main-markirovka"
+  },
+  {
+    "text": "Транспортный ЭДО",
+    "href": "/podval-main-tedo"
+  },
+  {
+    "text": "Журнал",
+    "href": "/articles"
+  },
+  {
+    "text": "Статьи",
+    "href": "/articles?from=footer"
+  },
+  {
+    "text": "Кейсы",
+    "href": "/cases"
+  },
+  {
+    "text": "Вопрос эксперту",
+    "href": "/qa"
+  },
+  {
+    "text": "События",
+    "href": "https://event.kontur.ru/"
+  },
+  {
+    "text": "Партнёрство",
+    "href": "/partnership"
+  },
+  {
+    "text": "Реферальная программа",
+    "href": "/partnership/online"
+  },
+  {
+    "text": "Официальный представитель",
+    "href": "/partnership/sclegal"
+  },
+  {
+    "text": "Для франшиз",
+    "href": "https://kontur.ru/lp/ref-franchise"
+  },
+  {
+    "text": "Брендбук",
+    "href": "/brandbook"
+  },
+  {
+    "text": "Поддержка",
+    "href": "/support"
+  },
+  {
+    "text": "8 800 500-50-80",
+    "href": "tel:88005005080"
+  },
+  {
+    "text": "политикой обработки персональных данных",
+    "href": "https://kontur.ru/about/policy"
+  },
+  {
+    "text": "рекомендательные технологии",
+    "href": "https://kontur.ru/about/policy/recomendation"
+  },
+  {
+    "text": "",
+    "href": "https://vk.com/skbkontur"
+  },
+  {
+    "text": "",
+    "href": "https://ok.ru/skbkontur"
+  },
+  {
+    "text": "",
+    "href": "https://www.youtube.com/@konturblog"
+  },
+  {
+    "text": "",
+    "href": "https://telegram.me/skbkontur_official"
+  },
+  {
+    "text": "In English",
+    "href": "https://kontur-inc.com"
+  },
+  {
+    "text": "Екатеринбург",
+    "href": "/contacts/66/city-5457"
+  },
+  {
+    "text": "Москва",
+    "href": "/contacts/77/city-5919"
+  },
+  {
+    "text": "Санкт-Петербург",
+    "href": "/contacts/78/city-6240"
+  },
+  {
+    "text": "Барнаул",
+    "href": "/contacts/22/city-5160"
+  },
+  {
+    "text": "Владивосток",
+    "href": "/contacts/25/city-5320"
+  },
+  {
+    "text": "Владимир",
+    "href": "/contacts/33/city-5322"
+  },
+  {
+    "text": "Волгоград",
+    "href": "/contacts/34/city-5326"
+  },
+  {
+    "text": "Воронеж",
+    "href": "/contacts/36/city-5339"
+  },
+  {
+    "text": "Ижевск",
+    "href": "/contacts/18/city-5541"
+  },
+  {
+    "text": "Казань",
+    "href": "/contacts/16/city-5574"
+  },
+  {
+    "text": "Калининград",
+    "href": "/contacts/39/city-5582"
+  },
+  {
+    "text": "Киров",
+    "href": "/contacts/43/city-5660"
+  },
+  {
+    "text": "Краснодар",
+    "href": "/contacts/23/city-5734"
+  },
+  {
+    "text": "Красноярск",
+    "href": "/contacts/24/city-5746"
+  },
+  {
+    "text": "Нальчик",
+    "href": "/contacts/7/city-5947"
+  },
+  {
+    "text": "Нижний Новгород",
+    "href": "/contacts/52/city-5977"
+  },
+  {
+    "text": "Новосибирск",
+    "href": "/contacts/54/city-6012"
+  },
+  {
+    "text": "Омск",
+    "href": "/contacts/55/city-6069"
+  },
+  {
+    "text": "Пермь",
+    "href": "/contacts/59/city-6120"
+  },
+  {
+    "text": "Петрозаводск",
+    "href": "/contacts/10/city-6126"
+  },
+  {
+    "text": "Ростов-на-Дону",
+    "href": "/contacts/61/city-6218"
+  },
+  {
+    "text": "Самара",
+    "href": "/contacts/63/city-6238"
+  },
+  {
+    "text": "Ставрополь",
+    "href": "/contacts/26/city-6334"
+  },
+  {
+    "text": "Томск",
+    "href": "/contacts/70/city-6429"
+  },
+  {
+    "text": "Тюмень",
+    "href": "/contacts/72/city-6468"
+  },
+  {
+    "text": "Уфа",
+    "href": "/contacts/2/city-6532"
+  },
+  {
+    "text": "Хабаровск",
+    "href": "/contacts/27/city-6542"
+  },
+  {
+    "text": "Ханты-Мансийск",
+    "href": "/contacts/86/city-6545"
+  },
+  {
+    "text": "Челябинск",
+    "href": "/contacts/74/city-6590"
+  },
+  {
+    "text": "Все города",
+    "href": "/contacts/all"
+  },
+  {
+    "text": "Экстерн",
+    "href": "https://kontur.ru/extern"
+  },
+  {
+    "text": "Диадок",
+    "href": "https://www.diadoc.ru"
+  },
+  {
+    "text": "Эльба",
+    "href": "https://kontur.ru/elba"
+  },
+  {
+    "text": "Толк",
+    "href": "https://kontur.ru/talk"
+  },
+  {
+    "text": "Маркет",
+    "href": "https://kontur.ru/market"
+  },
+  {
+    "text": "Фокус",
+    "href": "https://focus.kontur.ru/site"
+  },
+  {
+    "text": "Удостоверяющий центр",
+    "href": "https://kontur.ru/ca"
+  },
+  {
+    "text": "Закупки",
+    "href": "https://zakupki.kontur.ru/site"
+  },
+  {
+    "text": "ОФД",
+    "href": "https://kontur.ru/ofd"
+  },
+  {
+    "text": "Все продукты",
+    "href": "/products"
+  },
+  {
+    "text": "Подробнее",
+    "href": "https://kontur.ru/about/policy/cookies"
+  }
+]

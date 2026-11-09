@@ -1,0 +1,41 @@
+{
+  "reviewedAt": "2026-11-05",
+  "scope": "Compare all six published Market events with ep_uc July–October monthly digests and accessible early-November feed. This is an audit, not a replacement editorial release.",
+  "currentRegistry": "research/market/signals/registry-2026-11-05.json",
+  "channel": "https://t.me/ep_uc",
+  "inputs": {
+    "localExport": "research/market/telegram/ep_uc/result.json",
+    "localExportEndsAt": "2026-11-02T10:45:10",
+    "liveFeed": "https://t.me/s/ep_uc",
+    "digestIds": [5327, 5471, 5648, 5804],
+    "extractedReferences": "research/market/signals/channel-comparison-input-2026-11-05.json"
+  },
+  "summary": {
+    "currentEvents": 5,
+    "catalogEvents": 6,
+    "currentThemesPresentInMonthlyDigests": 4,
+    "directOctoberDigestTopicsRepresented": 2,
+    "octoberDigestTopics": 20,
+    "coverageCaveat": "The channel also covers TLS, foreign PKI, commentary and conferences; the Market page is not required to copy all digest items. Existing collection is not a complete July–October chronicle."
+  },
+  "existingEvents": [
+    {"id":"mchd-fields-1001","result":"Earlier historical event, not part of the July–October news selection. Keep in catalog; do not confuse with July update to the unified MChD 003 form.","channelFollowUp":"https://t.me/ep_uc/5366"},
+    {"id":"sfr-key-usage","result":"Confirmed theme in August and September digests. Requirement concerns reporting compatibility with SFR; do not imply a universal certificate invalidation or automatic renewal for everyone. Channel post 5478 is primarily anniversary commentary, so replace or supplement this supporting reference with substantive posts 5337 and 5605.","channelSources":["https://t.me/ep_uc/5337","https://t.me/ep_uc/5605"],"primarySource":"https://www.nalog.gov.ru/rn76/news/activities_fts/16647104/"},
+    {"id":"mchd-unified-2027","result":"Confirmed in August digest. Keep as prospective change, effective 2027-09-01, preserving specialized-form caveat. It is different from the 2026 update of existing form 003.","channelSources":["https://t.me/ep_uc/5334","https://t.me/ep_uc/5336","https://t.me/ep_uc/5471"]},
+    {"id":"taxcom-epd-cases","result":"Vendor publication supports a conference-case event. Not found in July–October monthly digest selection. Lower editorial priority than regulatory and ecosystem changes; do not imply a new product launch.","primarySource":"https://taxcom.ru/baza-znaniy/perevozochnye-dokumenty/novosti/takskom-podelilsya-keysami-perekhoda-na-epd-na-translogistike-sanktpeterburg/"},
+    {"id":"fsb-355","result":"Direct October-digest match. Channel specifies 2026-10-27 entry into force; Kontur Diadoc's expert review corroborates that day. Current registry has null effectiveAt, making October event filtering incomplete. Direct official act URL was inaccessible during this check, so record corroboration grade rather than claiming a fresh direct legal-text verification.","proposedEffectiveAt":"2026-10-27","verification":"channel_export_and_expert_corroboration; official_act_fetch_failed","channelSource":"https://t.me/ep_uc/5764","corroboration":"https://www.diadoc.ru/articles/89183-obzor_izmenenij_v_edo","officialAct":"https://publication.pravo.gov.ru/document/0001202610160004"},
+    {"id":"fns-trusted-notaries","result":"Direct October-digest match. Published card preserves narrow audience: notaries and temporary substitutes, not the whole commercial certificate market.","channelSource":"https://t.me/ep_uc/5789","primarySource":"https://www.nalog.gov.ru/rn77/related_activities/ucfns/dlucfns/"}
+  ],
+  "missingCandidates": [
+    {"topic":"АРБ просит доработать проект кадрового ЭДО","priority":"high","status":"position on draft, not enacted law","channelSource":"https://t.me/ep_uc/5791","primarySource":"https://arb.ru/b2b/docs/pismo_arb_ministru_truda_i_sotsialnoy_zashchity_rossiyskoy_federatsii_kotyakovu_-10708455/","verified":"Primary letter 30.10.2026 opened; concerns use of commercial UC signatures and signature choices in HR EDI."},
+    {"topic":"Переход УЦ Казначейства на новый подчинённый сертификат","priority":"high operational","eventDate":"2026-10-05","channelPostDate":"2026-10-17","channelSource":"https://t.me/ep_uc/5720","primarySource":"https://tatarstan.roskazna.gov.ru/press/383644","verified":"Official Treasury notice accessible in search index; issuing with the new certificate starts 05.10.2026. Event date differs from Telegram publication date."},
+    {"topic":"Платные сертификаты УЦ Казначейства","priority":"high commercial watch","status":"Channel reports first reading, not an enacted fee","channelSource":"https://t.me/ep_uc/5781","primarySource":"https://sozd.duma.gov.ru/bill/619-9","verification":"Direct bill record inaccessible. Do not publish fee as approved or in force; recheck legislative stage before adding."},
+    {"topic":"Обновление единой формы МЧД 003","priority":"high product relevance","channelSource":"https://t.me/ep_uc/5366","reportedDocumentUpdateDate":"2026-07-28","channelPostDate":"2026-08-13","primaryReferences":["https://partners.gosuslugi.ru/catalog/attorney","https://gu-st.ru/content/partners/ON_DOVBB.docx"],"verification":"Channel reports text-form revisions; original file-version comparison still needed. Do not state that the XML schema changed."},
+    {"topic":"Аккредитация УЦ","priority":"medium market structure","channelSources":["https://t.me/ep_uc/5595","https://t.me/ep_uc/5637","https://t.me/ep_uc/5742"],"verification":"Official historical register spreadsheets identified but not opened in this audit. Distinguish ООО Компания Тензор from ООО УЦ Тензор; do not infer withdrawal of the market-leading Tenzor company."},
+    {"topic":"Приказ Минюста №268 о нотариальных электронных документах","priority":"medium product compatibility","channelSource":"https://t.me/ep_uc/5683","officialAct":"https://publication.pravo.gov.ru/document/0001202610060011","verification":"Direct act inaccessible. XML/PDF packaging changes reported by channel; its criticism of PKCS#7 is commentary, not a newly enacted prohibition."},
+    {"topic":"Информационное письмо по Рутокен S","priority":"medium support relevance","channelSource":"https://t.me/ep_uc/5680","primarySource":"https://www.rutoken.ru/products/all/rutoken-s/","verification":"Vendor page confirms product discontinued. The referenced information letter was not located, so no replacement deadline or newly invalid token claim is verified."},
+    {"topic":"Недоступность сервисов УЦ ИТ Мониторинг 2 ноября","priority":"high competitor watch","channelSource":"https://t.me/ep_uc/5807","providerSource":"https://t.me/beget_official/572","verification":"Seen in live channel, beyond local export cutoff. Primary UC incident/recovery confirmation still needed; do not claim services remain unavailable today."}
+  ],
+  "editorialRecommendation": "Prioritize market-wide regulation and meaningful UC infrastructure/commercial changes over a single conference case; retain important prospective items. Use monthly channel digests as a completeness checklist, not as an automatic ranking or source of legal conclusions.",
+  "siteChanged": false
+}

@@ -17,7 +17,7 @@ replace(/function comparisonCellTooltip\([\s\S]*?(?=function renderMarket\()/, '
 replace(/function konturCategoryYearData\([\s\S]*?(?=function renderKonturMarketPosition\()/, '');
 replace('${renderKonturCategories(data.categories)}', '');
 replace(/  else if \(route === 'comparison'\) renderComparison\(\);\r?\n/, '');
-replace(/  const konturCategoryMode = event.target.closest\([\s\S]*?(?=  const signalButton =)/, '');
+replace(/  const konturCategoryMode = event.target.closest\([\s\S]*?(?=  const competitorEventButton =)/, '');
 replace(/document.addEventListener\('change', \(event\) => \{\r?\n  const yearSelect[\s\S]*?\r?\n\}\);\r?\n/, '');
 if (/renderComparison|konturCategory|KonturCategor|href="#comparison"/.test(main)) {
   throw new Error('Draft code remains in the Pages bundle');

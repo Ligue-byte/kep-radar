@@ -15,6 +15,6 @@
     "export:market": "node scripts/export-standalone.mjs",
     "export:all": "node scripts/build.mjs && node scripts/export-standalone.mjs && node scripts/export-comparison-standalone.mjs && node scripts/export-kontur-standalone.mjs && node scripts/export-tenzor-standalone.mjs && node scripts/export-taxcom-standalone.mjs && node scripts/export-astral-standalone.mjs && node scripts/export-competitor-standalone.mjs",
     "serve": "node scripts/serve.mjs",
-    "check": "node --check src/main.js && node --check src/market-periods.js && node --check src/data/market-periods.js && node --check src/data/market.js && node --check src/data/competitors.js && node --check src/data/comparison.js"
+    "check": "node --check src/main.js && node --check src/market-periods.js && node --check src/data/market-periods.js && node --check src/market-signals.js && node --check src/data/market-signals.js && node --check src/data/market.js && node --check src/data/competitors.js && node --check src/data/comparison.js && node --check src/market-mchd.js && node --check src/data/market-mchd.js"
   }
 }

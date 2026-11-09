@@ -1,0 +1,33 @@
+[
+  {
+    "name": "kontur-mchd-release",
+    "url": "https://kontur.ru/press/news/88507-mozhno_ne_ukazyvat_pasportnye_dannye",
+    "final": "https://kontur.ru/press/news/88507-mozhno_ne_ukazyvat_pasportnye_dannye",
+    "bytes": 179566,
+    "type": "text/html; charset=utf-8",
+    "sha256": "0bab10a4fb74d2a75d13ebdcc3970f9682300f588b60657ee3dc38a16b288f42"
+  },
+  {
+    "name": "kontur-mchd-changelog",
+    "url": "https://support.kontur.ru/mchd/38891-novoe_v_servise",
+    "final": "https://support.kontur.ru/mchd/38891-novoe_v_servise",
+    "bytes": 233518,
+    "type": "text/html; charset=utf-8",
+    "sha256": "206d1dcde502e84b4649a929579039ba1e207337af9d2061ac250da9b687df02"
+  },
+  {
+    "name": "osnovanie-cryptoarm",
+    "url": "https://cryptoarm.ru/news/cryptoarm_uc_osnovanie/",
+    "error": "<urlopen error Tunnel connection failed: 403 Forbidden>"
+  },
+  {
+    "name": "cryptoarm-service",
+    "url": "https://sign.cryptoarm.ru/",
+    "error": "<urlopen error Tunnel connection failed: 403 Forbidden>"
+  },
+  {
+    "name": "astral-mintrans-eye",
+    "url": "https://mintrans.gov.ru/eye/press-center/news/13036",
+    "error": "<urlopen error Tunnel connection failed: 403 Forbidden>"
+  }
+]
