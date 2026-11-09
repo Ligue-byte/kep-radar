@@ -22,6 +22,8 @@ replace(/document.addEventListener\('change', \(event\) => \{\r?\n  const yearSe
 if (/renderComparison|konturCategory|KonturCategor|href="#comparison"/.test(main)) {
   throw new Error('Draft code remains in the Pages bundle');
 }
+// Player archives are a local working feature until separately approved for publication.
+replace('const competitorEventArchivesEnabled = true;', 'const competitorEventArchivesEnabled = false;');
 await writeFile('dist/src/main.js', main);
 const publicKontur = structuredClone(kontur);
 delete publicKontur.marketComparison.categories;

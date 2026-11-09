@@ -1601,6 +1601,7 @@ export const competitors = {
 
   taxcom: {
     slug: 'taxcom',
+    eventsName: 'Такскома',
     shortName: 'Такском',
     brandName: 'УЦ «Такском»',
     logo: { src: './src/assets/competitors/taxcom.png', alt: 'Логотип Такском', variant: 'full' },

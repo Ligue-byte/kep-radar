@@ -1,4 +1,4 @@
-export function createMarketSignals(signalRegistry,{now=new Date()}={}){
+export function createMarketSignals(signalRegistry,{now=new Date(),view={}}={}){
 let signalRoot;
 const roots=new WeakSet();
 
@@ -6,21 +6,21 @@ const currentYear=String(now.getFullYear());
 const signalState={year:currentYear,month:'all',type:'all',query:'',open:null,expanded:false,archive:false};
 const se=value=>String(value??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#039;'}[c]));
 const months=['Январь','Февраль','Март','Апрель','Май','Июнь','Июль','Август','Сентябрь','Октябрь','Ноябрь','Декабрь'];
-const dateText=value=>value?value.slice(8,10)+'.'+value.slice(5,7)+'.'+value.slice(0,4):'';
+const dateText=value=>!value?'':/^\d{4}-\d{2}$/.test(value)?months[Number(value.slice(5,7))-1]+' '+value.slice(0,4):value.slice(8,10)+'.'+value.slice(5,7)+'.'+value.slice(0,4);
 const normal=value=>String(value??'').toLowerCase().replaceAll('ё','е').replace(/[«»„“”"']/g,'').replace(/\s+/g,' ').trim();
 const sourceLink=source=>`<a href="${se(source.href)}" target="_blank" rel="noreferrer">${se(source.label.replace(/\s*↗$/,''))} ↗</a>`;
 const isArchive=()=>signalState.archive;
-const significantDates=event=>[event.effectiveAt,...(event.milestones||[]).map(item=>item.date)].filter(Boolean);
+const significantDates=event=>event.filterDates??[event.effectiveAt,...(event.milestones||[]).map(item=>item.date)].filter(Boolean);
 const eventEditions=event=>signalRegistry.editions.filter(edition=>edition.entries.some(entry=>entry.eventId===event.id));
-const eventYears=event=>[...new Set([...eventEditions(event).map(edition=>edition.publishedAt.slice(0,4)),...significantDates(event).map(date=>date.slice(0,4))])];
+const eventYears=event=>event.yearValues??[...new Set([...eventEditions(event).map(edition=>edition.publishedAt.slice(0,4)),...significantDates(event).map(date=>date.slice(0,4))])];
 function searchableText(event){
   const dates=significantDates(event).flatMap(date=>[date,dateText(date),`${months[Number(date.slice(5,7))-1]} ${date.slice(0,4)}`]);
-  return normal([event.title,event.description,event.company,event.status,...event.details,...event.sources.map(source=>source.label),...dates].join(' '));
+  return normal([event.title,event.description,event.company,event.status,...event.details,...(event.searchTerms||[]),...event.sources.map(source=>source.label),...dates].join(' '));
 }
 
 function searchParts(event){
   const dates=significantDates(event).flatMap(date=>[date,dateText(date),months[Number(date.slice(5,7))-1]+' '+date.slice(0,4)]);
-  return [event.title,event.description,[...event.details,event.company,event.status,...dates].filter(Boolean).join(' '),event.sources.map(source=>source.label).join(' ')];
+  return [event.title,event.description,[...event.details,...(event.searchTerms||[]),event.company,event.status,...dates].filter(Boolean).join(' '),event.sources.map(source=>source.label).join(' ')];
 }
 function searchRank(event){
   const words=normal(signalState.query).split(' ').filter(Boolean);
@@ -47,7 +47,7 @@ function searchSnippet(event){
   if(!isArchive()||!signalState.query.trim()||searchRank(event)<3)return '';
   const sourceOnly=searchRank(event)===4;
   const dateLines=significantDates(event).flatMap(date=>[date,dateText(date),months[Number(date.slice(5,7))-1]+' '+date.slice(0,4)]);
-  const lines=sourceOnly?event.sources.map(source=>source.label):[...event.details,event.company,event.status,...dateLines];
+  const lines=sourceOnly?event.sources.map(source=>source.label):[...event.details,...(event.searchTerms||[]),event.company,event.status,...dateLines];
   const words=normal(signalState.query).split(' ').filter(Boolean);
   const line=lines.filter(Boolean).map(text=>({text,count:words.filter(word=>normal(text).includes(word)).length})).sort((a,b)=>b.count-a.count)[0];
   if(!line?.count)return '';
@@ -60,13 +60,14 @@ function selectedEvents(){
   if(!isArchive())return (signalRegistry.previewPriorityIds||signalRegistry.currentIds).map(id=>signalRegistry.events.find(event=>event.id===id));
   const query=normal(signalState.query),words=query.split(' ').filter(Boolean);
   const monthYear=months.map((month,i)=>({month:String(i+1).padStart(2,'0'),match:query.match(new RegExp(normal(month)+'\\s+(\\d{4})(?=\\s|$)'))})).find(item=>item.match);
-  return signalRegistry.events.filter(event=>(signalState.year==='all'||eventYears(event).includes(signalState.year))&&(signalState.type==='all'||event.type===signalState.type)&&(signalState.month==='all'||significantDates(event).some(date=>date.slice(5,7)===signalState.month&&(signalState.year==='all'||date.startsWith(signalState.year))))&&(!monthYear||significantDates(event).some(date=>date.startsWith(monthYear.match[1]+'-'+monthYear.month)))&&words.every(word=>searchableText(event).includes(word))).sort((a,b)=>searchRank(a)-searchRank(b)||b.publishedAt.localeCompare(a.publishedAt)||a.id.localeCompare(b.id));
+  return signalRegistry.events.filter(event=>(signalState.year==='all'||eventYears(event).includes(signalState.year))&&(signalState.type==='all'||event.type===signalState.type)&&(signalState.month==='all'||significantDates(event).some(date=>date.slice(5,7)===signalState.month&&(signalState.year==='all'||date.startsWith(signalState.year))))&&(!monthYear||significantDates(event).some(date=>date.startsWith(monthYear.match[1]+'-'+monthYear.month)))&&words.every(word=>searchableText(event).includes(word))).sort((a,b)=>searchRank(a)-searchRank(b)||(b.sortDate??b.publishedAt??'').localeCompare(a.sortDate??a.publishedAt??'')||a.id.localeCompare(b.id));
 }
 function signalPanel(event){
   return `<div class="signal-panel-content"><div><h3>${se(event.title)}</h3>${event.effectiveAt?`<p class="signal-detail-meta">Вступление в силу: ${dateText(event.effectiveAt)}</p>`:''}${event.details.map(text=>`<p>${se(text)}</p>`).join('')}<div class="analysis-note"><b>${se(event.meaning)}</b></div></div><aside class="signal-panel-sources"><p>Источники</p>${event.sources.map(source=>`<div class="signal-source">${sourceLink(source)}</div>`).join('')}</aside></div>`;
 }
 
 function cardTiming(event){
+  if(event.displayDate!==undefined)return event.displayDate;
   if(event.effectiveAt)return event.status;
   const dates=(event.milestones||[]).map(item=>item.date);
   if(dates.length>1)return dates[0].slice(8,10)+'–'+dateText(dates.at(-1));
@@ -85,11 +86,11 @@ function eventRows(events){
 }
 function archiveFilters(){
   const years=[...new Set([currentYear,...signalRegistry.events.flatMap(eventYears)])].sort().reverse();
-  return `<div class="archive-filters"><label>Год<select data-filter="year" aria-label="Год">${years.map(year=>`<option value="${year}"${signalState.year===year?' selected':''}>${year}</option>`).join('')}<option value="all"${signalState.year==='all'?' selected':''}>Все годы</option></select></label><label><span class="month-filter-label">Месяц события <span class="month-help" tabindex="0" role="note" aria-label="Для действующих норм — месяц вступления в силу; для проектов и позиций — дата документа; для конкурентов — месяц изменения или мероприятия">i<span class="month-help-text">Для действующих норм — вступление в силу. Для проектов и позиций — дата документа. Для конкурентов — дата изменения или мероприятия. Дата публикации источника не используется.</span></span></span><select data-filter="month" aria-label="Месяц события"><option value="all">Все месяцы</option>${months.map((month,i)=>{const value=String(i+1).padStart(2,'0');return `<option value="${value}"${signalState.month===value?' selected':''}>${month}</option>`;}).join('')}</select></label><label>Тип события<select data-filter="type" aria-label="Тип события">${[['all','Все события'],['regulation','Регуляторика'],['competitor','Конкуренты']].map(([id,label])=>`<option value="${id}"${signalState.type===id?' selected':''}>${label}</option>`).join('')}</select></label><label class="archive-search">Поиск<input type="search" data-search aria-label="Поиск событий" placeholder="Введите слово, фразу или номер документа" value="${se(signalState.query)}"></label><button class="reset-filters" type="button" data-reset-filters>Сбросить</button></div>`;
+  return `<div class="archive-filters"><label>Год<select data-filter="year" aria-label="Год">${years.map(year=>`<option value="${year}"${signalState.year===year?' selected':''}>${year}</option>`).join('')}<option value="all"${signalState.year==='all'?' selected':''}>Все годы</option></select></label><label><span class="month-filter-label">Месяц события <span class="month-help" tabindex="0" role="note" aria-label="${se(view.monthHelp??'Для действующих норм — месяц вступления в силу; для проектов и позиций — дата документа; для конкурентов — месяц изменения или мероприятия')}">i<span class="month-help-text">${se(view.monthHelp??'Для действующих норм — вступление в силу. Для проектов и позиций — дата документа. Для конкурентов — дата изменения или мероприятия. Дата публикации источника не используется.')}</span></span></span><select data-filter="month" aria-label="Месяц события"><option value="all">Все месяцы</option>${months.map((month,i)=>{const value=String(i+1).padStart(2,'0');return `<option value="${value}"${signalState.month===value?' selected':''}>${month}</option>`;}).join('')}</select></label><label>Тип события<select data-filter="type" aria-label="Тип события">${(view.typeOptions??[['all','Все события'],['regulation','Регуляторика'],['competitor','Конкуренты']]).map(([id,label])=>`<option value="${se(id)}"${signalState.type===id?' selected':''}>${se(label)}</option>`).join('')}</select></label><label class="archive-search">Поиск<input type="search" data-search aria-label="Поиск событий" placeholder="Введите слово, фразу или номер документа" value="${se(signalState.query)}"></label><button class="reset-filters" type="button" data-reset-filters>Сбросить</button></div>`;
 }
 function renderSignalsPreview(){
   const archive=isArchive(),events=selectedEvents(),visible=archive||signalState.expanded?events:events.slice(0,3);
-  signalRoot.innerHTML=`<section class="market-section market-signals-section"><p class="eyebrow">СИГНАЛЫ РЫНКА</p><div class="signals-title-row"><${archive?'h1':'h2'}>${archive?'Все события':'Что меняется в регуляторике и у конкурентов'}</${archive?'h1':'h2'}><a class="signals-archive-link" href="${archive?'#market':'#market-signals'}">${archive?'← К текущей подборке':'Все события →'}</a></div>${archive?archiveFilters():''}${events.length?eventRows(visible):'<p class="archive-empty" role="status">По выбранным условиям событий нет.</p>'}${!archive&&events.length>3?'<button class="events-expand" type="button" data-expand-events aria-expanded="'+signalState.expanded+'">'+(signalState.expanded?'Свернуть ↑':'Показать ещё '+(events.length-3)+' '+(events.length-3===1?'событие':'события')+' ↓')+'</button>':''}</section>`;
+  signalRoot.innerHTML=`<section class="market-section market-signals-section"><p class="eyebrow">${se(view.eyebrow??'СИГНАЛЫ РЫНКА')}</p><div class="signals-title-row"><${archive?'h1':'h2'}>${archive?se(view.archiveTitle??'Все события'):'Что меняется в регуляторике и у конкурентов'}</${archive?'h1':'h2'}><a class="signals-archive-link" href="${archive?se(view.backHref??'#market'):'#market-signals'}">${archive?se(view.backLabel??'← К текущей подборке'):'Все события →'}</a></div>${archive?archiveFilters():''}${events.length?eventRows(visible):'<p class="archive-empty" role="status">По выбранным условиям событий нет.</p>'}${!archive&&events.length>3?'<button class="events-expand" type="button" data-expand-events aria-expanded="'+signalState.expanded+'">'+(signalState.expanded?'Свернуть ↑':'Показать ещё '+(events.length-3)+' '+(events.length-3===1?'событие':'события')+' ↓')+'</button>':''}</section>`;
 }
 function focusControl(selector,caret){const control=signalRoot.querySelector?.(selector);control?.focus();if(typeof caret==='number')control?.setSelectionRange(caret,caret);}
 function bindRoot(){

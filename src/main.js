@@ -4,12 +4,15 @@ import { market } from './data/market.js';
 import { marketPeriodsData } from './data/market-periods.js';
 import { createMarketPeriods } from './market-periods.js';
 import { createMarketSignals } from './market-signals.js';
+import { createCompetitorEventArchive } from './competitor-events.js';
 import { marketSignalsData } from './data/market-signals.js';
 import { competitors, competitorList } from './data/competitors.js';
 import { kontur } from './data/kontur.js';
 import { comparison } from './data/comparison.js';
 import { downloadXlsx } from './xlsx.js';
 
+const competitorEventArchivesEnabled = true;
+const competitorEventArchiveControllers = new Map();
 const app = document.querySelector('#app');
 const marketPeriodsController = createMarketPeriods(marketPeriodsData, { download: downloadXlsx });
 const marketSignalsController = createMarketSignals(marketSignalsData);
@@ -1179,6 +1182,19 @@ function renderCompetitorEventRow(events, offset, group) {
   return `<div class="signal-row ${rowClass} competitor-event-row">${events.map((event, index) => renderCompetitorEvent(event, event.sourceIndex ?? offset + index, group)).join('')}</div><div class="signal-panel" data-competitor-event-panel="${group}" hidden></div>`;
 }
 
+function competitorEventArchiveHref(competitor) {
+  return competitor === kontur ? '#kontur/events' : '#competitor/' + competitor.slug + '/events';
+}
+
+function renderCompetitorEventsArchive(competitor) {
+  const owner = competitor === kontur ? 'kontur' : competitor.slug;
+  if (!competitorEventArchiveControllers.has(owner)) {
+    competitorEventArchiveControllers.set(owner, createCompetitorEventArchive(competitor, owner));
+  }
+  layout('<div id="competitor-events-archive" class="market-signals"></div>', owner === 'kontur' ? 'kontur' : 'competitor');
+  competitorEventArchiveControllers.get(owner).mount(document.getElementById('competitor-events-archive'), { archive: true });
+}
+
 function renderCompetitorEvents(competitor, className = '') {
   const parseEventDate = (value) => {
     if (!value) return null;
@@ -1194,12 +1210,15 @@ function renderCompetitorEvents(competitor, className = '') {
     .filter((event) => event.title && event.summary && event.sources?.[0])
     .filter((event) => !asOf || !event.eventDate || (event.parsedEventDate && event.parsedEventDate >= twelveMonthsAgo && event.parsedEventDate <= asOf))
     .sort((a, b) => (b.parsedEventDate?.getTime() ?? 0) - (a.parsedEventDate?.getTime() ?? 0));
-  if (!events.length) return '';
+  if (!events.length && !competitorEventArchivesEnabled) return '';
   const visibleEvents = events.slice(0, 3);
-  const firstRow = renderCompetitorEventRow(visibleEvents, 0, 'first');
+  const firstRow = visibleEvents.length ? renderCompetitorEventRow(visibleEvents, 0, 'first') : '<p class="section-note">В текущей подборке событий нет.</p>';
   const extraEvents = events.slice(3);
   const more = extraEvents.length ? `<div class="competitor-events-more" data-competitor-events-more hidden>${renderCompetitorEventRow(extraEvents, 3, 'extra')}</div><button class="secondary-action inline-disclosure competitor-events-toggle" type="button" data-competitor-events-toggle data-competitor-events-count="${events.length}">Все изменения (${events.length}) ↓</button>` : '';
-  return section('СОБЫТИЯ И ВАЖНЫЕ ИЗМЕНЕНИЯ', `Что меняется у ${competitor.eventsName ?? competitor.shortName}`, `${firstRow}${more}`, className);
+  const title = 'Что меняется у ' + (competitor.eventsName ?? competitor.shortName);
+  if (!competitorEventArchivesEnabled) return section('СОБЫТИЯ И ВАЖНЫЕ ИЗМЕНЕНИЯ', title, firstRow + more, className);
+  return '<section class="' + esc(className) + '"><p class="eyebrow">СОБЫТИЯ И ВАЖНЫЕ ИЗМЕНЕНИЯ</p><div class="signals-title-row"><h2>' + esc(title) + '</h2><a class="signals-archive-link" href="' + esc(competitorEventArchiveHref(competitor)) + '">Все события →</a></div>' + firstRow + more + '</section>';
+
 }
 
 function renderCompetitorV2(competitor) {
@@ -1286,12 +1305,14 @@ function render(resetScroll = false) {
   const requestedTariff = params.get('tariff');
   const requestedAddon = params.get('addon');
   const [, slug] = route.split('/');
-  if (route === 'kontur') renderKontur();
+  if (competitorEventArchivesEnabled && route === 'kontur/events') renderCompetitorEventsArchive(kontur);
+  else if (competitorEventArchivesEnabled && /^competitor\/[^/]+\/events$/.test(route) && competitors[slug]) renderCompetitorEventsArchive(competitors[slug]);
+  else if (route === 'kontur') renderKontur();
   else if (route === 'comparison') renderComparison();
   else if (route === 'market-signals') renderMarketSignalsArchive();
   else if (route.startsWith('competitor/') && competitors[slug]) renderCompetitor(competitors[slug]);
   else renderMarket();
-  if (route === 'kontur' || route.startsWith('competitor/')) {
+  if (route === 'kontur' || (route.startsWith('competitor/') && !route.endsWith('/events'))) {
     if (requestedAddon) requestAnimationFrame(() => openComparedAddon(requestedAddon));
     else if (requestedOffer) requestAnimationFrame(() => openComparedOffer(requestedOffer, requestedTariff));
     else if (requestedRole) requestAnimationFrame(() => openBaseOffer(requestedRole));

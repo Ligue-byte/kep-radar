@@ -1312,3 +1312,10 @@ footer { background: var(--navy); color: #dce7ed; padding: 28px max(24px, calc((
 .growth-row > .growth-track > i { position: absolute; top: 0; }
 .competitor-growth .growth-row.is-negative i { background: #c84743; }
 .competitor-growth .growth-row.is-negative b { color: #b43734; }
+
+/* Shared player-event heading: current selection and archive entry. */
+.competitor-zone-events .signals-title-row { display: flex; justify-content: space-between; align-items: baseline; gap: 24px; margin-bottom: 30px; }
+.competitor-zone-events .signals-title-row h2 { margin: 0; }
+.competitor-zone-events .signals-archive-link { flex-shrink: 0; color: var(--navy); font-size: 14px; font-weight: 600; text-decoration: none; }
+.competitor-zone-events .signals-archive-link:hover { text-decoration: underline; }
+@media (max-width: 1100px) { .competitor-zone-events .signals-title-row { flex-direction: column; align-items: flex-start; gap: 12px; } }

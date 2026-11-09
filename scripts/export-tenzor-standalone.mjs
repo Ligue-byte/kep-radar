@@ -4,8 +4,9 @@ import { checkAnalysisLabels } from './check-analysis-labels.mjs';
 
 const root = process.cwd();
 const dist = join(root, 'dist');
-const [main, marketPeriods, periodsData, marketSignals, signalsData, marketMchdModule, mchdData, market, competitors, kontur, comparison, xlsx, styles, tenzorLogo] = await Promise.all([
+const [main, competitorEvents, marketPeriods, periodsData, marketSignals, signalsData, marketMchdModule, mchdData, market, competitors, kontur, comparison, xlsx, styles, tenzorLogo] = await Promise.all([
   readFile(join(dist, 'src', 'main.js'), 'utf8'),
+  readFile(join(dist, 'src', 'competitor-events.js'), 'utf8'),
   readFile(join(dist, 'src', 'market-periods.js'), 'utf8'),
   readFile(join(dist, 'src', 'data', 'market-periods.js'), 'utf8'),
   readFile(join(dist, 'src', 'market-signals.js'), 'utf8'),
@@ -29,7 +30,7 @@ const script = `location.hash = '#competitor/tenzor';\n${inlineModule(marketPeri
 ${inlineModule(marketSignals)}
 ${inlineModule(signalsData)}
 ${inlineModule(marketMchdModule)}
-${inlineModule(mchdData)}\n${inlineModule(market)}\n${inlineModule(competitors)}\n${inlineModule(kontur)}\n${inlineModule(comparison)}\n${inlineModule(xlsx)}\n${inlineModule(main)}`
+${inlineModule(mchdData)}\n${inlineModule(market)}\n${inlineModule(competitors)}\n${inlineModule(kontur)}\n${inlineModule(comparison)}\n${inlineModule(xlsx)}\n${inlineModule(competitorEvents)}\n${inlineModule(main)}`
   .replaceAll('./src/assets/competitors/tenzor-normalized.png', `data:image/png;base64,${tenzorLogo.toString('base64')}`)
   .replace(/<\/script/gi, '<\\/script');
 
