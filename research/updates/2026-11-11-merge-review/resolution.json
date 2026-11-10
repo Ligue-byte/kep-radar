@@ -248,6 +248,11 @@
     "independentReview": "No Critical/Important findings; 39 tests and exact approved data preservation independently verified."
   },
   "push": {
-    "status": "pending"
+    "status": "Подтверждено на GitHub: объединение c0eecef50569b3151bfccb68f1b70c20cae5cffa находится в приватной ветке MVP-v2",
+    "mergeCommit": "c0eecef50569b3151bfccb68f1b70c20cae5cffa",
+    "url": "https://github.com/Ligue-byte/kep-radar/commit/c0eecef50569b3151bfccb68f1b70c20cae5cffa",
+    "verifiedBy": "git push success and GitHub branch API",
+    "sitePublished": false,
+    "publicSiteCommitUnchanged": "a1080b0e95d1ec1addc8c6c5b298c49a52ae3418"
   }
 }
