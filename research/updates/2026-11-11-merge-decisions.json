@@ -1,0 +1,85 @@
+{
+  "id": "MERGE-2026-11-11-DECISIONS",
+  "version": 1,
+  "date": "2026-11-11",
+  "package": "MERGE-2026-11-11",
+  "reviewedVersion": 1,
+  "approvalBasis": "User chat 11.11.2026: R1 — Тарифы Основания, https://api.uc-osnovanie.ru/api/tariffs; R2 — https://kontur.ru/mchd/price; R3 — файл удалите и удалите его из инструкций, проверьте логику, возможно замените ссылками на другие инструкции.",
+  "decisions": [
+    {
+      "id": "MERGE-R1",
+      "version": 1,
+      "file": "src/data/competitors.js",
+      "block": "Основание — источники цен СКЗИ и носителей",
+      "current": "Тарифы Основания ↗ — https://api.uc-osnovanie.ru/api/tariffs",
+      "alternative": "Прайс Ивановского филиала ↗ — https://xn--b1aahn2beei.xn--p1ai/prays-list_uc",
+      "proposal": "Сохранить текущую общую ссылку; региональный прайс не использовать для подмены общих цен без проверки его охвата.",
+      "reason": "Разные источники и возможный региональный охват. Внешние источники в этом объединении не перепроверялись.",
+      "decision": "Согласовано",
+      "appliedNewBusinessChange": false,
+      "approvalBasis": "User chat 11.11.2026: R1 — Тарифы Основания, https://api.uc-osnovanie.ru/api/tariffs; R2 — https://kontur.ru/mchd/price; R3 — файл удалите и удалите его из инструкций, проверьте логику, возможно замените ссылками на другие инструкции.",
+      "approvedText": "Тарифы Основания ↗ — https://api.uc-osnovanie.ru/api/tariffs",
+      "status": "Применено к рабочей версии; выбранная ссылка уже совпадала, данные не изменены",
+      "decisionVersion": 1,
+      "sitePublication": "Не выполнялась"
+    },
+    {
+      "id": "MERGE-R2",
+      "version": 1,
+      "file": "src/data/kontur.js",
+      "block": "Контур — источники МЧД",
+      "current": "https://kontur.ru/mchd/price",
+      "alternative": "https://kontur.ru/mchd/price?p=1210",
+      "proposal": "Сохранить текущую ссылку. Если параметр выбирает отдельный тариф, проверить его отдельно перед заменой.",
+      "reason": "Значение параметра p=1210 не установлено по материалам проекта.",
+      "decision": "Согласовано",
+      "appliedNewBusinessChange": false,
+      "approvalBasis": "User chat 11.11.2026: R1 — Тарифы Основания, https://api.uc-osnovanie.ru/api/tariffs; R2 — https://kontur.ru/mchd/price; R3 — файл удалите и удалите его из инструкций, проверьте логику, возможно замените ссылками на другие инструкции.",
+      "approvedText": "https://kontur.ru/mchd/price",
+      "status": "Применено к рабочей версии; выбранная ссылка уже совпадала, данные не изменены",
+      "decisionVersion": 1,
+      "sitePublication": "Не выполнялась"
+    },
+    {
+      "id": "MERGE-R3",
+      "version": 1,
+      "subject": "Статус Radar_Data_Mapping_MVP.xlsx",
+      "current": "Файл удалён локальным коммитом 3483c75; инструкции продолжают ссылаться на него.",
+      "proposal": "Отдельно сверить уникальные правила с docs, затем решить: восстановить как действующий справочник или архивировать и обновить ссылки.",
+      "decision": "Согласовано с правками",
+      "applied": true,
+      "approvalBasis": "User chat 11.11.2026: R1 — Тарифы Основания, https://api.uc-osnovanie.ru/api/tariffs; R2 — https://kontur.ru/mchd/price; R3 — файл удалите и удалите его из инструкций, проверьте логику, возможно замените ссылками на другие инструкции.",
+      "approvedAction": "Удалить старый Excel и ссылки на него из действующих инструкций; заменить ссылками на актуальные методики и проверить связность требований.",
+      "status": "Файл уже отсутствует в рабочей ветке. Ссылки заменены действующими методиками; исторические свидетельства сохранены."
+    }
+  ],
+  "mappingFile": {
+    "path": "Radar_Data_Mapping_MVP.xlsx",
+    "alreadyDeleted": true,
+    "deletionCommit": "3483c751c188dc895814a2eb79807cb7c3abb3a1",
+    "restored": false,
+    "gitHistoryRewritten": false
+  },
+  "replacementDocuments": [
+    "PRODUCT_BRIEF.md",
+    "docs/BLOCK_CONTRACTS.md",
+    "docs/MARKET_PAGE_METHOD.md",
+    "docs/COMPETITOR_PAGE_METHOD.md",
+    "docs/COMPARISON_PAGE_METHOD.md",
+    "docs/DATA_PIPELINE.md",
+    "docs/UPDATE_REVIEW_PROCESS.md",
+    "docs/contracts/"
+  ],
+  "scope": "Current working instructions and approval journal only; no site code, facts, calculations or runtime dependencies changed.",
+  "sitePublished": false,
+  "verification": {
+    "status": "passed",
+    "activeInstructions": "No references to removed workbook in AGENTS.md or docs",
+    "replacementLinks": "All relative links in changed instruction files resolve",
+    "runtime": "No changes to source, scripts, tests, package.json or generated site",
+    "buildPages": "passed",
+    "syntax": "dist/src/main.js passed node --check",
+    "history": "All 19 original conflict variant pairs unchanged",
+    "mappingFile": "Absent from working branch; no runtime references; no Git history rewrite"
+  }
+}

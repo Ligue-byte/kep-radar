@@ -7,7 +7,12 @@
   "base": "337554a5d34bdd0d81406b043490ede11ff2fa9d",
   "authorization": "User chat: Разреши конфликты ... Сохрани актуальные согласованные изменения с обеих сторон, проверь сборку и заверши объединение. Затем отправь результат на GitHub. Сам сайт пока не публикуй. — это ок, так и сделай",
   "publicationAuthorized": false,
-  "userDecisionOnPendingItems": null,
+  "userDecisionOnPendingItems": {
+    "date": "2026-11-11",
+    "channel": "chat",
+    "basis": "User chat 11.11.2026: R1 — Тарифы Основания, https://api.uc-osnovanie.ru/api/tariffs; R2 — https://kontur.ru/mchd/price; R3 — файл удалите и удалите его из инструкций, проверьте логику, возможно замените ссылками на другие инструкции.",
+    "snapshot": "research/updates/2026-11-11-merge-decisions.json"
+  },
   "conflicts": [
     {
       "file": "docs/COMPETITOR_PAGE_METHOD.md",
@@ -211,8 +216,13 @@
       "alternative": "Прайс Ивановского филиала ↗ — https://xn--b1aahn2beei.xn--p1ai/prays-list_uc",
       "proposal": "Сохранить текущую общую ссылку; региональный прайс не использовать для подмены общих цен без проверки его охвата.",
       "reason": "Разные источники и возможный региональный охват. Внешние источники в этом объединении не перепроверялись.",
-      "decision": null,
-      "appliedNewBusinessChange": false
+      "decision": "Согласовано",
+      "appliedNewBusinessChange": false,
+      "approvalBasis": "User chat 11.11.2026: R1 — Тарифы Основания, https://api.uc-osnovanie.ru/api/tariffs; R2 — https://kontur.ru/mchd/price; R3 — файл удалите и удалите его из инструкций, проверьте логику, возможно замените ссылками на другие инструкции.",
+      "approvedText": "Тарифы Основания ↗ — https://api.uc-osnovanie.ru/api/tariffs",
+      "status": "Применено к рабочей версии; выбранная ссылка уже совпадала, данные не изменены",
+      "decisionVersion": 1,
+      "sitePublication": "Не выполнялась"
     },
     {
       "id": "MERGE-R2",
@@ -223,8 +233,13 @@
       "alternative": "https://kontur.ru/mchd/price?p=1210",
       "proposal": "Сохранить текущую ссылку. Если параметр выбирает отдельный тариф, проверить его отдельно перед заменой.",
       "reason": "Значение параметра p=1210 не установлено по материалам проекта.",
-      "decision": null,
-      "appliedNewBusinessChange": false
+      "decision": "Согласовано",
+      "appliedNewBusinessChange": false,
+      "approvalBasis": "User chat 11.11.2026: R1 — Тарифы Основания, https://api.uc-osnovanie.ru/api/tariffs; R2 — https://kontur.ru/mchd/price; R3 — файл удалите и удалите его из инструкций, проверьте логику, возможно замените ссылками на другие инструкции.",
+      "approvedText": "https://kontur.ru/mchd/price",
+      "status": "Применено к рабочей версии; выбранная ссылка уже совпадала, данные не изменены",
+      "decisionVersion": 1,
+      "sitePublication": "Не выполнялась"
     }
   ],
   "additionalQuestion": {
@@ -233,8 +248,11 @@
     "subject": "Статус Radar_Data_Mapping_MVP.xlsx",
     "current": "Файл удалён локальным коммитом 3483c75; инструкции продолжают ссылаться на него.",
     "proposal": "Отдельно сверить уникальные правила с docs, затем решить: восстановить как действующий справочник или архивировать и обновить ссылки.",
-    "decision": null,
-    "applied": false
+    "decision": "Согласовано с правками",
+    "applied": true,
+    "approvalBasis": "User chat 11.11.2026: R1 — Тарифы Основания, https://api.uc-osnovanie.ru/api/tariffs; R2 — https://kontur.ru/mchd/price; R3 — файл удалите и удалите его из инструкций, проверьте логику, возможно замените ссылками на другие инструкции.",
+    "approvedAction": "Удалить старый Excel и ссылки на него из действующих инструкций; заменить ссылками на актуальные методики и проверить связность требований.",
+    "status": "Файл уже отсутствует в рабочей ветке. Ссылки заменены действующими методиками; исторические свидетельства сохранены."
   },
   "verification": {
     "status": "passed",
