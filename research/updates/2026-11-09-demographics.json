@@ -1,0 +1,64 @@
+{
+  "id": "market-demographics-2026-11-09",
+  "version": 2,
+  "status": "Опубликовано",
+  "period": {
+    "start": "2026-01-01",
+    "end": "2026-09-30"
+  },
+  "decision": "Согласовано с правками",
+  "approvalBasis": "User chat: общий период анализа январь - сентябрь; обновить данные только за этот период и выложить их на странице.",
+  "previousLocalVersion": "research/demographics/2026-11-09/review-v1-local.json",
+  "previousPublicSnapshot": "Production demographics before commit e6226bbcda713fb604c46adeb8df829c599a69c9, same previous text retained in v1 record",
+  "appliedFacts": {
+    "legalEntities": {
+      "asOf": "2026-10-01",
+      "value": 3058737,
+      "yoy": "−3,4%"
+    },
+    "entrepreneursAndFarms": {
+      "asOf": "2026-10-01",
+      "value": 5071884,
+      "yoy": "+5,8%"
+    },
+    "npd": {
+      "asOf": "2026-09-30",
+      "value": 17678467,
+      "yoy": "+20,8%"
+    }
+  },
+  "publicCommit": "752e362b5421caa7672438a4188366a65f113df2",
+  "publishedOn": "2026-11-09",
+  "url": "https://ligue-byte.github.io/kep-radar-site/#market",
+  "workflow": "https://github.com/Ligue-byte/kep-radar-site/actions/runs/42660612983",
+  "checks": {
+    "testsPassed": 39,
+    "buildPages": "passed",
+    "preparedReleaseBrowser": "passed",
+    "livePublicBrowser": "passed",
+    "liveFiles": [
+      {
+        "path": "src/data/market.js",
+        "sha256": "088f61536d3fecef81bd1175c5f8c23f8469f0f46aef15bb1458a795090dd5a1"
+      },
+      {
+        "path": "src/main.js",
+        "sha256": "900e5ff731666463dc448058005f4167c5d3b16282e57cf18dfe0f12063cc73d"
+      },
+      {
+        "path": "src/styles.css",
+        "sha256": "694402811e8329189989f7f5c8478d0d62810e87278e28f35966111320079a4a"
+      }
+    ]
+  },
+  "notPublished": [
+    "Player event archives",
+    "Comparison page",
+    "Kontur categories",
+    "Other local Market changes"
+  ],
+  "storageProposal": "docs/DATA_PIPELINE.md",
+  "registry": "research/demographics/history.json",
+  "method": "docs/contracts/MARKET_DEMOGRAPHICS.md",
+  "knownUnchangedPublicContext": "Other public Market sections and hero retain their previously published H1 period; only approved demographics was changed."
+}

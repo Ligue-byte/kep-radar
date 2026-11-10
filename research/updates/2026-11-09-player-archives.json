@@ -1,0 +1,34 @@
+{
+  "date": "2026-11-09",
+  "scope": "Local working event archives for Kontur, Osnovanie, Tenzor, Taxcom and Kaluga Astral",
+  "status": "completed-local-only",
+  "githubPublished": false,
+  "factualChanges": false,
+  "preservedEvents": 17,
+  "features": [
+    "Market-style event catalog",
+    "Independent search and year/month/type filters",
+    "Current plus saved historical events without duplicates",
+    "Details, analysis and original sources",
+    "Profile return links",
+    "Mobile details under selected event"
+  ],
+  "verification": {
+    "unitTests": {
+      "passed": 35,
+      "failed": 0
+    },
+    "standaloneFiles": 7,
+    "browserArchiveFlowsPassed": 35,
+    "mobilePassed": true,
+    "pagesGuardPassed": true,
+    "pagesArchiveFlag": false,
+    "finalDist": "full local working build"
+  },
+  "notes": [
+    "No GitHub publication or push performed for this task",
+    "Existing ATI.SU title explanation and source retained in archive details and search",
+    "Archive rules saved in docs/contracts/COMPETITOR_EVENTS_ARCHIVE.md"
+  ],
+  "preview": "УЦ Контур — просмотр.html"
+}

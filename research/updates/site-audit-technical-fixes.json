@@ -1,0 +1,55 @@
+{
+  "id": "site-audit-technical-fixes",
+  "version": 1,
+  "status": "Опубликовано",
+  "publicBaseCommit": "35dcdd350b44e835db3fdeb47e965c3126ac3de1",
+  "report": "outputs/site-audit/index.html",
+  "checks": {
+    "pages": 7,
+    "matrixCells": 50,
+    "profilePrices": 47,
+    "deltas": 36,
+    "tests": 39,
+    "jsErrors": 0,
+    "directSourcesConfirmed": 9,
+    "directSourcesUnconfirmed": 6
+  },
+  "fixes": [
+    {
+      "id": "AUD-1",
+      "page": "Market",
+      "change": "Constrain ranking coverage tooltip to viewport; keep content unchanged",
+      "files": [
+        "src/styles.css",
+        "src/market-periods.js"
+      ]
+    },
+    {
+      "id": "AUD-2",
+      "page": "Comparison",
+      "before": [
+        "Прочерк означает, что цена или отдельная позиция не опубликована в текущем профиле УЦ. Это не означает отсутствия услуги.",
+        "Прочерк означает отсутствие подтверждённой цены в текущем продуктовом профиле УЦ, а не отсутствие услуги. Для сравнения МЧД учитываются различия в сроках лицензий, составе операций, ограничениях и единицах тарификации."
+      ],
+      "after": "Прочерк означает отсутствие подтверждённой цены в текущем продуктовом профиле УЦ, а не отсутствие услуги. Для сравнения МЧД учитываются различия в сроках лицензий, составе операций, ограничениях и единицах тарификации.",
+      "change": "Remove exact semantic duplicate, preserving full explanation",
+      "file": "src/data/comparison.js"
+    }
+  ],
+  "published": true,
+  "priceFactsChanged": false,
+  "approvalDecision": "Согласовано",
+  "approvalBasis": "User chat: обнови сайт и страницы",
+  "approvedOn": "2026-11-11",
+  "publishedOn": "2026-11-11",
+  "publicCommit": "10d4e8b1f25ac9046be6e6a4ebca8afa663037ea",
+  "workflow": "https://github.com/Ligue-byte/kep-radar-site/actions/runs/42884640456",
+  "publicationChecks": {
+    "targetedTestsPassed": 12,
+    "buildPages": "passed",
+    "localBrowser": "passed",
+    "liveBrowser": "passed",
+    "all3LiveFiles": "exact match",
+    "all7LocalHTMLs": "rebuilt"
+  }
+}

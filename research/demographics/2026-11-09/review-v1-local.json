@@ -1,0 +1,212 @@
+{
+  "id": "market-demographics-2026-11-09",
+  "version": 1,
+  "status": "На вычитке",
+  "scope": "local working version",
+  "userRequest": "Посмотри данные, притяни их из источника и обнови на странице",
+  "publicationApproved": false,
+  "published": false,
+  "previous": {
+    "intro": "Демография показывает изменение потенциальной базы, а не число владельцев КЭП, клиентов УЦ или подтвержденный спрос на коммерческие сертификаты.",
+    "indicators": [
+      {
+        "name": "Юридические лица",
+        "current": "3 103 619",
+        "change": "−3,9%",
+        "points": [
+          {
+            "date": "01.04.2024",
+            "value": "3,230 млн"
+          },
+          {
+            "date": "01.04.2025",
+            "value": "3,214 млн"
+          },
+          {
+            "date": "01.07.2026",
+            "value": "3 103 619"
+          }
+        ],
+        "source": {
+          "label": "ФНС России ↗",
+          "href": "https://www.nalog.gov.ru/rn77/related_activities/statistics_and_analytics/regstats/"
+        }
+      },
+      {
+        "name": "ИП и КФХ",
+        "current": "4 977 355",
+        "change": "+14,9%",
+        "points": [
+          {
+            "date": "01.04.2024",
+            "value": "4,332 млн"
+          },
+          {
+            "date": "01.04.2025",
+            "value": "4,607 млн"
+          },
+          {
+            "date": "01.07.2026",
+            "value": "4 977 355"
+          }
+        ],
+        "source": {
+          "label": "ФНС России ↗",
+          "href": "https://www.nalog.gov.ru/rn77/related_activities/statistics_and_analytics/regstats/"
+        }
+      },
+      {
+        "name": "Самозанятые / НПД",
+        "current": "16,188 млн",
+        "change": "+61,9%",
+        "points": [
+          {
+            "date": "08.04.2024",
+            "value": "10,0 млн"
+          },
+          {
+            "date": "01.04.2025",
+            "value": "≈13,0 млн"
+          },
+          {
+            "date": "01.04.2026",
+            "value": "16,188 млн"
+          }
+        ],
+        "source": {
+          "label": "ФНС России ↗",
+          "href": "https://geochecki-vpd.nalog.gov.ru/self-employment"
+        }
+      }
+    ],
+    "conclusion": "Юридических лиц становится меньше, число ИП растет. Это изменение потенциальной клиентской базы, а не подтвержденная динамика спроса на КЭП.",
+    "caveat": "Самозанятых нельзя автоматически суммировать с юридическими лицами и ИП: часть плательщиков НПД одновременно имеет статус ИП."
+  },
+  "proposed": {
+    "intro": "Демография показывает изменение потенциальной базы, а не число владельцев КЭП, клиентов УЦ или подтвержденный спрос на коммерческие сертификаты.",
+    "indicators": [
+      {
+        "name": "Юридические лица",
+        "current": "3 045 174",
+        "currentAsOf": "01.11.2026",
+        "change": "−3,8%",
+        "changeLabel": "г/г · к 01.11.2025",
+        "points": [
+          {
+            "date": "01.11.2025",
+            "value": "3 165 103",
+            "source": {
+              "label": "ФНС России ↗",
+              "href": "https://www.nalog.gov.ru/html/sites/www.new.nalog.ru/files/related_activities/statistics_and_analytics/forms/reg/1ur_2025_11.zip"
+            }
+          },
+          {
+            "date": "01.08.2026",
+            "value": "3 080 451",
+            "source": {
+              "label": "ФНС России ↗",
+              "href": "https://www.nalog.gov.ru/html/sites/www.new.nalog.ru/files/related_activities/statistics_and_analytics/forms/reg/1ur_2026_08.zip"
+            }
+          },
+          {
+            "date": "01.11.2026",
+            "value": "3 045 174",
+            "source": {
+              "label": "ФНС России ↗",
+              "href": "https://www.nalog.gov.ru/html/sites/www.new.nalog.ru/files/related_activities/statistics_and_analytics/forms/reg/1ur11_26.zip"
+            }
+          }
+        ],
+        "source": {
+          "label": "ФНС России — исходный отчёт ↗",
+          "href": "https://www.nalog.gov.ru/html/sites/www.new.nalog.ru/files/related_activities/statistics_and_analytics/forms/reg/1ur11_26.zip"
+        }
+      },
+      {
+        "name": "ИП и КФХ",
+        "current": "5 113 265",
+        "currentAsOf": "01.11.2026",
+        "change": "+5,9%",
+        "changeLabel": "г/г · к 01.11.2025",
+        "points": [
+          {
+            "date": "01.11.2025",
+            "value": "4 830 070",
+            "source": {
+              "label": "ФНС России ↗",
+              "href": "https://www.nalog.gov.ru/html/sites/www.new.nalog.ru/files/related_activities/statistics_and_analytics/forms/reg/1ip_2025_11.zip"
+            }
+          },
+          {
+            "date": "01.08.2026",
+            "value": "4 993 525",
+            "source": {
+              "label": "ФНС России ↗",
+              "href": "https://www.nalog.gov.ru/html/sites/www.new.nalog.ru/files/related_activities/statistics_and_analytics/forms/reg/1ip_2026_08.zip"
+            }
+          },
+          {
+            "date": "01.11.2026",
+            "value": "5 113 265",
+            "source": {
+              "label": "ФНС России ↗",
+              "href": "https://www.nalog.gov.ru/html/sites/www.new.nalog.ru/files/related_activities/statistics_and_analytics/forms/reg/1ip11_26.zip"
+            }
+          }
+        ],
+        "source": {
+          "label": "ФНС России — исходный отчёт ↗",
+          "href": "https://www.nalog.gov.ru/html/sites/www.new.nalog.ru/files/related_activities/statistics_and_analytics/forms/reg/1ip11_26.zip"
+        }
+      },
+      {
+        "name": "Самозанятые / НПД",
+        "current": "17 678 467",
+        "currentAsOf": "30.09.2026",
+        "change": "+20,8%",
+        "changeLabel": "г/г · к 30.09.2025",
+        "points": [
+          {
+            "date": "30.09.2024",
+            "value": "11 458 960",
+            "source": {
+              "label": "ФНС России ↗",
+              "href": "https://geochecki-vpd.nalog.gov.ru/api/api/v1/self-employers/count-dynamics/2024"
+            }
+          },
+          {
+            "date": "30.09.2025",
+            "value": "14 631 814",
+            "source": {
+              "label": "ФНС России ↗",
+              "href": "https://geochecki-vpd.nalog.gov.ru/api/api/v1/self-employers/count-dynamics/2025"
+            }
+          },
+          {
+            "date": "30.09.2026",
+            "value": "17 678 467",
+            "source": {
+              "label": "ФНС России ↗",
+              "href": "https://geochecki-vpd.nalog.gov.ru/api/api/v1/self-employers/count-dynamics/2026"
+            }
+          }
+        ],
+        "source": {
+          "label": "ФНС России — статистика НПД ↗",
+          "href": "https://geochecki-vpd.nalog.gov.ru/api/api/v1/self-employers/count-dynamics/2026"
+        }
+      }
+    ],
+    "conclusion": "Юридических лиц становится меньше, число ИП растет. Это изменение потенциальной клиентской базы, а не подтвержденная динамика спроса на КЭП.",
+    "caveat": "Даты срезов указаны отдельно на каждой карточке. НПД — на конец месяца; последний доступный месяц в ряду ФНС на дату проверки 09.11.2026. Динамика рассчитана к той же дате годом ранее. Это число зарегистрированных субъектов, не оценка активных покупателей КЭП. Самозанятых нельзя суммировать с ЮЛ и ИП: часть плательщиков НПД имеет статус ИП."
+  },
+  "registry": "research/demographics/history.json",
+  "method": "docs/contracts/MARKET_DEMOGRAPHICS.md",
+  "verification": {
+    "fullSuitePassed": 38,
+    "standaloneEntriesPassed": 7,
+    "desktop": true,
+    "mobile": true
+  },
+  "note": "No commit, push or GitHub publication performed. All factual sources retained with hashes and extraction coordinates."
+}

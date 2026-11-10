@@ -1,0 +1,133 @@
+{
+  "checkedOn": "2026-11-11",
+  "previousFailureMode": "Five direct automated requests returned HTTP 403; ed2inteh direct request failed local TLS trust-chain validation.",
+  "outcome": "All 6 sources accessible through browser fallback; PDF downloaded through visible document link.",
+  "sources": [
+    {
+      "url": "https://ca.kontur.ru/certificate/fns",
+      "method": "browser-visible-page",
+      "status": "confirmed",
+      "observed": [
+        {
+          "name": "Для базовых задач",
+          "price": 4000,
+          "term": "15 месяцев"
+        }
+      ]
+    },
+    {
+      "url": "https://ca.kontur.ru/certificate/employees",
+      "method": "browser-visible-page",
+      "status": "confirmed",
+      "observed": [
+        {
+          "name": "Для базовых задач",
+          "price": 4000,
+          "term": "12 месяцев"
+        }
+      ]
+    },
+    {
+      "url": "https://ca.kontur.ru/certificate/private",
+      "method": "browser-visible-page",
+      "status": "confirmed",
+      "observed": [
+        {
+          "name": "Для личных целей",
+          "price": 2400,
+          "term": "12 месяцев"
+        }
+      ]
+    },
+    {
+      "url": "https://kontur.ru/mchd/price",
+      "method": "browser-visible-page",
+      "status": "confirmed",
+      "observed": [
+        {
+          "name": "1 МЧД",
+          "price": 1566,
+          "condition": "Только онлайн-оплата"
+        },
+        {
+          "name": "5 МЧД",
+          "price": 4698
+        },
+        {
+          "name": "Безлимит",
+          "price": 49851
+        }
+      ],
+      "note": "All three observed amounts match Radar; old search-cache amounts were not current."
+    },
+    {
+      "url": "https://ed2inteh.ru/services/e-sign/",
+      "method": "browser-visible-page",
+      "status": "confirmed",
+      "scope": "Иркутский филиал УЦ Основание; агент ООО Инфотех",
+      "observed": [
+        {
+          "name": "Предоставление сервиса для заполнения МЧД",
+          "price": 735
+        }
+      ],
+      "note": "Browser showed the page without a security interstitial; no TLS validation bypass used."
+    },
+    {
+      "url": "https://ca.kontur.ru/Files/userfiles/file/instruction/kontur_price.pdf",
+      "method": "download from current public documents page; local PDF reading and visual verification",
+      "status": "confirmed-access",
+      "documentPage": "https://ca.kontur.ru/about/documents",
+      "localFile": "research/pricing/browser-recheck-2026-11-11/kontur_price.pdf",
+      "effectiveFrom": "2026-09-25",
+      "pages": 25,
+      "sha256": "dd023df089a3f8e032b20c0b3470c7f375dc0e163dd8df08bb195e6e479d375e",
+      "observed": [
+        {
+          "name": "КриптоПро CSP 5.0 на 1 год",
+          "price": 1850,
+          "page": 21
+        },
+        {
+          "name": "Рутокен Лайт",
+          "price": 2400,
+          "page": 24,
+          "scope": "Базовая цена с НДС; регион в строке не указан"
+        },
+        {
+          "name": "Рутокен ЭЦП 3.0",
+          "price": 2950,
+          "page": 24
+        },
+        {
+          "name": "Рутокен ЭЦП 3.0 NFC",
+          "price": 3900,
+          "page": 24
+        }
+      ]
+    }
+  ],
+  "pending": [
+    {
+      "id": "PRICE-LITE-RECHECK-1",
+      "status": "Опубликовано",
+      "before": "Контур: Рутокен Lite 2 750 ₽, Москва и Московская область; для остальных регионов 2 250 ₽; ссылка подписана прайсом от 21.04.2026.",
+      "sourceNow": "Прайс по той же ссылке действует с 25.09.2026. Страница 24: базовая цена Рутокен Лайт 2 400 ₽ с НДС; регион в строке не указан.",
+      "proposal": "Перепроверить московскую применимость. После подтверждения согласовать цену и региональную оговорку одновременно в профиле Контура и сравнении; обновить реквизиты источника. До этого не заменять 2 750 на 2 400 автоматически.",
+      "resolution": {
+        "approval": {
+          "channel": "chat",
+          "text": "Измени цены на сайте и на станицах Контур и сравнение УЦ. Также посмотри, чтобы выводы были корректы.",
+          "scope": "Рутокен Lite 2 400 ₽ по проверенному прайсу; связанные реквизиты источника, региональная оговорка и ценовой вывод. Публикация на сайте разрешена этим запросом."
+        },
+        "price": 2400,
+        "regionStatus": "unspecified",
+        "note": "Методология разрешает подтверждённую опубликованную цену без указанного региона с обязательной оговоркой. Применимость к Москве и МО не утверждается.",
+        "record": "research/updates/kontur-lite-price-2026-11-11.json",
+        "commit": "a1080b0e95d1ec1addc8c6c5b298c49a52ae3418"
+      }
+    }
+  ],
+  "productDataChanged": true,
+  "publicSiteChanged": true
+}

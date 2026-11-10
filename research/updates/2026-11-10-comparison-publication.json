@@ -1,0 +1,25 @@
+{
+  "id": "comparison-publication-2026-11-10",
+  "version": 1,
+  "decision": "Согласовано",
+  "approvalBasis": "User chat: Размести еще страницу сравнение УЦ",
+  "status": "Опубликовано",
+  "url": "https://ligue-byte.github.io/kep-radar-site/#comparison",
+  "publicCommit": "7373162682223c513b170503d39056df6845c537",
+  "workflow": "https://github.com/Ligue-byte/kep-radar-site/actions/runs/42872136301",
+  "files": [
+    "src/main.js",
+    "src/data/comparison.js"
+  ],
+  "checks": {
+    "testsPassed": 39,
+    "buildPages": "passed",
+    "candidateBrowser": "passed",
+    "workflow": "success",
+    "liveBrowser": "passed",
+    "liveFiles": "match tested build"
+  },
+  "scope": "Publish existing working comparison page and navigation. No changes to underlying tariff facts.",
+  "excluded": "Kontur KEP categories remain hidden",
+  "publishedOn": "2026-11-10"
+}

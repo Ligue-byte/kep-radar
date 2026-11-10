@@ -1,0 +1,219 @@
+{
+  "id": "PRICE-LITE-RECHECK-1",
+  "version": 2,
+  "date": "2026-11-11",
+  "status": "Опубликовано",
+  "approval": {
+    "channel": "chat",
+    "text": "Измени цены на сайте и на станицах Контур и сравнение УЦ. Также посмотри, чтобы выводы были корректы.",
+    "scope": "Рутокен Lite 2 400 ₽ по проверенному прайсу; связанные реквизиты источника, региональная оговорка и ценовой вывод. Публикация на сайте разрешена этим запросом."
+  },
+  "before": {
+    "addons": [
+      {
+        "title": "КриптоПро CSP 5.0",
+        "comparisonId": "csp-annual",
+        "region": null,
+        "regionStatus": "unspecified",
+        "price": "1 850 ₽",
+        "condition": "Отдельная лицензия на 1 рабочее место, 1 год.",
+        "priceDate": "21.04.2026",
+        "priceSource": {
+          "label": "Прайс-лист АО «ПФ «СКБ Контур» от 21.04.2026, часть 1",
+          "href": "https://ca.kontur.ru/Files/userfiles/file/instruction/kontur_price.pdf"
+        }
+      },
+      {
+        "title": "КриптоПро CSP 5.0",
+        "comparisonId": "csp-perpetual",
+        "region": null,
+        "regionStatus": "unspecified",
+        "price": "3 700 ₽",
+        "condition": "Отдельная лицензия на 1 рабочее место, бессрочно.",
+        "priceDate": "21.04.2026",
+        "priceSource": {
+          "label": "Прайс-лист АО «ПФ «СКБ Контур» от 21.04.2026, часть 1",
+          "href": "https://ca.kontur.ru/Files/userfiles/file/instruction/kontur_price.pdf"
+        }
+      },
+      {
+        "title": "Рутокен Lite",
+        "comparisonId": "rutoken-lite",
+        "region": "Москва и Московская область",
+        "regionStatus": "moscow_mo",
+        "price": "2 750 ₽",
+        "priceInfo": {
+          "text": "Для Москвы и Московской области — 2 750 ₽. Для остальных регионов — 2 250 ₽.",
+          "source": {
+            "label": "Прайс УЦ ↗",
+            "href": "https://ca.kontur.ru/Files/userfiles/file/instruction/kontur_price.pdf"
+          }
+        },
+        "condition": "Защищённый USB-носитель; для подписания нужно программное СКЗИ.",
+        "priceDate": "21.04.2026",
+        "priceSource": {
+          "label": "Прайс-лист АО «ПФ «СКБ Контур» от 21.04.2026, часть 1",
+          "href": "https://ca.kontur.ru/Files/userfiles/file/instruction/kontur_price.pdf"
+        }
+      },
+      {
+        "title": "Рутокен ЭЦП 3.0",
+        "comparisonId": "rutoken-ecp3",
+        "region": null,
+        "regionStatus": "unspecified",
+        "price": "2 950 ₽",
+        "condition": "Криптотокен со встроенным СКЗИ.",
+        "priceDate": "21.04.2026",
+        "priceSource": {
+          "label": "Прайс-лист АО «ПФ «СКБ Контур» от 21.04.2026, часть 1",
+          "href": "https://ca.kontur.ru/Files/userfiles/file/instruction/kontur_price.pdf"
+        }
+      },
+      {
+        "title": "Рутокен ЭЦП 3.0 NFC",
+        "comparisonId": "rutoken-ecp3-nfc",
+        "region": null,
+        "regionStatus": "unspecified",
+        "price": "3 900 ₽",
+        "condition": "Мобильное подписание через NFC в совместимых приложениях.",
+        "priceDate": "21.04.2026",
+        "priceSource": {
+          "label": "Прайс-лист АО «ПФ «СКБ Контур» от 21.04.2026, часть 1",
+          "href": "https://ca.kontur.ru/Files/userfiles/file/instruction/kontur_price.pdf"
+        }
+      }
+    ],
+    "profileAnalysis": "Несколько уровней монетизации — сопровождение КЭП, расширенные тарифы, пакеты МЧД и корпоративные лицензии — создают возможности для дополнительных продаж. Широкая линейка охватывает задачи от разового подписания до массового выпуска, но пересечения тарифов и опций могут усложнять выбор и оценку итоговой стоимости.",
+    "comparisonAnalysis": "Годовая лицензия КриптоПро CSP у Контура стоит столько же, сколько у Основания, Тензора и Такскома, и на 650 ₽ дешевле Астрала. Опубликованная цена Рутокен ЭЦП 3.0 у Контура ниже остальных представленных УЦ. По NFC-носителю Контур находится на уровне Тензора и Такскома. Разница относится к опубликованным ценам; регион, версия и модификация носителя могут различаться."
+  },
+  "source": {
+    "href": "https://ca.kontur.ru/Files/userfiles/file/instruction/kontur_price.pdf",
+    "effectiveFrom": "2026-09-25",
+    "checkedAt": "2026-11-11",
+    "page": 24,
+    "sha256": "dd023df089a3f8e032b20c0b3470c7f375dc0e163dd8df08bb195e6e479d375e",
+    "localFile": "research/pricing/browser-recheck-2026-11-11/kontur_price.pdf"
+  },
+  "publishedOn": "2026-11-11",
+  "after": {
+    "addons": [
+      {
+        "title": "КриптоПро CSP 5.0",
+        "comparisonId": "csp-annual",
+        "region": null,
+        "regionStatus": "unspecified",
+        "price": "1 850 ₽",
+        "condition": "Отдельная лицензия на 1 рабочее место, 1 год.",
+        "priceDate": "25.09.2026",
+        "priceCheckedAt": "11.11.2026",
+        "priceSource": {
+          "label": "Прайс-лист АО «ПФ „СКБ Контур“», действует с 25.09.2026",
+          "href": "https://ca.kontur.ru/Files/userfiles/file/instruction/kontur_price.pdf"
+        }
+      },
+      {
+        "title": "КриптоПро CSP 5.0",
+        "comparisonId": "csp-perpetual",
+        "region": null,
+        "regionStatus": "unspecified",
+        "price": "3 700 ₽",
+        "condition": "Отдельная лицензия на 1 рабочее место, бессрочно.",
+        "priceDate": "25.09.2026",
+        "priceCheckedAt": "11.11.2026",
+        "priceSource": {
+          "label": "Прайс-лист АО «ПФ „СКБ Контур“», действует с 25.09.2026",
+          "href": "https://ca.kontur.ru/Files/userfiles/file/instruction/kontur_price.pdf"
+        }
+      },
+      {
+        "title": "Рутокен Lite",
+        "comparisonId": "rutoken-lite",
+        "region": null,
+        "regionStatus": "unspecified",
+        "price": "2 400 ₽",
+        "priceInfo": {
+          "text": "Базовая цена с НДС по прайсу, действующему с 25.09.2026. Регион цены не указан.",
+          "source": {
+            "label": "Прайс УЦ ↗",
+            "href": "https://ca.kontur.ru/Files/userfiles/file/instruction/kontur_price.pdf"
+          }
+        },
+        "condition": "Защищённый USB-носитель; для подписания нужно программное СКЗИ.",
+        "priceDate": "25.09.2026",
+        "priceCheckedAt": "11.11.2026",
+        "priceSource": {
+          "label": "Прайс-лист АО «ПФ „СКБ Контур“», действует с 25.09.2026",
+          "href": "https://ca.kontur.ru/Files/userfiles/file/instruction/kontur_price.pdf"
+        }
+      },
+      {
+        "title": "Рутокен ЭЦП 3.0",
+        "comparisonId": "rutoken-ecp3",
+        "region": null,
+        "regionStatus": "unspecified",
+        "price": "2 950 ₽",
+        "condition": "Криптотокен со встроенным СКЗИ.",
+        "priceDate": "25.09.2026",
+        "priceCheckedAt": "11.11.2026",
+        "priceSource": {
+          "label": "Прайс-лист АО «ПФ „СКБ Контур“», действует с 25.09.2026",
+          "href": "https://ca.kontur.ru/Files/userfiles/file/instruction/kontur_price.pdf"
+        }
+      },
+      {
+        "title": "Рутокен ЭЦП 3.0 NFC",
+        "comparisonId": "rutoken-ecp3-nfc",
+        "region": null,
+        "regionStatus": "unspecified",
+        "price": "3 900 ₽",
+        "condition": "Мобильное подписание через NFC в совместимых приложениях.",
+        "priceDate": "25.09.2026",
+        "priceCheckedAt": "11.11.2026",
+        "priceSource": {
+          "label": "Прайс-лист АО «ПФ „СКБ Контур“», действует с 25.09.2026",
+          "href": "https://ca.kontur.ru/Files/userfiles/file/instruction/kontur_price.pdf"
+        }
+      }
+    ],
+    "profileAnalysis": "Несколько уровней монетизации — сопровождение КЭП, расширенные тарифы, пакеты МЧД и корпоративные лицензии — создают возможности для дополнительных продаж. Широкая линейка охватывает задачи от разового подписания до массового выпуска, но пересечения тарифов и опций могут усложнять выбор и оценку итоговой стоимости.",
+    "comparisonAnalysis": "Годовая лицензия КриптоПро CSP у Контура стоит столько же, сколько у Основания, Тензора и Такскома, и на 650 ₽ дешевле Астрала. По Рутокен Lite Контур находится в средней части диапазона: дороже Тензора и Такскома, но дешевле Основания и Астрала. Опубликованная цена Рутокен ЭЦП 3.0 у Контура ниже остальных представленных УЦ. По NFC-носителю Контур находится на уровне Тензора и Такскома. Разница относится к опубликованным ценам; регион, версия и модификация носителя могут различаться.",
+    "liteDifferences": {
+      "osnovanie": 150,
+      "tenzor": -150,
+      "taxcom": -100,
+      "astral": 50
+    }
+  },
+  "verification": {
+    "tests": {
+      "passed": 39,
+      "failed": 0
+    },
+    "buildPages": "passed; comparison included; Kontur categories excluded",
+    "allSevenStandaloneExports": "passed",
+    "standaloneKonturAndComparisonBrowser": "passed",
+    "liveBrowser": {
+      "prices": 47,
+      "differences": 36,
+      "errors": 0,
+      "mobile": "passed"
+    },
+    "priceConclusions": "All three price-block conclusions checked against current cells; profile product conclusion remains valid."
+  },
+  "publication": {
+    "repository": "Ligue-byte/kep-radar-site",
+    "branch": "main",
+    "commit": "a1080b0e95d1ec1addc8c6c5b298c49a52ae3418",
+    "files": [
+      "src/data/kontur.js",
+      "src/data/comparison.js"
+    ],
+    "pagesRun": 42896411706,
+    "pagesConclusion": "success",
+    "links": [
+      "https://ligue-byte.github.io/kep-radar-site/#kontur",
+      "https://ligue-byte.github.io/kep-radar-site/#comparison"
+    ],
+    "preservation": "Only two built data modules replaced; other pages and reviews kept from prior public tree."
+  }
+}

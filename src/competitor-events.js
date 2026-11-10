@@ -52,13 +52,16 @@ export function buildCompetitorEventRegistry(profile, owner) {
     const actualDate = event.eventDateBasis === 'publication' ? null : playerEventIsoDate(event.eventDate) ?? playerEventDisplayDate(event.date);
     const publishedAt = playerEventIsoDate(event.publishedAt) ?? '';
     const details = (Array.isArray(event.details) ? [...event.details] : [event.details]).filter(Boolean);
+    if (event.titleInfo?.text && !details.includes(event.titleInfo.text)) details.push(event.titleInfo.text);
     if (event.caveat) details.push('Важно учитывать. ' + event.caveat);
+    const sources = event.sources.map(source => ({ ...source }));
+    if (event.titleInfo?.source?.href && !sources.some(source => source.href === event.titleInfo.source.href)) sources.push({ ...event.titleInfo.source });
     const meaning = event.whyItMatters ?? '';
     records.set(id, {
       id, type: playerEventType(event), title: event.title, description: event.summary,
       company: profile.brandName ?? profile.shortName, status: event.status ?? (event.tags ?? []).join(' · '),
       publishedAt, sortDate: actualDate ?? publishedAt, details, meaning,
-      searchTerms: [meaning], sources: event.sources.map(source => ({ ...source })),
+      searchTerms: [meaning], sources,
       filterDates: actualDate ? [actualDate] : [],
       yearValues: [...new Set([actualDate?.slice(0, 4), publishedAt?.slice(0, 4), current ? snapshotYear : null].filter(Boolean))],
       displayDate: event.eventDateBasis === 'publication' ? '' : event.date ?? actualDate ?? ''

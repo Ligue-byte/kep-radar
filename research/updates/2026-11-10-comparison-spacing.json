@@ -1,0 +1,40 @@
+{
+  "id": "comparison-spacing-2026-11-10",
+  "version": 1,
+  "decision": "Согласовано",
+  "approvalBasis": "User chat: Проверь чтобы отступы между блоками были одинаковыми. внеси изменения в страницу Сравнение УЦ и на сайт",
+  "status": "Опубликовано",
+  "scope": "Comparison CSS spacing only",
+  "publicCommit": "35dcdd350b44e835db3fdeb47e965c3126ac3de1",
+  "url": "https://ligue-byte.github.io/kep-radar-site/#comparison",
+  "workflow": "https://github.com/Ligue-byte/kep-radar-site/actions/runs/42874264908",
+  "rootCause": "Nested sections inherited global vertical padding plus an extra sibling margin; capability section used a different top padding.",
+  "before": {
+    "desktopPriceGapPx": 159,
+    "mobilePriceGapPx": 131
+  },
+  "after": {
+    "desktopAllFourGapsPx": 125,
+    "mobileAllFourGapsPx": 97
+  },
+  "checks": {
+    "candidateBrowser": "passed",
+    "viewports": [
+      1440,
+      1366,
+      1100,
+      900,
+      700,
+      680,
+      390
+    ],
+    "screenshots": "desktop and mobile inspected",
+    "workingHTMLs": "all 7 regenerated",
+    "buildPages": "passed",
+    "workflow": "success",
+    "liveBrowser": "all four gaps equal at seven viewport widths",
+    "liveStyles": "exact match to tested CSS"
+  },
+  "method": "docs/COMPARISON_PAGE_METHOD.md",
+  "publishedOn": "2026-11-10"
+}

@@ -1,0 +1,124 @@
+{
+  "id": "full-site-release",
+  "status": "Опубликовано",
+  "publishedAt": "2026-11-10T22:53:55.859860+05:00",
+  "approvalBasis": "User chat: все страницы обновленные должны быть перенесены на сайт, старая информация на сайте должна быть изменена; продолжи.",
+  "scope": [
+    "Market",
+    "Kontur",
+    "Osnovanie",
+    "Tenzor/Saby",
+    "Taxcom",
+    "Kaluga Astral",
+    "player event archives"
+  ],
+  "publicCommit": "446e8e018aefc32b3665536c0c540eea7d2b5796",
+  "previousCommit": "752e362b5421caa7672438a4188366a65f113df2",
+  "url": "https://ligue-byte.github.io/kep-radar-site/#market",
+  "workflow": "https://github.com/Ligue-byte/kep-radar-site/actions/runs/42869350474",
+  "changedFiles": [
+    {
+      "path": "src/competitor-events.js",
+      "bytes": 5896,
+      "binary": false,
+      "sha": "c4481817cd8c588d64920f7ae540115debdd6602"
+    },
+    {
+      "path": "src/main.js",
+      "bytes": 100949,
+      "binary": false,
+      "sha": "eada9497b94b70aed320db2efda34ff6590bb325"
+    },
+    {
+      "path": "src/market-mchd.js",
+      "bytes": 10071,
+      "binary": false,
+      "sha": "e699ff23b7574a2701726b9acc4f903fa81ffa15"
+    },
+    {
+      "path": "src/market-periods.js",
+      "bytes": 31517,
+      "binary": false,
+      "sha": "336629e69f37840720a22b571eaef9cbe2ed2fc4"
+    },
+    {
+      "path": "src/market-signals.js",
+      "bytes": 12822,
+      "binary": false,
+      "sha": "9b39b6a748e16271c934a61ce6ce4daa706900f3"
+    },
+    {
+      "path": "src/styles.css",
+      "bytes": 113541,
+      "binary": false,
+      "sha": "0c36b610cdb2ec19c6147012c63940d743923af9"
+    },
+    {
+      "path": "src/xlsx.js",
+      "bytes": 13378,
+      "binary": false,
+      "sha": "17c050ba323e55bf7d85ecd64a313724762bffa2"
+    },
+    {
+      "path": "src/data/competitors.js",
+      "bytes": 241247,
+      "binary": false,
+      "sha": "ef010e851872892bfa940d83f2eb844040d3410d"
+    },
+    {
+      "path": "src/data/kontur.js",
+      "bytes": 72742,
+      "binary": false,
+      "sha": "8456d98c026e5aa783f56a67bb504c6c0b81cee8"
+    },
+    {
+      "path": "src/data/market-mchd.js",
+      "bytes": 4082,
+      "binary": false,
+      "sha": "b252c48b6c61d2fc85c0d5219d1a6b239eaf5e94"
+    },
+    {
+      "path": "src/data/market-periods.js",
+      "bytes": 102389,
+      "binary": false,
+      "sha": "48a30452bdcae9e604a9d69f71682948140ffbbe"
+    },
+    {
+      "path": "src/data/market-signals.js",
+      "bytes": 153953,
+      "binary": false,
+      "sha": "7b86e33df228efd507446059c41a7d88ded0360a"
+    },
+    {
+      "path": "src/data/market.js",
+      "bytes": 36342,
+      "binary": false,
+      "sha": "9e2db4fad19f31967a8430367689cff0ff356d39"
+    },
+    {
+      "path": "src/assets/competitors/kontur.svg",
+      "bytes": 15038,
+      "binary": false,
+      "sha": "6dd780cbf1ac5770afda7c51f83508ac83344d6c"
+    }
+  ],
+  "preservedReports": [
+    "reviews/2026-10-29.html",
+    "reviews/2026-11-01.html",
+    "reviews/2026-11-09.html"
+  ],
+  "excluded": [
+    "comparison page",
+    "Kontur categories",
+    "unapproved research-only updates A2/R1/U6"
+  ],
+  "verification": {
+    "testsPassed": 39,
+    "buildPages": "passed",
+    "candidateBrowser": "passed",
+    "liveBrowser": "passed",
+    "gitBlobHashes": "all 14 match"
+  },
+  "monthlyWorkflowProposal": "docs/UPDATE_REVIEW_PROCESS.md",
+  "storageMethod": "docs/DATA_PIPELINE.md"
+}

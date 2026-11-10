@@ -122,9 +122,16 @@ td a { color: var(--navy); font-weight: 700; }
 .comparison-hero { padding: 70px 0 36px; }
 .comparison-hero h1 { margin: 0 0 16px; color: var(--navy); font-size: clamp(42px, 5.5vw, 68px); line-height: .98; letter-spacing: -.055em; }
 .comparison-hero .lead { max-width: 700px; margin: 0; color: var(--muted); font-size: 19px; line-height: 1.45; }
-.comparison-section { padding-top: 38px; }
+.comparison-hero, .comparison-section, .capabilities-comparison { --comparison-block-space: 62px; }
+.comparison-hero { padding-bottom: var(--comparison-block-space); }
+.comparison-section { padding-top: var(--comparison-block-space); }
 .comparison-period { margin: -10px 0 18px; color: var(--muted); font-size: 13px; line-height: 1.45; }
-.comparison-mini-block + .comparison-mini-block { margin-top: 34px; }
+.comparison-mini-block { padding: 0 0 var(--comparison-block-space); }
+.comparison-mini-block + .comparison-mini-block { margin-top: 0; padding-top: var(--comparison-block-space); }
+.comparison-mini-block:last-child { padding-bottom: 0; border-bottom: 0; }
+@media (max-width: 680px) {
+  .comparison-hero, .comparison-section, .capabilities-comparison { --comparison-block-space: 48px; }
+}
 .comparison-mini-block h3 { margin: 0 0 12px; color: var(--navy); font-size: 18px; line-height: 1.2; }
 .comparison-table-wrap { border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
 .comparison-table { min-width: 1100px; table-layout: fixed; background: white; }
@@ -1125,7 +1132,7 @@ footer { background: var(--navy); color: #dce7ed; padding: 28px max(24px, calc((
 }
 
 /* Verified UC capability comparison. */
-.capabilities-comparison { padding-top:38px; }
+.capabilities-comparison { padding-top:var(--comparison-block-space); }
 .capabilities-comparison h2 { margin-bottom:12px; }
 .capabilities-feature-lead { max-width:850px; margin:0 0 18px; color:var(--muted); font-size:15px; line-height:1.5; }
 .capabilities-feature-legend { display:flex; gap:22px; flex-wrap:wrap; margin:0 0 18px; font-size:12px; font-weight:700; }
@@ -1194,7 +1201,8 @@ footer { background: var(--navy); color: #dce7ed; padding: 28px max(24px, calc((
 .ranking-coverage-info { display: inline-flex; }
 .ranking-coverage-info > summary { display: grid; place-items: center; list-style: none; border: 1px solid currentColor; border-radius: 50%; width: 17px; height: 17px; color: var(--navy); font-size: 10px; font-weight: 600; cursor: pointer; line-height: 1; }
 .ranking-coverage-info > summary::-webkit-details-marker { display: none; }
-.ranking-coverage-info > [role="tooltip"] { position: absolute; z-index: 35; left: 0; top: calc(100% + 9px); width: min(290px,calc(100vw - 40px)); white-space: normal; padding: 11px 13px; background: white; border: 1px solid var(--line); box-shadow: 0 12px 35px #12395524; color: var(--ink); font-size: 12px; line-height: 1.4; }
+.ranking-coverage-info:not([open]) > [role="tooltip"] { display: none; }
+.ranking-coverage-info > [role="tooltip"] { position: fixed; z-index: 35; left: 0; top: calc(100% + 9px); width: min(290px,calc(100vw - 40px)); white-space: normal; padding: 11px 13px; background: white; border: 1px solid var(--line); box-shadow: 0 12px 35px #12395524; color: var(--ink); font-size: 12px; line-height: 1.4; }
 .period-player-info { display: inline-flex; align-items: center; gap: 7px; }
 .ranking-row-info { flex: 0 0 auto; }
 .ranking-row-info > [role="tooltip"] { position: fixed; z-index: 40; max-height: calc(100vh - 24px); overflow-y: auto; }
@@ -1326,6 +1334,10 @@ footer { background: var(--navy); color: #dce7ed; padding: 28px max(24px, calc((
 .competitor-zone-events .signals-archive-link { flex-shrink: 0; color: var(--navy); font-size: 14px; font-weight: 600; text-decoration: none; }
 .competitor-zone-events .signals-archive-link:hover { text-decoration: underline; }
 @media (max-width: 1100px) { .competitor-zone-events .signals-title-row { flex-direction: column; align-items: flex-start; gap: 12px; } }
+
+.demographic-as-of { display: block; margin: 5px 0; color: var(--muted); font-size: 12px; }
+.demographics-v2 li a { color: var(--navy); text-decoration: none; }
+.demographics-v2 li a:hover { text-decoration: underline; }
 </style>
 </head>
 <body>
@@ -1581,7 +1593,7 @@ function periodRender() {
 function restorePickerFocus(id) { if(id)document.getElementById(id)?.focus({preventScroll:true}); }
 function onRootToggle(event) {
   const details=event.target;
-  if(!details.matches('.ranking-row-info')||!details.open)return;
+  if(!details.matches('.ranking-coverage-info')||!details.open)return;
   const anchor=details.querySelector('summary').getBoundingClientRect();
   const tooltip=details.querySelector('[role="tooltip"]');
   const bounds=tooltip.getBoundingClientRect();
@@ -7978,7 +7990,7 @@ const market = {
       "kontur": 808000
     }
   },
-  period: {"current":"Январь–сентябрь 2026","previous":"Январь–сентябрь 2025","updatedAt":"24.08.2026"},
+  period: {"current":"Январь–сентябрь 2026","previous":"Январь–сентябрь 2025","updatedAt":"09.11.2026"},
   hero: {
     "eyebrow": "РЫНОК УЦ · ЯНВАРЬ–СЕНТЯБРЬ 2026",
     "title": "Рынок КЭП: что изменилось за январь–сентябрь 2026",
@@ -8246,14 +8258,123 @@ const market = {
     }
   ],
   demographics: {
-    intro: 'Демография показывает изменение потенциальной базы, а не число владельцев КЭП, клиентов УЦ или подтвержденный спрос на коммерческие сертификаты.',
-    indicators: [
-      { name: 'Юридические лица', current: '3 103 619', change: '−3,9%', points: [{ date: '01.04.2024', value: '3,230 млн' }, { date: '01.04.2025', value: '3,214 млн' }, { date: '01.07.2026', value: '3 103 619' }], source: { label: 'ФНС России ↗', href: 'https://www.nalog.gov.ru/rn77/related_activities/statistics_and_analytics/regstats/' } },
-      { name: 'ИП и КФХ', current: '4 977 355', change: '+14,9%', points: [{ date: '01.04.2024', value: '4,332 млн' }, { date: '01.04.2025', value: '4,607 млн' }, { date: '01.07.2026', value: '4 977 355' }], source: { label: 'ФНС России ↗', href: 'https://www.nalog.gov.ru/rn77/related_activities/statistics_and_analytics/regstats/' } },
-      { name: 'Самозанятые / НПД', current: '16,188 млн', change: '+61,9%', points: [{ date: '08.04.2024', value: '10,0 млн' }, { date: '01.04.2025', value: '≈13,0 млн' }, { date: '01.04.2026', value: '16,188 млн' }], source: { label: 'ФНС России ↗', href: 'https://geochecki-vpd.nalog.gov.ru/self-employment' } }
+    "intro": "Демография показывает изменение потенциальной базы, а не число владельцев КЭП, клиентов УЦ или подтвержденный спрос на коммерческие сертификаты.",
+    "indicators": [
+      {
+        "name": "Юридические лица",
+        "current": "3 058 737",
+        "currentAsOf": "01.10.2026",
+        "change": "−3,4%",
+        "changeLabel": "г/г · к 01.10.2025",
+        "points": [
+          {
+            "date": "01.10.2025",
+            "value": "3 167 085",
+            "source": {
+              "label": "ФНС России ↗",
+              "href": "https://www.nalog.gov.ru/html/sites/www.new.nalog.ru/files/related_activities/statistics_and_analytics/forms/reg/1ur_2025_10.zip"
+            }
+          },
+          {
+            "date": "01.08.2026",
+            "value": "3 080 451",
+            "source": {
+              "label": "ФНС России ↗",
+              "href": "https://www.nalog.gov.ru/html/sites/www.new.nalog.ru/files/related_activities/statistics_and_analytics/forms/reg/1ur_2026_08.zip"
+            }
+          },
+          {
+            "date": "01.10.2026",
+            "value": "3 058 737",
+            "source": {
+              "label": "ФНС России ↗",
+              "href": "https://www.nalog.gov.ru/html/sites/www.new.nalog.ru/files/related_activities/statistics_and_analytics/forms/reg/1ur10_26.zip"
+            }
+          }
+        ],
+        "source": {
+          "label": "ФНС России — исходный отчёт ↗",
+          "href": "https://www.nalog.gov.ru/html/sites/www.new.nalog.ru/files/related_activities/statistics_and_analytics/forms/reg/1ur10_26.zip"
+        }
+      },
+      {
+        "name": "ИП и КФХ",
+        "current": "5 071 884",
+        "currentAsOf": "01.10.2026",
+        "change": "+5,8%",
+        "changeLabel": "г/г · к 01.10.2025",
+        "points": [
+          {
+            "date": "01.10.2025",
+            "value": "4 793 422",
+            "source": {
+              "label": "ФНС России ↗",
+              "href": "https://www.nalog.gov.ru/html/sites/www.new.nalog.ru/files/related_activities/statistics_and_analytics/forms/reg/1ip_2025_10.zip"
+            }
+          },
+          {
+            "date": "01.08.2026",
+            "value": "4 993 525",
+            "source": {
+              "label": "ФНС России ↗",
+              "href": "https://www.nalog.gov.ru/html/sites/www.new.nalog.ru/files/related_activities/statistics_and_analytics/forms/reg/1ip_2026_08.zip"
+            }
+          },
+          {
+            "date": "01.10.2026",
+            "value": "5 071 884",
+            "source": {
+              "label": "ФНС России ↗",
+              "href": "https://www.nalog.gov.ru/html/sites/www.new.nalog.ru/files/related_activities/statistics_and_analytics/forms/reg/1ip10_26.zip"
+            }
+          }
+        ],
+        "source": {
+          "label": "ФНС России — исходный отчёт ↗",
+          "href": "https://www.nalog.gov.ru/html/sites/www.new.nalog.ru/files/related_activities/statistics_and_analytics/forms/reg/1ip10_26.zip"
+        }
+      },
+      {
+        "name": "Самозанятые / НПД",
+        "current": "17 678 467",
+        "currentAsOf": "30.09.2026",
+        "change": "+20,8%",
+        "changeLabel": "г/г · к 30.09.2025",
+        "points": [
+          {
+            "date": "30.09.2025",
+            "value": "14 631 814",
+            "source": {
+              "label": "ФНС России ↗",
+              "href": "https://geochecki-vpd.nalog.gov.ru/api/api/v1/self-employers/count-dynamics/2025"
+            }
+          },
+          {
+            "date": "30.06.2026",
+            "value": "16 890 753",
+            "source": {
+              "label": "ФНС России ↗",
+              "href": "https://geochecki-vpd.nalog.gov.ru/api/api/v1/self-employers/count-dynamics/2026"
+            }
+          },
+          {
+            "date": "30.09.2026",
+            "value": "17 678 467",
+            "source": {
+              "label": "ФНС России ↗",
+              "href": "https://geochecki-vpd.nalog.gov.ru/api/api/v1/self-employers/count-dynamics/2026"
+            }
+          }
+        ],
+        "source": {
+          "label": "ФНС России — статистика НПД ↗",
+          "href": "https://geochecki-vpd.nalog.gov.ru/api/api/v1/self-employers/count-dynamics/2026"
+        }
+      }
     ],
-    conclusion: 'Юридических лиц становится меньше, число ИП растет. Это изменение потенциальной клиентской базы, а не подтвержденная динамика спроса на КЭП.',
-    caveat: 'Самозанятых нельзя автоматически суммировать с юридическими лицами и ИП: часть плательщиков НПД одновременно имеет статус ИП.'
+    "conclusion": "Юридических лиц становится меньше, число ИП растет. Это изменение потенциальной клиентской базы, а не подтвержденная динамика спроса на КЭП.",
+    "caveat": "Период анализа — январь–сентябрь 2026. ЮЛ и ИП/КФХ показаны на начало следующего дня после окончания периода, НПД — на конец сентября. Это остаток зарегистрированных субъектов, а не количество регистраций за девять месяцев. Динамика — к сопоставимому срезу годом ранее. Самозанятых нельзя суммировать с ЮЛ и ИП: часть плательщиков НПД имеет статус ИП.",
+    "period": "Январь–сентябрь 2026"
   },
   methodology: {
     reading: [
@@ -12143,9 +12264,10 @@ const kontur = {
         comparisonId: 'csp-annual', ...konturUnspecifiedPriceRegion,
         price: '1 850 ₽',
         condition: 'Отдельная лицензия на 1 рабочее место, 1 год.',
-        priceDate: '21.04.2026',
+        priceDate: '25.09.2026',
+        priceCheckedAt: '11.11.2026',
         priceSource: {
-          label: 'Прайс-лист АО «ПФ «СКБ Контур» от 21.04.2026, часть 1',
+          label: 'Прайс-лист АО «ПФ „СКБ Контур“», действует с 25.09.2026',
           href: 'https://ca.kontur.ru/Files/userfiles/file/instruction/kontur_price.pdf'
         }
       },
@@ -12154,27 +12276,29 @@ const kontur = {
         comparisonId: 'csp-perpetual', ...konturUnspecifiedPriceRegion,
         price: '3 700 ₽',
         condition: 'Отдельная лицензия на 1 рабочее место, бессрочно.',
-        priceDate: '21.04.2026',
+        priceDate: '25.09.2026',
+        priceCheckedAt: '11.11.2026',
         priceSource: {
-          label: 'Прайс-лист АО «ПФ «СКБ Контур» от 21.04.2026, часть 1',
+          label: 'Прайс-лист АО «ПФ „СКБ Контур“», действует с 25.09.2026',
           href: 'https://ca.kontur.ru/Files/userfiles/file/instruction/kontur_price.pdf'
         }
       },
       {
         title: 'Рутокен Lite',
-        comparisonId: 'rutoken-lite', region: 'Москва и Московская область', regionStatus: 'moscow_mo',
-        price: '2 750 ₽',
+        comparisonId: 'rutoken-lite', ...konturUnspecifiedPriceRegion,
+        price: '2 400 ₽',
         priceInfo: {
-          text: 'Для Москвы и Московской области — 2 750 ₽. Для остальных регионов — 2 250 ₽.',
+          text: 'Базовая цена с НДС по прайсу, действующему с 25.09.2026. Регион цены не указан.',
           source: {
             label: 'Прайс УЦ ↗',
             href: 'https://ca.kontur.ru/Files/userfiles/file/instruction/kontur_price.pdf'
           }
         },
         condition: 'Защищённый USB-носитель; для подписания нужно программное СКЗИ.',
-        priceDate: '21.04.2026',
+        priceDate: '25.09.2026',
+        priceCheckedAt: '11.11.2026',
         priceSource: {
-          label: 'Прайс-лист АО «ПФ «СКБ Контур» от 21.04.2026, часть 1',
+          label: 'Прайс-лист АО «ПФ „СКБ Контур“», действует с 25.09.2026',
           href: 'https://ca.kontur.ru/Files/userfiles/file/instruction/kontur_price.pdf'
         }
       },
@@ -12183,9 +12307,10 @@ const kontur = {
         comparisonId: 'rutoken-ecp3', ...konturUnspecifiedPriceRegion,
         price: '2 950 ₽',
         condition: 'Криптотокен со встроенным СКЗИ.',
-        priceDate: '21.04.2026',
+        priceDate: '25.09.2026',
+        priceCheckedAt: '11.11.2026',
         priceSource: {
-          label: 'Прайс-лист АО «ПФ «СКБ Контур» от 21.04.2026, часть 1',
+          label: 'Прайс-лист АО «ПФ „СКБ Контур“», действует с 25.09.2026',
           href: 'https://ca.kontur.ru/Files/userfiles/file/instruction/kontur_price.pdf'
         }
       },
@@ -12194,9 +12319,10 @@ const kontur = {
         comparisonId: 'rutoken-ecp3-nfc', ...konturUnspecifiedPriceRegion,
         price: '3 900 ₽',
         condition: 'Мобильное подписание через NFC в совместимых приложениях.',
-        priceDate: '21.04.2026',
+        priceDate: '25.09.2026',
+        priceCheckedAt: '11.11.2026',
         priceSource: {
-          label: 'Прайс-лист АО «ПФ «СКБ Контур» от 21.04.2026, часть 1',
+          label: 'Прайс-лист АО «ПФ „СКБ Контур“», действует с 25.09.2026',
           href: 'https://ca.kontur.ru/Files/userfiles/file/instruction/kontur_price.pdf'
         }
       }
@@ -12731,7 +12857,7 @@ const kontur = {
           "href": "https://ca.kontur.ru/podpis-dlya-glavbuha"
         },
         {
-          "label": "Прайс-лист УЦ от 21.04.2026 (часть 1) ↗",
+          "label": "Прайс-лист УЦ с 25.09.2026 ↗",
           "href": "https://ca.kontur.ru/Files/userfiles/file/instruction/kontur_price.pdf"
         },
         {
@@ -12907,7 +13033,7 @@ const criteria = [
       { key: 'rutoken-ecp3', product: 'Рутокен ЭЦП 3.0', source: 'addon', comparableWithKontur: ['taxcom'] },
       { key: 'rutoken-ecp3-nfc', product: 'Рутокен ЭЦП 3.0 NFC', source: 'addon', comparableWithKontur: [] }
     ],
-    analysis: 'Годовая лицензия КриптоПро CSP у Контура стоит столько же, сколько у Основания, Тензора и Такскома, и на 650 ₽ дешевле Астрала. Опубликованная цена Рутокен ЭЦП 3.0 у Контура ниже остальных представленных УЦ. По NFC-носителю Контур находится на уровне Тензора и Такскома. Разница относится к опубликованным ценам; регион, версия и модификация носителя могут различаться.'
+    analysis: 'Годовая лицензия КриптоПро CSP у Контура стоит столько же, сколько у Основания, Тензора и Такскома, и на 650 ₽ дешевле Астрала. По Рутокен Lite Контур находится в средней части диапазона: дороже Тензора и Такскома, но дешевле Основания и Астрала. Опубликованная цена Рутокен ЭЦП 3.0 у Контура ниже остальных представленных УЦ. По NFC-носителю Контур находится на уровне Тензора и Такскома. Разница относится к опубликованным ценам; регион, версия и модификация носителя могут различаться.'
   }
 ];
 
@@ -13034,7 +13160,6 @@ const comparison = {
       'Цены наследуются из актуальных продуктовых профилей УЦ. После изменения тарифа в профиле и пересборки страницы соответствующая ячейка сравнения обновляется автоматически.',
       'В КЭП, МЧД и СКЗИ с носителями маркер показывает разницу опубликованных сумм с Контуром. Срок, состав, регион и модификация могут различаться; разница не означает одинаковый комплект или окончательную стоимость заказа. Минимально заявленные цены показаны без приставки «от». Для прочерков и услуги заполнения МЧД Основания разница не рассчитывается.',
       'В первую очередь используются цены Москвы и Московской области. При отсутствии подтверждённой московской цены допускается региональная; региональная замена и отсутствие указанного региона раскрываются в tooltip. Основные суммы и пояснения наследуются из профилей УЦ.',
-      'Прочерк означает, что цена или отдельная позиция не опубликована в текущем профиле УЦ. Это не означает отсутствия услуги.',
       'Прочерк означает отсутствие подтверждённой цены в текущем продуктовом профиле УЦ, а не отсутствие услуги. Для сравнения МЧД учитываются различия в сроках лицензий, составе операций, ограничениях и единицах тарификации.'
     ],
     sources: methodologySources()
@@ -13271,13 +13396,16 @@ function buildCompetitorEventRegistry(profile, owner) {
     const actualDate = event.eventDateBasis === 'publication' ? null : playerEventIsoDate(event.eventDate) ?? playerEventDisplayDate(event.date);
     const publishedAt = playerEventIsoDate(event.publishedAt) ?? '';
     const details = (Array.isArray(event.details) ? [...event.details] : [event.details]).filter(Boolean);
+    if (event.titleInfo?.text && !details.includes(event.titleInfo.text)) details.push(event.titleInfo.text);
     if (event.caveat) details.push('Важно учитывать. ' + event.caveat);
+    const sources = event.sources.map(source => ({ ...source }));
+    if (event.titleInfo?.source?.href && !sources.some(source => source.href === event.titleInfo.source.href)) sources.push({ ...event.titleInfo.source });
     const meaning = event.whyItMatters ?? '';
     records.set(id, {
       id, type: playerEventType(event), title: event.title, description: event.summary,
       company: profile.brandName ?? profile.shortName, status: event.status ?? (event.tags ?? []).join(' · '),
       publishedAt, sortDate: actualDate ?? publishedAt, details, meaning,
-      searchTerms: [meaning], sources: event.sources.map(source => ({ ...source })),
+      searchTerms: [meaning], sources,
       filterDates: actualDate ? [actualDate] : [],
       yearValues: [...new Set([actualDate?.slice(0, 4), publishedAt?.slice(0, 4), current ? snapshotYear : null].filter(Boolean))],
       displayDate: event.eventDateBasis === 'publication' ? '' : event.date ?? actualDate ?? ''
@@ -13730,7 +13858,7 @@ function renderMarket() {
 
   const teamConclusions = renderTeamConclusions(market.conclusions);
 
-  const demographics = `<details class="fold-section"><summary><span><span class="eyebrow">ДЕМОГРАФИЯ ПОТЕНЦИАЛЬНОГО СПРОСА</span><strong>Как меняется потенциальная клиентская база</strong></span><i>Открыть ↓</i></summary><div class="fold-content"><p class="section-note">${esc(market.demographics.intro)}</p><div class="demographics-v2">${market.demographics.indicators.map((item) => `<article><h3>${esc(item.name)}</h3><strong>${esc(item.current)}</strong><span class="trend-change ${item.change.startsWith('+') ? 'positive' : 'negative'}">${esc(item.change)} за весь период</span><ol>${item.points.map((point) => `<li><time>${esc(point.date)}</time><b>${esc(point.value)}</b></li>`).join('')}</ol><p>${externalLink(item.source)}</p></article>`).join('')}</div>${renderRadarAnalysis(market.demographics.conclusion)}<p class="method-note">${esc(market.demographics.caveat)}</p></div></details>`;
+  const demographics = `<details id="market-demographics" class="fold-section"><summary><span><span class="eyebrow">ДЕМОГРАФИЯ ПОТЕНЦИАЛЬНОГО СПРОСА</span><strong>Как меняется потенциальная клиентская база</strong></span><i>Открыть ↓</i></summary><div class="fold-content"><p class="section-note">${market.demographics.period ? `<strong>${esc(market.demographics.period)}.</strong> ` : ''}${esc(market.demographics.intro)}</p><div class="demographics-v2">${market.demographics.indicators.map((item) => `<article><h3>${esc(item.name)}</h3><strong>${esc(item.current)}</strong>${item.currentAsOf ? `<small class="demographic-as-of">На ${esc(item.currentAsOf)}</small>` : ''}<span class="trend-change ${item.change.startsWith('+') ? 'positive' : 'negative'}">${esc(item.change)} ${esc(item.changeLabel ?? 'за весь период')}</span><ol>${item.points.map((point) => `<li><time>${esc(point.date)}</time><b>${point.source ? externalLink({ ...point.source, label: point.value }) : esc(point.value)}</b></li>`).join('')}</ol><p>${externalLink(item.source)}</p></article>`).join('')}</div>${renderRadarAnalysis(market.demographics.conclusion)}<p class="method-note">${esc(market.demographics.caveat)}</p></div></details>`;
 
   const methodology = renderCompactMethodology(market.methodology);
 
