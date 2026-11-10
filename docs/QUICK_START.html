@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Короткая памятка по работе с Radar</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; color: #202b35; background: #f1f4f6; font: 16px/1.45 Arial, sans-serif; }
+    main { max-width: 850px; margin: 24px auto; padding: 30px 36px; background: white; }
+    h1 { margin: 0 0 6px; font-size: 28px; line-height: 1.2; }
+    h2 { margin: 22px 0 8px; font-size: 19px; }
+    p { margin: 7px 0; }
+    ol { margin: 7px 0; padding-left: 23px; }
+    li { margin: 5px 0; }
+    .meta { color: #586876; font-size: 14px; }
+    blockquote { margin: 8px 0; padding: 10px 14px; border-left: 3px solid #2d5d7b; background: #f2f6f8; }
+    blockquote p { margin: 0; }
+    a { color: #1c557b; overflow-wrap: anywhere; }
+    @media (max-width: 600px) { main { margin: 0; padding: 22px; } }
+    @media print { body { background: white; font-size: 11pt; } main { max-width: none; margin: 0; padding: 0; } h1 { font-size: 21pt; } h2 { font-size: 14pt; margin-top: 14px; } blockquote { break-inside: avoid; } a { color: inherit; } }
+  </style>
+</head>
+<body><main>
+  <h1>Памятка по работе с Radar</h1>
+  <p class="meta">Проект kep-radar · ветка MVP-v2 · 11 ноября 2026</p>
+
+  <h2>Где кнопки в GitHub Desktop</h2>
+  <ol>
+    <li><b>Перед работой:</b> сверху справа — <b>Fetch origin</b> (проверить GitHub). Если там появился <b>Pull origin</b> — нажать, чтобы скачать и объединить изменения.</li>
+    <li><b>После работы:</b> внизу слева заполнить <b>Summary</b>, например «Обновление данных», и нажать <b>Commit to MVP-v2</b> (сохранить на компьютере). Затем сверху справа — <b>Push origin</b> (отправить на GitHub).</li>
+  </ol>
+  <p>Fetch, Pull и Push используют одно место сверху. Если помощник уже сделал commit и push, повторять их не нужно. При конфликтах отправьте помощнику сообщение об ошибке.</p>
+
+  <h2>Как давать задания помощнику</h2>
+  <p>Одна папка и один помощник за раз. Указывайте страницу, блок и нужную правку. Сохранение на GitHub и публикация сайта — отдельные действия.</p>
+  <blockquote><p>Работай в локальной папке kep-radar, ветке MVP-v2, по AGENTS.md. Сначала проверь синхронизацию с GitHub. Задача: [страница, блок, изменение]. Покажи результат, проверь сборку, сделай commit и push. Сайт не публикуй.</p></blockquote>
+
+  <h2>Обновление раз в месяц или дважды</h2>
+  <p>Например, 1-го числа или 1-го и 15-го: <b>собрать → согласовать → проверить → опубликовать</b>. Даты показателей сохраняются; отсутствующие новые данные не придумываются. Автоматический график включается отдельным заданием.</p>
+  <p><b>1. Сбор предложений</b></p>
+  <blockquote><p>Подготовь обновление Radar за [период]. Проверь предусмотренные проектом источники. В существующую таблицу согласования внеси: сейчас → предлагаем, источник, причину, ID и версию. Ничего не публикуй.</p></blockquote>
+  <p><b>2. После моего решения в таблице или чате</b></p>
+  <blockquote><p>Примени только согласованные версии пакета [ID]. Проверь данные, сборку и мобильный вид, покажи страницы. Сделай commit и push в MVP-v2. Сайт пока не публикуй.</p></blockquote>
+  <p><b>3. Когда просмотр одобрен</b></p>
+  <blockquote><p>Обнови сайт согласованным пакетом [ID] на GitHub Pages. Проверь страницы по публичной ссылке. Только после успешной публикации отметь в таблице дату, ссылку и статус «Опубликовано».</p></blockquote>
+  <p class="meta"><a href="https://docs.google.com/spreadsheets/d/1oa-QubX3hyzqpLXZiq3uiNLHn35OBPaO5c-piu8AQlo/edit">Таблица согласования</a> · <a href="UPDATE_REVIEW_PROCESS.md">Полный порядок обновления</a> · <a href="https://ligue-byte.github.io/kep-radar-site/">Сайт</a></p>
+</main></body>
+</html>
