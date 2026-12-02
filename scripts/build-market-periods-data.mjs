@@ -1,12 +1,12 @@
 import {readFile,writeFile} from 'node:fs/promises';
 import {market} from '../src/data/market.js';
 
-const observations=JSON.parse(await readFile('research/market/kep-observations-2026-11-02.json','utf8'));
+const observations=JSON.parse(await readFile('research/market/kep-observations-2026-12-02.json','utf8'));
 const derived=JSON.parse(await readFile('research/market/kep-derived-periods-2026-11-02.json','utf8'));
-const selection=JSON.parse(await readFile('research/market/kep-working-period-selection-2026-11-02.json','utf8'));
+const selection=JSON.parse(await readFile('research/market/kep-working-period-selection-2026-12-02.json','utf8'));
 const routes={'tenzor':'#competitor/tenzor','analytical-center':'#competitor/osnovanie'};
 const data={
-  dataVersion:'2026-11-02',
+  dataVersion:'2026-12-02',
   observations:observations.series,derived:derived.periods,sources:observations.sources,
   june:Object.fromEntries(selection.halfYearSelections.map(s=>[s.year,s.monthlyJuneSeriesId])),
   entities:Object.fromEntries(Object.entries(observations.entities).map(([id,name])=>[id,{

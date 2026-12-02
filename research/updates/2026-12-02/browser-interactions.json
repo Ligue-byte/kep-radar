@@ -1,0 +1,81 @@
+{
+  "checks": [
+    {
+      "route": "kontur/events",
+      "count": 7
+    },
+    {
+      "route": "competitor/osnovanie/events",
+      "count": 5
+    },
+    {
+      "route": "competitor/tenzor/events",
+      "count": 5
+    },
+    {
+      "route": "competitor/taxcom/events",
+      "count": 2
+    },
+    {
+      "route": "competitor/astral/events",
+      "count": 2
+    },
+    {
+      "route": "market",
+      "mobile": {
+        "bodyWidth": 390,
+        "viewport": 390,
+        "scrollX": 0
+      }
+    },
+    {
+      "route": "kontur",
+      "mobile": {
+        "bodyWidth": 595,
+        "viewport": 390,
+        "scrollX": 0
+      }
+    },
+    {
+      "route": "competitor/osnovanie",
+      "mobile": {
+        "bodyWidth": 806,
+        "viewport": 390,
+        "scrollX": 0
+      }
+    },
+    {
+      "route": "competitor/tenzor",
+      "mobile": {
+        "bodyWidth": 572,
+        "viewport": 390,
+        "scrollX": 0
+      }
+    },
+    {
+      "route": "competitor/taxcom",
+      "mobile": {
+        "bodyWidth": 432,
+        "viewport": 390,
+        "scrollX": 0
+      }
+    },
+    {
+      "route": "competitor/astral",
+      "mobile": {
+        "bodyWidth": 390,
+        "viewport": 390,
+        "scrollX": 0
+      }
+    },
+    {
+      "route": "comparison",
+      "mobile": {
+        "bodyWidth": 390,
+        "viewport": 390,
+        "scrollX": 0
+      }
+    }
+  ],
+  "errors": []
+}

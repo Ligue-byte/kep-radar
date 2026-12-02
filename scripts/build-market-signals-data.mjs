@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 
 // Keep published editions as versioned research files; only this input changes
 // when an editorial refresh has been checked and approved for publication.
-const input = 'research/market/signals/registry-2026-11-06-approved-five.json';
+const input = 'research/market/signals/registry-2026-12-02-approved.json';
 const registry = JSON.parse(await readFile(input, 'utf8'));
 const ids = new Set(registry.events.map(event => event.id));
 assert.equal(ids.size, registry.events.length, 'Duplicate event id');
@@ -19,6 +19,11 @@ for (const event of registry.events) {
   if (event.effectiveAt) assert.match(event.effectiveAt, /^\d{4}-\d{2}-\d{2}$/);
   assert.ok(event.details.length && event.sources.length && event.history.length);
   for (const source of event.sources) assert.ok(source.label && new URL(source.href).protocol === 'https:');
+}
+for (const edition of registry.editions) {
+  assert.match(edition.publishedAt, /^\d{4}-\d{2}-\d{2}$/, 'Edition needs its publication date');
+  assert.ok(Array.isArray(edition.entries), 'Edition needs entries for archive year filtering');
+  for (const entry of edition.entries) assert.ok(ids.has(entry.eventId), 'Unknown edition event');
 }
 await writeFile('src/data/market-signals.js', `// Generated from ${input}; do not edit factual content here.\nexport const marketSignalsData = ${JSON.stringify(registry, null, 2)};\n`);
 console.log(`Market signals: ${registry.currentIds.length} current, ${registry.events.length} archived.`);

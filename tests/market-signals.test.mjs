@@ -34,7 +34,7 @@ test('current selection retains important older events, without showing the whol
   const { root, toggle } = mounted();
   assert.equal((root.innerHTML.match(/data-event=/g) || []).length, 3);
   toggle();
-  assert.equal((root.innerHTML.match(/data-event=/g) || []).length, 5);
+  assert.equal((root.innerHTML.match(/data-event=/g) || []).length, 6);
   assert.doesNotMatch(root.innerHTML,/data-event="taxcom-epd-cases"|data-event="treasury-subordinate-certificate"|data-event="fsb-355"/);
   assert.match(root.innerHTML, /href="#market-signals"/);
   assert.doesNotMatch(root.innerHTML, /На контроле|Все события · 6|Перечень обновлён|Изменения опубликованы|Практика внедрения|signal-type/);
@@ -44,7 +44,7 @@ test('current selection retains important older events, without showing the whol
 test('approved wording keeps draft scope, full association name and conditional SFR renewal',()=>{
   const {root,toggle}=mounted();
   assert.deepEqual([...root.innerHTML.matchAll(/data-event="([^"]+)"/g)].map(match=>match[1]),marketSignalsData.currentIds.slice(0,3));
-  assert.match(root.innerHTML,/Показать ещё 2 события/);
+  assert.match(root.innerHTML,/Показать ещё 3 события/);
   assert.match(root.innerHTML,/Ассоциация российских банков/);
   assert.match(root.innerHTML,/Это предложения к законопроекту/);
   assert.doesNotMatch(root.innerHTML,/фактор роста|достаётся|универсальной/);
@@ -60,7 +60,7 @@ test('approved wording keeps draft scope, full association name and conditional 
 
 test('catalog combines event month and type filters and handles an empty result', () => {
   const { root, filter } = mounted(true);
-  assert.equal((root.innerHTML.match(/data-event=/g) || []).length, 9);
+  assert.equal((root.innerHTML.match(/data-event=/g) || []).length, 11);
   filter('month', '09');
   filter('type', 'competitor');
   assert.equal((root.innerHTML.match(/data-event=/g) || []).length, 1);
@@ -92,15 +92,15 @@ test('returning to current selection clears open details and preserves all archi
   controller.mount(root, { archive: false });
   assert.equal((root.innerHTML.match(/data-event=/g) || []).length, 3);
   assert.doesNotMatch(root.innerHTML, /class="signal-panel"/);
-  assert.equal(marketSignalsData.events.length, 9);
+  assert.equal(marketSignalsData.events.length, 11);
   assert.equal(marketSignalsData.legacyEdition.snapshots.length, 3);
-  assert.equal(new Set(marketSignalsData.events.map(e => e.id)).size, 9);
-  const registry = JSON.parse(readFileSync('research/market/signals/registry-2026-11-06-approved-five.json'));
+  assert.equal(new Set(marketSignalsData.events.map(e => e.id)).size, 11);
+  const registry = JSON.parse(readFileSync('research/market/signals/registry-2026-12-02-approved.json'));
   assert.deepEqual(marketSignalsData, registry);
 });
 
 test('approved selection preserves past editions and distinguishes draft letter date from effective law',()=>{
-  assert.deepEqual(marketSignalsData.currentIds,['epd-mandatory-2026','arb-hr-edi-draft','mchd-unified-2027','sfr-key-usage','fns-trusted-notaries']);
+  assert.deepEqual(marketSignalsData.currentIds,['epd-mandatory-2026','tbank-top10-october-2026','arb-hr-edi-draft','mchd-unified-2027','sfr-key-usage','fns-trusted-notaries']);
   const prior=JSON.parse(readFileSync('research/market/signals/registry-2026-11-05.json'));
   assert.deepEqual(marketSignalsData.editions.slice(0,prior.editions.length),prior.editions);
   assert.equal(marketSignalsData.events.find(event=>event.id==='arb-hr-edi-draft').effectiveAt,null);
@@ -128,4 +128,14 @@ test('broad search ranks title before full text and source and explains hidden m
   search('');filter('month','09');filter('year','2027');
   assert.equal((root.innerHTML.match(/data-event=/g)||[]).length,1);
   assert.match(root.innerHTML,/data-event="mchd-unified-2027"/);
+});
+
+test('approved new events remain discoverable by actual period and action date',()=>{
+  const {root,filter,search}=mounted(true);
+  filter('month','12');
+  assert.match(root.innerHTML,/data-event="rpn-mchd-representatives-2026"/);
+  assert.doesNotMatch(root.innerHTML,/data-event="tbank-top10-october-2026"/);
+  filter('month','10');filter('type','competitor');search('Т-Банк');
+  assert.match(root.innerHTML,/data-event="tbank-top10-october-2026"/);
+  assert.ok(!marketSignalsData.currentIds.includes('rpn-mchd-representatives-2026'));
 });

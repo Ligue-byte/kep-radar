@@ -1,0 +1,84 @@
+{
+  "date": "2026-12-02",
+  "analyticalPeriod": "January–October 2026 versus January–October 2025",
+  "approved": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    13,
+    15,
+    17
+  ],
+  "additionalApproval": {
+    "items": [
+      5,
+      11
+    ],
+    "versions": [
+      "v3",
+      "v4"
+    ],
+    "userQuote": "Согласовать обе новые редакции"
+  },
+  "merged": {
+    "14": 13
+  },
+  "notAddedToSite": [
+    12,
+    16
+  ],
+  "sourceRepository": "Ligue-byte/kep-radar",
+  "sourceBranch": "MVP-v2",
+  "publicRepository": "Ligue-byte/kep-radar-site",
+  "publicBranch": "main",
+  "publicCommit": "956e168f98dc72aada3da1c74b7d905774da13c2",
+  "publicUrl": "https://ligue-byte.github.io/kep-radar-site/",
+  "reviewUrl": "https://docs.google.com/spreadsheets/d/1oa-QubX3hyzqpLXZiq3uiNLHn35OBPaO5c-piu8AQlo/edit#gid=1945117190&fvid=814538864",
+  "updatedFiles": [
+    "reviews/2026-12-01-all-pages.html",
+    "src/main.js",
+    "src/data/comparison.js",
+    "src/data/competitors.js",
+    "src/data/kontur.js",
+    "src/data/market-periods.js",
+    "src/data/market-signals.js",
+    "src/data/market.js",
+    "src/styles.css"
+  ],
+  "checks": {
+    "syntax": true,
+    "testsPassed": 41,
+    "buildPages": true,
+    "localStandalonePages": 7,
+    "liveRoutes": 7,
+    "liveFileHashes": 9,
+    "playerArchives": 5,
+    "browserErrors": 0,
+    "historicalReportsPreserved": [
+      "2026-10-29",
+      "2026-11-01",
+      "2026-11-09"
+    ]
+  },
+  "publicationVerified": true,
+  "sheetStatusesVerified": true,
+  "notes": [
+    "Контур categories remain local only; comparison is public.",
+    "#12 and new NFC observation #16 remain internal research; existing ATI/Astral event retained.",
+    "Source tree keeps earlier reviews unchanged; no research section is introduced into the public product.",
+    "Only nine explicitly prepared release files were changed in the public tree."
+  ],
+  "methodologyUpdated": [
+    "PRODUCT_BRIEF.md",
+    "docs/COMPETITOR_PAGE_METHOD.md",
+    "docs/UPDATE_REVIEW_PROCESS.md"
+  ]
+}

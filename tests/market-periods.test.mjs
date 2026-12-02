@@ -2,10 +2,10 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 
-async function make() {
+async function make(latest = false) {
   const {createMarketPeriods}=await import('../src/market-periods.js');
   const {marketPeriodsData}=await import('../src/data/market-periods.js');
-  return createMarketPeriods(marketPeriodsData,{now:new Date('2026-11-02T12:00:00Z')});
+  const c=createMarketPeriods(marketPeriodsData,{now:new Date('2026-12-02T12:00:00+05:00')}); if(!latest)c.setSelection(2026,[1,2,3,4,5,6,7,8,9]); return c;
 }
 test('Market mounts the approved period controller instead of its old static ranking',()=>{
   const main=fs.readFileSync('src/main.js','utf8');
@@ -13,18 +13,18 @@ test('Market mounts the approved period controller instead of its old static ran
   assert.match(main,/marketPeriodsController\.mount\(/);
   assert.doesNotMatch(main,/const ranking = `<p class="market-period ranking-period">/);
 });
-test('default period and preceding-year baseline share one comparable nine-month scope',async()=>{
-  const c=await make();
-  assert.deepEqual(c.getState(),{year:2026,months:[1,2,3,4,5,6,7,8,9],slice:'all'});
+test('default period and preceding-year baseline share one comparable ten-month scope',async()=>{
+  const c=await make(true);
+  assert.deepEqual(c.getState(),{year:2026,months:[1,2,3,4,5,6,7,8,9,10],slice:'all'});
   const v=c.getView();
-  assert.equal(v.current.denominator,15920000);
-  assert.equal(v.base.denominator,13200000);
+  assert.equal(v.current.denominator,17700000);
+  assert.equal(v.base.denominator,14900000);
   const rows=c.getRows();
-  assert.equal(rows.find(r=>r.id==='kontur').current,808000);
-  assert.equal(rows.find(r=>r.id==='kontur').previous,665000);
+  assert.equal(rows.find(r=>r.id==='kontur').current,897000);
+  assert.equal(rows.find(r=>r.id==='kontur').previous,744000);
   assert.equal(rows.some(r=>r.id==='atlas-kart'),false);
   assert.equal(rows.find(r=>r.id==='modum').previous,null);
-  assert.equal(c.getCoverage().share,14630000/15920000);
+  assert.equal(c.getCoverage().share,16276000/17700000);
 });
 test('published H1 anchors are preserved and June is calculated from H1 minus January-May',async()=>{
   const c=await make();
@@ -47,7 +47,7 @@ test('empty selection, missing prior year and one active year are supported with
   assert.deepEqual(c.getState().months,[1,3]);
   assert.equal(c.getView().baseline.year,2025);
   assert.deepEqual(c.getView().baseline.months,[1,3]);
-  assert.throws(()=>c.setSelection(2026,[10]),/unavailable/i);
+  assert.throws(()=>c.setSelection(2026,[11]),/unavailable/i);
 });
 test('state slice has exactly its three players and no Other UCs in either export sheet',async()=>{
   const c=await make();c.setSlice('state');
@@ -107,7 +107,7 @@ test('full calendar quarters have short labels while incomplete quarters keep mo
     c.setSelection(2026,[1,2]);assert.match(root.innerHTML,/Январь–февраль 2026/);
     c.setSelection(2026,[1,2,3,7,8]);assert.match(root.innerHTML,/I квартал, июль–август 2026/);
     assert.equal(c.getExportSpec().sheets[1].rows.every(r=>r.quarter==='I квартал'),true);
-    c.mount(root,{reset:true});assert.deepEqual(c.getState().months,[1,2,3,4,5,6,7,8,9]);
+    c.mount(root,{reset:true});assert.deepEqual(c.getState().months,[1,2,3,4,5,6,7,8,9,10]);
   }finally{globalThis.document=originalDocument;}
 });
 test('mounted table keeps profile links, contextual tooltips and one set of document listeners on remount',async()=>{

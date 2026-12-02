@@ -1,0 +1,88 @@
+{
+  "baseCommit": "6d4288288554a1185fa952daf277b63d5fe180d0",
+  "baseTree": "be978695d4da4cb0e4701849682b5f4335d994ae",
+  "changed": [
+    {
+      "path": "reviews/2026-10-29.html",
+      "sha": "9cd2a74ba3df8db6bb79a731781aac15cbd62a0f",
+      "bytes": 19608
+    },
+    {
+      "path": "reviews/2026-11-01.html",
+      "sha": "c45f8871419479f7ab02c09954ea2bb9c59b7d80",
+      "bytes": 13100
+    },
+    {
+      "path": "reviews/2026-11-28.html",
+      "sha": "b846ef6a39e3046c97503372288fd6a3584132c5",
+      "bytes": 10696
+    },
+    {
+      "path": "reviews/2026-12-01-all-pages.html",
+      "sha": "e7194fd37a00d3c0eae8a5bd2978683f595a78ee",
+      "bytes": 37425
+    },
+    {
+      "path": "src/main.js",
+      "sha": "0b020c5adf23e8e5fc29c6ad3a33f0304f2b9a83",
+      "bytes": 111040
+    },
+    {
+      "path": "src/styles.css",
+      "sha": "49cafcadd85176d62574c8448a4fcefc98c1ff0d",
+      "bytes": 112823
+    },
+    {
+      "path": "src/xlsx.js",
+      "sha": "f1773fd8ec9d91ce6e7adcfb13e733dc455fbe2f",
+      "bytes": 13201
+    },
+    {
+      "path": "reviews/mchd/index.html",
+      "sha": "6597f49ca4e968a08fbf6a3b8869c0c15d68a3de",
+      "bytes": 1090252
+    },
+    {
+      "path": "reviews/mchd/preview.css",
+      "sha": "0e6a1a66b84fd15232695c9dd89ee9e6ffea17b7",
+      "bytes": 2768
+    },
+    {
+      "path": "reviews/mchd/preview.js",
+      "sha": "a7d825e083a7059cfe78611f3d82e8d5140044cf",
+      "bytes": 10667
+    },
+    {
+      "path": "src/data/comparison.js",
+      "sha": "94b0bbb6f4dec0509666ba1d03f0fd6062d4896e",
+      "bytes": 18754
+    },
+    {
+      "path": "src/data/competitors.js",
+      "sha": "819bf5406015df352afe0a2ddffd5049bb4739cd",
+      "bytes": 247305
+    },
+    {
+      "path": "src/data/kontur.js",
+      "sha": "24da55fe6b253b1c568f842244a311fca2fedc7c",
+      "bytes": 76756
+    },
+    {
+      "path": "src/data/market-periods.js",
+      "sha": "819438c1c89328de8d93d26cc6ab56e7012b6165",
+      "bytes": 106103
+    },
+    {
+      "path": "src/data/market-signals.js",
+      "sha": "c551cc8bb26e8799ebadd371a6fb060179b45b8d",
+      "bytes": 181334
+    },
+    {
+      "path": "src/data/market.js",
+      "sha": "16ff6d6e0460b15c9a5444fc87802e6f442d9e88",
+      "bytes": 37092
+    }
+  ],
+  "fileCount": 33,
+  "missingLocally": []
+}

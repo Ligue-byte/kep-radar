@@ -3,7 +3,7 @@
 import { readFile, writeFile } from 'node:fs/promises';
 import assert from 'node:assert/strict';
 
-const inputPath = 'research/market/kep-observations-2026-11-02.json';
+const inputPath = 'research/market/kep-observations-2026-12-02.json';
 const input = JSON.parse(await readFile(inputPath, 'utf8'));
 const candidates = input.series.filter(s => s.periodStart.endsWith('-01-01') && Number.isFinite(s.marketTotal));
 const current = candidates.sort((a,b) => b.periodEnd.localeCompare(a.periodEnd))[0];

@@ -1,0 +1,43 @@
+{
+  "date": "2026-12-02",
+  "approved": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    13,
+    15,
+    17
+  ],
+  "withUserCorrections": [
+    8,
+    9
+  ],
+  "pending": [
+    12,
+    16
+  ],
+  "notAddedToSite": [
+    12,
+    16
+  ],
+  "merged": {
+    "14": 13
+  },
+  "sourceFacts": "research/market/kep-observations-2026-12-02.json",
+  "mainSourceChanged": true,
+  "publicationVerified": true,
+  "additionallyApproved": [
+    5,
+    11
+  ],
+  "publicCommit": "956e168f98dc72aada3da1c74b7d905774da13c2",
+  "sheetStatusesVerified": true
+}

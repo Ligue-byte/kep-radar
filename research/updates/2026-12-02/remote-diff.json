@@ -1,0 +1,69 @@
+[
+  {
+    "path": "reviews/2026-10-29.html",
+    "newlineOnly": false
+  },
+  {
+    "path": "reviews/2026-11-01.html",
+    "newlineOnly": false
+  },
+  {
+    "path": "reviews/2026-11-28.html",
+    "newlineOnly": false
+  },
+  {
+    "path": "reviews/2026-12-01-all-pages.html",
+    "newlineOnly": false
+  },
+  {
+    "path": "src/main.js",
+    "newlineOnly": false
+  },
+  {
+    "path": "src/styles.css",
+    "newlineOnly": true
+  },
+  {
+    "path": "src/xlsx.js",
+    "newlineOnly": true
+  },
+  {
+    "path": "reviews/mchd/index.html",
+    "new": true,
+    "error": "HTTP Error 404: Not Found"
+  },
+  {
+    "path": "reviews/mchd/preview.css",
+    "new": true,
+    "error": "HTTP Error 404: Not Found"
+  },
+  {
+    "path": "reviews/mchd/preview.js",
+    "new": true,
+    "error": "HTTP Error 404: Not Found"
+  },
+  {
+    "path": "src/data/comparison.js",
+    "newlineOnly": false
+  },
+  {
+    "path": "src/data/competitors.js",
+    "newlineOnly": false
+  },
+  {
+    "path": "src/data/kontur.js",
+    "newlineOnly": false
+  },
+  {
+    "path": "src/data/market-periods.js",
+    "newlineOnly": false
+  },
+  {
+    "path": "src/data/market-signals.js",
+    "newlineOnly": false
+  },
+  {
+    "path": "src/data/market.js",
+    "newlineOnly": false
+  }
+]

@@ -1,0 +1,61 @@
+{
+  "publicCommit": "956e168f98dc72aada3da1c74b7d905774da13c2",
+  "verifiedAt": "2026-12-02T08:51:26.875289+00:00",
+  "results": [
+    {
+      "path": "reviews/2026-12-01-all-pages.html",
+      "status": 200,
+      "matches": true,
+      "sha256": "197dafc1d1737303db9c256ec7b6c5454ebabd2a6ae3a904bc74a3508e804991"
+    },
+    {
+      "path": "src/main.js",
+      "status": 200,
+      "matches": true,
+      "sha256": "663d362cdd1c72f72b26f6a797f088ef1bcf131415029de66d234da57aa71015"
+    },
+    {
+      "path": "src/data/comparison.js",
+      "status": 200,
+      "matches": true,
+      "sha256": "1619017f6868b5ffc08a815fbeba51133df0213ff97ff15b9d1e5aacfa37d90f"
+    },
+    {
+      "path": "src/data/competitors.js",
+      "status": 200,
+      "matches": true,
+      "sha256": "2326eb38483ad6273ce9dcb8c11e7db5da029708e4f5e3e5e6b09740fd2b409b"
+    },
+    {
+      "path": "src/data/kontur.js",
+      "status": 200,
+      "matches": true,
+      "sha256": "6e01e35716d43f5c26b6a82cca22c34a66ad7c5de8c8b36456ccff3488755389"
+    },
+    {
+      "path": "src/data/market-periods.js",
+      "status": 200,
+      "matches": true,
+      "sha256": "fd1869e6d14418b27a95ed44bbce350ad48df4da83b86798fce3019d320b0e32"
+    },
+    {
+      "path": "src/data/market-signals.js",
+      "status": 200,
+      "matches": true,
+      "sha256": "d61e9dae9d67627c2fb5e816a1c896829bf7b52499a51ed49cd858334005ade7"
+    },
+    {
+      "path": "src/data/market.js",
+      "status": 200,
+      "matches": true,
+      "sha256": "97e83c4e44b2b49533215da44362edeaacba2918bbd7cdc7722513ed0c0f8471"
+    },
+    {
+      "path": "src/styles.css",
+      "status": 200,
+      "matches": true,
+      "sha256": "1b5321f2a594965bccdc64fcc468f182c23fe7fbe49b7e391005a667dc8d0871"
+    }
+  ],
+  "okay": true
+}

@@ -1,0 +1,60 @@
+{
+  "checks": [
+    {
+      "route": "market",
+      "title": "Рынок КЭП: что изменилось за январь–октябрь 2026",
+      "okay": true
+    },
+    {
+      "route": "kontur",
+      "title": "Контур",
+      "okay": true
+    },
+    {
+      "route": "competitor/osnovanie",
+      "title": "УЦ «Основание»",
+      "okay": true
+    },
+    {
+      "route": "competitor/tenzor",
+      "title": "УЦ «Тензор» / Saby",
+      "okay": true
+    },
+    {
+      "route": "competitor/taxcom",
+      "title": "УЦ «Такском»",
+      "okay": true
+    },
+    {
+      "route": "competitor/astral",
+      "title": "УЦ «Калуга Астрал»",
+      "okay": true
+    },
+    {
+      "route": "comparison",
+      "title": "Контур и конкуренты",
+      "okay": true
+    },
+    {
+      "route": "market-signals",
+      "decemberRpn": true
+    },
+    {
+      "route": "current-review",
+      "items": 17
+    },
+    {
+      "review": "2026-10-29",
+      "status": 200
+    },
+    {
+      "review": "2026-11-01",
+      "status": 200
+    },
+    {
+      "review": "2026-11-09",
+      "status": 200
+    }
+  ],
+  "errors": []
+}

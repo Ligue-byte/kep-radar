@@ -1,0 +1,168 @@
+{
+  "checks": [
+    {
+      "type": "public",
+      "route": "market",
+      "heading": [
+        "Рынок КЭП: что изменилось за январь–октябрь 2026"
+      ],
+      "length": 6648
+    },
+    {
+      "type": "public",
+      "route": "kontur",
+      "heading": [
+        "Контур"
+      ],
+      "length": 12083
+    },
+    {
+      "type": "public",
+      "route": "competitor/osnovanie",
+      "heading": [
+        "УЦ «Основание»"
+      ],
+      "length": 10174
+    },
+    {
+      "type": "public",
+      "route": "competitor/tenzor",
+      "heading": [
+        "УЦ «Тензор» / Saby"
+      ],
+      "length": 11187
+    },
+    {
+      "type": "public",
+      "route": "competitor/taxcom",
+      "heading": [
+        "УЦ «Такском»"
+      ],
+      "length": 9610
+    },
+    {
+      "type": "public",
+      "route": "competitor/astral",
+      "heading": [
+        "УЦ «Калуга Астрал»"
+      ],
+      "length": 8785
+    },
+    {
+      "type": "public",
+      "route": "comparison",
+      "heading": [
+        "Контур и конкуренты"
+      ],
+      "length": 8151
+    },
+    {
+      "type": "public",
+      "route": "market-signals",
+      "heading": [
+        "Все события"
+      ],
+      "length": 3577
+    },
+    {
+      "type": "public",
+      "route": "kontur/events",
+      "heading": [
+        "Все события Контура"
+      ],
+      "length": 2150
+    },
+    {
+      "type": "standalone",
+      "file": "Рынок УЦ — просмотр.html",
+      "heading": [
+        "Рынок КЭП: что изменилось за январь–октябрь 2026"
+      ],
+      "length": 6648
+    },
+    {
+      "type": "standalone",
+      "file": "Сравнение УЦ — просмотр.html",
+      "heading": [
+        "Контур и конкуренты"
+      ],
+      "length": 8151
+    },
+    {
+      "type": "standalone",
+      "file": "УЦ Калуга Астрал — просмотр.html",
+      "heading": [
+        "УЦ «Калуга Астрал»"
+      ],
+      "length": 8785
+    },
+    {
+      "type": "standalone",
+      "file": "УЦ Контур — просмотр.html",
+      "heading": [
+        "Контур"
+      ],
+      "length": 12564
+    },
+    {
+      "type": "standalone",
+      "file": "УЦ Основание — просмотр.html",
+      "heading": [
+        "УЦ «Основание»"
+      ],
+      "length": 10174
+    },
+    {
+      "type": "standalone",
+      "file": "УЦ Такском — просмотр.html",
+      "heading": [
+        "УЦ «Такском»"
+      ],
+      "length": 9610
+    },
+    {
+      "type": "standalone",
+      "file": "УЦ Тензор — просмотр.html",
+      "heading": [
+        "УЦ «Тензор» / Saby"
+      ],
+      "length": 11187
+    },
+    {
+      "type": "mobile",
+      "route": "market",
+      "overflow": false
+    },
+    {
+      "type": "mobile",
+      "route": "kontur",
+      "overflow": false
+    },
+    {
+      "type": "mobile",
+      "route": "competitor/osnovanie",
+      "overflow": false
+    },
+    {
+      "type": "mobile",
+      "route": "competitor/tenzor",
+      "overflow": false
+    },
+    {
+      "type": "mobile",
+      "route": "competitor/taxcom",
+      "overflow": false
+    },
+    {
+      "type": "mobile",
+      "route": "competitor/astral",
+      "overflow": false
+    },
+    {
+      "type": "mobile",
+      "route": "comparison",
+      "overflow": false
+    }
+  ],
+  "errors": []
+}
