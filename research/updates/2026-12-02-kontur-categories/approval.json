@@ -1,0 +1,9 @@
+{
+  "date": "2026-12-02",
+  "userRequest": "перенеси и блок с КЭП, который ранее был закрыт, открой его для просмотра на странице Контур",
+  "action": "Publish the existing Kontur KEP category module, preserving its source values and period methodology",
+  "sourceBranch": "MVP-v2",
+  "publicRepository": "Ligue-byte/kep-radar-site",
+  "gitlabRepository": "https://git.skbkontur.ru/kep-radar/kep-radar",
+  "gitlabStatus": "Awaiting API authentication"
+}

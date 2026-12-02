@@ -1,0 +1,12 @@
+{
+  "base": "https://ligue-byte.github.io/kep-radar-site/",
+  "visible": true,
+  "quarterGroups2026": 3,
+  "yearModePeriod": "Январь–октябрь 2026",
+  "individualsYtd": 872543,
+  "fnsYtd": 198752,
+  "download": true,
+  "yearChange": true,
+  "mobile": true,
+  "errors": []
+}

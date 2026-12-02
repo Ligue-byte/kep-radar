@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-02",
+  "action": "Opened Kontur KEP category block in the public build",
+  "publicUrl": "https://ligue-byte.github.io/kep-radar-site/#kontur",
+  "publicCommit": "79c96947a7beb9c5a003ff8824ebf5791a55929d",
+  "sourceBase": "728135c",
+  "publicationVerified": true,
+  "checks": {
+    "browser": true,
+    "quarters2026": 3,
+    "yearModePeriod": "Январь–октябрь 2026",
+    "octoberIndividuals": 90300,
+    "octoberFns": 15900,
+    "xlsxSheets": [
+      "По месяцам",
+      "По кварталам",
+      "По годам"
+    ],
+    "yearSelection": true,
+    "mobile": true,
+    "testsPassed": 41
+  },
+  "gitlab": {
+    "url": "https://git.skbkontur.ru/kep-radar/kep-radar",
+    "status": "Awaiting API authentication; source changes prepared"
+  }
+}
