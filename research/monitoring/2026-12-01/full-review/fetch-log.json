@@ -1,0 +1,22 @@
+[
+  {
+    "url": "https://astral.ru/products/astral-et/",
+    "error": "<urlopen error Tunnel connection failed: 403 Forbidden>"
+  },
+  {
+    "url": "https://astral.ru/products/kep-v-fns/",
+    "error": "<urlopen error Tunnel connection failed: 403 Forbidden>"
+  },
+  {
+    "url": "https://ca.kontur.ru/certificate/employees",
+    "error": "<urlopen error Tunnel connection failed: 403 Forbidden>"
+  },
+  {
+    "url": "https://api.uc-osnovanie.ru/api/tariffs",
+    "error": "<urlopen error Tunnel connection failed: 403 Forbidden>"
+  },
+  {
+    "url": "https://taxcom.ru/upload/price/price_77.pdf",
+    "error": "<urlopen error Tunnel connection failed: 403 Forbidden>"
+  }
+]

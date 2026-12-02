@@ -1,0 +1,167 @@
+{
+  "date": "2026-12-01",
+  "status": "На вычитке",
+  "currentLink": "https://docs.google.com/spreadsheets/d/1oa-QubX3hyzqpLXZiq3uiNLHn35OBPaO5c-piu8AQlo/edit#gid=1945117190&fvid=814538864",
+  "reportPath": "reviews/2026-12-01-all-pages.html",
+  "sourceRecord": "research/monitoring/2026-12-01/current-all-pages-review.json",
+  "items": [
+    {
+      "number": 1,
+      "id": "M3.1",
+      "version": "v1 · согласовано пользователем в F; содержание D сохранено",
+      "decision": "Согласовано",
+      "disposition": null,
+      "approvedForCurrentVersion": true
+    },
+    {
+      "number": 2,
+      "id": "ME-TBANK-2026-10",
+      "version": "v1 · согласовано пользователем в F после доработки",
+      "decision": "Согласовано",
+      "disposition": null,
+      "approvedForCurrentVersion": true
+    },
+    {
+      "number": 3,
+      "id": "ME-RPN-2026-12",
+      "version": "v2 · повторный комментарий обработан 01.12.2026; новая редакция на вычитке",
+      "decision": "Нужна доработка",
+      "disposition": "market-archive-only",
+      "approvedForCurrentVersion": false
+    },
+    {
+      "number": 4,
+      "id": "M3.2",
+      "version": "v1 · согласовано пользователем в F; содержание D сохранено",
+      "decision": "Согласовано",
+      "disposition": null,
+      "approvedForCurrentVersion": true
+    },
+    {
+      "number": 5,
+      "id": "K2",
+      "version": "v2 · авторская переработка по комментарию E; требуется согласование D",
+      "decision": "Согласовано с правками",
+      "disposition": null,
+      "approvedForCurrentVersion": false
+    },
+    {
+      "number": 6,
+      "id": "KE-HIDDEN-MCHD-2026-11",
+      "version": "v2 · повторный комментарий обработан 01.12.2026; новая редакция на вычитке",
+      "decision": "Нужна доработка",
+      "disposition": "player-event",
+      "approvedForCurrentVersion": false
+    },
+    {
+      "number": 7,
+      "id": "KE-GOSKEY-2026-11",
+      "version": "v2 · повторный комментарий обработан 01.12.2026; новая редакция на вычитке",
+      "decision": "Нужна доработка",
+      "disposition": "player-event",
+      "approvedForCurrentVersion": false
+    },
+    {
+      "number": 8,
+      "id": "M3.4",
+      "version": "v3 · переработано по комментарию E; требуется согласование D",
+      "decision": "Нужна доработка",
+      "disposition": null,
+      "approvedForCurrentVersion": false
+    },
+    {
+      "number": 9,
+      "id": "OE-TOP10-2026-10",
+      "version": "v1 · согласовано пользователем в F после доработки",
+      "decision": "Согласовано",
+      "disposition": null,
+      "approvedForCurrentVersion": true
+    },
+    {
+      "number": 10,
+      "id": "M3.3",
+      "version": "v1 · согласовано пользователем в F; содержание D сохранено",
+      "decision": "Согласовано",
+      "disposition": null,
+      "approvedForCurrentVersion": true
+    },
+    {
+      "number": 11,
+      "id": "T2",
+      "version": "v3 · повторный комментарий обработан 01.12.2026; новая редакция на вычитке",
+      "decision": "Нужна доработка",
+      "disposition": "research-only",
+      "approvedForCurrentVersion": false
+    },
+    {
+      "number": 12,
+      "id": "TE-ECMR-BY-2026-11",
+      "version": "v2 · повторный комментарий обработан 01.12.2026; новая редакция на вычитке",
+      "decision": "Нужна доработка",
+      "disposition": "research-only",
+      "approvedForCurrentVersion": false
+    },
+    {
+      "number": 13,
+      "id": "X3",
+      "version": "v2 · сокращено по общему комментарию; прежнее согласование v1 в F сохранено",
+      "decision": "Согласовано",
+      "disposition": null,
+      "approvedForCurrentVersion": false
+    },
+    {
+      "number": 14,
+      "id": "XE-PROMO-END-2026-11",
+      "version": "v2 · повторный комментарий обработан 01.12.2026; новая редакция на вычитке",
+      "decision": "Нужна доработка",
+      "disposition": "merge-into-X3",
+      "approvedForCurrentVersion": false
+    },
+    {
+      "number": 15,
+      "id": "A3",
+      "version": "v2 · уточнено по комментарию E; требуется согласование D",
+      "decision": "Нужна доработка",
+      "disposition": null,
+      "approvedForCurrentVersion": false
+    },
+    {
+      "number": 16,
+      "id": "AE-ATI-NFC-2026-11",
+      "version": "v2 · повторный комментарий обработан 01.12.2026; новая редакция на вычитке",
+      "decision": "Нужна доработка",
+      "disposition": "research-only",
+      "approvedForCurrentVersion": false
+    },
+    {
+      "number": 17,
+      "id": "C3",
+      "version": "v3 · согласовано пользователем в F после доработки",
+      "decision": "Согласовано",
+      "disposition": null,
+      "approvedForCurrentVersion": true
+    }
+  ],
+  "sourceCount": 28,
+  "mainPagesChanged": false,
+  "reviewPublication": {
+    "url": "https://ligue-byte.github.io/kep-radar-site/reviews/2026-12-01-all-pages.html",
+    "commit": "6d4288288554a1185fa952daf277b63d5fe180d0",
+    "httpStatus": 200,
+    "itemCount": 17,
+    "sha256": "ea74dc69d43d8a223c9c6169ddd41ca4719e776aac5b5ebe366bc1ec83132814",
+    "mainPagesChanged": false
+  },
+  "itemCount": 17,
+  "eventCardCount": 5,
+  "reviewPublicationPending": false,
+  "researchOnlyItems": [
+    11,
+    12,
+    16
+  ],
+  "mergedItems": {
+    "14": 13
+  },
+  "reviewRevision": "Повторные комментарии · 01.12.2026"
+}

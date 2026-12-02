@@ -1,0 +1,527 @@
+{
+  "date": "2026-12-02",
+  "authorization": "Теперь надо внести обновление папок в репозитории с учетом сегодняшних данных и выложить на сайт",
+  "sourceCommit": "87a4098961ba6c427a39cda0498d1324d2994da0",
+  "sourceBase": "42170cdaba33bd52c3a7e41e8e4e871ba86b8d3d",
+  "repository": "https://git.skbkontur.ru/kep-radar/kep-radar",
+  "targetBranch": "MVP-v2",
+  "gitlabBase": "7d8972c8d75b338ddace3d8c79eb6bae1bd958d6",
+  "approvals": [
+    "research/updates/2026-12-02/approval.json",
+    "research/updates/2026-12-02/approval-addendum.json",
+    "research/updates/2026-12-02-kontur-categories/approval.json"
+  ],
+  "validation": {
+    "syntax": true,
+    "testsPassed": 41,
+    "testsFailed": 0,
+    "buildPages": true
+  },
+  "files": [
+    {
+      "path": "PRODUCT_BRIEF.md",
+      "action": "update",
+      "bytes": 12782,
+      "gitBlob": "8cad460e2aa78473c0d1fef54f78aee335f61728",
+      "sha256": "cba5b8207df5a247e0ee7e234b022f866cd2b2f21e748d0705f185e64c3bfc4c"
+    },
+    {
+      "path": "dist/reviews/2026-12-01-all-pages.html",
+      "action": "create",
+      "bytes": 37349,
+      "gitBlob": "cadc21688290fa578cdce2faa976c976d38e37f1",
+      "sha256": "197dafc1d1737303db9c256ec7b6c5454ebabd2a6ae3a904bc74a3508e804991"
+    },
+    {
+      "path": "dist/src/data/comparison.js",
+      "action": "update",
+      "bytes": 18567,
+      "gitBlob": "15075d5db6390e32593d30cd778cda91efbe6496",
+      "sha256": "a92d817d2bfc97269ec21fc09b92fbced1512d68acc2c51d3748f2673c90403d"
+    },
+    {
+      "path": "dist/src/data/competitors.js",
+      "action": "update",
+      "bytes": 249728,
+      "gitBlob": "8d3f0fa296bd9a6995e98a0c3250da5092ebf5b2",
+      "sha256": "2326eb38483ad6273ce9dcb8c11e7db5da029708e4f5e3e5e6b09740fd2b409b"
+    },
+    {
+      "path": "dist/src/data/kontur.js",
+      "action": "update",
+      "bytes": 82065,
+      "gitBlob": "873f64128892f3e93b8ac2dfcb280d0b5232a17a",
+      "sha256": "e0288a28bbd17ada53fe2a41a8f8a4f94f2661b01a4e1c7a8771712cf440fc95"
+    },
+    {
+      "path": "dist/src/data/market-periods.js",
+      "action": "update",
+      "bytes": 106103,
+      "gitBlob": "819438c1c89328de8d93d26cc6ab56e7012b6165",
+      "sha256": "fd1869e6d14418b27a95ed44bbce350ad48df4da83b86798fce3019d320b0e32"
+    },
+    {
+      "path": "dist/src/data/market-signals.js",
+      "action": "update",
+      "bytes": 181334,
+      "gitBlob": "c551cc8bb26e8799ebadd371a6fb060179b45b8d",
+      "sha256": "d61e9dae9d67627c2fb5e816a1c896829bf7b52499a51ed49cd858334005ade7"
+    },
+    {
+      "path": "dist/src/data/market.js",
+      "action": "update",
+      "bytes": 36948,
+      "gitBlob": "a71cbc9d28295ebd0c1ba8909b01c8b7be9c2318",
+      "sha256": "59407d66b62cb136c4d4df273797bd9149ebfc86ccf8d532ad1c5f6512157ba0"
+    },
+    {
+      "path": "dist/src/main.js",
+      "action": "update",
+      "bytes": 131292,
+      "gitBlob": "47bf1460e626e42868325a865edcd57077c7200c",
+      "sha256": "e64ceeb96d34de144cfd35ccd384221dbd584512b711978d4e349b7d5ead2f4f"
+    },
+    {
+      "path": "dist/src/styles.css",
+      "action": "update",
+      "bytes": 112843,
+      "gitBlob": "3f48fa630c85bb65d7f4a40b140e9355b014a3b8",
+      "sha256": "1b5321f2a594965bccdc64fcc468f182c23fe7fbe49b7e391005a667dc8d0871"
+    },
+    {
+      "path": "docs/COMPETITOR_PAGE_METHOD.md",
+      "action": "update",
+      "bytes": 281614,
+      "gitBlob": "79a8819aa92acc6049187e0110bbcf5fbe2acc9e",
+      "sha256": "d86eb06364658298b4dd29c0e2ded925769b4c4ee61cd62b3b5555c444f471b8"
+    },
+    {
+      "path": "docs/UPDATE_REVIEW_PROCESS.md",
+      "action": "update",
+      "bytes": 23256,
+      "gitBlob": "fe62ca51ce44ff568526ece3d924602d00bf1d2d",
+      "sha256": "b7142ea9265f22f6207992d33b57560c74439f489604864d82dd3428599effd4"
+    },
+    {
+      "path": "research/market/kep-observations-2026-12-02.json",
+      "action": "create",
+      "bytes": 90177,
+      "gitBlob": "d651c0934a81f85252c503234e0b64d3646dc4e7",
+      "sha256": "b5a3e719a738c20d66a769b8993919d90093d3433e67dfe728b56c5398819d06"
+    },
+    {
+      "path": "research/market/kep-working-period-selection-2026-12-02.json",
+      "action": "create",
+      "bytes": 14340,
+      "gitBlob": "f3e68ac7d33e33f51aa64754f31f5c4c3673b025",
+      "sha256": "196a027d198274db0e892b16c85160dd0b8b0fe10e91c56ebd829e6b16b1d417"
+    },
+    {
+      "path": "research/market/signals/registry-2026-12-02-approved.json",
+      "action": "create",
+      "bytes": 181189,
+      "gitBlob": "1a5aa59f08c7263273983f4e641d2d7b4f17f233",
+      "sha256": "efde007a5dcc894bcd0028339566e5d7881ce677634cdf9ab5f61e4d26306803"
+    },
+    {
+      "path": "research/market/source-images/ep_uc-5838.jpg",
+      "action": "create",
+      "bytes": 166338,
+      "gitBlob": "06a447b447eb28ed55de38c3959a82710c77da1a",
+      "sha256": "7edfa91813e30f3da2baf3e9d988e2b5d886022d6b27c71a89dcaa62715f39a4"
+    },
+    {
+      "path": "research/monitoring/2026-12-01/candidate.json",
+      "action": "create",
+      "bytes": 15367,
+      "gitBlob": "f75f936b0da1981868bebf110d57427b7d8baadc",
+      "sha256": "345b36c576fc705eb544f33f3af3a86a3d2066063629e63fd9b85f891d89f4e6"
+    },
+    {
+      "path": "research/updates/2026-12-02-kontur-categories/approval.json",
+      "action": "create",
+      "bytes": 529,
+      "gitBlob": "01c85ad77fa0c14f9a6926315de60c1e1ef0f6fc",
+      "sha256": "e931b30c41817ce283b6d4e3881087ded138a489b920ba97548aabf653c9d50a"
+    },
+    {
+      "path": "research/updates/2026-12-02-kontur-categories/browser-verification.json",
+      "action": "create",
+      "bytes": 287,
+      "gitBlob": "8c219c1c4c93d50706ae0e938484f3446a872f67",
+      "sha256": "3cdf64f6b9d588f20107f1e37fb4742975ddabfe561870b0e02bc755555c877b"
+    },
+    {
+      "path": "research/updates/2026-12-02-kontur-categories/kontur-categories.xlsx",
+      "action": "create",
+      "bytes": 25777,
+      "gitBlob": "86ab2d14ce4b28062cd58cac0dec04d9e11c1110",
+      "sha256": "1eee1e5bdbe6376f00a165a4bb5ce996508999d8203e257caa48409c23498292"
+    },
+    {
+      "path": "research/updates/2026-12-02-kontur-categories/public-block-desktop.png",
+      "action": "create",
+      "bytes": 36240,
+      "gitBlob": "a8a088c3eeec3de3e037193ceb6c850539d6e606",
+      "sha256": "2d75826a0d2b7f8f4ec88c4cb57df6f327f983b7883179652799914f1a249e39"
+    },
+    {
+      "path": "research/updates/2026-12-02-kontur-categories/public-block-mobile.png",
+      "action": "create",
+      "bytes": 37657,
+      "gitBlob": "458591ce3ad4894213398552b9f5dff548280ef4",
+      "sha256": "991051e4325dbe7a4124703c7f76d756a660d09a8eb371a1ca0dd418684f59f7"
+    },
+    {
+      "path": "research/updates/2026-12-02-kontur-categories/release.json",
+      "action": "create",
+      "bytes": 795,
+      "gitBlob": "24429e166c5db6bfe151a8423099f5193c158a7d",
+      "sha256": "0aa98706085561f744e7290f22d71fc3919108688bb5d07eee5109760953b19c"
+    },
+    {
+      "path": "research/updates/2026-12-02-kontur-categories/verify.mjs",
+      "action": "create",
+      "bytes": 2540,
+      "gitBlob": "bf0f2a729dd188c3af591259bf2d101a44945d92",
+      "sha256": "3f41585862df396d24543eec3e3f7f4dfb6df72c3d2fd4519afb65b012de0e8a"
+    },
+    {
+      "path": "research/updates/2026-12-02/applied-items.json",
+      "action": "create",
+      "bytes": 575,
+      "gitBlob": "36daf0b65b6393983f5e97333f1d139b68897016",
+      "sha256": "fd308f9e3a9d1989079b6e58f60509dd4fff44f930f6e72f10274ed509744539"
+    },
+    {
+      "path": "research/updates/2026-12-02/apply-addendum.mjs",
+      "action": "create",
+      "bytes": 4401,
+      "gitBlob": "3f5f3f17078238c474464714394d1c0d15f998f0",
+      "sha256": "f286f5713db5e5cb1022cd5d5ab63ae6f9d8832dc2d2b72a7b7e88a589417ddf"
+    },
+    {
+      "path": "research/updates/2026-12-02/apply.mjs",
+      "action": "create",
+      "bytes": 17268,
+      "gitBlob": "a609083eff69d59f5b7ea092407897bf2dd4eda9",
+      "sha256": "fb12022eca8e16355daa932140acef6d482184df88149225c7e126674afcdfeb"
+    },
+    {
+      "path": "research/updates/2026-12-02/approval-addendum.json",
+      "action": "create",
+      "bytes": 2414,
+      "gitBlob": "2bed7cd82a52bf820aa9b5e1376049e5a8c69e5d",
+      "sha256": "b169800963971917fc8fb7f14b235088efa4cd0f2af801011fd67ef58b307723"
+    },
+    {
+      "path": "research/updates/2026-12-02/approval.json",
+      "action": "create",
+      "bytes": 42500,
+      "gitBlob": "c0529f1ba481967d9fe45d6e9f617026bd3620b6",
+      "sha256": "1c12bee0d820bd0614a08953d2a9c755603807512a2f406a3257a74364a1c74d"
+    },
+    {
+      "path": "research/updates/2026-12-02/browser-checks.json",
+      "action": "create",
+      "bytes": 3567,
+      "gitBlob": "a59332abe0c0ccdf1191c1474506e31e94e682b1",
+      "sha256": "324ae6bee30ca319acf2bb70b8571f7d0157f34f6f0697d43f5b677928215ede"
+    },
+    {
+      "path": "research/updates/2026-12-02/browser-interactions.json",
+      "action": "create",
+      "bytes": 1396,
+      "gitBlob": "db838a65ba86c0147383cc4e583fc4c4e3555e9f",
+      "sha256": "bef88b849c1ef51541520fa0a0cf1da8a8526f3069acc1993791c554d63b62a2"
+    },
+    {
+      "path": "research/updates/2026-12-02/browser-interactions.mjs",
+      "action": "create",
+      "bytes": 2368,
+      "gitBlob": "702db98c8c6e579cc6a155d14501385750e05a85",
+      "sha256": "08db9cbda9087d5d47f5919bfa74b98c32d675a2b64aa638817478aabdfa8317"
+    },
+    {
+      "path": "research/updates/2026-12-02/browser-qa.mjs",
+      "action": "create",
+      "bytes": 3236,
+      "gitBlob": "414e7c345f5d82111e3f56b391ffea0595555e22",
+      "sha256": "961c9d08956bf57cf6cee480edd9e02eca313ba077f61287c06dca365e1d3be9"
+    },
+    {
+      "path": "research/updates/2026-12-02/comparison-desktop.png",
+      "action": "create",
+      "bytes": 421661,
+      "gitBlob": "19cf21ee9fb51eb96a7614eeb4c51a41c29043a9",
+      "sha256": "bbd0b2f3b33cc34694ddc14a7c930ff6cf0f249135ef851be84614f10f5c5de5"
+    },
+    {
+      "path": "research/updates/2026-12-02/comparison-top.png",
+      "action": "create",
+      "bytes": 74929,
+      "gitBlob": "1a6e9fc501ca4707583df3e9fb42762ac8a20cf7",
+      "sha256": "84aa087395af09f0eeb0096c70f23f11b39e6b82dbc1f32942a4c80491bf9fbf"
+    },
+    {
+      "path": "research/updates/2026-12-02/fix-and-verify.mjs",
+      "action": "create",
+      "bytes": 6883,
+      "gitBlob": "a0fddf6d9a6368cc5f117ec0737812b4226e5139",
+      "sha256": "837607f17989e42f304b6cf7f4b97bb98f92519b2dfcbaa92b44b8cd689d4d4e"
+    },
+    {
+      "path": "research/updates/2026-12-02/kontur-desktop.png",
+      "action": "create",
+      "bytes": 753599,
+      "gitBlob": "5be330abedaf1f089a7551b6c6484b5baa84841b",
+      "sha256": "26684401d58d0867b6dacf5217a43848de7e9722fab37bec48bbb3979f29837c"
+    },
+    {
+      "path": "research/updates/2026-12-02/kontur-market.png",
+      "action": "create",
+      "bytes": 78750,
+      "gitBlob": "782aabb8d6b4894a617a840e87461c10b36f6f41",
+      "sha256": "cf66fe41bbd6d7936d6e02cdf1270c17c29e2ce0c9033423cd3536ecc415a880"
+    },
+    {
+      "path": "research/updates/2026-12-02/live-browser.json",
+      "action": "create",
+      "bytes": 1190,
+      "gitBlob": "5f6505da1f92df9f0b0039651dafecb53a030d9f",
+      "sha256": "18d284fa7cbc744dccd7bf195afae624428a1b5e838ca6cca0d21bc5965b0c9b"
+    },
+    {
+      "path": "research/updates/2026-12-02/live-browser.mjs",
+      "action": "create",
+      "bytes": 2554,
+      "gitBlob": "57651904efd1bd10662253ce6bf69debe37b1610",
+      "sha256": "8c2be3dc1b7db5d16696d6a946e31d41851c590c3ace93880802082da2a329b1"
+    },
+    {
+      "path": "research/updates/2026-12-02/live-verification.json",
+      "action": "create",
+      "bytes": 1764,
+      "gitBlob": "0a08fdddd15dcd821859b2281752d200e4334d89",
+      "sha256": "026c499ce9b5b7082f96dcf4b96261d8145078c2db5df159d6fdaa90bf38bc51"
+    },
+    {
+      "path": "research/updates/2026-12-02/prepare-release.mjs",
+      "action": "create",
+      "bytes": 5321,
+      "gitBlob": "397656931e0619cced532cd353d1c5fcddd8e516",
+      "sha256": "2939e24cc1ec1157e2a209df9cf7134d2bb2f998460664e61cb775d8aec8187f"
+    },
+    {
+      "path": "research/updates/2026-12-02/public-manifest.json",
+      "action": "create",
+      "bytes": 2273,
+      "gitBlob": "85f69aad57746e2f0a07577480cc2aaeeaaa6d91",
+      "sha256": "9f35e3f12819c92e18016b4b8f793a50e505d2ef5989aeb8fd9f2ac7eff47efe"
+    },
+    {
+      "path": "research/updates/2026-12-02/release.json",
+      "action": "create",
+      "bytes": 2089,
+      "gitBlob": "b3d9230e12609dd9967248ad9b22dedd8e93d6f8",
+      "sha256": "45a9abb3d381f6b9adccee48aede1c52b8799267f57e88c0505d929732d9421e"
+    },
+    {
+      "path": "research/updates/2026-12-02/remote-diff.json",
+      "action": "create",
+      "bytes": 1240,
+      "gitBlob": "d5c231573d5c5b002d575d04ec3fbe38158dc586",
+      "sha256": "1dea7ddb87a748f697d5c72595b7495209cd3185cbc589be3c4ea3bbce0d7161"
+    },
+    {
+      "path": "research/updates/2026-12-02/remote-diff.py",
+      "action": "create",
+      "bytes": 876,
+      "gitBlob": "56ce3d63aa0c136b2ea721f68df62cebbd802937",
+      "sha256": "a57710358d84efbecf9b243296a3d2a9046d919c09fbcbc0795cb957f804a3b0"
+    },
+    {
+      "path": "research/updates/2026-12-02/review-current.json",
+      "action": "create",
+      "bytes": 37310,
+      "gitBlob": "0f80f2ff6befca6b800ab1ba04515bdcc45c4b12",
+      "sha256": "bf21c2e55cccf26c7f8c2d742e3a92e2eb21f5fcea8789039d2717be1a253e09"
+    },
+    {
+      "path": "research/updates/2026-12-02/verify-live.py",
+      "action": "create",
+      "bytes": 1293,
+      "gitBlob": "e3edad31b2c8f3f5768e6baa79237955b241a353",
+      "sha256": "26c6800e3188cf4ec5e51ba4477a168b35f47d54fca584409ca8b250e7bab538"
+    },
+    {
+      "path": "reviews/2026-12-01-all-pages.html",
+      "action": "create",
+      "bytes": 37349,
+      "gitBlob": "cadc21688290fa578cdce2faa976c976d38e37f1",
+      "sha256": "197dafc1d1737303db9c256ec7b6c5454ebabd2a6ae3a904bc74a3508e804991"
+    },
+    {
+      "path": "scripts/build-market-periods-data.mjs",
+      "action": "update",
+      "bytes": 1433,
+      "gitBlob": "5f3503ea8d0d822888c564a8670fba4ac5f43363",
+      "sha256": "3d755b94e75c5063f8b1397b000aaa1c5ebf7f6566f3fc5900e0aeb0a2d9ebac"
+    },
+    {
+      "path": "scripts/build-market-signals-data.mjs",
+      "action": "update",
+      "bytes": 2059,
+      "gitBlob": "f35b2bf86c552db304bddc659aa957c9eb4aac1a",
+      "sha256": "2541b67bf6a26aa0979173c0827dc94d71324023c08029fa285dc1a7c8c5a028"
+    },
+    {
+      "path": "scripts/build-pages.mjs",
+      "action": "update",
+      "bytes": 462,
+      "gitBlob": "ef0c8485f2b00ea7bcc86ffea9753189f3fc6b7c",
+      "sha256": "0f5ef1161abed6ebcb0b20f6215f9688f4fab577a8204912061eed90e47d5c3d"
+    },
+    {
+      "path": "scripts/update-market-kep-overview.mjs",
+      "action": "update",
+      "bytes": 7132,
+      "gitBlob": "f82f4baa2444a5d306ce73b9cc613a3bfb9a0b1b",
+      "sha256": "ed796b237673579bce27b17c6847b3e4af4f37df5f535da749100dcf33cb0fd1"
+    },
+    {
+      "path": "src/data/comparison.js",
+      "action": "update",
+      "bytes": 18567,
+      "gitBlob": "15075d5db6390e32593d30cd778cda91efbe6496",
+      "sha256": "a92d817d2bfc97269ec21fc09b92fbced1512d68acc2c51d3748f2673c90403d"
+    },
+    {
+      "path": "src/data/competitors.js",
+      "action": "update",
+      "bytes": 249728,
+      "gitBlob": "8d3f0fa296bd9a6995e98a0c3250da5092ebf5b2",
+      "sha256": "2326eb38483ad6273ce9dcb8c11e7db5da029708e4f5e3e5e6b09740fd2b409b"
+    },
+    {
+      "path": "src/data/kontur.js",
+      "action": "update",
+      "bytes": 82065,
+      "gitBlob": "873f64128892f3e93b8ac2dfcb280d0b5232a17a",
+      "sha256": "e0288a28bbd17ada53fe2a41a8f8a4f94f2661b01a4e1c7a8771712cf440fc95"
+    },
+    {
+      "path": "src/data/market-periods.js",
+      "action": "update",
+      "bytes": 106103,
+      "gitBlob": "819438c1c89328de8d93d26cc6ab56e7012b6165",
+      "sha256": "fd1869e6d14418b27a95ed44bbce350ad48df4da83b86798fce3019d320b0e32"
+    },
+    {
+      "path": "src/data/market-signals.js",
+      "action": "update",
+      "bytes": 181334,
+      "gitBlob": "c551cc8bb26e8799ebadd371a6fb060179b45b8d",
+      "sha256": "d61e9dae9d67627c2fb5e816a1c896829bf7b52499a51ed49cd858334005ade7"
+    },
+    {
+      "path": "src/data/market.js",
+      "action": "update",
+      "bytes": 36948,
+      "gitBlob": "a71cbc9d28295ebd0c1ba8909b01c8b7be9c2318",
+      "sha256": "59407d66b62cb136c4d4df273797bd9149ebfc86ccf8d532ad1c5f6512157ba0"
+    },
+    {
+      "path": "src/main.js",
+      "action": "update",
+      "bytes": 131292,
+      "gitBlob": "47bf1460e626e42868325a865edcd57077c7200c",
+      "sha256": "e64ceeb96d34de144cfd35ccd384221dbd584512b711978d4e349b7d5ead2f4f"
+    },
+    {
+      "path": "src/styles.css",
+      "action": "update",
+      "bytes": 112843,
+      "gitBlob": "3f48fa630c85bb65d7f4a40b140e9355b014a3b8",
+      "sha256": "1b5321f2a594965bccdc64fcc468f182c23fe7fbe49b7e391005a667dc8d0871"
+    },
+    {
+      "path": "tests/competitor-growth.test.mjs",
+      "action": "update",
+      "bytes": 2058,
+      "gitBlob": "a4b6e418ff25c963c300820b3b69d6bde5d3b980",
+      "sha256": "f18435b935fafa76e81786ed282fafae45e1137ad3e786f9dc600efbdf1e0392"
+    },
+    {
+      "path": "tests/market-periods.test.mjs",
+      "action": "update",
+      "bytes": 8543,
+      "gitBlob": "2a821a754d46b455158dfa3990cadc6bea0e0f56",
+      "sha256": "cb289951c3c7abf17760a33a023e231b3eaf1e03f48cc529378ead7293ab3e67"
+    },
+    {
+      "path": "tests/market-signals.test.mjs",
+      "action": "update",
+      "bytes": 8955,
+      "gitBlob": "4e4678d87f71b236cd42f5ee8f60f139edd73470",
+      "sha256": "3277893b46c8c9aca56b41b73cdf107f12c25bf7b62b10cc66bd1f9a7d4779ee"
+    },
+    {
+      "path": "tests/product-title-info.test.mjs",
+      "action": "create",
+      "bytes": 1005,
+      "gitBlob": "44bf906aeb2964632f0e730ae5098f2c2dbe20f0",
+      "sha256": "36c84f2215cc78ef54d33c0becc480ed4bf2687f1e4cd892c441958ab8554657"
+    },
+    {
+      "path": "Рынок УЦ — просмотр.html",
+      "action": "update",
+      "bytes": 1217213,
+      "gitBlob": "9f0c03262e4738c5ce1e36e3721d3a40c725cac8",
+      "sha256": "ac70a052d0edae09437a5f9b84baeef80922ba49b52c985affc567b8f2f635cf"
+    },
+    {
+      "path": "Сравнение УЦ — просмотр.html",
+      "action": "update",
+      "bytes": 1217290,
+      "gitBlob": "a74497b6830033ab41fce181df9b5aef52ca9e16",
+      "sha256": "228abddc640e57e1a62c306d3e44cc9f06c94c1df560e1412eaf823e3e452859"
+    },
+    {
+      "path": "УЦ Калуга Астрал — просмотр.html",
+      "action": "update",
+      "bytes": 1041788,
+      "gitBlob": "2c675c0c5ae9f360eeb7468e2f5c1cab68df500b",
+      "sha256": "644cdadd5d198b16f286b58868c515bb45c157f322ad91bea2bf347630074107"
+    },
+    {
+      "path": "УЦ Контур — просмотр.html",
+      "action": "update",
+      "bytes": 1014903,
+      "gitBlob": "7c9690e799374035c52fe713ef8e9120c8fda5db",
+      "sha256": "45f960d62160419b1164060843a114b0c5de566249413be303fec23831fa6381"
+    },
+    {
+      "path": "УЦ Основание — просмотр.html",
+      "action": "update",
+      "bytes": 1001303,
+      "gitBlob": "ed0d8f4b893414661cfaceff72eb0b437d453e71",
+      "sha256": "66ce544f864460b572311da1df62e10408482480f675cf0284acf2d933a72aa9"
+    },
+    {
+      "path": "УЦ Такском — просмотр.html",
+      "action": "update",
+      "bytes": 1104282,
+      "gitBlob": "a59c5f9c8cbc0d2c6f66e878cb1833106f6f7ff3",
+      "sha256": "226c0dfcabb53762f64868c0c1bf88ed41da5dba0ccd7757b7cc632ffa0a1b5a"
+    },
+    {
+      "path": "УЦ Тензор — просмотр.html",
+      "action": "update",
+      "bytes": 1038061,
+      "gitBlob": "d423b05ad46d2cad89bd6c0f89ed0bb92f04803a",
+      "sha256": "5c0de500f12f2d0b791ebfd6d655858a1ebb82a2d1ea7d03ed17e2bfd5cddbc7"
+    }
+  ],
+  "publicationStatus": "Prepared; publication not yet verified"
+}

@@ -1,0 +1,110 @@
+{
+  "rows": 17,
+  "oldHiddenByCurrentFilter": 26,
+  "currentPeriodRows": 17,
+  "commentsPreserved": true,
+  "historyPreserved": true,
+  "textsMatch": true,
+  "newDecisionCellsBlank": true,
+  "decisionValidation": true,
+  "currentNumbered": true,
+  "idsUnique": true,
+  "explicitRowHeights": [
+    {
+      "row": 32,
+      "height": 396,
+      "lines": 21
+    },
+    {
+      "row": 33,
+      "height": 180,
+      "lines": 9
+    },
+    {
+      "row": 34,
+      "height": 198,
+      "lines": 10
+    },
+    {
+      "row": 35,
+      "height": 252,
+      "lines": 13
+    },
+    {
+      "row": 36,
+      "height": 252,
+      "lines": 13
+    },
+    {
+      "row": 37,
+      "height": 216,
+      "lines": 11
+    },
+    {
+      "row": 38,
+      "height": 198,
+      "lines": 10
+    },
+    {
+      "row": 39,
+      "height": 252,
+      "lines": 13
+    },
+    {
+      "row": 40,
+      "height": 162,
+      "lines": 8
+    },
+    {
+      "row": 41,
+      "height": 234,
+      "lines": 12
+    },
+    {
+      "row": 42,
+      "height": 252,
+      "lines": 13
+    },
+    {
+      "row": 43,
+      "height": 198,
+      "lines": 10
+    },
+    {
+      "row": 44,
+      "height": 144,
+      "lines": 7
+    },
+    {
+      "row": 45,
+      "height": 198,
+      "lines": 10
+    },
+    {
+      "row": 46,
+      "height": 96,
+      "lines": 4
+    },
+    {
+      "row": 47,
+      "height": 216,
+      "lines": 11
+    },
+    {
+      "row": 48,
+      "height": 198,
+      "lines": 10
+    }
+  ],
+  "visualVerification": "Verified native values, links, validation, filter views and explicit dimensions. Inspected final XLSX export previews for current rows and seven-page coverage; checked Google-native blanks separately from a renderer shared-string issue.",
+  "htmlQA": {
+    "desktop": 1440,
+    "mobile": 390,
+    "items": 17,
+    "pages": 7,
+    "sources": 27,
+    "noOverflow": true
+  },
+  "publicReviewCommit": "4858dd5f90cf0d7aa5ec9114d6329f928c45147c",
+  "mainPagesChanged": false
+}

@@ -1,0 +1,15 @@
+{
+  "date": "2026-11-30",
+  "automationId": "radar",
+  "status": "ACTIVE",
+  "dayOfMonth": 12,
+  "localTime": "10:00",
+  "timezone": "Europe/Moscow",
+  "nextPlannedDate": "2026-12-12",
+  "userRequest": "Давай изменим даты и время обхода. Пусть это будет 12 число каждого месяца.",
+  "timeSelection": "Прямое уточнение пользователя: 10 по Москве, это важно.",
+  "mainPagesChanged": false,
+  "reviewProcess": "docs/UPDATE_REVIEW_PROCESS.md",
+  "executionLocalTime": "12:00",
+  "executionTimezone": "Asia/Yekaterinburg"
+}
