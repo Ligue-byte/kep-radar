@@ -1,0 +1,128 @@
+{
+  "workbook": "C:\\Users\\ligue\\Documents\\GitHub\\kep-radar\\outputs\\radar-kep-20261202\\\u0420\u044b\u043d\u043e\u043a \u041a\u042d\u041f \u2014 \u0438\u0441\u0445\u043e\u0434\u043d\u044b\u0435 \u0434\u0430\u043d\u043d\u044b\u0435 \u0438 \u0440\u0430\u0441\u0447\u0451\u0442\u044b.xlsx",
+  "expected": "Helvetica Neue",
+  "pass": true,
+  "checked": {
+    "titleRanges": 6,
+    "theme": 2,
+    "normal": 1,
+    "worksheets": 6,
+    "cells": 6602,
+    "ordinaryTableRows": 3
+  },
+  "titleRanges": {
+    "\u0418\u0442\u043e\u0433\u0438!B2:I2": {
+      "expectedColumns": 8,
+      "missing": [],
+      "extendsTo": []
+    },
+    "\u0420\u0435\u0439\u0442\u0438\u043d\u0433 \u0423\u0426!B2:O2": {
+      "expectedColumns": 14,
+      "missing": [],
+      "extendsTo": []
+    },
+    "\u0420\u0430\u0441\u0447\u0451\u0442\u044b!B2:AG2": {
+      "expectedColumns": 32,
+      "missing": [],
+      "extendsTo": []
+    },
+    "\u0418\u0441\u0445\u043e\u0434\u043d\u044b\u0435 \u043f\u0435\u0440\u0438\u043e\u0434\u044b!B2:O2": {
+      "expectedColumns": 14,
+      "missing": [],
+      "extendsTo": []
+    },
+    "\u0418\u0441\u0445\u043e\u0434\u043d\u044b\u0435 \u0423\u0426!B2:M2": {
+      "expectedColumns": 12,
+      "missing": [],
+      "extendsTo": []
+    },
+    "\u0418\u0441\u0442\u043e\u0447\u043d\u0438\u043a\u0438!B2:H2": {
+      "expectedColumns": 7,
+      "missing": [],
+      "extendsTo": []
+    }
+  },
+  "gutters": {
+    "\u0418\u0442\u043e\u0433\u0438": {
+      "A": {
+        "storedWidth": "2.83203125",
+        "excelWidth": 2.0,
+        "hidden": false
+      }
+    },
+    "\u0420\u0435\u0439\u0442\u0438\u043d\u0433 \u0423\u0426": {
+      "A": {
+        "storedWidth": "2.83203125",
+        "excelWidth": 2.0,
+        "hidden": false
+      }
+    },
+    "\u0420\u0430\u0441\u0447\u0451\u0442\u044b": {
+      "A": {
+        "storedWidth": "2.83203125",
+        "excelWidth": 2.0,
+        "hidden": false
+      }
+    },
+    "\u0418\u0441\u0445\u043e\u0434\u043d\u044b\u0435 \u043f\u0435\u0440\u0438\u043e\u0434\u044b": {
+      "A": {
+        "storedWidth": "2.83203125",
+        "excelWidth": 2.0,
+        "hidden": false
+      }
+    },
+    "\u0418\u0441\u0445\u043e\u0434\u043d\u044b\u0435 \u0423\u0426": {
+      "A": {
+        "storedWidth": "2.83203125",
+        "excelWidth": 2.0,
+        "hidden": false
+      }
+    },
+    "\u0418\u0441\u0442\u043e\u0447\u043d\u0438\u043a\u0438": {
+      "A": {
+        "storedWidth": "2.83203125",
+        "excelWidth": 2.0,
+        "hidden": false
+      }
+    }
+  },
+  "resultBodies": {
+    "\u0418\u0442\u043e\u0433\u0438!C8:I12": 35,
+    "\u0420\u0435\u0439\u0442\u0438\u043d\u0433 \u0423\u0426!C8:M18": 112
+  },
+  "periodHeaders": {},
+  "supportingLabels": {},
+  "neutralHeaders": [
+    "\u0418\u0441\u0442\u043e\u0447\u043d\u0438\u043a\u0438!B15:F15",
+    "\u0418\u0441\u0445\u043e\u0434\u043d\u044b\u0435 \u0423\u0426!B7:M7",
+    "\u0418\u0441\u0445\u043e\u0434\u043d\u044b\u0435 \u043f\u0435\u0440\u0438\u043e\u0434\u044b!B7:N7",
+    "\u0418\u0442\u043e\u0433\u0438!B7:I7",
+    "\u0420\u0430\u0441\u0447\u0451\u0442\u044b!B7:AF7",
+    "\u0420\u0435\u0439\u0442\u0438\u043d\u0433 \u0423\u0426!B7:O7"
+  ],
+  "centerValues": {},
+  "authoredProse": {},
+  "stackedText": {},
+  "decisionFontSizes": {
+    "\u0418\u0442\u043e\u0433\u0438": {
+      "bodySizePt": 10,
+      "checkedCells": 52
+    },
+    "\u0420\u0435\u0439\u0442\u0438\u043d\u0433 \u0423\u0426": {
+      "bodySizePt": 10,
+      "checkedCells": 115
+    },
+    "\u0418\u0441\u0442\u043e\u0447\u043d\u0438\u043a\u0438": {
+      "bodySizePt": 10,
+      "checkedCells": 0
+    }
+  },
+  "violations": {},
+  "examples": {},
+  "coverGeometry": {},
+  "scope": "Saved Latin typography on worksheet cells and standard charts. Title spans are caller-specified; immediate neighbors are checked. Rendering, installed fonts, external templates and non-Latin fallback are outside this check.",
+  "printLayout": {
+    "pass": true,
+    "mismatchedParts": []
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "inputPeriods": 39,
+  "rawUCRows": 380,
+  "derivedPeriods": 12,
+  "rawUcSum": 200251000,
+  "filename": "Рынок КЭП — исходные данные и расчёты.xlsx",
+  "comparisonStart": 64,
+  "compFirst": 66,
+  "special": 73,
+  "currentRaw": 45,
+  "rankOsRow": 16,
+  "summary": 14900000,
+  "tests": [
+    "Source change flows to calculations and output",
+    "Zero denominator is n.a.",
+    "Missing market remains unavailable",
+    "Independent 2025 baseline unchanged",
+    "Osnovanie 2026 remains missing"
+  ],
+  "savedVerification": true,
+  "nativeHyperlinks": 440,
+  "sheets": [
+    "Итоги",
+    "Рейтинг УЦ",
+    "Расчёты",
+    "Исходные периоды",
+    "Исходные УЦ",
+    "Источники"
+  ],
+  "cachedFormulaErrors": [],
+  "bytes": 77806
+}
