@@ -2,6 +2,131 @@
   "version": 1,
   "periods": [
     {
+      "id": "2026-11",
+      "periodStart": "2026-01-01",
+      "periodEnd": "2026-11-30",
+      "href": "publications/2026-11/index.html",
+      "previewHref": "outputs/period-previews/2026-11.html",
+      "commit": null,
+      "sourceCommit": "5e7327a221d544c790e4ace6d5fb0018095b0f61",
+      "publishedAt": "2026-12-10T17:45:16.605Z",
+      "publicationStatus": "prepared",
+      "files": [
+        {
+          "path": "src/assets/competitors/astral.png",
+          "sha256": "7724f4336d6d501d8541160af3b03daffbc926551ef9a47ca6577797806948ed"
+        },
+        {
+          "path": "src/assets/competitors/kontur.png",
+          "sha256": "7a39240efbd3003a8b1fa91bb0c006ed3ce0c2783bb464888c498984d767ee58"
+        },
+        {
+          "path": "src/assets/competitors/kontur.svg",
+          "sha256": "e8969d5bd9fdb5c99135162d454f80293bc18df0f6dc28308e67466b5b841ae9"
+        },
+        {
+          "path": "src/assets/competitors/osnovanie-normalized.png",
+          "sha256": "fcd88eb4214f06ed3f8d1d3453b3cbf35dca0c180b78f37f0b9eef71827c554c"
+        },
+        {
+          "path": "src/assets/competitors/osnovanie.png",
+          "sha256": "356bbb303ea50d64ca9c50cdd127431d93148cd903b88148b3cb3277cb5e7425"
+        },
+        {
+          "path": "src/assets/competitors/taxcom.png",
+          "sha256": "da9e9375adb3f24f11dd362d216b3435f5687c91d14608ef1d8f30e2bef1cfc5"
+        },
+        {
+          "path": "src/assets/competitors/tenzor-normalized.png",
+          "sha256": "7c09cf51a4f6ae0bc7d7c7354bedccb4c411bc1c1919f6bf6a022302a2cc584d"
+        },
+        {
+          "path": "src/assets/competitors/tenzor.png",
+          "sha256": "3c03231aa6bb96dcbd20f1463a344dd43cdac59fb0d132a55c58eb611e9dff1f"
+        },
+        {
+          "path": "src/competitor-events.js",
+          "sha256": "0f22eee337fd7dc05164442ff57a993ced24fea98e0b93494ce9cf0c57257ef1"
+        },
+        {
+          "path": "src/data/comparison.js",
+          "sha256": "8bf6ed47d3f1dbe4b0dd716e1cfd273c163b44050ce80e58e41b7deb69ef66df"
+        },
+        {
+          "path": "src/data/competitors.js",
+          "sha256": "6a0df5a3e7d7523c3aaf5f7d56bf6710ecc73e2e574731a42a5eeae3e7f15652"
+        },
+        {
+          "path": "src/data/kontur.js",
+          "sha256": "a4331405625ac117f0730debcddeada09b3cc6f0d96b4d8c7f2b6059885b65a2"
+        },
+        {
+          "path": "src/data/market-mchd.js",
+          "sha256": "efa0369ed30fe9225111efa1ed36c319ff98c30fa0766663579c78dfba256658"
+        },
+        {
+          "path": "src/data/market-periods.js",
+          "sha256": "16ebc1deeff29ddfec3a44a58b63be7bc25be9854e56c7aff5339afc99d763fc"
+        },
+        {
+          "path": "src/data/market-review-notes.js",
+          "sha256": "cb58ecd2f38811cc5b7d3ade0737221e9d0c03ab9f460f5549c1715a5e53c9fd"
+        },
+        {
+          "path": "src/data/market-signals.js",
+          "sha256": "726526a829855a384ae27b0961905741474311d28e577e43ebebc4df0427a23a"
+        },
+        {
+          "path": "src/data/market.js",
+          "sha256": "0ecddd00fd13908a3ae3cf34153cd1b81dcd3cf00a8762c2063e34440e5113ba"
+        },
+        {
+          "path": "src/main.js",
+          "sha256": "8e1097e98614f12496c8c0605b27fa0df333032f9e5ab6712358d0632d60a41c"
+        },
+        {
+          "path": "src/market-mchd.js",
+          "sha256": "b134b3a4c81b2ccf21d9f46544f2a99c220036d2bba43abc1edf0df4756bd572"
+        },
+        {
+          "path": "src/market-periods.js",
+          "sha256": "e479c37a586aac7e418991ca59a4ce69fad6abe35d30b6d5df943a5461af69a0"
+        },
+        {
+          "path": "src/market-signals.js",
+          "sha256": "54c8d6f1ca0417f92064b04e2efe678425c45b831b0fa46c8b39544758b8ef27"
+        },
+        {
+          "path": "src/publication-history-bootstrap.js",
+          "sha256": "3245deac9758825f226405a870ce0e2ef163689375c2c30de076006fe8ec69b7"
+        },
+        {
+          "path": "src/publication-history.css",
+          "sha256": "b41031e3df280603683f6a92276fb3ec452b17ec850ab4ecc398f550bfef145d"
+        },
+        {
+          "path": "src/publication-history.js",
+          "sha256": "18927ff9c3956676dc008619ced7cb26f4d4a09809c5a310d23929f343a1d9f8"
+        },
+        {
+          "path": "src/styles.css",
+          "sha256": "e2e18ebdf7b2628474d42671c68e6fc565bdaeb1a775f054f5ad264a1f5865b4"
+        },
+        {
+          "path": "src/xlsx.js",
+          "sha256": "7b5ad16618f4663969ffcde21625ac04d3e1bf57acc521940b1ed74fd9e6903f"
+        },
+        {
+          "path": ".nojekyll",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "path": "index.html",
+          "sha256": "5469386d39e850568f10c2a6b73c0571116041a3a16214f3e9a086c94e148b36"
+        }
+      ]
+    },
+    {
       "id": "2026-10",
       "periodStart": "2026-01-01",
       "periodEnd": "2026-10-31",

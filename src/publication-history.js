@@ -7,7 +7,7 @@ export function formatPublicationPeriod(start,end){
   return label[0].toUpperCase()+label.slice(1);
 }
 
-export function createPublicationHistory({catalog,currentPeriod,baseURL,snapshotId,standalone=false,archiveError=false}){
+export function createPublicationHistory({catalog,currentPeriod,baseURL,snapshotId,standalone=false,archiveError=false,reviewNotes={}}){
   const byId=new Map(catalog.periods.map(period=>[period.id,period]));
   byId.set(currentPeriod.id,{...currentPeriod,href:'index.html',previewHref:'preview/Market.html'});
   const periods=[...byId.values()].sort((a,b)=>b.id.localeCompare(a.id));
@@ -29,6 +29,23 @@ export function createPublicationHistory({catalog,currentPeriod,baseURL,snapshot
   };
   const sync=()=>{
     const main=document.querySelector('main');if(!main)return;
+    // Presentation amendments leave the archived release files and their hashes intact.
+    const note=reviewNotes[actualId];
+    if(note){
+      const million=n=>n.toLocaleString('ru-RU',{minimumFractionDigits:3,maximumFractionDigits:3})+' млн';
+      main.querySelectorAll('.market-share-row').forEach((row,i)=>{
+        if(row.querySelector('.share-total')||!Number.isFinite(note.totals[i]))return;
+        const total=document.createElement('div');total.className='share-total';
+        const growth=i?' · +'+((note.totals[1]/note.totals[0]-1)*100).toLocaleString('ru-RU',{minimumFractionDigits:1,maximumFractionDigits:1})+'%':'';
+        total.innerHTML='<span>Итого</span><b>'+million(note.totals[i]/1e6)+growth+'</b>'+(i?'<em>+'+million((note.totals[1]-note.totals[0])/1e6)+'</em>':'');
+        row.querySelector('.share-bar')?.after(total);
+      });
+      const ranking=main.querySelector('#period-app'),label=ranking?.querySelector('.simple-comparison')?.textContent??'';
+      if(ranking&&!ranking.querySelector('[data-ranking-analysis]')&&new RegExp(note.periodMatch).test(label)){
+        const analysis=document.createElement('div');analysis.className='analysis-note';analysis.dataset.rankingAnalysis='';analysis.innerHTML='<b>'+escape(note.analysis)+'</b>';
+        ranking.querySelector('.period-table-scroll')?.after(analysis);
+      }
+    }
     if(!selected&&!main.dataset.radarPeriodUnavailable){
       main.dataset.radarPeriodUnavailable='true';
       main.innerHTML='<section class="hero"><p class="eyebrow">Рынок УЦ</p><h1>Для этого периода нет сохранённого обзора</h1><p>Выберите доступный период в меню над заголовком.</p></section>';

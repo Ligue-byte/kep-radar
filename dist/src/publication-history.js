@@ -7,7 +7,7 @@ export function formatPublicationPeriod(start,end){
   return label[0].toUpperCase()+label.slice(1);
 }
 
-export function createPublicationHistory({catalog,currentPeriod,baseURL,snapshotId,standalone=false,archiveError=false}){
+export function createPublicationHistory({catalog,currentPeriod,baseURL,snapshotId,standalone=false,archiveError=false,reviewNotes={}}){
   const byId=new Map(catalog.periods.map(period=>[period.id,period]));
   byId.set(currentPeriod.id,{...currentPeriod,href:'index.html',previewHref:'preview/Market.html'});
   const periods=[...byId.values()].sort((a,b)=>b.id.localeCompare(a.id));
@@ -29,6 +29,23 @@ export function createPublicationHistory({catalog,currentPeriod,baseURL,snapshot
   };
   const sync=()=>{
     const main=document.querySelector('main');if(!main)return;
+    // Presentation amendments leave the archived release files and their hashes intact.
+    const note=reviewNotes[actualId];
+    if(note){
+      const million=n=>n.toLocaleString('ru-RU',{minimumFractionDigits:3,maximumFractionDigits:3})+' млн';
+      main.querySelectorAll('.market-share-row').forEach((row,i)=>{
+        if(row.querySelector('.share-total')||!Number.isFinite(note.totals[i]))return;
+        const total=document.createElement('div');total.className='share-total';
+        const growth=i?' · +'+((note.totals[1]/note.totals[0]-1)*100).toLocaleString('ru-RU',{minimumFractionDigits:1,maximumFractionDigits:1})+'%':'';
+        total.innerHTML='<span>Итого</span><b>'+million(note.totals[i]/1e6)+growth+'</b>'+(i?'<em>+'+million((note.totals[1]-note.totals[0])/1e6)+'</em>':'');
+        row.querySelector('.share-bar')?.after(total);
+      });
+      const ranking=main.querySelector('#period-app'),label=ranking?.querySelector('.simple-comparison')?.textContent??'';
+      if(ranking&&!ranking.querySelector('[data-ranking-analysis]')&&new RegExp(note.periodMatch).test(label)){
+        const analysis=document.createElement('div');analysis.className='analysis-note';analysis.dataset.rankingAnalysis='';analysis.innerHTML='<b>'+escape(note.analysis)+'</b>';
+        ranking.querySelector('.period-table-scroll')?.after(analysis);
+      }
+    }
     if(!selected&&!main.dataset.radarPeriodUnavailable){
       main.dataset.radarPeriodUnavailable='true';
       main.innerHTML='<section class="hero"><p class="eyebrow">Рынок УЦ</p><h1>Для этого периода нет сохранённого обзора</h1><p>Выберите доступный период в меню над заголовком.</p></section>';
@@ -37,12 +54,14 @@ export function createPublicationHistory({catalog,currentPeriod,baseURL,snapshot
     const hero=h1.closest('section')||h1.parentElement;
     let eyebrow=hero.querySelector('.eyebrow');
     if(!eyebrow){eyebrow=document.createElement('p');eyebrow.className='eyebrow';h1.before(eyebrow);}
-    if(eyebrow.querySelector('[data-radar-period-picker]'))return;
+    const header=document.querySelector('.topbar');if(!header)return;
+    if(header.querySelector('[data-radar-period-picker]'))return;
     const prefix=eyebrow.textContent.split('·')[0].trim();
     const picker=document.createElement('span');picker.className='radar-period-picker';picker.dataset.radarPeriodPicker='';
     const label=selected?formatPublicationPeriod(selected.periodStart,selected.periodEnd):'Выбрать период';
     picker.innerHTML='<button class="radar-period-button" type="button" aria-label="Выбрать период Radar" aria-haspopup="listbox" aria-expanded="false"><span>'+escape(label)+'</span><svg viewBox="0 0 16 16" aria-hidden="true"><path d="m4 6 4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.7"/></svg></button><span class="radar-period-list" role="listbox" aria-label="Период Radar" hidden>'+periods.map(period=>'<button class="radar-period-option" type="button" role="option" aria-selected="'+(period.id===requestedId)+'" data-period="'+escape(period.id)+'">'+escape(formatPublicationPeriod(period.periodStart,period.periodEnd))+'</button>').join('')+(archiveError?'<span class="radar-period-error" role="status">Не удалось загрузить архив периодов</span>':'')+'</span>';
-    eyebrow.replaceChildren(document.createTextNode(prefix+' · '),picker);
+    eyebrow.textContent=prefix;
+    header.append(picker);
     const button=picker.querySelector('.radar-period-button'),list=picker.querySelector('[role=listbox]');
     const open=()=>{list.hidden=false;list.scrollTop=0;button.setAttribute('aria-expanded','true');};
     button.addEventListener('click',()=>{if(list.hidden)open();else close();});

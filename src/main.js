@@ -1202,7 +1202,7 @@ function renderCompetitorEvent(event, index, group) {
   const [primarySource] = event.sources ?? [];
   const status = [event.date, ...(event.tags ?? (event.status ? [event.status] : []))]
     .filter(Boolean)
-    .join(' · ');
+    .join(' · ').replace(/^(Действует|Принято)\s+(с\s)/,'$1 · $2');
   return `<article class="signal-card competitor-event-card" data-competitor-event-card="${index}">
     <p class="signal-status">${esc(status)}</p>
     <h3>${renderCompetitorEventTitle(event)}</h3>

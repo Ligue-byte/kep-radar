@@ -1,7 +1,7 @@
 import test from 'node:test';import assert from 'node:assert/strict';import fs from 'node:fs';
 import {market} from '../src/data/market.js';import {marketSignalsData} from '../src/data/market-signals.js';import {marketPeriodsData} from '../src/data/market-periods.js';import {createMarketSignals} from '../src/market-signals.js';import {createMarketPeriods} from '../src/market-periods.js';import {buildDemographics} from '../scripts/lib/demographics.mjs';
 const approved=JSON.parse(fs.readFileSync('research/updates/2026-12-07-market-feedback/approved-candidate-data.json'));
-const novemberEditorial=JSON.parse(fs.readFileSync('research/market/editorial-2026-12-10-approved.json'));
+const novemberEditorial=JSON.parse(fs.readFileSync('research/market/editorial-2026-12-10-final-approved.json'));
 test('working Market preserves approved conclusions and October NPD across demographic regeneration',()=>{
  assert.deepEqual(market.conclusions,novemberEditorial.conclusions);
  const history=JSON.parse(fs.readFileSync('research/demographics/history.json'));const next=buildDemographics(history,market.demographics);const npd=next.indicators[2];

@@ -26,6 +26,11 @@ function plainSnapshot(s) {
   return s ? { values: Object.fromEntries(s.players.map(p => [p.entityId,p.value])), market: s.marketTotal, sources: sourceIds(s), direct: !s.inputSeries?.length, complete: s.players.length === 10, note: [s.inputSeries?.length?'Расчётный ряд по исходным публикациям.':'',s.sourceIssue,s.sourceScopeNote,s.note].filter(Boolean).join(' ') } : null;
 }
 function baseline() { return {year:periodState.year===null?null:periodState.year-1,months:[...periodState.months]}; }
+function getAnalysis(){
+ const months=periodState.months;
+ if(!months.length||!months.every((m,i)=>m===i+1))return '';
+ return periodData.analyses?.[`${periodState.year}-${String(months.length).padStart(2,'0')}`]??'';
+}
 function sliceSnapshot(s,slice) {
   if(!s) return null;
   const v=s.values;
@@ -232,6 +237,7 @@ function periodRender() {
   ${!v.baseRaw?`<p class="simple-missing-comparison">За ${v.baseline.year} год пока нет данных для сравнения. Значения ${periodState.year} года показаны, динамика не рассчитана.</p>`:''}
   <div class="ranking-head"><div class="ranking-tabs" role="group" aria-label="Срез рейтинга">${[['all','Все'],['commercial','Коммерческие'],['state','Государственные']].map(([id,label])=>`<button type="button" data-slice="${id}" aria-pressed="${periodState.slice===id}" class="${periodState.slice===id?'active':''}">${label}</button>`).join('')}</div><div class="ranking-actions"><div class="ranking-meta"><b data-ranking-coverage>${validNumber(coverage.share)?`${ppct(coverage.share)} рынка`:'Доля не рассчитана'}</b><details class="ranking-coverage-info"><summary aria-label="${pe(coverage.label)}">i</summary><span role="tooltip">${pe(coverage.note)}</span></details></div><button type="button" class="ranking-download" data-export>Скачать XLSX ↓</button></div></div>
   <div class="period-table-scroll ranking-table"><table class="period-table"><thead><tr><th scope="col">№</th><th scope="col">Игрок</th><th scope="col">${pe(currentLabel)}</th><th scope="col">Доля</th><th scope="col" class="period-dynamics-heading">Динамика · <span>${pe(baseLabel)}</span></th></tr></thead><tbody>${rows.map((r,i)=>`<tr class="${r.id==='kontur'?'is-kontur':r.id==='total'?'is-total':''}"><td>${['total','other'].includes(r.id)?'':i+1}</td><td${tipFor(r.id)?` title="${pe(tipFor(r.id))}"`:''}>${periodPlayerName(r,v)}</td><td>${pnum(r.current)}</td><td>${ppct(r.share)}</td><td><span class="delta"><b class="${r.growth>0?'positive':''}">${signed(r.growth,true)}</b><small>${signed(r.change)}</small></span></td></tr>`).join('')}</tbody></table></div>
+  ${getAnalysis()?`<div class="analysis-note" data-ranking-analysis><b>${pe(getAnalysis())}</b></div>`:''}
   <p class="period-source-note">Источник: <a href="https://t.me/ep_uc" target="_blank" rel="noreferrer">Telegram-канал «Об ЭП и УЦ»</a>, публикации за выбранные периоды. Показан выпуск квалифицированных сертификатов. «Другие УЦ» — удостоверяющие центры, не вошедшие в опубликованный топ-10. Прочерк означает отсутствие сопоставимых данных.</p>
 `;
   for(const input of periodRoot.querySelectorAll('[data-select-year]')) {
@@ -313,6 +319,6 @@ function mount(root,{reset=false}={}) {
   }
   periodRender();
 }
-return {mount,setSelection,setSlice,getState:()=>({...periodState,months:[...periodState.months]}),getView:viewData,getRows:()=>tableRows(viewData()),getCoverage:()=>rankingCoverage(viewData()),getExportSpec:periodExportSpec};
+return {mount,setSelection,setSlice,getState:()=>({...periodState,months:[...periodState.months]}),getView:viewData,getRows:()=>tableRows(viewData()),getCoverage:()=>rankingCoverage(viewData()),getExportSpec:periodExportSpec,getAnalysis};
 
 }

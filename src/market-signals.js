@@ -67,8 +67,8 @@ function signalPanel(event){
 }
 
 function cardTiming(event){
-  if(event.displayDate!==undefined)return event.displayDate;
-  if(event.effectiveAt)return event.status;
+  if(event.displayDate!==undefined)return event.displayDate.replace(/^(Действует|Принято)\s+(с\s)/,'$1 · $2');
+  if(event.effectiveAt)return event.status.replace(/^(Действует|Принято)\s+(с\s)/,'$1 · $2');
   const dates=(event.milestones||[]).map(item=>item.date);
   if(dates.length>1)return dates[0].slice(8,10)+'–'+dateText(dates.at(-1));
   if(dates.length)return dateText(dates[0]);

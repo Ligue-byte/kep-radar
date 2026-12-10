@@ -1,6 +1,6 @@
 import {readFile,writeFile} from 'node:fs/promises';
 import {market} from '../src/data/market.js';
-const input='research/market/editorial-2026-12-10-approved.json';
+const input='research/market/editorial-2026-12-10-final-approved.json';
 const approved=JSON.parse(await readFile(input,'utf8'));
 market.conclusions=approved.conclusions;
 market.demographics.conclusion=approved.demographicConclusion;

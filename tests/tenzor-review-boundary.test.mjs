@@ -7,7 +7,8 @@ const approved=JSON.parse(fs.readFileSync('research/updates/2026-12-10-competito
 test('Tenzor keeps unrelated scale metrics while November statistics advance',()=>{
   assert.deepEqual(competitors.tenzor.marketComparison.scale,published.marketComparison.scale);
   assert.equal(competitors.tenzor.marketComparison.kpis[0].value,'406 → 516 тыс.');
-  assert.match(competitors.tenzor.marketComparison.conclusion,/АйТи Мониторинг \(\+17,7%\)/);
+  assert.match(competitors.tenzor.marketComparison.conclusion,/\+27,1% против \+20,0% и \+14,6%/);
+  assert.doesNotMatch(competitors.tenzor.marketComparison.conclusion,/АйТи Мониторинг/);
 });
 test('approved Goskey, setup and usage metric are applied once',()=>{
   assert.equal(competitors.tenzor.events.filter(e=>e.id==='tenzor-goskey-edo-2026-11').length,1);

@@ -24,10 +24,11 @@ test('November values reconcile across source, overview, ranking and profiles',(
  assert.notEqual(c.getView().current.denominator,19500000-17700000);
  assert.match(market.kepOverview.comparisonNote,/2025.*декабрь/);
 });
-test('November interpretations distinguish Tensor and IT Monitoring growth and retain historical signal',()=>{
- assert.match(market.conclusions[0].fact,/АйТи Мониторинг — медленнее/);
- assert.match(kontur.marketComparison.conclusion,/быстрее.*АйТи Мониторинга/);
- assert.match(competitors.tenzor.marketComparison.conclusion,/АйТи Мониторинг \(\+17,7%\)/);
+test('November interpretations use relevant visible comparisons and retain historical signal',()=>{
+ assert.match(market.conclusions[0].fact,/Тензор растёт быстрее/);
+ assert.doesNotMatch(market.conclusions[0].fact,/АйТи Мониторинг/);
+ assert.match(kontur.marketComparison.conclusion,/рост близок к общерыночному/);
+ assert.doesNotMatch(competitors.tenzor.marketComparison.conclusion,/АйТи Мониторинг/);
  assert.ok(marketSignalsData.currentIds.includes('tbank-top10-november-2026'));
  assert.ok(marketSignalsData.events.some(e=>e.id==='tbank-top10-october-2026'&&e.description.includes('305 тыс.')));
 });

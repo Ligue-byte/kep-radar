@@ -9,8 +9,9 @@ export async function addStandalonePublications(html){
   const currentPeriod={id:market.kepOverview.periodEnd.slice(0,7),periodStart:market.kepOverview.periodStart,periodEnd:market.kepOverview.periodEnd};
   const styles=await fs.readFile('src/publication-history.css','utf8');
   const controller=inlineModule(await fs.readFile('src/publication-history.js','utf8'));
+  const {marketReviewNotes}=await import('../../src/data/market-review-notes.js');
   const attach=(document,{snapshotId,relativeRoot})=>{
-    const config={catalog,currentPeriod,snapshotId,standalone:true};
+    const config={catalog,currentPeriod,snapshotId,standalone:true,reviewNotes:marketReviewNotes};
     const script='(()=>{'+controller+'\ncreatePublicationHistory({...'+JSON.stringify(config)+',baseURL:new URL('+JSON.stringify(relativeRoot)+',location.href)});})();';
     return document.replace('</head>',()=>'<style>'+styles+'</style>\n</head>')
       .replace('</body>',()=>'<script>'+script.replace(/<\/script/gi,'<\\/script')+'</script>\n</body>');

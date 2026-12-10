@@ -1,0 +1,9 @@
+{
+  "date": "2026-12-10",
+  "authorization": "Теперь что делаем? Мне надо перенести все на сайт на гит хаб пейджест, т.е. сделтать обновления сайта и на гит хаб в репозиторий. Далее мне надо перенести все тоже на гитлаб. Но это после гитхаба",
+  "order": ["Complete agreed source, generator, table and HTML synchronization", "Push source MVP-v2 and publish built site to Ligue-byte/kep-radar-site main", "Verify live GitHub Pages", "Transfer the same approved edition to GitLab, preserving corporate changes"],
+  "approvedEditorial": ["editorial-review-followup.json", "editorial-review-followup-2.json", "Subsequent user correction: around three lines is a recommendation, meaning has priority", "Subsequent user correction: preserve confirmed displacement by T-Bank in Osnovanie analysis"],
+  "excluded": ["Reputation re-research", "Deferred passport signal", "Unapproved candidate events"],
+  "verification": {"testsPassed":62,"sevenHtmlAndCanonicalData":true,"oldArchiveHashesPreserved":true},
+  "publicationStatus": "prepared"
+}
