@@ -7,10 +7,10 @@
       "periodEnd": "2026-11-30",
       "href": "publications/2026-11/index.html",
       "previewHref": "outputs/period-previews/2026-11.html",
-      "commit": null,
+      "commit": "41a6eb4bf81ca3ee6c30ed1c8f983313d048fd2b",
       "sourceCommit": "5e7327a221d544c790e4ace6d5fb0018095b0f61",
       "publishedAt": "2026-12-10T17:45:16.605Z",
-      "publicationStatus": "prepared",
+      "publicationStatus": "GitHub Pages verified; archive ranking presentation follow-up",
       "files": [
         {
           "path": "src/assets/competitors/astral.png",

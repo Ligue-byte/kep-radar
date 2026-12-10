@@ -1,0 +1,3 @@
+# Immutable publication manifests hash exact bytes, including original line endings.
+publications/** -text
+dist/publications/** -text

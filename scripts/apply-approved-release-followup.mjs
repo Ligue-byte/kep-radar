@@ -24,8 +24,8 @@ for(const [file,profiles] of [['src/data/kontur.js',[['kontur',kontur]]],['src/d
 await fs.writeFile('src/data/market.js','export const market = '+JSON.stringify(market,null,2)+';\n');
 await fs.writeFile('src/data/market-periods.js','export const marketPeriodsData = '+JSON.stringify(marketPeriodsData,null,2)+';\n');
 const notes={
- '2026-09':{totals:[13200000,15920000],analysis:marketPeriodsData.analyses['2026-09'],periodMatch:'I–III кварталы 2026|Январь–сентябрь 2026'},
- '2026-10':{totals:[14900000,17700000],analysis:marketPeriodsData.analyses['2026-10'],periodMatch:'Январь–октябрь 2026|I–III кварталы, октябрь 2026'}
+ '2026-09':{totals:[13200000,15920000],analysis:marketPeriodsData.analyses['2026-09'],periodMatch:'I–III кварталы 2026|Январь–сентябрь 2026|Янв–сен 2026|I квартал, II квартал, III квартал 2026'},
+ '2026-10':{totals:[14900000,17700000],analysis:marketPeriodsData.analyses['2026-10'],periodMatch:'Январь–октябрь 2026|Янв–окт 2026|I–III кварталы, октябрь 2026|I квартал, II квартал, III квартал, октябрь 2026'}
 };
 await fs.writeFile('src/data/market-review-notes.js','export const marketReviewNotes = '+JSON.stringify(notes,null,2)+';\n');
 console.log('Approved editorial follow-up applied; unrelated profile data retained.');

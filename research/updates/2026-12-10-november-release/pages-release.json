@@ -1,0 +1,634 @@
+{
+  "id": "2026-12-10-january-november",
+  "statisticsPeriod": "2026-01-01/2026-11-30",
+  "sourceHead": "b3ab66130d066e1fb353ca6af903b6660757146d",
+  "authorization": "research/updates/2026-12-10-november-release/publication-authorization.json",
+  "testsPassed": 62,
+  "files": [
+    {
+      "path": ".nojekyll",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "index.html",
+      "size": 622,
+      "sha256": "62efbb5c48692cc98d0c745c4dfbafbd7059dd1c79d65bb7fa53923067638bfb"
+    },
+    {
+      "path": "publications/2026-09/.nojekyll",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "publications/2026-09/index.html",
+      "size": 1127,
+      "sha256": "c32a42029ae06e42d9c4f430e8c999d500cb48c1b3cdb11a3023866de48c169b"
+    },
+    {
+      "path": "publications/2026-09/reviews/2026-10-29.html",
+      "size": 19607,
+      "sha256": "b27ca15db838e4bf0f6643d26f394594b90c7b4281b30658cf786f7f03d4da27"
+    },
+    {
+      "path": "publications/2026-09/reviews/2026-11-01.html",
+      "size": 13099,
+      "sha256": "6da8919c26f1c8ea2ae2b04382399c32cf0ace4ad70184dd3b1bf26d88ccd2f6"
+    },
+    {
+      "path": "publications/2026-09/reviews/2026-11-09.html",
+      "size": 29320,
+      "sha256": "8c063044b0d541e60523d7c9508a8ea031bcecdd4efeeee4c6496731894c259d"
+    },
+    {
+      "path": "publications/2026-09/reviews/2026-11-28.html",
+      "size": 10694,
+      "sha256": "08fcc0e3986585d8be18b9085ccd207ee8a576ade084cb68642481a9233ba4d0"
+    },
+    {
+      "path": "publications/2026-09/src/assets/competitors/astral.png",
+      "size": 34501,
+      "sha256": "7724f4336d6d501d8541160af3b03daffbc926551ef9a47ca6577797806948ed"
+    },
+    {
+      "path": "publications/2026-09/src/assets/competitors/kontur.png",
+      "size": 14366,
+      "sha256": "7a39240efbd3003a8b1fa91bb0c006ed3ce0c2783bb464888c498984d767ee58"
+    },
+    {
+      "path": "publications/2026-09/src/assets/competitors/kontur.svg",
+      "size": 15038,
+      "sha256": "e8969d5bd9fdb5c99135162d454f80293bc18df0f6dc28308e67466b5b841ae9"
+    },
+    {
+      "path": "publications/2026-09/src/assets/competitors/osnovanie-normalized.png",
+      "size": 4156,
+      "sha256": "fcd88eb4214f06ed3f8d1d3453b3cbf35dca0c180b78f37f0b9eef71827c554c"
+    },
+    {
+      "path": "publications/2026-09/src/assets/competitors/osnovanie.png",
+      "size": 8744,
+      "sha256": "356bbb303ea50d64ca9c50cdd127431d93148cd903b88148b3cb3277cb5e7425"
+    },
+    {
+      "path": "publications/2026-09/src/assets/competitors/taxcom.png",
+      "size": 81389,
+      "sha256": "da9e9375adb3f24f11dd362d216b3435f5687c91d14608ef1d8f30e2bef1cfc5"
+    },
+    {
+      "path": "publications/2026-09/src/assets/competitors/tenzor-normalized.png",
+      "size": 31725,
+      "sha256": "7c09cf51a4f6ae0bc7d7c7354bedccb4c411bc1c1919f6bf6a022302a2cc584d"
+    },
+    {
+      "path": "publications/2026-09/src/assets/competitors/tenzor.png",
+      "size": 46365,
+      "sha256": "3c03231aa6bb96dcbd20f1463a344dd43cdac59fb0d132a55c58eb611e9dff1f"
+    },
+    {
+      "path": "publications/2026-09/src/competitor-events.js",
+      "size": 5896,
+      "sha256": "0f22eee337fd7dc05164442ff57a993ced24fea98e0b93494ce9cf0c57257ef1"
+    },
+    {
+      "path": "publications/2026-09/src/data/comparison.js",
+      "size": 18751,
+      "sha256": "d7c18e06d157e6285e98f85928ea70f5afc76f498859b52ce41b449ece45e0ff"
+    },
+    {
+      "path": "publications/2026-09/src/data/competitors.js",
+      "size": 241247,
+      "sha256": "5a252bc42602f892b171b93217551eb4224f106141c896b73114c55e5a6839f2"
+    },
+    {
+      "path": "publications/2026-09/src/data/kontur.js",
+      "size": 72918,
+      "sha256": "1ecfda2eec7ee83e4e1793174aca13460d1c78c1fb50e2affe92214d77a25938"
+    },
+    {
+      "path": "publications/2026-09/src/data/market-mchd.js",
+      "size": 4082,
+      "sha256": "efa0369ed30fe9225111efa1ed36c319ff98c30fa0766663579c78dfba256658"
+    },
+    {
+      "path": "publications/2026-09/src/data/market-periods.js",
+      "size": 102389,
+      "sha256": "461fdab35e66620a50d6aff16001a645b2413788f9492e2f766f8591747450cd"
+    },
+    {
+      "path": "publications/2026-09/src/data/market-signals.js",
+      "size": 153953,
+      "sha256": "e82a3998537c5fb81eca9f6d13869e0d86a11b86412b421b41ae537bd5f4b870"
+    },
+    {
+      "path": "publications/2026-09/src/data/market.js",
+      "size": 36342,
+      "sha256": "0a7d1c4be4157450916389a1b3ddd262d1d3006b7f76fe9921a99ff1e3bd534c"
+    },
+    {
+      "path": "publications/2026-09/src/main.js",
+      "size": 112263,
+      "sha256": "0f0d19235f7a87305fa967aec160df5cd3a1b330936e8e2fb3288f5704ab6390"
+    },
+    {
+      "path": "publications/2026-09/src/market-mchd.js",
+      "size": 10071,
+      "sha256": "b134b3a4c81b2ccf21d9f46544f2a99c220036d2bba43abc1edf0df4756bd572"
+    },
+    {
+      "path": "publications/2026-09/src/market-periods.js",
+      "size": 31840,
+      "sha256": "679440a86fc6d5f606944c0b5363689f93b8e0e085ba7a08ba5f1ea9d069116c"
+    },
+    {
+      "path": "publications/2026-09/src/market-signals.js",
+      "size": 12822,
+      "sha256": "da933a610647a40c8ec77e9851b9bdbc5a453b7f5e7c741d7dcafd64bb958346"
+    },
+    {
+      "path": "publications/2026-09/src/styles.css",
+      "size": 114156,
+      "sha256": "8ffa3b79d9c463be4a030af00167424e9d506b4a142ebf07582bde0c3ac3b3e3"
+    },
+    {
+      "path": "publications/2026-09/src/xlsx.js",
+      "size": 13378,
+      "sha256": "6177a136bb4f776278409f6f6a242e3249cb451579a59933505ced21dc79e47f"
+    },
+    {
+      "path": "publications/2026-10/.nojekyll",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "publications/2026-10/index.html",
+      "size": 1127,
+      "sha256": "e892e3ba78998288f3ff4a32bcc825b07bd74df5eab25cb8ae5a26d34e7f7d0b"
+    },
+    {
+      "path": "publications/2026-10/reviews/2026-10-29.html",
+      "size": 19607,
+      "sha256": "b27ca15db838e4bf0f6643d26f394594b90c7b4281b30658cf786f7f03d4da27"
+    },
+    {
+      "path": "publications/2026-10/reviews/2026-11-01.html",
+      "size": 13099,
+      "sha256": "6da8919c26f1c8ea2ae2b04382399c32cf0ace4ad70184dd3b1bf26d88ccd2f6"
+    },
+    {
+      "path": "publications/2026-10/reviews/2026-11-09.html",
+      "size": 29320,
+      "sha256": "8c063044b0d541e60523d7c9508a8ea031bcecdd4efeeee4c6496731894c259d"
+    },
+    {
+      "path": "publications/2026-10/reviews/2026-11-28.html",
+      "size": 10694,
+      "sha256": "08fcc0e3986585d8be18b9085ccd207ee8a576ade084cb68642481a9233ba4d0"
+    },
+    {
+      "path": "publications/2026-10/reviews/2026-12-01-all-pages.html",
+      "size": 37349,
+      "sha256": "197dafc1d1737303db9c256ec7b6c5454ebabd2a6ae3a904bc74a3508e804991"
+    },
+    {
+      "path": "publications/2026-10/reviews/2026-12-01.html",
+      "size": 21674,
+      "sha256": "9a4a56077137f238c20e449489f84294cd869903d6d7f28cd26975dcac55dd25"
+    },
+    {
+      "path": "publications/2026-10/src/assets/competitors/astral.png",
+      "size": 34501,
+      "sha256": "7724f4336d6d501d8541160af3b03daffbc926551ef9a47ca6577797806948ed"
+    },
+    {
+      "path": "publications/2026-10/src/assets/competitors/kontur.png",
+      "size": 14366,
+      "sha256": "7a39240efbd3003a8b1fa91bb0c006ed3ce0c2783bb464888c498984d767ee58"
+    },
+    {
+      "path": "publications/2026-10/src/assets/competitors/kontur.svg",
+      "size": 15038,
+      "sha256": "e8969d5bd9fdb5c99135162d454f80293bc18df0f6dc28308e67466b5b841ae9"
+    },
+    {
+      "path": "publications/2026-10/src/assets/competitors/osnovanie-normalized.png",
+      "size": 4156,
+      "sha256": "fcd88eb4214f06ed3f8d1d3453b3cbf35dca0c180b78f37f0b9eef71827c554c"
+    },
+    {
+      "path": "publications/2026-10/src/assets/competitors/osnovanie.png",
+      "size": 8744,
+      "sha256": "356bbb303ea50d64ca9c50cdd127431d93148cd903b88148b3cb3277cb5e7425"
+    },
+    {
+      "path": "publications/2026-10/src/assets/competitors/taxcom.png",
+      "size": 81389,
+      "sha256": "da9e9375adb3f24f11dd362d216b3435f5687c91d14608ef1d8f30e2bef1cfc5"
+    },
+    {
+      "path": "publications/2026-10/src/assets/competitors/tenzor-normalized.png",
+      "size": 31725,
+      "sha256": "7c09cf51a4f6ae0bc7d7c7354bedccb4c411bc1c1919f6bf6a022302a2cc584d"
+    },
+    {
+      "path": "publications/2026-10/src/assets/competitors/tenzor.png",
+      "size": 46365,
+      "sha256": "3c03231aa6bb96dcbd20f1463a344dd43cdac59fb0d132a55c58eb611e9dff1f"
+    },
+    {
+      "path": "publications/2026-10/src/competitor-events.js",
+      "size": 5896,
+      "sha256": "0f22eee337fd7dc05164442ff57a993ced24fea98e0b93494ce9cf0c57257ef1"
+    },
+    {
+      "path": "publications/2026-10/src/data/comparison.js",
+      "size": 18754,
+      "sha256": "1619017f6868b5ffc08a815fbeba51133df0213ff97ff15b9d1e5aacfa37d90f"
+    },
+    {
+      "path": "publications/2026-10/src/data/competitors.js",
+      "size": 249728,
+      "sha256": "2326eb38483ad6273ce9dcb8c11e7db5da029708e4f5e3e5e6b09740fd2b409b"
+    },
+    {
+      "path": "publications/2026-10/src/data/kontur.js",
+      "size": 82065,
+      "sha256": "e0288a28bbd17ada53fe2a41a8f8a4f94f2661b01a4e1c7a8771712cf440fc95"
+    },
+    {
+      "path": "publications/2026-10/src/data/market-mchd.js",
+      "size": 4082,
+      "sha256": "efa0369ed30fe9225111efa1ed36c319ff98c30fa0766663579c78dfba256658"
+    },
+    {
+      "path": "publications/2026-10/src/data/market-periods.js",
+      "size": 106103,
+      "sha256": "fd1869e6d14418b27a95ed44bbce350ad48df4da83b86798fce3019d320b0e32"
+    },
+    {
+      "path": "publications/2026-10/src/data/market-signals.js",
+      "size": 181334,
+      "sha256": "d61e9dae9d67627c2fb5e816a1c896829bf7b52499a51ed49cd858334005ade7"
+    },
+    {
+      "path": "publications/2026-10/src/data/market.js",
+      "size": 37092,
+      "sha256": "97e83c4e44b2b49533215da44362edeaacba2918bbd7cdc7722513ed0c0f8471"
+    },
+    {
+      "path": "publications/2026-10/src/main.js",
+      "size": 131292,
+      "sha256": "e64ceeb96d34de144cfd35ccd384221dbd584512b711978d4e349b7d5ead2f4f"
+    },
+    {
+      "path": "publications/2026-10/src/market-mchd.js",
+      "size": 10071,
+      "sha256": "b134b3a4c81b2ccf21d9f46544f2a99c220036d2bba43abc1edf0df4756bd572"
+    },
+    {
+      "path": "publications/2026-10/src/market-periods.js",
+      "size": 31840,
+      "sha256": "679440a86fc6d5f606944c0b5363689f93b8e0e085ba7a08ba5f1ea9d069116c"
+    },
+    {
+      "path": "publications/2026-10/src/market-signals.js",
+      "size": 12822,
+      "sha256": "da933a610647a40c8ec77e9851b9bdbc5a453b7f5e7c741d7dcafd64bb958346"
+    },
+    {
+      "path": "publications/2026-10/src/styles.css",
+      "size": 112843,
+      "sha256": "1b5321f2a594965bccdc64fcc468f182c23fe7fbe49b7e391005a667dc8d0871"
+    },
+    {
+      "path": "publications/2026-10/src/xlsx.js",
+      "size": 13378,
+      "sha256": "6177a136bb4f776278409f6f6a242e3249cb451579a59933505ced21dc79e47f"
+    },
+    {
+      "path": "publications/2026-11/.nojekyll",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "publications/2026-11/index.html",
+      "size": 1029,
+      "sha256": "5469386d39e850568f10c2a6b73c0571116041a3a16214f3e9a086c94e148b36"
+    },
+    {
+      "path": "publications/2026-11/src/assets/competitors/astral.png",
+      "size": 34501,
+      "sha256": "7724f4336d6d501d8541160af3b03daffbc926551ef9a47ca6577797806948ed"
+    },
+    {
+      "path": "publications/2026-11/src/assets/competitors/kontur.png",
+      "size": 14366,
+      "sha256": "7a39240efbd3003a8b1fa91bb0c006ed3ce0c2783bb464888c498984d767ee58"
+    },
+    {
+      "path": "publications/2026-11/src/assets/competitors/kontur.svg",
+      "size": 15038,
+      "sha256": "e8969d5bd9fdb5c99135162d454f80293bc18df0f6dc28308e67466b5b841ae9"
+    },
+    {
+      "path": "publications/2026-11/src/assets/competitors/osnovanie-normalized.png",
+      "size": 4156,
+      "sha256": "fcd88eb4214f06ed3f8d1d3453b3cbf35dca0c180b78f37f0b9eef71827c554c"
+    },
+    {
+      "path": "publications/2026-11/src/assets/competitors/osnovanie.png",
+      "size": 8744,
+      "sha256": "356bbb303ea50d64ca9c50cdd127431d93148cd903b88148b3cb3277cb5e7425"
+    },
+    {
+      "path": "publications/2026-11/src/assets/competitors/taxcom.png",
+      "size": 81389,
+      "sha256": "da9e9375adb3f24f11dd362d216b3435f5687c91d14608ef1d8f30e2bef1cfc5"
+    },
+    {
+      "path": "publications/2026-11/src/assets/competitors/tenzor-normalized.png",
+      "size": 31725,
+      "sha256": "7c09cf51a4f6ae0bc7d7c7354bedccb4c411bc1c1919f6bf6a022302a2cc584d"
+    },
+    {
+      "path": "publications/2026-11/src/assets/competitors/tenzor.png",
+      "size": 46365,
+      "sha256": "3c03231aa6bb96dcbd20f1463a344dd43cdac59fb0d132a55c58eb611e9dff1f"
+    },
+    {
+      "path": "publications/2026-11/src/competitor-events.js",
+      "size": 5896,
+      "sha256": "0f22eee337fd7dc05164442ff57a993ced24fea98e0b93494ce9cf0c57257ef1"
+    },
+    {
+      "path": "publications/2026-11/src/data/comparison.js",
+      "size": 18754,
+      "sha256": "8bf6ed47d3f1dbe4b0dd716e1cfd273c163b44050ce80e58e41b7deb69ef66df"
+    },
+    {
+      "path": "publications/2026-11/src/data/competitors.js",
+      "size": 274456,
+      "sha256": "6a0df5a3e7d7523c3aaf5f7d56bf6710ecc73e2e574731a42a5eeae3e7f15652"
+    },
+    {
+      "path": "publications/2026-11/src/data/kontur.js",
+      "size": 90282,
+      "sha256": "a4331405625ac117f0730debcddeada09b3cc6f0d96b4d8c7f2b6059885b65a2"
+    },
+    {
+      "path": "publications/2026-11/src/data/market-mchd.js",
+      "size": 4082,
+      "sha256": "efa0369ed30fe9225111efa1ed36c319ff98c30fa0766663579c78dfba256658"
+    },
+    {
+      "path": "publications/2026-11/src/data/market-periods.js",
+      "size": 111479,
+      "sha256": "16ebc1deeff29ddfec3a44a58b63be7bc25be9854e56c7aff5339afc99d763fc"
+    },
+    {
+      "path": "publications/2026-11/src/data/market-review-notes.js",
+      "size": 1424,
+      "sha256": "cb58ecd2f38811cc5b7d3ade0737221e9d0c03ab9f460f5549c1715a5e53c9fd"
+    },
+    {
+      "path": "publications/2026-11/src/data/market-signals.js",
+      "size": 194238,
+      "sha256": "726526a829855a384ae27b0961905741474311d28e577e43ebebc4df0427a23a"
+    },
+    {
+      "path": "publications/2026-11/src/data/market.js",
+      "size": 43562,
+      "sha256": "0ecddd00fd13908a3ae3cf34153cd1b81dcd3cf00a8762c2063e34440e5113ba"
+    },
+    {
+      "path": "publications/2026-11/src/main.js",
+      "size": 137597,
+      "sha256": "8e1097e98614f12496c8c0605b27fa0df333032f9e5ab6712358d0632d60a41c"
+    },
+    {
+      "path": "publications/2026-11/src/market-mchd.js",
+      "size": 10071,
+      "sha256": "b134b3a4c81b2ccf21d9f46544f2a99c220036d2bba43abc1edf0df4756bd572"
+    },
+    {
+      "path": "publications/2026-11/src/market-periods.js",
+      "size": 32234,
+      "sha256": "e479c37a586aac7e418991ca59a4ce69fad6abe35d30b6d5df943a5461af69a0"
+    },
+    {
+      "path": "publications/2026-11/src/market-signals.js",
+      "size": 12980,
+      "sha256": "54c8d6f1ca0417f92064b04e2efe678425c45b831b0fa46c8b39544758b8ef27"
+    },
+    {
+      "path": "publications/2026-11/src/publication-history-bootstrap.js",
+      "size": 839,
+      "sha256": "3245deac9758825f226405a870ce0e2ef163689375c2c30de076006fe8ec69b7"
+    },
+    {
+      "path": "publications/2026-11/src/publication-history.css",
+      "size": 3136,
+      "sha256": "b41031e3df280603683f6a92276fb3ec452b17ec850ab4ecc398f550bfef145d"
+    },
+    {
+      "path": "publications/2026-11/src/publication-history.js",
+      "size": 6718,
+      "sha256": "18927ff9c3956676dc008619ced7cb26f4d4a09809c5a310d23929f343a1d9f8"
+    },
+    {
+      "path": "publications/2026-11/src/styles.css",
+      "size": 113311,
+      "sha256": "e2e18ebdf7b2628474d42671c68e6fc565bdaeb1a775f054f5ad264a1f5865b4"
+    },
+    {
+      "path": "publications/2026-11/src/xlsx.js",
+      "size": 13201,
+      "sha256": "7b5ad16618f4663969ffcde21625ac04d3e1bf57acc521940b1ed74fd9e6903f"
+    },
+    {
+      "path": "publications/catalog.json",
+      "size": 18919,
+      "sha256": "cbbe0af9360f5be428909d7cabed432d4949e6eb11393d019e09aaa7246230d3"
+    },
+    {
+      "path": "reviews/2026-10-29.html",
+      "size": 19608,
+      "sha256": "1a0085fb06a15ffc43fbc37e4c3cdc49be9ec80f52f19c631a77a1819e0bfa10"
+    },
+    {
+      "path": "reviews/2026-11-01.html",
+      "size": 13100,
+      "sha256": "9bb0297697dfa14440dafec27800b38603488686fcdce0ab42e4f8fa2ace5fb3"
+    },
+    {
+      "path": "reviews/2026-11-09.html",
+      "size": 29320,
+      "sha256": "8c063044b0d541e60523d7c9508a8ea031bcecdd4efeeee4c6496731894c259d"
+    },
+    {
+      "path": "reviews/2026-11-28.html",
+      "size": 10696,
+      "sha256": "fb847220451bdf384c0f1ffc991c88265927e62a6dd0f24e28b8bd3c2e9eb6a1"
+    },
+    {
+      "path": "reviews/2026-12-01-all-pages.html",
+      "size": 37349,
+      "sha256": "197dafc1d1737303db9c256ec7b6c5454ebabd2a6ae3a904bc74a3508e804991"
+    },
+    {
+      "path": "reviews/2026-12-01.html",
+      "size": 21674,
+      "sha256": "9a4a56077137f238c20e449489f84294cd869903d6d7f28cd26975dcac55dd25"
+    },
+    {
+      "path": "reviews/2026-12-03.html",
+      "size": 11450,
+      "sha256": "1959b51c5c0a5b0a9de5c81a906ac0bbdd87f78b5ea37bc2e468338495d4adbf"
+    },
+    {
+      "path": "reviews/mchd/index.html",
+      "size": 1090252,
+      "sha256": "12d2fd6281ca02fd870b54c91b4dbe0762df040ce608f8f8fd26dc480ed50121"
+    },
+    {
+      "path": "reviews/mchd/preview.css",
+      "size": 2768,
+      "sha256": "18698ea382dd1ae0ed654eb8bdb3c38f1cd5379139396c8249fdecec65599f62"
+    },
+    {
+      "path": "reviews/mchd/preview.js",
+      "size": 10667,
+      "sha256": "8535c61ac1ce6f51ad84e597837aaf71491c8c7fe1f16e0f48171a6ebc610af9"
+    },
+    {
+      "path": "src/assets/competitors/astral.png",
+      "size": 34501,
+      "sha256": "7724f4336d6d501d8541160af3b03daffbc926551ef9a47ca6577797806948ed"
+    },
+    {
+      "path": "src/assets/competitors/kontur.png",
+      "size": 14366,
+      "sha256": "7a39240efbd3003a8b1fa91bb0c006ed3ce0c2783bb464888c498984d767ee58"
+    },
+    {
+      "path": "src/assets/competitors/kontur.svg",
+      "size": 15038,
+      "sha256": "e8969d5bd9fdb5c99135162d454f80293bc18df0f6dc28308e67466b5b841ae9"
+    },
+    {
+      "path": "src/assets/competitors/osnovanie-normalized.png",
+      "size": 4156,
+      "sha256": "fcd88eb4214f06ed3f8d1d3453b3cbf35dca0c180b78f37f0b9eef71827c554c"
+    },
+    {
+      "path": "src/assets/competitors/osnovanie.png",
+      "size": 8744,
+      "sha256": "356bbb303ea50d64ca9c50cdd127431d93148cd903b88148b3cb3277cb5e7425"
+    },
+    {
+      "path": "src/assets/competitors/taxcom.png",
+      "size": 81389,
+      "sha256": "da9e9375adb3f24f11dd362d216b3435f5687c91d14608ef1d8f30e2bef1cfc5"
+    },
+    {
+      "path": "src/assets/competitors/tenzor-normalized.png",
+      "size": 31725,
+      "sha256": "7c09cf51a4f6ae0bc7d7c7354bedccb4c411bc1c1919f6bf6a022302a2cc584d"
+    },
+    {
+      "path": "src/assets/competitors/tenzor.png",
+      "size": 46365,
+      "sha256": "3c03231aa6bb96dcbd20f1463a344dd43cdac59fb0d132a55c58eb611e9dff1f"
+    },
+    {
+      "path": "src/competitor-events.js",
+      "size": 5896,
+      "sha256": "0f22eee337fd7dc05164442ff57a993ced24fea98e0b93494ce9cf0c57257ef1"
+    },
+    {
+      "path": "src/data/comparison.js",
+      "size": 18754,
+      "sha256": "8bf6ed47d3f1dbe4b0dd716e1cfd273c163b44050ce80e58e41b7deb69ef66df"
+    },
+    {
+      "path": "src/data/competitors.js",
+      "size": 274456,
+      "sha256": "6a0df5a3e7d7523c3aaf5f7d56bf6710ecc73e2e574731a42a5eeae3e7f15652"
+    },
+    {
+      "path": "src/data/kontur.js",
+      "size": 90282,
+      "sha256": "a4331405625ac117f0730debcddeada09b3cc6f0d96b4d8c7f2b6059885b65a2"
+    },
+    {
+      "path": "src/data/market-mchd.js",
+      "size": 4082,
+      "sha256": "efa0369ed30fe9225111efa1ed36c319ff98c30fa0766663579c78dfba256658"
+    },
+    {
+      "path": "src/data/market-periods.js",
+      "size": 111479,
+      "sha256": "16ebc1deeff29ddfec3a44a58b63be7bc25be9854e56c7aff5339afc99d763fc"
+    },
+    {
+      "path": "src/data/market-review-notes.js",
+      "size": 1424,
+      "sha256": "cb58ecd2f38811cc5b7d3ade0737221e9d0c03ab9f460f5549c1715a5e53c9fd"
+    },
+    {
+      "path": "src/data/market-signals.js",
+      "size": 194238,
+      "sha256": "726526a829855a384ae27b0961905741474311d28e577e43ebebc4df0427a23a"
+    },
+    {
+      "path": "src/data/market.js",
+      "size": 43562,
+      "sha256": "0ecddd00fd13908a3ae3cf34153cd1b81dcd3cf00a8762c2063e34440e5113ba"
+    },
+    {
+      "path": "src/main.js",
+      "size": 137597,
+      "sha256": "8e1097e98614f12496c8c0605b27fa0df333032f9e5ab6712358d0632d60a41c"
+    },
+    {
+      "path": "src/market-mchd.js",
+      "size": 10071,
+      "sha256": "b134b3a4c81b2ccf21d9f46544f2a99c220036d2bba43abc1edf0df4756bd572"
+    },
+    {
+      "path": "src/market-periods.js",
+      "size": 32234,
+      "sha256": "e479c37a586aac7e418991ca59a4ce69fad6abe35d30b6d5df943a5461af69a0"
+    },
+    {
+      "path": "src/market-signals.js",
+      "size": 12980,
+      "sha256": "54c8d6f1ca0417f92064b04e2efe678425c45b831b0fa46c8b39544758b8ef27"
+    },
+    {
+      "path": "src/publication-history-bootstrap.js",
+      "size": 839,
+      "sha256": "3245deac9758825f226405a870ce0e2ef163689375c2c30de076006fe8ec69b7"
+    },
+    {
+      "path": "src/publication-history.css",
+      "size": 3136,
+      "sha256": "b41031e3df280603683f6a92276fb3ec452b17ec850ab4ecc398f550bfef145d"
+    },
+    {
+      "path": "src/publication-history.js",
+      "size": 6718,
+      "sha256": "18927ff9c3956676dc008619ced7cb26f4d4a09809c5a310d23929f343a1d9f8"
+    },
+    {
+      "path": "src/styles.css",
+      "size": 113311,
+      "sha256": "e2e18ebdf7b2628474d42671c68e6fc565bdaeb1a775f054f5ad264a1f5865b4"
+    },
+    {
+      "path": "src/xlsx.js",
+      "size": 13201,
+      "sha256": "7b5ad16618f4663969ffcde21625ac04d3e1bf57acc521940b1ed74fd9e6903f"
+    }
+  ]
+}

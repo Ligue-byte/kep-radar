@@ -1,0 +1,140 @@
+{
+  "changedLocalArchiveContent": false,
+  "gitOnlyLineEndingDifferences": [
+    {
+      "path": "publications/2026-09/index.html",
+      "onlyLineEndings": true,
+      "localMatchesPreservedManifest": true
+    },
+    {
+      "path": "publications/2026-09/reviews/2026-10-29.html",
+      "onlyLineEndings": true,
+      "localMatchesPreservedManifest": true
+    },
+    {
+      "path": "publications/2026-09/reviews/2026-11-01.html",
+      "onlyLineEndings": true,
+      "localMatchesPreservedManifest": true
+    },
+    {
+      "path": "publications/2026-09/reviews/2026-11-09.html",
+      "onlyLineEndings": true,
+      "localMatchesPreservedManifest": true
+    },
+    {
+      "path": "publications/2026-09/reviews/2026-11-28.html",
+      "onlyLineEndings": true,
+      "localMatchesPreservedManifest": true
+    },
+    {
+      "path": "publications/2026-09/src/data/kontur.js",
+      "onlyLineEndings": true,
+      "localMatchesPreservedManifest": true
+    },
+    {
+      "path": "publications/2026-09/src/data/market-mchd.js",
+      "onlyLineEndings": true,
+      "localMatchesPreservedManifest": true
+    },
+    {
+      "path": "publications/2026-09/src/data/market-periods.js",
+      "onlyLineEndings": true,
+      "localMatchesPreservedManifest": true
+    },
+    {
+      "path": "publications/2026-09/src/data/market-signals.js",
+      "onlyLineEndings": true,
+      "localMatchesPreservedManifest": true
+    },
+    {
+      "path": "publications/2026-09/src/data/market.js",
+      "onlyLineEndings": true,
+      "localMatchesPreservedManifest": true
+    },
+    {
+      "path": "publications/2026-09/src/market-mchd.js",
+      "onlyLineEndings": true,
+      "localMatchesPreservedManifest": true
+    },
+    {
+      "path": "publications/2026-10/index.html",
+      "onlyLineEndings": true,
+      "localMatchesPreservedManifest": true
+    },
+    {
+      "path": "publications/2026-10/reviews/2026-10-29.html",
+      "onlyLineEndings": true,
+      "localMatchesPreservedManifest": true
+    },
+    {
+      "path": "publications/2026-10/reviews/2026-11-01.html",
+      "onlyLineEndings": true,
+      "localMatchesPreservedManifest": true
+    },
+    {
+      "path": "publications/2026-10/reviews/2026-11-09.html",
+      "onlyLineEndings": true,
+      "localMatchesPreservedManifest": true
+    },
+    {
+      "path": "publications/2026-10/reviews/2026-11-28.html",
+      "onlyLineEndings": true,
+      "localMatchesPreservedManifest": true
+    },
+    {
+      "path": "publications/2026-10/reviews/2026-12-01-all-pages.html",
+      "onlyLineEndings": true,
+      "localMatchesPreservedManifest": true
+    },
+    {
+      "path": "publications/2026-10/reviews/2026-12-01.html",
+      "onlyLineEndings": true,
+      "localMatchesPreservedManifest": true
+    },
+    {
+      "path": "publications/2026-10/src/data/competitors.js",
+      "onlyLineEndings": true,
+      "localMatchesPreservedManifest": true
+    },
+    {
+      "path": "publications/2026-10/src/data/kontur.js",
+      "onlyLineEndings": true,
+      "localMatchesPreservedManifest": true
+    },
+    {
+      "path": "publications/2026-10/src/data/market-mchd.js",
+      "onlyLineEndings": true,
+      "localMatchesPreservedManifest": true
+    },
+    {
+      "path": "publications/2026-10/src/data/market-periods.js",
+      "onlyLineEndings": true,
+      "localMatchesPreservedManifest": true
+    },
+    {
+      "path": "publications/2026-10/src/data/market-signals.js",
+      "onlyLineEndings": true,
+      "localMatchesPreservedManifest": true
+    },
+    {
+      "path": "publications/2026-10/src/data/market.js",
+      "onlyLineEndings": true,
+      "localMatchesPreservedManifest": true
+    },
+    {
+      "path": "publications/2026-10/src/main.js",
+      "onlyLineEndings": true,
+      "localMatchesPreservedManifest": true
+    },
+    {
+      "path": "publications/2026-10/src/market-mchd.js",
+      "onlyLineEndings": true,
+      "localMatchesPreservedManifest": true
+    },
+    {
+      "path": "publications/2026-10/src/styles.css",
+      "onlyLineEndings": true,
+      "localMatchesPreservedManifest": true
+    }
+  ]
+}
