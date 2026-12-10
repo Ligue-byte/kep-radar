@@ -1,0 +1,39 @@
+{
+  "sheetRowsUpdated": [
+    {
+      "item": 4,
+      "row": 54
+    },
+    {
+      "item": 16,
+      "row": 73
+    },
+    {
+      "item": 46,
+      "row": 114
+    },
+    {
+      "item": 47,
+      "row": 115
+    },
+    {
+      "item": 48,
+      "row": 116
+    }
+  ],
+  "unrelatedCellsPreserved": 1910,
+  "userCommentsAndDecisionsPreserved": true,
+  "originalDiadocHistoryRow63Preserved": true,
+  "nativeTableAndCurrentFilterEndRow": 116,
+  "originalFourOtherSignalsUnchanged": true,
+  "otherThreeConclusionsUnchanged": true,
+  "htmlSyntax": true,
+  "approvedContentVerified": true,
+  "iitNameVerifiedAcrossSlices": true,
+  "iitGovernmentExplanationPreserved": true,
+  "protectedFilesUnchanged": 222,
+  "browserQa": "Blocked by file:// URL policy; no workaround attempted. Static HTML, pure renderer functions and data verified.",
+  "published": false,
+  "html": "research/updates/2026-12-07-market-feedback/view/Market — вычитка 07.12.2026.html",
+  "sha256": "865c07dad258f4e73c68a628fca91f15b35e27161a854eefb080b86ee3c4894a"
+}

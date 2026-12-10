@@ -1,0 +1,98 @@
+{
+  "workbook": "outputs\\kep-rating-review\\\u0420\u0435\u0439\u0442\u0438\u043d\u0433 \u041a\u042d\u041f.xlsx",
+  "expected": "Helvetica Neue",
+  "pass": true,
+  "checked": {
+    "titleRanges": 4,
+    "theme": 2,
+    "normal": 1,
+    "worksheets": 4,
+    "cells": 362,
+    "ordinaryTableRows": 10
+  },
+  "titleRanges": {
+    "\u0421\u0432\u0435\u0440\u043a\u0430 \u0441 Radar!B2:H2": {
+      "expectedColumns": 7,
+      "missing": [],
+      "extendsTo": []
+    },
+    "\u0420\u0430\u0441\u0447\u0451\u0442\u044b!B2:L2": {
+      "expectedColumns": 11,
+      "missing": [],
+      "extendsTo": []
+    },
+    "\u0418\u0441\u0445\u043e\u0434\u043d\u044b\u0435 \u0440\u0435\u0439\u0442\u0438\u043d\u0433\u0438!B2:I2": {
+      "expectedColumns": 8,
+      "missing": [],
+      "extendsTo": []
+    },
+    "\u041e\u0440\u0438\u0433\u0438\u043d\u0430\u043b \u043d\u043e\u044f\u0431\u0440\u044f!B2:I2": {
+      "expectedColumns": 8,
+      "missing": [],
+      "extendsTo": []
+    }
+  },
+  "gutters": {
+    "\u0421\u0432\u0435\u0440\u043a\u0430 \u0441 Radar": {
+      "A": {
+        "storedWidth": "2.83203125",
+        "excelWidth": 2.0,
+        "hidden": false
+      }
+    },
+    "\u0420\u0430\u0441\u0447\u0451\u0442\u044b": {
+      "A": {
+        "storedWidth": "2.83203125",
+        "excelWidth": 2.0,
+        "hidden": false
+      }
+    },
+    "\u0418\u0441\u0445\u043e\u0434\u043d\u044b\u0435 \u0440\u0435\u0439\u0442\u0438\u043d\u0433\u0438": {
+      "A": {
+        "storedWidth": "2.83203125",
+        "excelWidth": 2.0,
+        "hidden": false
+      }
+    },
+    "\u041e\u0440\u0438\u0433\u0438\u043d\u0430\u043b \u043d\u043e\u044f\u0431\u0440\u044f": {
+      "A": {
+        "storedWidth": "2.83203125",
+        "excelWidth": 2.0,
+        "hidden": false
+      }
+    }
+  },
+  "resultBodies": {},
+  "periodHeaders": {},
+  "supportingLabels": {},
+  "neutralHeaders": [
+    "\u0418\u0441\u0445\u043e\u0434\u043d\u044b\u0435 \u0440\u0435\u0439\u0442\u0438\u043d\u0433\u0438!B6:I6",
+    "\u0420\u0430\u0441\u0447\u0451\u0442\u044b!B6:L6",
+    "\u0421\u0432\u0435\u0440\u043a\u0430 \u0441 Radar!B6:H6"
+  ],
+  "centerValues": {},
+  "authoredProse": {},
+  "stackedText": {},
+  "decisionFontSizes": {
+    "\u0421\u0432\u0435\u0440\u043a\u0430 \u0441 Radar": {
+      "bodySizePt": 10,
+      "checkedCells": 68
+    },
+    "\u0420\u0430\u0441\u0447\u0451\u0442\u044b": {
+      "bodySizePt": 10,
+      "checkedCells": 106
+    },
+    "\u041e\u0440\u0438\u0433\u0438\u043d\u0430\u043b \u043d\u043e\u044f\u0431\u0440\u044f": {
+      "bodySizePt": 10,
+      "checkedCells": 0
+    }
+  },
+  "violations": {},
+  "examples": {},
+  "coverGeometry": {},
+  "scope": "Saved Latin typography on worksheet cells and standard charts. Title spans are caller-specified; immediate neighbors are checked. Rendering, installed fonts, external templates and non-Latin fallback are outside this check.",
+  "printLayout": {
+    "pass": true,
+    "mismatchedParts": []
+  }
+}

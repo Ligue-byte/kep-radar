@@ -1,0 +1,68 @@
+{
+  "url": "https://ligue-byte.github.io/kep-radar-site/#market",
+  "status": 200,
+  "matched": 15,
+  "checked": 15,
+  "checks": [
+    {
+      "path": "index.html",
+      "matchesSnapshot": true
+    },
+    {
+      "path": "src/main.js",
+      "matchesSnapshot": true
+    },
+    {
+      "path": "src/styles.css",
+      "matchesSnapshot": true
+    },
+    {
+      "path": "src/market-signals.js",
+      "matchesSnapshot": true
+    },
+    {
+      "path": "src/data/market-mchd.js",
+      "matchesSnapshot": true
+    },
+    {
+      "path": "src/data/market-signals.js",
+      "matchesSnapshot": true
+    },
+    {
+      "path": "src/data/competitors.js",
+      "matchesSnapshot": true
+    },
+    {
+      "path": "src/data/comparison.js",
+      "matchesSnapshot": true
+    },
+    {
+      "path": "src/xlsx.js",
+      "matchesSnapshot": true
+    },
+    {
+      "path": "src/data/market-periods.js",
+      "matchesSnapshot": true
+    },
+    {
+      "path": "src/data/kontur.js",
+      "matchesSnapshot": true
+    },
+    {
+      "path": "src/market-periods.js",
+      "matchesSnapshot": true
+    },
+    {
+      "path": "src/competitor-events.js",
+      "matchesSnapshot": true
+    },
+    {
+      "path": "src/market-mchd.js",
+      "matchesSnapshot": true
+    },
+    {
+      "path": "src/data/market.js",
+      "matchesSnapshot": true
+    }
+  ]
+}

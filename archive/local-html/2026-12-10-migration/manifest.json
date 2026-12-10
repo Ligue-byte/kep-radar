@@ -1,0 +1,92 @@
+[
+  {
+    "original": "Market — карточки для проверки — обновление октябрь 2026.html",
+    "current": null,
+    "archived": "archive\\local-html\\2026-12-10-migration\\Market — карточки для проверки — обновление октябрь 2026.html",
+    "sha256": "d12cbc4ca16d5c71057e515a08c08219e1ae2d1a89abd8d49070743d2d00c10f"
+  },
+  {
+    "original": "Market — обновление октябрь 2026.html",
+    "current": "preview/Market.html",
+    "archived": "archive\\local-html\\2026-12-10-migration\\Market — обновление октябрь 2026.html",
+    "sha256": "0cb7a07cfc8610abf224cae8669b5566faab3f2878babef6860d69cf1d15bcc9"
+  },
+  {
+    "original": "Рынок УЦ — просмотр.html",
+    "current": null,
+    "archived": "archive\\local-html\\2026-12-10-migration\\Рынок УЦ — просмотр.html",
+    "sha256": "0cb7a07cfc8610abf224cae8669b5566faab3f2878babef6860d69cf1d15bcc9"
+  },
+  {
+    "original": "Сравнение УЦ — обновление октябрь 2026.html",
+    "current": "preview/Сравнение УЦ.html",
+    "archived": "archive\\local-html\\2026-12-10-migration\\Сравнение УЦ — обновление октябрь 2026.html",
+    "sha256": "f749981031842527f223860d517759ef0b15e54256b08cae631e21c569c7cd74"
+  },
+  {
+    "original": "Сравнение УЦ — просмотр.html",
+    "current": null,
+    "archived": "archive\\local-html\\2026-12-10-migration\\Сравнение УЦ — просмотр.html",
+    "sha256": "f749981031842527f223860d517759ef0b15e54256b08cae631e21c569c7cd74"
+  },
+  {
+    "original": "УЦ Калуга Астрал — обновление октябрь 2026.html",
+    "current": "preview/Калуга Астрал.html",
+    "archived": "archive\\local-html\\2026-12-10-migration\\УЦ Калуга Астрал — обновление октябрь 2026.html",
+    "sha256": "1209d89cd08df0d6ec8293ce5a867346134a9768fc1bdb93b29003829b9f82d2"
+  },
+  {
+    "original": "УЦ Калуга Астрал — просмотр.html",
+    "current": null,
+    "archived": "archive\\local-html\\2026-12-10-migration\\УЦ Калуга Астрал — просмотр.html",
+    "sha256": "1209d89cd08df0d6ec8293ce5a867346134a9768fc1bdb93b29003829b9f82d2"
+  },
+  {
+    "original": "УЦ Контур — обновление октябрь 2026.html",
+    "current": "preview/Контур.html",
+    "archived": "archive\\local-html\\2026-12-10-migration\\УЦ Контур — обновление октябрь 2026.html",
+    "sha256": "f8e85cda6641db7ce6cb0469af984b551586bf88da903c7dc0db26c093a55598"
+  },
+  {
+    "original": "УЦ Контур — просмотр.html",
+    "current": null,
+    "archived": "archive\\local-html\\2026-12-10-migration\\УЦ Контур — просмотр.html",
+    "sha256": "f8e85cda6641db7ce6cb0469af984b551586bf88da903c7dc0db26c093a55598"
+  },
+  {
+    "original": "УЦ Основание — обновление октябрь 2026.html",
+    "current": "preview/Основание.html",
+    "archived": "archive\\local-html\\2026-12-10-migration\\УЦ Основание — обновление октябрь 2026.html",
+    "sha256": "7947ba1961c97563bbd91813b8c4388b6bb45e84fc7030d47f3a0b65778a6f74"
+  },
+  {
+    "original": "УЦ Основание — просмотр.html",
+    "current": null,
+    "archived": "archive\\local-html\\2026-12-10-migration\\УЦ Основание — просмотр.html",
+    "sha256": "7947ba1961c97563bbd91813b8c4388b6bb45e84fc7030d47f3a0b65778a6f74"
+  },
+  {
+    "original": "УЦ Такском — обновление октябрь 2026.html",
+    "current": "preview/Такском.html",
+    "archived": "archive\\local-html\\2026-12-10-migration\\УЦ Такском — обновление октябрь 2026.html",
+    "sha256": "d45e0f71d77ebed67907495555914f4435395ac8092a371b98bf1cc335285623"
+  },
+  {
+    "original": "УЦ Такском — просмотр.html",
+    "current": null,
+    "archived": "archive\\local-html\\2026-12-10-migration\\УЦ Такском — просмотр.html",
+    "sha256": "d45e0f71d77ebed67907495555914f4435395ac8092a371b98bf1cc335285623"
+  },
+  {
+    "original": "УЦ Тензор — Saby — обновление октябрь 2026.html",
+    "current": "preview/Saby.html",
+    "archived": "archive\\local-html\\2026-12-10-migration\\УЦ Тензор — Saby — обновление октябрь 2026.html",
+    "sha256": "a5de10b0e4f82e4a15db49ae8b50add999d94c2290ca5a20692b7b5787cc8954"
+  },
+  {
+    "original": "УЦ Тензор — просмотр.html",
+    "current": null,
+    "archived": "archive\\local-html\\2026-12-10-migration\\УЦ Тензор — просмотр.html",
+    "sha256": "a5de10b0e4f82e4a15db49ae8b50add999d94c2290ca5a20692b7b5787cc8954"
+  }
+]

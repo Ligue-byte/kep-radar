@@ -1,9 +1,12 @@
+import {previewOutput} from './lib/preview-output.mjs';
+import {marketOutputNames} from './lib/market-output.mjs';
+import {market as releaseMarket} from '../src/data/market.js';
 import { readFile, writeFile } from 'node:fs/promises';
 import { join } from 'node:path';
 import { checkAnalysisLabels } from './check-analysis-labels.mjs';
 
 const root = process.cwd();
-const dist = join(root, 'dist');
+const dist = root;
 const [main, competitorEvents, marketPeriods, periodsData, marketSignals, signalsData, marketMchdModule, mchdData, market, competitors, kontur, comparison, xlsx, styles, osnovanieLogo] = await Promise.all([
   readFile(join(dist, 'src', 'main.js'), 'utf8'),
   readFile(join(dist, 'src', 'competitor-events.js'), 'utf8'),
@@ -40,7 +43,7 @@ const html = `<!doctype html>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="Профиль УЦ «Основание»">
-  <title>УЦ «Основание» — Радар рынка УЦ</title>
+  <title>${marketOutputNames(releaseMarket.kepOverview.periodEnd).full.replace(/^Market/,'УЦ Основание').replace(/\.html$/,'')}</title>
   <style>${styles}</style>
 </head>
 <body>
@@ -50,7 +53,7 @@ const html = `<!doctype html>
 </html>
 `;
 
-const output = join(root, 'УЦ Основание — просмотр.html');
+const output = await previewOutput('osnovanie');
 await writeFile(output, html, 'utf8');
 await checkAnalysisLabels([output]);
 console.log(`Standalone competitor preview written to ${output}`);

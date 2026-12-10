@@ -1,0 +1,34 @@
+{
+  "pass": true,
+  "checks": [
+    "Current publication uses the actual December public build",
+    "November changes the complete content and labels the archive",
+    "Historical Kontur keeps its original hidden category section",
+    "Returning to current keeps the Kontur route and opens the approved category section",
+    "October does not expose a comparison page that was not published then",
+    "Missing September has an explicit unavailable state",
+    "Competitor navigation and reload preserve the selected publication",
+    "Browser back and forward restore the publication",
+    "XLSX downloads from the 2026-11 snapshot",
+    "XLSX downloads from the 2026-12 snapshot",
+    "Links inside snapshot content keep the same publication",
+    "Current and historical views fit a 390px mobile viewport",
+    "The standalone HTML works from disk without a server",
+    "All seven pages open inside each publication where the page existed"
+  ],
+  "views": [
+    {
+      "id": "2026-12",
+      "heading": "Рынок КЭП: что изменилось за январь–октябрь 2026"
+    },
+    {
+      "id": "2026-11",
+      "heading": "Рынок КЭП: что изменилось за январь–сентябрь 2026"
+    },
+    {
+      "id": "2026-10",
+      "heading": "Рынок КЭП: что изменилось за январь–июнь 2026"
+    }
+  ],
+  "browserErrors": []
+}

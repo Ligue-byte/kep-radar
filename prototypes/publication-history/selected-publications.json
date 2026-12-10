@@ -1,0 +1,32 @@
+[
+  {
+    "key": "october",
+    "sha": "44eb56b2d8e399beb459f146ddc09720969789a7",
+    "committedAt": "2026-10-29T06:46:28Z",
+    "treeSha": "971f1a7f50eeec96082ffc49195d0ec7155ea319",
+    "commitUrl": "https://github.com/Ligue-byte/kep-radar-site/commit/44eb56b2d8e399beb459f146ddc09720969789a7",
+    "id": "2026-10",
+    "publishedAt": "2026-10-29T06:47:31Z",
+    "workflowUrl": "https://github.com/Ligue-byte/kep-radar-site/actions/runs/40831251246"
+  },
+  {
+    "key": "november",
+    "sha": "6146a34a69524ec7191faaa236b1a6d67b98c07a",
+    "committedAt": "2026-11-28T14:11:28Z",
+    "treeSha": "d9a157f4b36cd9b570c4d225379aec2cd92bdd46",
+    "commitUrl": "https://github.com/Ligue-byte/kep-radar-site/commit/6146a34a69524ec7191faaa236b1a6d67b98c07a",
+    "id": "2026-11",
+    "publishedAt": "2026-11-28T14:12:02Z",
+    "workflowUrl": "https://github.com/Ligue-byte/kep-radar-site/actions/runs/46153378578"
+  },
+  {
+    "key": "latest",
+    "sha": "79c96947a7beb9c5a003ff8824ebf5791a55929d",
+    "committedAt": "2026-12-02T09:25:38Z",
+    "treeSha": "fe8cfbc5b02db0e6438cf5a0c3d25e4ccf0add52",
+    "commitUrl": "https://github.com/Ligue-byte/kep-radar-site/commit/79c96947a7beb9c5a003ff8824ebf5791a55929d",
+    "id": "2026-12",
+    "publishedAt": "2026-12-02T09:26:11Z",
+    "workflowUrl": "https://github.com/Ligue-byte/kep-radar-site/actions/runs/46850886832"
+  }
+]

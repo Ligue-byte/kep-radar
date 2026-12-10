@@ -5,8 +5,11 @@
 | Область | Документ | Что фиксируется |
 |---|---|---|
 | Блоки Market | [MARKET_PAGE_METHOD.md](MARKET_PAGE_METHOD.md) | Назначение, данные, базы расчёта, обязательность, дизайн, поведение, проверки по секциям |
+| События и аналитика всех семи страниц | [ANALYTICAL_CONTENT.md](contracts/ANALYTICAL_CONTENT.md) | Суть, существенные последствия, минимально достаточные числа, условные риски и согласованность выводов |
 | Страницы конкурентов | [COMPETITOR_PAGE_METHOD.md](COMPETITOR_PAGE_METHOD.md) | Правила блоков профиля конкурента |
+| Продукты и цены конкурентов | [COMPETITOR_PRODUCTS.md](contracts/COMPETITOR_PRODUCTS.md) | Раскладка карточек, состояния раскрытия и отличие комплекта ESMART |
 | Сравнение | [COMPARISON_PAGE_METHOD.md](COMPARISON_PAGE_METHOD.md) | Сценарии и правила страницы сравнения |
+| Прошлые периоды всего Radar | [PUBLICATION_ARCHIVE.md](contracts/PUBLICATION_ARCHIVE.md) | Общий выбор периода и сохранённые выпуски; перенесено в рабочие страницы 03.12.2026 |
 | Сигналы и архив, макет v2 | [MARKET_SIGNALS_PREVIEW_V2.md](contracts/MARKET_SIGNALS_PREVIEW_V2.md) | Действующий блок: перенесён на Market 5 ноября 2026 |
 | МЧД | §5.6 [методологии Market](MARKET_PAGE_METHOD.md), [исторический макет](../reviews/mchd/index.html#market) | Действующий блок: перенесён на Market 5 ноября 2026 |
 

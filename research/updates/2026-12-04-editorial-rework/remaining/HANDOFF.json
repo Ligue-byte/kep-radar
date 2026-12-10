@@ -1,0 +1,264 @@
+{
+  "date": "2026-12-04",
+  "status": "Remaining review items 13–45 revised in the existing Google Sheet; awaiting user review",
+  "authorization": "Latest user instruction: revise remaining table items, no HTML for other pages, no reputation changes, no publishing",
+  "spreadsheet": {
+    "id": "1oa-QubX3hyzqpLXZiq3uiNLHn35OBPaO5c-piu8AQlo",
+    "url": "https://docs.google.com/spreadsheets/d/1oa-QubX3hyzqpLXZiq3uiNLHn35OBPaO5c-piu8AQlo/edit#gid=1945117190&fvid=814538864",
+    "title": "Radar — согласование обновлений",
+    "tab": "Было — станет",
+    "currentReviewNumbers": [
+      13,
+      45
+    ],
+    "rows": [
+      {
+        "number": 13,
+        "row": 70,
+        "id": "MA-20261202-SIGNALS-SELECTION-PLACE-SFR-KEY-USAGE"
+      },
+      {
+        "number": 14,
+        "row": 71,
+        "id": "MA-20261202-SIGNALS-SELECTION-PLACE-MCHD-UNIFIED-2027"
+      },
+      {
+        "number": 15,
+        "row": 72,
+        "id": "MA-20261202-SIGNALS-SELECTION-PLACE-RPN-MCHD-REPRESENTATIVES-2026"
+      },
+      {
+        "number": 16,
+        "row": 73,
+        "id": "MA-20261203-NPD-OCT"
+      },
+      {
+        "number": 17,
+        "row": 74,
+        "id": "KONTUR-20261203-PROMO-REPLACE"
+      },
+      {
+        "number": 18,
+        "row": 75,
+        "id": "KONTUR-20261203-KEP-MCHD-TOOLTIP"
+      },
+      {
+        "number": 19,
+        "row": 77,
+        "id": "KONTUR-20261203-CATALOG-1-TARIFF-1"
+      },
+      {
+        "number": 20,
+        "row": 78,
+        "id": "KONTUR-20261203-CATALOG-1-TARIFF-2"
+      },
+      {
+        "number": 21,
+        "row": 79,
+        "id": "KONTUR-20261203-CATALOG-1-TARIFF-3"
+      },
+      {
+        "number": 22,
+        "row": 80,
+        "id": "KONTUR-20261203-CATALOG-1-TARIFF-4"
+      },
+      {
+        "number": 23,
+        "row": 81,
+        "id": "KONTUR-20261203-CATALOG-1-TARIFF-5"
+      },
+      {
+        "number": 24,
+        "row": 83,
+        "id": "KONTUR-20261203-CATALOG-2-TARIFF-1"
+      },
+      {
+        "number": 25,
+        "row": 84,
+        "id": "KONTUR-20261203-CATALOG-2-TARIFF-2"
+      },
+      {
+        "number": 26,
+        "row": 85,
+        "id": "KONTUR-20261203-CATALOG-2-TARIFF-3"
+      },
+      {
+        "number": 27,
+        "row": 86,
+        "id": "KONTUR-20261203-CATALOG-2-TARIFF-4"
+      },
+      {
+        "number": 28,
+        "row": 87,
+        "id": "KONTUR-20261203-CATALOG-2-TARIFF-5"
+      },
+      {
+        "number": 29,
+        "row": 89,
+        "id": "KONTUR-20261203-CATALOG-3-TARIFF-1"
+      },
+      {
+        "number": 30,
+        "row": 90,
+        "id": "KONTUR-20261203-CATALOG-3-TARIFF-2"
+      },
+      {
+        "number": 31,
+        "row": 91,
+        "id": "KONTUR-20261203-MCHD-TERM"
+      },
+      {
+        "number": 32,
+        "row": 92,
+        "id": "KONTUR-20261203-MCHD-TERM-COMPARISON-TERM"
+      },
+      {
+        "number": 33,
+        "row": 95,
+        "id": "OSN-EXPERT-9280"
+      },
+      {
+        "number": 34,
+        "row": 96,
+        "id": "OSN-EGAIS-4850"
+      },
+      {
+        "number": 35,
+        "row": 97,
+        "id": "OSN-ACCREDITATION-8PR"
+      },
+      {
+        "number": 36,
+        "row": 98,
+        "id": "OSN-PARTNER-AUTORENEWAL"
+      },
+      {
+        "number": 37,
+        "row": 100,
+        "id": "OSN-PRICE-ANALYSIS"
+      },
+      {
+        "number": 38,
+        "row": 102,
+        "id": "MA-20261202-SABY-GOSKEY"
+      },
+      {
+        "number": 39,
+        "row": 105,
+        "id": "TAXCOM-ALFA-PROMO-20261203"
+      },
+      {
+        "number": 40,
+        "row": 108,
+        "id": "TAXCOM-PROFESSIONAL-PRESENCE-20261203"
+      },
+      {
+        "number": 41,
+        "row": 109,
+        "id": "ASTRAL-NFC-FUNCTIONALITY-20261203"
+      },
+      {
+        "number": 42,
+        "row": 110,
+        "id": "ASTRAL-NFC-FUNCTIONALITY-20261203-NFC-COMPARISON"
+      },
+      {
+        "number": 43,
+        "row": 111,
+        "id": "ASTRAL-NFC-FUNCTIONALITY-20261203-TOKENLESS-COMPARISON"
+      },
+      {
+        "number": 44,
+        "row": 112,
+        "id": "ASTRAL-CSP-PERPETUAL-20261203"
+      },
+      {
+        "number": 45,
+        "row": 113,
+        "id": "ASTRAL-MCHD-BUNDLE-PROMO-20261203"
+      }
+    ]
+  },
+  "changes": [
+    "Exact visible section, heading, card and element names, with corrected profile routes",
+    "Published before and complete proposed after, distinguishing visible, expanded and tooltip content",
+    "Actual tariff rows and compositions, no invented buttons or subheadings",
+    "MChD comparison proposal updates real priceInfo tooltips rather than invisible term metadata",
+    "Shortened accreditation and Saby event copy; compact partner model; exact professional presence contract",
+    "Astral own tokenless KEP remains unconfirmed; NFC and profile scenarios reviewed separately; perpetual CSP stays in profile only"
+  ],
+  "preserved": {
+    "first12": true,
+    "commentsAndDecisions": true,
+    "notesAndHistory": true,
+    "sourceCheckDates": true,
+    "coverageSheet": true,
+    "userColumnWidths": true,
+    "protectedSiteFiles": 222,
+    "first12Html": true
+  },
+  "versions": {
+    "substantiveRefinements": [
+      32,
+      35,
+      36,
+      38,
+      41,
+      42
+    ],
+    "currentExactApprovalsPreserved": [
+      16,
+      33
+    ],
+    "priorApprovalsNotInherited": [
+      17,
+      18,
+      31
+    ],
+    "allOtherProposals": "Awaiting user decision; assistant did not modify E/F"
+  },
+  "verification": {
+    "remainingRows": 33,
+    "first12Preserved": 12,
+    "userCommentAndDecisionCellsPreserved": 226,
+    "unrelatedCellsPreserved": 2028,
+    "valuesVerified": 198,
+    "richLinksVerified": 59,
+    "protectedFilesUnchanged": 222,
+    "first12HtmlUnchanged": true,
+    "reputationUntouched": true,
+    "htmlForRemainingPages": false,
+    "published": false
+  },
+  "visualVerification": {
+    "method": "Native Google Sheets export imported into artifact-tool; tariff, event and comparison ranges inspected",
+    "previews": [
+      "qa-tariff.png",
+      "qa-event.png",
+      "qa-comparison.png"
+    ],
+    "limitations": "XLSX export flattens native partial-cell hyperlinks into whole-cell hyperlink appearance and can clip the last line in fixed export row heights. Native CellData was checked: only source captions carry links, text is complete; targeted native row auto-resize was applied. No HTML or browser site QA was prepared."
+  },
+  "facts": {
+    "kep": "January–October 2026; last confirmed publication 11 November",
+    "primarySourceChecks": "2026-12-03, preserved; editing date is not a new factual verification"
+  },
+  "artifacts": {
+    "before": "before.json",
+    "beforeWrite": "before-write.json",
+    "final": "final.json",
+    "proposals": "proposals.json",
+    "typedProposals": "typed-proposals.json",
+    "requests": "requests.json",
+    "verification": "verification.json"
+  },
+  "site": {
+    "changed": false,
+    "buildRun": false,
+    "htmlPrepared": false,
+    "published": false,
+    "reputation": "Untouched; separate task",
+    "corpDirectory": "Untouched"
+  },
+  "nextAction": "User independently reviews current items 13–45. Do not prepare HTML for remaining pages, apply data, collect reputation, build, publish or push without a new instruction."
+}

@@ -1,0 +1,101 @@
+[
+  {
+    "row": 7,
+    "id": "total",
+    "current": 19500000,
+    "monthly": 1770000,
+    "share": 1,
+    "commercialShare": null,
+    "growth": 0.2022194821208385
+  },
+  {
+    "row": 8,
+    "id": "state",
+    "current": 7630000,
+    "monthly": 579000,
+    "share": 0.3912820512820513,
+    "commercialShare": null,
+    "growth": 0.04549191559331334
+  },
+  {
+    "row": 9,
+    "id": "iit",
+    "current": 4900000,
+    "monthly": 622000,
+    "share": 0.2512820512820513,
+    "commercialShare": null,
+    "growth": 0.7247448081661387
+  },
+  {
+    "row": 10,
+    "id": "commercial",
+    "current": 6970000,
+    "monthly": 569000,
+    "share": 0.35743589743589743,
+    "commercialShare": 1,
+    "growth": 0.1461930603519157
+  },
+  {
+    "row": 11,
+    "id": "kontur",
+    "current": 978000,
+    "monthly": 81000,
+    "share": 0.05015384615384615,
+    "commercialShare": 0.14031563845050216,
+    "growth": 0.19999999999999996
+  },
+  {
+    "row": 12,
+    "id": "it-monitoring",
+    "current": 2100000,
+    "monthly": 161000,
+    "share": 0.1076923076923077,
+    "commercialShare": 0.3012912482065997,
+    "growth": 0.17713004484304928
+  },
+  {
+    "row": 13,
+    "id": "tenzor",
+    "current": 516000,
+    "monthly": 46000,
+    "share": 0.02646153846153846,
+    "commercialShare": 0.07403156384505022,
+    "growth": 0.270935960591133
+  },
+  {
+    "row": 14,
+    "id": "sbercorus",
+    "current": 724000,
+    "monthly": 47000,
+    "share": 0.03712820512820513,
+    "commercialShare": 0.10387374461979913,
+    "growth": 0.09696969696969693
+  },
+  {
+    "row": 15,
+    "id": "modum",
+    "current": 709000,
+    "monthly": 62000,
+    "share": 0.03635897435897436,
+    "commercialShare": 0.10172166427546628,
+    "growth": null
+  },
+  {
+    "row": 16,
+    "id": "tbank",
+    "current": 342000,
+    "monthly": 37000,
+    "share": 0.017538461538461537,
+    "commercialShare": 0.049067431850789094,
+    "growth": null
+  },
+  {
+    "row": 17,
+    "id": "analytical-center",
+    "current": null,
+    "monthly": null,
+    "share": null,
+    "commercialShare": null,
+    "growth": null
+  }
+]

@@ -1,0 +1,40 @@
+{
+  "date": "2026-12-10",
+  "approval": "Согласовано. Замени фразу в карточке Казначейства на «Платная выдача предусмотрена на 2027–2029 годы», обнови таблицу и HTML Market. Ничего не публикуй.",
+  "before": "Норма рассчитана на 2027–2029 годы.",
+  "after": "Платная выдача предусмотрена на 2027–2029 годы.",
+  "table": {
+    "sheet": "Market",
+    "row": 11,
+    "item": 11,
+    "card": 1
+  },
+  "html": "Market.html",
+  "published": false,
+  "verification": {
+    "buildPassed": true,
+    "testsPassed": 58,
+    "allSevenCanonicalDataCheckPassed": true,
+    "marketRenderCheckPassed": true
+  },
+  "rounding": {
+    "approved": true,
+    "tableRow": 9,
+    "item": 64,
+    "visible": [
+      "5,0% → 5,1%",
+      "13,1% → 14,1%"
+    ],
+    "tooltip": [
+      "+0,07 п.п.",
+      "+1,1 п.п."
+    ],
+    "methodology": "docs/MARKET_PAGE_METHOD.md §5.3"
+  },
+  "currentHtmlLocation": {
+    "root": true,
+    "preview": true,
+    "syncCommand": "node scripts/export-all-pages.mjs",
+    "archiveUnchanged": true
+  }
+}

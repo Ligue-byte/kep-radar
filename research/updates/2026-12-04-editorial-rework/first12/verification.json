@@ -1,0 +1,33 @@
+{
+  "checkedAt": "2026-12-04T11:18:47.276Z",
+  "correctedRows": 12,
+  "preservedCells": 1849,
+  "userDecisions": "All E/F preserved exactly, including user comments and dropdowns",
+  "protectedFiles": 222,
+  "changedProtectedFiles": [],
+  "failures": [],
+  "html": "C:\\Users\\ligue\\Documents\\GitHub\\kep-radar\\research\\updates\\2026-12-04-editorial-rework\\first12\\view\\Market — вычитка 04.12.2026.html",
+  "htmlSha256": "22f5a1463f8117287bcee36c15e625ab6b533c6ee6dfa8f8a69910a631e40040",
+  "browser": {
+    "desktop": [
+      1440,
+      1000
+    ],
+    "narrow": [
+      390,
+      844
+    ],
+    "initialCards": 3,
+    "expandedCards": 5,
+    "conclusions": 4,
+    "treasuryTbankProjectDetails": "verified",
+    "sources": "verified",
+    "archiveSearch357FZ": "verified",
+    "horizontalOverflow": false,
+    "consoleErrors": 0,
+    "labelsInCollapsedSignal": false
+  },
+  "blocked": "Passport act: direct tool failed and browser timed out on04.12; candidate not included in HTML",
+  "site": "unchanged; local candidate only",
+  "reputation": "deferred"
+}

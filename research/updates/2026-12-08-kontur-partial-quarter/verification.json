@@ -1,0 +1,18 @@
+{
+  "partial": {
+    "year": 2026,
+    "quarter": "Q4",
+    "period": "Октябрь–ноябрь 2026",
+    "individuals": 166994,
+    "fns": 31499,
+    "individualsYoy": 0.16539422446159646,
+    "fnsYoy": -0.02735834491276823
+  },
+  "analysis": "За октябрь–ноябрь 2026 года выпуск КЭП физлиц вырос на 16,5%, а выпуск КЭП ФНС снизился на 2,7% к тем же месяцам 2025 года.",
+  "published": false,
+  "checks": "54 tests passed; build-pages passed; full embedded page script passed, four quarter groups present; saved XLSX read with typed reader; user E/F unchanged",
+  "sheet": {
+    "item": 52,
+    "row": 7
+  }
+}

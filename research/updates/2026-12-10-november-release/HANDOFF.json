@@ -1,0 +1,50 @@
+{
+  "date": "2026-12-10",
+  "instruction": "Update all pages and dependent analyses to January–November using new rating; reconcile with working Excel; preserve history; record before/after in approval table; root Excel next to HTML; no publication.",
+  "status": "complete_local_update",
+  "source": "https://t.me/ep_uc/5948",
+  "sourcePublishedAt": "2026-12-04T05:03:20Z",
+  "period": "January–November 2026 versus same period 2025",
+  "baselineNote": "2025 baseline is annual total minus December, explicitly labeled; source rounding retained.",
+  "canonicalInputs": [
+    "research/market/kep-observations-2026-12-10.json",
+    "research/market/editorial-2026-12-10-approved.json",
+    "research/market/signals/registry-2026-12-10-approved.json"
+  ],
+  "generator": "scripts/build-kep-release-data.mjs",
+  "html": [
+    "Market.html",
+    "Контур.html",
+    "Основание.html",
+    "Saby.html",
+    "Такском.html",
+    "Калуга Астрал.html",
+    "Сравнение УЦ.html"
+  ],
+  "previewMirror": true,
+  "workbook": "Рейтинг КЭП.xlsx",
+  "priorSourceSnapshot": "research/updates/2026-12-10-november-release/before/",
+  "priorHtmlArchive": "archive/local-html/2026-12-10-before-november/",
+  "tableMap": "research/updates/2026-12-10-november-release/table-row-map.json",
+  "verification": {
+    "buildPassed": true,
+    "testsPassed": 60,
+    "actualSevenRoutesPassed": true,
+    "excelSavedValuesFormulasDatesLinksImagePassed": true,
+    "excelAgainstSite55ValuesPassed": true,
+    "tableEntriesVerified": 17,
+    "priorCommentsVerified": 24,
+    "unrelatedDataPreserved": true
+  },
+  "hashes": {
+    "Market.html": "e5724920cd29cbf4bdcd0b66a0b13cdbc091904f913829ae5fbfe32b6409afeb",
+    "Контур.html": "d52c07624027af270001689fd029d4488bfd86113f747d3c6813a5773842628e",
+    "Основание.html": "071912c367b199f9af13d9a23ce9f46f226b38df068087a27b55ef404ffb2901",
+    "Saby.html": "dd3484e4b63af95aee71084153b5cff9371e7efd90f7feac0ebb15532b108b93",
+    "Такском.html": "aa10bbc250bec623734da30d427267d2e48fdca0fbcbd2563b5edc96d7e0a1f9",
+    "Калуга Астрал.html": "b5933277903a5dbb507a5eec53eb89c71eeaf3f298d886d77e7b1f43bd80eaed",
+    "Сравнение УЦ.html": "bee6729a2e50f1ccca75b76f675159ac5901764e2a427aa44d460b66dae58c1e",
+    "Рейтинг КЭП.xlsx": "db9108bcf19b5376ba339b4378217f6a10d7869ce8ff19b21b3eb9c89f9e36c8"
+  },
+  "published": false
+}

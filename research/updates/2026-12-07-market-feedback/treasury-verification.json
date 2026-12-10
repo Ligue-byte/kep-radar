@@ -1,0 +1,27 @@
+{
+  "treasuryRow": 68,
+  "treasuryItem": 11,
+  "treasuryCard": 1,
+  "effectiveAt": "2027-04-01",
+  "meaning": "Платная выдача КЭП Казначейства может усилить конкуренцию за часть организаций, которые сейчас получают подпись бесплатно. Насколько привлекательными окажутся предложения коммерческих УЦ, станет понятнее после утверждения платы и проверки их применимости в рабочих системах клиентов.",
+  "otherChatApprovalsRecorded": [
+    1,
+    3,
+    5,
+    10,
+    12,
+    13,
+    14,
+    15
+  ],
+  "commentsAndDecisionsPreserved": true,
+  "unrelatedCellsPreserved": 394,
+  "protectedFilesUnchanged": 222,
+  "marketOutsideRequestedDateAndSignalChangesUnchanged": true,
+  "htmlSyntax": true,
+  "analysisLabels": "passed",
+  "browserQa": "Not repeated: file:// browser policy rejection remains in effect",
+  "published": false,
+  "html": "research/updates/2026-12-07-market-feedback/view/Market — вычитка 07.12.2026.html",
+  "sha256": "11f02cdb17bf5c94d37d80dbb461aaf7d956456019742c6c8ef588a9472e9e3d"
+}

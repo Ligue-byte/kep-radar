@@ -1,0 +1,2663 @@
+[
+  {
+    "url": "https://e-trust.gosuslugi.ru/registry/accreditation/1026605606620",
+    "key": "42065e6750c082",
+    "checkedAt": "2026-12-03T13:34:10.642Z",
+    "method": "Edge headless",
+    "status": 200,
+    "finalUrl": "https://e-trust.gosuslugi.ru/registry/accreditation/1026605606620",
+    "sha256": "b598c63854ab0b30905ee66e396e3fb69436b2f623f6de2fd6d1eb5c08d1f115",
+    "file": "42065e6750c082.html",
+    "title": "Портал УФО",
+    "links": [
+      {
+        "text": "",
+        "href": "https://e-trust.gosuslugi.ru/"
+      },
+      {
+        "text": "Скачать TSL",
+        "href": "https://e-trust.gosuslugi.ru/app/scc/portal/api/v1/portal/ca/getxml"
+      },
+      {
+        "text": "\n                  Проверка квалифицированной ЭП\n                ",
+        "href": "https://e-trust.gosuslugi.ru/check/sign"
+      },
+      {
+        "text": "\n                  Проверка УНЭП\n                ",
+        "href": "https://e-trust.gosuslugi.ru/check/sign-unep"
+      },
+      {
+        "text": "\n                  Проверка cертификата\n                ",
+        "href": "https://e-trust.gosuslugi.ru/check/cert"
+      },
+      {
+        "text": "\n                  Проверка МЧД\n                ",
+        "href": "https://e-trust.gosuslugi.ru/check-emchd/once"
+      },
+      {
+        "text": "\n                  Проверка МЧД и сертификата представителя\n                ",
+        "href": "https://e-trust.gosuslugi.ru/check-emchd/cert"
+      },
+      {
+        "text": "\n                  Проверка МЧД и ЭП представителя\n                ",
+        "href": "https://e-trust.gosuslugi.ru/check-emchd/sign"
+      },
+      {
+        "text": "Аккредитованные УЦ",
+        "href": "https://e-trust.gosuslugi.ru/registry/accreditation"
+      },
+      {
+        "text": "Головной УЦ",
+        "href": "https://e-trust.gosuslugi.ru/registry/main"
+      },
+      {
+        "text": "Сертификаты УФО",
+        "href": "https://e-trust.gosuslugi.ru/registry/cert"
+      },
+      {
+        "text": "Сертификаты, переданные АУЦ",
+        "href": "https://e-trust.gosuslugi.ru/registry/cert-auc"
+      },
+      {
+        "text": "http://ca.kontur.ru",
+        "href": "http://ca.kontur.ru/"
+      },
+      {
+        "text": "A2BD7528E6C9467947E6C5F0E984109FD5EE0F71",
+        "href": "https://e-trust.gosuslugi.ru/app/scc/portal/api/v1/portal/ca/download/A2BD7528E6C9467947E6C5F0E984109FD5EE0F71"
+      },
+      {
+        "text": "http://cdp2.skbkontur.ru/cdp/kontur-q-2018.crl",
+        "href": "http://cdp2.skbkontur.ru/cdp/kontur-q-2018.crl"
+      },
+      {
+        "text": "http://cdp.skbkontur.ru/cdp/kontur-q-2018.crl",
+        "href": "http://cdp.skbkontur.ru/cdp/kontur-q-2018.crl"
+      },
+      {
+        "text": "AE6A6E2B96815A832538BF72086E02C22594C30D",
+        "href": "https://e-trust.gosuslugi.ru/app/scc/portal/api/v1/portal/ca/download/AE6A6E2B96815A832538BF72086E02C22594C30D"
+      },
+      {
+        "text": "http://cdp2.skbkontur.ru/cdp/kontur-q-2025.crl",
+        "href": "http://cdp2.skbkontur.ru/cdp/kontur-q-2025.crl"
+      },
+      {
+        "text": "http://cdp.skbkontur.ru/cdp/kontur-q-2025.crl",
+        "href": "http://cdp.skbkontur.ru/cdp/kontur-q-2025.crl"
+      },
+      {
+        "text": "AD7758D649BE895DD179D9A9DE255AD60BD51A4D",
+        "href": "https://e-trust.gosuslugi.ru/app/scc/portal/api/v1/portal/ca/download/AD7758D649BE895DD179D9A9DE255AD60BD51A4D"
+      },
+      {
+        "text": "http://cdp2.skbkontur.ru/cdp/kontur-q-2017.crl",
+        "href": "http://cdp2.skbkontur.ru/cdp/kontur-q-2017.crl"
+      },
+      {
+        "text": "http://cdp.skbkontur.ru/cdp/kontur-q-2017.crl",
+        "href": "http://cdp.skbkontur.ru/cdp/kontur-q-2017.crl"
+      },
+      {
+        "text": "1B2F8D6BECA768F9A57393B534C8C225FA6E644F",
+        "href": "https://e-trust.gosuslugi.ru/app/scc/portal/api/v1/portal/ca/download/1B2F8D6BECA768F9A57393B534C8C225FA6E644F"
+      },
+      {
+        "text": "http://cdp.skbkontur.ru/cdp/skbkontur-q-2024.crl",
+        "href": "http://cdp.skbkontur.ru/cdp/skbkontur-q-2024.crl"
+      },
+      {
+        "text": "http://cdp2.skbkontur.ru/cdp/skbkontur-q-2024.crl",
+        "href": "http://cdp2.skbkontur.ru/cdp/skbkontur-q-2024.crl"
+      },
+      {
+        "text": "F64A1515BECB1C9AB5F2EA065112E3FAC3C851A0",
+        "href": "https://e-trust.gosuslugi.ru/app/scc/portal/api/v1/portal/ca/download/F64A1515BECB1C9AB5F2EA065112E3FAC3C851A0"
+      },
+      {
+        "text": "http://cdp.skbkontur.ru/cdp/skbkontur-q-2022.crl",
+        "href": "http://cdp.skbkontur.ru/cdp/skbkontur-q-2022.crl"
+      },
+      {
+        "text": "http://cdp2.skbkontur.ru/cdp/skbkontur-q-2022.crl",
+        "href": "http://cdp2.skbkontur.ru/cdp/skbkontur-q-2022.crl"
+      },
+      {
+        "text": "5563F210B130B5DBA670E1E9242194AAD78CECA1",
+        "href": "https://e-trust.gosuslugi.ru/app/scc/portal/api/v1/portal/ca/download/5563F210B130B5DBA670E1E9242194AAD78CECA1"
+      },
+      {
+        "text": "http://cdp.skbkontur.ru/cdp/skbkontur-q-2025.crl",
+        "href": "http://cdp.skbkontur.ru/cdp/skbkontur-q-2025.crl"
+      },
+      {
+        "text": "http://cdp2.skbkontur.ru/cdp/skbkontur-q-2025.crl",
+        "href": "http://cdp2.skbkontur.ru/cdp/skbkontur-q-2025.crl"
+      },
+      {
+        "text": "0BD03405E504AED7D8C45260A589B3D8C9B6DD40",
+        "href": "https://e-trust.gosuslugi.ru/app/scc/portal/api/v1/portal/ca/download/0BD03405E504AED7D8C45260A589B3D8C9B6DD40"
+      },
+      {
+        "text": "http://cdp2.skbkontur.ru/cdp/kontur-q-2026.crl",
+        "href": "http://cdp2.skbkontur.ru/cdp/kontur-q-2026.crl"
+      },
+      {
+        "text": "http://cdp.skbkontur.ru/cdp/kontur-q-2026.crl",
+        "href": "http://cdp.skbkontur.ru/cdp/kontur-q-2026.crl"
+      },
+      {
+        "text": "16159C984E6548BDCD0A2C518E493B8194BB0E33",
+        "href": "https://e-trust.gosuslugi.ru/app/scc/portal/api/v1/portal/ca/download/16159C984E6548BDCD0A2C518E493B8194BB0E33"
+      },
+      {
+        "text": "http://cdp.skbkontur.ru/cdp/skbkontur-q1-2021.crl",
+        "href": "http://cdp.skbkontur.ru/cdp/skbkontur-q1-2021.crl"
+      },
+      {
+        "text": "http://cdp2.skbkontur.ru/cdp/skbkontur-q1-2021.crl",
+        "href": "http://cdp2.skbkontur.ru/cdp/skbkontur-q1-2021.crl"
+      },
+      {
+        "text": "13E418CD7EA9F7832195FEA36B82F3A60CD34574",
+        "href": "https://e-trust.gosuslugi.ru/app/scc/portal/api/v1/portal/ca/download/13E418CD7EA9F7832195FEA36B82F3A60CD34574"
+      },
+      {
+        "text": "http://cdp2.skbkontur.ru/cdp/skbkontur-q1-2019.crl",
+        "href": "http://cdp2.skbkontur.ru/cdp/skbkontur-q1-2019.crl"
+      },
+      {
+        "text": "http://cdp.skbkontur.ru/cdp/skbkontur-q1-2019.crl",
+        "href": "http://cdp.skbkontur.ru/cdp/skbkontur-q1-2019.crl"
+      },
+      {
+        "text": "CEC84B866D895E85522A7CF463ACB7ADAB60F2FA",
+        "href": "https://e-trust.gosuslugi.ru/app/scc/portal/api/v1/portal/ca/download/CEC84B866D895E85522A7CF463ACB7ADAB60F2FA"
+      },
+      {
+        "text": "http://cdp2.skbkontur.ru/cdp/skbkontur-q1-2020.crl",
+        "href": "http://cdp2.skbkontur.ru/cdp/skbkontur-q1-2020.crl"
+      },
+      {
+        "text": "http://cdp.skbkontur.ru/cdp/skbkontur-q1-2020.crl",
+        "href": "http://cdp.skbkontur.ru/cdp/skbkontur-q1-2020.crl"
+      },
+      {
+        "text": "541EB1FB306CB440A71068443E80ACCF5E7C2106",
+        "href": "https://e-trust.gosuslugi.ru/app/scc/portal/api/v1/portal/ca/download/541EB1FB306CB440A71068443E80ACCF5E7C2106"
+      },
+      {
+        "text": "http://cdp2.skbkontur.ru/cdp/skbkontur-q1-2018.crl",
+        "href": "http://cdp2.skbkontur.ru/cdp/skbkontur-q1-2018.crl"
+      },
+      {
+        "text": "http://cdp.skbkontur.ru/cdp/skbkontur-q1-2018.crl",
+        "href": "http://cdp.skbkontur.ru/cdp/skbkontur-q1-2018.crl"
+      },
+      {
+        "text": "AB1E8B32FBC0FDC4C3EB615C14A86D3A65FA0FF8",
+        "href": "https://e-trust.gosuslugi.ru/app/scc/portal/api/v1/portal/ca/download/AB1E8B32FBC0FDC4C3EB615C14A86D3A65FA0FF8"
+      },
+      {
+        "text": "http://cdp2.skbkontur.ru/cdp/skbkontur-q1-2022.crl",
+        "href": "http://cdp2.skbkontur.ru/cdp/skbkontur-q1-2022.crl"
+      },
+      {
+        "text": "http://cdp.skbkontur.ru/cdp/skbkontur-q1-2022.crl",
+        "href": "http://cdp.skbkontur.ru/cdp/skbkontur-q1-2022.crl"
+      },
+      {
+        "text": "703B8B1CB7F8AE54DCEC86F33C783E0AC6094B8A",
+        "href": "https://e-trust.gosuslugi.ru/app/scc/portal/api/v1/portal/ca/download/703B8B1CB7F8AE54DCEC86F33C783E0AC6094B8A"
+      },
+      {
+        "text": "http://cdp.skbkontur.ru/cdp/kontur-q1-2017.crl",
+        "href": "http://cdp.skbkontur.ru/cdp/kontur-q1-2017.crl"
+      },
+      {
+        "text": "http://cdp2.skbkontur.ru/cdp/kontur-q1-2017.crl",
+        "href": "http://cdp2.skbkontur.ru/cdp/kontur-q1-2017.crl"
+      },
+      {
+        "text": "2471EF4004DA57A7B5939355C66C30DCAC26A794",
+        "href": "https://e-trust.gosuslugi.ru/app/scc/portal/api/v1/portal/ca/download/2471EF4004DA57A7B5939355C66C30DCAC26A794"
+      },
+      {
+        "text": "http://cdp2.skbkontur.ru/cdp/skbkontur-q-2021.crl",
+        "href": "http://cdp2.skbkontur.ru/cdp/skbkontur-q-2021.crl"
+      },
+      {
+        "text": "http://cdp.skbkontur.ru/cdp/skbkontur-q-2021.crl",
+        "href": "http://cdp.skbkontur.ru/cdp/skbkontur-q-2021.crl"
+      },
+      {
+        "text": "624F3915FF7E12B6374D3918501C637078E7F8C7",
+        "href": "https://e-trust.gosuslugi.ru/app/scc/portal/api/v1/portal/ca/download/624F3915FF7E12B6374D3918501C637078E7F8C7"
+      },
+      {
+        "text": "http://cdp2.skbkontur.ru/cdp/skbkontur-q-2020.crl",
+        "href": "http://cdp2.skbkontur.ru/cdp/skbkontur-q-2020.crl"
+      },
+      {
+        "text": "http://cdp.skbkontur.ru/cdp/skbkontur-q-2020.crl",
+        "href": "http://cdp.skbkontur.ru/cdp/skbkontur-q-2020.crl"
+      },
+      {
+        "text": "E5280BBAD16EC10CECF25262E54ED278A8B2CEA8",
+        "href": "https://e-trust.gosuslugi.ru/app/scc/portal/api/v1/portal/ca/download/E5280BBAD16EC10CECF25262E54ED278A8B2CEA8"
+      },
+      {
+        "text": "http://cdp.skbkontur.ru/cdp/skbkontur-q-2019.crl",
+        "href": "http://cdp.skbkontur.ru/cdp/skbkontur-q-2019.crl"
+      },
+      {
+        "text": "http://cdp2.skbkontur.ru/cdp/skbkontur-q-2019.crl",
+        "href": "http://cdp2.skbkontur.ru/cdp/skbkontur-q-2019.crl"
+      },
+      {
+        "text": "9EDEC37F9BB6A5A72D92C7F89F5895C394CE7C8B",
+        "href": "https://e-trust.gosuslugi.ru/app/scc/portal/api/v1/portal/ca/download/9EDEC37F9BB6A5A72D92C7F89F5895C394CE7C8B"
+      },
+      {
+        "text": "http://cdp.skbkontur.ru/cdp/kontur-q1-2018.crl",
+        "href": "http://cdp.skbkontur.ru/cdp/kontur-q1-2018.crl"
+      },
+      {
+        "text": "http://cdp2.skbkontur.ru/cdp/kontur-q1-2018.crl",
+        "href": "http://cdp2.skbkontur.ru/cdp/kontur-q1-2018.crl"
+      },
+      {
+        "text": "699CA433E4B8E49069171558DE10BD170E12F0E4",
+        "href": "https://e-trust.gosuslugi.ru/app/scc/portal/api/v1/portal/ca/download/699CA433E4B8E49069171558DE10BD170E12F0E4"
+      },
+      {
+        "text": "http://cdp2.skbkontur.ru/cdp/skbkontur-q-2018.crl",
+        "href": "http://cdp2.skbkontur.ru/cdp/skbkontur-q-2018.crl"
+      },
+      {
+        "text": "http://cdp.skbkontur.ru/cdp/skbkontur-q-2018.crl",
+        "href": "http://cdp.skbkontur.ru/cdp/skbkontur-q-2018.crl"
+      },
+      {
+        "text": "Проверка ЭП",
+        "href": "https://e-trust.gosuslugi.ru/check"
+      },
+      {
+        "text": "Проверка квалифицированной ЭП",
+        "href": "https://e-trust.gosuslugi.ru/check/sign"
+      },
+      {
+        "text": "Проверка УНЭП",
+        "href": "https://e-trust.gosuslugi.ru/check/sign-unep"
+      },
+      {
+        "text": "Проверка cертификата",
+        "href": "https://e-trust.gosuslugi.ru/check/cert"
+      },
+      {
+        "text": "Проверка МЧД",
+        "href": "https://e-trust.gosuslugi.ru/check-emchd"
+      },
+      {
+        "text": "Проверка МЧД",
+        "href": "https://e-trust.gosuslugi.ru/check-emchd/once"
+      },
+      {
+        "text": "Проверка МЧД и сертификата представителя",
+        "href": "https://e-trust.gosuslugi.ru/check-emchd/cert"
+      },
+      {
+        "text": "Проверка МЧД и ЭП представителя",
+        "href": "https://e-trust.gosuslugi.ru/check-emchd/sign"
+      },
+      {
+        "text": "Реестры",
+        "href": "https://e-trust.gosuslugi.ru/registry"
+      },
+      {
+        "text": "Аккредитованные УЦ",
+        "href": "https://e-trust.gosuslugi.ru/registry/accreditation"
+      },
+      {
+        "text": "Головной УЦ",
+        "href": "https://e-trust.gosuslugi.ru/registry/main"
+      },
+      {
+        "text": "Сертификаты УФО",
+        "href": "https://e-trust.gosuslugi.ru/registry/cert"
+      },
+      {
+        "text": "Сертификаты, переданные АУЦ",
+        "href": "https://e-trust.gosuslugi.ru/registry/cert-auc"
+      },
+      {
+        "text": "Мониторинг АУЦ",
+        "href": "https://e-trust.gosuslugi.ru/monitoring"
+      },
+      {
+        "text": "Минцифры России",
+        "href": "https://digital.gov.ru/"
+      },
+      {
+        "text": "+7 (495) 771 8000",
+        "href": "tel:+7(495)7718000"
+      },
+      {
+        "text": "office@digital.gov.ru",
+        "href": "mailto:office@digital.gov.ru"
+      },
+      {
+        "text": "digital.gov.ru/ru/appeals/license/",
+        "href": "https://digital.gov.ru/ru/appeals/license/"
+      },
+      {
+        "text": "8 (800) 200 2139",
+        "href": "tel:8(800)2002139"
+      },
+      {
+        "text": "sd@sc.digital.gov.ru",
+        "href": "mailto:sd@sc.digital.gov.ru"
+      }
+    ]
+  },
+  {
+    "url": "https://e-trust.gosuslugi.ru/registry/accreditation/1116673008539",
+    "key": "cb5f6d122b4b4e",
+    "checkedAt": "2026-12-03T13:34:10.643Z",
+    "method": "Edge headless",
+    "status": 200,
+    "finalUrl": "https://e-trust.gosuslugi.ru/registry/accreditation/1116673008539",
+    "sha256": "221c5476b6d2fdb87b7bd61aabb9bbfe3fa9b400d3dfc6f1c76e385bfb8463ef",
+    "file": "cb5f6d122b4b4e.html",
+    "title": "Портал УФО",
+    "links": [
+      {
+        "text": "",
+        "href": "https://e-trust.gosuslugi.ru/"
+      },
+      {
+        "text": "Скачать TSL",
+        "href": "https://e-trust.gosuslugi.ru/app/scc/portal/api/v1/portal/ca/getxml"
+      },
+      {
+        "text": "\n                  Проверка квалифицированной ЭП\n                ",
+        "href": "https://e-trust.gosuslugi.ru/check/sign"
+      },
+      {
+        "text": "\n                  Проверка УНЭП\n                ",
+        "href": "https://e-trust.gosuslugi.ru/check/sign-unep"
+      },
+      {
+        "text": "\n                  Проверка cертификата\n                ",
+        "href": "https://e-trust.gosuslugi.ru/check/cert"
+      },
+      {
+        "text": "\n                  Проверка МЧД\n                ",
+        "href": "https://e-trust.gosuslugi.ru/check-emchd/once"
+      },
+      {
+        "text": "\n                  Проверка МЧД и сертификата представителя\n                ",
+        "href": "https://e-trust.gosuslugi.ru/check-emchd/cert"
+      },
+      {
+        "text": "\n                  Проверка МЧД и ЭП представителя\n                ",
+        "href": "https://e-trust.gosuslugi.ru/check-emchd/sign"
+      },
+      {
+        "text": "Аккредитованные УЦ",
+        "href": "https://e-trust.gosuslugi.ru/registry/accreditation"
+      },
+      {
+        "text": "Головной УЦ",
+        "href": "https://e-trust.gosuslugi.ru/registry/main"
+      },
+      {
+        "text": "Сертификаты УФО",
+        "href": "https://e-trust.gosuslugi.ru/registry/cert"
+      },
+      {
+        "text": "Сертификаты, переданные АУЦ",
+        "href": "https://e-trust.gosuslugi.ru/registry/cert-auc"
+      },
+      {
+        "text": "http://sertum.ru/",
+        "href": "http://sertum.ru/"
+      },
+      {
+        "text": "91C2A8AC26DE616FFF487A75C5343DD8A05032FB",
+        "href": "https://e-trust.gosuslugi.ru/app/scc/portal/api/v1/portal/ca/download/91C2A8AC26DE616FFF487A75C5343DD8A05032FB"
+      },
+      {
+        "text": "http://ca.sertum.ru/cdp/sertum-pro-q-2018.crl",
+        "href": "http://ca.sertum.ru/cdp/sertum-pro-q-2018.crl"
+      },
+      {
+        "text": "http://ca.sertum-pro.ru/cdp/sertum-pro-q-2018.crl",
+        "href": "http://ca.sertum-pro.ru/cdp/sertum-pro-q-2018.crl"
+      },
+      {
+        "text": "ED972E91562D65F43780E0060369EBE55CB65EFC",
+        "href": "https://e-trust.gosuslugi.ru/app/scc/portal/api/v1/portal/ca/download/ED972E91562D65F43780E0060369EBE55CB65EFC"
+      },
+      {
+        "text": "http://ca.sertum.ru/cdp/sertum-pro-q-2022.crl",
+        "href": "http://ca.sertum.ru/cdp/sertum-pro-q-2022.crl"
+      },
+      {
+        "text": "http://ca.sertum-pro.ru/cdp/sertum-pro-q-2022.crl",
+        "href": "http://ca.sertum-pro.ru/cdp/sertum-pro-q-2022.crl"
+      },
+      {
+        "text": "98047F2D7DE9383A9AC03BBF04D98E2982B18E50",
+        "href": "https://e-trust.gosuslugi.ru/app/scc/portal/api/v1/portal/ca/download/98047F2D7DE9383A9AC03BBF04D98E2982B18E50"
+      },
+      {
+        "text": "http://ca.sertum-pro.ru/cdp/sertum-pro-q-2021.crl",
+        "href": "http://ca.sertum-pro.ru/cdp/sertum-pro-q-2021.crl"
+      },
+      {
+        "text": "http://ca.sertum.ru/cdp/sertum-pro-q-2021.crl",
+        "href": "http://ca.sertum.ru/cdp/sertum-pro-q-2021.crl"
+      },
+      {
+        "text": "B20574234F5101A2EB631844CE041DCD687678CF",
+        "href": "https://e-trust.gosuslugi.ru/app/scc/portal/api/v1/portal/ca/download/B20574234F5101A2EB631844CE041DCD687678CF"
+      },
+      {
+        "text": "http://ca.sertum-pro.ru/cdp/sertum-pro-2023.crl",
+        "href": "http://ca.sertum-pro.ru/cdp/sertum-pro-2023.crl"
+      },
+      {
+        "text": "http://ca.sertum.ru/cdp/sertum-pro-2023.crl",
+        "href": "http://ca.sertum.ru/cdp/sertum-pro-2023.crl"
+      },
+      {
+        "text": "89D8C5331C49E063B92BA9F93D426AB8C960AE72",
+        "href": "https://e-trust.gosuslugi.ru/app/scc/portal/api/v1/portal/ca/download/89D8C5331C49E063B92BA9F93D426AB8C960AE72"
+      },
+      {
+        "text": "http://ca.sertum-pro.ru/cdp/sertum-q-2026.crl",
+        "href": "http://ca.sertum-pro.ru/cdp/sertum-q-2026.crl"
+      },
+      {
+        "text": "http://ca.sertum-pro.ru/cdp/sertum-q-2026.crl",
+        "href": "http://ca.sertum-pro.ru/cdp/sertum-q-2026.crl"
+      },
+      {
+        "text": "D6500E39E3899570FD687725AAD2F29885E20C8F",
+        "href": "https://e-trust.gosuslugi.ru/app/scc/portal/api/v1/portal/ca/download/D6500E39E3899570FD687725AAD2F29885E20C8F"
+      },
+      {
+        "text": "http://ca.sertum-pro.ru/cdp/sertum-q-2025.crl",
+        "href": "http://ca.sertum-pro.ru/cdp/sertum-q-2025.crl"
+      },
+      {
+        "text": "http://ca.sertum.ru/cdp/sertum-q-2025.crl",
+        "href": "http://ca.sertum.ru/cdp/sertum-q-2025.crl"
+      },
+      {
+        "text": "6F955FA6DB815B4D9D3C74FD90410E94A4CDF221",
+        "href": "https://e-trust.gosuslugi.ru/app/scc/portal/api/v1/portal/ca/download/6F955FA6DB815B4D9D3C74FD90410E94A4CDF221"
+      },
+      {
+        "text": "http://ca.sertum.ru/cdp/sertum-pro-2024.crl",
+        "href": "http://ca.sertum.ru/cdp/sertum-pro-2024.crl"
+      },
+      {
+        "text": "http://ca.sertum-pro.ru/cdp/sertum-pro-2024.crl",
+        "href": "http://ca.sertum-pro.ru/cdp/sertum-pro-2024.crl"
+      },
+      {
+        "text": "83D16C9DC2C36A17C8516B91FC9A7B32246EA519",
+        "href": "https://e-trust.gosuslugi.ru/app/scc/portal/api/v1/portal/ca/download/83D16C9DC2C36A17C8516B91FC9A7B32246EA519"
+      },
+      {
+        "text": "http://ca.sertum-pro.ru/cdp/sertum-pro-2022.crl",
+        "href": "http://ca.sertum-pro.ru/cdp/sertum-pro-2022.crl"
+      },
+      {
+        "text": "http://ca.sertum.ru/cdp/sertum-pro-2022.crl",
+        "href": "http://ca.sertum.ru/cdp/sertum-pro-2022.crl"
+      },
+      {
+        "text": "460B97F34AF1AA20C31467A30203DB755F1FDF36",
+        "href": "https://e-trust.gosuslugi.ru/app/scc/portal/api/v1/portal/ca/download/460B97F34AF1AA20C31467A30203DB755F1FDF36"
+      },
+      {
+        "text": "http://ca.sertum-pro.ru/cdp/sertum-q-2016.crl",
+        "href": "http://ca.sertum-pro.ru/cdp/sertum-q-2016.crl"
+      },
+      {
+        "text": "http://ca.sertum.ru/cdp/sertum-q-2016.crl",
+        "href": "http://ca.sertum.ru/cdp/sertum-q-2016.crl"
+      },
+      {
+        "text": "2ADB1DE3CA137D0761AB6F0739DAC43707563440",
+        "href": "https://e-trust.gosuslugi.ru/app/scc/portal/api/v1/portal/ca/download/2ADB1DE3CA137D0761AB6F0739DAC43707563440"
+      },
+      {
+        "text": "http://ca.sertum-pro.ru/cdp/sertum-pro-q-2019.crl",
+        "href": "http://ca.sertum-pro.ru/cdp/sertum-pro-q-2019.crl"
+      },
+      {
+        "text": "http://ca.sertum.ru/cdp/sertum-pro-q-2019.crl",
+        "href": "http://ca.sertum.ru/cdp/sertum-pro-q-2019.crl"
+      },
+      {
+        "text": "8693BA0B5FB390A49D08CE41CA930B7D151D19C7",
+        "href": "https://e-trust.gosuslugi.ru/app/scc/portal/api/v1/portal/ca/download/8693BA0B5FB390A49D08CE41CA930B7D151D19C7"
+      },
+      {
+        "text": "http://ca.sertum.ru/cdp/sertum-pro-q-2020.crl",
+        "href": "http://ca.sertum.ru/cdp/sertum-pro-q-2020.crl"
+      },
+      {
+        "text": "http://ca.sertum-pro.ru/cdp/sertum-pro-q-2020.crl",
+        "href": "http://ca.sertum-pro.ru/cdp/sertum-pro-q-2020.crl"
+      },
+      {
+        "text": "E64464F8A6BD6E3E6A68B82A563B942B2FC2EDFE",
+        "href": "https://e-trust.gosuslugi.ru/app/scc/portal/api/v1/portal/ca/download/E64464F8A6BD6E3E6A68B82A563B942B2FC2EDFE"
+      },
+      {
+        "text": "http://ca.sertum.ru/cdp/sertum-q-2018.crl",
+        "href": "http://ca.sertum.ru/cdp/sertum-q-2018.crl"
+      },
+      {
+        "text": "http://ca.sertum-pro.ru/cdp/sertum-q-2018.crl",
+        "href": "http://ca.sertum-pro.ru/cdp/sertum-q-2018.crl"
+      },
+      {
+        "text": "3BE756196B4AB2918B53BE72DED2D36AB87DD1E6",
+        "href": "https://e-trust.gosuslugi.ru/app/scc/portal/api/v1/portal/ca/download/3BE756196B4AB2918B53BE72DED2D36AB87DD1E6"
+      },
+      {
+        "text": "http://ca.sertum.ru/cdp/sertum-qs-2017.crl",
+        "href": "http://ca.sertum.ru/cdp/sertum-qs-2017.crl"
+      },
+      {
+        "text": "http://ca.sertum-pro.ru/cdp/sertum-qs-2017.crl",
+        "href": "http://ca.sertum-pro.ru/cdp/sertum-qs-2017.crl"
+      },
+      {
+        "text": "Проверка ЭП",
+        "href": "https://e-trust.gosuslugi.ru/check"
+      },
+      {
+        "text": "Проверка квалифицированной ЭП",
+        "href": "https://e-trust.gosuslugi.ru/check/sign"
+      },
+      {
+        "text": "Проверка УНЭП",
+        "href": "https://e-trust.gosuslugi.ru/check/sign-unep"
+      },
+      {
+        "text": "Проверка cертификата",
+        "href": "https://e-trust.gosuslugi.ru/check/cert"
+      },
+      {
+        "text": "Проверка МЧД",
+        "href": "https://e-trust.gosuslugi.ru/check-emchd"
+      },
+      {
+        "text": "Проверка МЧД",
+        "href": "https://e-trust.gosuslugi.ru/check-emchd/once"
+      },
+      {
+        "text": "Проверка МЧД и сертификата представителя",
+        "href": "https://e-trust.gosuslugi.ru/check-emchd/cert"
+      },
+      {
+        "text": "Проверка МЧД и ЭП представителя",
+        "href": "https://e-trust.gosuslugi.ru/check-emchd/sign"
+      },
+      {
+        "text": "Реестры",
+        "href": "https://e-trust.gosuslugi.ru/registry"
+      },
+      {
+        "text": "Аккредитованные УЦ",
+        "href": "https://e-trust.gosuslugi.ru/registry/accreditation"
+      },
+      {
+        "text": "Головной УЦ",
+        "href": "https://e-trust.gosuslugi.ru/registry/main"
+      },
+      {
+        "text": "Сертификаты УФО",
+        "href": "https://e-trust.gosuslugi.ru/registry/cert"
+      },
+      {
+        "text": "Сертификаты, переданные АУЦ",
+        "href": "https://e-trust.gosuslugi.ru/registry/cert-auc"
+      },
+      {
+        "text": "Мониторинг АУЦ",
+        "href": "https://e-trust.gosuslugi.ru/monitoring"
+      },
+      {
+        "text": "Минцифры России",
+        "href": "https://digital.gov.ru/"
+      },
+      {
+        "text": "+7 (495) 771 8000",
+        "href": "tel:+7(495)7718000"
+      },
+      {
+        "text": "office@digital.gov.ru",
+        "href": "mailto:office@digital.gov.ru"
+      },
+      {
+        "text": "digital.gov.ru/ru/appeals/license/",
+        "href": "https://digital.gov.ru/ru/appeals/license/"
+      },
+      {
+        "text": "8 (800) 200 2139",
+        "href": "tel:8(800)2002139"
+      },
+      {
+        "text": "sd@sc.digital.gov.ru",
+        "href": "mailto:sd@sc.digital.gov.ru"
+      }
+    ]
+  },
+  {
+    "url": "https://ca.kontur.ru/articles/54832-udostoveryayushchiy_centr_sertum_pro",
+    "key": "9422f36955d7a1",
+    "checkedAt": "2026-12-03T13:34:10.643Z",
+    "method": "Edge headless",
+    "status": 200,
+    "finalUrl": "https://ca.kontur.ru/articles/54832-udostoveryayushchiy_centr_sertum_pro",
+    "sha256": "b6c0c80ba5c39da116107317fff3892dc4578d0fa35abc255a8859fbbfce0ea5",
+    "file": "9422f36955d7a1.html",
+    "title": "Удостоверяющий центр ООО «Сертум-Про»: какое отношение он имеет к Контуру — Удостоверяющий центр",
+    "links": [
+      {
+        "text": "",
+        "href": "https://ca.kontur.ru/ep-na-mobilnom-telefone?utm_from=adv-top-ca-site-10264"
+      },
+      {
+        "text": "",
+        "href": "https://kontur.ru/products/docs?using=switcher&from=ca.kontur.ru&p=1210&utm_startpage=ca.kontur.ru%2Farticles%2F54832-udostoveryayushchiy_centr_sertum_pro&utm_orderpage=ca.kontur.ru%2Farticles%2F54832-udostoveryayushchiy_centr_sertum_pro"
+      },
+      {
+        "text": "",
+        "href": "https://kontur.ru/products/reporting?using=switcher&from=ca.kontur.ru&p=1210&utm_startpage=ca.kontur.ru%2Farticles%2F54832-udostoveryayushchiy_centr_sertum_pro&utm_orderpage=ca.kontur.ru%2Farticles%2F54832-udostoveryayushchiy_centr_sertum_pro"
+      },
+      {
+        "text": "",
+        "href": "https://kontur.ru/products/check?using=switcher&from=ca.kontur.ru&p=1210&utm_startpage=ca.kontur.ru%2Farticles%2F54832-udostoveryayushchiy_centr_sertum_pro&utm_orderpage=ca.kontur.ru%2Farticles%2F54832-udostoveryayushchiy_centr_sertum_pro"
+      },
+      {
+        "text": "",
+        "href": "https://kontur.ru/products/retail?using=switcher&from=ca.kontur.ru&p=1210&utm_startpage=ca.kontur.ru%2Farticles%2F54832-udostoveryayushchiy_centr_sertum_pro&utm_orderpage=ca.kontur.ru%2Farticles%2F54832-udostoveryayushchiy_centr_sertum_pro"
+      },
+      {
+        "text": "",
+        "href": "https://kontur.ru/products/trades?using=switcher&from=ca.kontur.ru&p=1210&utm_startpage=ca.kontur.ru%2Farticles%2F54832-udostoveryayushchiy_centr_sertum_pro&utm_orderpage=ca.kontur.ru%2Farticles%2F54832-udostoveryayushchiy_centr_sertum_pro"
+      },
+      {
+        "text": "",
+        "href": "https://kontur.ru/products/nedvizhimost?using=switcher&from=ca.kontur.ru&p=1210&utm_startpage=ca.kontur.ru%2Farticles%2F54832-udostoveryayushchiy_centr_sertum_pro&utm_orderpage=ca.kontur.ru%2Farticles%2F54832-udostoveryayushchiy_centr_sertum_pro"
+      },
+      {
+        "text": "",
+        "href": "https://kontur.ru/products/markirovka?using=switcher&from=ca.kontur.ru&p=1210&utm_startpage=ca.kontur.ru%2Farticles%2F54832-udostoveryayushchiy_centr_sertum_pro&utm_orderpage=ca.kontur.ru%2Farticles%2F54832-udostoveryayushchiy_centr_sertum_pro"
+      },
+      {
+        "text": "",
+        "href": "https://kontur.ru/products/communications?using=switcher&from=ca.kontur.ru&p=1210&utm_startpage=ca.kontur.ru%2Farticles%2F54832-udostoveryayushchiy_centr_sertum_pro&utm_orderpage=ca.kontur.ru%2Farticles%2F54832-udostoveryayushchiy_centr_sertum_pro"
+      },
+      {
+        "text": "",
+        "href": "https://kontur.ru/products/otkrytie-scheta?using=switcher&from=ca.kontur.ru&p=1210&utm_startpage=ca.kontur.ru%2Farticles%2F54832-udostoveryayushchiy_centr_sertum_pro&utm_orderpage=ca.kontur.ru%2Farticles%2F54832-udostoveryayushchiy_centr_sertum_pro"
+      },
+      {
+        "text": "",
+        "href": "https://kontur.ru/products/sales-and-marketing?using=switcher&from=ca.kontur.ru&p=1210&utm_startpage=ca.kontur.ru%2Farticles%2F54832-udostoveryayushchiy_centr_sertum_pro&utm_orderpage=ca.kontur.ru%2Farticles%2F54832-udostoveryayushchiy_centr_sertum_pro"
+      },
+      {
+        "text": "",
+        "href": "https://kontur.ru/products/information-security?using=switcher&from=ca.kontur.ru&p=1210&utm_startpage=ca.kontur.ru%2Farticles%2F54832-udostoveryayushchiy_centr_sertum_pro&utm_orderpage=ca.kontur.ru%2Farticles%2F54832-udostoveryayushchiy_centr_sertum_pro"
+      },
+      {
+        "text": "",
+        "href": "https://kontur.ru/products/ep?using=switcher&from=ca.kontur.ru&p=1210&utm_startpage=ca.kontur.ru%2Farticles%2F54832-udostoveryayushchiy_centr_sertum_pro&utm_orderpage=ca.kontur.ru%2Farticles%2F54832-udostoveryayushchiy_centr_sertum_pro"
+      },
+      {
+        "text": "",
+        "href": "https://kontur.ru/products/start?using=switcher&from=ca.kontur.ru&p=1210&utm_startpage=ca.kontur.ru%2Farticles%2F54832-udostoveryayushchiy_centr_sertum_pro&utm_orderpage=ca.kontur.ru%2Farticles%2F54832-udostoveryayushchiy_centr_sertum_pro"
+      },
+      {
+        "text": "",
+        "href": "https://kontur.ru/products/suppliers?using=switcher&from=ca.kontur.ru&p=1210&utm_startpage=ca.kontur.ru%2Farticles%2F54832-udostoveryayushchiy_centr_sertum_pro&utm_orderpage=ca.kontur.ru%2Farticles%2F54832-udostoveryayushchiy_centr_sertum_pro"
+      },
+      {
+        "text": "",
+        "href": "https://kontur.ru/products/big-business?using=switcher&from=ca.kontur.ru&p=1210&utm_startpage=ca.kontur.ru%2Farticles%2F54832-udostoveryayushchiy_centr_sertum_pro&utm_orderpage=ca.kontur.ru%2Farticles%2F54832-udostoveryayushchiy_centr_sertum_pro"
+      },
+      {
+        "text": "",
+        "href": "https://kontur.ru/products/gis?using=switcher&from=ca.kontur.ru&p=1210&utm_startpage=ca.kontur.ru%2Farticles%2F54832-udostoveryayushchiy_centr_sertum_pro&utm_orderpage=ca.kontur.ru%2Farticles%2F54832-udostoveryayushchiy_centr_sertum_pro"
+      },
+      {
+        "text": "",
+        "href": "https://kontur.ru/products/state?using=switcher&from=ca.kontur.ru&p=1210&utm_startpage=ca.kontur.ru%2Farticles%2F54832-udostoveryayushchiy_centr_sertum_pro&utm_orderpage=ca.kontur.ru%2Farticles%2F54832-udostoveryayushchiy_centr_sertum_pro"
+      },
+      {
+        "text": "",
+        "href": "https://kontur.ru/products/logistika?using=switcher&from=ca.kontur.ru&p=1210&utm_startpage=ca.kontur.ru%2Farticles%2F54832-udostoveryayushchiy_centr_sertum_pro&utm_orderpage=ca.kontur.ru%2Farticles%2F54832-udostoveryayushchiy_centr_sertum_pro"
+      },
+      {
+        "text": "",
+        "href": "https://kontur.ru/products?using=switcher&from=ca.kontur.ru&p=1210&utm_startpage=ca.kontur.ru%2Farticles%2F54832-udostoveryayushchiy_centr_sertum_pro&utm_orderpage=ca.kontur.ru%2Farticles%2F54832-udostoveryayushchiy_centr_sertum_pro"
+      },
+      {
+        "text": "",
+        "href": "https://kontur.ru/aegis?utm_from=adv-cardgraphic-slider1-aegis-9943&utm_startpage=ca.kontur.ru%2Farticles%2F54832-udostoveryayushchiy_centr_sertum_pro&utm_orderpage=ca.kontur.ru%2Farticles%2F54832-udostoveryayushchiy_centr_sertum_pro"
+      },
+      {
+        "text": "",
+        "href": "https://crypto.kontur.ru/?utm_from=adv-cardgraphic-slider1-crypto-9949&utm_startpage=ca.kontur.ru%2Farticles%2F54832-udostoveryayushchiy_centr_sertum_pro&utm_orderpage=ca.kontur.ru%2Farticles%2F54832-udostoveryayushchiy_centr_sertum_pro"
+      },
+      {
+        "text": "",
+        "href": "https://www.diadoc.ru/edo?utm_from=adv-cardgraphic-slider1-diadoc-9925&utm_startpage=ca.kontur.ru%2Farticles%2F54832-udostoveryayushchiy_centr_sertum_pro&utm_orderpage=ca.kontur.ru%2Farticles%2F54832-udostoveryayushchiy_centr_sertum_pro"
+      },
+      {
+        "text": "",
+        "href": "https://kontur.ru/extern/test-drive2?utm_from=adv-cardgraphic-slider1-extern-9906&utm_startpage=ca.kontur.ru%2Farticles%2F54832-udostoveryayushchiy_centr_sertum_pro&utm_orderpage=ca.kontur.ru%2Farticles%2F54832-udostoveryayushchiy_centr_sertum_pro"
+      },
+      {
+        "text": "",
+        "href": "https://ca.kontur.ru/articles/83729-kep_dlya_proektnyx_organizacij?utm_from=adv-cardgraphic-slider1-ca-9960"
+      },
+      {
+        "text": "",
+        "href": "https://kontur.ru/logistika?utm_from=adv-cardgraphic-slider1-logistika-9953&utm_startpage=ca.kontur.ru%2Farticles%2F54832-udostoveryayushchiy_centr_sertum_pro&utm_orderpage=ca.kontur.ru%2Farticles%2F54832-udostoveryayushchiy_centr_sertum_pro"
+      },
+      {
+        "text": "",
+        "href": "https://kontur.ru/talk?utm_from=adv-cardgraphic-slider1-talk-9937&utm_startpage=ca.kontur.ru%2Farticles%2F54832-udostoveryayushchiy_centr_sertum_pro&utm_orderpage=ca.kontur.ru%2Farticles%2F54832-udostoveryayushchiy_centr_sertum_pro"
+      },
+      {
+        "text": "",
+        "href": "https://kontur.ru/markirovka?utm_from=adv-cardgraphic-slider1-markirovka-9908&utm_startpage=ca.kontur.ru%2Farticles%2F54832-udostoveryayushchiy_centr_sertum_pro&utm_orderpage=ca.kontur.ru%2Farticles%2F54832-udostoveryayushchiy_centr_sertum_pro"
+      },
+      {
+        "text": "",
+        "href": "https://focus.kontur.ru/site/115-fz?utm_from=adv-cardgraphic-slider1-prizma-9928&utm_startpage=ca.kontur.ru%2Farticles%2F54832-udostoveryayushchiy_centr_sertum_pro&utm_orderpage=ca.kontur.ru%2Farticles%2F54832-udostoveryayushchiy_centr_sertum_pro"
+      },
+      {
+        "text": "",
+        "href": "https://focus.kontur.ru/site?utm_from=adv-cardgraphic-slider1-focus-site-9912&utm_startpage=ca.kontur.ru%2Farticles%2F54832-udostoveryayushchiy_centr_sertum_pro&utm_orderpage=ca.kontur.ru%2Farticles%2F54832-udostoveryayushchiy_centr_sertum_pro"
+      },
+      {
+        "text": "",
+        "href": "https://kontur.ru/aegis?utm_from=adv-cardgraphic-slider1-aegis-9943&utm_startpage=ca.kontur.ru%2Farticles%2F54832-udostoveryayushchiy_centr_sertum_pro&utm_orderpage=ca.kontur.ru%2Farticles%2F54832-udostoveryayushchiy_centr_sertum_pro"
+      },
+      {
+        "text": "",
+        "href": "https://crypto.kontur.ru/?utm_from=adv-cardgraphic-slider1-crypto-9949&utm_startpage=ca.kontur.ru%2Farticles%2F54832-udostoveryayushchiy_centr_sertum_pro&utm_orderpage=ca.kontur.ru%2Farticles%2F54832-udostoveryayushchiy_centr_sertum_pro"
+      },
+      {
+        "text": "",
+        "href": "https://www.diadoc.ru/edo?utm_from=adv-cardgraphic-slider1-diadoc-9925&utm_startpage=ca.kontur.ru%2Farticles%2F54832-udostoveryayushchiy_centr_sertum_pro&utm_orderpage=ca.kontur.ru%2Farticles%2F54832-udostoveryayushchiy_centr_sertum_pro"
+      },
+      {
+        "text": "",
+        "href": "https://kontur.ru/extern/test-drive2?utm_from=adv-cardgraphic-slider1-extern-9906&utm_startpage=ca.kontur.ru%2Farticles%2F54832-udostoveryayushchiy_centr_sertum_pro&utm_orderpage=ca.kontur.ru%2Farticles%2F54832-udostoveryayushchiy_centr_sertum_pro"
+      },
+      {
+        "text": "",
+        "href": "https://ca.kontur.ru/"
+      },
+      {
+        "text": "\n                \n                \n            ",
+        "href": "https://kontur.ru/?p=1210&utm_startpage=ca.kontur.ru%2Farticles%2F54832-udostoveryayushchiy_centr_sertum_pro&utm_orderpage=ca.kontur.ru%2Farticles%2F54832-udostoveryayushchiy_centr_sertum_pro"
+      },
+      {
+        "text": "\n            \n        Удостоверяющий центр\n            ",
+        "href": "https://ca.kontur.ru/"
+      },
+      {
+        "text": "",
+        "href": "https://ca.kontur.ru/certificate/fns"
+      },
+      {
+        "text": "",
+        "href": "https://ca.kontur.ru/certificate/employees"
+      },
+      {
+        "text": "",
+        "href": "https://ca.kontur.ru/certificate/private"
+      },
+      {
+        "text": "",
+        "href": "https://ca.kontur.ru/korporativnim-klientam"
+      },
+      {
+        "text": "",
+        "href": "https://ca.kontur.ru/services/etp"
+      },
+      {
+        "text": "",
+        "href": "https://ca.kontur.ru/uslugi"
+      },
+      {
+        "text": "",
+        "href": ""
+      },
+      {
+        "text": "\n            Электронная подпись\n        ",
+        "href": "https://ca.kontur.ru/certificate/fns"
+      },
+      {
+        "text": "\n            Для руководителей и ИП\n        ",
+        "href": "https://ca.kontur.ru/certificate/fns"
+      },
+      {
+        "text": "\n            Для сотрудников\n        ",
+        "href": "https://ca.kontur.ru/certificate/employees"
+      },
+      {
+        "text": "\n            Для физлиц и самозанятых\n        ",
+        "href": "https://ca.kontur.ru/certificate/private"
+      },
+      {
+        "text": "\n            Корпоративным клиентам\n        ",
+        "href": "https://ca.kontur.ru/korporativnim-klientam"
+      },
+      {
+        "text": "\n            Консультации\n        ",
+        "href": "https://ca.kontur.ru/services/etp"
+      },
+      {
+        "text": "\n            Помощь в торгах\n        ",
+        "href": "https://ca.kontur.ru/services/etp"
+      },
+      {
+        "text": "\n            Помощь в отчетности\n        ",
+        "href": "https://ca.kontur.ru/uslugi"
+      },
+      {
+        "text": "\n            Электронная подпись\n        ",
+        "href": "https://ca.kontur.ru/certificate/fns"
+      },
+      {
+        "text": "\n            Для руководителей и ИП\n        ",
+        "href": "https://ca.kontur.ru/certificate/fns"
+      },
+      {
+        "text": "\n            Для сотрудников\n        ",
+        "href": "https://ca.kontur.ru/certificate/employees"
+      },
+      {
+        "text": "\n            Для физлиц и самозанятых\n        ",
+        "href": "https://ca.kontur.ru/certificate/private"
+      },
+      {
+        "text": "\n            Корпоративным клиентам\n        ",
+        "href": "https://ca.kontur.ru/korporativnim-klientam"
+      },
+      {
+        "text": "\n            Консультации\n        ",
+        "href": "https://ca.kontur.ru/services/etp"
+      },
+      {
+        "text": "\n            Помощь в торгах\n        ",
+        "href": "https://ca.kontur.ru/services/etp"
+      },
+      {
+        "text": "\n            Помощь в отчетности\n        ",
+        "href": "https://ca.kontur.ru/uslugi"
+      },
+      {
+        "text": "\n        Все продукты Контура\n    ",
+        "href": "https://kontur.ru/products?p=1210&utm_startpage=ca.kontur.ru%2Farticles%2F54832-udostoveryayushchiy_centr_sertum_pro&utm_orderpage=ca.kontur.ru%2Farticles%2F54832-udostoveryayushchiy_centr_sertum_pro"
+      },
+      {
+        "text": "\n        Войти в сервис\n    ",
+        "href": "https://lk.ca.kontur.ru/?p=1210&utm_startpage=ca.kontur.ru%2Farticles%2F54832-udostoveryayushchiy_centr_sertum_pro&utm_orderpage=ca.kontur.ru%2Farticles%2F54832-udostoveryayushchiy_centr_sertum_pro"
+      },
+      {
+        "text": "\n            Купить\n        ",
+        "href": "https://ca.kontur.ru/form"
+      },
+      {
+        "text": "\n            Купить\n        ",
+        "href": "https://ca.kontur.ru/form"
+      },
+      {
+        "text": "Войти",
+        "href": "https://lk.ca.kontur.ru/?p=1210&utm_startpage=ca.kontur.ru%2Farticles%2F54832-udostoveryayushchiy_centr_sertum_pro&utm_orderpage=ca.kontur.ru%2Farticles%2F54832-udostoveryayushchiy_centr_sertum_pro"
+      },
+      {
+        "text": "Купить",
+        "href": "https://ca.kontur.ru/form"
+      },
+      {
+        "text": "        \n",
+        "href": "https://ca.kontur.ru/articles/54832-udostoveryayushchiy_centr_sertum_pro#summary-lightbox"
+      },
+      {
+        "text": "Кратко, если некогда читать ",
+        "href": "https://ca.kontur.ru/articles/54832-udostoveryayushchiy_centr_sertum_pro#header_54832_1"
+      },
+      {
+        "text": "«Сертум-Про» — это Контур?",
+        "href": "https://ca.kontur.ru/articles/54832-udostoveryayushchiy_centr_sertum_pro#header_54832_2"
+      },
+      {
+        "text": "Официальный сайт «Сертум-Про»",
+        "href": "https://ca.kontur.ru/articles/54832-udostoveryayushchiy_centr_sertum_pro#header_54832_3"
+      },
+      {
+        "text": "Получение сертификата электронной подписи «Сертум-Про»",
+        "href": "https://ca.kontur.ru/articles/54832-udostoveryayushchiy_centr_sertum_pro#header_54832_4"
+      },
+      {
+        "text": "Пришел счет от «Сертум-Про»",
+        "href": "https://ca.kontur.ru/articles/54832-udostoveryayushchiy_centr_sertum_pro#header_54832_5"
+      },
+      {
+        "text": "Реквизиты «Сертум-Про»",
+        "href": "https://ca.kontur.ru/articles/54832-udostoveryayushchiy_centr_sertum_pro#header_54832_6"
+      },
+      {
+        "text": "Все",
+        "href": "https://ca.kontur.ru/articles"
+      },
+      {
+        "text": "Быть в курсе",
+        "href": "https://ca.kontur.ru/articles/byt-v-kurse"
+      },
+      {
+        "text": "Все про МЧД",
+        "href": "https://ca.kontur.ru/articles/vse-pro-mchd"
+      },
+      {
+        "text": "Справочник по МЧД",
+        "href": "https://ca.kontur.ru/articles/spravochnik-po-mchd"
+      },
+      {
+        "text": "Разбираться в основах",
+        "href": "https://ca.kontur.ru/articles/razbiratsya-v-osnovah"
+      },
+      {
+        "text": "ФНС",
+        "href": "https://ca.kontur.ru/articles/fns"
+      },
+      {
+        "text": "Электронная подпись",
+        "href": "https://ca.kontur.ru/articles/elektronnaya-podpis"
+      },
+      {
+        "text": "Торги",
+        "href": "https://ca.kontur.ru/articles/torgi"
+      },
+      {
+        "text": "Маркировка",
+        "href": "https://ca.kontur.ru/articles/markirovka"
+      },
+      {
+        "text": "Вести бизнес",
+        "href": "https://ca.kontur.ru/articles/vesti-biznes"
+      },
+      {
+        "text": "Настройка",
+        "href": "https://ca.kontur.ru/articles/nastroyka"
+      },
+      {
+        "text": "Кейсы",
+        "href": "https://ca.kontur.ru/articles/cases"
+      },
+      {
+        "text": "Инструкции для жизни",
+        "href": "https://ca.kontur.ru/articles/instrukcii-dlya-zhizni"
+      },
+      {
+        "text": "ИП",
+        "href": "https://ca.kontur.ru/articles/ip"
+      },
+      {
+        "text": "Календарь событий",
+        "href": "https://ca.kontur.ru/articles/obshchatsya-s-ekspertami"
+      },
+      {
+        "text": "Отчетность",
+        "href": "https://ca.kontur.ru/articles/otchetnost"
+      },
+      {
+        "text": "Корпоративный центр регистрации",
+        "href": "https://ca.kontur.ru/articles/korporativnyy-tsentr-registratsii"
+      },
+      {
+        "text": "",
+        "href": "https://ca.kontur.ru/articles/search"
+      },
+      {
+        "text": "Все",
+        "href": "https://ca.kontur.ru/articles"
+      },
+      {
+        "text": "Быть в курсе",
+        "href": "https://ca.kontur.ru/articles/byt-v-kurse"
+      },
+      {
+        "text": "Все про МЧД",
+        "href": "https://ca.kontur.ru/articles/vse-pro-mchd"
+      },
+      {
+        "text": "Справочник по МЧД",
+        "href": "https://ca.kontur.ru/articles/spravochnik-po-mchd"
+      },
+      {
+        "text": "Разбираться в основах",
+        "href": "https://ca.kontur.ru/articles/razbiratsya-v-osnovah"
+      },
+      {
+        "text": "ФНС",
+        "href": "https://ca.kontur.ru/articles/fns"
+      },
+      {
+        "text": "Электронная подпись",
+        "href": "https://ca.kontur.ru/articles/elektronnaya-podpis"
+      },
+      {
+        "text": "Торги",
+        "href": "https://ca.kontur.ru/articles/torgi"
+      },
+      {
+        "text": "Маркировка",
+        "href": "https://ca.kontur.ru/articles/markirovka"
+      },
+      {
+        "text": "Вести бизнес",
+        "href": "https://ca.kontur.ru/articles/vesti-biznes"
+      },
+      {
+        "text": "Настройка",
+        "href": "https://ca.kontur.ru/articles/nastroyka"
+      },
+      {
+        "text": "Кейсы",
+        "href": "https://ca.kontur.ru/articles/cases"
+      },
+      {
+        "text": "Инструкции для жизни",
+        "href": "https://ca.kontur.ru/articles/instrukcii-dlya-zhizni"
+      },
+      {
+        "text": "ИП",
+        "href": "https://ca.kontur.ru/articles/ip"
+      },
+      {
+        "text": "Календарь событий",
+        "href": "https://ca.kontur.ru/articles/obshchatsya-s-ekspertami"
+      },
+      {
+        "text": "Отчетность",
+        "href": "https://ca.kontur.ru/articles/otchetnost"
+      },
+      {
+        "text": "Корпоративный центр регистрации",
+        "href": "https://ca.kontur.ru/articles/korporativnyy-tsentr-registratsii"
+      },
+      {
+        "text": "",
+        "href": "https://ca.kontur.ru/articles/search"
+      },
+      {
+        "text": "\n                        Все результаты\n                                                 \n                            \n                        \n                        \n                    ",
+        "href": "https://ca.kontur.ru/articles/54832-udostoveryayushchiy_centr_sertum_pro"
+      },
+      {
+        "text": "Главная",
+        "href": "https://ca.kontur.ru/"
+      },
+      {
+        "text": "Журнал",
+        "href": "https://ca.kontur.ru/articles"
+      },
+      {
+        "text": "Разбираться в основах",
+        "href": "https://ca.kontur.ru/articles/razbiratsya-v-osnovah"
+      },
+      {
+        "text": " 1",
+        "href": "https://ca.kontur.ru/articles/54832-udostoveryayushchiy_centr_sertum_pro#comments"
+      },
+      {
+        "text": "     Елена Яркина    Редактор, автор Журнала     ",
+        "href": "https://ca.kontur.ru/articles/author-426-e_yarkina"
+      },
+      {
+        "text": "Кратко, если некогда читать ",
+        "href": "https://ca.kontur.ru/articles/54832-udostoveryayushchiy_centr_sertum_pro#header_54832_1"
+      },
+      {
+        "text": "«Сертум-Про» — это Контур?",
+        "href": "https://ca.kontur.ru/articles/54832-udostoveryayushchiy_centr_sertum_pro#header_54832_2"
+      },
+      {
+        "text": "Официальный сайт «Сертум-Про»",
+        "href": "https://ca.kontur.ru/articles/54832-udostoveryayushchiy_centr_sertum_pro#header_54832_3"
+      },
+      {
+        "text": "Получение сертификата электронной подписи «Сертум-Про»",
+        "href": "https://ca.kontur.ru/articles/54832-udostoveryayushchiy_centr_sertum_pro#header_54832_4"
+      },
+      {
+        "text": "Пришел счет от «Сертум-Про»",
+        "href": "https://ca.kontur.ru/articles/54832-udostoveryayushchiy_centr_sertum_pro#header_54832_5"
+      },
+      {
+        "text": "Реквизиты «Сертум-Про»",
+        "href": "https://ca.kontur.ru/articles/54832-udostoveryayushchiy_centr_sertum_pro#header_54832_6"
+      },
+      {
+        "text": "",
+        "href": "https://ca.kontur.ru/form?utm_from=adv-link-enquiry-ca-54832-7075"
+      },
+      {
+        "text": "Оформить сертификат",
+        "href": "https://ca.kontur.ru/form?utm_from=adv-link-enquiry-ca-54832-7075"
+      },
+      {
+        "text": " можно изучить",
+        "href": "https://e-trust.gosuslugi.ru/registry/accreditation/1116673008539"
+      },
+      {
+        "text": " единый сайт",
+        "href": "https://ca.kontur.ru/"
+      },
+      {
+        "text": " на платформе",
+        "href": "https://kontur.ru/ca?p=1210&utm_startpage=ca.kontur.ru%2Farticles%2F54832-udostoveryayushchiy_centr_sertum_pro&utm_orderpage=ca.kontur.ru%2Farticles%2F54832-udostoveryayushchiy_centr_sertum_pro"
+      },
+      {
+        "text": " медиа",
+        "href": "https://ca.kontur.ru/articles"
+      },
+      {
+        "text": " сайте",
+        "href": "https://ca.kontur.ru/"
+      },
+      {
+        "text": "",
+        "href": "https://kontur.ru/ca/order?utm_from=adv-link-enquiry-ca-54832-1520&utm_startpage=ca.kontur.ru%2Farticles%2F54832-udostoveryayushchiy_centr_sertum_pro&utm_orderpage=ca.kontur.ru%2Farticles%2F54832-udostoveryayushchiy_centr_sertum_pro"
+      },
+      {
+        "text": "Удостоверяющем центре Контура",
+        "href": "https://ca.kontur.ru/"
+      },
+      {
+        "text": "https://ca.kontur.ru/",
+        "href": "https://ca.kontur.ru/"
+      },
+      {
+        "text": " https://kontur.ru/ca",
+        "href": "https://kontur.ru/ca?p=1210&utm_startpage=ca.kontur.ru%2Farticles%2F54832-udostoveryayushchiy_centr_sertum_pro&utm_orderpage=ca.kontur.ru%2Farticles%2F54832-udostoveryayushchiy_centr_sertum_pro"
+      },
+      {
+        "text": "Елена Яркина\nРедактор, автор Журнала",
+        "href": "https://ca.kontur.ru/articles/author-426-e_yarkina"
+      },
+      {
+        "text": "рекламных предложений",
+        "href": "https://kontur.ru/about/policy/adv"
+      },
+      {
+        "text": "согласие",
+        "href": "https://kontur.ru/about/policy/web"
+      },
+      {
+        "text": "Кратко, если некогда читать ",
+        "href": "https://ca.kontur.ru/articles/54832-udostoveryayushchiy_centr_sertum_pro#header_54832_1"
+      },
+      {
+        "text": "«Сертум-Про» — это Контур?",
+        "href": "https://ca.kontur.ru/articles/54832-udostoveryayushchiy_centr_sertum_pro#header_54832_2"
+      },
+      {
+        "text": "Официальный сайт «Сертум-Про»",
+        "href": "https://ca.kontur.ru/articles/54832-udostoveryayushchiy_centr_sertum_pro#header_54832_3"
+      },
+      {
+        "text": "Получение сертификата электронной подписи «Сертум-Про»",
+        "href": "https://ca.kontur.ru/articles/54832-udostoveryayushchiy_centr_sertum_pro#header_54832_4"
+      },
+      {
+        "text": "Пришел счет от «Сертум-Про»",
+        "href": "https://ca.kontur.ru/articles/54832-udostoveryayushchiy_centr_sertum_pro#header_54832_5"
+      },
+      {
+        "text": "Реквизиты «Сертум-Про»",
+        "href": "https://ca.kontur.ru/articles/54832-udostoveryayushchiy_centr_sertum_pro#header_54832_6"
+      },
+      {
+        "text": "#Разбираться в основах",
+        "href": "https://ca.kontur.ru/articles/razbiratsya-v-osnovah"
+      },
+      {
+        "text": "#Удостоверяющий центр",
+        "href": "https://ca.kontur.ru/articles/udostoveryayushchiy-centr"
+      },
+      {
+        "text": "#Электронная подпись",
+        "href": "https://ca.kontur.ru/articles/elektronnaya-podpis"
+      },
+      {
+        "text": "",
+        "href": "https://vk.com/share.php?url=https%3A%2F%2Fca.kontur.ru%2Farticles%2F54832-udostoveryayushchiy_centr_sertum_pro&title=%D0%A3%D0%B4%D0%BE%D1%81%D1%82%D0%BE%D0%B2%D0%B5%D1%80%D1%8F%D1%8E%D1%89%D0%B8%D0%B9%20%D1%86%D0%B5%D0%BD%D1%82%D1%80%20%D0%9E%D0%9E%D0%9E%20%C2%AB%D0%A1%D0%B5%D1%80%D1%82%D1%83%D0%BC-%D0%9F%D1%80%D0%BE%C2%BB%3A%20%D0%BA%D0%B0%D0%BA%D0%BE%D0%B5%20%D0%BE%D1%82%D0%BD%D0%BE%D1%88%D0%B5%D0%BD%D0%B8%D0%B5%20%D0%BE%D0%BD%20%D0%B8%D0%BC%D0%B5%D0%B5%D1%82%20%D0%BA%20%D0%9A%D0%BE%D0%BD%D1%82%D1%83%D1%80%D1%83&utm_source=share2"
+      },
+      {
+        "text": "",
+        "href": "https://connect.ok.ru/offer?url=https%3A%2F%2Fca.kontur.ru%2Farticles%2F54832-udostoveryayushchiy_centr_sertum_pro&title=%D0%A3%D0%B4%D0%BE%D1%81%D1%82%D0%BE%D0%B2%D0%B5%D1%80%D1%8F%D1%8E%D1%89%D0%B8%D0%B9%20%D1%86%D0%B5%D0%BD%D1%82%D1%80%20%D0%9E%D0%9E%D0%9E%20%C2%AB%D0%A1%D0%B5%D1%80%D1%82%D1%83%D0%BC-%D0%9F%D1%80%D0%BE%C2%BB%3A%20%D0%BA%D0%B0%D0%BA%D0%BE%D0%B5%20%D0%BE%D1%82%D0%BD%D0%BE%D1%88%D0%B5%D0%BD%D0%B8%D0%B5%20%D0%BE%D0%BD%20%D0%B8%D0%BC%D0%B5%D0%B5%D1%82%20%D0%BA%20%D0%9A%D0%BE%D0%BD%D1%82%D1%83%D1%80%D1%83&utm_source=share2"
+      },
+      {
+        "text": "",
+        "href": "https://t.me/share/url?url=https%3A%2F%2Fca.kontur.ru%2Farticles%2F54832-udostoveryayushchiy_centr_sertum_pro&text=%D0%A3%D0%B4%D0%BE%D1%81%D1%82%D0%BE%D0%B2%D0%B5%D1%80%D1%8F%D1%8E%D1%89%D0%B8%D0%B9%20%D1%86%D0%B5%D0%BD%D1%82%D1%80%20%D0%9E%D0%9E%D0%9E%20%C2%AB%D0%A1%D0%B5%D1%80%D1%82%D1%83%D0%BC-%D0%9F%D1%80%D0%BE%C2%BB%3A%20%D0%BA%D0%B0%D0%BA%D0%BE%D0%B5%20%D0%BE%D1%82%D0%BD%D0%BE%D1%88%D0%B5%D0%BD%D0%B8%D0%B5%20%D0%BE%D0%BD%20%D0%B8%D0%BC%D0%B5%D0%B5%D1%82%20%D0%BA%20%D0%9A%D0%BE%D0%BD%D1%82%D1%83%D1%80%D1%83&utm_source=share2"
+      },
+      {
+        "text": "",
+        "href": "https://auth.kontur.ru/login?back=https%3A%2F%2Fca.kontur.ru%2Farticles%2F54832-udostoveryayushchiy_centr_sertum_pro%23comments"
+      },
+      {
+        "text": "",
+        "href": "https://ca.kontur.ru/articles/54832-udostoveryayushchiy_centr_sertum_pro?back=https%3A%2F%2Fca.kontur.ru%2Farticles%2F54832-udostoveryayushchiy_centr_sertum_pro%23comments"
+      },
+      {
+        "text": "",
+        "href": "https://ca.kontur.ru/articles/54832-udostoveryayushchiy_centr_sertum_pro?back=https%3A%2F%2Fca.kontur.ru%2Farticles%2F54832-udostoveryayushchiy_centr_sertum_pro%23comments"
+      },
+      {
+        "text": "наших правил общения",
+        "href": "https://kontur.ru/about/comment-rules"
+      },
+      {
+        "text": "согласие",
+        "href": "https://kontur.ru/about/policy/web"
+      },
+      {
+        "text": "14 сентября",
+        "href": "https://ca.kontur.ru/articles/54832-udostoveryayushchiy_centr_sertum_pro#comments_284759"
+      },
+      {
+        "text": "рекламных предложений",
+        "href": "https://kontur.ru/about/policy/adv?p=1210&utm_startpage=ca.kontur.ru%2Farticles%2F54832-udostoveryayushchiy_centr_sertum_pro&utm_orderpage=ca.kontur.ru%2Farticles%2F54832-udostoveryayushchiy_centr_sertum_pro"
+      },
+      {
+        "text": "согласие",
+        "href": "https://kontur.ru/about/policy/web?p=1210&utm_startpage=ca.kontur.ru%2Farticles%2F54832-udostoveryayushchiy_centr_sertum_pro&utm_orderpage=ca.kontur.ru%2Farticles%2F54832-udostoveryayushchiy_centr_sertum_pro"
+      },
+      {
+        "text": "→",
+        "href": "https://ca.kontur.ru/articles"
+      },
+      {
+        "text": "Все статьи ",
+        "href": "https://ca.kontur.ru/articles"
+      },
+      {
+        "text": "     ",
+        "href": "https://ca.kontur.ru/articles/21929-kak_ustanovit_kornevoj_sertifikat_uc"
+      },
+      {
+        "text": " Как установить корневой сертификат Удостоверяющего центра ",
+        "href": "https://ca.kontur.ru/articles/21929-kak_ustanovit_kornevoj_sertifikat_uc"
+      },
+      {
+        "text": "Разбираться в основах",
+        "href": "https://ca.kontur.ru/articles/razbiratsya-v-osnovah"
+      },
+      {
+        "text": "Читать →",
+        "href": "https://ca.kontur.ru/articles/21929-kak_ustanovit_kornevoj_sertifikat_uc"
+      },
+      {
+        "text": "     ",
+        "href": "https://ca.kontur.ru/articles/zabyl-parol-sertifikata-elektronnoy-podpisi"
+      },
+      {
+        "text": " Что делать, если забыл пароль к сертификату электронной подписи ",
+        "href": "https://ca.kontur.ru/articles/zabyl-parol-sertifikata-elektronnoy-podpisi"
+      },
+      {
+        "text": "    14",
+        "href": "https://ca.kontur.ru/articles/zabyl-parol-sertifikata-elektronnoy-podpisi#comments"
+      },
+      {
+        "text": "Разбираться в основах",
+        "href": "https://ca.kontur.ru/articles/razbiratsya-v-osnovah"
+      },
+      {
+        "text": "Читать →",
+        "href": "https://ca.kontur.ru/articles/zabyl-parol-sertifikata-elektronnoy-podpisi"
+      },
+      {
+        "text": "     ",
+        "href": "https://ca.kontur.ru/articles/proverka-elektronnoi-podpisi"
+      },
+      {
+        "text": " Как проверить подлинность электронной подписи ",
+        "href": "https://ca.kontur.ru/articles/proverka-elektronnoi-podpisi"
+      },
+      {
+        "text": "    9",
+        "href": "https://ca.kontur.ru/articles/proverka-elektronnoi-podpisi#comments"
+      },
+      {
+        "text": "Разбираться в основах",
+        "href": "https://ca.kontur.ru/articles/razbiratsya-v-osnovah"
+      },
+      {
+        "text": "Читать →",
+        "href": "https://ca.kontur.ru/articles/proverka-elektronnoi-podpisi"
+      },
+      {
+        "text": "     ",
+        "href": "https://ca.kontur.ru/articles/podpisanie-dokumenta-ehlektronnoj-podpisyu"
+      },
+      {
+        "text": " Как самостоятельно подписать документ электронной подписью ",
+        "href": "https://ca.kontur.ru/articles/podpisanie-dokumenta-ehlektronnoj-podpisyu"
+      },
+      {
+        "text": "    13",
+        "href": "https://ca.kontur.ru/articles/podpisanie-dokumenta-ehlektronnoj-podpisyu#comments"
+      },
+      {
+        "text": "Инструкции для жизни",
+        "href": "https://ca.kontur.ru/articles/instrukcii-dlya-zhizni"
+      },
+      {
+        "text": "Читать →",
+        "href": "https://ca.kontur.ru/articles/podpisanie-dokumenta-ehlektronnoj-podpisyu"
+      },
+      {
+        "text": "     ",
+        "href": "https://ca.kontur.ru/articles/43502-cryptopro_kak_ustanovit_i_rabotat"
+      },
+      {
+        "text": " КриптоПро: как установить и работать ",
+        "href": "https://ca.kontur.ru/articles/43502-cryptopro_kak_ustanovit_i_rabotat"
+      },
+      {
+        "text": "Разбираться в основах",
+        "href": "https://ca.kontur.ru/articles/razbiratsya-v-osnovah"
+      },
+      {
+        "text": "Читать →",
+        "href": "https://ca.kontur.ru/articles/43502-cryptopro_kak_ustanovit_i_rabotat"
+      },
+      {
+        "text": "     ",
+        "href": "https://ca.kontur.ru/articles/52319-akkreditovannye_udostoveryayushhie_centry_voprosy"
+      },
+      {
+        "text": " Аккредитованные удостоверяющие центры: разбираем важные вопросы ",
+        "href": "https://ca.kontur.ru/articles/52319-akkreditovannye_udostoveryayushhie_centry_voprosy"
+      },
+      {
+        "text": "Разбираться в основах",
+        "href": "https://ca.kontur.ru/articles/razbiratsya-v-osnovah"
+      },
+      {
+        "text": "Читать →",
+        "href": "https://ca.kontur.ru/articles/52319-akkreditovannye_udostoveryayushhie_centry_voprosy"
+      },
+      {
+        "text": "     ",
+        "href": "https://ca.kontur.ru/articles/ecp-dlya-gosuslug"
+      },
+      {
+        "text": " Электронная подпись для портала Госуслуги ",
+        "href": "https://ca.kontur.ru/articles/ecp-dlya-gosuslug"
+      },
+      {
+        "text": "    8",
+        "href": "https://ca.kontur.ru/articles/ecp-dlya-gosuslug#comments"
+      },
+      {
+        "text": "Инструкции для жизни",
+        "href": "https://ca.kontur.ru/articles/instrukcii-dlya-zhizni"
+      },
+      {
+        "text": "Читать →",
+        "href": "https://ca.kontur.ru/articles/ecp-dlya-gosuslug"
+      },
+      {
+        "text": "     ",
+        "href": "https://ca.kontur.ru/articles/55833-prodlit_elektronnuyu_podpis_onlajn"
+      },
+      {
+        "text": " Как продлить электронную подпись онлайн ",
+        "href": "https://ca.kontur.ru/articles/55833-prodlit_elektronnuyu_podpis_onlajn"
+      },
+      {
+        "text": "    4",
+        "href": "https://ca.kontur.ru/articles/55833-prodlit_elektronnuyu_podpis_onlajn#comments"
+      },
+      {
+        "text": "Вести бизнес",
+        "href": "https://ca.kontur.ru/articles/vesti-biznes"
+      },
+      {
+        "text": "Читать →",
+        "href": "https://ca.kontur.ru/articles/55833-prodlit_elektronnuyu_podpis_onlajn"
+      },
+      {
+        "text": "     ",
+        "href": "https://ca.kontur.ru/articles/89115-prodlit_sertifikaty_elektronnoj_podpisi_komandy"
+      },
+      {
+        "text": " Как продлить сертификаты электронной подписи команды ",
+        "href": "https://ca.kontur.ru/articles/89115-prodlit_sertifikaty_elektronnoj_podpisi_komandy"
+      },
+      {
+        "text": "Вести бизнес",
+        "href": "https://ca.kontur.ru/articles/vesti-biznes"
+      },
+      {
+        "text": "Читать →",
+        "href": "https://ca.kontur.ru/articles/89115-prodlit_sertifikaty_elektronnoj_podpisi_komandy"
+      },
+      {
+        "text": "     ",
+        "href": "https://ca.kontur.ru/articles/38285-ustanovit_sertifikat_ep_na_kompyuter"
+      },
+      {
+        "text": " Как установить сертификат ЭП на компьютер ",
+        "href": "https://ca.kontur.ru/articles/38285-ustanovit_sertifikat_ep_na_kompyuter"
+      },
+      {
+        "text": "Разбираться в основах",
+        "href": "https://ca.kontur.ru/articles/razbiratsya-v-osnovah"
+      },
+      {
+        "text": "Читать →",
+        "href": "https://ca.kontur.ru/articles/38285-ustanovit_sertifikat_ep_na_kompyuter"
+      },
+      {
+        "text": "     ",
+        "href": "https://ca.kontur.ru/articles/53126-obezlichennaya_elektronnaya_podpis"
+      },
+      {
+        "text": " Обезличенная электронная подпись: кому нужна и как ее получить ",
+        "href": "https://ca.kontur.ru/articles/53126-obezlichennaya_elektronnaya_podpis"
+      },
+      {
+        "text": "Разбираться в основах",
+        "href": "https://ca.kontur.ru/articles/razbiratsya-v-osnovah"
+      },
+      {
+        "text": "Читать →",
+        "href": "https://ca.kontur.ru/articles/53126-obezlichennaya_elektronnaya_podpis"
+      },
+      {
+        "text": " Google Chrome перестал поддерживать плагины КриптоПро и Госуслуг ",
+        "href": "https://ca.kontur.ru/articles/55362-google_perestal_podderzhivat_plaginy"
+      },
+      {
+        "text": "    10",
+        "href": "https://ca.kontur.ru/articles/55362-google_perestal_podderzhivat_plaginy#comments"
+      },
+      {
+        "text": "Быть в курсе",
+        "href": "https://ca.kontur.ru/articles/byt-v-kurse"
+      },
+      {
+        "text": "Читать →",
+        "href": "https://ca.kontur.ru/articles/55362-google_perestal_podderzhivat_plaginy"
+      },
+      {
+        "text": " Как подать документы в суд через интернет ",
+        "href": "https://ca.kontur.ru/articles/elektronnaya-podpis-moi-arbitr"
+      },
+      {
+        "text": "Инструкции для жизни",
+        "href": "https://ca.kontur.ru/articles/instrukcii-dlya-zhizni"
+      },
+      {
+        "text": "Читать →",
+        "href": "https://ca.kontur.ru/articles/elektronnaya-podpis-moi-arbitr"
+      },
+      {
+        "text": "     ",
+        "href": "https://ca.kontur.ru/articles/80847-mobilnoe_prilozhenie_moya_podpis"
+      },
+      {
+        "text": " Мобильное приложение «Моя подпись» ",
+        "href": "https://ca.kontur.ru/articles/80847-mobilnoe_prilozhenie_moya_podpis"
+      },
+      {
+        "text": "    2",
+        "href": "https://ca.kontur.ru/articles/80847-mobilnoe_prilozhenie_moya_podpis#comments"
+      },
+      {
+        "text": "Вести бизнес",
+        "href": "https://ca.kontur.ru/articles/vesti-biznes"
+      },
+      {
+        "text": "Читать →",
+        "href": "https://ca.kontur.ru/articles/80847-mobilnoe_prilozhenie_moya_podpis"
+      },
+      {
+        "text": "     ",
+        "href": "https://ca.kontur.ru/articles/48292-mchd_dlya_raznyh_ploshchadok"
+      },
+      {
+        "text": " Какие МЧД нужны для разных площадок: шпаргалка для бизнеса ",
+        "href": "https://ca.kontur.ru/articles/48292-mchd_dlya_raznyh_ploshchadok"
+      },
+      {
+        "text": "    19",
+        "href": "https://ca.kontur.ru/articles/48292-mchd_dlya_raznyh_ploshchadok#comments"
+      },
+      {
+        "text": "Вести бизнес",
+        "href": "https://ca.kontur.ru/articles/vesti-biznes"
+      },
+      {
+        "text": "Читать →",
+        "href": "https://ca.kontur.ru/articles/48292-mchd_dlya_raznyh_ploshchadok"
+      },
+      {
+        "text": "",
+        "href": "https://ca.kontur.ru/articles/21929-kak_ustanovit_kornevoj_sertifikat_uc"
+      },
+      {
+        "text": "Как установить корневой сертификат Удостоверяющего центра",
+        "href": "https://ca.kontur.ru/articles/21929-kak_ustanovit_kornevoj_sertifikat_uc"
+      },
+      {
+        "text": "Разбираться в основах",
+        "href": "https://ca.kontur.ru/articles/razbiratsya-v-osnovah"
+      },
+      {
+        "text": "Читать →",
+        "href": "https://ca.kontur.ru/articles/21929-kak_ustanovit_kornevoj_sertifikat_uc"
+      },
+      {
+        "text": "",
+        "href": "https://ca.kontur.ru/articles/zabyl-parol-sertifikata-elektronnoy-podpisi"
+      },
+      {
+        "text": "Что делать, если забыл пароль к сертификату электронной подписи",
+        "href": "https://ca.kontur.ru/articles/zabyl-parol-sertifikata-elektronnoy-podpisi"
+      },
+      {
+        "text": " 14",
+        "href": "https://ca.kontur.ru/articles/zabyl-parol-sertifikata-elektronnoy-podpisi#comments"
+      },
+      {
+        "text": "Разбираться в основах",
+        "href": "https://ca.kontur.ru/articles/razbiratsya-v-osnovah"
+      },
+      {
+        "text": "Читать →",
+        "href": "https://ca.kontur.ru/articles/zabyl-parol-sertifikata-elektronnoy-podpisi"
+      },
+      {
+        "text": "",
+        "href": "https://ca.kontur.ru/articles/proverka-elektronnoi-podpisi"
+      },
+      {
+        "text": "Как проверить подлинность электронной подписи",
+        "href": "https://ca.kontur.ru/articles/proverka-elektronnoi-podpisi"
+      },
+      {
+        "text": " 9",
+        "href": "https://ca.kontur.ru/articles/proverka-elektronnoi-podpisi#comments"
+      },
+      {
+        "text": "Разбираться в основах",
+        "href": "https://ca.kontur.ru/articles/razbiratsya-v-osnovah"
+      },
+      {
+        "text": "Читать →",
+        "href": "https://ca.kontur.ru/articles/proverka-elektronnoi-podpisi"
+      },
+      {
+        "text": "",
+        "href": "https://ca.kontur.ru/articles/podpisanie-dokumenta-ehlektronnoj-podpisyu"
+      },
+      {
+        "text": "Как самостоятельно подписать документ электронной подписью",
+        "href": "https://ca.kontur.ru/articles/podpisanie-dokumenta-ehlektronnoj-podpisyu"
+      },
+      {
+        "text": " 13",
+        "href": "https://ca.kontur.ru/articles/podpisanie-dokumenta-ehlektronnoj-podpisyu#comments"
+      },
+      {
+        "text": "Инструкции для жизни",
+        "href": "https://ca.kontur.ru/articles/instrukcii-dlya-zhizni"
+      },
+      {
+        "text": "Читать →",
+        "href": "https://ca.kontur.ru/articles/podpisanie-dokumenta-ehlektronnoj-podpisyu"
+      },
+      {
+        "text": "",
+        "href": "https://ca.kontur.ru/articles/43502-cryptopro_kak_ustanovit_i_rabotat"
+      },
+      {
+        "text": "КриптоПро: как установить и работать",
+        "href": "https://ca.kontur.ru/articles/43502-cryptopro_kak_ustanovit_i_rabotat"
+      },
+      {
+        "text": "Разбираться в основах",
+        "href": "https://ca.kontur.ru/articles/razbiratsya-v-osnovah"
+      },
+      {
+        "text": "Читать →",
+        "href": "https://ca.kontur.ru/articles/43502-cryptopro_kak_ustanovit_i_rabotat"
+      },
+      {
+        "text": "",
+        "href": "https://ca.kontur.ru/articles/52319-akkreditovannye_udostoveryayushhie_centry_voprosy"
+      },
+      {
+        "text": "Аккредитованные удостоверяющие центры: разбираем важные вопросы",
+        "href": "https://ca.kontur.ru/articles/52319-akkreditovannye_udostoveryayushhie_centry_voprosy"
+      },
+      {
+        "text": "Разбираться в основах",
+        "href": "https://ca.kontur.ru/articles/razbiratsya-v-osnovah"
+      },
+      {
+        "text": "Читать →",
+        "href": "https://ca.kontur.ru/articles/52319-akkreditovannye_udostoveryayushhie_centry_voprosy"
+      },
+      {
+        "text": "",
+        "href": "https://ca.kontur.ru/articles/ecp-dlya-gosuslug"
+      },
+      {
+        "text": "Электронная подпись для портала Госуслуги",
+        "href": "https://ca.kontur.ru/articles/ecp-dlya-gosuslug"
+      },
+      {
+        "text": " 8",
+        "href": "https://ca.kontur.ru/articles/ecp-dlya-gosuslug#comments"
+      },
+      {
+        "text": "Инструкции для жизни",
+        "href": "https://ca.kontur.ru/articles/instrukcii-dlya-zhizni"
+      },
+      {
+        "text": "Читать →",
+        "href": "https://ca.kontur.ru/articles/ecp-dlya-gosuslug"
+      },
+      {
+        "text": "",
+        "href": "https://ca.kontur.ru/articles/55833-prodlit_elektronnuyu_podpis_onlajn"
+      },
+      {
+        "text": "Как продлить электронную подпись онлайн",
+        "href": "https://ca.kontur.ru/articles/55833-prodlit_elektronnuyu_podpis_onlajn"
+      },
+      {
+        "text": " 4",
+        "href": "https://ca.kontur.ru/articles/55833-prodlit_elektronnuyu_podpis_onlajn#comments"
+      },
+      {
+        "text": "Вести бизнес",
+        "href": "https://ca.kontur.ru/articles/vesti-biznes"
+      },
+      {
+        "text": "Читать →",
+        "href": "https://ca.kontur.ru/articles/55833-prodlit_elektronnuyu_podpis_onlajn"
+      },
+      {
+        "text": "",
+        "href": "https://ca.kontur.ru/articles/89115-prodlit_sertifikaty_elektronnoj_podpisi_komandy"
+      },
+      {
+        "text": "Как продлить сертификаты электронной подписи команды",
+        "href": "https://ca.kontur.ru/articles/89115-prodlit_sertifikaty_elektronnoj_podpisi_komandy"
+      },
+      {
+        "text": "Вести бизнес",
+        "href": "https://ca.kontur.ru/articles/vesti-biznes"
+      },
+      {
+        "text": "Читать →",
+        "href": "https://ca.kontur.ru/articles/89115-prodlit_sertifikaty_elektronnoj_podpisi_komandy"
+      },
+      {
+        "text": "",
+        "href": "https://ca.kontur.ru/articles/38285-ustanovit_sertifikat_ep_na_kompyuter"
+      },
+      {
+        "text": "Как установить сертификат ЭП на компьютер",
+        "href": "https://ca.kontur.ru/articles/38285-ustanovit_sertifikat_ep_na_kompyuter"
+      },
+      {
+        "text": "Разбираться в основах",
+        "href": "https://ca.kontur.ru/articles/razbiratsya-v-osnovah"
+      },
+      {
+        "text": "Читать →",
+        "href": "https://ca.kontur.ru/articles/38285-ustanovit_sertifikat_ep_na_kompyuter"
+      },
+      {
+        "text": "",
+        "href": "https://ca.kontur.ru/articles/53126-obezlichennaya_elektronnaya_podpis"
+      },
+      {
+        "text": "Обезличенная электронная подпись: кому нужна и как ее получить",
+        "href": "https://ca.kontur.ru/articles/53126-obezlichennaya_elektronnaya_podpis"
+      },
+      {
+        "text": "Разбираться в основах",
+        "href": "https://ca.kontur.ru/articles/razbiratsya-v-osnovah"
+      },
+      {
+        "text": "Читать →",
+        "href": "https://ca.kontur.ru/articles/53126-obezlichennaya_elektronnaya_podpis"
+      },
+      {
+        "text": "Google Chrome перестал поддерживать плагины КриптоПро и Госуслуг",
+        "href": "https://ca.kontur.ru/articles/55362-google_perestal_podderzhivat_plaginy"
+      },
+      {
+        "text": " 10",
+        "href": "https://ca.kontur.ru/articles/55362-google_perestal_podderzhivat_plaginy#comments"
+      },
+      {
+        "text": "Быть в курсе",
+        "href": "https://ca.kontur.ru/articles/byt-v-kurse"
+      },
+      {
+        "text": "Читать →",
+        "href": "https://ca.kontur.ru/articles/55362-google_perestal_podderzhivat_plaginy"
+      },
+      {
+        "text": "Как подать документы в суд через интернет",
+        "href": "https://ca.kontur.ru/articles/elektronnaya-podpis-moi-arbitr"
+      },
+      {
+        "text": "Инструкции для жизни",
+        "href": "https://ca.kontur.ru/articles/instrukcii-dlya-zhizni"
+      },
+      {
+        "text": "Читать →",
+        "href": "https://ca.kontur.ru/articles/elektronnaya-podpis-moi-arbitr"
+      },
+      {
+        "text": "",
+        "href": "https://ca.kontur.ru/articles/80847-mobilnoe_prilozhenie_moya_podpis"
+      },
+      {
+        "text": "Мобильное приложение «Моя подпись»",
+        "href": "https://ca.kontur.ru/articles/80847-mobilnoe_prilozhenie_moya_podpis"
+      },
+      {
+        "text": " 2",
+        "href": "https://ca.kontur.ru/articles/80847-mobilnoe_prilozhenie_moya_podpis#comments"
+      },
+      {
+        "text": "Вести бизнес",
+        "href": "https://ca.kontur.ru/articles/vesti-biznes"
+      },
+      {
+        "text": "Читать →",
+        "href": "https://ca.kontur.ru/articles/80847-mobilnoe_prilozhenie_moya_podpis"
+      },
+      {
+        "text": "",
+        "href": "https://ca.kontur.ru/articles/48292-mchd_dlya_raznyh_ploshchadok"
+      },
+      {
+        "text": "Какие МЧД нужны для разных площадок: шпаргалка для бизнеса",
+        "href": "https://ca.kontur.ru/articles/48292-mchd_dlya_raznyh_ploshchadok"
+      },
+      {
+        "text": " 19",
+        "href": "https://ca.kontur.ru/articles/48292-mchd_dlya_raznyh_ploshchadok#comments"
+      },
+      {
+        "text": "Вести бизнес",
+        "href": "https://ca.kontur.ru/articles/vesti-biznes"
+      },
+      {
+        "text": "Читать →",
+        "href": "https://ca.kontur.ru/articles/48292-mchd_dlya_raznyh_ploshchadok"
+      },
+      {
+        "text": "",
+        "href": "https://kontur.ru/?p=1210&utm_startpage=ca.kontur.ru%2Farticles%2F54832-udostoveryayushchiy_centr_sertum_pro&utm_orderpage=ca.kontur.ru%2Farticles%2F54832-udostoveryayushchiy_centr_sertum_pro"
+      },
+      {
+        "text": "Все продукты",
+        "href": "https://kontur.ru/products?p=1210&utm_startpage=ca.kontur.ru%2Farticles%2F54832-udostoveryayushchiy_centr_sertum_pro&utm_orderpage=ca.kontur.ru%2Farticles%2F54832-udostoveryayushchiy_centr_sertum_pro"
+      },
+      {
+        "text": "Партнерство",
+        "href": "https://kontur.ru/partnership?p=1210&utm_startpage=ca.kontur.ru%2Farticles%2F54832-udostoveryayushchiy_centr_sertum_pro&utm_orderpage=ca.kontur.ru%2Farticles%2F54832-udostoveryayushchiy_centr_sertum_pro"
+      },
+      {
+        "text": "О компании",
+        "href": "https://kontur.ru/about/info?p=1210&utm_startpage=ca.kontur.ru%2Farticles%2F54832-udostoveryayushchiy_centr_sertum_pro&utm_orderpage=ca.kontur.ru%2Farticles%2F54832-udostoveryayushchiy_centr_sertum_pro"
+      },
+      {
+        "text": "О центре",
+        "href": "https://ca.kontur.ru/about"
+      },
+      {
+        "text": "Офисы обслуживания",
+        "href": "https://ca.kontur.ru/federal"
+      },
+      {
+        "text": "Список площадок",
+        "href": "https://ca.kontur.ru/systems"
+      },
+      {
+        "text": "Подбор сертификата",
+        "href": "https://ca.kontur.ru/certificate"
+      },
+      {
+        "text": "Как получить",
+        "href": "https://ca.kontur.ru/procedure"
+      },
+      {
+        "text": "Журнал",
+        "href": "https://ca.kontur.ru/articles"
+      },
+      {
+        "text": "ЭП для адвоката",
+        "href": "https://ca.kontur.ru/podpis-dlya-advokata"
+      },
+      {
+        "text": "ЭП для кадастрового инженера",
+        "href": "https://ca.kontur.ru/ep-kadastrovyi-injener"
+      },
+      {
+        "text": "ЭП для мобильного телефона",
+        "href": "https://ca.kontur.ru/ep-na-mobilnom-telefone"
+      },
+      {
+        "text": "Купить",
+        "href": "https://ca.kontur.ru/form"
+      },
+      {
+        "text": "8 800 500-50-80",
+        "href": "tel:88005005080"
+      },
+      {
+        "text": "Помощь",
+        "href": "https://ca.kontur.ru/support"
+      },
+      {
+        "text": "политикой обработки персональных данных",
+        "href": "https://kontur.ru/about/policy?p=1210&utm_startpage=ca.kontur.ru%2Farticles%2F54832-udostoveryayushchiy_centr_sertum_pro&utm_orderpage=ca.kontur.ru%2Farticles%2F54832-udostoveryayushchiy_centr_sertum_pro"
+      },
+      {
+        "text": "рекомендательные технологии",
+        "href": "https://kontur.ru/about/policy/recomendation?p=1210&utm_startpage=ca.kontur.ru%2Farticles%2F54832-udostoveryayushchiy_centr_sertum_pro&utm_orderpage=ca.kontur.ru%2Farticles%2F54832-udostoveryayushchiy_centr_sertum_pro"
+      },
+      {
+        "text": "внесено в реестр российских программ для ЭВМ и баз данных",
+        "href": "https://reestr.digital.gov.ru/reestr/310262/"
+      },
+      {
+        "text": "",
+        "href": "https://vk.com/skbkontur"
+      },
+      {
+        "text": "",
+        "href": "https://ok.ru/skbkontur"
+      },
+      {
+        "text": "",
+        "href": "https://www.youtube.com/@konturblog"
+      },
+      {
+        "text": "",
+        "href": "https://telegram.me/skbkontur_official"
+      },
+      {
+        "text": "Подробнее",
+        "href": "https://kontur.ru/about/policy/cookies?p=1210&utm_startpage=ca.kontur.ru%2Farticles%2F54832-udostoveryayushchiy_centr_sertum_pro&utm_orderpage=ca.kontur.ru%2Farticles%2F54832-udostoveryayushchiy_centr_sertum_pro"
+      },
+      {
+        "text": "",
+        "href": "https://kontur.ru/about/policy/adv"
+      },
+      {
+        "text": "",
+        "href": "https://kontur.ru/about/policy/web"
+      },
+      {
+        "text": "Перейти по ссылке",
+        "href": ""
+      }
+    ]
+  },
+  {
+    "url": "https://kontur.ru/about/policy/adv",
+    "key": "3ed92183b660f5",
+    "checkedAt": "2026-12-03T13:34:10.643Z",
+    "method": "Edge headless",
+    "status": 200,
+    "finalUrl": "https://kontur.ru/about/policy/adv",
+    "sha256": "37d54cc4384a811a450eaa685709db2e81ab4d2b062ba41f0050c3ca850315db",
+    "file": "3ed92183b660f5.html",
+    "title": "Согласие на получение рекламы — СКБ Контур",
+    "links": [
+      {
+        "text": "",
+        "href": "https://kontur.ru/products/docs?using=switcher&from=kontur.ru%2fabout"
+      },
+      {
+        "text": "",
+        "href": "https://kontur.ru/products/reporting?using=switcher&from=kontur.ru%2fabout"
+      },
+      {
+        "text": "",
+        "href": "https://kontur.ru/products/check?using=switcher&from=kontur.ru%2fabout"
+      },
+      {
+        "text": "",
+        "href": "https://kontur.ru/products/retail?using=switcher&from=kontur.ru%2fabout"
+      },
+      {
+        "text": "",
+        "href": "https://kontur.ru/products/trades?using=switcher&from=kontur.ru%2fabout"
+      },
+      {
+        "text": "",
+        "href": "https://kontur.ru/products/nedvizhimost?using=switcher&from=kontur.ru%2fabout"
+      },
+      {
+        "text": "",
+        "href": "https://kontur.ru/products/markirovka?using=switcher&from=kontur.ru%2fabout"
+      },
+      {
+        "text": "",
+        "href": "https://kontur.ru/products/communications?using=switcher&from=kontur.ru%2fabout"
+      },
+      {
+        "text": "",
+        "href": "https://kontur.ru/products/otkrytie-scheta?using=switcher&from=kontur.ru%2fabout"
+      },
+      {
+        "text": "",
+        "href": "https://kontur.ru/products/sales-and-marketing?using=switcher&from=kontur.ru%2fabout"
+      },
+      {
+        "text": "",
+        "href": "https://kontur.ru/products/information-security?using=switcher&from=kontur.ru%2fabout"
+      },
+      {
+        "text": "",
+        "href": "https://kontur.ru/products/ep?using=switcher&from=kontur.ru%2fabout"
+      },
+      {
+        "text": "",
+        "href": "https://kontur.ru/products/start?using=switcher&from=kontur.ru%2fabout"
+      },
+      {
+        "text": "",
+        "href": "https://kontur.ru/products/suppliers?using=switcher&from=kontur.ru%2fabout"
+      },
+      {
+        "text": "",
+        "href": "https://kontur.ru/products/big-business?using=switcher&from=kontur.ru%2fabout"
+      },
+      {
+        "text": "",
+        "href": "https://kontur.ru/products/gis?using=switcher&from=kontur.ru%2fabout"
+      },
+      {
+        "text": "",
+        "href": "https://kontur.ru/products/state?using=switcher&from=kontur.ru%2fabout"
+      },
+      {
+        "text": "",
+        "href": "https://kontur.ru/products/logistika?using=switcher&from=kontur.ru%2fabout"
+      },
+      {
+        "text": "",
+        "href": "https://kontur.ru/products?using=switcher&from=kontur.ru%2fabout"
+      },
+      {
+        "text": "",
+        "href": "https://kontur.ru/aegis/security?utm_from=adv-cardgraphic-slider1-security-9926"
+      },
+      {
+        "text": "",
+        "href": "https://focus.kontur.ru/site/api-choice?utm_from=adv-cardgraphic-slider1-focus-api-9956&utm_startpage=kontur.ru%2Fabout%2Fpolicy%2Fadv&utm_orderpage=kontur.ru%2Fabout%2Fpolicy%2Fadv"
+      },
+      {
+        "text": "",
+        "href": "https://kontur.ru/diadoc/order-promo?utm_from=adv-cardgraphic-slider1-diadoc-9907"
+      },
+      {
+        "text": "",
+        "href": "https://www.kontur-extern.ru/system/buhgalterskie-uslugi?utm_from=adv-cardgraphic-slider1-extern-9959&utm_startpage=kontur.ru%2Fabout%2Fpolicy%2Fadv&utm_orderpage=kontur.ru%2Fabout%2Fpolicy%2Fadv"
+      },
+      {
+        "text": "",
+        "href": "https://ca.kontur.ru/articles/83729-kep_dlya_proektnyx_organizacij?utm_from=adv-cardgraphic-slider1-ca-9960&utm_startpage=kontur.ru%2Fabout%2Fpolicy%2Fadv&utm_orderpage=kontur.ru%2Fabout%2Fpolicy%2Fadv"
+      },
+      {
+        "text": "",
+        "href": "https://kontur.ru/logistika?utm_from=adv-cardgraphic-slider1-logistika-9953"
+      },
+      {
+        "text": "",
+        "href": "https://kontur.ru/talk?utm_from=adv-cardgraphic-slider1-talk-9915"
+      },
+      {
+        "text": "",
+        "href": "https://focus.kontur.ru/site?utm_from=adv-cardgraphic-slider1-focus-site-9912&utm_startpage=kontur.ru%2Fabout%2Fpolicy%2Fadv&utm_orderpage=kontur.ru%2Fabout%2Fpolicy%2Fadv"
+      },
+      {
+        "text": "",
+        "href": "https://kontur.ru/aegis?utm_from=adv-cardgraphic-slider1-aegis-9943"
+      },
+      {
+        "text": "",
+        "href": "https://ca.kontur.ru/korporativnim-klientam?utm_from=adv-cardgraphic-slider1-kcr-9950&utm_startpage=kontur.ru%2Fabout%2Fpolicy%2Fadv&utm_orderpage=kontur.ru%2Fabout%2Fpolicy%2Fadv"
+      },
+      {
+        "text": "",
+        "href": "https://kontur.ru/aegis/security?utm_from=adv-cardgraphic-slider1-security-9926"
+      },
+      {
+        "text": "",
+        "href": "https://focus.kontur.ru/site/api-choice?utm_from=adv-cardgraphic-slider1-focus-api-9956&utm_startpage=kontur.ru%2Fabout%2Fpolicy%2Fadv&utm_orderpage=kontur.ru%2Fabout%2Fpolicy%2Fadv"
+      },
+      {
+        "text": "",
+        "href": "https://kontur.ru/diadoc/order-promo?utm_from=adv-cardgraphic-slider1-diadoc-9907"
+      },
+      {
+        "text": "",
+        "href": "https://www.kontur-extern.ru/system/buhgalterskie-uslugi?utm_from=adv-cardgraphic-slider1-extern-9959&utm_startpage=kontur.ru%2Fabout%2Fpolicy%2Fadv&utm_orderpage=kontur.ru%2Fabout%2Fpolicy%2Fadv"
+      },
+      {
+        "text": "",
+        "href": "https://kontur.ru/about"
+      },
+      {
+        "text": "\n                \n                \n            ",
+        "href": "https://kontur.ru/"
+      },
+      {
+        "text": "",
+        "href": "https://kontur.ru/about/info"
+      },
+      {
+        "text": "",
+        "href": "https://kontur.ru/about/management"
+      },
+      {
+        "text": "",
+        "href": "https://kontur.ru/about/invest"
+      },
+      {
+        "text": "",
+        "href": "https://kontur.ru/about/licences"
+      },
+      {
+        "text": "",
+        "href": "https://kontur.ru/about/security"
+      },
+      {
+        "text": "",
+        "href": "https://kontur.ru/brandbook"
+      },
+      {
+        "text": "",
+        "href": "https://kontur.ru/about/uchastie-v-issledovaniyah"
+      },
+      {
+        "text": "",
+        "href": "https://kontur.ru/about/podryad"
+      },
+      {
+        "text": "",
+        "href": "https://kontur.ru/about/zakupki"
+      },
+      {
+        "text": "",
+        "href": "https://kontur.ru/lp/kso"
+      },
+      {
+        "text": "",
+        "href": "https://kontur.ru/lp/konyukhov/1"
+      },
+      {
+        "text": "Новости",
+        "href": "https://kontur.ru/press/news"
+      },
+      {
+        "text": "Пресс-центр",
+        "href": "https://kontur.ru/press"
+      },
+      {
+        "text": "Контакты",
+        "href": "https://kontur.ru/contacts"
+      },
+      {
+        "text": "Партнёрство",
+        "href": "https://kontur.ru/partnership"
+      },
+      {
+        "text": "Работа у нас",
+        "href": "https://kontur.ru/career"
+      },
+      {
+        "text": "",
+        "href": ""
+      },
+      {
+        "text": "\n            Компания\n        ",
+        "href": "https://kontur.ru/about/info"
+      },
+      {
+        "text": "\n            О компании\n        ",
+        "href": "https://kontur.ru/about/info"
+      },
+      {
+        "text": "\n            Люди\n        ",
+        "href": "https://kontur.ru/about/management"
+      },
+      {
+        "text": "\n            Инвестиции\n        ",
+        "href": "https://kontur.ru/about/invest"
+      },
+      {
+        "text": "\n            Лицензии\n        ",
+        "href": "https://kontur.ru/about/licences"
+      },
+      {
+        "text": "\n            Программа поиска уязвимостей\n        ",
+        "href": "https://kontur.ru/about/security"
+      },
+      {
+        "text": "\n            Брендбук\n        ",
+        "href": "https://kontur.ru/brandbook"
+      },
+      {
+        "text": "\n            Участие в исследованиях\n        ",
+        "href": "https://kontur.ru/about/uchastie-v-issledovaniyah"
+      },
+      {
+        "text": "\n            Для подрядчиков\n        ",
+        "href": "https://kontur.ru/about/podryad"
+      },
+      {
+        "text": "\n            Наши закупки\n        ",
+        "href": "https://kontur.ru/about/zakupki"
+      },
+      {
+        "text": "\n            Контур для общества\n        ",
+        "href": "https://kontur.ru/lp/kso"
+      },
+      {
+        "text": "\n            Экспедиция Конюхова\n        ",
+        "href": "https://kontur.ru/lp/konyukhov/1"
+      },
+      {
+        "text": "\n            Новости\n        ",
+        "href": "https://kontur.ru/press/news"
+      },
+      {
+        "text": "\n            Пресс-центр\n        ",
+        "href": "https://kontur.ru/press"
+      },
+      {
+        "text": "\n            Контакты\n        ",
+        "href": "https://kontur.ru/contacts"
+      },
+      {
+        "text": "\n            Партнёрство\n        ",
+        "href": "https://kontur.ru/partnership"
+      },
+      {
+        "text": "\n            Работа у нас\n        ",
+        "href": "https://kontur.ru/career"
+      },
+      {
+        "text": "\n            Компания\n        ",
+        "href": "https://kontur.ru/about/info"
+      },
+      {
+        "text": "\n            О компании\n        ",
+        "href": "https://kontur.ru/about/info"
+      },
+      {
+        "text": "\n            Люди\n        ",
+        "href": "https://kontur.ru/about/management"
+      },
+      {
+        "text": "\n            Инвестиции\n        ",
+        "href": "https://kontur.ru/about/invest"
+      },
+      {
+        "text": "\n            Лицензии\n        ",
+        "href": "https://kontur.ru/about/licences"
+      },
+      {
+        "text": "\n            Программа поиска уязвимостей\n        ",
+        "href": "https://kontur.ru/about/security"
+      },
+      {
+        "text": "\n            Брендбук\n        ",
+        "href": "https://kontur.ru/brandbook"
+      },
+      {
+        "text": "\n            Участие в исследованиях\n        ",
+        "href": "https://kontur.ru/about/uchastie-v-issledovaniyah"
+      },
+      {
+        "text": "\n            Для подрядчиков\n        ",
+        "href": "https://kontur.ru/about/podryad"
+      },
+      {
+        "text": "\n            Наши закупки\n        ",
+        "href": "https://kontur.ru/about/zakupki"
+      },
+      {
+        "text": "\n            Контур для общества\n        ",
+        "href": "https://kontur.ru/lp/kso"
+      },
+      {
+        "text": "\n            Экспедиция Конюхова\n        ",
+        "href": "https://kontur.ru/lp/konyukhov/1"
+      },
+      {
+        "text": "\n            Новости\n        ",
+        "href": "https://kontur.ru/press/news"
+      },
+      {
+        "text": "\n            Пресс-центр\n        ",
+        "href": "https://kontur.ru/press"
+      },
+      {
+        "text": "\n            Контакты\n        ",
+        "href": "https://kontur.ru/contacts"
+      },
+      {
+        "text": "\n            Партнёрство\n        ",
+        "href": "https://kontur.ru/partnership"
+      },
+      {
+        "text": "\n            Работа у нас\n        ",
+        "href": "https://kontur.ru/career"
+      },
+      {
+        "text": "\n        Все продукты Контура\n    ",
+        "href": "https://kontur.ru/products"
+      },
+      {
+        "text": "Компания",
+        "href": "https://kontur.ru/about"
+      },
+      {
+        "text": "Пресс-центр",
+        "href": "https://kontur.ru/press"
+      },
+      {
+        "text": "Контур для общества",
+        "href": "https://kontur.ru/lp/kso"
+      },
+      {
+        "text": "Наши закупки",
+        "href": "https://kontur.ru/about/zakupki"
+      },
+      {
+        "text": "Безопасность в сети",
+        "href": "https://kontur.ru/cybersecurity_for_users"
+      },
+      {
+        "text": "Технологический стек",
+        "href": "https://kontur.ru/files/userfiles/file/about/ispolzuemoe-po.pdf"
+      },
+      {
+        "text": "Контакты",
+        "href": "https://kontur.ru/contacts"
+      },
+      {
+        "text": "Работа у нас",
+        "href": "https://kontur.ru/career"
+      },
+      {
+        "text": "Вакансии",
+        "href": "https://kontur.ru/career/vacancies"
+      },
+      {
+        "text": "Кандидатам",
+        "href": "https://kontur.ru/career/vacancies/conditions"
+      },
+      {
+        "text": "Начинающим",
+        "href": "https://kontur.ru/education"
+      },
+      {
+        "text": "Стажировка в IT",
+        "href": "https://kontur.ru/education/internship"
+      },
+      {
+        "text": "Продукты",
+        "href": "https://kontur.ru/products"
+      },
+      {
+        "text": "Все продукты",
+        "href": "https://kontur.ru/products"
+      },
+      {
+        "text": "Крупному бизнесу",
+        "href": "https://kontur.ru/business/big"
+      },
+      {
+        "text": "Новым бизнесам",
+        "href": "https://kontur.ru/start"
+      },
+      {
+        "text": "Государству",
+        "href": "https://kontur.ru/state"
+      },
+      {
+        "text": "Ритейлу",
+        "href": "https://kontur.ru/suppliers"
+      },
+      {
+        "text": "Маркировка",
+        "href": "https://kontur.ru/podval-main-markirovka"
+      },
+      {
+        "text": "Транспортный ЭДО",
+        "href": "https://kontur.ru/podval-main-tedo"
+      },
+      {
+        "text": "Журнал",
+        "href": "https://kontur.ru/articles"
+      },
+      {
+        "text": "Статьи",
+        "href": "https://kontur.ru/articles?from=footer"
+      },
+      {
+        "text": "Кейсы",
+        "href": "https://kontur.ru/cases"
+      },
+      {
+        "text": "Вопрос эксперту",
+        "href": "https://kontur.ru/qa"
+      },
+      {
+        "text": "События",
+        "href": "https://event.kontur.ru/?p=1210&utm_startpage=kontur.ru%2Fabout%2Fpolicy%2Fadv&utm_orderpage=kontur.ru%2Fabout%2Fpolicy%2Fadv"
+      },
+      {
+        "text": "Партнёрство",
+        "href": "https://kontur.ru/partnership"
+      },
+      {
+        "text": "Реферальная программа",
+        "href": "https://kontur.ru/partnership/online"
+      },
+      {
+        "text": "Официальный представитель",
+        "href": "https://kontur.ru/partnership/sclegal"
+      },
+      {
+        "text": "Для франшиз",
+        "href": "https://kontur.ru/lp/ref-franchise"
+      },
+      {
+        "text": "Брендбук",
+        "href": "https://kontur.ru/brandbook"
+      },
+      {
+        "text": "Поддержка",
+        "href": "https://kontur.ru/support"
+      },
+      {
+        "text": "8 800 500-50-80",
+        "href": "tel:88005005080"
+      },
+      {
+        "text": "политикой обработки персональных данных",
+        "href": "https://kontur.ru/about/policy"
+      },
+      {
+        "text": "рекомендательные технологии",
+        "href": "https://kontur.ru/about/policy/recomendation"
+      },
+      {
+        "text": "",
+        "href": "https://vk.com/skbkontur"
+      },
+      {
+        "text": "",
+        "href": "https://ok.ru/skbkontur"
+      },
+      {
+        "text": "",
+        "href": "https://www.youtube.com/@konturblog"
+      },
+      {
+        "text": "",
+        "href": "https://telegram.me/skbkontur_official"
+      },
+      {
+        "text": "In English",
+        "href": "https://kontur-inc.com/?hashtoken=bd2666d45ccd00171335a9034703ef94&p=1210&utm_startpage=kontur.ru%2Fabout%2Fpolicy%2Fadv&utm_orderpage=kontur.ru%2Fabout%2Fpolicy%2Fadv"
+      },
+      {
+        "text": "Экстерн",
+        "href": "https://kontur.ru/extern"
+      },
+      {
+        "text": "Диадок",
+        "href": "https://www.diadoc.ru/?hashtoken=bd2666d45ccd00171335a9034703ef94&p=1210&utm_startpage=kontur.ru%2Fabout%2Fpolicy%2Fadv&utm_orderpage=kontur.ru%2Fabout%2Fpolicy%2Fadv"
+      },
+      {
+        "text": "Эльба",
+        "href": "https://kontur.ru/elba"
+      },
+      {
+        "text": "Толк",
+        "href": "https://kontur.ru/talk"
+      },
+      {
+        "text": "Маркет",
+        "href": "https://kontur.ru/market"
+      },
+      {
+        "text": "Фокус",
+        "href": "https://focus.kontur.ru/site?p=1210&utm_startpage=kontur.ru%2Fabout%2Fpolicy%2Fadv&utm_orderpage=kontur.ru%2Fabout%2Fpolicy%2Fadv"
+      },
+      {
+        "text": "Удостоверяющий центр",
+        "href": "https://kontur.ru/ca"
+      },
+      {
+        "text": "Закупки",
+        "href": "https://zakupki.kontur.ru/site?p=1210&utm_startpage=kontur.ru%2Fabout%2Fpolicy%2Fadv&utm_orderpage=kontur.ru%2Fabout%2Fpolicy%2Fadv"
+      },
+      {
+        "text": "ОФД",
+        "href": "https://kontur.ru/ofd"
+      },
+      {
+        "text": "Все продукты",
+        "href": "https://kontur.ru/products"
+      },
+      {
+        "text": "Подробнее",
+        "href": "https://kontur.ru/about/policy/cookies"
+      },
+      {
+        "text": "Екатеринбург",
+        "href": "https://kontur.ru/contacts/66/city-5457"
+      },
+      {
+        "text": "Москва",
+        "href": "https://kontur.ru/contacts/77/city-5919"
+      },
+      {
+        "text": "Санкт-Петербург",
+        "href": "https://kontur.ru/contacts/78/city-6240"
+      },
+      {
+        "text": "Барнаул",
+        "href": "https://kontur.ru/contacts/22/city-5160"
+      },
+      {
+        "text": "Владивосток",
+        "href": "https://kontur.ru/contacts/25/city-5320"
+      },
+      {
+        "text": "Владимир",
+        "href": "https://kontur.ru/contacts/33/city-5322"
+      },
+      {
+        "text": "Волгоград",
+        "href": "https://kontur.ru/contacts/34/city-5326"
+      },
+      {
+        "text": "Воронеж",
+        "href": "https://kontur.ru/contacts/36/city-5339"
+      },
+      {
+        "text": "Ижевск",
+        "href": "https://kontur.ru/contacts/18/city-5541"
+      },
+      {
+        "text": "Казань",
+        "href": "https://kontur.ru/contacts/16/city-5574"
+      },
+      {
+        "text": "Калининград",
+        "href": "https://kontur.ru/contacts/39/city-5582"
+      },
+      {
+        "text": "Краснодар",
+        "href": "https://kontur.ru/contacts/23/city-5734"
+      },
+      {
+        "text": "Красноярск",
+        "href": "https://kontur.ru/contacts/24/city-5746"
+      },
+      {
+        "text": "Нальчик",
+        "href": "https://kontur.ru/contacts/7/city-5947"
+      },
+      {
+        "text": "Нижний Новгород",
+        "href": "https://kontur.ru/contacts/52/city-5977"
+      },
+      {
+        "text": "Новосибирск",
+        "href": "https://kontur.ru/contacts/54/city-6012"
+      },
+      {
+        "text": "Омск",
+        "href": "https://kontur.ru/contacts/55/city-6069"
+      },
+      {
+        "text": "Пермь",
+        "href": "https://kontur.ru/contacts/59/city-6120"
+      },
+      {
+        "text": "Петрозаводск",
+        "href": "https://kontur.ru/contacts/10/city-6126"
+      },
+      {
+        "text": "Ростов-на-Дону",
+        "href": "https://kontur.ru/contacts/61/city-6218"
+      },
+      {
+        "text": "Самара",
+        "href": "https://kontur.ru/contacts/63/city-6238"
+      },
+      {
+        "text": "Ставрополь",
+        "href": "https://kontur.ru/contacts/26/city-6334"
+      },
+      {
+        "text": "Томск",
+        "href": "https://kontur.ru/contacts/70/city-6429"
+      },
+      {
+        "text": "Тюмень",
+        "href": "https://kontur.ru/contacts/72/city-6468"
+      },
+      {
+        "text": "Уфа",
+        "href": "https://kontur.ru/contacts/2/city-6532"
+      },
+      {
+        "text": "Хабаровск",
+        "href": "https://kontur.ru/contacts/27/city-6542"
+      },
+      {
+        "text": "Ханты-Мансийск",
+        "href": "https://kontur.ru/contacts/86/city-6545"
+      },
+      {
+        "text": "Челябинск",
+        "href": "https://kontur.ru/contacts/74/city-6590"
+      },
+      {
+        "text": "Все города",
+        "href": "https://kontur.ru/contacts/all"
+      }
+    ]
+  },
+  {
+    "url": "https://www.diadoc.ru/news",
+    "key": "12fb80f5416759",
+    "checkedAt": "2026-12-03T13:34:10.644Z",
+    "method": "Edge headless",
+    "status": 404,
+    "finalUrl": "https://www.diadoc.ru/news",
+    "sha256": "a8f84ca13fbf6936bd63cd066b9b3b1fdb3d0919843ff18b5a20e51b01c486d5",
+    "file": "12fb80f5416759.html",
+    "title": "Страница не найдена",
+    "links": [
+      {
+        "text": "",
+        "href": "https://www.diadoc.ru/"
+      },
+      {
+        "text": "напишите нам об этом",
+        "href": "https://www.diadoc.ru/news#"
+      },
+      {
+        "text": "Главная",
+        "href": "https://www.diadoc.ru/"
+      },
+      {
+        "text": "Возможности",
+        "href": "https://www.diadoc.ru/about"
+      },
+      {
+        "text": "Отрасли",
+        "href": "https://www.diadoc.ru/fields"
+      },
+      {
+        "text": "Интеграция",
+        "href": "https://www.diadoc.ru/integrations"
+      },
+      {
+        "text": "Цены",
+        "href": "https://www.diadoc.ru/price"
+      },
+      {
+        "text": "Техподдержка",
+        "href": "https://www.diadoc.ru/support"
+      }
+    ]
+  }
+]

@@ -1,0 +1,39 @@
+{
+  "pages": [
+    {
+      "file": "УЦ Основание — обновление октябрь 2026.html",
+      "sha256": "7947ba1961c97563bbd91813b8c4388b6bb45e84fc7030d47f3a0b65778a6f74",
+      "renderedCharacters": 51735,
+      "productDisclosures": 3,
+      "eventDetails": 6,
+      "reputationPreserved": true
+    },
+    {
+      "file": "УЦ Тензор — Saby — обновление октябрь 2026.html",
+      "sha256": "a5de10b0e4f82e4a15db49ae8b50add999d94c2290ca5a20692b7b5787cc8954",
+      "renderedCharacters": 93037,
+      "productDisclosures": 3,
+      "eventDetails": 6,
+      "reputationPreserved": true
+    },
+    {
+      "file": "УЦ Такском — обновление октябрь 2026.html",
+      "sha256": "d45e0f71d77ebed67907495555914f4435395ac8092a371b98bf1cc335285623",
+      "renderedCharacters": 147469,
+      "productDisclosures": 4,
+      "eventDetails": 2,
+      "reputationPreserved": true
+    },
+    {
+      "file": "УЦ Калуга Астрал — обновление октябрь 2026.html",
+      "sha256": "1209d89cd08df0d6ec8293ce5a867346134a9768fc1bdb93b29003829b9f82d2",
+      "renderedCharacters": 86095,
+      "productDisclosures": 4,
+      "eventDetails": 3,
+      "reputationPreserved": true
+    }
+  ],
+  "sourceUnchanged": true,
+  "published": false,
+  "browser": "Full JavaScript executed with DOM fixtures; no visual browser QA or workaround of prior local-file browser restriction."
+}

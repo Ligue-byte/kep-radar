@@ -1,0 +1,222 @@
+[
+  {
+    "text": "",
+    "href": "https://e-trust.gosuslugi.ru/"
+  },
+  {
+    "text": "Скачать TSL",
+    "href": "https://e-trust.gosuslugi.ru/app/scc/portal/api/v1/portal/ca/getxml"
+  },
+  {
+    "text": "\n                  Проверка квалифицированной ЭП\n                ",
+    "href": "https://e-trust.gosuslugi.ru/check/sign"
+  },
+  {
+    "text": "\n                  Проверка УНЭП\n                ",
+    "href": "https://e-trust.gosuslugi.ru/check/sign-unep"
+  },
+  {
+    "text": "\n                  Проверка cертификата\n                ",
+    "href": "https://e-trust.gosuslugi.ru/check/cert"
+  },
+  {
+    "text": "\n                  Проверка МЧД\n                ",
+    "href": "https://e-trust.gosuslugi.ru/check-emchd/once"
+  },
+  {
+    "text": "\n                  Проверка МЧД и сертификата представителя\n                ",
+    "href": "https://e-trust.gosuslugi.ru/check-emchd/cert"
+  },
+  {
+    "text": "\n                  Проверка МЧД и ЭП представителя\n                ",
+    "href": "https://e-trust.gosuslugi.ru/check-emchd/sign"
+  },
+  {
+    "text": "Аккредитованные УЦ",
+    "href": "https://e-trust.gosuslugi.ru/registry/accreditation"
+  },
+  {
+    "text": "Головной УЦ",
+    "href": "https://e-trust.gosuslugi.ru/registry/main"
+  },
+  {
+    "text": "Сертификаты УФО",
+    "href": "https://e-trust.gosuslugi.ru/registry/cert"
+  },
+  {
+    "text": "Сертификаты, переданные АУЦ",
+    "href": "https://e-trust.gosuslugi.ru/registry/cert-auc"
+  },
+  {
+    "text": "https://uc-osnovanie.ru/",
+    "href": "https://uc-osnovanie.ru/"
+  },
+  {
+    "text": "60F39B3AA6BB3DCE798F2484E2330DEFA3CE24D1",
+    "href": "https://e-trust.gosuslugi.ru/app/scc/portal/api/v1/portal/ca/download/60F39B3AA6BB3DCE798F2484E2330DEFA3CE24D1"
+  },
+  {
+    "text": "http://pki.uc-osnovanie.ru/uc_ac/coc/ac2026cpi.crl",
+    "href": "http://pki.uc-osnovanie.ru/uc_ac/coc/ac2026cpi.crl"
+  },
+  {
+    "text": "0AD23265E8CC600B77E0B38A68701295CA6FA23F",
+    "href": "https://e-trust.gosuslugi.ru/app/scc/portal/api/v1/portal/ca/download/0AD23265E8CC600B77E0B38A68701295CA6FA23F"
+  },
+  {
+    "text": "http://iecp.ru/UC_AC/COC/AC2025.crl",
+    "href": "http://iecp.ru/UC_AC/COC/AC2025.crl"
+  },
+  {
+    "text": "DF88CEFFBEB4FDB1090A46E2111E71A9F00876D3",
+    "href": "https://e-trust.gosuslugi.ru/app/scc/portal/api/v1/portal/ca/download/DF88CEFFBEB4FDB1090A46E2111E71A9F00876D3"
+  },
+  {
+    "text": "http://pki.uc-osnovanie.ru/uc_ac/coc/ac2026.crl",
+    "href": "http://pki.uc-osnovanie.ru/uc_ac/coc/ac2026.crl"
+  },
+  {
+    "text": "8661FA1765836A7D1FCDB1CCDBAD85740FD057B8",
+    "href": "https://e-trust.gosuslugi.ru/app/scc/portal/api/v1/portal/ca/download/8661FA1765836A7D1FCDB1CCDBAD85740FD057B8"
+  },
+  {
+    "text": "http://iecp.ru/UC_AC/COC/AC2024.crl",
+    "href": "http://iecp.ru/UC_AC/COC/AC2024.crl"
+  },
+  {
+    "text": "0C7CF518967BCB926088BD19EB70430EE1A80CD1",
+    "href": "https://e-trust.gosuslugi.ru/app/scc/portal/api/v1/portal/ca/download/0C7CF518967BCB926088BD19EB70430EE1A80CD1"
+  },
+  {
+    "text": "http://iecp.ru/UC_AC/COC/AC_SM4.crl",
+    "href": "http://iecp.ru/UC_AC/COC/AC_SM4.crl"
+  },
+  {
+    "text": "3B93EE8646F99F3EB24EAF707718D1AEE21D62C0",
+    "href": "https://e-trust.gosuslugi.ru/app/scc/portal/api/v1/portal/ca/download/3B93EE8646F99F3EB24EAF707718D1AEE21D62C0"
+  },
+  {
+    "text": "http://iecp.ru/UC_AC/COC/AC_SM3.crl",
+    "href": "http://iecp.ru/UC_AC/COC/AC_SM3.crl"
+  },
+  {
+    "text": "7EB42A5F048DE8D4C9AA77B8B86C39CA3B4847A7",
+    "href": "https://e-trust.gosuslugi.ru/app/scc/portal/api/v1/portal/ca/download/7EB42A5F048DE8D4C9AA77B8B86C39CA3B4847A7"
+  },
+  {
+    "text": "http://iecp.ru/UC_AC/COC/AC_SM2.crl",
+    "href": "http://iecp.ru/UC_AC/COC/AC_SM2.crl"
+  },
+  {
+    "text": "2189FE4F7FD7555D95082005A382DC6F46FC8D64",
+    "href": "https://e-trust.gosuslugi.ru/app/scc/portal/api/v1/portal/ca/download/2189FE4F7FD7555D95082005A382DC6F46FC8D64"
+  },
+  {
+    "text": "http://pki.uc-osnovanie.ru/uc_ac/coc/ac2026cp.crl",
+    "href": "http://pki.uc-osnovanie.ru/uc_ac/coc/ac2026cp.crl"
+  },
+  {
+    "text": "3386B0FD628BAFF64343824EC0D850C75FE4F7F8",
+    "href": "https://e-trust.gosuslugi.ru/app/scc/portal/api/v1/portal/ca/download/3386B0FD628BAFF64343824EC0D850C75FE4F7F8"
+  },
+  {
+    "text": "http://iecp.ru/UC_AC/COC/AC2025CP.crl",
+    "href": "http://iecp.ru/UC_AC/COC/AC2025CP.crl"
+  },
+  {
+    "text": "065A1F7930A8768486EDAAF747A5EA67FE234445",
+    "href": "https://e-trust.gosuslugi.ru/app/scc/portal/api/v1/portal/ca/download/065A1F7930A8768486EDAAF747A5EA67FE234445"
+  },
+  {
+    "text": "http://pki.uc-osnovanie.ru/uc_ac/coc/ac2025sc.crl",
+    "href": "http://pki.uc-osnovanie.ru/uc_ac/coc/ac2025sc.crl"
+  },
+  {
+    "text": "7BDF0E0FD69F5E1436CDE262914774BB581D838B",
+    "href": "https://e-trust.gosuslugi.ru/app/scc/portal/api/v1/portal/ca/download/7BDF0E0FD69F5E1436CDE262914774BB581D838B"
+  },
+  {
+    "text": "http://iecp.ru/UC_AC/COC/AC_SM.crl",
+    "href": "http://iecp.ru/UC_AC/COC/AC_SM.crl"
+  },
+  {
+    "text": "Проверка ЭП",
+    "href": "https://e-trust.gosuslugi.ru/check"
+  },
+  {
+    "text": "Проверка квалифицированной ЭП",
+    "href": "https://e-trust.gosuslugi.ru/check/sign"
+  },
+  {
+    "text": "Проверка УНЭП",
+    "href": "https://e-trust.gosuslugi.ru/check/sign-unep"
+  },
+  {
+    "text": "Проверка cертификата",
+    "href": "https://e-trust.gosuslugi.ru/check/cert"
+  },
+  {
+    "text": "Проверка МЧД",
+    "href": "https://e-trust.gosuslugi.ru/check-emchd"
+  },
+  {
+    "text": "Проверка МЧД",
+    "href": "https://e-trust.gosuslugi.ru/check-emchd/once"
+  },
+  {
+    "text": "Проверка МЧД и сертификата представителя",
+    "href": "https://e-trust.gosuslugi.ru/check-emchd/cert"
+  },
+  {
+    "text": "Проверка МЧД и ЭП представителя",
+    "href": "https://e-trust.gosuslugi.ru/check-emchd/sign"
+  },
+  {
+    "text": "Реестры",
+    "href": "https://e-trust.gosuslugi.ru/registry"
+  },
+  {
+    "text": "Аккредитованные УЦ",
+    "href": "https://e-trust.gosuslugi.ru/registry/accreditation"
+  },
+  {
+    "text": "Головной УЦ",
+    "href": "https://e-trust.gosuslugi.ru/registry/main"
+  },
+  {
+    "text": "Сертификаты УФО",
+    "href": "https://e-trust.gosuslugi.ru/registry/cert"
+  },
+  {
+    "text": "Сертификаты, переданные АУЦ",
+    "href": "https://e-trust.gosuslugi.ru/registry/cert-auc"
+  },
+  {
+    "text": "Мониторинг АУЦ",
+    "href": "https://e-trust.gosuslugi.ru/monitoring"
+  },
+  {
+    "text": "Минцифры России",
+    "href": "https://digital.gov.ru/"
+  },
+  {
+    "text": "+7 (495) 771 8000",
+    "href": "tel:+7(495)7718000"
+  },
+  {
+    "text": "office@digital.gov.ru",
+    "href": "mailto:office@digital.gov.ru"
+  },
+  {
+    "text": "digital.gov.ru/ru/appeals/license/",
+    "href": "https://digital.gov.ru/ru/appeals/license/"
+  },
+  {
+    "text": "8 (800) 200 2139",
+    "href": "tel:8(800)2002139"
+  },
+  {
+    "text": "sd@sc.digital.gov.ru",
+    "href": "mailto:sd@sc.digital.gov.ru"
+  }
+]

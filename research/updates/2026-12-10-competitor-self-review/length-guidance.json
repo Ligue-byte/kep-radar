@@ -1,0 +1,8 @@
+{
+  "date": "2026-12-10",
+  "instruction": "Сократить вывод Тензора, сохранить старые цифры, не писать объединённый Контур, убрать лишние слова; зафиксировать рекомендацию по объёму для всех выводов.",
+  "methodology": "docs/contracts/ANALYTICAL_CONTENT.md",
+  "scope": "All seven Radar pages",
+  "status": "Methodology updated; concrete Saby text proposed in chat, not applied to pages or spreadsheet",
+  "published": false
+}

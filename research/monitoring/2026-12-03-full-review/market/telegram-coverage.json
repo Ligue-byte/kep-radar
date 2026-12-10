@@ -1,0 +1,34 @@
+[
+  {
+    "channel": "EDOB2B",
+    "pages": 1,
+    "posts": 0,
+    "coverage": {
+      "from": null,
+      "to": null
+    },
+    "errors": [
+      {
+        "url": "https://t.me/s/EDOB2B",
+        "error": "<urlopen error timed out>"
+      }
+    ],
+    "candidates": []
+  },
+  {
+    "channel": "ep_uc",
+    "pages": 1,
+    "posts": 0,
+    "coverage": {
+      "from": null,
+      "to": null
+    },
+    "errors": [
+      {
+        "url": "https://t.me/s/ep_uc",
+        "error": "<urlopen error timed out>"
+      }
+    ],
+    "candidates": []
+  }
+]

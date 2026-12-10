@@ -1,0 +1,218 @@
+{
+  "asOf": "2026-12-03",
+  "scope": "Четыре проверки: аккредитация и доверенное лицо ФНС для Такскома и Калуги Астрал.",
+  "status": "all_four_checks_completed",
+  "checks": [
+    {
+      "heading": "ООО «Такском» — аккредитация",
+      "page": "taxcom",
+      "checkType": "accreditation",
+      "checkedAt": "2026-12-03",
+      "status": "confirmed",
+      "legalEntity": "ООО «Такском»",
+      "inn": "7704211201",
+      "ogrn": "1027700071530",
+      "identityVerifiedBy": {
+        "id": "registry_taxcom_requisites",
+        "url": "https://taxcom.ru/about/rekvizity/",
+        "checkedAt": "2026-12-03",
+        "retrievedAt": "2026-12-03T13:34:01.016Z",
+        "status": 200,
+        "finalUrl": "https://taxcom.ru/about/rekvizity/",
+        "sha256": "262f22fad1a96941e741fb98d997735b6a8b101c6e8660735ee1642c4b2cebe2",
+        "htmlFile": "registry_taxcom_requisites.html",
+        "textFile": "registry_taxcom_requisites.txt",
+        "linksFile": "registry_taxcom_requisites.links.json",
+        "actualSha256": "262f22fad1a96941e741fb98d997735b6a8b101c6e8660735ee1642c4b2cebe2"
+      },
+      "source": {
+        "id": "registry_taxcom_accreditation",
+        "url": "https://e-trust.gosuslugi.ru/registry/accreditation/1027700071530",
+        "checkedAt": "2026-12-03",
+        "retrievedAt": "2026-12-03T13:34:09.840Z",
+        "status": 200,
+        "finalUrl": "https://e-trust.gosuslugi.ru/registry/accreditation/1027700071530",
+        "sha256": "f362cadc90efcd51ae026dd163e2a369dd26171d8581fcb83a48026b7428005b",
+        "htmlFile": "registry_taxcom_accreditation.html",
+        "textFile": "registry_taxcom_accreditation.txt",
+        "linksFile": "registry_taxcom_accreditation.links.json",
+        "actualSha256": "f362cadc90efcd51ae026dd163e2a369dd26171d8581fcb83a48026b7428005b"
+      },
+      "sourceLocator": "Общие сведения → Статус аккредитации; соседние ИНН и ОГРН совпадают с официальными реквизитами.",
+      "registryStatus": "Действует",
+      "registryStatusDisplayedFrom": "20.07.2012",
+      "exactDisplayedStatus": "с 20.07.2012 Действует",
+      "termEnd": null,
+      "limitation": "Дата окончания и реквизиты нового протокола в извлечённом блоке не показаны. Поле «с» сохраняется как дата из реестра, а не самостоятельно установленный срок современной аккредитации.",
+      "result": "Аккредитация подтверждена непосредственно официальным реестром по правильному ОГРН.",
+      "action": "Сохранить текущий факт аккредитации; содержательные правки не применены."
+    },
+    {
+      "heading": "ООО «Такском» — доверенное лицо УЦ ФНС",
+      "page": "taxcom",
+      "checkType": "fnsTrustedPerson",
+      "checkedAt": "2026-12-03",
+      "status": "confirmed_not_listed",
+      "legalEntity": "ООО «Такском»",
+      "inn": "7704211201",
+      "ogrn": "1027700071530",
+      "source": {
+        "id": "registry_fns_trusted",
+        "url": "https://www.nalog.gov.ru/rn77/related_activities/ucfns/dlucfns/",
+        "checkedAt": "2026-12-03",
+        "retrievedAt": "2026-12-03T13:34:04.284Z",
+        "status": 200,
+        "finalUrl": "https://www.nalog.gov.ru/rn77/related_activities/ucfns/dlucfns/",
+        "sha256": "a13033185bc10c45d14946d99d4720f27006dbea306d42bbf2cece66a6516acc",
+        "htmlFile": "registry_fns_trusted.html",
+        "textFile": "registry_fns_trusted.txt",
+        "linksFile": "registry_fns_trusted.links.json",
+        "actualSha256": "a13033185bc10c45d14946d99d4720f27006dbea306d42bbf2cece66a6516acc"
+      },
+      "sourceLocator": "Таблица «Доверенное лицо УЦ ФНС России / Срок действия полномочий», все восемь строк.",
+      "registryContainsCompany": false,
+      "result": "ООО «Такском» отсутствует в официальном перечне доверенных лиц УЦ ФНС на дату проверки.",
+      "limitation": "Сопровождение получения КЭП ФНС через офисы или партнёрство с доверенным лицом не означает собственного статуса доверенного лица.",
+      "action": "Сохранить текущую формулировку профиля об отсутствии собственного статуса доверенного лица. Данные не применялись."
+    },
+    {
+      "heading": "АО «Калуга Астрал» — аккредитация",
+      "page": "astral",
+      "checkType": "accreditation",
+      "checkedAt": "2026-12-03",
+      "status": "confirmed",
+      "legalEntity": "АО «Калуга Астрал»",
+      "inn": "4029017981",
+      "ogrn": "1024001434049",
+      "identityVerifiedBy": {
+        "id": "registry_astral_requisites",
+        "url": "https://is.astral.ru/company/requisites/",
+        "checkedAt": "2026-12-03",
+        "retrievedAt": "2026-12-03T13:34:02.557Z",
+        "status": 200,
+        "finalUrl": "https://is.astral.ru/company/requisites/",
+        "sha256": "b6c9c5e1a243336b9a29afa856966c17af2d08d39b0449751ab1983169b86ece",
+        "htmlFile": "registry_astral_requisites.html",
+        "textFile": "registry_astral_requisites.txt",
+        "linksFile": "registry_astral_requisites.links.json",
+        "actualSha256": "b6c9c5e1a243336b9a29afa856966c17af2d08d39b0449751ab1983169b86ece"
+      },
+      "source": {
+        "id": "registry_astral_accreditation",
+        "url": "https://e-trust.gosuslugi.ru/registry/accreditation/1024001434049",
+        "checkedAt": "2026-12-03",
+        "retrievedAt": "2026-12-03T13:34:11.663Z",
+        "status": 200,
+        "finalUrl": "https://e-trust.gosuslugi.ru/registry/accreditation/1024001434049",
+        "sha256": "15cd68ce2d06f78c8396f4a98be3df32ce64db9fd816efcab7132633458ee390",
+        "htmlFile": "registry_astral_accreditation.html",
+        "textFile": "registry_astral_accreditation.txt",
+        "linksFile": "registry_astral_accreditation.links.json",
+        "actualSha256": "15cd68ce2d06f78c8396f4a98be3df32ce64db9fd816efcab7132633458ee390"
+      },
+      "sourceLocator": "Общие сведения → Статус аккредитации; соседние ИНН и ОГРН совпадают с официальными реквизитами.",
+      "registryStatus": "Действует",
+      "registryStatusDisplayedFrom": "02.10.2024",
+      "exactDisplayedStatus": "с 02.10.2024 Действует",
+      "termEnd": null,
+      "limitation": "Дата окончания и реквизиты нового протокола в извлечённом блоке не показаны. Поле «с» сохраняется как дата из реестра, а не самостоятельно установленный срок современной аккредитации.",
+      "result": "Аккредитация подтверждена непосредственно официальным реестром по правильному ОГРН.",
+      "action": "Сохранить текущий факт аккредитации; содержательные правки не применены."
+    },
+    {
+      "heading": "АО «Калуга Астрал» — доверенное лицо УЦ ФНС",
+      "page": "astral",
+      "checkType": "fnsTrustedPerson",
+      "checkedAt": "2026-12-03",
+      "status": "confirmed_not_listed",
+      "legalEntity": "АО «Калуга Астрал»",
+      "inn": "4029017981",
+      "ogrn": "1024001434049",
+      "source": {
+        "id": "registry_fns_trusted",
+        "url": "https://www.nalog.gov.ru/rn77/related_activities/ucfns/dlucfns/",
+        "checkedAt": "2026-12-03",
+        "retrievedAt": "2026-12-03T13:34:04.284Z",
+        "status": 200,
+        "finalUrl": "https://www.nalog.gov.ru/rn77/related_activities/ucfns/dlucfns/",
+        "sha256": "a13033185bc10c45d14946d99d4720f27006dbea306d42bbf2cece66a6516acc",
+        "htmlFile": "registry_fns_trusted.html",
+        "textFile": "registry_fns_trusted.txt",
+        "linksFile": "registry_fns_trusted.links.json",
+        "actualSha256": "a13033185bc10c45d14946d99d4720f27006dbea306d42bbf2cece66a6516acc"
+      },
+      "sourceLocator": "Таблица «Доверенное лицо УЦ ФНС России / Срок действия полномочий», все восемь строк.",
+      "registryContainsCompany": false,
+      "result": "АО «Калуга Астрал» отсутствует в официальном перечне доверенных лиц УЦ ФНС на дату проверки.",
+      "limitation": "Сопровождение получения КЭП ФНС через офисы или партнёрство с доверенным лицом не означает собственного статуса доверенного лица.",
+      "action": "Сохранить текущую формулировку профиля об отсутствии собственного статуса доверенного лица. Данные не применялись."
+    }
+  ],
+  "fnsTrustedPersonsTable": {
+    "sourceId": "registry_fns_trusted",
+    "rows": [
+      [
+        "№",
+        "Доверенное лицо УЦ ФНС России",
+        "Срок действия полномочий"
+      ],
+      [
+        "1",
+        "ПАО Сбербанк",
+        "до 31.12.2026"
+      ],
+      [
+        "2",
+        "АО \"Аналитический центр\"",
+        "до 31.12.2026"
+      ],
+      [
+        "3",
+        "Банк ВТБ (ПАО)",
+        "до 31.12.2026"
+      ],
+      [
+        "4",
+        "АО «ЕЭТП»",
+        "до 31.12.2026"
+      ],
+      [
+        "5",
+        "АО «ТБанк»",
+        "до 17.03.2027"
+      ],
+      [
+        "6",
+        "ПАО «Банк ПСБ»",
+        "до 31.12.2026"
+      ],
+      [
+        "7",
+        "АО «Альфа-Банк»",
+        "до 31.12.2026"
+      ],
+      [
+        "8",
+        "Общественно полезный фонд «Центр инноваций и информационных технологий» (для нотариусов и лиц, замещающих временно отсутствующих нотариусов)",
+        "до 30.10.2029"
+      ]
+    ],
+    "rowCountExcludingHeader": 8
+  },
+  "provenance": "Официальные страницы заново загружены headless Edge 03.12.2026 в13:34UTC. Сохранены HTML, отображаемый текст, ссылки, время и SHA-256. Первоначальная ошибка web.run для e-trust преодолена браузером и не считается недоступностью реестра.",
+  "verification": {
+    "sourceCount": 5,
+    "allHttp200": true,
+    "allSha256Match": true,
+    "bothInnAndOgrnMatchOfficialRequisites": true,
+    "fnsAllEightRowsRead": true
+  },
+  "mutations": {
+    "src": false,
+    "approvalSheet": false,
+    "git": false,
+    "build": false,
+    "corporateCopy": false
+  },
+  "followup": "Эта дополнительная проверка закрывает только пробел реестров в audit-resume.json. Финансы, отзывы и прочие ранее перечисленные ограничения остаются отдельными."
+}

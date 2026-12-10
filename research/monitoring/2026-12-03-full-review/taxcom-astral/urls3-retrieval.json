@@ -1,0 +1,92 @@
+[
+  {
+    "id": "taxcom_effectivenews",
+    "url": "https://taxcom.ru/baza-znaniy/effektivnyy-biznes/novosti/",
+    "checkedAt": "2026-12-03",
+    "retrievedAt": "2026-12-03T08:54:51.230Z",
+    "status": 200,
+    "finalUrl": "https://taxcom.ru/baza-znaniy/effektivnyy-biznes/novosti/",
+    "sha256": "1517f4a24bdff9d8b6e86892c18a0ff6d269c017cc856751c6dd3059a2cd43f5"
+  },
+  {
+    "id": "taxcom_reportnews2",
+    "url": "https://taxcom.ru/baza-znaniy/otchetnost/novosti/page/2/",
+    "checkedAt": "2026-12-03",
+    "retrievedAt": "2026-12-03T08:54:52.736Z",
+    "status": 200,
+    "finalUrl": "https://taxcom.ru/baza-znaniy/otchetnost/novosti/page/2/",
+    "sha256": "24f55e79686e9f18aef0e0fe41d8943c6000b68f9673a2f26fc8dfb1f9a64a57"
+  },
+  {
+    "id": "taxcom_togliatti",
+    "url": "https://taxcom.ru/baza-znaniy/otchetnost/novosti/takskom-prinyal-uchastie-v-tolyattinskom-forume-bukhgalterov/",
+    "checkedAt": "2026-12-03",
+    "retrievedAt": "2026-12-03T08:54:54.057Z",
+    "status": 200,
+    "finalUrl": "https://taxcom.ru/baza-znaniy/otchetnost/novosti/takskom-prinyal-uchastie-v-tolyattinskom-forume-bukhgalterov/",
+    "sha256": "742c52c31110c8a19e0a4c182669c270e373c77ca3646fc4a09fece4a9397b33"
+  },
+  {
+    "id": "taxcom_salesforum",
+    "url": "https://taxcom.ru/baza-znaniy/effektivnyy-biznes/novosti/takskom-prodemonstriroval-resheniya-dlya-torgovli-i-ecommerce-na-forume-revolyutsiya-v-prodazhakh/",
+    "checkedAt": "2026-12-03",
+    "retrievedAt": "2026-12-03T08:54:55.489Z",
+    "status": 200,
+    "finalUrl": "https://taxcom.ru/baza-znaniy/effektivnyy-biznes/novosti/takskom-prodemonstriroval-resheniya-dlya-torgovli-i-ecommerce-na-forume-revolyutsiya-v-prodazhakh/",
+    "sha256": "8f4745bd841f2534afdfda0616c8b67e1988f8d94e7ddd850a6333e41084e17a"
+  },
+  {
+    "id": "taxcom_edoforum",
+    "url": "https://taxcom.ru/baza-znaniy/elektronnyy-dokumentooborot/novosti/takskom-predstavit-resheniya-dlya-edo-na-mezhdunarodnom-forume-v-moskve/",
+    "checkedAt": "2026-12-03",
+    "retrievedAt": "2026-12-03T08:54:57.137Z",
+    "status": 200,
+    "finalUrl": "https://taxcom.ru/baza-znaniy/elektronnyy-dokumentooborot/novosti/takskom-predstavit-resheniya-dlya-edo-na-mezhdunarodnom-forume-v-moskve/",
+    "sha256": "ef17f20ad356ae1c48732d9ea7bdcbdb140626602468b3f3d31207e8458c36ba"
+  },
+  {
+    "id": "astral_press",
+    "url": "https://astral.ru/about/media/",
+    "checkedAt": "2026-12-03",
+    "retrievedAt": "2026-12-03T08:54:58.547Z",
+    "status": 200,
+    "finalUrl": "https://astral.ru/about/media/",
+    "sha256": "7ba1c9afc1409fe7f3694d92fa851851540021ed0176e09241747e0e5bd00dd5"
+  },
+  {
+    "id": "astral_discount",
+    "url": "https://astral.ru/discount/",
+    "checkedAt": "2026-12-03",
+    "retrievedAt": "2026-12-03T08:55:02.976Z",
+    "status": 200,
+    "finalUrl": "https://astral.ru/discount/",
+    "sha256": "9406bbbc4e7b9d0b65474d619a3d87f5a99b2f1619f2c52c1f9968cdf921658e"
+  },
+  {
+    "id": "astral_newsfilter",
+    "url": "https://astral.ru/aj/?type=1430",
+    "checkedAt": "2026-12-03",
+    "retrievedAt": "2026-12-03T08:55:05.120Z",
+    "status": 200,
+    "finalUrl": "https://astral.ru/aj/?type=1430",
+    "sha256": "ddce702c2148767218a506027f77eaf152a74b3f1c6e4d99b8dcce07c94c8380"
+  },
+  {
+    "id": "astral_journal2",
+    "url": "https://astral.ru/aj/?PAGEN_1=2",
+    "checkedAt": "2026-12-03",
+    "retrievedAt": "2026-12-03T08:55:07.265Z",
+    "status": 200,
+    "finalUrl": "https://astral.ru/aj/?PAGEN_1=2",
+    "sha256": "4c73fe6d9f2fa78e8b912845bd6af95c7c834fea9465376d375a2ee6e56a8c6f"
+  },
+  {
+    "id": "astral_journal3",
+    "url": "https://astral.ru/aj/?PAGEN_1=3",
+    "checkedAt": "2026-12-03",
+    "retrievedAt": "2026-12-03T08:55:09.542Z",
+    "status": 200,
+    "finalUrl": "https://astral.ru/aj/?PAGEN_1=3",
+    "sha256": "34c549d7cf47a6f3bb08360fa93202dc5de616549e9e3b5038d8d9894be498c6"
+  }
+]

@@ -1,0 +1,50 @@
+[
+  {
+    "id": "osnovanie-uc-registry-correct",
+    "url": "https://e-trust.gosuslugi.ru/registry/accreditation/1105260001175"
+  },
+  {
+    "id": "tensor-documents-correct",
+    "url": "https://tensor.ru/doc"
+  },
+  {
+    "id": "saby-fn-prolong",
+    "url": "https://saby.ru/help/ep/kep/prolong"
+  },
+  {
+    "id": "saby-ep-order",
+    "url": "https://saby.ru/help/ep/kep/order"
+  },
+  {
+    "id": "saby-biometric",
+    "url": "https://saby.ru/help/ep/kep/order/biometr"
+  },
+  {
+    "id": "saby-ep-mobile",
+    "url": "https://saby.ru/help/ep/mep"
+  },
+  {
+    "id": "saby-ep-nfc",
+    "url": "https://saby.ru/help/ep/mep/nfc"
+  },
+  {
+    "id": "saby-corporate",
+    "url": "https://saby.ru/help/ep/kuc"
+  },
+  {
+    "id": "saby-api-trust",
+    "url": "https://saby.ru/help/integration/api/trust"
+  },
+  {
+    "id": "saby-api-mchd",
+    "url": "https://saby.ru/help/integration/api/powers"
+  },
+  {
+    "id": "saby-mchd",
+    "url": "https://saby.ru/help/ep/mchd"
+  },
+  {
+    "id": "saby-mchd-service",
+    "url": "https://saby.ru/edo/mchd"
+  }
+]

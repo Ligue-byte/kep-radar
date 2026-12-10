@@ -1,0 +1,46 @@
+{
+  "date": "2026-12-08",
+  "status": "audit_complete_main_source_integration_outstanding",
+  "currentFiles": {
+    "full": "Market — обновление октябрь 2026.html",
+    "review": "Market — карточки для проверки — обновление октябрь 2026.html"
+  },
+  "sourceApprovedData": "research/updates/2026-12-07-market-feedback/approved-candidate-data.json",
+  "audit": "research/updates/2026-12-08-market-audit/audit.json",
+  "remainingTechnicalWork": [
+    {
+      "block": "Демография",
+      "issue": "Apply already approved October NPD observations, cutoff and conclusion to the working source and legacy standalone; currently only review edition has them",
+      "needsNewApproval": false
+    },
+    {
+      "block": "Сигналы рынка",
+      "issue": "Working registry still selects EPD, old MCHD law, SFR and Diadoc-only story; the local approved edition selects Treasury, RPN, T-Bank, combined Diadoc/Saby and Ministry draft",
+      "needsNewApproval": false
+    },
+    {
+      "block": "Выводы для команды",
+      "issue": "Underlying working source still contains old Tensor/IT Monitoring, EPD and MChD conclusions; approved local edition has replacement texts",
+      "needsNewApproval": false
+    },
+    {
+      "block": "Игроки рынка и источники",
+      "issue": "IIT name expansion and approved direct source links are currently compiled as local overrides; unify underlying working data to avoid regression",
+      "needsNewApproval": false
+    },
+    {
+      "block": "Сигналы рынка — Госключ",
+      "item": 48,
+      "row": 9,
+      "issue": "Editorial sentence «Анонс сохраняем отдельно от подтверждённой доступности функции» remains in the displayed details; should describe actual rollout uncertainty without editorial instructions",
+      "needsNewApproval": false
+    }
+  ],
+  "deferred": {
+    "item": 9,
+    "row": 15,
+    "issue": "Passport fee primary act was not verified; not included in the Market HTML; needs agent source verification, not user approval"
+  },
+  "warning": "Do not call the whole working site ready. Only the local approved review edition is current. Do not regenerate the monthly HTML from old dist or legacy source until approved content is integrated. Preserve user dirty files and existing source snapshots before doing that.",
+  "nextAction": "Complete already authorized structural integration of approved Market edits into working data, factual history and generators; no repeat expert approval of those same texts. No publication or reputation work."
+}

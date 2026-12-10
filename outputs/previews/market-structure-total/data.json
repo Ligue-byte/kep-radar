@@ -1,0 +1,89 @@
+{
+  "period": {
+    "current": "Январь–октябрь 2026",
+    "previous": "Январь–октябрь 2025",
+    "updatedAt": "02.12.2026"
+  },
+  "overview": {
+    "periodStart": "2026-01-01",
+    "periodEnd": "2026-10-31",
+    "approximate": true,
+    "input": "research/market/kep-observations-2026-12-02.json",
+    "sources": [
+      {
+        "seriesId": "kep-2025-10-ytd",
+        "label": "Январь–октябрь 2025",
+        "href": "https://t.me/ep_uc/4241",
+        "publishedAt": "2025-11-07T09:56:22"
+      },
+      {
+        "seriesId": "kep-2026-10-ytd",
+        "label": "Январь–октябрь 2026",
+        "href": "https://t.me/ep_uc/5838",
+        "publishedAt": "2026-11-11T05:20:48Z"
+      }
+    ],
+    "previous": {
+      "total": 14900000,
+      "state": 6750000,
+      "iit": 2450000,
+      "commercial": 5700000,
+      "kontur": 744000
+    },
+    "current": {
+      "total": 17700000,
+      "state": 7050000,
+      "iit": 4300000,
+      "commercial": 6350000,
+      "kontur": 897000
+    }
+  },
+  "structure": {
+    "segments": [
+      {
+        "id": "state",
+        "name": "Государственные УЦ",
+        "growth": "+4,4%",
+        "change": "+300 тыс.",
+        "previous": {
+          "volume": "6,750 млн",
+          "share": 45.3
+        },
+        "current": {
+          "volume": "7,050 млн",
+          "share": 39.8
+        }
+      },
+      {
+        "id": "iit",
+        "name": "ИИТ / Госключ",
+        "growth": "+75,5%",
+        "change": "+1,85 млн",
+        "previous": {
+          "volume": "2,450 млн",
+          "share": 16.4
+        },
+        "current": {
+          "volume": "4,300 млн",
+          "share": 24.3
+        },
+        "info": "ИИТ является коммерческой организацией. В Radar его выпуск выделен в отдельный аналитический сегмент из-за роли компании в инфраструктуре Госключа."
+      },
+      {
+        "id": "commercial",
+        "name": "Коммерческие УЦ",
+        "growth": "+11,4%",
+        "change": "+650 тыс.",
+        "previous": {
+          "volume": "5,700 млн",
+          "share": 38.3
+        },
+        "current": {
+          "volume": "6,350 млн",
+          "share": 35.9
+        }
+      }
+    ],
+    "conclusion": "ИИТ / Госключ обеспечил около 66% всего прироста рынка. Рынок коммерческих УЦ добавил 650 тыс. сертификатов и вырос на 11,4%. Его доля во всём рынке снизилась с 38,3% до 35,9%."
+  }
+}

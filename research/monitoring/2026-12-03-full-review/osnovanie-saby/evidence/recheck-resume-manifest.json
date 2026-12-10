@@ -1,0 +1,82 @@
+[
+  {
+    "id": "osnovanie-registry-correct-resume",
+    "url": "https://e-trust.gosuslugi.ru/registry/accreditation/1105260001175",
+    "checkedAt": "2026-12-03T13:19:48.702Z",
+    "method": "Edge headless Playwright",
+    "status": 200,
+    "finalUrl": "https://e-trust.gosuslugi.ru/registry/accreditation/1105260001175",
+    "sha256": "ad58a7922055ef89404d05623bd2df4ea4fd8a4e85a28735c65a747e43c919e0",
+    "textLength": 1571
+  },
+  {
+    "id": "osnovanie-documents-resume",
+    "url": "https://uc-osnovanie.ru/dokumenty/",
+    "checkedAt": "2026-12-03T13:19:52.436Z",
+    "method": "Edge headless Playwright",
+    "status": 200,
+    "finalUrl": "https://uc-osnovanie.ru/dokumenty/",
+    "sha256": "09bf8d5050dcf06639f8d9e9d7dea17074ceccfe283326be2080edf5f668ce7d",
+    "textLength": 5969
+  },
+  {
+    "id": "tensor-tariffs-moscow-resume",
+    "url": "https://tensor.ru/uc/tariffs",
+    "checkedAt": "2026-12-03T13:19:56.036Z",
+    "method": "Edge headless Playwright",
+    "status": 200,
+    "finalUrl": "https://tensor.ru/uc/tariffs",
+    "sha256": "938e3236e64d9cff2e90cd98e6a6c9807fd080d879a3a779a9b36706a60e68b6",
+    "textLength": 1579
+  },
+  {
+    "id": "saby-tariffs-info-resume",
+    "url": "https://saby.ru/tariffs/info",
+    "checkedAt": "2026-12-03T13:20:03.233Z",
+    "method": "Edge headless Playwright",
+    "status": 200,
+    "finalUrl": "https://saby.ru/tariffs/info",
+    "sha256": "522e1f31ce253d7722f7152e0b170f6bfa9a24f79388d1be8c68130c6c739fd7",
+    "textLength": 2626
+  },
+  {
+    "id": "saby-goskey-journal-resume",
+    "url": "https://online.saby.ru/article/93cb5de7-a9fa-4a06-ba42-5ce2b44eea5e",
+    "checkedAt": "2026-12-03T13:20:06.773Z",
+    "method": "Edge headless Playwright",
+    "status": 200,
+    "finalUrl": "https://online.saby.ru/page/kbase_entity/b15ae818-0e55-4653-a71e-7d8f33906bdb?folderId=4b216cb5-6311-445e-ab52-3aabaf74fe9e",
+    "sha256": "4a09f788bfabae037cdb09b6120b38678a556079201492332506bef2a7fdc612",
+    "textLength": 7746
+  },
+  {
+    "id": "osnovanie-longread-resume",
+    "url": "https://uc-osnovanie.ru/longread/",
+    "checkedAt": "2026-12-03T13:20:10.783Z",
+    "method": "Edge headless Playwright",
+    "status": 200,
+    "finalUrl": "https://uc-osnovanie.ru/longread/",
+    "sha256": "0b9070719b2076f6197b902b3d2f613f6c5d85afbe7de311648c50dc17a80f13",
+    "textLength": 13594
+  },
+  {
+    "id": "osnovanie-bank-resume",
+    "url": "https://partner.bank-tochka.ru/osnovanie/?referer1=fp",
+    "checkedAt": "2026-12-03T13:20:14.120Z",
+    "method": "Edge headless Playwright",
+    "status": 200,
+    "finalUrl": "https://partner.bank-tochka.ru/osnovanie/?referer1=fp",
+    "sha256": "eae4aaff1ac48df4f89799a409e884a3ad28ac6b09372f7d7d38385470829f5e",
+    "textLength": 0
+  },
+  {
+    "id": "osnovanie-mchd-resume",
+    "url": "https://uc-osnovanie.ru/mchd/",
+    "checkedAt": "2026-12-03T13:20:21.085Z",
+    "method": "Edge headless Playwright",
+    "status": 404,
+    "finalUrl": "https://uc-osnovanie.ru/mchd/",
+    "sha256": "ec62501cba77546c33dc41b276b319bd4d13454191af79229e4f47c05660daa6",
+    "textLength": 70
+  }
+]

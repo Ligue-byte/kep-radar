@@ -1,0 +1,1535 @@
+{
+  "asOf": "2026-12-03",
+  "reportingMonth": "Ноябрь 2026",
+  "scope": "Основание и Тензор / Saby: независимый аудит всех 10 активных блоков каждого профиля на 03.12.2026",
+  "status": "Аудит завершён с явно указанными пробелами; предложения не применены",
+  "boundaries": {
+    "writes": "Только собственная research/monitoring/2026-12-03-full-review/osnovanie-saby",
+    "srcChanged": false,
+    "googleSheetChanged": false,
+    "buildRun": false,
+    "gitOperations": false,
+    "corpTouched": false,
+    "approvalSource": "Снимок approval-sheet-before.json; перед применением живуюGoogleтаблицу перечитать"
+  },
+  "sources": {
+    "osnovanie": {
+      "api": {
+        "url": "https://api.uc-osnovanie.ru/api/tariffs",
+        "evidence": "evidence/osnovanie-tariffs.txt",
+        "checkedAt": "2026-12-03",
+        "sourceDate": null,
+        "note": "Первичный публичный API; ранее сегодня сохранён Edge, capture-manifest.json; регион и срок в записи тарифов не заданы."
+      },
+      "product": {
+        "url": "https://uc-osnovanie.ru/uslugi/poluchit-ep/",
+        "evidence": "evidence/osnovanie-product.txt",
+        "checkedAt": "2026-12-03",
+        "sourceDate": null,
+        "note": ""
+      },
+      "company": {
+        "url": "https://uc-osnovanie.ru/o-kompanii/",
+        "evidence": "evidence/osnovanie-company.txt",
+        "checkedAt": "2026-12-03",
+        "sourceDate": null,
+        "note": ""
+      },
+      "home": {
+        "url": "https://uc-osnovanie.ru/",
+        "evidence": "evidence/osnovanie-home.txt",
+        "checkedAt": "2026-12-03",
+        "sourceDate": null,
+        "note": ""
+      },
+      "partners": {
+        "url": "https://uc-osnovanie.ru/partnerstvo/",
+        "evidence": "evidence/osnovanie-partners.txt",
+        "checkedAt": "2026-12-03",
+        "sourceDate": null,
+        "note": ""
+      },
+      "corporate": {
+        "url": "https://uc-osnovanie.ru/uslugi/poluchit-ep/korporativnym-klientam/",
+        "evidence": "evidence/osnovanie-corporate.txt",
+        "checkedAt": "2026-12-03",
+        "sourceDate": null,
+        "note": ""
+      },
+      "foreign": {
+        "url": "https://uc-osnovanie.ru/uslugi/poluchit-ep/za-granicey/",
+        "evidence": "evidence/osnovanie-foreign.txt",
+        "checkedAt": "2026-12-03",
+        "sourceDate": null,
+        "note": ""
+      },
+      "telegram": {
+        "url": "https://t.me/s/ucosnovanie",
+        "evidence": "evidence/osnovanie-telegram-posts.json",
+        "checkedAt": "2026-12-03",
+        "sourceDate": null,
+        "note": "Сохранённые сообщения 20.10–02.12.2026; последнее /1774; доступность полного диапазона до 03.12 отдельно не доказывается одним последним сообщением."
+      },
+      "accreditation": {
+        "url": "https://t.me/ucosnovanie/1774",
+        "evidence": "evidence/osnovanie-telegram-posts.json",
+        "checkedAt": "2026-12-03",
+        "sourceDate": "2026-12-02",
+        "note": "Публикация 02.12; решение комиссии по сообщению УЦ от 26.11.2026 №8пр."
+      },
+      "documents": {
+        "url": "https://uc-osnovanie.ru/dokumenty/",
+        "evidence": "evidence/osnovanie-documents-resume.txt",
+        "checkedAt": "2026-12-03",
+        "sourceDate": null,
+        "note": "Свежая прямая загрузка Edge, первичный сайт УЦ; повторяет реквизиты протокола, но отдельный протокол не скачан."
+      },
+      "registry": {
+        "url": "https://e-trust.gosuslugi.ru/registry/accreditation/1105260001175",
+        "evidence": "evidence/osnovanie-registry-correct-resume.txt",
+        "checkedAt": "2026-12-03",
+        "sourceDate": null,
+        "note": "Правильный ОГРН1105260001175; реестр показывает ИНН5260270696 и действующую аккредитацию с06.09.2019. Не показывает срок окончания новой аккредитации."
+      },
+      "longread": {
+        "url": "https://uc-osnovanie.ru/longread/",
+        "evidence": "evidence/osnovanie-longread-resume.txt",
+        "checkedAt": "2026-12-03",
+        "sourceDate": null,
+        "note": ""
+      },
+      "fns": {
+        "url": "https://www.nalog.gov.ru/rn77/related_activities/ucfns/dlucfns/",
+        "evidence": "evidence/fns-trusted-resume.json",
+        "checkedAt": "2026-12-03",
+        "sourceDate": "2026-10-30",
+        "note": "Дата обновления страницы ФНС; полномочия АО «Аналитический центр» до31.12.2026. Это отдельный статус от аккредитации УЦ."
+      }
+    },
+    "tenzor": {
+      "tariffs": {
+        "url": "https://tensor.ru/uc/tariffs",
+        "evidence": "evidence/tensor-tariffs-moscow-resume.html",
+        "checkedAt": "2026-12-03",
+        "sourceDate": null,
+        "note": "Свежая прямая загрузка Edge с выбором г.Москва; основные цены в TXT, скрытые разделы СКЗИ/носителей — в DOM HTML; также web-prices-and-accreditation.json."
+      },
+      "mo": {
+        "url": "https://tensor.ru/uc/tariffs",
+        "evidence": "evidence/tensor-tariffs-region-50.html",
+        "checkedAt": "2026-12-03",
+        "sourceDate": null,
+        "note": "Свежая прямая загрузка Edge с выбранным регионом50 — Московская обл.; tensor-region-manifest.json. Попытка77 в этом отдельном запуске не прошла, Москва отдельно успешно сохранена recheck-resume."
+      },
+      "info": {
+        "url": "https://saby.ru/tariffs/info",
+        "evidence": "evidence/web-prices-and-accreditation.json",
+        "checkedAt": "2026-12-03",
+        "sourceDate": null,
+        "note": "Первичный веб-ридер сегодня вернул раскрытые пояснения/МЧД; браузер сохраняет часть accordion скрытой."
+      },
+      "full": {
+        "url": "https://saby.ru/tariffs",
+        "evidence": "evidence/saby-full-tariffs.html",
+        "checkedAt": "2026-12-03",
+        "sourceDate": null,
+        "note": "Числа тарифов в сериализованной модели страницы; не считать видимый краткий TXT полной проверкой."
+      },
+      "home": {
+        "url": "https://tensor.ru/uc",
+        "evidence": "evidence/tensor-home.txt",
+        "checkedAt": "2026-12-03",
+        "sourceDate": null,
+        "note": "Автопереход на Екатеринбург, не источник московских цен."
+      },
+      "partners": {
+        "url": "https://tensor.ru/uc/partners",
+        "evidence": "evidence/tensor-partners.txt",
+        "checkedAt": "2026-12-03",
+        "sourceDate": null,
+        "note": ""
+      },
+      "update": {
+        "url": "https://saby.ru/news/uc/01a1f36a-2db0-7f2a-9e9b-4f0995f9f09c",
+        "evidence": "evidence/saby-update-ep.txt",
+        "checkedAt": "2026-12-03",
+        "sourceDate": "2026-11-20",
+        "note": "Анонс внедрения28.11–05.12; на03.12 окно не завершено."
+      },
+      "docs": {
+        "url": "https://saby.ru/news/edo/01a207e2-5984-7094-ace7-84898b46cfc9",
+        "evidence": "evidence/saby-update-docs.txt",
+        "checkedAt": "2026-12-03",
+        "sourceDate": "2026-11-24",
+        "note": ""
+      },
+      "journal": {
+        "url": "https://online.saby.ru/article/93cb5de7-a9fa-4a06-ba42-5ce2b44eea5e",
+        "evidence": "evidence/saby-goskey-journal-resume.txt",
+        "checkedAt": "2026-12-03",
+        "sourceDate": null,
+        "note": "Раздел «Ноябрь-декабрь»; точного дня включения функции источник не даёт."
+      },
+      "ecmr": {
+        "url": "https://saby.ru/news/edo/01a1edfa-8f8f-7cb2-9781-2eebda4798ef",
+        "evidence": "evidence/saby-e-cmr-belarus.txt",
+        "checkedAt": "2026-12-03",
+        "sourceDate": "2026-11-19",
+        "note": ""
+      },
+      "forum": {
+        "url": "https://saby.ru/news/edo/01a10c3c-02b2-7246-ba55-e0473ee0f9e8",
+        "evidence": "evidence/saby-forum.txt",
+        "checkedAt": "2026-12-03",
+        "sourceDate": "2026-11-16",
+        "note": "Анонс участия03.12.2026; не отчёт о состоявшемся выступлении."
+      },
+      "accreditation": {
+        "url": "https://saby.ru/news/uc/01a0c327-3b4e-79ac-b01c-eb5213982e4f",
+        "evidence": "evidence/saby-accreditation.txt",
+        "checkedAt": "2026-12-03",
+        "sourceDate": "2026-09-21",
+        "note": ""
+      },
+      "registry": {
+        "url": "https://e-trust.gosuslugi.ru/registry/accreditation/1027600787994",
+        "evidence": "evidence/saby-uc-registry.txt",
+        "checkedAt": "2026-12-03",
+        "sourceDate": null,
+        "note": ""
+      },
+      "ucnews": {
+        "url": "https://saby.ru/news/uc",
+        "evidence": "evidence/saby-news-uc.txt",
+        "checkedAt": "2026-12-03",
+        "sourceDate": null,
+        "note": ""
+      },
+      "edonews": {
+        "url": "https://saby.ru/news/edo",
+        "evidence": "evidence/saby-news-edo.txt",
+        "checkedAt": "2026-12-03",
+        "sourceDate": null,
+        "note": ""
+      },
+      "functionality": {
+        "url": "https://saby.ru/help/ep/mep",
+        "evidence": "evidence/web-functionality-resume.json",
+        "checkedAt": "2026-12-03",
+        "sourceDate": null,
+        "note": "Мобильная КЭП Saby: ключ на телефоне используется только в Saby; для руководителя/ИП описан NFC-носитель. Сценарий Госключ из журнала не равен выпуску КЭП УЦ Тензора."
+      },
+      "oldFunctionality": {
+        "url": "https://saby.ru/help/ep/kep/prolong",
+        "evidence": "evidence/web-functionality.json",
+        "checkedAt": "2026-12-03",
+        "sourceDate": null,
+        "note": ""
+      },
+      "promoRules": {
+        "url": "https://online.saby.ru/shared/disk/a36c5d9a-631f-48ea-97e1-8c12ad6a8d7e",
+        "evidence": "evidence/saby-promo-rules.txt",
+        "checkedAt": "2026-12-03",
+        "sourceDate": null,
+        "note": "Открылось только название DOCX, не текст полных правил."
+      }
+    }
+  },
+  "workbookVerification": {
+    "file": "datacompetitor_metrics_2026H1.xlsx",
+    "sha256": "812cc34ebeb4e6a3b87ce27a99002f20bfb10ba57cdd911bec5b7c4c430cdb48",
+    "sheet": "конкуренты",
+    "columns": {
+      "osnovanie": "M:N",
+      "tenzor": "O:P"
+    },
+    "rowsCompared": 62,
+    "differences": [],
+    "reader": "OOXML typed values: shared strings, boolean, string, numeric, blank; read-only stdlib"
+  },
+  "baselines": {
+    "sourceFile": "src/data/competitors.js",
+    "sha256": "2326eb38483ad6273ce9dcb8c11e7db5da029708e4f5e3e5e6b09740fd2b409b",
+    "osnovanieSnapshotMatches": true,
+    "tenzorSnapshotMatches": true
+  },
+  "blocks": [
+    {
+      "competitor": "osnovanie",
+      "name": "Профиль конкурента",
+      "fields": [
+        "src/data/competitors.js → competitors.osnovanie.hero",
+        "src/data/competitors.js → competitors.osnovanie.profile"
+      ],
+      "status": "Подтверждено",
+      "checked": "Реквизиты, бренд и сайт сверены с официальной страницей. Статус доверенного лица ФНС проверен отдельно от аккредитации.",
+      "sourceIds": [
+        "osnovanie.company",
+        "osnovanie.fns",
+        "osnovanie.registry"
+      ],
+      "verifiedUnchanged": [
+        "АО «Аналитический Центр», ИНН 5260270696.",
+        "Доверенное лицо УЦ ФНС до 31.12.2026."
+      ],
+      "gaps": [],
+      "action": "Сохранить текущий текст кроме отдельно перечисленных proposals; автоматически дату содержательного блока не повышать."
+    },
+    {
+      "competitor": "osnovanie",
+      "name": "Рыночная позиция",
+      "fields": [
+        "src/data/competitors.js → competitors.osnovanie.marketComparison",
+        "src/data/competitors.js → competitors.osnovanie.marketPosition"
+      ],
+      "status": "Период сохранён; нового сопоставимого среза в этом подзадании нет",
+      "checked": "Основная книга содержит 235 тыс. за 1П 2026. Активный профиль уже использует январь–октябрь. Проверены публичные показатели клиентской базы и сети.",
+      "sourceIds": [
+        "osnovanie.company"
+      ],
+      "verifiedUnchanged": [
+        "Более 7 млн клиентов, более 300 точек и более 74 регионов по данным УЦ.",
+        "Отсутствие в топ-10 не означает нулевой выпуск."
+      ],
+      "gaps": [
+        "Новый рыночный период проверяет общая группа Market. Выручку 2025 года и отсутствующий показатель МЧД не обновлять предположением."
+      ],
+      "action": "Сохранить текущий текст кроме отдельно перечисленных proposals; автоматически дату содержательного блока не повышать."
+    },
+    {
+      "competitor": "osnovanie",
+      "name": "События и важные изменения",
+      "fields": [
+        "src/data/competitors.js → competitors.osnovanie.events"
+      ],
+      "status": "Проверено; есть новое решение об аккредитации",
+      "checked": "Проверены все пять текущих карточек, сохранённый диапазон официальных сообщений 20.10–02.12 и новые материалы ценового и продуктового каталога.",
+      "sourceIds": [
+        "osnovanie.telegram",
+        "osnovanie.documents",
+        "osnovanie.registry"
+      ],
+      "verifiedUnchanged": [
+        "КриптоАРМ от 06.11 уже представлен: новая карточка не требуется."
+      ],
+      "gaps": [
+        "Отдельный протокол не получен. Само наличие страницы Telegram не доказывает проверку удалённых сообщений и публикаций после сохранённого последнего поста."
+      ],
+      "action": "Сохранить текущий текст кроме отдельно перечисленных proposals; автоматически дату содержательного блока не повышать."
+    },
+    {
+      "competitor": "osnovanie",
+      "name": "Конкурентное предложение",
+      "fields": [
+        "src/data/competitors.js → competitors.osnovanie.positioningV2"
+      ],
+      "status": "Основные утверждения подтверждены",
+      "checked": "Проверены сегменты, сценарии получения КЭП, КЦР, зарубежная география и аргументы доверия.",
+      "sourceIds": [
+        "osnovanie.product",
+        "osnovanie.company",
+        "osnovanie.corporate",
+        "osnovanie.foreign"
+      ],
+      "verifiedUnchanged": [
+        "Более 7 млн клиентов, 24 лет на рынке, 300 точек и 74 регионов — заявления УЦ.",
+        "Сегменты: физлица, руководители и ИП, сотрудники, массовый выпуск."
+      ],
+      "gaps": [
+        "Логотипы клиентов не являются независимой проверкой наличия договора. Новые клиенты не добавлены."
+      ],
+      "action": "Сохранить текущий текст кроме отдельно перечисленных proposals; автоматически дату содержательного блока не повышать."
+    },
+    {
+      "competitor": "osnovanie",
+      "name": "Продукты и цены",
+      "fields": [
+        "src/data/competitors.js → competitors.osnovanie.productsV2"
+      ],
+      "status": "Каталог проверен; есть предложения изменения",
+      "checked": "Сверены все существующие базовые варианты, позиции API, составы и доступные условия акций.",
+      "sourceIds": [
+        "osnovanie.api",
+        "osnovanie.product"
+      ],
+      "verifiedUnchanged": [
+        "Базовые суммы совпали, кроме «Эксперта».",
+        "Биометрия — 2 500 ₽; КриптоПро приобретается отдельно."
+      ],
+      "gaps": [
+        "Регион API не указан. Цена 735 ₽ в Иркутске заново не подтверждена. Полные условия банка «Точка» не прочитаны."
+      ],
+      "action": "Сохранить текущий текст кроме отдельно перечисленных proposals; автоматически дату содержательного блока не повышать."
+    },
+    {
+      "competitor": "osnovanie",
+      "name": "Продажи и каналы",
+      "fields": [
+        "src/data/competitors.js → competitors.osnovanie.salesV2"
+      ],
+      "status": "Проверено; есть дополнения модели",
+      "checked": "Проверены виды партнёрства, агентское вознаграждение 20%, интеграция перевыпуска с 50% и платформа КриптоАРМ.",
+      "sourceIds": [
+        "osnovanie.partners",
+        "osnovanie.telegram",
+        "osnovanie.longread"
+      ],
+      "verifiedUnchanged": [
+        "Агенту — 20% с оплаченных услуг; требуется проверка службой безопасности.",
+        "КЦР поддерживает массовый выпуск и интеграции."
+      ],
+      "gaps": [
+        "Дата появления модели с 50% не установлена. Нельзя объявить её ноябрьским запуском."
+      ],
+      "action": "Сохранить текущий текст кроме отдельно перечисленных proposals; автоматически дату содержательного блока не повышать."
+    },
+    {
+      "competitor": "osnovanie",
+      "name": "Клиентский путь",
+      "fields": [
+        "src/data/competitors.js → competitors.osnovanie.journeyV2"
+      ],
+      "status": "Исторический путь сверен с основной книгой",
+      "checked": "Проверен сценарий КЭП сотрудника за апрель 2026 года и все пять этапов из дневника в основной книге.",
+      "sourceIds": [
+        "workbookVerification"
+      ],
+      "verifiedUnchanged": [
+        "Очный визит, около 20 минут, три дня до подтверждения оплаты."
+      ],
+      "gaps": [
+        "Новая контрольная покупка не проводилась. Нельзя менять дату фактического опыта на 03.12.2026."
+      ],
+      "action": "Сохранить текущий текст кроме отдельно перечисленных proposals; автоматически дату содержательного блока не повышать."
+    },
+    {
+      "competitor": "osnovanie",
+      "name": "Функциональность",
+      "fields": [
+        "src/data/competitors.js → competitors.osnovanie.functionalityV2"
+      ],
+      "status": "Перепроверены доступные описания; сохранены ограничения",
+      "checked": "Перечитаны личный кабинет, отзыв, биометрия и продление в longread; КЦР и API на корпоративной странице; мобильная страница и ссылки на руководство.",
+      "sourceIds": [
+        "osnovanie.longread",
+        "osnovanie.corporate",
+        "osnovanie.documents"
+      ],
+      "verifiedUnchanged": [
+        "ЕБС и подтверждённая учётная запись Госуслуг — условия дистанционного выпуска.",
+        "Продление до истечения КЭП; заявление на отзыв; корпоративный API выпуска, обновления и отзыва.",
+        "Мобильная страница подтверждает подключаемый носитель и NFC."
+      ],
+      "gaps": [
+        "Страница МЧД возвращает 404. Массовая мобильная КЭП без токена не доказана. Статусы не повышать."
+      ],
+      "action": "Сохранить текущий текст кроме отдельно перечисленных proposals; автоматически дату содержательного блока не повышать."
+    },
+    {
+      "competitor": "osnovanie",
+      "name": "Присутствие и доверие",
+      "fields": [
+        "src/data/competitors.js → competitors.osnovanie.presenceV2"
+      ],
+      "status": "Найдены новые роли информационного партнёра; репутация историческая",
+      "checked": "Проверены анонсы «Код ИБ» в Казани и Москве, текущие публичные представители и дата прежних рейтингов.",
+      "sourceIds": [
+        "osnovanie.telegram",
+        "osnovanie.company"
+      ],
+      "verifiedUnchanged": [
+        "Рейтинг около 4,9/5, 564 оценки и не менее 441 отзыва относятся к срезу 28.08.2026."
+      ],
+      "gaps": [
+        "Новая выборка Яндекс Карт и 2ГИС не собиралась. Новый состав представителей подтверждён лишь частично."
+      ],
+      "action": "Сохранить текущий текст кроме отдельно перечисленных proposals; автоматически дату содержательного блока не повышать."
+    },
+    {
+      "competitor": "osnovanie",
+      "name": "Источники и методика",
+      "fields": [
+        "src/data/competitors.js → competitors.osnovanie.methodologyV2"
+      ],
+      "status": "Применимость источников проверена",
+      "checked": "Отделены публичная первичка и исследовательские срезы. Исправлен ОГРН, использованный для обращения к государственному реестру.",
+      "sourceIds": [
+        "osnovanie.registry",
+        "workbookVerification"
+      ],
+      "verifiedUnchanged": [
+        "Основная книга и методика сохранены."
+      ],
+      "gaps": [
+        "Внутренние Google Sheets и Wiki отдельно не перечитывались. Локальные извлечения не являются первичным публичным источником."
+      ],
+      "action": "Сохранить текущий текст кроме отдельно перечисленных proposals; автоматически дату содержательного блока не повышать."
+    },
+    {
+      "competitor": "tenzor",
+      "name": "Профиль конкурента",
+      "fields": [
+        "src/data/competitors.js → competitors.tenzor.hero",
+        "src/data/competitors.js → competitors.tenzor.profile"
+      ],
+      "status": "Основные реквизиты и статус подтверждены",
+      "checked": "Сверены бренд Saby/Тензор, ИНН, ОГРН, действующая аккредитация и перечень доверенных лиц ФНС.",
+      "sourceIds": [
+        "tenzor.registry",
+        "tenzor.home",
+        "osnovanie.fns"
+      ],
+      "verifiedUnchanged": [
+        "ООО «Компания «Тензор», ИНН 7605016030; аккредитация действует.",
+        "Тензор не указан в перечне доверенных лиц ФНС. Сопровождение получения КЭП ФНС — отдельная услуга."
+      ],
+      "gaps": [],
+      "action": "Сохранить текущий текст кроме отдельно перечисленных proposals; автоматически дату содержательного блока не повышать."
+    },
+    {
+      "competitor": "tenzor",
+      "name": "Рыночная позиция",
+      "fields": [
+        "src/data/competitors.js → competitors.tenzor.marketComparison",
+        "src/data/competitors.js → competitors.tenzor.marketPosition"
+      ],
+      "status": "Фактический период сохранён",
+      "checked": "Основная книга содержит 239 тыс. за 1П 2026. Это не новый срез вместо активного периода январь–октябрь.",
+      "sourceIds": [
+        "workbookVerification"
+      ],
+      "verifiedUnchanged": [
+        "Новый срез не подставлялся; выручка компании не равна выручке КЭП."
+      ],
+      "gaps": [
+        "Новый рыночный период проверяет общая группа Market. Новые финансовые показатели и база УЦ здесь не получены."
+      ],
+      "action": "Сохранить текущий текст кроме отдельно перечисленных proposals; автоматически дату содержательного блока не повышать."
+    },
+    {
+      "competitor": "tenzor",
+      "name": "События и важные изменения",
+      "fields": [
+        "src/data/competitors.js → competitors.tenzor.events"
+      ],
+      "status": "Проверено; есть интеграция №19 и новый пилот",
+      "checked": "Проверены все пять текущих событий, разделы новостей УЦ и ЭДО, анонс 20.11, Docs 24.11, журнал обновлений и тест с Беларусью 19.11.",
+      "sourceIds": [
+        "tenzor.ucnews",
+        "tenzor.edonews",
+        "tenzor.update",
+        "tenzor.docs",
+        "tenzor.journal",
+        "tenzor.ecmr"
+      ],
+      "verifiedUnchanged": [
+        "28.11–05.12 остаётся объявленным окном внедрения; на 03.12 оно ещё продолжается."
+      ],
+      "gaps": [
+        "Точный день доступности функции клиентам не установлен. Пункт №19 не применён."
+      ],
+      "action": "Сохранить текущий текст кроме отдельно перечисленных proposals; автоматически дату содержательного блока не повышать."
+    },
+    {
+      "competitor": "tenzor",
+      "name": "Конкурентное предложение",
+      "fields": [
+        "src/data/competitors.js → competitors.tenzor.positioningV2"
+      ],
+      "status": "Основная модель подтверждена",
+      "checked": "Проверены КЭП и МЧД в экосистеме, корпоративный УЦ, торги и ролевые сегменты.",
+      "sourceIds": [
+        "tenzor.home",
+        "tenzor.partners",
+        "tenzor.oldFunctionality"
+      ],
+      "verifiedUnchanged": [
+        "Дистанционный выпуск заявлен поставщиком; КУЦ и встроенный ЭДО сохраняются."
+      ],
+      "gaps": [
+        "Число клиентов экосистемы Saby не равно числу клиентов УЦ."
+      ],
+      "action": "Сохранить текущий текст кроме отдельно перечисленных proposals; автоматически дату содержательного блока не повышать."
+    },
+    {
+      "competitor": "tenzor",
+      "name": "Продукты и цены",
+      "fields": [
+        "src/data/competitors.js → competitors.tenzor.productsV2"
+      ],
+      "status": "Проверены Москва и МО, пакеты, СКЗИ, носители и витринная акция",
+      "checked": "Москва сохранена в отдельном успешном запуске; Московская область — с выбранным регионом 50. СКЗИ и носители прочитаны в HTML скрытых разделов; МЧД — в модели публичного каталога.",
+      "sourceIds": [
+        "tenzor.tariffs",
+        "tenzor.mo",
+        "tenzor.info",
+        "tenzor.full",
+        "tenzor.home"
+      ],
+      "verifiedUnchanged": [
+        "Базовые 4 000/4 000/2 000 ₽; продление ФНС 3 000 ₽; КУЦ 40 000 ₽.",
+        "Торги 4 000/5 000/8 500/16 000 ₽; МЧД 1 100–45 000 ₽, API 87 000 ₽; CSP 1 850/3 700 ₽; носители 2 250/3 000/3 900 ₽."
+      ],
+      "gaps": [
+        "Полные правила акции 0 ₽ не извлечены. Её срок и регион не объявлять подтверждёнными."
+      ],
+      "action": "Сохранить текущий текст кроме отдельно перечисленных proposals; автоматически дату содержательного блока не повышать."
+    },
+    {
+      "competitor": "tenzor",
+      "name": "Продажи и каналы",
+      "fields": [
+        "src/data/competitors.js → competitors.tenzor.salesV2"
+      ],
+      "status": "Основная модель подтверждена",
+      "checked": "Проверены онлайн-сценарии, гибридный путь, партнёрский и агентский каналы.",
+      "sourceIds": [
+        "tenzor.home",
+        "tenzor.partners",
+        "tenzor.oldFunctionality"
+      ],
+      "verifiedUnchanged": [
+        "Действующая КЭП или биометрия заявлены как способы идентификации; партнёрам — до 40% стоимости ЭП."
+      ],
+      "gaps": [
+        "Регистрация через Госключ не означает проверенный выпуск КЭП Тензором. Встроенная оплата на сайте заново не доказана."
+      ],
+      "action": "Сохранить текущий текст кроме отдельно перечисленных proposals; автоматически дату содержательного блока не повышать."
+    },
+    {
+      "competitor": "tenzor",
+      "name": "Клиентский путь",
+      "fields": [
+        "src/data/competitors.js → competitors.tenzor.journeyV2"
+      ],
+      "status": "Исторический путь сверен с основной книгой",
+      "checked": "Проверены контрольная покупка КЭП сотрудника, сопровождение менеджером, платёж и очный визит.",
+      "sourceIds": [
+        "workbookVerification"
+      ],
+      "verifiedUnchanged": [
+        "Менеджер, платёж по ссылке или СБП, визит. Новый анонс не изменяет фактическую историю."
+      ],
+      "gaps": [
+        "Новая покупка не проводилась; сквозной дистанционный сценарий фактически не проверен."
+      ],
+      "action": "Сохранить текущий текст кроме отдельно перечисленных proposals; автоматически дату содержательного блока не повышать."
+    },
+    {
+      "competitor": "tenzor",
+      "name": "Функциональность",
+      "fields": [
+        "src/data/competitors.js → competitors.tenzor.functionalityV2"
+      ],
+      "status": "Инструкции перечитаны; Госключ выделен отдельно",
+      "checked": "Проверены продление, мобильная ЭП, NFC, корпоративный УЦ и журнал новых функций.",
+      "sourceIds": [
+        "tenzor.oldFunctionality",
+        "tenzor.functionality",
+        "tenzor.journal"
+      ],
+      "verifiedUnchanged": [
+        "Ключ на телефоне используется в Saby. Для руководителя и ИП инструкция собственной МЭП описывает NFC.",
+        "КУЦ с API и отдельные операции МЧД сохраняются."
+      ],
+      "gaps": [
+        "Госключ с сертификатом УЦ ФНС не равен собственной МЭП Saby. Функции в клиентском аккаунте не проверены."
+      ],
+      "action": "Сохранить текущий текст кроме отдельно перечисленных proposals; автоматически дату содержательного блока не повышать."
+    },
+    {
+      "competitor": "tenzor",
+      "name": "Присутствие и доверие",
+      "fields": [
+        "src/data/competitors.js → competitors.tenzor.presenceV2"
+      ],
+      "status": "Найден анонс форума; репутация историческая",
+      "checked": "Проверены дата форума 03.12 и заявленные роли из анонса 16.11. Историческая методика отзывов сохранена.",
+      "sourceIds": [
+        "tenzor.forum"
+      ],
+      "verifiedUnchanged": [
+        "Около 4,6/5; 4 180 оценок, не менее 1 858 отзывов, 39 карточек в 36 городах — срез 21.09.2026."
+      ],
+      "gaps": [
+        "Фактические выступления 03.12 не подтверждены. Репутация не пересчитывалась; нельзя маркировать её декабрьским срезом."
+      ],
+      "action": "Сохранить текущий текст кроме отдельно перечисленных proposals; автоматически дату содержательного блока не повышать."
+    },
+    {
+      "competitor": "tenzor",
+      "name": "Источники и методика",
+      "fields": [
+        "src/data/competitors.js → competitors.tenzor.methodologyV2"
+      ],
+      "status": "Соответствие первичке проверено",
+      "checked": "Сверены основная книга, новые прямые URL, даты, статусы проверки и дублирование пункта №19.",
+      "sourceIds": [
+        "workbookVerification",
+        "tenzor.update",
+        "tenzor.journal",
+        "tenzor.registry"
+      ],
+      "verifiedUnchanged": [
+        "Внутренние документы не заменяют публичные источники."
+      ],
+      "gaps": [
+        "При применении добавить прямые источники новых пунктов. Проверка одного поля не обновляет автоматически даты всех блоков."
+      ],
+      "action": "Сохранить текущий текст кроме отдельно перечисленных proposals; автоматически дату содержательного блока не повышать."
+    }
+  ],
+  "prices": {
+    "osnovanie": {
+      "verifiedUnchanged": {
+        "leader": [
+          4200,
+          7250,
+          8450,
+          12700,
+          16400
+        ],
+        "employee": [
+          3200,
+          5100,
+          6880
+        ],
+        "person": [
+          2550,
+          4330,
+          4400,
+          6180
+        ],
+        "csp": [
+          1850,
+          3700
+        ],
+        "tokens": [
+          2100,
+          2550,
+          3400,
+          5100
+        ]
+      },
+      "changed": {
+        "expert": {
+          "before": 9200,
+          "after": 9280,
+          "apiId": 956
+        }
+      },
+      "newlySurfaced": [
+        {
+          "name": "УКЭП ЕГАИС",
+          "price": 4850,
+          "apiId": 1059
+        },
+        {
+          "name": "УКЭП ЕГАИС ЮЛ",
+          "price": 4850,
+          "apiId": 1060
+        }
+      ],
+      "region": "ВAPI не указан",
+      "term": "Взят из конкретного источника только если указан; не приписывать всемAPIпозициям12месяцев",
+      "mchd735": "Иркутский филиал на сайте агента; текущая первичка не перепроверена, не объявлять новым подтверждённым срезом"
+    },
+    "tenzor": {
+      "moscowAndMoBase": {
+        "leaderIssuance": 4000,
+        "leaderRenewal": 3000,
+        "employee": 4000,
+        "person": 2000,
+        "businessFns": 10500
+      },
+      "trading": [
+        4000,
+        5000,
+        8500,
+        16000
+      ],
+      "kuc": 40000,
+      "csp": [
+        1850,
+        3700
+      ],
+      "tokens": [
+        2250,
+        3000,
+        3900
+      ],
+      "mchd": [
+        1100,
+        2700,
+        3800,
+        6500,
+        15000,
+        25000,
+        38000,
+        45000
+      ],
+      "mchdApi": 87000,
+      "regionalDifference": "Сохранённый Екатеринбург — бизнес-пакетФНС8000; Москва/МО10500. Базовые4000/2000 и продление3000 совпадают. ВUI бизнес-пакетаФНС нет; не использовать8000 дляМосквы.",
+      "priceTerm": "ВыпускКЭП — до15месяцев поSaby/help; точный срок по выбранному сертификату. МЧД — регистрационные пакеты, не цена сертификата; безлимит зависит от срока лицензии.",
+      "mchdConditions": "Тарифы действуют на аккаунт. Использование уже зарегистрированной МЧД для отправки в Saby бесплатно. Регистрации в пакетах имеют собственные сроки; API не заменяет пакет регистраций."
+    }
+  },
+  "promotions": {
+    "osnovanie": {
+      "biometric": {
+        "current": true,
+        "price": 2500,
+        "source": {
+          "url": "https://uc-osnovanie.ru/uslugi/poluchit-ep/",
+          "evidence": "evidence/osnovanie-product.txt",
+          "checkedAt": "2026-12-03",
+          "sourceDate": null,
+          "note": ""
+        },
+        "conditions": "Физлица; дистанционная идентификация; Госуслуги+подтверждённаяЕБС поlongread; КриптоПро отдельно",
+        "term": "Конечный срок и регион не опубликованы"
+      },
+      "tochka": {
+        "visibleOfferConfirmed": true,
+        "source": {
+          "url": "https://uc-osnovanie.ru/uslugi/poluchit-ep/",
+          "evidence": "evidence/osnovanie-product.txt",
+          "checkedAt": "2026-12-03",
+          "sourceDate": null,
+          "note": ""
+        },
+        "conditions": "При открытии счёта: оформлениеКЭП, USBносительФСБ0₽, скидка20% наонлайнбухгалтерию/ЭДО",
+        "notConfirmed": "Страница банка сегодня дважды пустая/недоступная; полные ограничения и конечный срок не прочитаны. Не называть безусловно бесплатнойКЭП и не придумывать федеральность.",
+        "expiredSeparateBanner": "На главной «Чёрная пятница» с открытием счёта до30ноября; на03.12 срок уже прошёл. Это отдельный баннер сДМС/депозитом, не основание назначить30ноября сроком постояннойКЭПакции."
+      }
+    },
+    "tenzor": {
+      "visibleOfferConfirmed": true,
+      "price": 0,
+      "source": {
+        "url": "https://tensor.ru/uc",
+        "evidence": "evidence/tensor-home.txt",
+        "checkedAt": "2026-12-03",
+        "sourceDate": null,
+        "note": "Автопереход на Екатеринбург, не источник московских цен."
+      },
+      "conditions": "Физлица, подтверждённая биометрия; официальная витрина",
+      "fullRules": {
+        "url": "https://online.saby.ru/shared/disk/a36c5d9a-631f-48ea-97e1-8c12ad6a8d7e",
+        "evidence": "evidence/saby-promo-rules.txt",
+        "checkedAt": "2026-12-03",
+        "sourceDate": null,
+        "note": "Открылось только название DOCX, не текст полных правил."
+      },
+      "notConfirmed": "DOCXправила не извлечены. География, срок акции, дополнительные ограничения требуют первичного документа; не считать подтверждёнными полными условиями."
+    }
+  },
+  "eventDecisions": {
+    "osnovanie": [
+      {
+        "title": "Основание вышло из опубликованного топ-10 по выпуску КЭП",
+        "id": "osnovanie-top10-october-2026",
+        "decision": "Сохранить текущий согласованный текст; новые доказательства не требуют переименования",
+        "note": "Обновление рыночного периода координируется общим обзоромMarket; отсутствие вtop10 не нулевойвыпуск."
+      },
+      {
+        "title": "Основание получило партнёрский канал заявок на КЭП",
+        "id": "osnovanie-cryptoarm-channel-2026",
+        "decision": "Сохранить текущий согласованный текст; новые доказательства не требуют переименования",
+        "note": "Подтверждено сообщением1761; синхронизировать продажи отдельно."
+      },
+      {
+        "title": "Основание расширяет выдачу КЭП за рубежом",
+        "id": null,
+        "decision": "Сохранить текущий согласованный текст; новые доказательства не требуют переименования",
+        "note": "Текущая доступность мобильного проекта/всех12зарубежныхстран не доказана; сохранить существующиеcaveat."
+      },
+      {
+        "title": "Основание готовит интеграцию мобильной КЭП",
+        "id": null,
+        "decision": "Сохранить текущий согласованный текст; новые доказательства не требуют переименования",
+        "note": "Текущая доступность мобильного проекта/всех12зарубежныхстран не доказана; сохранить существующиеcaveat."
+      },
+      {
+        "title": "Основание подключило МФЦ как точку входа в покупку КЭП",
+        "id": null,
+        "decision": "Сохранить текущий согласованный текст; новые доказательства не требуют переименования",
+        "note": "Текущая доступность мобильного проекта/всех12зарубежныхстран не доказана; сохранить существующиеcaveat."
+      }
+    ],
+    "tenzor": [
+      {
+        "title": "Saby автоматизирует подготовку электронной подписи к работе",
+        "decision": "Объединить ссогласованным№19 в одной карточке; окно внедрения ещё не завершено."
+      },
+      {
+        "title": "Тензор запустил пилот трансграничного e-CMR с Азербайджаном",
+        "decision": "Сохранить августовский пилот как отдельную историю; новыйБеларусь19.11 имеет собственныйroute."
+      },
+      {
+        "title": "Saby автоматизировал подбор ЭП и МЧД при отправке отчетности",
+        "decision": "Сохранить с прежними датами; не выдавать как новые событияноября."
+      },
+      {
+        "title": "Мобильную ЭП связали с веб-сценарием через QR-код",
+        "decision": "Сохранить с прежними датами; не выдавать как новые событияноября."
+      },
+      {
+        "title": "Saby расширил оформление МЧД на внешних представителей",
+        "decision": "Сохранить с прежними датами; не выдавать как новые событияноября."
+      }
+    ],
+    "excluded": [
+      {
+        "candidate": "Награда «Бренд года»24.11",
+        "reason": "PR/награда без доказанного изменения моделиУЦ"
+      },
+      {
+        "candidate": "В3разаускорилиЕИС10.11",
+        "reason": "Обычное улучшение производительности без установленного существенного изменения цены/модели"
+      },
+      {
+        "candidate": "iiko/ЕГАИС02.12",
+        "reason": "Отраслевой интеграционный сценарий учёта; прямое существенное изменение КЭП/МЧД не установлено"
+      },
+      {
+        "candidate": "Возобновление точкиАстана11.11",
+        "source": "https://t.me/ucosnovanie/1764",
+        "reason": "Возобновление существующей точки, не новая страна/масштаб дистрибуции; сохранить в исследовании географии"
+      },
+      {
+        "candidate": "Образовательные постыОснования",
+        "reason": "Пересказ регуляторики/инструкции сами по себе не изменение бизнеса"
+      }
+    ]
+  },
+  "unresolvedQuestions": [
+    {
+      "id": "protocol",
+      "question": "Получить отдельный протокол26.11.2026№8пр/срок новой аккредитации; статусдействует уже подтверждён правильным реестром.",
+      "blocking": "Не мешает сообщить действующийстатус; мешает утверждать срококончания/трёхлетнийпериод"
+    },
+    {
+      "id": "egais-role",
+      "question": "УAPI1060 названиеЮЛ, descriptionКЭПИП; не исправлять за поставщика.",
+      "blocking": "Роль варианта требует уточнения; цена/носитель/поддержка подтверждены"
+    },
+    {
+      "id": "osn-mchd",
+      "question": "Страница/mchd при повторной загрузке не работает; интерфейс и региональная цена735 не перепроверены.",
+      "blocking": "Не повышать функциональность и не освежать дату735"
+    },
+    {
+      "id": "promo-rules",
+      "question": "Полные банковские условияТочки иDOCXправилаSaby недоступны; не путать отсутствие доступа с отсутствиемакции.",
+      "blocking": "Не дописывать неподтверждённые сроки/регионы"
+    },
+    {
+      "id": "reputation",
+      "question": "Новой сопоставимой выборкиЯндексКарт/2ГИС не собирали; оставить историческиепериоды28.08/21.09, не менять числанасвежиедаты.",
+      "blocking": "Нельзя заявить переоценку репутациинадекабрь"
+    },
+    {
+      "id": "purchase",
+      "question": "Новых контрольныхпокупок нет; публичные обещания не опровергают апрельскийпуть.",
+      "blocking": "Нельзя заявлять проверенную дистанционность"
+    },
+    {
+      "id": "rollout",
+      "question": "Полная доступность новогообновленияSaby конкретномуклиентунепроверена; окно заканчивается05.12.",
+      "blocking": "Сохранятьанонс/caveat"
+    },
+    {
+      "id": "live-approval",
+      "question": "№19согласованвснимке; живыерешениявновьпрочитатьродительскомуисполнителюпередприменением.",
+      "blocking": "НельзяиспользоватьисторическоеFкакодобрениепереработаннойинтеграции"
+    }
+  ],
+  "evidenceChecksums": [
+    {
+      "file": "evidence/fns-trusted-resume.json",
+      "bytes": 12314,
+      "sha256": "c028fbc00fa6b79b40df5fa9ab998fd38b0d65ba7c1aec655e71424ac864b76e"
+    },
+    {
+      "file": "evidence/osnovanie-bank-resume-links.json",
+      "bytes": 2,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "file": "evidence/osnovanie-bank-resume.html",
+      "bytes": 8199,
+      "sha256": "eae4aaff1ac48df4f89799a409e884a3ad28ac6b09372f7d7d38385470829f5e"
+    },
+    {
+      "file": "evidence/osnovanie-bank-resume.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "evidence/osnovanie-bank.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "evidence/osnovanie-company-links.json",
+      "bytes": 3436,
+      "sha256": "c2e435bae2770e7ee03e81689a3c4385c5eaff718a8ae76b79b60d5db25dc0dc"
+    },
+    {
+      "file": "evidence/osnovanie-company.html",
+      "bytes": 438740,
+      "sha256": "6dd3c72edc5397de9d35619d2501e2877afff220d51f0f66e22006a451775ad0"
+    },
+    {
+      "file": "evidence/osnovanie-company.txt",
+      "bytes": 5211,
+      "sha256": "8cac8e5501e872aa18691aa0ca8993d65a6a17f32144cb883344c6bd2cccf557"
+    },
+    {
+      "file": "evidence/osnovanie-corporate-links.json",
+      "bytes": 2856,
+      "sha256": "ec0b834f9594ddfc349c6816adf8b1c04d32fff42639548123f89f0e6335e4c7"
+    },
+    {
+      "file": "evidence/osnovanie-corporate.html",
+      "bytes": 548748,
+      "sha256": "29b49a042bdba6526f11cecc7004df781f350648e2bd2955a67f261b9fb122a0"
+    },
+    {
+      "file": "evidence/osnovanie-corporate.txt",
+      "bytes": 5245,
+      "sha256": "7aa57580c2f09b131291ae58626bd63d0b1f3dc84eadb66a7f43ab294ba479aa"
+    },
+    {
+      "file": "evidence/osnovanie-documents-resume-links.json",
+      "bytes": 5088,
+      "sha256": "d95300174c5a1de2ef2a01a691b7114a17d17b74291244fb44763d8e6ebf478b"
+    },
+    {
+      "file": "evidence/osnovanie-documents-resume.html",
+      "bytes": 399798,
+      "sha256": "09bf8d5050dcf06639f8d9e9d7dea17074ceccfe283326be2080edf5f668ce7d"
+    },
+    {
+      "file": "evidence/osnovanie-documents-resume.txt",
+      "bytes": 10779,
+      "sha256": "034c277b9befefbcdef5fec4509e683b6978e2ff92c7152d9ef96354227dd9e5"
+    },
+    {
+      "file": "evidence/osnovanie-foreign-links.json",
+      "bytes": 5356,
+      "sha256": "ca7721496f7de95a5adbf93e827f8fbf2b89dd69c6bb76eafa8db8ee3f7faffe"
+    },
+    {
+      "file": "evidence/osnovanie-foreign.html",
+      "bytes": 608367,
+      "sha256": "93ce29b2771e4dc7f9071919f3eb69b21bb347464b501fdcf75e5ce26d21df86"
+    },
+    {
+      "file": "evidence/osnovanie-foreign.txt",
+      "bytes": 7738,
+      "sha256": "5c32741c05c01d7c5964084b6dfd6a28dded694e595731b3eac80d6f87be46d1"
+    },
+    {
+      "file": "evidence/osnovanie-home-links.json",
+      "bytes": 4908,
+      "sha256": "33e68cc0b39e1bf740d68b246afbeec1bd5157769ee271ccd6cd20343ed8252d"
+    },
+    {
+      "file": "evidence/osnovanie-home.html",
+      "bytes": 330391,
+      "sha256": "7bbff32a0e09fe563b03e81c617419b45eb073a2759449b811688150cef7c4d6"
+    },
+    {
+      "file": "evidence/osnovanie-home.png",
+      "bytes": 2811174,
+      "sha256": "efad37631cddb53a36a53f0505ba45bfbb2f1a5397a93a65e52164df987c9df0"
+    },
+    {
+      "file": "evidence/osnovanie-home.txt",
+      "bytes": 6025,
+      "sha256": "581054b1c3eb1b5a33da841a4a3c4d778736d5c91439d82cd974dfe0f7c4dc50"
+    },
+    {
+      "file": "evidence/osnovanie-longread-resume-links.json",
+      "bytes": 5108,
+      "sha256": "a9da42ee7922390e93fa850d27dbfb7fad446f5837567ebf81ea15776eedcb8f"
+    },
+    {
+      "file": "evidence/osnovanie-longread-resume.html",
+      "bytes": 488592,
+      "sha256": "0b9070719b2076f6197b902b3d2f613f6c5d85afbe7de311648c50dc17a80f13"
+    },
+    {
+      "file": "evidence/osnovanie-longread-resume.txt",
+      "bytes": 24875,
+      "sha256": "d68ec45824d1668e3f954a542212e9e99b507ed2833779e29855c473e2d3c06b"
+    },
+    {
+      "file": "evidence/osnovanie-mchd-resume-links.json",
+      "bytes": 2,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "file": "evidence/osnovanie-mchd-resume.html",
+      "bytes": 162668,
+      "sha256": "ec62501cba77546c33dc41b276b319bd4d13454191af79229e4f47c05660daa6"
+    },
+    {
+      "file": "evidence/osnovanie-mchd-resume.txt",
+      "bytes": 72,
+      "sha256": "2c9e988d402141f4281a32593bd70fef9ddb1568071d26d22a7c9d99d836430b"
+    },
+    {
+      "file": "evidence/osnovanie-mobile-links.json",
+      "bytes": 3116,
+      "sha256": "e0babbfe6401928a2232373303056668eb59d1c33feff736a1cb5571f342ba83"
+    },
+    {
+      "file": "evidence/osnovanie-mobile.html",
+      "bytes": 619779,
+      "sha256": "3ec5ee9a2ba64d64ecf214587057ce21ffc48b33d389cef0465d37a6fb539c3f"
+    },
+    {
+      "file": "evidence/osnovanie-mobile.txt",
+      "bytes": 4203,
+      "sha256": "11e85482639a7e286deb3d409c1b55304379dbef017ba4e7f452b2e7864c9edd"
+    },
+    {
+      "file": "evidence/osnovanie-nep-links.json",
+      "bytes": 2306,
+      "sha256": "b748a6263f3e911b80e2a002c8bcb8f106af16ab58542ece20b43125f0bbf495"
+    },
+    {
+      "file": "evidence/osnovanie-nep.html",
+      "bytes": 547150,
+      "sha256": "77ed8b62cb6ec5b7040c259620e56d7e5cd8c97827aff9a9578808e28f96a237"
+    },
+    {
+      "file": "evidence/osnovanie-nep.txt",
+      "bytes": 9910,
+      "sha256": "810bc076caeb5ad5b6e113f92f2afbacef1ab3071d22a0341e5e26d295ed3b3c"
+    },
+    {
+      "file": "evidence/osnovanie-partners-links.json",
+      "bytes": 2834,
+      "sha256": "a93d38f3d08ec633f49564f6bc3331cf6eb4ea6ffa7eb4764f81dfbaabea2815"
+    },
+    {
+      "file": "evidence/osnovanie-partners.html",
+      "bytes": 486598,
+      "sha256": "2f54993ac6bc476d9c0495463d5e6264a7db6c24bf3239beb99b2d982e6271e5"
+    },
+    {
+      "file": "evidence/osnovanie-partners.txt",
+      "bytes": 7133,
+      "sha256": "189b9fb407151625347c922a1174a7120022d2a472c0423b3071a9bd05068424"
+    },
+    {
+      "file": "evidence/osnovanie-product-links.json",
+      "bytes": 8372,
+      "sha256": "1b820a4227a0fe6ac8182a3c7ab129e897e5ba43294c091fadc7c22f2733df85"
+    },
+    {
+      "file": "evidence/osnovanie-product.html",
+      "bytes": 608451,
+      "sha256": "b803f11f8af7d5359fb13c1d235464429f478f9e2ccbfcd4a9f83b5b73cc1562"
+    },
+    {
+      "file": "evidence/osnovanie-product.txt",
+      "bytes": 12828,
+      "sha256": "1e4ff5ce884b8e1096732d632454c28f9de01e76073a99d9d727684c6cfe0542"
+    },
+    {
+      "file": "evidence/osnovanie-registry-correct-resume-links.json",
+      "bytes": 7365,
+      "sha256": "3a6de215ef964526f82be212043a720504c6f401c169d305889cf74767504309"
+    },
+    {
+      "file": "evidence/osnovanie-registry-correct-resume.html",
+      "bytes": 103899,
+      "sha256": "ad58a7922055ef89404d05623bd2df4ea4fd8a4e85a28735c65a747e43c919e0"
+    },
+    {
+      "file": "evidence/osnovanie-registry-correct-resume.txt",
+      "bytes": 2719,
+      "sha256": "cbd034db71fdac33f713b687d14310138ae500b53f17a104da538794713d2f44"
+    },
+    {
+      "file": "evidence/osnovanie-tariffs-links.json",
+      "bytes": 2,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "file": "evidence/osnovanie-tariffs.html",
+      "bytes": 22400,
+      "sha256": "f0cf3853abbcdeef6e33909319733933c95fb65008dfffeb3a96649b7e92a55c"
+    },
+    {
+      "file": "evidence/osnovanie-tariffs.txt",
+      "bytes": 22237,
+      "sha256": "1add202eaba60157fe368729879bf499e0d9755b0ee9720cfabf84a6f2d4b259"
+    },
+    {
+      "file": "evidence/osnovanie-telegram-links.json",
+      "bytes": 11947,
+      "sha256": "fd5b07d5ebb95380fe39f3d2f6a5c98881a6e1e592a669a7b4c61515fa39ec2b"
+    },
+    {
+      "file": "evidence/osnovanie-telegram-posts.json",
+      "bytes": 55565,
+      "sha256": "8338ea3ee9feedb2187cae92c856b25ed4819cd8833b0c377bd9e4f1a668b6a1"
+    },
+    {
+      "file": "evidence/osnovanie-telegram.html",
+      "bytes": 305135,
+      "sha256": "e02ece3397291b2e375c99be7b70e15115fa9fe4d48d2a239f1bc7a90a64a129"
+    },
+    {
+      "file": "evidence/osnovanie-telegram.txt",
+      "bytes": 55653,
+      "sha256": "8ae7588a9ee22fc25f04e5108a4a5dc906e536a1f26d8d9bd0a81a87e49712d8"
+    },
+    {
+      "file": "evidence/osnovanie-uc-registry-links.json",
+      "bytes": 3865,
+      "sha256": "14cb04780671fd2fb557c98c8a52a55de4e518c7ac74b1f1e5f053d7957290ea"
+    },
+    {
+      "file": "evidence/osnovanie-uc-registry.html",
+      "bytes": 40723,
+      "sha256": "ed0196fa4f6ed75c15d6e1c12e04d290ee60da9ffddd17adab1b596d712bb332"
+    },
+    {
+      "file": "evidence/osnovanie-uc-registry.txt",
+      "bytes": 1676,
+      "sha256": "ddb61e0f745092bed3d2c06c35f14c41d1597e8b6b5d86727e9b2ded84e43cb3"
+    },
+    {
+      "file": "evidence/recheck-resume-manifest.json",
+      "bytes": 3084,
+      "sha256": "865aa48ffced55d3a8e0dbec7b162b89db9d6bc539c9267d466a202f71d9e5a4"
+    },
+    {
+      "file": "evidence/saby-accreditation-links.json",
+      "bytes": 9435,
+      "sha256": "bc03e26e3b970fa6fcaf97a1e33125bb2851673e11e4986ca3073def5909751b"
+    },
+    {
+      "file": "evidence/saby-accreditation.html",
+      "bytes": 176495,
+      "sha256": "8baee2805f945046512455875382361d6e2fb09bd2241dc50e0b62be1dec3680"
+    },
+    {
+      "file": "evidence/saby-accreditation.txt",
+      "bytes": 5578,
+      "sha256": "7a7ebd1be6571999ab721a82d546552611f179c7b8f97952e4d442b1b5f47c39"
+    },
+    {
+      "file": "evidence/saby-e-cmr-belarus-links.json",
+      "bytes": 9894,
+      "sha256": "9f7877372d61a654f8e1a0aabb95ab6357eb02c4395223000a961e346526f560"
+    },
+    {
+      "file": "evidence/saby-e-cmr-belarus.html",
+      "bytes": 305372,
+      "sha256": "50f0b8d402c4477981ce8a19f1052dd87654ac6fb8be43d337c31e9e5790dacc"
+    },
+    {
+      "file": "evidence/saby-e-cmr-belarus.txt",
+      "bytes": 10902,
+      "sha256": "a1e76376fe08e5a6dece05f68b87895b1522165189b565e9797f4fd46a7b539c"
+    },
+    {
+      "file": "evidence/saby-forum-links.json",
+      "bytes": 9822,
+      "sha256": "7476a974997ea961ac535337a48f9b68166a068068798770b6f2eb08c11b9fa5"
+    },
+    {
+      "file": "evidence/saby-forum.html",
+      "bytes": 246047,
+      "sha256": "58e52e24ca16f8d56616318f89a7f8841610ad989ca836ab3dd8a435059dad61"
+    },
+    {
+      "file": "evidence/saby-forum.txt",
+      "bytes": 6431,
+      "sha256": "d1b57ec36ed1d291e515a1519501e4182e7c35a3959837faa3d49d462ed912e3"
+    },
+    {
+      "file": "evidence/saby-full-tariffs-links.json",
+      "bytes": 8072,
+      "sha256": "c34e373dab423e0e8e0eb5881090f45a380bf70f9311a4f93d376ccd248c9b1c"
+    },
+    {
+      "file": "evidence/saby-full-tariffs.html",
+      "bytes": 317001,
+      "sha256": "b4c4665d1f4d0c4377f029bf7632121e52f666a712143d68826565ab01369113"
+    },
+    {
+      "file": "evidence/saby-full-tariffs.txt",
+      "bytes": 5135,
+      "sha256": "0dad3f88b705c5647eb1b49729e750eb7a5a08c4c09ec9641c017cdd51394238"
+    },
+    {
+      "file": "evidence/saby-goskey-journal-resume-links.json",
+      "bytes": 854,
+      "sha256": "e9c3628efaca85b9365e68bbae565fe60346b780dfa9658cf11e0477bc070bfa"
+    },
+    {
+      "file": "evidence/saby-goskey-journal-resume.html",
+      "bytes": 648887,
+      "sha256": "4a09f788bfabae037cdb09b6120b38678a556079201492332506bef2a7fdc612"
+    },
+    {
+      "file": "evidence/saby-goskey-journal-resume.txt",
+      "bytes": 14087,
+      "sha256": "61a66d53872ff714408388a0104245dedc0bddacffd81e6b0a66971d7298e62b"
+    },
+    {
+      "file": "evidence/saby-news-edo-links.json",
+      "bytes": 21870,
+      "sha256": "ba5e0a101b764d271be2cd941c7929814bfc6e5f0a78c8ede3948ccd24e5694a"
+    },
+    {
+      "file": "evidence/saby-news-edo.html",
+      "bytes": 315149,
+      "sha256": "7fd2448b2fac74c6a4d9251d092ba413788c4f9b5287086b8ea159631cd3458e"
+    },
+    {
+      "file": "evidence/saby-news-edo.txt",
+      "bytes": 11250,
+      "sha256": "c8f1510da3ca1de40f7c3e6916dd5798ab635df6fb62c9120523fe3ca48e513f"
+    },
+    {
+      "file": "evidence/saby-news-uc-links.json",
+      "bytes": 14167,
+      "sha256": "96e7c84b9e2eb10534b0b974c83d7ff89f0682f43070f32011d552c9a7870c43"
+    },
+    {
+      "file": "evidence/saby-news-uc.html",
+      "bytes": 247221,
+      "sha256": "bb3d00282fcdd2c2f328296af672c1918209b4b7389f023fbf4c2a4a4a8f6fd9"
+    },
+    {
+      "file": "evidence/saby-news-uc.txt",
+      "bytes": 7636,
+      "sha256": "623f28734eed89e8ae54bc9afa23ae773cee206167104fff417d6360c487a56b"
+    },
+    {
+      "file": "evidence/saby-promo-rules-links.json",
+      "bytes": 2,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "file": "evidence/saby-promo-rules.html",
+      "bytes": 103389,
+      "sha256": "f33158c5de961b5952e415aa7e028e80b8b199417062344b6a32e9639833843b"
+    },
+    {
+      "file": "evidence/saby-promo-rules.txt",
+      "bytes": 158,
+      "sha256": "499aa7dede3291b8876610a3c506701a82bbc247d6d211a722ed2f703aaa5c7f"
+    },
+    {
+      "file": "evidence/saby-tariffs-info-links.json",
+      "bytes": 20490,
+      "sha256": "312ac458d7e29c533ed0fc86e94dff8b3493c16b472efbf8df264caef37b8d36"
+    },
+    {
+      "file": "evidence/saby-tariffs-info-resume-links.json",
+      "bytes": 20490,
+      "sha256": "312ac458d7e29c533ed0fc86e94dff8b3493c16b472efbf8df264caef37b8d36"
+    },
+    {
+      "file": "evidence/saby-tariffs-info-resume.html",
+      "bytes": 489558,
+      "sha256": "522e1f31ce253d7722f7152e0b170f6bfa9a24f79388d1be8c68130c6c739fd7"
+    },
+    {
+      "file": "evidence/saby-tariffs-info-resume.txt",
+      "bytes": 4768,
+      "sha256": "649a91368ea49f135b8bf2604e47e5c85e6d37d7a2b293b34d4e75d222823265"
+    },
+    {
+      "file": "evidence/saby-tariffs-info.html",
+      "bytes": 489576,
+      "sha256": "c715be2fc30794ed02a446c5ed98c1cd28f582001b0044fb32e228d0eac9f40e"
+    },
+    {
+      "file": "evidence/saby-tariffs-info.txt",
+      "bytes": 4768,
+      "sha256": "649a91368ea49f135b8bf2604e47e5c85e6d37d7a2b293b34d4e75d222823265"
+    },
+    {
+      "file": "evidence/saby-uc-registry-links.json",
+      "bytes": 13889,
+      "sha256": "2dbd4a7a92169e2687658374a9413a0b48555bdda034dcb1ad82f86673d4f42b"
+    },
+    {
+      "file": "evidence/saby-uc-registry.html",
+      "bytes": 109715,
+      "sha256": "b5252070023d306da455a03b22f155b76d65d17112777eab818b2f6794dadb82"
+    },
+    {
+      "file": "evidence/saby-uc-registry.txt",
+      "bytes": 2630,
+      "sha256": "d244db3755cc5b05026de7aff861de0005ee998f768c337d75e87da0db088865"
+    },
+    {
+      "file": "evidence/saby-update-docs-links.json",
+      "bytes": 9376,
+      "sha256": "f0d92e4028174526ced7018135a98d544b16f84a47ceb1876324223a198f6639"
+    },
+    {
+      "file": "evidence/saby-update-docs.html",
+      "bytes": 184899,
+      "sha256": "6983c655d66ab623c58f47727b96e500ec6defaf7d1e215e2c7285105d38a69f"
+    },
+    {
+      "file": "evidence/saby-update-docs.txt",
+      "bytes": 5852,
+      "sha256": "75aacf1aa8dd35303d56d99c470eed1f0bb382af7ee975f06ad00d98ba6001be"
+    },
+    {
+      "file": "evidence/saby-update-ep-links.json",
+      "bytes": 9545,
+      "sha256": "f772fb7163c5059c564dd11ca0c4539a0e95dee559b950995f4bf66e087baf3d"
+    },
+    {
+      "file": "evidence/saby-update-ep.html",
+      "bytes": 185295,
+      "sha256": "00af7f9bfd22e9d607505bba42bfd5761d4c79032944855720d62d466a5ca528"
+    },
+    {
+      "file": "evidence/saby-update-ep.txt",
+      "bytes": 5613,
+      "sha256": "fa926751eb7f03e1fd21931426c437f91a0579357f1432b5cc53babfc873551b"
+    },
+    {
+      "file": "evidence/tensor-contacts-links.json",
+      "bytes": 6143,
+      "sha256": "0aba1e9a931b468411beb4f37347892e684b99b1541df5cbe0ab54e2ae84b7ee"
+    },
+    {
+      "file": "evidence/tensor-contacts.html",
+      "bytes": 1019191,
+      "sha256": "249d78eb1a38d23308b4cc5ec2e7fa30e1a7f6fba72dac115b106319ad2bb1fe"
+    },
+    {
+      "file": "evidence/tensor-contacts.txt",
+      "bytes": 3070,
+      "sha256": "a3360958a0cf49045e7cc0993dbc3c6f88d75295dbe3e0ac096d494f0db4c829"
+    },
+    {
+      "file": "evidence/tensor-documents-links.json",
+      "bytes": 3034,
+      "sha256": "d353c95b1f4a173e5703d1712ced0dbe5d2a889d58a22859502c54b861484976"
+    },
+    {
+      "file": "evidence/tensor-documents.html",
+      "bytes": 64023,
+      "sha256": "578a6c7bf7b96b95e2ec4a1ed79b93613d8bac4df1bc965f042e054945519547"
+    },
+    {
+      "file": "evidence/tensor-documents.txt",
+      "bytes": 766,
+      "sha256": "2818792e64f03231d4407f30174cdafd7ab08530bccb90e7bc08ea688d98cf20"
+    },
+    {
+      "file": "evidence/tensor-home-links.json",
+      "bytes": 6932,
+      "sha256": "59d7fc6313754e7c0a2aa1a01a7fc1a8461ce43cfcb47d5285834769745f59fb"
+    },
+    {
+      "file": "evidence/tensor-home.html",
+      "bytes": 480307,
+      "sha256": "d2e15432a5f3cd2d28fdb6078ec520771f9d51cca04e641c82a266921572f5f2"
+    },
+    {
+      "file": "evidence/tensor-home.txt",
+      "bytes": 6496,
+      "sha256": "d5ec325bb07e2bb316c05635a74d5470fa6ff6469bdd8839c76a771194b74442"
+    },
+    {
+      "file": "evidence/tensor-partners-links.json",
+      "bytes": 2429,
+      "sha256": "8a61c1ab5bdf8757e6fc5191c2d930190f9c75b38b89c7068127fc45dd4bbbea"
+    },
+    {
+      "file": "evidence/tensor-partners.html",
+      "bytes": 247706,
+      "sha256": "b44e319bc02dd4b0a9527d3af6dd7246bc6411e9508504394fc7755cc56fe1b7"
+    },
+    {
+      "file": "evidence/tensor-partners.txt",
+      "bytes": 4418,
+      "sha256": "511fd5955aab1b3d448cbd0ce4a4b01caedbb0cfde33ee970b7b59afcf7f48f2"
+    },
+    {
+      "file": "evidence/tensor-region-manifest.json",
+      "bytes": 1256,
+      "sha256": "d32080ac89d13ea5962a5a8dae099405c64468dc947e59ba8079dab46edfb00d"
+    },
+    {
+      "file": "evidence/tensor-tariffs-links.json",
+      "bytes": 3125,
+      "sha256": "e9eb252632971bda5f681495d4c22159e6805086cc2ca07ca6380a29a87993a0"
+    },
+    {
+      "file": "evidence/tensor-tariffs-moscow-resume-links.json",
+      "bytes": 3226,
+      "sha256": "3d343fe68bad20c0f4e0fd730ee6eba633e3aa2bb598d559b7299a7b69db70b1"
+    },
+    {
+      "file": "evidence/tensor-tariffs-moscow-resume.html",
+      "bytes": 343503,
+      "sha256": "938e3236e64d9cff2e90cd98e6a6c9807fd080d879a3a779a9b36706a60e68b6"
+    },
+    {
+      "file": "evidence/tensor-tariffs-moscow-resume.txt",
+      "bytes": 2795,
+      "sha256": "11d06edeff263f913846d0a9bced72f1806b5f0fcc5501669023f5e684e33d0c"
+    },
+    {
+      "file": "evidence/tensor-tariffs-region-50.html",
+      "bytes": 344595,
+      "sha256": "c95c832d6c595461d85c4cbbf38df21dbccda06c868d348661f6b7f36669da7c"
+    },
+    {
+      "file": "evidence/tensor-tariffs-region-50.txt",
+      "bytes": 2624,
+      "sha256": "b14e0c2104ce8fb5d6b02d56ff7c0ac44281004ef038e4317ed201ad6147d29c"
+    },
+    {
+      "file": "evidence/tensor-tariffs.html",
+      "bytes": 323742,
+      "sha256": "5e07a69f29bdf2ca9c9475af9022702c36a9557db22a46aacc2ddc6e70b1e51c"
+    },
+    {
+      "file": "evidence/tensor-tariffs.txt",
+      "bytes": 2627,
+      "sha256": "848a8e5bd69c4cfa5fede77f46d842bc0dca5ddfd07bf8f376ad63a0f605b9cf"
+    },
+    {
+      "file": "evidence/web-functionality-resume.json",
+      "bytes": 42213,
+      "sha256": "3724e14fe95a5b5d73ac4e4f36cc7244214d9b4f6fab8a9118d8a7f42ee1097f"
+    },
+    {
+      "file": "evidence/web-functionality.json",
+      "bytes": 32329,
+      "sha256": "c4a7caf9f8f881d21e1cdc21496a2a3193b6d541c86939d33223379548015156"
+    },
+    {
+      "file": "evidence/web-prices-and-accreditation.json",
+      "bytes": 35677,
+      "sha256": "305236ff559632ec8675ee1464e6b98efab434a1c89d0e3c590c05fbf98b08d9"
+    },
+    {
+      "file": "evidence/workbook-verification-resume.json",
+      "bytes": 384,
+      "sha256": "0c8c96332d91f14a195b601935cb19dfcfe617111bf1f12201d3e9038681bbdf"
+    }
+  ]
+}

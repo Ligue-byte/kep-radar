@@ -1,0 +1,3326 @@
+{
+  "asOf": "2026-12-03",
+  "reportingMonth": "Ноябрь 2026",
+  "status": "Завершён конечный независимый обзор имеющихся материалов; пробелы не выданы за отсутствие изменений",
+  "scope": "Контур и зависимости страницы «Сравнение УЦ»; новые факты не применены",
+  "changesMade": "Только исследовательские отчёты в kontur-comparison; src, Google Sheet, build, Git, корпоративная копия не изменялись",
+  "baseline": {
+    "snapshot": "model-snapshot.json",
+    "sha256": "1964584b3e312e7625b1e9bea916f7d89235a6ed960ef7be6ebe68d6391ccafe",
+    "matchedCurrentKonturModule": true,
+    "matchedCurrentComparisonGroups": true,
+    "check": "node import src/data/kontur.js и comparison.js; полное JSON-равенство Контур/группы сравнения"
+  },
+  "workbook": {
+    "file": "datacompetitor_metrics_2026H1.xlsx",
+    "sha256": "812cc34ebeb4e6a3b87ce27a99002f20bfb10ba57cdd911bec5b7c4c430cdb48",
+    "sheets": [
+      "конкуренты",
+      "общерыночные",
+      "Лист3",
+      "Источники"
+    ],
+    "extraction": "workbook-rows.json",
+    "verifiedAgainstWorkbook": true,
+    "verification": "Повторно разобраны sharedStrings и все четыре worksheet XML; полное равенство с готовым извлечением",
+    "konturRange": "конкуренты!E2:E83; в тарифных, функциональных и репутационных строках преимущественно «нет информации»; исторические 459тыс. за1П2026 не подставлять в актуальный срез"
+  },
+  "methodology": {
+    "AGENTS.md": "0f149a25ba7537c9a379aac99a1626a3c0cd924a2102a82938fee15582c1208d",
+    "PRODUCT_BRIEF.md": "56f50f8e1c0d53b530517451e9185879e5b9c67fc7e8a275a8b06026e9b66b14",
+    "docs/BLOCK_CONTRACTS.md": "3df532b503aabc1843a0cd9f6b5a3e7f8f347c9195d3aaf2c4d207da3818a16e",
+    "docs/MARKET_PAGE_METHOD.md": "5388aba1bf03a2f619d0de4ee9e9358a745a7a646921115a8d1774743672f7dc",
+    "docs/COMPETITOR_PAGE_METHOD.md": "36917ff04d36b4db0568b918af99a11fb0df6d947671acf9436f19f235939818",
+    "docs/COMPARISON_PAGE_METHOD.md": "34e5b5730a6d1606b5d8bdd5be39da70731f14af0a5dc9ab807db600c1b41698",
+    "docs/DATA_PIPELINE.md": "b6cbb3ff6643d7d72d914ca4aebc75f6e512baeda205eef6a1a85d1272f242b3",
+    "docs/UPDATE_REVIEW_PROCESS.md": "700268e69013d4e79ee0755d4426591e89690a94d51a826ef73ed12542aa35c0"
+  },
+  "coverage": [
+    {
+      "block": "Профиль УЦ",
+      "status": "Проверено без предложения",
+      "checkedRange": "Бренд, оба юридических лица и ИНН; статус доверенного лица ФНС",
+      "period": "Реквизиты книги / публичный перечень на дату обхода",
+      "sources": [
+        "datacompetitor_metrics_2026H1.xlsx!конкуренты!E2:E8",
+        "https://www.nalog.gov.ru/rn77/related_activities/ucfns/dlucfns/",
+        "https://ca.kontur.ru/certificate/fns"
+      ],
+      "whyKeep": "В перечне доверенных лиц ФНС Контур не найден; получение через Аналитический центр не делает Контур доверенным лицом. ИНН совпали с книгой.",
+      "gap": "Независимая новая проверка срока аккредитации по реестру Минцифры не выполнена; не присваивать новый срок."
+    },
+    {
+      "block": "Рыночная позиция",
+      "status": "Сохранить период; зависимость от Market",
+      "checkedRange": "744 → 897 тыс.; 13,1% → 14,1%; категории до октября; 3,1 млн+ клиентов экосистемы, 6 000+ центров",
+      "period": "Январь–октябрь 2025/2026; категории — январь–октябрь 2026",
+      "sources": [
+        "model-snapshot.json",
+        "HANDOFF.json",
+        "https://kontur.ru/about",
+        "https://ca.kontur.ru/",
+        "https://ca.kontur.ru/systems/obmosreg"
+      ],
+      "whyKeep": "Книга содержит исторические 459 тыс. за 1П2026, а действующий профиль уже использует более новый согласованный срез. Старая книга не отменяет этот период. Публичные масштабы совпали.",
+      "gap": "Новые ноябрьские КЭП/внутренние категории не подтверждены этим исполнителем; выручка 2025 и первичные файлы категорий заново не пересчитывались. Итоговую сверку КЭП принять из группы Market."
+    },
+    {
+      "block": "События и важные изменения",
+      "status": "Проверено; два новых кандидата, семь существующих сохраняются",
+      "checkedRange": "Все 7 событий модели и первичные ссылки, текущие новости и пять дополнительных сюжетов",
+      "period": "Ноябрь 2026 + публикации по 03.12.2026; действующие события май–ноябрь 2026",
+      "sources": [
+        "browser-log.json",
+        "browser-extra-log.json",
+        "browser-final-log.json"
+      ],
+      "whyKeep": "Госключ 12.11, скрытые руководители 09.11 и мобильный ЭТрН 03.11 уже есть. NFC, мобильная КЭП, API Госключа и онлайн-покупка 1 МЧД имеют самостоятельные механизмы; срок их окна не истёк.",
+      "gap": "URL ?page=2 и ?page=3 вернули одинаковый фактический диапазон до 12 ноября; это не доказательство просмотра всех публикаций 01–11 ноября. Ключевые события 03.11/09.11 проверены прямыми страницами. Страницы ?page=4/5 web не открыл; не считать ранний ноябрь полностью просмотренным. Источники diadoc.ru двух событий июня повторно не загружены в этой папке."
+    },
+    {
+      "block": "Конкурентное предложение",
+      "status": "Проверено без предложения",
+      "checkedRange": "Позиционирование, 4 сегмента, 6 сценариев, преимущества, 20 млн / 23 года / 597 площадок, 5 кейсов",
+      "period": "Текущая витрина; периоды кейсов сохраняются как неустановленные",
+      "sources": [
+        "browser-log.json"
+      ],
+      "whyKeep": "Основные источники и кейсы сохранены; 20 млн сертификатов, 23 года и 597 площадок совпали. Разное число площадок конкретных тарифов не заменяет агрегат 597. Доказательств новых целей компании не добавлено.",
+      "gap": "Количество клиентов УЦ и выручку по КЭП нельзя получить из масштаба всей экосистемы; новые отзывы клиентов не ранжировались."
+    },
+    {
+      "block": "Продукты и цены",
+      "status": "Проверено; 6 предложений по содержанию и условиям",
+      "checkedRange": "3 роли, КЦР, МЧД и API, Крипто, ESMART, 6 доппозиций, 2 акции",
+      "period": "Проверка 03.12.2026; прайс действует с 25.09.2026",
+      "sources": [
+        "https://ca.kontur.ru/certificate/fns",
+        "https://ca.kontur.ru/certificate/employees",
+        "https://ca.kontur.ru/certificate/private",
+        "https://kontur.ru/mchd/price",
+        "https://ca.kontur.ru/korporativnim-klientam",
+        "https://kontur.ru/mchd/api",
+        "https://crypto.kontur.ru/",
+        "https://ca.kontur.ru/certificate/esmart",
+        "https://ca.kontur.ru/Files/userfiles/file/instruction/kontur_price.pdf"
+      ],
+      "whyKeep": "Основные суммы не изменились: КЭП 4000/4000/2400; МЧД 1566/4698/49851; API 155000/191000; КЦР 20000/34000/54000/80000 и модификатор 16000; Крипто 2499/от7999; ESMART 6800/5200/4000. Прайс страницы 21/24: CSP1850/3700 и Lite2400/ЭЦП3 2950/NFC3900.",
+      "gap": "Встроенная в сертификат опция CSP1800 относится к проверке заказа 26.10, повторный онлайн-заказ не проходился; не помечать её подтверждённой 03.12. Баннер ESMART «от3400» не подтверждает отдельную комплектацию и не заменяет 4000/5200/6800. У лендинга −10% и PDF расходится диапазон пакетов."
+    },
+    {
+      "block": "Продажи и каналы",
+      "status": "Проверено без предложения",
+      "checkedRange": "Первичный выпуск, продление, оплата, официальный и реферальный каналы",
+      "period": "Документация и публичная партнёрская витрина на дату обхода",
+      "sources": [
+        "https://support.kontur.ru/ca/38743-vypusk_novogo_sertifikata_kep",
+        "https://support.kontur.ru/ca/38744-obnovlenie_sertifikata_kep",
+        "https://kontur.ru/partnership/online/ca",
+        "https://kontur.ru/partnership/sclegal",
+        "https://kontur.ru/partnership/blog/85723-pravila_rascheta_voznagrazhdeniya_referalnoy_programmy"
+      ],
+      "whyKeep": "Документация подтверждает условный удалённый выпуск и обновление. Реферальные 10% подтверждены; исторические таблицы оборота на партнёрской странице не используются как актуальные цены продуктов.",
+      "gap": "Живая оплата и консультация с менеджером не выполнялись; качество и скорость продаж не оцениваются."
+    },
+    {
+      "block": "Клиентский путь",
+      "status": "Путь не проверен; сохраняется честный статус",
+      "checkedRange": "Контекст и отсутствие этапов",
+      "period": "Без новой контрольной покупки",
+      "sources": [
+        "model-snapshot.json"
+      ],
+      "whyKeep": "Нет новой консультации или контрольной покупки. Чтение публичного описания не превращается в фактически пройденный путь.",
+      "gap": "Все пять этапов контрольной покупки, сроки и фактические письма остаются неисследованными."
+    },
+    {
+      "block": "Функциональность",
+      "status": "Проверено без нового предложения",
+      "checkedRange": "Шесть постоянных осей и восемь нормализованных строк сравнения; КЭП без токена и NFC разделены",
+      "period": "Публичная документация на дату обхода",
+      "sources": [
+        "https://ca.kontur.ru/ep-na-mobilnom-telefone",
+        "https://ca.kontur.ru/korporativnim-klientam/vipusk",
+        "https://ca.kontur.ru/korporativnim-klientam/api",
+        "https://kontur.ru/mchd/api",
+        "https://support.kontur.ru/mchd/38893-vozmozhnosti_mchd",
+        "https://support.kontur.ru/ca/80916-rabota_s_sertifikatami_organizacii"
+      ],
+      "whyKeep": "Подписание через NFC в Диадоке и Логистике, мобильная КЭП и корпоративные операции уже отражены. ЭТрН для грузоотправителя уже представлен, новой дублирующей карточки нет.",
+      "gap": "Публичные инструкции не заменяют тест реального продукта; ограничения Госключа и собственной КЭП не объединять."
+    },
+    {
+      "block": "Присутствие и доверие",
+      "status": "Частично перепроверено; новый числовой срез не создан",
+      "checkedRange": "Действующие профессиональные события и эксперты; прежняя репутация 28 наборов",
+      "period": "Рейтинг — октябрь 2026, прежний asOf 26.10.2026",
+      "sources": [
+        "https://kontur.ru/about/management",
+        "https://kontur.ru/press/news/86375-cifrovoy_perimetr_edo",
+        "https://ca.kontur.ru/articles/88680-vypustit_mchd",
+        "model-snapshot.json"
+      ],
+      "whyKeep": "Дмитрий Покрышкин и профильные авторы подтверждены сохранёнными первичными материалами; прежний числовой рейтинг и темы не меняются без новой выборки.",
+      "gap": "PKI-Forum материалы не загружены заново; Яндекс/2ГИС и 28 независимых наборов не пересобирались. Нельзя считать рейтинг обновлённым на декабрь или весь профессиональный ноябрь исчерпывающе проверенным."
+    },
+    {
+      "block": "Источники и методика",
+      "status": "Проверено; реквизиты обновлять только для реально подтверждённых полей",
+      "checkedRange": "Библиография действующей модели, редиректы, приоритет PDF и данных профилей",
+      "period": "Фактические даты разных источников сохраняются",
+      "sources": [
+        "docs/DATA_PIPELINE.md",
+        "docs/COMPETITOR_PAGE_METHOD.md",
+        "docs/COMPARISON_PAGE_METHOD.md",
+        "docs/UPDATE_REVIEW_PROCESS.md"
+      ],
+      "whyKeep": "Прайс по прежнему URL действительно от25.09.2026, несмотря на старую подпись21.04 в разделе документов. Недоступные /mchd/news и ?page=2 не трактуются как отсутствие обновлений.",
+      "gap": "Для PDF акции получен текст web.run, screenshot не открылся; локальная копия PDF акции не получена. Содержание и координаты условий сохранены в отчёте; общий asOf нельзя обновить одним фактом загрузки."
+    }
+  ],
+  "existingEvents": [
+    {
+      "id": "kontur-goskey-onboarding-2026",
+      "title": "«Госключ» расширяет подписание в Диадоке",
+      "eventDate": "2026-11-12",
+      "decision": "Сохранить существующую карточку без изменения текста и даты",
+      "reason": "Событие уже представлено и находится в 12-месячном окне; нового самостоятельного изменения по этой теме не установлено",
+      "sources": [
+        {
+          "label": "Контур",
+          "shortLabel": "Контур",
+          "href": "https://kontur.ru/press/news/89330-kontur_uprostil_podklyuchenie_k_edo"
+        }
+      ]
+    },
+    {
+      "id": "kontur-hidden-leaders-mchd-2026",
+      "title": "Контур.Доверенность открыла выпуск МЧД компаниям со скрытыми руководителями",
+      "eventDate": "2026-11-09",
+      "decision": "Сохранить существующую карточку без изменения текста и даты",
+      "reason": "Событие уже представлено и находится в 12-месячном окне; нового самостоятельного изменения по этой теме не установлено",
+      "sources": [
+        {
+          "label": "Контур",
+          "shortLabel": "Контур",
+          "href": "https://kontur.ru/press/news/89271-organizacii_so_skrytymi_rukovoditelyami"
+        }
+      ]
+    },
+    {
+      "id": "kontur-mobile-consignors-2026",
+      "title": "Контур расширил мобильное подписание на грузоотправителей",
+      "eventDate": "2026-11-03",
+      "decision": "Сохранить существующую карточку без изменения текста и даты",
+      "reason": "Событие уже представлено и находится в 12-месячном окне; нового самостоятельного изменения по этой теме не установлено",
+      "sources": [
+        {
+          "shortLabel": "Контур",
+          "label": "Контур — мобильное подписание для грузоотправителей",
+          "href": "https://kontur.ru/press/news/89189-etrn_v_mobilnom_prilozhenii_logistiki_ot_konturdiadoka"
+        }
+      ]
+    },
+    {
+      "id": "NFC-подписание для сотрудников",
+      "title": "NFC-подписание для сотрудников",
+      "eventDate": "2026-06-26",
+      "decision": "Сохранить существующую карточку без изменения текста и даты",
+      "reason": "Событие уже представлено и находится в 12-месячном окне; нового самостоятельного изменения по этой теме не установлено",
+      "sources": [
+        {
+          "shortLabel": "Контур",
+          "label": "Контур — NFC-подписание для сотрудников ↗",
+          "href": "https://kontur.ru/press/news/86553-podpisyvat_dokumenty_na_telefone_s_pomoshchyu_nfc_tokenov"
+        }
+      ]
+    },
+    {
+      "id": "«Госключ» появился в API Диадока",
+      "title": "«Госключ» появился в API Диадока",
+      "eventDate": "2026-06-03",
+      "decision": "Сохранить существующую карточку без изменения текста и даты",
+      "reason": "Событие уже представлено и находится в 12-месячном окне; нового самостоятельного изменения по этой теме не установлено",
+      "sources": [
+        {
+          "shortLabel": "Диадок",
+          "label": "Диадок — «Госключ» через API ↗",
+          "href": "https://www.diadoc.ru/articles/86081-gosklyuch_v_api_diadoka"
+        },
+        {
+          "label": "Диадок — подписание через «Госключ» ↗",
+          "href": "https://www.diadoc.ru/articles/84046-dokumenty_iz_diadoka"
+        }
+      ]
+    },
+    {
+      "id": "Мобильная КЭП без токена",
+      "title": "Мобильная КЭП без токена",
+      "eventDate": "2026-05-21",
+      "decision": "Сохранить существующую карточку без изменения текста и даты",
+      "reason": "Событие уже представлено и находится в 12-месячном окне; нового самостоятельного изменения по этой теме не установлено",
+      "sources": [
+        {
+          "shortLabel": "Контур",
+          "label": "Контур — мобильная подпись с КриптоПро ↗",
+          "href": "https://kontur.ru/press/news/85817-udostoveryayushchiy_centr_pri_uchastii_kriptopro"
+        }
+      ]
+    },
+    {
+      "id": "Онлайн-покупка тарифа «1 МЧД»",
+      "title": "Онлайн-покупка тарифа «1 МЧД»",
+      "eventDate": "2026-05-08",
+      "decision": "Сохранить существующую карточку без изменения текста и даты",
+      "reason": "Событие уже представлено и находится в 12-месячном окне; нового самостоятельного изменения по этой теме не установлено",
+      "sources": [
+        {
+          "shortLabel": "Контур",
+          "label": "Контур — обновления Контур.Доверенности ↗",
+          "href": "https://kontur.ru/press/news/86334-obnovleniya_v_servisah_kontura"
+        }
+      ]
+    }
+  ],
+  "otherCandidates": [
+    {
+      "topic": "Рост мобильного Диадока до238тыс. активных пользователей",
+      "source": {
+        "url": "https://kontur.ru/press/news/89729-auditoriya_mobilnogo_prilozheniya",
+        "checkedAt": "2026-12-03T08:55:18.795Z",
+        "status": 200,
+        "finalUrl": "https://kontur.ru/press/news/89729-auditoriya_mobilnogo_prilozheniya",
+        "title": "Аудитория мобильного приложения Контур.Диадока выросла в 2,5 раза — СКБ Контур",
+        "log": "browser-extra-log.json",
+        "file": "8f9e62c40d488c.html",
+        "sha256": "82013154118bd763629898cc8f80502a822d6964c42bdfd50ff37869650b75da",
+        "textFile": "8f9e62c40d488c.txt",
+        "textSha256": "32facf35055fbf838a326e7afde8b8166b21b1426be9aaabd492d8b073c66b9f"
+      },
+      "decision": "На сайте в этом выпуске не размещается. Запись хранится во внутреннем журнале источников",
+      "why": "Публикация27.11 подтверждает масштаб приложения и уже известные способы подписи. Это не число клиентов УЦ и не самостоятельный новый способ подписания; не дублирует ноябрьскую карточку Госключа."
+    },
+    {
+      "topic": "«Верный», ЭТрН",
+      "source": {
+        "url": "https://kontur.ru/press/news/89772-vernyj_i_kontur_zapustili_obmen_elektronnymi_transportnymi_nakladnymi",
+        "checkedAt": "2026-12-03T08:55:27.181Z",
+        "status": 200,
+        "finalUrl": "https://kontur.ru/press/news/89772-vernyj_i_kontur_zapustili_obmen_elektronnymi_transportnymi_nakladnymi",
+        "title": "«Верный» и Контур запустили обмен электронными транспортными накладными — СКБ Контур",
+        "log": "browser-extra-log.json",
+        "file": "5f3f04d26a9001.html",
+        "sha256": "8bbd8d6d076609331db394fc52dc66c33a3f4b5a894483e28f40227b19612462",
+        "textFile": "5f3f04d26a9001.txt",
+        "textSha256": "74b9d9261d361242dc56f7d370679971eb63bae3aae3e45cfc043d6e852c6439"
+      },
+      "decision": "На сайте в этом выпуске не размещается. Запись хранится во внутреннем журнале источников",
+      "why": "Кейс30.11 описывает внедрение с мая и срез71тыс.ЭТрН/727ИНН на конец сентября. Не выдавать за ноябрьский запуск или рост выпуска КЭП; кейс экосистемы не автоматически становится клиентом УЦ."
+    },
+    {
+      "topic": "Центр «Мой бизнес», Хабаровский край",
+      "source": {
+        "url": "https://kontur.ru/press/news/89427-sotrudnichestvo_dlya_razvitiya_predprinimatelstva",
+        "checkedAt": "2026-12-03T08:55:18.795Z",
+        "status": 200,
+        "finalUrl": "https://kontur.ru/press/news/89427-sotrudnichestvo_dlya_razvitiya_predprinimatelstva",
+        "title": "СКБ Контур и Центр «Мой бизнес» в Хабаровском крае договорились о сотрудничестве для развития предпринимательства — СКБ Контур",
+        "log": "browser-extra-log.json",
+        "file": "790b3bdfe952a4.html",
+        "sha256": "475903fa1c2d51a7bbdb33dffa8bb3e7d588a810bbc648a27f844622f225ecda",
+        "textFile": "790b3bdfe952a4.txt",
+        "textSha256": "9b9325d6077a26bff939ab820b2d6a10db0e3da7f9497f32d4e6e04ae28de129"
+      },
+      "decision": "На сайте в этом выпуске не размещается. Запись хранится во внутреннем журнале источников",
+      "why": "Соглашение17.11 относится к информированию МСП о цифровых продуктах; отдельный канал продаж или условия КЭП/МЧД не установлены."
+    },
+    {
+      "topic": "Статья «Токен для электронной подписи»25.11",
+      "source": {
+        "url": "https://ca.kontur.ru/articles/89663-token_dlya_elektronnoj_podpisi",
+        "checkedAt": "2026-12-03T08:55:18.794Z",
+        "status": 200,
+        "finalUrl": "https://ca.kontur.ru/articles/89663-token_dlya_elektronnoj_podpisi",
+        "title": "Токен для ЭЦП: как выбрать, где получить, требования, стоимость, проверка токена для ЭЦП — Удостоверяющий центр",
+        "log": "browser-extra-log.json",
+        "file": "b5eb93bd2c8985.html",
+        "sha256": "bdb16421649a864c3e85feeb9fd115184554b92360cc02b73bafa1e224a9f1de",
+        "textFile": "b5eb93bd2c8985.txt",
+        "textSha256": "9d8d3ea8e27c65183bdeaa790d476f3f78d41ac9ae9cb2e197c9d2dd35856085"
+      },
+      "decision": "На сайте в этом выпуске не размещается. Запись хранится во внутреннем журнале источников",
+      "why": "Инструкция по выбору носителя, самостоятельное существенное изменение предложения не доказано."
+    }
+  ],
+  "comparison": {
+    "status": "Проверена модель наследования 5игроков, 50ценовых ячеек и40функциональных ячеек; не выдана за повторную проверку всех источников других групп",
+    "implementation": "src/data/comparison.js импортирует kontur и competitors; суммы и capabilities строятся из профилей, analysis тексты заданы явно и не пересчитываются автоматически",
+    "players": [
+      {
+        "player": "kontur",
+        "name": "Контур",
+        "profileAsOf": "2026-12-02",
+        "priceInputs": [
+          "productsV2.baseOffers (comparisonId kep-leader/kep-employee/kep-person; baseTariffId initial)",
+          "productsV2.otherOffers (comparisonId mchd + mchd-1/mchd-5/mchd-unlimited)",
+          "productsV2.addons (comparisonId csp-annual/rutoken-lite/rutoken-ecp3/rutoken-ecp3-nfc)"
+        ],
+        "capabilityInputs": [
+          {
+            "key": "personalAccount",
+            "field": "functionalityV2.user.personalAccount",
+            "current": {
+              "status": "available",
+              "description": "Заполнение и отслеживание заявок, просмотр действующих и архивных сертификатов и сроков их действия, запуск перевыпуска.",
+              "sources": [
+                {
+                  "href": "https://support.kontur.ru/ca/38743-vypusk_novogo_sertifikata_kep",
+                  "label": "Личный кабинет и получение КЭП ↗"
+                },
+                {
+                  "href": "https://support.kontur.ru/ca/38744-obnovlenie_sertifikata_kep",
+                  "label": "Обновление сертификата ↗"
+                }
+              ],
+              "comparisonNote": "Заявки, статусы, сертификаты и заявки на обновление.",
+              "scope": "standard-client-without-corporate-solution"
+            }
+          },
+          {
+            "key": "remoteIssuance",
+            "field": "functionalityV2.user.remoteIssuance",
+            "current": {
+              "status": "conditional",
+              "description": "При действующей КЭП либо КЭП Госключа; заявление и запрос подписываются электронно, данные проходят проверку.",
+              "comparisonNote": "При действующей КЭП либо КЭП Госключа; заявление и запрос подписываются электронно, данные проходят проверку.",
+              "sources": [
+                {
+                  "href": "https://support.kontur.ru/ca/38743-vypusk_novogo_sertifikata_kep",
+                  "label": "Получение КЭП ↗"
+                }
+              ],
+              "checkedAt": "2026-11-02"
+            }
+          },
+          {
+            "key": "remoteRenewal",
+            "field": "functionalityV2.user.remoteRenewal",
+            "current": {
+              "status": "conditional",
+              "description": "В личном кабинете с действующей КЭП либо Госключом и успешной проверкой данных.",
+              "comparisonNote": "В личном кабинете с действующей КЭП либо Госключом и успешной проверкой данных.",
+              "sources": [
+                {
+                  "href": "https://support.kontur.ru/ca/38744-obnovlenie_sertifikata_kep",
+                  "label": "Продление КЭП ↗"
+                }
+              ],
+              "checkedAt": "2026-11-02"
+            }
+          },
+          {
+            "key": "mobileWithoutToken",
+            "field": "functionalityV2.user.mobileWithoutToken",
+            "current": {
+              "description": "Ключ на смартфоне; Диадок, регистрация бизнеса Контур.Банка и «Электронная сделка».",
+              "comparisonNote": "Ключ на смартфоне; Диадок, регистрация бизнеса Контур.Банка и «Электронная сделка».",
+              "checkedAt": "2026-11-02",
+              "sources": [
+                {
+                  "href": "https://ca.kontur.ru/ep-na-mobilnom-telefone",
+                  "label": "Официальная документация ↗"
+                }
+              ],
+              "status": "conditional",
+              "solutionName": "Контур.Подпись"
+            }
+          },
+          {
+            "key": "nfc",
+            "field": "functionalityV2.user.nfc",
+            "current": {
+              "description": "Подписание в Диадоке и Логистике; ключ на токене. Нужен смартфон с NFC.",
+              "comparisonNote": "Подписание в Диадоке и Логистике; ключ на токене. Нужен смартфон с NFC.",
+              "checkedAt": "2026-11-02",
+              "sources": [
+                {
+                  "href": "https://ca.kontur.ru/ep-na-mobilnom-telefone",
+                  "label": "Официальная документация ↗"
+                }
+              ],
+              "status": "conditional",
+              "solutionName": "Контур.Подпись + Рутокен ЭЦП 3.0 NFC"
+            }
+          },
+          {
+            "key": "certificateManagement",
+            "field": "functionalityV2.organization.certificateManagement",
+            "current": {
+              "status": "available",
+              "solutionName": "Корпоративный центр регистрации (КЦР)",
+              "description": "Массовый выпуск КЭП и НЭП сотрудникам на рабочих местах, управление заявками, контроль сроков, перевыпуск и отзыв сертификатов через корпоративных администраторов.",
+              "sources": [
+                {
+                  "label": "Корпоративный выпуск сертификатов ↗",
+                  "href": "https://ca.kontur.ru/korporativnim-klientam/vipusk"
+                }
+              ],
+              "comparisonNote": "Массовый выпуск, контроль сроков, обновление и отзыв через администраторов."
+            }
+          },
+          {
+            "key": "apiIntegrations",
+            "field": "functionalityV2.organization.apiIntegrations",
+            "current": {
+              "status": "available",
+              "description": "API КЦР автоматизирует создание заявок на КЭП из корпоративных систем, отслеживание статусов, обновление и отзыв сертификатов. API Контур.Доверенности — операции с МЧД.",
+              "sources": [
+                {
+                  "label": "API КЦР ↗",
+                  "href": "https://ca.kontur.ru/korporativnim-klientam/api"
+                },
+                {
+                  "label": "API Контур.Доверенности ↗",
+                  "href": "https://kontur.ru/mchd/api"
+                }
+              ],
+              "comparisonNote": "API КЦР — сертификаты; API Контур.Доверенности — МЧД."
+            }
+          },
+          {
+            "key": "mchd",
+            "field": "functionalityV2.organization.mchd",
+            "current": {
+              "status": "available",
+              "solutionName": "Контур.Доверенность",
+              "description": "Создание, подписание, регистрация, отзыв и проверка МЧД. В КЦР контроль доверенностей и полномочий доступен на тарифе «Корпоративный +» или с модификатором «Управление МЧД».",
+              "sources": [
+                {
+                  "label": "Возможности Контур.Доверенности ↗",
+                  "href": "https://support.kontur.ru/mchd/38893-vozmozhnosti_mchd"
+                },
+                {
+                  "label": "Условия функций МЧД в КЦР ↗",
+                  "href": "https://ca.kontur.ru/korporativnim-klientam"
+                }
+              ],
+              "comparisonNote": "Создание, регистрация и отзыв; контроль полномочий в КЦР зависит от тарифа."
+            }
+          }
+        ],
+        "externalRecheckOwner": "Этот отчёт",
+        "status": "Контур перепроверен в пределах явно указанного охвата"
+      },
+      {
+        "player": "osnovanie",
+        "name": "Основание",
+        "profileAsOf": "2026-12-02",
+        "priceInputs": [
+          "productsV2.baseOffers (comparisonId kep-leader/kep-employee/kep-person; baseTariffId initial)",
+          "productsV2.otherOffers (comparisonId mchd + mchd-1/mchd-5/mchd-unlimited)",
+          "productsV2.addons (comparisonId csp-annual/rutoken-lite/rutoken-ecp3/rutoken-ecp3-nfc)"
+        ],
+        "capabilityInputs": [
+          {
+            "key": "personalAccount",
+            "field": "functionalityV2.user.personalAccount",
+            "current": {
+              "status": "available",
+              "value": "Личный кабинет",
+              "description": "Заявки и сертификаты; подача заявления на отзыв сертификата АО «Аналитический Центр» через кабинет. При утрате или неисправности носителя инструкция предусматривает очное обращение.",
+              "comparisonNote": "Заявки, сертификаты и заявление на отзыв сертификата своего УЦ.",
+              "checkedAt": "2026-11-02",
+              "sources": [
+                {
+                  "href": "https://uc-osnovanie.ru/longread/",
+                  "label": "Официальная документация ↗"
+                }
+              ],
+              "scope": "standard-client-without-corporate-solution"
+            }
+          },
+          {
+            "key": "remoteIssuance",
+            "field": "functionalityV2.user.remoteIssuance",
+            "current": {
+              "status": "conditional",
+              "description": "По биометрии, без действующей КЭП. Нужны подтверждённая биометрия в Единой биометрической системе (ЕБС) и учётная запись Госуслуг.",
+              "comparisonNote": "По биометрии, без действующей КЭП. Нужны подтверждённая биометрия в ЕБС и учётная запись Госуслуг.",
+              "sources": [
+                {
+                  "href": "https://uc-osnovanie.ru/longread/",
+                  "label": "Получение КЭП ↗"
+                }
+              ],
+              "checkedAt": "2026-11-02"
+            }
+          },
+          {
+            "key": "remoteRenewal",
+            "field": "functionalityV2.user.remoteRenewal",
+            "current": {
+              "status": "conditional",
+              "description": "Удалённо до окончания действия ЭП; заявление подписывается действующей подписью.",
+              "comparisonNote": "Удалённо до окончания действия ЭП; заявление подписывается действующей подписью.",
+              "sources": [
+                {
+                  "href": "https://uc-osnovanie.ru/longread/",
+                  "label": "Продление КЭП ↗"
+                }
+              ],
+              "checkedAt": "2026-11-02"
+            }
+          },
+          {
+            "key": "mobileWithoutToken",
+            "field": "functionalityV2.user.mobileWithoutToken",
+            "current": {
+              "description": "Подтверждена работа с внешним носителем; КЭП без токена не установлена.",
+              "comparisonNote": "Подтверждена работа с внешним носителем; КЭП без токена не установлена.",
+              "checkedAt": "2026-11-02",
+              "sources": [
+                {
+                  "href": "https://uc-osnovanie.ru/docs/Rukovodstvo_Moj_klyuch_V_00.02.pdf",
+                  "label": "Официальная документация ↗"
+                }
+              ],
+              "status": "unconfirmed",
+              "solutionName": "Мой ключ"
+            }
+          },
+          {
+            "key": "nfc",
+            "field": "functionalityV2.user.nfc",
+            "current": {
+              "description": "Подписание с NFC-токеном на Android 7+; устройство должно поддерживать NFC.",
+              "comparisonNote": "Подписание с NFC-токеном на Android 7+; устройство должно поддерживать NFC.",
+              "checkedAt": "2026-11-02",
+              "sources": [
+                {
+                  "href": "https://uc-osnovanie.ru/docs/Rukovodstvo_Moj_klyuch_V_00.02.pdf",
+                  "label": "Официальная документация ↗"
+                },
+                {
+                  "href": "https://www.rutoken.ru/partners/tech/osnovanie.html",
+                  "label": "Официальная документация ↗"
+                }
+              ],
+              "status": "conditional",
+              "solutionName": "Мой ключ"
+            }
+          },
+          {
+            "key": "certificateManagement",
+            "field": "functionalityV2.organization.certificateManagement",
+            "current": {
+              "status": "available",
+              "value": "КЦР",
+              "solutionName": "КЦР",
+              "title": "Массовый выпуск и управление сертификатами",
+              "description": "Массовый выпуск КЭП и НЭП сотрудникам с получением сертификатов на рабочих местах.",
+              "comparisonNote": "Массовый выпуск КЭП и НЭП на рабочих местах.",
+              "checkedAt": "2026-11-02",
+              "sources": [
+                {
+                  "href": "https://uc-osnovanie.ru/uslugi/poluchit-ep/korporativnym-klientam/",
+                  "label": "Официальная документация ↗"
+                }
+              ]
+            }
+          },
+          {
+            "key": "apiIntegrations",
+            "field": "functionalityV2.organization.apiIntegrations",
+            "current": {
+              "status": "available",
+              "value": "API и интеграции",
+              "description": "Интеграция КЦР с системами организации для автоматизации выпуска, обновления и отзыва ЭП.",
+              "comparisonNote": "Выпуск, обновление и отзыв ЭП из корпоративных систем.",
+              "checkedAt": "2026-11-02",
+              "sources": [
+                {
+                  "href": "https://uc-osnovanie.ru/uslugi/poluchit-ep/korporativnym-klientam/",
+                  "label": "Официальная документация ↗"
+                }
+              ],
+              "solutionName": "API КЦР"
+            }
+          },
+          {
+            "key": "mchd",
+            "field": "functionalityV2.organization.mchd",
+            "current": {
+              "status": "available",
+              "value": "Основание.МЧД",
+              "solutionName": "Основание.МЧД",
+              "title": "МЧД и полномочия",
+              "description": "УЦ заявлял сервис оформления и управления «Основание.МЧД». Текущая доступность интерфейса и подробный состав операций не проверены; официальный анонс относится к 2024 году.",
+              "comparisonNote": "Сервис заявлен УЦ; текущая доступность и состав операций требуют уточнения.",
+              "checkedAt": "2026-11-02",
+              "sources": [
+                {
+                  "href": "https://t.me/ucosnovanie/797",
+                  "label": "Официальная документация ↗"
+                }
+              ],
+              "verificationScope": "official-announcement-2024; current-interface-unverified"
+            }
+          }
+        ],
+        "externalRecheckOwner": "osnovanie-saby",
+        "status": "Наследование проверено по модели; новую фактуру и актуальность цены принять только из итогового отчёта соответствующей группы"
+      },
+      {
+        "player": "tenzor",
+        "name": "Тензор / Saby",
+        "profileAsOf": "2026-12-02",
+        "priceInputs": [
+          "productsV2.baseOffers (comparisonId kep-leader/kep-employee/kep-person; baseTariffId initial)",
+          "productsV2.otherOffers (comparisonId mchd + mchd-1/mchd-5/mchd-unlimited)",
+          "productsV2.addons (comparisonId csp-annual/rutoken-lite/rutoken-ecp3/rutoken-ecp3-nfc)"
+        ],
+        "capabilityInputs": [
+          {
+            "key": "personalAccount",
+            "field": "functionalityV2.user.personalAccount",
+            "current": {
+              "status": "available",
+              "description": "Заявки на выпуск и продление, просмотр сертификатов и сроков, самостоятельная заявка на отзыв с дальнейшей обработкой УЦ.",
+              "comparisonNote": "Заявки на выпуск и продление, сертификаты, заявление на отзыв.",
+              "checkedAt": "2026-11-02",
+              "sources": [
+                {
+                  "href": "https://saby.ru/help/ep/kep/order",
+                  "label": "Официальная документация ↗"
+                },
+                {
+                  "href": "https://saby.ru/help/ep/kep/del",
+                  "label": "Официальная документация ↗"
+                }
+              ],
+              "scope": "standard-client-without-corporate-solution"
+            }
+          },
+          {
+            "key": "remoteIssuance",
+            "field": "functionalityV2.user.remoteIssuance",
+            "current": {
+              "status": "conditional",
+              "description": "По биометрии либо действующей КЭП, в том числе другого УЦ. После идентификации заявку проверяет сотрудник УЦ.",
+              "comparisonNote": "По биометрии либо действующей КЭП, в том числе другого УЦ. После идентификации заявку проверяет сотрудник УЦ.",
+              "sources": [
+                {
+                  "href": "https://saby.ru/help/ep/kep/order/biometr",
+                  "label": "Получение КЭП ↗"
+                },
+                {
+                  "href": "https://saby.ru/help/ep/kep/order",
+                  "label": "Способы получения КЭП ↗"
+                }
+              ],
+              "checkedAt": "2026-11-02"
+            }
+          },
+          {
+            "key": "remoteRenewal",
+            "field": "functionalityV2.user.remoteRenewal",
+            "current": {
+              "status": "conditional",
+              "description": "До окончания действия КЭП; в Saby или на сайте УЦ. Мобильная КЭП — через приложение.",
+              "comparisonNote": "До окончания действия КЭП; в Saby или на сайте УЦ. Мобильная КЭП — через приложение.",
+              "sources": [
+                {
+                  "href": "https://saby.ru/help/ep/kep/prolong",
+                  "label": "Продление КЭП ↗"
+                }
+              ],
+              "checkedAt": "2026-11-02"
+            }
+          },
+          {
+            "key": "mobileWithoutToken",
+            "field": "functionalityV2.user.mobileWithoutToken",
+            "current": {
+              "description": "Для сотрудников: ключ в смартфоне, выпущенная на телефон КЭП используется в Saby.",
+              "comparisonNote": "Для сотрудников: ключ в смартфоне, выпущенная на телефон КЭП используется в Saby.",
+              "checkedAt": "2026-11-02",
+              "sources": [
+                {
+                  "href": "https://saby.ru/help/ep/mep",
+                  "label": "Официальная документация ↗"
+                }
+              ],
+              "status": "conditional",
+              "solutionName": "Saby"
+            }
+          },
+          {
+            "key": "nfc",
+            "field": "functionalityV2.user.nfc",
+            "current": {
+              "description": "Подключение имеющейся подписи к телефону; для руководителей и ИП — основной мобильный вариант.",
+              "comparisonNote": "Подключение имеющейся подписи к телефону; для руководителей и ИП — основной мобильный вариант.",
+              "checkedAt": "2026-11-02",
+              "sources": [
+                {
+                  "href": "https://saby.ru/help/ep/mep/nfc",
+                  "label": "Официальная документация ↗"
+                },
+                {
+                  "href": "https://saby.ru/help/ep/mep",
+                  "label": "Официальная документация ↗"
+                }
+              ],
+              "status": "conditional",
+              "solutionName": "Saby + Рутокен NFC"
+            }
+          },
+          {
+            "key": "certificateManagement",
+            "field": "functionalityV2.organization.certificateManagement",
+            "current": {
+              "status": "available",
+              "solutionName": "Корпоративный УЦ Saby",
+              "description": "Выпуск, продление и отзыв КЭП и НЭП через администраторов организации на инфраструктуре УЦ Тензора.",
+              "comparisonNote": "Выпуск, продление и отзыв ЭП через администраторов.",
+              "checkedAt": "2026-11-02",
+              "sources": [
+                {
+                  "href": "https://saby.ru/help/ep/kuc",
+                  "label": "Официальная документация ↗"
+                }
+              ]
+            }
+          },
+          {
+            "key": "apiIntegrations",
+            "field": "functionalityV2.organization.apiIntegrations",
+            "current": {
+              "status": "available",
+              "solutionName": "API SabyTrust и МЧД",
+              "description": "API SabyTrust формирует заявки на КЭП и требует тарифа «Корпоративный УЦ». Регистрация, получение и отзыв МЧД доступны отдельными методами API ЭДО; условия SabyTrust не переносятся автоматически на эти методы.",
+              "comparisonNote": "SabyTrust — заявки на КЭП; операции с МЧД — отдельные методы API.",
+              "checkedAt": "2026-11-02",
+              "sources": [
+                {
+                  "href": "https://saby.ru/help/integration/api/trust",
+                  "label": "Официальная документация ↗"
+                },
+                {
+                  "href": "https://saby.ru/help/integration/api/powers",
+                  "label": "Официальная документация ↗"
+                }
+              ]
+            }
+          },
+          {
+            "key": "mchd",
+            "field": "functionalityV2.organization.mchd",
+            "current": {
+              "status": "available",
+              "solutionName": "Saby МЧД",
+              "description": "Создание, регистрация, проверка, передоверие, отзыв и реестр МЧД.",
+              "comparisonNote": "Создание, регистрация, проверка, передоверие и отзыв МЧД.",
+              "checkedAt": "2026-11-02",
+              "sources": [
+                {
+                  "href": "https://saby.ru/help/ep/mchd",
+                  "label": "Официальная документация ↗"
+                },
+                {
+                  "href": "https://saby.ru/edo/mchd",
+                  "label": "Официальная документация ↗"
+                }
+              ]
+            }
+          }
+        ],
+        "externalRecheckOwner": "osnovanie-saby",
+        "status": "Наследование проверено по модели; новую фактуру и актуальность цены принять только из итогового отчёта соответствующей группы"
+      },
+      {
+        "player": "taxcom",
+        "name": "Такском",
+        "profileAsOf": "2026-12-02",
+        "priceInputs": [
+          "productsV2.baseOffers (comparisonId kep-leader/kep-employee/kep-person; baseTariffId initial)",
+          "productsV2.otherOffers (comparisonId mchd + mchd-1/mchd-5/mchd-unlimited)",
+          "productsV2.addons (comparisonId csp-annual/rutoken-lite/rutoken-ecp3/rutoken-ecp3-nfc)"
+        ],
+        "capabilityInputs": [
+          {
+            "key": "personalAccount",
+            "field": "functionalityV2.user.personalAccount",
+            "current": {
+              "status": "available",
+              "description": "Список действующих и истёкших сертификатов, предупреждения о сроках и переход к выпуску или перевыпуску через Мастер выпуска. Самостоятельный отзыв в обычном кабинете не подтверждён.",
+              "sources": [
+                {
+                  "href": "https://lk.taxcom.ru/Content/Instruct/5__aboncert_list_export__.htm",
+                  "label": "Официальная документация ↗"
+                },
+                {
+                  "href": "https://lk.taxcom.ru/Content/Instruct/2_1_1_4___priv_cert_________print.htm",
+                  "label": "Официальная документация ↗"
+                }
+              ],
+              "comparisonNote": "Сертификаты, сроки действия и переход к выпуску или перевыпуску.",
+              "checkedAt": "2026-11-02",
+              "scope": "standard-client-without-corporate-solution"
+            }
+          },
+          {
+            "key": "remoteIssuance",
+            "field": "functionalityV2.user.remoteIssuance",
+            "current": {
+              "status": "unconfirmed",
+              "description": "Дистанционный выпуск новой КЭП не установлен; подтверждён онлайн-перевыпуск.",
+              "comparisonNote": "Дистанционный выпуск новой КЭП не установлен; подтверждён онлайн-перевыпуск.",
+              "sources": [
+                {
+                  "href": "https://taxcom.ru/centr/obn-el-pdps/",
+                  "label": "Получение КЭП ↗"
+                }
+              ],
+              "checkedAt": "2026-11-02"
+            }
+          },
+          {
+            "key": "remoteRenewal",
+            "field": "functionalityV2.user.remoteRenewal",
+            "current": {
+              "status": "conditional",
+              "description": "Через Мастер выпуска; для описанного сценария отчётности — при неизменных реквизитах.",
+              "comparisonNote": "Через Мастер выпуска; для описанного сценария отчётности — при неизменных реквизитах.",
+              "sources": [
+                {
+                  "href": "https://taxcom.ru/centr/obn-el-pdps/",
+                  "label": "Продление КЭП ↗"
+                }
+              ],
+              "checkedAt": "2026-11-02"
+            }
+          },
+          {
+            "key": "mobileWithoutToken",
+            "field": "functionalityV2.user.mobileWithoutToken",
+            "current": {
+              "description": "КЭП с ключом на смартфоне без токена не подтверждена. Такском-Ручка отдельно поддерживает КЭП с ключом на компьютере и облачную НЭП; это другие сценарии, не доказательство мобильной КЭП.",
+              "comparisonNote": "КЭП с ключом на смартфоне не подтверждена. КЭП на компьютере и облачная НЭП — другие сценарии.",
+              "checkedAt": "2026-11-02",
+              "sources": [
+                {
+                  "href": "https://taxcom.ru/support/mobilniy-fayler/",
+                  "label": "Официальная документация ↗"
+                },
+                {
+                  "href": "https://taxcom.ru/support/etoken/",
+                  "label": "Официальная документация ↗"
+                },
+                {
+                  "href": "https://taxcom.ru/upload/instructions/t-sign_rukovodstvo_polzovatelja_v1_2.pdf",
+                  "label": "Сценарии Такском-Ручки ↗"
+                }
+              ],
+              "status": "unconfirmed",
+              "solutionName": ""
+            }
+          },
+          {
+            "key": "nfc",
+            "field": "functionalityV2.user.nfc",
+            "current": {
+              "description": "Нужны NFC и ключ в формате ФКН; среди приложений Такскома подтверждён Файлер.",
+              "comparisonNote": "Нужны NFC и ключ в формате ФКН; среди приложений Такскома подтверждён Файлер.",
+              "checkedAt": "2026-11-02",
+              "sources": [
+                {
+                  "href": "https://taxcom.ru/support/etoken/",
+                  "label": "Официальная документация ↗"
+                }
+              ],
+              "status": "conditional",
+              "solutionName": "Такском-Файлер + Рутокен ЭЦП 3.0 NFC"
+            }
+          },
+          {
+            "key": "certificateManagement",
+            "field": "functionalityV2.organization.certificateManagement",
+            "current": {
+              "status": "available",
+              "solutionName": "ТУС",
+              "description": "Выпуск сотрудникам, учёт сертификатов, контроль сроков и отзыв. ТУС рекомендован компаниям от 50 сотрудников; обязательный минимум подключения не подтверждён.",
+              "sources": [
+                {
+                  "href": "https://taxcom.ru/centr/upravlenie-elektronnymi-podpisyami/",
+                  "label": "Официальная документация ↗"
+                },
+                {
+                  "href": "https://taxcom.ru/centr/korporativnye-resheniya-taxcom/",
+                  "label": "Официальная документация ↗"
+                }
+              ],
+              "comparisonNote": "Выпуск, учёт и отзыв ЭП; рекомендован компаниям от 50 сотрудников.",
+              "checkedAt": "2026-11-02"
+            }
+          },
+          {
+            "key": "apiIntegrations",
+            "field": "functionalityV2.organization.apiIntegrations",
+            "current": {
+              "status": "available",
+              "solutionName": "API УЦ",
+              "description": "Интеграция выпуска и управления ЭП с корпоративной системой. API УЦ рекомендован компаниям от 200 сотрудников с кастомизированной учётной системой; обязательный минимум подключения не установлен.",
+              "sources": [
+                {
+                  "href": "https://taxcom.ru/centr/korporativnye-resheniya-taxcom/",
+                  "label": "Официальная документация ↗"
+                }
+              ],
+              "comparisonNote": "Интеграция с корпоративной системой; рекомендован компаниям от 200 сотрудников.",
+              "checkedAt": "2026-11-02"
+            }
+          },
+          {
+            "key": "mchd",
+            "field": "functionalityV2.organization.mchd",
+            "current": {
+              "status": "available",
+              "solutionName": "Управление доверенностями",
+              "description": "Создание, подписание, регистрация, отзыв и хранение МЧД, контроль сроков и статусов.",
+              "sources": [
+                {
+                  "href": "https://taxcom.ru/baza-znaniy/elektronnaya-podpis/video/takskom-upravlenie-doverennostyami/",
+                  "label": "Официальная документация ↗"
+                }
+              ],
+              "comparisonNote": "Создание, регистрация, отзыв и контроль статусов МЧД.",
+              "checkedAt": "2026-11-02"
+            }
+          }
+        ],
+        "externalRecheckOwner": "taxcom-astral",
+        "status": "Наследование проверено по модели; новую фактуру и актуальность цены принять только из итогового отчёта соответствующей группы"
+      },
+      {
+        "player": "astral",
+        "name": "Калуга Астрал",
+        "profileAsOf": null,
+        "priceInputs": [
+          "productsV2.baseOffers (comparisonId kep-leader/kep-employee/kep-person; baseTariffId initial)",
+          "productsV2.otherOffers (comparisonId mchd + mchd-1/mchd-5/mchd-unlimited)",
+          "productsV2.addons (comparisonId csp-annual/rutoken-lite/rutoken-ecp3/rutoken-ecp3-nfc)"
+        ],
+        "capabilityInputs": [
+          {
+            "key": "personalAccount",
+            "field": "functionalityV2.user.personalAccount",
+            "current": {
+              "status": "available",
+              "description": "Обычный кабинет Астрал Подписи: оформление заявления, получение, установка и проверка сертификата, онлайн-продление при выполнении условий. Для отзыва инструкция предусматривает заявление в обслуживающую организацию или по электронной почте. Функции администратора КЦР сюда не относятся.",
+              "sources": [
+                {
+                  "href": "https://astral.ru/help/astral-podpis/",
+                  "label": "Личный кабинет Астрал Подписи ↗"
+                },
+                {
+                  "href": "https://astral.ru/products/astral-et/",
+                  "label": "Онлайн-выпуск и продление ↗"
+                }
+              ],
+              "comparisonNote": "Заявление, получение и проверка сертификата; онлайн-продление с условиями.",
+              "checkedAt": "2026-11-02",
+              "scope": "standard-client-without-corporate-solution"
+            }
+          },
+          {
+            "key": "remoteIssuance",
+            "field": "functionalityV2.user.remoteIssuance",
+            "current": {
+              "status": "conditional",
+              "description": "При действующей КЭП либо КЭП Госключа; заявление оформляется в Астрал Подписи.",
+              "comparisonNote": "При действующей КЭП либо КЭП Госключа; заявление оформляется в Астрал Подписи.",
+              "sources": [
+                {
+                  "href": "https://astral.ru/products/astral-et/",
+                  "label": "Получение КЭП ↗"
+                }
+              ],
+              "checkedAt": "2026-11-02"
+            }
+          },
+          {
+            "key": "remoteRenewal",
+            "field": "functionalityV2.user.remoteRenewal",
+            "current": {
+              "status": "conditional",
+              "description": "Онлайн с действующей КЭП либо КЭП Госключа.",
+              "comparisonNote": "Онлайн с действующей КЭП либо КЭП Госключа.",
+              "sources": [
+                {
+                  "href": "https://astral.ru/products/astral-et/",
+                  "label": "Продление КЭП ↗"
+                }
+              ],
+              "checkedAt": "2026-11-02"
+            }
+          },
+          {
+            "key": "mobileWithoutToken",
+            "field": "functionalityV2.user.mobileWithoutToken",
+            "current": {
+              "description": "КЭП без токена не установлена; мобильная УНЭП — отдельный сценарий.",
+              "comparisonNote": "КЭП без токена не установлена; мобильная УНЭП — отдельный сценарий.",
+              "checkedAt": "2026-11-02",
+              "sources": [
+                {
+                  "href": "https://platform.astral.ru/news",
+                  "label": "Официальная документация ↗"
+                }
+              ],
+              "status": "unconfirmed",
+              "solutionName": ""
+            }
+          },
+          {
+            "key": "nfc",
+            "field": "functionalityV2.user.nfc",
+            "current": {
+              "description": "Носитель продаётся; приложение и сценарий мобильного подписания КЭП Астрала не установлены.",
+              "comparisonNote": "Носитель продаётся; приложение и сценарий мобильного подписания КЭП Астрала не установлены.",
+              "checkedAt": "2026-11-02",
+              "sources": [
+                {
+                  "href": "https://astral.ru/products/rutoken-etsp-3-0/",
+                  "label": "Официальная документация ↗"
+                }
+              ],
+              "status": "unconfirmed",
+              "solutionName": "Рутокен ЭЦП 3.0 NFC"
+            }
+          },
+          {
+            "key": "certificateManagement",
+            "field": "functionalityV2.organization.certificateManagement",
+            "current": {
+              "status": "available",
+              "solutionName": "Корпоративный центр регистрации (КЦР)",
+              "description": "Выпуск КЭП и НЭП внутри компании, единый учёт, контроль сроков и отзыв сертификатов через КЦР.",
+              "sources": [
+                {
+                  "href": "https://astral.ru/products/kcr/",
+                  "label": "Официальная документация ↗"
+                }
+              ],
+              "comparisonNote": "Выпуск внутри компании, учёт, сроки и отзыв сертификатов.",
+              "checkedAt": "2026-11-02"
+            }
+          },
+          {
+            "key": "apiIntegrations",
+            "field": "functionalityV2.organization.apiIntegrations",
+            "current": {
+              "status": "available",
+              "solutionName": "API Астрал.Платформы",
+              "description": "API Астрал.Платформы для заявок на УКЭП и интеграции подписания. Подтверждена блокировка сертификата; полный набор методов требует документации. Операции с МЧД доступны через отдельный API.",
+              "sources": [
+                {
+                  "href": "https://platform.astral.ru/service/signingDocuments",
+                  "label": "Официальная документация ↗"
+                },
+                {
+                  "href": "https://platform.astral.ru/service/dov",
+                  "label": "Официальная документация ↗"
+                }
+              ],
+              "comparisonNote": "Заявки на УКЭП и интеграция подписания; отдельный API МЧД.",
+              "checkedAt": "2026-11-02"
+            }
+          },
+          {
+            "key": "mchd",
+            "field": "functionalityV2.organization.mchd",
+            "current": {
+              "status": "available",
+              "solutionName": "Астрал Доверенность",
+              "description": "Создание, подписание, регистрация и отзыв МЧД, контроль сроков и статусов, выбор полномочий. Автоматическая проверка полномочий подписанта отдельно подтверждена для API, но не для этого веб-интерфейса.",
+              "sources": [
+                {
+                  "href": "https://astral.ru/products/astral-doverennost/",
+                  "label": "Официальная документация ↗"
+                }
+              ],
+              "comparisonNote": "Создание, регистрация и отзыв МЧД; сроки, статусы и выбор полномочий.",
+              "checkedAt": "2026-11-02"
+            }
+          }
+        ],
+        "externalRecheckOwner": "taxcom-astral",
+        "status": "Наследование проверено по модели; новую фактуру и актуальность цены принять только из итогового отчёта соответствующей группы"
+      }
+    ],
+    "matrix": [
+      {
+        "group": "Базовые КЭП",
+        "analysisCurrent": "По показанным ценам КЭП сотрудника у Контура находится на верхней границе, на уровне Тензора. Для руководителя и ИП Контур ниже Основания, но выше Такскома и Астрала. По КЭП физлица Контур находится в средней части диапазона. Состав комплекта, срок и регион учитываются отдельно.",
+        "analysisDecision": "Сохранить при неизменных согласованных суммах; после любого изменения профиля проверить заново. Арифметический маркер не доказывает равный состав.",
+        "rows": [
+          {
+            "key": "kep-leader",
+            "cells": {
+              "kontur": {
+                "price": 4000,
+                "priceDisplay": "4 000 ₽",
+                "source": {
+                  "label": "КЭП для руководителей и ИП ↗",
+                  "href": "https://ca.kontur.ru/certificate/fns"
+                },
+                "checkedAt": "22.10.2026",
+                "region": null,
+                "regionStatus": "unspecified",
+                "term": "15 месяцев",
+                "priceInfo": {
+                  "text": "Регион цены не указан.",
+                  "source": {
+                    "label": "Тарифы Контура ↗",
+                    "href": "https://ca.kontur.ru/certificate/fns"
+                  }
+                },
+                "excludePriceDelta": false
+              },
+              "osnovanie": {
+                "price": 4200,
+                "priceDisplay": "4 200 ₽",
+                "source": {
+                  "label": "Тарифы Основания ↗",
+                  "href": "https://api.uc-osnovanie.ru/api/tariffs"
+                },
+                "checkedAt": "30.10.2026",
+                "region": null,
+                "regionStatus": "unspecified",
+                "priceInfo": {
+                  "text": "Регион цены не указан.",
+                  "source": {
+                    "label": "Тарифы Основания ↗",
+                    "href": "https://api.uc-osnovanie.ru/api/tariffs"
+                  }
+                },
+                "excludePriceDelta": false
+              },
+              "tenzor": {
+                "price": 4000,
+                "priceDisplay": "4 000 ₽",
+                "source": {
+                  "label": "Тарифы Тензора ↗",
+                  "href": "https://tensor.ru/uc/tariffs"
+                },
+                "checkedAt": "30.10.2026",
+                "region": "Москва и Московская область",
+                "regionStatus": "moscow_mo",
+                "priceInfo": {
+                  "text": "Цена для Москвы и Московской области.",
+                  "source": {
+                    "label": "Тарифы Тензора ↗",
+                    "href": "https://tensor.ru/uc/tariffs"
+                  }
+                },
+                "excludePriceDelta": false
+              },
+              "taxcom": {
+                "price": 3950,
+                "priceDisplay": "3 950 ₽",
+                "source": {
+                  "label": "Прайс Такскома для Москвы и МО · действует с 02.11.2026 ↗",
+                  "href": "https://taxcom.ru/upload/price/price_77.pdf"
+                },
+                "checkedAt": "01.12.2026",
+                "region": "Москва и Московская область",
+                "regionStatus": "moscow_mo",
+                "excludePriceDelta": false
+              },
+              "astral": {
+                "price": 2400,
+                "priceDisplay": "2 400 ₽",
+                "source": {
+                  "label": "КЭП ФНС в Астрале ↗",
+                  "href": "https://astral.ru/products/kep-v-fns/"
+                },
+                "checkedAt": "октябрь 2026",
+                "region": null,
+                "regionStatus": "unspecified",
+                "priceInfo": {
+                  "text": "Регион цены не указан.",
+                  "source": {
+                    "label": "КЭП ФНС в Астрале ↗",
+                    "href": "https://astral.ru/products/kep-v-fns/"
+                  }
+                },
+                "excludePriceDelta": false
+              }
+            }
+          },
+          {
+            "key": "kep-employee",
+            "cells": {
+              "kontur": {
+                "price": 4000,
+                "priceDisplay": "4 000 ₽",
+                "source": {
+                  "label": "КЭП для сотрудников ↗",
+                  "href": "https://ca.kontur.ru/certificate/employees"
+                },
+                "checkedAt": "22.10.2026",
+                "region": null,
+                "regionStatus": "unspecified",
+                "term": "12 месяцев",
+                "priceInfo": {
+                  "text": "Регион цены не указан.",
+                  "source": {
+                    "label": "Тарифы Контура ↗",
+                    "href": "https://ca.kontur.ru/certificate/employees"
+                  }
+                },
+                "excludePriceDelta": false
+              },
+              "osnovanie": {
+                "price": 3200,
+                "priceDisplay": "3 200 ₽",
+                "source": {
+                  "label": "Тарифы Основания ↗",
+                  "href": "https://api.uc-osnovanie.ru/api/tariffs"
+                },
+                "checkedAt": "30.10.2026",
+                "region": null,
+                "regionStatus": "unspecified",
+                "priceInfo": {
+                  "text": "Регион цены не указан.",
+                  "source": {
+                    "label": "Тарифы Основания ↗",
+                    "href": "https://api.uc-osnovanie.ru/api/tariffs"
+                  }
+                },
+                "excludePriceDelta": false
+              },
+              "tenzor": {
+                "price": 4000,
+                "priceDisplay": "4 000 ₽",
+                "source": {
+                  "label": "Тарифы Тензора ↗",
+                  "href": "https://tensor.ru/uc/tariffs"
+                },
+                "checkedAt": "30.10.2026",
+                "region": "Москва и Московская область",
+                "regionStatus": "moscow_mo",
+                "priceInfo": {
+                  "text": "Цена для Москвы и Московской области.",
+                  "source": {
+                    "label": "Тарифы Тензора ↗",
+                    "href": "https://tensor.ru/uc/tariffs"
+                  }
+                },
+                "excludePriceDelta": false
+              },
+              "taxcom": {
+                "price": 3000,
+                "priceDisplay": "3 000 ₽",
+                "source": {
+                  "label": "Прайс Такскома для Москвы и МО · действует с 02.11.2026 ↗",
+                  "href": "https://taxcom.ru/upload/price/price_77.pdf"
+                },
+                "checkedAt": "01.12.2026",
+                "region": "Москва и Московская область",
+                "regionStatus": "moscow_mo",
+                "excludePriceDelta": false
+              },
+              "astral": {
+                "price": 2900,
+                "priceDisplay": "2 900 ₽",
+                "source": {
+                  "label": "Тарифы Астрала ↗",
+                  "href": "https://astral.ru/products/astral-et/"
+                },
+                "checkedAt": "01.12.2026",
+                "region": null,
+                "regionStatus": "unspecified",
+                "priceInfo": {
+                  "text": "2 900 ₽ — цена карточки тарифа «Базис». В общем подборщике на этой странице КЭП физлица указана от 3 600 ₽ в год. Итоговая стоимость зависит от выбранного предложения. Регион цены не указан.",
+                  "source": {
+                    "label": "Тарифы Астрала ↗",
+                    "href": "https://astral.ru/products/astral-et/"
+                  }
+                },
+                "excludePriceDelta": false
+              }
+            }
+          },
+          {
+            "key": "kep-person",
+            "cells": {
+              "kontur": {
+                "price": 2400,
+                "priceDisplay": "2 400 ₽",
+                "source": {
+                  "label": "КЭП для физлиц ↗",
+                  "href": "https://ca.kontur.ru/certificate/private"
+                },
+                "checkedAt": "22.10.2026",
+                "region": null,
+                "regionStatus": "unspecified",
+                "term": "12 месяцев",
+                "priceInfo": {
+                  "text": "Регион цены не указан.",
+                  "source": {
+                    "label": "Тарифы Контура ↗",
+                    "href": "https://ca.kontur.ru/certificate/private"
+                  }
+                },
+                "excludePriceDelta": false
+              },
+              "osnovanie": {
+                "price": 2550,
+                "priceDisplay": "2 550 ₽",
+                "source": {
+                  "label": "Тарифы Основания ↗",
+                  "href": "https://api.uc-osnovanie.ru/api/tariffs"
+                },
+                "checkedAt": "30.10.2026",
+                "region": null,
+                "regionStatus": "unspecified",
+                "priceInfo": {
+                  "text": "Регион цены не указан.",
+                  "source": {
+                    "label": "Тарифы Основания ↗",
+                    "href": "https://api.uc-osnovanie.ru/api/tariffs"
+                  }
+                },
+                "excludePriceDelta": false
+              },
+              "tenzor": {
+                "price": 2000,
+                "priceDisplay": "2 000 ₽",
+                "source": {
+                  "label": "Тарифы Тензора ↗",
+                  "href": "https://tensor.ru/uc/tariffs"
+                },
+                "checkedAt": "30.10.2026",
+                "region": "Москва и Московская область",
+                "regionStatus": "moscow_mo",
+                "priceInfo": {
+                  "text": "Цена для Москвы и Московской области.",
+                  "source": {
+                    "label": "Тарифы Тензора ↗",
+                    "href": "https://tensor.ru/uc/tariffs"
+                  }
+                },
+                "excludePriceDelta": false
+              },
+              "taxcom": {
+                "price": 2000,
+                "priceDisplay": "2 000 ₽",
+                "source": {
+                  "label": "Прайс Такскома для Москвы и МО · действует с 02.11.2026 ↗",
+                  "href": "https://taxcom.ru/upload/price/price_77.pdf"
+                },
+                "checkedAt": "01.12.2026",
+                "region": "Москва и Московская область",
+                "regionStatus": "moscow_mo",
+                "excludePriceDelta": false
+              },
+              "astral": {
+                "price": 2900,
+                "priceDisplay": "2 900 ₽",
+                "source": {
+                  "label": "Тарифы Астрала ↗",
+                  "href": "https://astral.ru/products/astral-et/"
+                },
+                "checkedAt": "01.12.2026",
+                "region": null,
+                "regionStatus": "unspecified",
+                "priceInfo": {
+                  "text": "2 900 ₽ — цена карточки тарифа «Базис». В общем подборщике на этой странице КЭП физлица указана от 3 600 ₽ в год. Итоговая стоимость зависит от выбранного предложения. Регион цены не указан.",
+                  "source": {
+                    "label": "Тарифы Астрала ↗",
+                    "href": "https://astral.ru/products/astral-et/"
+                  }
+                },
+                "excludePriceDelta": false
+              }
+            }
+          }
+        ]
+      },
+      {
+        "group": "МЧД",
+        "analysisCurrent": "Контур дороже Тензора во всех трёх категориях, но дешевле Такскома по пакету 5 МЧД и безлимиту. Минимально заявленная цена безлимита Астрала — 44 000 ₽, на 5 851 ₽ ниже Контура. У Основания указана региональная цена заполнения МЧД. Сроки лицензий и состав операций могут различаться; разница цен не означает одинаковый состав услуги.",
+        "analysisDecision": "Сохранить при неизменных согласованных суммах; после любого изменения профиля проверить заново. Арифметический маркер не доказывает равный состав.",
+        "rows": [
+          {
+            "key": "mchd-1",
+            "cells": {
+              "kontur": {
+                "price": 1566,
+                "priceDisplay": "1 566 ₽",
+                "source": {
+                  "label": "Тарифы Контур.Доверенности ↗",
+                  "href": "https://kontur.ru/mchd/price"
+                },
+                "checkedAt": "22.10.2026",
+                "region": null,
+                "regionStatus": "unspecified",
+                "priceInfo": {
+                  "text": "Цена онлайн-тарифа. Регион не указан. Доступна только онлайн-оплата.",
+                  "source": {
+                    "label": "Тарифы сервиса ↗",
+                    "href": "https://kontur.ru/mchd/price"
+                  }
+                },
+                "excludePriceDelta": false
+              },
+              "osnovanie": {
+                "price": 735,
+                "priceDisplay": "735 ₽",
+                "source": {
+                  "label": "Прайс Иркутского филиала УЦ «Основание» ↗",
+                  "href": "https://ed2inteh.ru/services/e-sign/"
+                },
+                "checkedAt": "30.10.2026",
+                "region": "Иркутский филиал",
+                "regionStatus": "regional",
+                "excludePriceDelta": true
+              },
+              "tenzor": {
+                "price": 1100,
+                "priceDisplay": "1 100 ₽",
+                "source": {
+                  "label": "Тарифы Saby ↗",
+                  "href": "https://saby.ru/tariffs/info"
+                },
+                "checkedAt": "30.10.2026",
+                "region": null,
+                "regionStatus": "unspecified",
+                "priceInfo": {
+                  "text": "Регион цены не указан.",
+                  "source": {
+                    "label": "Тарифы Saby ↗",
+                    "href": "https://saby.ru/tariffs/info"
+                  }
+                },
+                "excludePriceDelta": false
+              },
+              "taxcom": {
+                "price": 1500,
+                "priceDisplay": "1 500 ₽",
+                "source": {
+                  "label": "Прайс Такскома для Москвы и МО · действует с 02.11.2026 ↗",
+                  "href": "https://taxcom.ru/upload/price/price_77.pdf"
+                },
+                "checkedAt": "30.10.2026",
+                "region": "Москва и Московская область",
+                "regionStatus": "moscow_mo",
+                "excludePriceDelta": false
+              },
+              "astral": {
+                "price": 1690,
+                "priceDisplay": "1 690 ₽",
+                "source": {
+                  "label": "Тарифы МЧД Астрала ↗",
+                  "href": "https://astral.ru/products/astral-doverennost/"
+                },
+                "checkedAt": "30.10.2026",
+                "region": "Москва",
+                "regionStatus": "moscow",
+                "priceInfo": {
+                  "text": "Цена для Москвы.",
+                  "source": {
+                    "label": "Тарифы МЧД Астрала ↗",
+                    "href": "https://astral.ru/products/astral-doverennost/"
+                  }
+                },
+                "excludePriceDelta": false
+              }
+            }
+          },
+          {
+            "key": "mchd-5",
+            "cells": {
+              "kontur": {
+                "price": 4698,
+                "priceDisplay": "4 698 ₽",
+                "source": {
+                  "label": "Тарифы Контур.Доверенности ↗",
+                  "href": "https://kontur.ru/mchd/price"
+                },
+                "checkedAt": "22.10.2026",
+                "region": null,
+                "regionStatus": "unspecified",
+                "priceInfo": {
+                  "text": "Цена онлайн-тарифа. Регион не указан.",
+                  "source": {
+                    "label": "Тарифы сервиса ↗",
+                    "href": "https://kontur.ru/mchd/price"
+                  }
+                },
+                "excludePriceDelta": false
+              },
+              "osnovanie": {},
+              "tenzor": {
+                "price": 3800,
+                "priceDisplay": "3 800 ₽",
+                "source": {
+                  "label": "Тарифы Saby ↗",
+                  "href": "https://saby.ru/tariffs/info"
+                },
+                "checkedAt": "30.10.2026",
+                "region": null,
+                "regionStatus": "unspecified",
+                "priceInfo": {
+                  "text": "Регион цены не указан.",
+                  "source": {
+                    "label": "Тарифы Saby ↗",
+                    "href": "https://saby.ru/tariffs/info"
+                  }
+                },
+                "excludePriceDelta": false
+              },
+              "taxcom": {
+                "price": 5000,
+                "priceDisplay": "5 000 ₽",
+                "source": {
+                  "label": "Прайс Такскома для Москвы и МО · действует с 02.11.2026 ↗",
+                  "href": "https://taxcom.ru/upload/price/price_77.pdf"
+                },
+                "checkedAt": "30.10.2026",
+                "region": "Москва и Московская область",
+                "regionStatus": "moscow_mo",
+                "excludePriceDelta": false
+              },
+              "astral": {
+                "price": 4000,
+                "priceDisplay": "4 000 ₽",
+                "source": {
+                  "label": "Тарифы МЧД Астрала ↗",
+                  "href": "https://astral.ru/products/astral-doverennost/"
+                },
+                "checkedAt": "30.10.2026",
+                "region": "Москва",
+                "regionStatus": "moscow",
+                "term": "1 год",
+                "priceInfo": {
+                  "text": "Цена для Москвы.",
+                  "source": {
+                    "label": "Тарифы МЧД Астрала ↗",
+                    "href": "https://astral.ru/products/astral-doverennost/"
+                  }
+                },
+                "excludePriceDelta": false
+              }
+            }
+          },
+          {
+            "key": "mchd-unlimited",
+            "cells": {
+              "kontur": {
+                "price": 49851,
+                "priceDisplay": "49 851 ₽",
+                "source": {
+                  "label": "Тарифы Контур.Доверенности ↗",
+                  "href": "https://kontur.ru/mchd/price"
+                },
+                "checkedAt": "22.10.2026",
+                "region": null,
+                "regionStatus": "unspecified",
+                "priceInfo": {
+                  "text": "Цена онлайн-тарифа. Регион не указан.",
+                  "source": {
+                    "label": "Тарифы сервиса ↗",
+                    "href": "https://kontur.ru/mchd/price"
+                  }
+                },
+                "excludePriceDelta": false
+              },
+              "osnovanie": {},
+              "tenzor": {
+                "price": 45000,
+                "priceDisplay": "45 000 ₽",
+                "source": {
+                  "label": "Тарифы Saby ↗",
+                  "href": "https://saby.ru/tariffs/info"
+                },
+                "checkedAt": "30.10.2026",
+                "region": null,
+                "regionStatus": "unspecified",
+                "priceInfo": {
+                  "text": "Регион цены не указан.",
+                  "source": {
+                    "label": "Тарифы Saby ↗",
+                    "href": "https://saby.ru/tariffs/info"
+                  }
+                },
+                "excludePriceDelta": false
+              },
+              "taxcom": {
+                "price": 85000,
+                "priceDisplay": "85 000 ₽",
+                "source": {
+                  "label": "Прайс Такскома для Москвы и МО · действует с 02.11.2026 ↗",
+                  "href": "https://taxcom.ru/upload/price/price_77.pdf"
+                },
+                "checkedAt": "30.10.2026",
+                "region": "Москва и Московская область",
+                "regionStatus": "moscow_mo",
+                "excludePriceDelta": false
+              },
+              "astral": {
+                "price": 44000,
+                "priceDisplay": "44 000 ₽",
+                "source": {
+                  "label": "Тарифы МЧД Астрала ↗",
+                  "href": "https://astral.ru/products/astral-doverennost/"
+                },
+                "checkedAt": "30.10.2026",
+                "region": "Москва",
+                "regionStatus": "moscow",
+                "term": "1 год",
+                "priceInfo": {
+                  "text": "Цена для Москвы.",
+                  "source": {
+                    "label": "Тарифы МЧД Астрала ↗",
+                    "href": "https://astral.ru/products/astral-doverennost/"
+                  }
+                },
+                "excludePriceDelta": false
+              }
+            }
+          }
+        ]
+      },
+      {
+        "group": "СКЗИ и носители",
+        "analysisCurrent": "Годовая лицензия КриптоПро CSP у Контура стоит столько же, сколько у Основания, Тензора и Такскома, и на 650 ₽ дешевле Астрала. По Рутокен Lite Контур находится в средней части диапазона: дороже Тензора и Такскома, но дешевле Основания и Астрала. Опубликованная цена Рутокен ЭЦП 3.0 у Контура ниже остальных представленных УЦ. По NFC-носителю Контур находится на уровне Тензора и Такскома. Разница относится к опубликованным ценам; регион, версия и модификация носителя могут различаться.",
+        "analysisDecision": "Сохранить при неизменных согласованных суммах; после любого изменения профиля проверить заново. Арифметический маркер не доказывает равный состав.",
+        "rows": [
+          {
+            "key": "csp-annual",
+            "cells": {
+              "kontur": {
+                "price": 1850,
+                "priceDisplay": "1 850 ₽",
+                "source": {
+                  "label": "Прайс-лист АО «ПФ „СКБ Контур“», действует с 25.09.2026",
+                  "href": "https://ca.kontur.ru/Files/userfiles/file/instruction/kontur_price.pdf"
+                },
+                "checkedAt": "11.11.2026",
+                "region": null,
+                "regionStatus": "unspecified",
+                "priceInfo": {
+                  "text": "Для отдельных лицензий CSP, Рутокен ЭЦП 3.0 и NFC отдельная цена Москвы и МО в прайсе не выделена. Наличие и возможность покупки уточняются в сервисном центре.",
+                  "source": {
+                    "label": "Прайс УЦ ↗",
+                    "href": "https://ca.kontur.ru/Files/userfiles/file/instruction/kontur_price.pdf"
+                  }
+                },
+                "excludePriceDelta": false
+              },
+              "osnovanie": {
+                "price": 1850,
+                "priceDisplay": "1 850 ₽",
+                "source": {
+                  "label": "Тарифы Основания ↗",
+                  "href": "https://api.uc-osnovanie.ru/api/tariffs"
+                },
+                "checkedAt": "30.10.2026",
+                "region": null,
+                "regionStatus": "unspecified",
+                "priceInfo": {
+                  "text": "Регион цены не указан.",
+                  "source": {
+                    "label": "Тарифы Основания ↗",
+                    "href": "https://api.uc-osnovanie.ru/api/tariffs"
+                  }
+                },
+                "excludePriceDelta": false
+              },
+              "tenzor": {
+                "price": 1850,
+                "priceDisplay": "1 850 ₽",
+                "source": {
+                  "label": "Тарифы Тензора ↗",
+                  "href": "https://tensor.ru/uc/tariffs"
+                },
+                "checkedAt": "02.12.2026",
+                "region": "Москва и Московская область",
+                "regionStatus": "moscow_mo",
+                "priceInfo": {
+                  "text": "Цена для Москвы и Московской области.",
+                  "source": {
+                    "label": "Тарифы Тензора ↗",
+                    "href": "https://tensor.ru/uc/tariffs"
+                  }
+                },
+                "excludePriceDelta": false
+              },
+              "taxcom": {
+                "price": 1850,
+                "priceDisplay": "1 850 ₽",
+                "source": {
+                  "label": "Прайс Такскома для Москвы и МО · действует с 02.11.2026 ↗",
+                  "href": "https://taxcom.ru/upload/price/price_77.pdf"
+                },
+                "checkedAt": "30.10.2026",
+                "region": "Москва и Московская область",
+                "regionStatus": "moscow_mo",
+                "priceInfo": null,
+                "excludePriceDelta": false
+              },
+              "astral": {
+                "price": 2500,
+                "priceDisplay": "2 500 ₽",
+                "source": {
+                  "label": "Страница КриптоПро CSP 5.0 ↗",
+                  "href": "https://astral.ru/products/cryptopro/"
+                },
+                "checkedAt": "октябрь 2026",
+                "region": null,
+                "regionStatus": "unspecified",
+                "priceInfo": {
+                  "text": "Регион цены не указан.",
+                  "source": {
+                    "label": "Страница КриптоПро CSP 5.0 ↗",
+                    "href": "https://astral.ru/products/cryptopro/"
+                  }
+                },
+                "excludePriceDelta": false
+              }
+            }
+          },
+          {
+            "key": "rutoken-lite",
+            "cells": {
+              "kontur": {
+                "price": 2400,
+                "priceDisplay": "2 400 ₽",
+                "source": {
+                  "label": "Прайс-лист АО «ПФ „СКБ Контур“», действует с 25.09.2026",
+                  "href": "https://ca.kontur.ru/Files/userfiles/file/instruction/kontur_price.pdf"
+                },
+                "checkedAt": "11.11.2026",
+                "region": null,
+                "regionStatus": "unspecified",
+                "priceInfo": {
+                  "text": "Базовая цена с НДС по прайсу, действующему с 25.09.2026. Регион цены не указан.",
+                  "source": {
+                    "label": "Прайс УЦ ↗",
+                    "href": "https://ca.kontur.ru/Files/userfiles/file/instruction/kontur_price.pdf"
+                  }
+                },
+                "excludePriceDelta": false
+              },
+              "osnovanie": {
+                "price": 2550,
+                "priceDisplay": "2 550 ₽",
+                "source": {
+                  "label": "Тарифы Основания ↗",
+                  "href": "https://api.uc-osnovanie.ru/api/tariffs"
+                },
+                "checkedAt": "30.10.2026",
+                "region": null,
+                "regionStatus": "unspecified",
+                "priceInfo": {
+                  "text": "Регион цены не указан.",
+                  "source": {
+                    "label": "Тарифы Основания ↗",
+                    "href": "https://api.uc-osnovanie.ru/api/tariffs"
+                  }
+                },
+                "excludePriceDelta": false
+              },
+              "tenzor": {
+                "price": 2250,
+                "priceDisplay": "2 250 ₽",
+                "source": {
+                  "label": "Тарифы Тензора ↗",
+                  "href": "https://tensor.ru/uc/tariffs"
+                },
+                "checkedAt": "30.10.2026",
+                "region": "Москва и Московская область",
+                "regionStatus": "moscow_mo",
+                "priceInfo": {
+                  "text": "Цена для Москвы и Московской области.",
+                  "source": {
+                    "label": "Тарифы Тензора ↗",
+                    "href": "https://tensor.ru/uc/tariffs"
+                  }
+                },
+                "excludePriceDelta": false
+              },
+              "taxcom": {
+                "price": 2300,
+                "priceDisplay": "2 300 ₽",
+                "source": {
+                  "label": "Прайс Такскома для Москвы и МО · действует с 02.11.2026 ↗",
+                  "href": "https://taxcom.ru/upload/price/price_77.pdf"
+                },
+                "checkedAt": "30.10.2026",
+                "region": "Москва и Московская область",
+                "regionStatus": "moscow_mo",
+                "priceInfo": null,
+                "excludePriceDelta": false
+              },
+              "astral": {
+                "price": 2450,
+                "priceDisplay": "2 450 ₽",
+                "source": {
+                  "label": "Тарифы Астрала ↗",
+                  "href": "https://astral.ru/products/astral-et/"
+                },
+                "checkedAt": "02.12.2026",
+                "region": null,
+                "regionStatus": "unspecified",
+                "priceInfo": {
+                  "text": "Регион цены не указан.",
+                  "source": {
+                    "label": "Тарифы Астрала ↗",
+                    "href": "https://astral.ru/products/astral-et/"
+                  }
+                },
+                "excludePriceDelta": false
+              }
+            }
+          },
+          {
+            "key": "rutoken-ecp3",
+            "cells": {
+              "kontur": {
+                "price": 2950,
+                "priceDisplay": "2 950 ₽",
+                "source": {
+                  "label": "Прайс-лист АО «ПФ „СКБ Контур“», действует с 25.09.2026",
+                  "href": "https://ca.kontur.ru/Files/userfiles/file/instruction/kontur_price.pdf"
+                },
+                "checkedAt": "11.11.2026",
+                "region": null,
+                "regionStatus": "unspecified",
+                "priceInfo": {
+                  "text": "Для отдельных лицензий CSP, Рутокен ЭЦП 3.0 и NFC отдельная цена Москвы и МО в прайсе не выделена. Наличие и возможность покупки уточняются в сервисном центре.",
+                  "source": {
+                    "label": "Прайс УЦ ↗",
+                    "href": "https://ca.kontur.ru/Files/userfiles/file/instruction/kontur_price.pdf"
+                  }
+                },
+                "excludePriceDelta": false
+              },
+              "osnovanie": {
+                "price": 3400,
+                "priceDisplay": "3 400 ₽",
+                "source": {
+                  "label": "Тарифы Основания ↗",
+                  "href": "https://api.uc-osnovanie.ru/api/tariffs"
+                },
+                "checkedAt": "30.10.2026",
+                "region": null,
+                "regionStatus": "unspecified",
+                "priceInfo": {
+                  "text": "Регион цены не указан.",
+                  "source": {
+                    "label": "Тарифы Основания ↗",
+                    "href": "https://api.uc-osnovanie.ru/api/tariffs"
+                  }
+                },
+                "excludePriceDelta": false
+              },
+              "tenzor": {
+                "price": 3000,
+                "priceDisplay": "3 000 ₽",
+                "source": {
+                  "label": "Тарифы Тензора ↗",
+                  "href": "https://tensor.ru/uc/tariffs"
+                },
+                "checkedAt": "30.10.2026",
+                "region": "Москва и Московская область",
+                "regionStatus": "moscow_mo",
+                "priceInfo": {
+                  "text": "Цена для Москвы и Московской области.",
+                  "source": {
+                    "label": "Тарифы Тензора ↗",
+                    "href": "https://tensor.ru/uc/tariffs"
+                  }
+                },
+                "excludePriceDelta": false
+              },
+              "taxcom": {
+                "price": 3000,
+                "priceDisplay": "3 000 ₽",
+                "source": {
+                  "label": "Прайс Такскома для Москвы и МО · действует с 02.11.2026 ↗",
+                  "href": "https://taxcom.ru/upload/price/price_77.pdf"
+                },
+                "checkedAt": "30.10.2026",
+                "region": "Москва и Московская область",
+                "regionStatus": "moscow_mo",
+                "priceInfo": null,
+                "excludePriceDelta": false
+              },
+              "astral": {
+                "price": 3200,
+                "priceDisplay": "3 200 ₽",
+                "source": {
+                  "label": "Тарифы Астрала ↗",
+                  "href": "https://astral.ru/products/astral-et/"
+                },
+                "checkedAt": "октябрь 2026",
+                "region": null,
+                "regionStatus": "unspecified",
+                "priceInfo": {
+                  "text": "Регион цены не указан.",
+                  "source": {
+                    "label": "Тарифы Астрала ↗",
+                    "href": "https://astral.ru/products/astral-et/"
+                  }
+                },
+                "excludePriceDelta": false
+              }
+            }
+          },
+          {
+            "key": "rutoken-ecp3-nfc",
+            "cells": {
+              "kontur": {
+                "price": 3900,
+                "priceDisplay": "3 900 ₽",
+                "source": {
+                  "label": "Прайс-лист АО «ПФ „СКБ Контур“», действует с 25.09.2026",
+                  "href": "https://ca.kontur.ru/Files/userfiles/file/instruction/kontur_price.pdf"
+                },
+                "checkedAt": "11.11.2026",
+                "region": null,
+                "regionStatus": "unspecified",
+                "priceInfo": {
+                  "text": "Для отдельных лицензий CSP, Рутокен ЭЦП 3.0 и NFC отдельная цена Москвы и МО в прайсе не выделена. Наличие и возможность покупки уточняются в сервисном центре.",
+                  "source": {
+                    "label": "Прайс УЦ ↗",
+                    "href": "https://ca.kontur.ru/Files/userfiles/file/instruction/kontur_price.pdf"
+                  }
+                },
+                "excludePriceDelta": false
+              },
+              "osnovanie": {},
+              "tenzor": {
+                "price": 3900,
+                "priceDisplay": "3 900 ₽",
+                "source": {
+                  "label": "Тарифы Тензора ↗",
+                  "href": "https://tensor.ru/uc/tariffs"
+                },
+                "checkedAt": "30.10.2026",
+                "region": "Москва и Московская область",
+                "regionStatus": "moscow_mo",
+                "priceInfo": {
+                  "text": "Цена для Москвы и Московской области.",
+                  "source": {
+                    "label": "Тарифы Тензора ↗",
+                    "href": "https://tensor.ru/uc/tariffs"
+                  }
+                },
+                "excludePriceDelta": false
+              },
+              "taxcom": {
+                "price": 3900,
+                "priceDisplay": "3 900 ₽",
+                "source": {
+                  "label": "Прайс Такскома для Москвы и МО · действует с 02.11.2026 ↗",
+                  "href": "https://taxcom.ru/upload/price/price_77.pdf"
+                },
+                "checkedAt": "30.10.2026",
+                "region": "Москва и Московская область",
+                "regionStatus": "moscow_mo",
+                "priceInfo": null,
+                "excludePriceDelta": false
+              },
+              "astral": {
+                "price": 4000,
+                "priceDisplay": "4 000 ₽",
+                "source": {
+                  "label": "Страница Рутокен ЭЦП 3.0 ↗",
+                  "href": "https://astral.ru/products/rutoken-etsp-3-0/"
+                },
+                "checkedAt": "октябрь 2026",
+                "region": null,
+                "regionStatus": "unspecified",
+                "priceInfo": {
+                  "text": "Регион цены не указан.",
+                  "source": {
+                    "label": "Страница Рутокен ЭЦП 3.0 ↗",
+                    "href": "https://astral.ru/products/rutoken-etsp-3-0/"
+                  }
+                },
+                "excludePriceDelta": false
+              }
+            }
+          }
+        ]
+      }
+    ],
+    "limitations": [
+      "Все пять профилей должны быть согласованы прежде общей смены даты проверки сравнения.",
+      "Основание735₽ — заполнение по прайсу Иркутского филиала, цена Москвы/МО не подтверждена; excludePriceDelta=true; пакеты5 и безлимит — прочерки.",
+      "Контур и Основание: у основных публичных цен регион не указан. Saby КЭП и носители — Москва и МО, МЧД — без указанного региона. Такском — Москва и МО по прайсу77. Астрал КЭП/носители — неуказанный регион, МЧД — Москва; МО не считать автоматически подтверждённой.",
+      "Не заменять стартовую цену подпиской2.0, специализированным NFC, ценой продления или акцией. Не менять федеральность по отсутствию региона.",
+      "Астрал2900₽ «Базис» и от3600₽ в подборщике — разные опубликованные указания; не выбирать минимум молча и не снимать tooltip.",
+      "При правках других групп сначала профиль и source/checkedAt/region/term/includes, затем50ячеек, delta,3аналитических текста,8функциональных строк иcapabilityAnalysis; отдельного прайса сравнения нет.",
+      "Встроенная CSP1800₽ Контура не является отдельной годовой лицензией и не подставляется вcsp-annual1850₽.",
+      "Новые условияNFC Астрала/Такскома должны отражаться в их functionalityV2.nfc и наследуемой матрице лишь после согласования точного сценария."
+    ],
+    "automaticVerification": {
+      "priceCells": [
+        {
+          "row": "kep-leader",
+          "player": "kontur",
+          "expectedFromProfile": 4000,
+          "matrixPrice": 4000,
+          "passed": true
+        },
+        {
+          "row": "kep-leader",
+          "player": "osnovanie",
+          "expectedFromProfile": 4200,
+          "matrixPrice": 4200,
+          "passed": true
+        },
+        {
+          "row": "kep-leader",
+          "player": "tenzor",
+          "expectedFromProfile": 4000,
+          "matrixPrice": 4000,
+          "passed": true
+        },
+        {
+          "row": "kep-leader",
+          "player": "taxcom",
+          "expectedFromProfile": 3950,
+          "matrixPrice": 3950,
+          "passed": true
+        },
+        {
+          "row": "kep-leader",
+          "player": "astral",
+          "expectedFromProfile": 2400,
+          "matrixPrice": 2400,
+          "passed": true
+        },
+        {
+          "row": "kep-employee",
+          "player": "kontur",
+          "expectedFromProfile": 4000,
+          "matrixPrice": 4000,
+          "passed": true
+        },
+        {
+          "row": "kep-employee",
+          "player": "osnovanie",
+          "expectedFromProfile": 3200,
+          "matrixPrice": 3200,
+          "passed": true
+        },
+        {
+          "row": "kep-employee",
+          "player": "tenzor",
+          "expectedFromProfile": 4000,
+          "matrixPrice": 4000,
+          "passed": true
+        },
+        {
+          "row": "kep-employee",
+          "player": "taxcom",
+          "expectedFromProfile": 3000,
+          "matrixPrice": 3000,
+          "passed": true
+        },
+        {
+          "row": "kep-employee",
+          "player": "astral",
+          "expectedFromProfile": 2900,
+          "matrixPrice": 2900,
+          "passed": true
+        },
+        {
+          "row": "kep-person",
+          "player": "kontur",
+          "expectedFromProfile": 2400,
+          "matrixPrice": 2400,
+          "passed": true
+        },
+        {
+          "row": "kep-person",
+          "player": "osnovanie",
+          "expectedFromProfile": 2550,
+          "matrixPrice": 2550,
+          "passed": true
+        },
+        {
+          "row": "kep-person",
+          "player": "tenzor",
+          "expectedFromProfile": 2000,
+          "matrixPrice": 2000,
+          "passed": true
+        },
+        {
+          "row": "kep-person",
+          "player": "taxcom",
+          "expectedFromProfile": 2000,
+          "matrixPrice": 2000,
+          "passed": true
+        },
+        {
+          "row": "kep-person",
+          "player": "astral",
+          "expectedFromProfile": 2900,
+          "matrixPrice": 2900,
+          "passed": true
+        },
+        {
+          "row": "mchd-1",
+          "player": "kontur",
+          "expectedFromProfile": 1566,
+          "matrixPrice": 1566,
+          "passed": true
+        },
+        {
+          "row": "mchd-1",
+          "player": "osnovanie",
+          "expectedFromProfile": 735,
+          "matrixPrice": 735,
+          "passed": true
+        },
+        {
+          "row": "mchd-1",
+          "player": "tenzor",
+          "expectedFromProfile": 1100,
+          "matrixPrice": 1100,
+          "passed": true
+        },
+        {
+          "row": "mchd-1",
+          "player": "taxcom",
+          "expectedFromProfile": 1500,
+          "matrixPrice": 1500,
+          "passed": true
+        },
+        {
+          "row": "mchd-1",
+          "player": "astral",
+          "expectedFromProfile": 1690,
+          "matrixPrice": 1690,
+          "passed": true
+        },
+        {
+          "row": "mchd-5",
+          "player": "kontur",
+          "expectedFromProfile": 4698,
+          "matrixPrice": 4698,
+          "passed": true
+        },
+        {
+          "row": "mchd-5",
+          "player": "osnovanie",
+          "expectedFromProfile": null,
+          "matrixPrice": null,
+          "passed": true
+        },
+        {
+          "row": "mchd-5",
+          "player": "tenzor",
+          "expectedFromProfile": 3800,
+          "matrixPrice": 3800,
+          "passed": true
+        },
+        {
+          "row": "mchd-5",
+          "player": "taxcom",
+          "expectedFromProfile": 5000,
+          "matrixPrice": 5000,
+          "passed": true
+        },
+        {
+          "row": "mchd-5",
+          "player": "astral",
+          "expectedFromProfile": 4000,
+          "matrixPrice": 4000,
+          "passed": true
+        },
+        {
+          "row": "mchd-unlimited",
+          "player": "kontur",
+          "expectedFromProfile": 49851,
+          "matrixPrice": 49851,
+          "passed": true
+        },
+        {
+          "row": "mchd-unlimited",
+          "player": "osnovanie",
+          "expectedFromProfile": null,
+          "matrixPrice": null,
+          "passed": true
+        },
+        {
+          "row": "mchd-unlimited",
+          "player": "tenzor",
+          "expectedFromProfile": 45000,
+          "matrixPrice": 45000,
+          "passed": true
+        },
+        {
+          "row": "mchd-unlimited",
+          "player": "taxcom",
+          "expectedFromProfile": 85000,
+          "matrixPrice": 85000,
+          "passed": true
+        },
+        {
+          "row": "mchd-unlimited",
+          "player": "astral",
+          "expectedFromProfile": 44000,
+          "matrixPrice": 44000,
+          "passed": true
+        },
+        {
+          "row": "csp-annual",
+          "player": "kontur",
+          "expectedFromProfile": 1850,
+          "matrixPrice": 1850,
+          "passed": true
+        },
+        {
+          "row": "csp-annual",
+          "player": "osnovanie",
+          "expectedFromProfile": 1850,
+          "matrixPrice": 1850,
+          "passed": true
+        },
+        {
+          "row": "csp-annual",
+          "player": "tenzor",
+          "expectedFromProfile": 1850,
+          "matrixPrice": 1850,
+          "passed": true
+        },
+        {
+          "row": "csp-annual",
+          "player": "taxcom",
+          "expectedFromProfile": 1850,
+          "matrixPrice": 1850,
+          "passed": true
+        },
+        {
+          "row": "csp-annual",
+          "player": "astral",
+          "expectedFromProfile": 2500,
+          "matrixPrice": 2500,
+          "passed": true
+        },
+        {
+          "row": "rutoken-lite",
+          "player": "kontur",
+          "expectedFromProfile": 2400,
+          "matrixPrice": 2400,
+          "passed": true
+        },
+        {
+          "row": "rutoken-lite",
+          "player": "osnovanie",
+          "expectedFromProfile": 2550,
+          "matrixPrice": 2550,
+          "passed": true
+        },
+        {
+          "row": "rutoken-lite",
+          "player": "tenzor",
+          "expectedFromProfile": 2250,
+          "matrixPrice": 2250,
+          "passed": true
+        },
+        {
+          "row": "rutoken-lite",
+          "player": "taxcom",
+          "expectedFromProfile": 2300,
+          "matrixPrice": 2300,
+          "passed": true
+        },
+        {
+          "row": "rutoken-lite",
+          "player": "astral",
+          "expectedFromProfile": 2450,
+          "matrixPrice": 2450,
+          "passed": true
+        },
+        {
+          "row": "rutoken-ecp3",
+          "player": "kontur",
+          "expectedFromProfile": 2950,
+          "matrixPrice": 2950,
+          "passed": true
+        },
+        {
+          "row": "rutoken-ecp3",
+          "player": "osnovanie",
+          "expectedFromProfile": 3400,
+          "matrixPrice": 3400,
+          "passed": true
+        },
+        {
+          "row": "rutoken-ecp3",
+          "player": "tenzor",
+          "expectedFromProfile": 3000,
+          "matrixPrice": 3000,
+          "passed": true
+        },
+        {
+          "row": "rutoken-ecp3",
+          "player": "taxcom",
+          "expectedFromProfile": 3000,
+          "matrixPrice": 3000,
+          "passed": true
+        },
+        {
+          "row": "rutoken-ecp3",
+          "player": "astral",
+          "expectedFromProfile": 3200,
+          "matrixPrice": 3200,
+          "passed": true
+        },
+        {
+          "row": "rutoken-ecp3-nfc",
+          "player": "kontur",
+          "expectedFromProfile": 3900,
+          "matrixPrice": 3900,
+          "passed": true
+        },
+        {
+          "row": "rutoken-ecp3-nfc",
+          "player": "osnovanie",
+          "expectedFromProfile": null,
+          "matrixPrice": null,
+          "passed": true
+        },
+        {
+          "row": "rutoken-ecp3-nfc",
+          "player": "tenzor",
+          "expectedFromProfile": 3900,
+          "matrixPrice": 3900,
+          "passed": true
+        },
+        {
+          "row": "rutoken-ecp3-nfc",
+          "player": "taxcom",
+          "expectedFromProfile": 3900,
+          "matrixPrice": 3900,
+          "passed": true
+        },
+        {
+          "row": "rutoken-ecp3-nfc",
+          "player": "astral",
+          "expectedFromProfile": 4000,
+          "matrixPrice": 4000,
+          "passed": true
+        }
+      ],
+      "analysisAssertions": {
+        "employeeUpperBoundAndTenzorEqual": true,
+        "leaderBetween": true,
+        "personMiddle": true,
+        "mchdAllAboveTenzor": true,
+        "mchd5UnlimitedBelowTaxcom": true,
+        "mchdAstralDelta5851": true,
+        "cspEqual": true,
+        "cspAstralDelta650": true,
+        "liteBetween": true,
+        "ecp3KonturLowest": true,
+        "nfcEqual": true,
+        "osnovanieExclude": true,
+        "missingCells": true
+      },
+      "result": "50/50 ценовых ячеек совпали с выбранными позициями профилей; 13/13 утверждений трёх ценовых выводов прошли. Актуальность первичных источников других групп эта проверка не подтверждает."
+    },
+    "capabilityAnalysisCurrent": "Корпоративный выпуск и API представлены у всех пяти УЦ, поэтому сами по себе не выделяют Контур. Более существенное различие — получение подписи без визита: Основание и Тензор предлагают идентификацию по заранее зарегистрированной биометрии; Контур и Астрал описывают выпуск с действующей КЭП или КЭП Госключа, которую сначала нужно оформить отдельно. У Такскома подтверждён дистанционный перевыпуск, а получение новой КЭП без визита требует уточнения. Контур и Тензор также предлагают КЭП с ключом на смартфоне, но использовать её можно в определённых приложениях. Таким образом, преимущество для клиента определяется числом шагов до первой подписи и возможностью работать в нужной системе, а не просто наличием ЛК, API или подписания без токена.",
+    "capabilityAnalysisDecision": "По сохранённой модели согласуется с указанными статусами; после проверки NFC и удалённого выпуска остальных групп вычитать повторно."
+  },
+  "freshWebRechecks": [
+    {
+      "url": "https://ca.kontur.ru/certificate/158",
+      "result": "Подтверждён redirect на /91; прежняя акция не подтверждается",
+      "date": "2026-12-03"
+    },
+    {
+      "url": "https://kontur.ru/lp/kep-diadoc-sale",
+      "result": "Промокод НОВЫЙУЦ, скидка на годовой пакет; раскрытый webтекст содержит условия, отсутствующие в первоначальном TXT",
+      "date": "2026-12-03"
+    },
+    {
+      "url": "https://kontur.ru/Files/userfiles/file/products/ca-site/usloviya-akcii-minus-10.pdf",
+      "result": "2страницы; РФ, 30.03–31.12.2026, первая оплата, 4пакета; screenshot недоступен",
+      "date": "2026-12-03"
+    },
+    {
+      "url": "https://ca.kontur.ru/certificate/fns",
+      "result": "Текущая ролевой каталог подтверждён; цена старта4000₽ и дополнительные2.0/NFC",
+      "date": "2026-12-03"
+    },
+    {
+      "url": "https://kontur.ru/mchd/price",
+      "result": "Цены1/5/безлимит и срок до12месяцев подтверждены",
+      "date": "2026-12-03"
+    },
+    {
+      "url": "https://ca.kontur.ru/Files/userfiles/file/instruction/kontur_price.pdf",
+      "result": "PDF25страниц, действует25.09.2026; страницы21/24 прочитаны pypdf; webснимки страниц получены",
+      "date": "2026-12-03"
+    }
+  ],
+  "sourceRegistry": [
+    {
+      "url": "https://ca.kontur.ru/",
+      "checkedAt": "2026-12-03T08:52:53.127Z",
+      "status": 200,
+      "finalUrl": "https://ca.kontur.ru/",
+      "title": "Электронная подпись (ЭЦП) от Удостоверяющего центра СКБ Контур",
+      "log": "browser-log.json",
+      "file": "8bfb580c800277.html",
+      "sha256": "bfa38a5c9c885bd2d36302ac391a5cac0a5072950945c6407cb8d1a4b36f0e19",
+      "textFile": "8bfb580c800277.txt",
+      "textSha256": "c91d7ef4aadaa67dff7292b863dbe6428a95a2cfaeb7a08f5b1e37b2572e07ff"
+    },
+    {
+      "url": "https://kontur.ru/about",
+      "checkedAt": "2026-12-03T08:52:53.128Z",
+      "status": 200,
+      "finalUrl": "https://kontur.ru/about",
+      "title": "Группа компаний — СКБ Контур",
+      "log": "browser-log.json",
+      "file": "2a98b1ca7f474e.html",
+      "sha256": "cd0fceb5285c933da4b327c2bb23d2c15516e9b7028666def85dce62e3a615c9",
+      "textFile": "2a98b1ca7f474e.txt",
+      "textSha256": "9e1ccbeda9cb019e71c627a799862435a8afbef2d47d6ddf973fae9fd1221a44"
+    },
+    {
+      "url": "https://ca.kontur.ru/systems/obmosreg",
+      "checkedAt": "2026-12-03T08:52:53.128Z",
+      "status": 200,
+      "finalUrl": "https://ca.kontur.ru/systems/obmosreg",
+      "title": "ЭЦП для Портала «Открытый бюджет Московской области» — Удостоверяющий центр",
+      "log": "browser-log.json",
+      "file": "c459fa23f180c6.html",
+      "sha256": "f82ccfb7f228f6dc9493673eb635080b5b6bc043c0d177cdf151d4c868d828b0",
+      "textFile": "c459fa23f180c6.txt",
+      "textSha256": "f2d1b725e4482f46734b98a820bdd054968ef63d30f4e8542e89d251000d78b2"
+    },
+    {
+      "url": "https://kontur.ru/press/news/54820-uc_kontura_vypustil_18_mln_sertifikatov",
+      "checkedAt": "2026-12-03T08:52:53.128Z",
+      "status": 200,
+      "finalUrl": "https://kontur.ru/press/news/54820-uc_kontura_vypustil_18_mln_sertifikatov",
+      "title": "УЦ Контура выпустил 18 млн сертификатов электронных подписей — СКБ Контур",
+      "log": "browser-log.json",
+      "file": "b44c66ef571ba5.html",
+      "sha256": "15f612695b75689261c37c18d7c38e44e5ebe55affa0b4737c8781a7f90be7c9",
+      "textFile": "b44c66ef571ba5.txt",
+      "textSha256": "e00cb062e4c2f3c5b2b0845fb82c749ef961927c969211f50793df69328452a2"
+    },
+    {
+      "url": "https://ca.kontur.ru/certificate/51",
+      "checkedAt": "2026-12-03T08:52:53.129Z",
+      "status": 200,
+      "finalUrl": "https://ca.kontur.ru/certificate/51",
+      "title": "Электронная подпись для физических лиц | Сертификат ЭЦП для физ лиц — Удостоверяющий центр",
+      "log": "browser-log.json",
+      "file": "e7d945bb4cb531.html",
+      "sha256": "fd7115593d6e0fed4d3b5ecb51ef53f360e55a114db8ca51e00c646f386c5773",
+      "textFile": "e7d945bb4cb531.txt",
+      "textSha256": "681682fbb47f3563d672c410a061514101e4af09c814a4b72d636e0338bb25d7"
+    },
+    {
+      "url": "https://ca.kontur.ru/certificate/fns",
+      "checkedAt": "2026-12-03T08:52:56.990Z",
+      "status": 200,
+      "finalUrl": "https://ca.kontur.ru/certificate/fns",
+      "title": "Для руководителей и ИП — Удостоверяющий центр",
+      "log": "browser-log.json",
+      "file": "bb7a9a56c60f4f.html",
+      "sha256": "d7b6c94602088cd480f812bb0a90b6c57d1d4a320f7d03c1e80196506c2b40cf",
+      "textFile": "bb7a9a56c60f4f.txt",
+      "textSha256": "c08632a0580b8a8a1feadc171a3667d11e592f8c5a88a42c4b7a65c6c00f3d22"
+    },
+    {
+      "url": "https://ca.kontur.ru/sc-certificates-fns",
+      "checkedAt": "2026-12-03T08:52:56.991Z",
+      "status": 200,
+      "finalUrl": "https://ca.kontur.ru/sc-certificates-fns",
+      "title": "Адреса сервисных центров УЦ Контура, в которых работает обособленное подразделение доверенного лица УЦ ФНС АО «Аналитический центр» — Удостоверяющий центр",
+      "log": "browser-log.json",
+      "file": "2f7ea4a1f156e5.html",
+      "sha256": "86c6d8f61a4a179aa6bdfb136fd250486148ec088d1e849de8e92761a7364364",
+      "textFile": "2f7ea4a1f156e5.txt",
+      "textSha256": "5afaf3987a91f577dbe7a8d0d44eb05c459bacc5ffbd6128952f7183fa41e851"
+    },
+    {
+      "url": "https://ca.kontur.ru/podpis-dlya-glavbuha",
+      "checkedAt": "2026-12-03T08:52:56.991Z",
+      "status": 200,
+      "finalUrl": "https://ca.kontur.ru/podpis-dlya-glavbuha",
+      "title": "Электронная подпись для главного бухгалтера — Удостоверяющий центр",
+      "log": "browser-log.json",
+      "file": "82be6d48b3a51c.html",
+      "sha256": "67f2018ecd311aa8abc1ae1bec0aba3f291ae58ec3e626d70863fc6682308518",
+      "textFile": "82be6d48b3a51c.txt",
+      "textSha256": "d25bb28c5caef217acf3de79737002240850ac93cca64974caf5e172d59aec31"
+    },
+    {
+      "url": "https://ca.kontur.ru/korporativnim-klientam",
+      "checkedAt": "2026-12-03T08:52:56.991Z",
+      "status": 200,
+      "finalUrl": "https://ca.kontur.ru/korporativnim-klientam",
+      "title": "КЦР Контур | корпоративный удостоверяющий центр регистрации — Удостоверяющий центр",
+      "log": "browser-log.json",
+      "file": "15b7ff50236a02.html",
+      "sha256": "b821fe2067207b053484d6a6d94d176c8a05cbb541edbb5349d0b237e9ce5f36",
+      "textFile": "15b7ff50236a02.txt",
+      "textSha256": "518156ff647b648fcd01e343a5c0898bcc986003f85fcb44458270905ef5d27c"
+    },
+    {
+      "url": "https://ca.kontur.ru/korporativnim-klientam/vipusk",
+      "checkedAt": "2026-12-03T08:52:56.992Z",
+      "status": 200,
+      "finalUrl": "https://ca.kontur.ru/korporativnim-klientam/vipusk",
+      "title": "Порядок выпуска и контроля сертификатов — Удостоверяющий центр",
+      "log": "browser-log.json",
+      "file": "d1013e34e4a66c.html",
+      "sha256": "59c1027f9991254455cc6b48f41ed77f10b11c9ca06d0eda6e52dc2af8bb7c68",
+      "textFile": "d1013e34e4a66c.txt",
+      "textSha256": "c996e44f0b532eb034687eaa24ef34f98517d85556206ba6a431489cd14b9a97"
+    },
+    {
+      "url": "https://ca.kontur.ru/articles/83753-elektronnaya_podpis_i_mchd_dlya_podpisaniya_etrn",
+      "checkedAt": "2026-12-03T08:53:00.576Z",
+      "status": 200,
+      "finalUrl": "https://ca.kontur.ru/articles/83753-elektronnaya_podpis_i_mchd_dlya_podpisaniya_etrn",
+      "title": "Электронная подпись и МЧД для подписания транспортных накладных (ЭТрН) — Удостоверяющий центр",
+      "log": "browser-log.json",
+      "file": "8b0838d505dce0.html",
+      "sha256": "09104af0de59201ac7eac07d3cc8f2a156f5f7a04e5843e08bef4c9c5c4ab5ec",
+      "textFile": "8b0838d505dce0.txt",
+      "textSha256": "779a03300a0ad3e84b4d350cc06c3283d8a695c804270319a84b00a516e4dac4"
+    },
+    {
+      "url": "https://ca.kontur.ru/articles/84894-elektronnaya_podpis_i_mchd_dlya_gruzoperevozchika",
+      "checkedAt": "2026-12-03T08:53:00.576Z",
+      "status": 200,
+      "finalUrl": "https://ca.kontur.ru/articles/84894-elektronnaya_podpis_i_mchd_dlya_gruzoperevozchika",
+      "title": "Электронная подпись и МЧД для грузоперевозчика — Удостоверяющий центр",
+      "log": "browser-log.json",
+      "file": "880cb611413600.html",
+      "sha256": "fbeaa23aac7978df1def75befb27ae55246fabef4a1f39df66b77cd64f7dd8af",
+      "textFile": "880cb611413600.txt",
+      "textSha256": "fbf42cbb3e2f99d2482ef3c8e736ceef178f78ace6d6279b7561cd7f4c5f9d1f"
+    },
+    {
+      "url": "https://ca.kontur.ru/articles/elektronnaya-podpis-dlya-torgov",
+      "checkedAt": "2026-12-03T08:53:00.576Z",
+      "status": 200,
+      "finalUrl": "https://ca.kontur.ru/articles/elektronnaya-podpis-dlya-torgov",
+      "title": "ЭЦП для торгов || Электронная подпись для участия в торгах — Удостоверяющий центр",
+      "log": "browser-log.json",
+      "file": "a5566202a63c16.html",
+      "sha256": "718cdb6a5bb15f5ddbaeb9afd79b8dc11c12ecae92c6bd49dbc08c98cc9f994a",
+      "textFile": "a5566202a63c16.txt",
+      "textSha256": "7749fa64945aecbe366b76ac959426c794a73beeb705eb34f4e76c7bad6439fa"
+    },
+    {
+      "url": "https://ca.kontur.ru/systems/onlinecontract",
+      "checkedAt": "2026-12-03T08:53:00.576Z",
+      "status": 200,
+      "finalUrl": "https://ca.kontur.ru/systems/onlinecontract",
+      "title": "Электронные подписи для ONLINECONTRACT, ЭТП — Удостоверяющий центр",
+      "log": "browser-log.json",
+      "file": "6fcffa4aaf33af.html",
+      "sha256": "c2e1652a3ce405299dca528d813a1a1524a89a58f0aac1d33b07ffe4158acf0f",
+      "textFile": "6fcffa4aaf33af.txt",
+      "textSha256": "dac698a07fc348686bf38afb17089032ab17de6086e82ce8d2ea2add8bc16da5"
+    },
+    {
+      "url": "https://ca.kontur.ru/systems/egais",
+      "checkedAt": "2026-12-03T08:53:00.576Z",
+      "status": 200,
+      "finalUrl": "https://ca.kontur.ru/systems/egais",
+      "title": "Электронная подпись (ЭЦП) для ЕГАИС ФС РАР — Удостоверяющий центр",
+      "log": "browser-log.json",
+      "file": "580cb89df954c8.html",
+      "sha256": "65ffe72e3335e68b36af22e2c58467eba12f255fc383e22939383ee5826caf08",
+      "textFile": "580cb89df954c8.txt",
+      "textSha256": "8724d393cda02a89f71f47fe5fecec33d62ff93ac11d1d27298a9c4a0c2d43c5"
+    },
+    {
+      "url": "https://ca.kontur.ru/ep-kadastrovyi-injener",
+      "checkedAt": "2026-12-03T08:53:04.694Z",
+      "status": 200,
+      "finalUrl": "https://ca.kontur.ru/ep-kadastrovyi-injener",
+      "title": "Электронная подпись для кадастрового инженера — Удостоверяющий центр",
+      "log": "browser-log.json",
+      "file": "22d076d40bff49.html",
+      "sha256": "446ea6bead5c12bc9796fa515d64bdb0e674c8cc8a446bc7e2d177ab602ed790",
+      "textFile": "22d076d40bff49.txt",
+      "textSha256": "2ab627e8b6e1f349d86eacaf08d6bf5f6e55ffa216e378f13ee976e4d503f0fc"
+    },
+    {
+      "url": "https://ca.kontur.ru/podpis-dlya-advokata",
+      "checkedAt": "2026-12-03T08:53:04.694Z",
+      "status": 200,
+      "finalUrl": "https://ca.kontur.ru/podpis-dlya-advokata",
+      "title": "Электронная подпись для адвоката | ЭЦП для юриста — Удостоверяющий центр СКБ Контур — Удостоверяющий центр",
+      "log": "browser-log.json",
+      "file": "a129db33a75d79.html",
+      "sha256": "7fb067d80b11aa1cd8e8d20f113abe866c065c516395fa469cffcdc902ffd572",
+      "textFile": "a129db33a75d79.txt",
+      "textSha256": "06d0e737163ee737b9a2dd6c9edb03cf1f172458101f9e8d3d5faf99520d8f3c"
+    },
+    {
+      "url": "https://ca.kontur.ru/about",
+      "checkedAt": "2026-12-03T08:53:04.695Z",
+      "status": 200,
+      "finalUrl": "https://ca.kontur.ru/about",
+      "title": "О Федеральном Удостоверяющем центре СКБ Контур — Удостоверяющий центр",
+      "log": "browser-log.json",
+      "file": "ca6111222252f2.html",
+      "sha256": "eb5d5b9636e51585e69b5382b3bfe5b36ab4c8e1e91cc2530cd729b5504d3837",
+      "textFile": "ca6111222252f2.txt",
+      "textSha256": "c4d1962f4b9bea1f0320004af969a65c7d58f402edea2c2e8d0469990bbfea3a"
+    },
+    {
+      "url": "https://ca.kontur.ru/responses",
+      "checkedAt": "2026-12-03T08:53:04.695Z",
+      "status": 200,
+      "finalUrl": "https://ca.kontur.ru/responses",
+      "title": "Электронная подпись (ЭЦП) от Удостоверяющего центра СКБ Контур — Удостоверяющий центр",
+      "log": "browser-log.json",
+      "file": "97ec522ba61303.html",
+      "sha256": "21d43e33c7b29f4807fa1b19143070a5e9ac5c5a01889d0e1cd0ac42e67d1211",
+      "textFile": "97ec522ba61303.txt",
+      "textSha256": "4aee8a641fa7bd24cb4d6f49806f11bfe57b6d9f8776a6cb7c5ff6d9c098a934"
+    },
+    {
+      "url": "https://ca.kontur.ru/articles/84710-sokratili_oformlenie_i_poluchenie_sertifikatov",
+      "checkedAt": "2026-12-03T08:53:04.695Z",
+      "status": 200,
+      "finalUrl": "https://ca.kontur.ru/articles/84710-sokratili_oformlenie_i_poluchenie_sertifikatov",
+      "title": "Сократили оформление и получение сертификатов ЭП до пары часов — Удостоверяющий центр",
+      "log": "browser-log.json",
+      "file": "0b53a2a44d8d28.html",
+      "sha256": "429169bc8ea8014a18bbb3632f16dc1223a3d4aa0528661ee8885c12e5b399b7",
+      "textFile": "0b53a2a44d8d28.txt",
+      "textSha256": "b24f39ea8ec64ed51f5d3cd9c361455a1f00741d5c031cc06ff12b4fd7d6eb06"
+    },
+    {
+      "url": "https://ca.kontur.ru/articles/84660-dostupen_vypusk_sertifikatov_elektronnyh_podpisey",
+      "checkedAt": "2026-12-03T08:53:07.914Z",
+      "status": 200,
+      "finalUrl": "https://ca.kontur.ru/articles/84660-dostupen_vypusk_sertifikatov_elektronnyh_podpisey",
+      "title": "24/7 доступен выпуск сертификатов электронных подписей для сотрудников — Удостоверяющий центр",
+      "log": "browser-log.json",
+      "file": "e1c77b80ae1b09.html",
+      "sha256": "2074b345223f58cdc41d56032938bfbf05c8c1eaa4c96ab1216378b87db72850",
+      "textFile": "e1c77b80ae1b09.txt",
+      "textSha256": "108b73e0f9b082a33dbc717db3317f3e2d67cd6df7208835ee5e797e6cfd3509"
+    },
+    {
+      "url": "https://ca.kontur.ru/articles/84717-vydavali_kep_na_rabochih_mestah_za_15_minut",
+      "checkedAt": "2026-12-03T08:53:07.915Z",
+      "status": 200,
+      "finalUrl": "https://ca.kontur.ru/articles/84717-vydavali_kep_na_rabochih_mestah_za_15_minut",
+      "title": "Выдавали КЭП на рабочих местах за 15 минут — Удостоверяющий центр",
+      "log": "browser-log.json",
+      "file": "8d56a053271c13.html",
+      "sha256": "aac0d6c09ba7f03839ba446afa8a158c53b5f437e3ebe5cbf6d750bcdb5daa16",
+      "textFile": "8d56a053271c13.txt",
+      "textSha256": "9d24808d4d28873df6c4268478432e2bce0bc974c0d85bd2efffb733de37dd5b"
+    },
+    {
+      "url": "https://ca.kontur.ru/articles/84723-uvelichili_kolichestvo_sertifikatov_ep",
+      "checkedAt": "2026-12-03T08:53:07.915Z",
+      "status": 200,
+      "finalUrl": "https://ca.kontur.ru/articles/84723-uvelichili_kolichestvo_sertifikatov_ep",
+      "title": "В 3 раза увеличили количество сертификатов ЭП — Удостоверяющий центр",
+      "log": "browser-log.json",
+      "file": "944c3dda32a614.html",
+      "sha256": "120eccce16ffbf9207042dbe49c1cdccada407317853af99a0ec31bec29142ec",
+      "textFile": "944c3dda32a614.txt",
+      "textSha256": "f67e57e39e9cf2c53beb6791cca6c956fa7765f45cd721098126e70034d6c659"
+    },
+    {
+      "url": "https://ca.kontur.ru/certificate/employees",
+      "checkedAt": "2026-12-03T08:53:07.915Z",
+      "status": 200,
+      "finalUrl": "https://ca.kontur.ru/certificate/employees",
+      "title": "Для сотрудников — Удостоверяющий центр",
+      "log": "browser-log.json",
+      "file": "ddfdc228be24b7.html",
+      "sha256": "afbbe77f4a400c5d8e5cfdc42cb84f1b2c58952739b7b7597e5a8815fb3d8b18",
+      "textFile": "ddfdc228be24b7.txt",
+      "textSha256": "683fbbe2501c078e659d73b0a82deea82746457b665fa4dc015bbe3495300e24"
+    },
+    {
+      "url": "https://ca.kontur.ru/certificate/private",
+      "checkedAt": "2026-12-03T08:53:07.915Z",
+      "status": 200,
+      "finalUrl": "https://ca.kontur.ru/certificate/private",
+      "title": "Для физлиц и самозанятых — Удостоверяющий центр",
+      "log": "browser-log.json",
+      "file": "b6b1cbe1d8a931.html",
+      "sha256": "9dcdc59666dcd18af82ac11e73b294136446e328a46e7ef43f149a47cf866bd6",
+      "textFile": "b6b1cbe1d8a931.txt",
+      "textSha256": "2ae7bb71bc89ecf11eb09e63b4e03259269f0b1cc59a8b574bf97ccb6159ed2e"
+    },
+    {
+      "url": "https://kontur.ru/mchd/price",
+      "checkedAt": "2026-12-03T08:53:10.918Z",
+      "status": 200,
+      "finalUrl": "https://kontur.ru/mchd/price",
+      "title": "Цены — Контур.Доверенность",
+      "log": "browser-log.json",
+      "file": "36198214bcc0f1.html",
+      "sha256": "adaa5d502e75400f881e7a9a75f0def058a1dace6d310bbf339da73f79bf002b",
+      "textFile": "36198214bcc0f1.txt",
+      "textSha256": "65cc68202cf03b58cfaa5eaba5c01f737fc5fa14a4144e33158c4d79cf3815d3"
+    },
+    {
+      "url": "https://ca.kontur.ru/certificate/esmart",
+      "checkedAt": "2026-12-03T08:53:10.918Z",
+      "status": 200,
+      "finalUrl": "https://ca.kontur.ru/certificate/esmart",
+      "title": "Получите сертификат КЭП и токен ESMART в УЦ Контура — Удостоверяющий центр",
+      "log": "browser-log.json",
+      "file": "e0d7c7abac80e7.html",
+      "sha256": "bee05ea792f9de77e4f9e47972b919f3f6bd01e9595cd2f24565299bcc23d32f",
+      "textFile": "e0d7c7abac80e7.txt",
+      "textSha256": "b8d886ef15de0f2859092954a2e89f969d3977accd21c25ecd1d0a72bcae3cff"
+    },
+    {
+      "url": "https://ca.kontur.ru/Files/userfiles/file/instruction/kontur_price.pdf",
+      "checkedAt": "2026-12-03T08:53:10.918Z",
+      "status": 200,
+      "log": "browser-log.json",
+      "file": "e53aa1ffd05526.pdf",
+      "sha256": "dd023df089a3f8e032b20c0b3470c7f375dc0e163dd8df08bb195e6e479d375e"
+    },
+    {
+      "url": "https://support.kontur.ru/ca/38743-vypusk_novogo_sertifikata_kep",
+      "checkedAt": "2026-12-03T08:53:10.919Z",
+      "status": 200,
+      "finalUrl": "https://support.kontur.ru/ca/38743-vypusk_novogo_sertifikata_kep",
+      "title": "Выпуск нового сертификата КЭП на физлицо — Электронная подпись — Справка по продуктам Контура",
+      "log": "browser-log.json",
+      "file": "e15567b078dfde.html",
+      "sha256": "6db313a691078d22ce21b30b4b5c373b5f9097565b35d169e02e77a6d25a12dd",
+      "textFile": "e15567b078dfde.txt",
+      "textSha256": "4b7d991793a6515a5d1cc96bfda78222922209b136bdb32d2458f202a6702eb9"
+    },
+    {
+      "url": "https://support.kontur.ru/ca/38744-obnovlenie_sertifikata_kep",
+      "checkedAt": "2026-12-03T08:53:10.919Z",
+      "status": 200,
+      "finalUrl": "https://support.kontur.ru/ca/38744-obnovlenie_sertifikata_kep",
+      "title": "Обновление сертификата КЭП на физлицо — Электронная подпись — Справка по продуктам Контура",
+      "log": "browser-log.json",
+      "file": "66de0e20c82dd0.html",
+      "sha256": "f75d9daa1c593b1d7014a98929e27798f984f1f0b5bf79f42720964f66fb9165",
+      "textFile": "66de0e20c82dd0.txt",
+      "textSha256": "dc3a4a7546788d0dc6e532c1375b8164d4d8cdf2eb107a6e941476b03d302f8c"
+    },
+    {
+      "url": "https://ca.kontur.ru/ep-na-mobilnom-telefone",
+      "checkedAt": "2026-12-03T08:53:14.292Z",
+      "status": 200,
+      "finalUrl": "https://ca.kontur.ru/ep-na-mobilnom-telefone",
+      "title": "Электронная подпись на мобильном телефоне — Удостоверяющий центр",
+      "log": "browser-log.json",
+      "file": "0ebf42e430ad1f.html",
+      "sha256": "7dadcf252fd31750e1b72f44df07016f623203306c16d83087861c845129d1ed",
+      "textFile": "0ebf42e430ad1f.txt",
+      "textSha256": "c4686f1ffc6bc4b9e52de38575963ec164a015fdc64232650baca6e9a5198955"
+    },
+    {
+      "url": "https://ca.kontur.ru/korporativnim-klientam/api",
+      "checkedAt": "2026-12-03T08:53:14.292Z",
+      "status": 200,
+      "finalUrl": "https://ca.kontur.ru/korporativnim-klientam/api",
+      "title": "API для автоматизированной работы с сертификатами — Удостоверяющий центр",
+      "log": "browser-log.json",
+      "file": "21045305867367.html",
+      "sha256": "1086cd23134f7db6b97ed46e7b7d4c8f610b41d072a8586f7de7764a385635ec",
+      "textFile": "21045305867367.txt",
+      "textSha256": "f55831f80159202627976e499f835eccd825892524fd35b7f0f64940d77ff496"
+    },
+    {
+      "url": "https://kontur.ru/mchd/api",
+      "checkedAt": "2026-12-03T08:53:14.293Z",
+      "status": 200,
+      "finalUrl": "https://kontur.ru/mchd/api",
+      "title": "Работайте с МЧД в своей информационной системе — Контур.Доверенность",
+      "log": "browser-log.json",
+      "file": "21eee77f79008e.html",
+      "sha256": "85464f69146e3cdd3b2804fafe9340174777971de5b6a43270d71baa07682acb",
+      "textFile": "21eee77f79008e.txt",
+      "textSha256": "6e71f7cd72cab53257b5c13ce50dc0787fdb2ce68e1373412d10195c09fe0da8"
+    },
+    {
+      "url": "https://support.kontur.ru/mchd/38893-vozmozhnosti_mchd",
+      "checkedAt": "2026-12-03T08:53:14.293Z",
+      "status": 200,
+      "finalUrl": "https://support.kontur.ru/mchd/38893-vozmozhnosti_mchd",
+      "title": "Возможности сервиса — Доверенность — Справка по продуктам Контура",
+      "log": "browser-log.json",
+      "file": "49ba5ab134073a.html",
+      "sha256": "b2a457390d47dbddaf790f5ba5cb8f72095fa80b9aa1eb14d4390d1add76dd82",
+      "textFile": "49ba5ab134073a.txt",
+      "textSha256": "9447e3a593478782dd8ae016bb7764f286931f441fdaeadabf6bbd23181d56ac"
+    },
+    {
+      "url": "https://kontur.ru/press/news/88713-kontur_ot_imperativa_v_primenenii_epd_k_udobstvu_podpisaniya_dokumentov",
+      "checkedAt": "2026-12-03T08:53:14.293Z",
+      "status": 200,
+      "finalUrl": "https://kontur.ru/press/news/88713-kontur_ot_imperativa_v_primenenii_epd_k_udobstvu_podpisaniya_dokumentov",
+      "title": "Контур: от императива в применении ЭПД к удобству подписания документов — СКБ Контур",
+      "log": "browser-log.json",
+      "file": "c3f7ed4020d370.html",
+      "sha256": "caa70be741b524c2b044a75839fea63cc8cd0bad64011a78d9f2a4bbcc16f051",
+      "textFile": "c3f7ed4020d370.txt",
+      "textSha256": "592dc280505e8550e20229640b9ec1ae492b27fda61498685bac72729bd93b77"
+    },
+    {
+      "url": "https://kontur.ru/press/news/86375-cifrovoy_perimetr_edo",
+      "checkedAt": "2026-12-03T08:53:18.065Z",
+      "status": 200,
+      "finalUrl": "https://kontur.ru/press/news/86375-cifrovoy_perimetr_edo",
+      "title": "Эксперты обсудили, как защитить цифровой периметр ЭДО и снизить риски компрометации ключей подписи — СКБ Контур",
+      "log": "browser-log.json",
+      "file": "db10423cd4e5ba.html",
+      "sha256": "8e270d832bde87f45407646e0bd02a366c5dcf64b85a338ba4ecca04c28b52d8",
+      "textFile": "db10423cd4e5ba.txt",
+      "textSha256": "a36a068973ecdf696bbd2a218115dd1b2417cd3c1d4dfb3f567f6e2af237ff29"
+    },
+    {
+      "url": "https://kontur.ru/about/management",
+      "checkedAt": "2026-12-03T08:53:18.065Z",
+      "status": 200,
+      "finalUrl": "https://kontur.ru/about/management",
+      "title": "Эксперты компании — СКБ Контур",
+      "log": "browser-log.json",
+      "file": "958212a1f39c21.html",
+      "sha256": "c6ff052b984e3983b1c32b17038ca7138b324d72b12cd64e4b58aaa80b6e3c98",
+      "textFile": "958212a1f39c21.txt",
+      "textSha256": "e13037ee253b89e3cdff5063c8ccd47f12c7ece29ca37f068ca2ba91ced5423c"
+    },
+    {
+      "url": "https://ca.kontur.ru/articles/88680-vypustit_mchd",
+      "checkedAt": "2026-12-03T08:53:18.065Z",
+      "status": 200,
+      "finalUrl": "https://ca.kontur.ru/articles/88680-vypustit_mchd",
+      "title": "Можно ли выпустить МЧД, если в ЕГРЮЛ есть отметка о недостоверных сведениях? — Удостоверяющий центр",
+      "log": "browser-log.json",
+      "file": "0424b0446e5a1f.html",
+      "sha256": "43cf1b0e1a39e36a5b7b2c90bc959ae1e5bb09a0d8e5ddad3c8cf8ffa259c01e",
+      "textFile": "0424b0446e5a1f.txt",
+      "textSha256": "ae90e42b313d1f951a6080dbe09c47368b1625a00a6265c36563c4e041aa000b"
+    },
+    {
+      "url": "https://kontur.ru/press/news/89330-kontur_uprostil_podklyuchenie_k_edo",
+      "checkedAt": "2026-12-03T08:53:18.065Z",
+      "status": 200,
+      "finalUrl": "https://kontur.ru/press/news/89330-kontur_uprostil_podklyuchenie_k_edo",
+      "title": "Контур упростил подключение к ЭДО и подписание документов через «Госключ» — СКБ Контур",
+      "log": "browser-log.json",
+      "file": "420905ad9cbbda.html",
+      "sha256": "0e3d749ee2400b4160e10db7f3a53b347fe8000a73f1d209341ab43b3c865e0f",
+      "textFile": "420905ad9cbbda.txt",
+      "textSha256": "e10a74703fb0a3d83aeaa44ef2497f6037ee2aa21d974fee5f8522b8a8da3706"
+    },
+    {
+      "url": "https://kontur.ru/press/news/89271-organizacii_so_skrytymi_rukovoditelyami",
+      "checkedAt": "2026-12-03T08:53:18.066Z",
+      "status": 200,
+      "finalUrl": "https://kontur.ru/press/news/89271-organizacii_so_skrytymi_rukovoditelyami",
+      "title": "Организации со скрытыми руководителями могут выпускать МЧД в Контур.Доверенности — СКБ Контур",
+      "log": "browser-log.json",
+      "file": "d60bbd215479e9.html",
+      "sha256": "298276502181ccf1e5aab1cbc784f95825b156f80e345b11c0342a353aab7720",
+      "textFile": "d60bbd215479e9.txt",
+      "textSha256": "69e6048707eefaf4a8eb6b3aa2a1b93157457fbb12ee5ef6be4ec191d5770dd1"
+    },
+    {
+      "url": "https://kontur.ru/press/news/89189-etrn_v_mobilnom_prilozhenii_logistiki_ot_konturdiadoka",
+      "checkedAt": "2026-12-03T08:53:22.402Z",
+      "status": 200,
+      "finalUrl": "https://kontur.ru/press/news/89189-etrn_v_mobilnom_prilozhenii_logistiki_ot_konturdiadoka",
+      "title": "Грузоотправители теперь могут подписывать ЭТрН в мобильном приложении Логистики от Контур.Диадока — СКБ Контур",
+      "log": "browser-log.json",
+      "file": "2b5c0586114d68.html",
+      "sha256": "497e9a60d788c95c79d651a7a161a307323e5d436dacb8b491b3a5f5d9246cf8",
+      "textFile": "2b5c0586114d68.txt",
+      "textSha256": "b6c112fcac4cad388fc5ee48ecfb9a599b882da378d2eb6528d2fc7c888d56d8"
+    },
+    {
+      "url": "https://kontur.ru/press/news/86553-podpisyvat_dokumenty_na_telefone_s_pomoshchyu_nfc_tokenov",
+      "checkedAt": "2026-12-03T08:53:22.403Z",
+      "status": 200,
+      "finalUrl": "https://kontur.ru/press/news/86553-podpisyvat_dokumenty_na_telefone_s_pomoshchyu_nfc_tokenov",
+      "title": "Сотрудники компаний смогут подписывать документы на телефоне с помощью NFC‑токенов — СКБ Контур",
+      "log": "browser-log.json",
+      "file": "62a9d62c26d987.html",
+      "sha256": "35939c070180ecaffcc59584f224872489dc7859b91509c5c1eca2645f70d109",
+      "textFile": "62a9d62c26d987.txt",
+      "textSha256": "1dffb6479ce77aa3b5f1b63d419417311b8448ec8935833f61f240ea19ce0482"
+    },
+    {
+      "url": "https://kontur.ru/press/news/85817-udostoveryayushchiy_centr_pri_uchastii_kriptopro",
+      "checkedAt": "2026-12-03T08:53:22.403Z",
+      "status": 200,
+      "finalUrl": "https://kontur.ru/press/news/85817-udostoveryayushchiy_centr_pri_uchastii_kriptopro",
+      "title": "Удостоверяющий центр Контура при участии КриптоПро внедрил мобильную подпись — СКБ Контур",
+      "log": "browser-log.json",
+      "file": "8197cb611c442e.html",
+      "sha256": "f6bf859d30fbb9065954daf088f5bbd018b788fc23bf060c815b8dd9a2add3f8",
+      "textFile": "8197cb611c442e.txt",
+      "textSha256": "cf6c1b804862568d83ffac1e6e7dff19f5c3993636e28c47383202d19a12213d"
+    },
+    {
+      "url": "https://kontur.ru/press/news/86334-obnovleniya_v_servisah_kontura",
+      "checkedAt": "2026-12-03T08:53:22.403Z",
+      "status": 200,
+      "finalUrl": "https://kontur.ru/press/news/86334-obnovleniya_v_servisah_kontura",
+      "title": "Обновления в сервисах Контура: июнь 2026 — СКБ Контур",
+      "log": "browser-log.json",
+      "file": "dea03693e7f32a.html",
+      "sha256": "5339a108b9db3c9f0ddd8c5c9a82b75c3b4d9bb90834edd62254f52fc2aa2bbe",
+      "textFile": "dea03693e7f32a.txt",
+      "textSha256": "dbe758e52a096402b5ee8093fa3aeafe913f90f94ac020dd0380accbff18c5e6"
+    },
+    {
+      "url": "https://crypto.kontur.ru/",
+      "checkedAt": "2026-12-03T08:53:22.403Z",
+      "status": 200,
+      "finalUrl": "https://crypto.kontur.ru/",
+      "title": "Подпишите документ электронной подписью или проверьте электронную подпись онлайн — Контур.Крипто",
+      "log": "browser-log.json",
+      "file": "938dfc5f663a19.html",
+      "sha256": "63feb1dc0c39dd0612978a4dbf23650af45285a8d4e1f35a196adb17cbbece31",
+      "textFile": "938dfc5f663a19.txt",
+      "textSha256": "15b7c794a1e544eb44fc1b048d1a95e9d2dc2a9375ef9d279546f59d2f792f21"
+    },
+    {
+      "url": "https://ca.kontur.ru/certificate/158",
+      "checkedAt": "2026-12-03T08:57:30.037Z",
+      "status": 200,
+      "finalUrl": "https://ca.kontur.ru/certificate/91",
+      "title": "ЭП для руководителей и ИП для базовых задач — Удостоверяющий центр",
+      "log": "browser-final-log.json",
+      "file": "31c362b5623dac.html",
+      "sha256": "83eb6fd5335de3249d5b7a3861371aee9c95082c5e8976fbdaa5f9d92665cd8b",
+      "textFile": "31c362b5623dac.txt",
+      "textSha256": "5979c5652c44b35548418d982f677703689c6053de4ccfeb6338e4857a2ec5eb"
+    },
+    {
+      "url": "https://ca.kontur.ru/about/documents/48",
+      "checkedAt": "2026-12-03T08:53:26.097Z",
+      "status": 200,
+      "finalUrl": "https://ca.kontur.ru/about/documents/48",
+      "title": "Регламент Удостоверяющего центра АО «ПФ «СКБ Контур» от 22.01.2026 — Удостоверяющий центр",
+      "log": "browser-log.json",
+      "file": "951134e94a2609.html",
+      "sha256": "503a844ce7529c1a8ccf7e95f907bc541f5a0fb6a661b4c574e14310418a488f",
+      "textFile": "951134e94a2609.txt",
+      "textSha256": "035b2a5e657827237512f765faf039aa463ab7dfddfd039dfc4b19d6c35f768c"
+    },
+    {
+      "url": "https://support.kontur.ru/ca/86928-podbor_tarifa",
+      "checkedAt": "2026-12-03T08:53:26.097Z",
+      "status": 200,
+      "finalUrl": "https://support.kontur.ru/ca/86928-podbor_tarifa",
+      "title": "Как подобрать электронную подпись — Электронная подпись — Справка по продуктам Контура",
+      "log": "browser-log.json",
+      "file": "97b39beb2b70f9.html",
+      "sha256": "fdd345d73baa46e59f8a678323de1bee01049cbda370b644625c9e6dd8a714ec",
+      "textFile": "97b39beb2b70f9.txt",
+      "textSha256": "8f9bce40a927f249667b31a6bb63ee9394b8688e5c57d0c6075ca6cc051a670b"
+    },
+    {
+      "url": "https://kontur.ru/partnership/online/ca",
+      "checkedAt": "2026-12-03T08:53:26.098Z",
+      "status": 200,
+      "finalUrl": "https://kontur.ru/partnership/online/ca",
+      "title": "Партнерская / реферальная программа Удостоверяющий Центр — Партнёрство с Контуром",
+      "log": "browser-log.json",
+      "file": "03bcb8683f3024.html",
+      "sha256": "451462557e40ec2b7da30e38d50580c683c732d84aa890c2c53a18bdc4339242",
+      "textFile": "03bcb8683f3024.txt",
+      "textSha256": "7811302dcbd21f7d0b97fac43a9d6f9292e6cbe1803e053132d89fdbc5dca39c"
+    },
+    {
+      "url": "https://kontur.ru/partnership/sclegal",
+      "checkedAt": "2026-12-03T08:53:26.098Z",
+      "status": 200,
+      "finalUrl": "https://kontur.ru/partnership/sclegal",
+      "title": "Официальный представитель Контура: Заработок до 60% от оплаты ваших клиентов — Партнёрство с Контуром",
+      "log": "browser-log.json",
+      "file": "1178641b904549.html",
+      "sha256": "b02c736921ed2d37e12bed07df5745b79d213c340eecb881406cdd5d5334c594",
+      "textFile": "1178641b904549.txt",
+      "textSha256": "6352dff11e1f8fed253fca0beee81e256e199be19f9d0825fd5ea19327c8849a"
+    },
+    {
+      "url": "https://kontur.ru/partnership/blog/85723-pravila_rascheta_voznagrazhdeniya_referalnoy_programmy",
+      "checkedAt": "2026-12-03T08:53:29.477Z",
+      "status": 200,
+      "finalUrl": "https://kontur.ru/partnership/blog/85723-pravila_rascheta_voznagrazhdeniya_referalnoy_programmy",
+      "title": "Правила расчета вознаграждения реферальной программы Контура в 2026 году — Партнёрство с Контуром",
+      "log": "browser-log.json",
+      "file": "08a375300a37bf.html",
+      "sha256": "04819c1635870d161d3a7f971bcd61ddbf5dc2c2f1639abcfe4e4db4f4dcaaab",
+      "textFile": "08a375300a37bf.txt",
+      "textSha256": "3cc72c456089335a461c6d8684729eff0b23795a1162a1f57a898db2a9deba9f"
+    },
+    {
+      "url": "https://support.kontur.ru/ca/80916-rabota_s_sertifikatami_organizacii",
+      "checkedAt": "2026-12-03T08:53:29.477Z",
+      "status": 200,
+      "finalUrl": "https://support.kontur.ru/ca/80916-rabota_s_sertifikatami_organizacii",
+      "title": "Работа с сертификатами организации — Электронная подпись — Справка по продуктам Контура",
+      "log": "browser-log.json",
+      "file": "026e4fdfe03a72.html",
+      "sha256": "7d8c59656c8cec29e08a4cbeb8e2dcbb4bde1014d0c9ab3329ea6edfbc2172c1",
+      "textFile": "026e4fdfe03a72.txt",
+      "textSha256": "adf4442daea39dbb3bb1c7173ac991d4323aa76481768e333a13f78bb00a16c5"
+    },
+    {
+      "url": "https://ca.kontur.ru/articles",
+      "checkedAt": "2026-12-03T08:53:29.477Z",
+      "status": 200,
+      "finalUrl": "https://ca.kontur.ru/articles",
+      "title": "Электронная подпись (ЭЦП) и торговые площадки (ЭТП) | Статьи УЦ СКБ Контур — Удостоверяющий центр",
+      "log": "browser-log.json",
+      "file": "c831a55e3031eb.html",
+      "sha256": "3e3b4e512689c87327cce259fa172307f0436b8e995fc3170628cf3b36d0d298",
+      "textFile": "c831a55e3031eb.txt",
+      "textSha256": "6ac233faa1edf70ed99d6accd29f55ffeabbb337228aecae4e3e4a2c90deeb21"
+    },
+    {
+      "url": "https://kontur.ru/press/news",
+      "checkedAt": "2026-12-03T08:53:29.477Z",
+      "status": 200,
+      "finalUrl": "https://kontur.ru/press/news",
+      "title": "Новости — СКБ Контур",
+      "log": "browser-log.json",
+      "file": "5de988abaa9bf1.html",
+      "sha256": "5bb391813fc4ed9ebf41a673dabcc71f7960f2ea65e3c1462698e02aa1f8e448",
+      "textFile": "5de988abaa9bf1.txt",
+      "textSha256": "db3ecd33b8feff26de0ed3e577b0fa17f726b3108e5800ec54687d8048235a57"
+    },
+    {
+      "url": "https://kontur.ru/mchd/news",
+      "checkedAt": "2026-12-03T08:53:29.478Z",
+      "status": 404,
+      "finalUrl": "https://kontur.ru/mchd/news",
+      "title": "Страница не найдена",
+      "log": "browser-log.json",
+      "file": "c6d01aabb675e8.html",
+      "sha256": "c8737bedc64f418284c09fb07d5a2da9f5535510ac6a947b4d035a93c6b7d3f8",
+      "textFile": "c6d01aabb675e8.txt",
+      "textSha256": "515b713447402a9c529ca921c6e235318f88bdb64760edc4d42a6779cad4345a"
+    },
+    {
+      "url": "https://kontur.ru/mchd/news?page=2",
+      "checkedAt": "2026-12-03T08:53:31.823Z",
+      "status": 404,
+      "finalUrl": "https://kontur.ru/mchd/news?page=2",
+      "title": "Страница не найдена",
+      "log": "browser-log.json",
+      "file": "557b3ff9c95918.html",
+      "sha256": "8e9730e26ef9f9b7016ce23932e3c3927ecd6e78e5d45c7805a15d3b47815338",
+      "textFile": "557b3ff9c95918.txt",
+      "textSha256": "515b713447402a9c529ca921c6e235318f88bdb64760edc4d42a6779cad4345a"
+    },
+    {
+      "url": "https://ca.kontur.ru/about/documents",
+      "checkedAt": "2026-12-03T08:55:18.793Z",
+      "status": 200,
+      "finalUrl": "https://ca.kontur.ru/about/documents",
+      "title": "Документы для работы с электронной подписью и грамотного участия в торгах — Удостоверяющий центр",
+      "log": "browser-extra-log.json",
+      "file": "74a7b3ceffa75c.html",
+      "sha256": "75ea111f51762f46ab069ab949e8a2441c11e3864687d236f7a05ceef025e100",
+      "textFile": "74a7b3ceffa75c.txt",
+      "textSha256": "bcd47a07fb1f78f56b9b7b26acb57612474e9dfcdc51dadd43f7978ea62fb870"
+    },
+    {
+      "url": "https://ca.kontur.ru/articles/89663-token_dlya_elektronnoj_podpisi",
+      "checkedAt": "2026-12-03T08:55:18.794Z",
+      "status": 200,
+      "finalUrl": "https://ca.kontur.ru/articles/89663-token_dlya_elektronnoj_podpisi",
+      "title": "Токен для ЭЦП: как выбрать, где получить, требования, стоимость, проверка токена для ЭЦП — Удостоверяющий центр",
+      "log": "browser-extra-log.json",
+      "file": "b5eb93bd2c8985.html",
+      "sha256": "bdb16421649a864c3e85feeb9fd115184554b92360cc02b73bafa1e224a9f1de",
+      "textFile": "b5eb93bd2c8985.txt",
+      "textSha256": "9d8d3ea8e27c65183bdeaa790d476f3f78d41ac9ae9cb2e197c9d2dd35856085"
+    },
+    {
+      "url": "https://kontur.ru/press/news/90396-novaya_integraciya_konturdiadoka_s_1sfresh",
+      "checkedAt": "2026-12-03T08:55:18.795Z",
+      "status": 200,
+      "finalUrl": "https://kontur.ru/press/news/90396-novaya_integraciya_konturdiadoka_s_1sfresh",
+      "title": "Более 200 компаний протестировали новую интеграцию Контур.Диадока с 1С:Фреш — СКБ Контур",
+      "log": "browser-extra-log.json",
+      "file": "1918b828bbb87d.html",
+      "sha256": "f0ed2aa45bf4e32aa54daef06b387454790c8d1b8355b393d9a960293bb8bfef",
+      "textFile": "1918b828bbb87d.txt",
+      "textSha256": "92c82acc445ceee55119fd2331a340305974870ed32e2904b577aa1688f59fff"
+    },
+    {
+      "url": "https://kontur.ru/press/news/89729-auditoriya_mobilnogo_prilozheniya",
+      "checkedAt": "2026-12-03T08:55:18.795Z",
+      "status": 200,
+      "finalUrl": "https://kontur.ru/press/news/89729-auditoriya_mobilnogo_prilozheniya",
+      "title": "Аудитория мобильного приложения Контур.Диадока выросла в 2,5 раза — СКБ Контур",
+      "log": "browser-extra-log.json",
+      "file": "8f9e62c40d488c.html",
+      "sha256": "82013154118bd763629898cc8f80502a822d6964c42bdfd50ff37869650b75da",
+      "textFile": "8f9e62c40d488c.txt",
+      "textSha256": "32facf35055fbf838a326e7afde8b8166b21b1426be9aaabd492d8b073c66b9f"
+    },
+    {
+      "url": "https://kontur.ru/press/news/89427-sotrudnichestvo_dlya_razvitiya_predprinimatelstva",
+      "checkedAt": "2026-12-03T08:55:18.795Z",
+      "status": 200,
+      "finalUrl": "https://kontur.ru/press/news/89427-sotrudnichestvo_dlya_razvitiya_predprinimatelstva",
+      "title": "СКБ Контур и Центр «Мой бизнес» в Хабаровском крае договорились о сотрудничестве для развития предпринимательства — СКБ Контур",
+      "log": "browser-extra-log.json",
+      "file": "790b3bdfe952a4.html",
+      "sha256": "475903fa1c2d51a7bbdb33dffa8bb3e7d588a810bbc648a27f844622f225ecda",
+      "textFile": "790b3bdfe952a4.txt",
+      "textSha256": "9b9325d6077a26bff939ab820b2d6a10db0e3da7f9497f32d4e6e04ae28de129"
+    },
+    {
+      "url": "https://kontur.ru/press/news/89772-vernyj_i_kontur_zapustili_obmen_elektronnymi_transportnymi_nakladnymi",
+      "checkedAt": "2026-12-03T08:55:27.181Z",
+      "status": 200,
+      "finalUrl": "https://kontur.ru/press/news/89772-vernyj_i_kontur_zapustili_obmen_elektronnymi_transportnymi_nakladnymi",
+      "title": "«Верный» и Контур запустили обмен электронными транспортными накладными — СКБ Контур",
+      "log": "browser-extra-log.json",
+      "file": "5f3f04d26a9001.html",
+      "sha256": "8bbd8d6d076609331db394fc52dc66c33a3f4b5a894483e28f40227b19612462",
+      "textFile": "5f3f04d26a9001.txt",
+      "textSha256": "74b9d9261d361242dc56f7d370679971eb63bae3aae3e45cfc043d6e852c6439"
+    },
+    {
+      "url": "https://kontur.ru/press/news/89527-avtomaticheskij_rouming_v_transgranichnom_edo",
+      "checkedAt": "2026-12-03T08:55:27.181Z",
+      "status": 200,
+      "finalUrl": "https://kontur.ru/press/news/89527-avtomaticheskij_rouming_v_transgranichnom_edo",
+      "title": "Контур запустил автоматический роуминг в трансграничном ЭДО — СКБ Контур",
+      "log": "browser-extra-log.json",
+      "file": "df9f35f83575f2.html",
+      "sha256": "26b2e11d4aea5b320ab28ca82e42709b1543009e59408d0b860e2444bf2ec281",
+      "textFile": "df9f35f83575f2.txt",
+      "textSha256": "450648f8e23b7ccd1a83963a3fff2c7b87761e7dd9d4d5f241e2654f6fd32c6a"
+    },
+    {
+      "url": "https://kontur-ep.ru/kep-mchd",
+      "checkedAt": "2026-12-03T08:55:27.182Z",
+      "status": 200,
+      "finalUrl": "https://ca.kontur.ru/certificate/44",
+      "title": "Базовая подпись для сотрудника — Удостоверяющий центр",
+      "log": "browser-extra-log.json",
+      "file": "0a526b5bb348ff.html",
+      "sha256": "2b356997488d07320f9b37a25221526568f3eed8fa321a8a6159e2d02f077579",
+      "textFile": "0a526b5bb348ff.txt",
+      "textSha256": "317f30bdf69bd20495314ea3b247bb4a89fdcd9aae786211f9f8d07b78a31d3c"
+    },
+    {
+      "url": "https://kontur.ru/press/news?page=2",
+      "checkedAt": "2026-12-03T08:57:30.038Z",
+      "status": 200,
+      "finalUrl": "https://kontur.ru/press/news?page=2",
+      "title": "Новости (Страница №2) — СКБ Контур",
+      "log": "browser-final-log.json",
+      "file": "a836441beee5ee.html",
+      "sha256": "465e6be4fc4a12647ad16d9cff14f5fc2946cea61055317ae49ba3c11e5d476c",
+      "textFile": "a836441beee5ee.txt",
+      "textSha256": "a4a53dfb258869125e77108f290ed0ab60e90db46304228d48835dd679d858b7"
+    },
+    {
+      "url": "https://kontur.ru/press/news/development",
+      "checkedAt": "2026-12-03T08:55:27.182Z",
+      "status": 200,
+      "finalUrl": "https://kontur.ru/press/news/development",
+      "title": "Продукты — СКБ Контур",
+      "log": "browser-extra-log.json",
+      "file": "59f734e1be7625.html",
+      "sha256": "d89db9ec9f99f0c369a389d9edb3564ff68b19d530872125599da28c991202a4",
+      "textFile": "59f734e1be7625.txt",
+      "textSha256": "0abc967031ab4e7f56ac22da4f7ded38387a71d7d7ab22a3f1e9ac675730174b"
+    },
+    {
+      "url": "https://www.nalog.gov.ru/rn77/related_activities/ucfns/dlucfns/",
+      "checkedAt": "2026-12-03T08:55:33.968Z",
+      "status": 200,
+      "finalUrl": "https://www.nalog.gov.ru/rn77/related_activities/ucfns/dlucfns/",
+      "title": "Доверенные лица УЦ ФНС России | ФНС России | 77 город Москва",
+      "log": "browser-extra-log.json",
+      "file": "a64f208759e826.html",
+      "sha256": "cf97346066833f9f4e90bc9e6e9ce1c75799a9697b234e23f9bbcb7ab14ed5eb",
+      "textFile": "a64f208759e826.txt",
+      "textSha256": "2ff20580cfd90572d1c188826fe6974e607383a1d9c4502182d8b05e45cb22c5"
+    },
+    {
+      "url": "https://kontur.ru/lp/kep-diadoc-sale",
+      "checkedAt": "2026-12-03T08:57:30.038Z",
+      "status": 200,
+      "finalUrl": "https://kontur.ru/lp/kep-diadoc-sale",
+      "title": "Диадок со скидкой 10% к вашей электронной подписи",
+      "log": "browser-final-log.json",
+      "file": "7f502a3e93391c.html",
+      "sha256": "ca2dad724384aaa88fc1a8897c7a988514a550254bdeafdecd638df0e98164c9",
+      "textFile": "7f502a3e93391c.txt",
+      "textSha256": "d8a72fc8bb500cd325dfc23660f2b473a206e00ed89c1122798237144eeff0ab"
+    },
+    {
+      "url": "https://kontur.ru/about/licences",
+      "checkedAt": "2026-12-03T08:57:30.038Z",
+      "status": 200,
+      "finalUrl": "https://kontur.ru/about/licences",
+      "title": "Лицензии — СКБ Контур",
+      "log": "browser-final-log.json",
+      "file": "6cdda42a2fa37c.html",
+      "sha256": "251a31c0b8fe3314f3eb6854240f57f71dd3ba99978c6621e1708e8af35001bb",
+      "textFile": "6cdda42a2fa37c.txt",
+      "textSha256": "62de7ca28d3bbb8729fe1270eafa920dd8b0676cf8275feb3721fdc4f942ac9a"
+    },
+    {
+      "url": "https://kontur.ru/press/news?page=3",
+      "checkedAt": "2026-12-03T08:57:30.039Z",
+      "status": 200,
+      "finalUrl": "https://kontur.ru/press/news?page=3",
+      "title": "Новости (Страница №3) — СКБ Контур",
+      "log": "browser-final-log.json",
+      "file": "0db2395fbe077f.html",
+      "sha256": "734261dc4b30e7c6ca5734e71e329a74977e841350a2efbf1e2ee15bbe15c36f",
+      "textFile": "0db2395fbe077f.txt",
+      "textSha256": "a4a53dfb258869125e77108f290ed0ab60e90db46304228d48835dd679d858b7"
+    }
+  ],
+  "proposalIds": [
+    "KONTUR-20261203-PROMO-REPLACE",
+    "KONTUR-20261203-KEP-MCHD-TOOLTIP",
+    "KONTUR-20261203-CATALOG-1",
+    "KONTUR-20261203-CATALOG-2",
+    "KONTUR-20261203-CATALOG-3",
+    "KONTUR-20261203-MCHD-TERM",
+    "KONTUR-20261203-EVENT-1CFRESH",
+    "KONTUR-20261203-EVENT-AUTOROAMING"
+  ]
+}

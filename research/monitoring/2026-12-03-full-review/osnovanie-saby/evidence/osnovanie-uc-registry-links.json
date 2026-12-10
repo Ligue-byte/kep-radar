@@ -1,0 +1,130 @@
+[
+  {
+    "text": "",
+    "href": "https://e-trust.gosuslugi.ru/"
+  },
+  {
+    "text": "Скачать TSL",
+    "href": "https://e-trust.gosuslugi.ru/app/scc/portal/api/v1/portal/ca/getxml"
+  },
+  {
+    "text": "\n                  Проверка квалифицированной ЭП\n                ",
+    "href": "https://e-trust.gosuslugi.ru/check/sign"
+  },
+  {
+    "text": "\n                  Проверка УНЭП\n                ",
+    "href": "https://e-trust.gosuslugi.ru/check/sign-unep"
+  },
+  {
+    "text": "\n                  Проверка cертификата\n                ",
+    "href": "https://e-trust.gosuslugi.ru/check/cert"
+  },
+  {
+    "text": "\n                  Проверка МЧД\n                ",
+    "href": "https://e-trust.gosuslugi.ru/check-emchd/once"
+  },
+  {
+    "text": "\n                  Проверка МЧД и сертификата представителя\n                ",
+    "href": "https://e-trust.gosuslugi.ru/check-emchd/cert"
+  },
+  {
+    "text": "\n                  Проверка МЧД и ЭП представителя\n                ",
+    "href": "https://e-trust.gosuslugi.ru/check-emchd/sign"
+  },
+  {
+    "text": "Аккредитованные УЦ",
+    "href": "https://e-trust.gosuslugi.ru/registry/accreditation"
+  },
+  {
+    "text": "Головной УЦ",
+    "href": "https://e-trust.gosuslugi.ru/registry/main"
+  },
+  {
+    "text": "Сертификаты УФО",
+    "href": "https://e-trust.gosuslugi.ru/registry/cert"
+  },
+  {
+    "text": "Сертификаты, переданные АУЦ",
+    "href": "https://e-trust.gosuslugi.ru/registry/cert-auc"
+  },
+  {
+    "text": "Проверка ЭП",
+    "href": "https://e-trust.gosuslugi.ru/check"
+  },
+  {
+    "text": "Проверка квалифицированной ЭП",
+    "href": "https://e-trust.gosuslugi.ru/check/sign"
+  },
+  {
+    "text": "Проверка УНЭП",
+    "href": "https://e-trust.gosuslugi.ru/check/sign-unep"
+  },
+  {
+    "text": "Проверка cертификата",
+    "href": "https://e-trust.gosuslugi.ru/check/cert"
+  },
+  {
+    "text": "Проверка МЧД",
+    "href": "https://e-trust.gosuslugi.ru/check-emchd"
+  },
+  {
+    "text": "Проверка МЧД",
+    "href": "https://e-trust.gosuslugi.ru/check-emchd/once"
+  },
+  {
+    "text": "Проверка МЧД и сертификата представителя",
+    "href": "https://e-trust.gosuslugi.ru/check-emchd/cert"
+  },
+  {
+    "text": "Проверка МЧД и ЭП представителя",
+    "href": "https://e-trust.gosuslugi.ru/check-emchd/sign"
+  },
+  {
+    "text": "Реестры",
+    "href": "https://e-trust.gosuslugi.ru/registry"
+  },
+  {
+    "text": "Аккредитованные УЦ",
+    "href": "https://e-trust.gosuslugi.ru/registry/accreditation"
+  },
+  {
+    "text": "Головной УЦ",
+    "href": "https://e-trust.gosuslugi.ru/registry/main"
+  },
+  {
+    "text": "Сертификаты УФО",
+    "href": "https://e-trust.gosuslugi.ru/registry/cert"
+  },
+  {
+    "text": "Сертификаты, переданные АУЦ",
+    "href": "https://e-trust.gosuslugi.ru/registry/cert-auc"
+  },
+  {
+    "text": "Мониторинг АУЦ",
+    "href": "https://e-trust.gosuslugi.ru/monitoring"
+  },
+  {
+    "text": "Минцифры России",
+    "href": "https://digital.gov.ru/"
+  },
+  {
+    "text": "+7 (495) 771 8000",
+    "href": "tel:+7(495)7718000"
+  },
+  {
+    "text": "office@digital.gov.ru",
+    "href": "mailto:office@digital.gov.ru"
+  },
+  {
+    "text": "digital.gov.ru/ru/appeals/license/",
+    "href": "https://digital.gov.ru/ru/appeals/license/"
+  },
+  {
+    "text": "8 (800) 200 2139",
+    "href": "tel:8(800)2002139"
+  },
+  {
+    "text": "sd@sc.digital.gov.ru",
+    "href": "mailto:sd@sc.digital.gov.ru"
+  }
+]

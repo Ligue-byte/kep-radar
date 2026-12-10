@@ -1,0 +1,86 @@
+{
+  "date": "2026-12-07",
+  "status": "Approved combined Market signal and team conclusion applied in the review table and local Market HTML; ready for next user corrections",
+  "approval": "User: «ок согласовано. внеси изменения в таблицу радар обновления, внеси изменеия на страницу сайта» following the combined Diadoc/Saby signal and synthesis conclusion",
+  "scope": {
+    "conclusion": {
+      "item": 4,
+      "row": 54,
+      "card": 3
+    },
+    "npd": {
+      "item": 16,
+      "row": 73,
+      "card": 3
+    },
+    "demographicConclusion": {
+      "item": 46,
+      "row": 114
+    },
+    "iitNameOnly": {
+      "item": 47,
+      "row": 115
+    },
+    "combinedSignal": {
+      "item": 48,
+      "row": 116,
+      "card": 4
+    },
+    "oldSignalHistory": {
+      "row": 63,
+      "preserved": true
+    }
+  },
+  "spreadsheet": "https://docs.google.com/spreadsheets/d/1oa-QubX3hyzqpLXZiq3uiNLHn35OBPaO5c-piu8AQlo/edit#gid=1945117190&fvid=814538864",
+  "page": "research/updates/2026-12-07-market-feedback/view/Market — вычитка 07.12.2026.html",
+  "data": "research/updates/2026-12-07-market-feedback/approved-candidate-data.json",
+  "builder": "research/updates/2026-12-07-market-feedback/build-approved.mjs",
+  "verification": {
+    "sheetRowsUpdated": [
+      {
+        "item": 4,
+        "row": 54
+      },
+      {
+        "item": 16,
+        "row": 73
+      },
+      {
+        "item": 46,
+        "row": 114
+      },
+      {
+        "item": 47,
+        "row": 115
+      },
+      {
+        "item": 48,
+        "row": 116
+      }
+    ],
+    "unrelatedCellsPreserved": 1910,
+    "userCommentsAndDecisionsPreserved": true,
+    "originalDiadocHistoryRow63Preserved": true,
+    "nativeTableAndCurrentFilterEndRow": 116,
+    "originalFourOtherSignalsUnchanged": true,
+    "otherThreeConclusionsUnchanged": true,
+    "htmlSyntax": true,
+    "approvedContentVerified": true,
+    "iitNameVerifiedAcrossSlices": true,
+    "iitGovernmentExplanationPreserved": true,
+    "protectedFilesUnchanged": 222,
+    "browserQa": "Blocked by file:// URL policy; no workaround attempted. Static HTML, pure renderer functions and data verified.",
+    "published": false,
+    "html": "research/updates/2026-12-07-market-feedback/view/Market — вычитка 07.12.2026.html",
+    "sha256": "865c07dad258f4e73c68a628fca91f15b35e27161a854eefb080b86ee3c4894a"
+  },
+  "siteScope": "Local review page only. Existing root source modules, dist, other pages and published copies retain their previous bytes.",
+  "remaining": {
+    "treasury": "Latest shortened interpretation not approved; existing local copy retained unchanged",
+    "otherPages": "No HTML prepared",
+    "reputation": "Untouched",
+    "publishing": "Not run"
+  },
+  "qaLimits": "file:// browser access rejected by URL policy; no alternate browser route attempted. Checked native sheet readback/formatting and pure renderer functions. Native export succeeded but download did not complete; no table screenshot claimed.",
+  "nextAction": "Use this local Market HTML and this candidate-data.json as latest review edition. Continue user corrections. No publication or changes to other pages without instruction."
+}

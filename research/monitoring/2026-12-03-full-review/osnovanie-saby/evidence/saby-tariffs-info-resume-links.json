@@ -1,0 +1,610 @@
+[
+  {
+    "text": "Начать работу",
+    "href": "https://online.saby.ru/page/saby-app?add_gtm=true"
+  },
+  {
+    "text": "Продукты",
+    "href": "https://saby.ru/products"
+  },
+  {
+    "text": "Тарифы",
+    "href": "https://saby.ru/tariffs"
+  },
+  {
+    "text": "Контакты",
+    "href": "https://saby.ru/contacts"
+  },
+  {
+    "text": "Поддержка",
+    "href": "https://saby.ru/support"
+  },
+  {
+    "text": "Из чего складывается стоимость?",
+    "href": "https://saby.ru/tariffs/info#q1_1"
+  },
+  {
+    "text": "Что такое аккаунт?",
+    "href": "https://saby.ru/tariffs/info#q1_2"
+  },
+  {
+    "text": "На что действует тариф?",
+    "href": "https://saby.ru/tariffs/info#q1_3"
+  },
+  {
+    "text": "Смена тарифа",
+    "href": "https://saby.ru/tariffs/info#q1_4"
+  },
+  {
+    "text": "Комбинирование тарифов в аккаунте",
+    "href": "https://saby.ru/tariffs/info#q1_5"
+  },
+  {
+    "text": "Подключение нескольких компаний",
+    "href": "https://saby.ru/tariffs/info#%D0%9A%D0%BE%D0%BC%D0%BF%D0%B0%D0%BD%D0%B8%D0%B8"
+  },
+  {
+    "text": "Расширение тарифов",
+    "href": "https://saby.ru/tariffs/info#q1_7"
+  },
+  {
+    "text": "Пользователи и сотрудники",
+    "href": "https://saby.ru/tariffs/info#%D0%9F%D0%BE%D0%BB%D1%8C%D0%B7%D0%BE%D0%B2%D0%B0%D1%82%D0%B5%D0%BB%D0%B8_%D0%B8_%D1%81%D0%BE%D1%82%D1%80%D1%83%D0%B4%D0%BD%D0%B8%D0%BA%D0%B8"
+  },
+  {
+    "text": "Уведомления о событиях",
+    "href": "https://saby.ru/tariffs/info#%D0%A3%D0%B2%D0%B5%D0%B4%D0%BE%D0%BC%D0%BB%D0%B5%D0%BD%D0%B8%D1%8F_%D0%BE_%D1%81%D0%BE%D0%B1%D1%8B%D1%82%D0%B8%D1%8F%D1%85"
+  },
+  {
+    "text": "Рассылка чеков ОФД по смс, email",
+    "href": "https://saby.ru/tariffs/info#%D0%A0%D0%B0%D1%81%D1%81%D1%8B%D0%BB%D0%BA%D0%B0_%D1%87%D0%B5%D0%BA%D0%BE%D0%B2"
+  },
+  {
+    "text": "Почековая и подневная тарификация ОФД",
+    "href": "https://saby.ru/tariffs/info#%D1%82%D0%B0%D1%80%D0%B8%D1%84%D0%B8%D0%BA%D0%B0%D1%86%D0%B8%D1%8F_%D0%9E%D0%A4%D0%94"
+  },
+  {
+    "text": "Хранение документов",
+    "href": "https://saby.ru/tariffs/info#%D1%85%D1%80%D0%B0%D0%BD%D0%B5%D0%BD%D0%B8%D0%B5_%D0%B4%D0%BE%D0%BA%D1%83%D0%BC%D0%B5%D0%BD%D1%82%D0%BE%D0%B2"
+  },
+  {
+    "text": "Тарификация выпуска",
+    "href": "https://saby.ru/tariffs/info#%D0%AD%D0%9F"
+  },
+  {
+    "text": "Типы носителей",
+    "href": "https://saby.ru/tariffs/info#%D0%AD%D0%9F_%D0%B2%D0%B8%D0%B4%D1%8B"
+  },
+  {
+    "text": "Машиночитаемая доверенность (МЧД)",
+    "href": "https://saby.ru/tariffs/info#%D0%9C%D0%A7%D0%94"
+  },
+  {
+    "text": "Что такое «точка продаж»?",
+    "href": "https://saby.ru/tariffs/info#%D0%A2%D0%BE%D1%87%D0%BA%D0%B0_%D0%BF%D1%80%D0%BE%D0%B4%D0%B0%D0%B6"
+  },
+  {
+    "text": "Тарификация доп. точек к тарифам розницы",
+    "href": "https://saby.ru/tariffs/info#%D0%A2%D0%B0%D1%80%D0%B8%D1%84%D0%B8%D0%BA%D0%B0%D1%86%D0%B8%D1%8F_%D0%B4%D0%BE%D0%BF_%D1%82%D0%BE%D1%87%D0%B5%D0%BA"
+  },
+  {
+    "text": "Обмен данными с ЕГАИС",
+    "href": "https://saby.ru/tariffs/info#%D0%AD%D0%9F_%D0%95%D0%93%D0%90%D0%98%D0%A1"
+  },
+  {
+    "text": "Тарификация доп. точек к тарифам «Маркировка»,«ЕГАИС», «Меркурий»",
+    "href": "https://saby.ru/tariffs/info#%D0%9C%D0%B0%D1%80%D0%BA%D0%B8%D1%80%D0%BE%D0%B2%D0%BA%D0%B0_%D0%95%D0%93%D0%90%D0%98%D0%A1_%D0%9C%D0%B5%D1%80%D0%BA%D1%83%D1%80%D0%B8%D0%B9"
+  },
+  {
+    "text": "Торговля и производство",
+    "href": "https://saby.ru/tariffs/info#%D0%A2%D0%BE%D1%80%D0%B3%D0%BE%D0%B2%D0%BB%D1%8F_%D0%B8_%D0%BF%D1%80%D0%BE%D0%B8%D0%B7%D0%B2%D0%BE%D0%B4%D1%81%D1%82%D0%B2%D0%BE"
+  },
+  {
+    "text": "Тариф «Нулевка или ИП без сотрудников»",
+    "href": "https://saby.ru/tariffs/info#%D0%9D%D1%83%D0%BB%D0%B5%D0%B2%D0%B0%D1%8F_%D0%BE%D1%82%D1%87%D0%B5%D1%82%D0%BD%D0%BE%D1%81%D1%82%D1%8C"
+  },
+  {
+    "text": "Тарифы для ИП и ЮЛ на АУСН",
+    "href": "https://saby.ru/tariffs/info#%D0%90%D0%A3%D0%A1%D0%9D"
+  },
+  {
+    "text": "Тариф «Выгодный старт»",
+    "href": "https://saby.ru/tariffs/info#%D0%92%D1%8B%D0%B3%D0%BE%D0%B4%D0%BD%D1%8B%D0%B9_%D1%81%D1%82%D0%B0%D1%80%D1%82"
+  },
+  {
+    "text": "Сравнение тарифов отчетности",
+    "href": "https://saby.ru/tariffs/info#%D0%A1%D1%80%D0%B0%D0%B2%D0%BD%D0%B5%D0%BD%D0%B8%D0%B5_%D0%9E%D1%82%D1%87%D0%B5%D1%82%D0%BD%D0%BE%D1%81%D1%82%D1%8C"
+  },
+  {
+    "text": "Тарификация направлений сдачи и филиалов",
+    "href": "https://saby.ru/tariffs/info#%D0%9E%D0%B3%D1%80%D0%B0%D0%BD%D0%B8%D1%87%D0%B5%D0%BD%D0%B8%D0%B5_%D0%9B%D0%B5%D0%B3%D0%BA%D0%B8%D0%B9"
+  },
+  {
+    "text": "Корпоративный тариф",
+    "href": "https://saby.ru/tariffs/info#%D0%9A%D0%BE%D1%80%D0%BF%D0%BE%D1%80%D0%B0%D1%82%D0%B8%D0%B2%D0%BD%D1%8B%D0%B9_%D1%82%D0%B0%D1%80%D0%B8%D1%84"
+  },
+  {
+    "text": "Ограничения в сдаче отчётов",
+    "href": "https://saby.ru/tariffs/info#q3_3"
+  },
+  {
+    "text": "Передача лицензии другой компании",
+    "href": "https://saby.ru/tariffs/info#q3_4"
+  },
+  {
+    "text": "Отчеты в Росприроднадзор",
+    "href": "https://saby.ru/tariffs/info#%D0%9E%D1%82%D1%87%D0%B5%D1%82%D0%BD%D0%BE%D1%81%D1%82%D1%8C_%D0%A0%D0%9F%D0%9D"
+  },
+  {
+    "text": "Отчеты в ФСКАТР (ФСРАР)",
+    "href": "https://saby.ru/tariffs/info#%D0%9E%D1%82%D1%87%D0%B5%D1%82%D0%BD%D0%BE%D1%81%D1%82%D1%8C_%D0%A4%D0%A1%D0%A0%D0%90%D0%A0"
+  },
+  {
+    "text": "Тарификация сотрудников, НДС, ЕНС",
+    "href": "https://saby.ru/tariffs/info#%D0%A1%D0%B2%D0%B5%D1%80%D0%BA%D0%B0_%D1%81%D0%BE%D1%82%D1%80%D1%83%D0%B4%D0%BD%D0%B8%D0%BA%D0%BE%D0%B2"
+  },
+  {
+    "text": "Тарифы для организации работы",
+    "href": "https://saby.ru/tariffs/info#%D0%A2%D0%B0%D1%80%D0%B8%D1%84%D1%8B_%D0%B4%D0%BB%D1%8F_%D0%BE%D1%80%D0%B3%D0%B0%D0%BD%D0%B8%D0%B7%D0%B0%D1%86%D0%B8%D0%B8_%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D1%8B"
+  },
+  {
+    "text": "Тарифы для оказания услуг клиентам",
+    "href": "https://saby.ru/tariffs/info#%D0%A2%D0%B0%D1%80%D0%B8%D1%84%D1%8B_%D0%B4%D0%BB%D1%8F_%D0%BE%D0%BA%D0%B0%D0%B7%D0%B0%D0%BD%D0%B8%D1%8F_%D1%83%D1%81%D0%BB%D1%83%D0%B3_%D0%BA%D0%BB%D0%B8%D0%B5%D0%BD%D1%82%D0%B0%D0%BC"
+  },
+  {
+    "text": "Как подключить тарифы клиенту",
+    "href": "https://saby.ru/tariffs/info#%D0%9A%D0%B0%D0%BA_%D0%BF%D0%BE%D0%B4%D0%BA%D0%BB%D1%8E%D1%87%D0%B8%D1%82%D1%8C_%D1%82%D0%B0%D1%80%D0%B8%D1%84%D1%8B_%D0%BA%D0%BB%D0%B8%D0%B5%D0%BD%D1%82%D1%83"
+  },
+  {
+    "text": "Обмен с контрагентами",
+    "href": "https://saby.ru/tariffs/info#%D0%9E%D0%B1%D0%BC%D0%B5%D0%BD_%D1%81_%D0%BA%D0%BE%D0%BD%D1%82%D1%80%D0%B0%D0%B3%D0%B5%D0%BD%D1%82%D0%B0%D0%BC%D0%B8"
+  },
+  {
+    "text": "Заказы и поставки (EDI)",
+    "href": "https://saby.ru/tariffs/info#%D0%97%D0%B0%D0%BA%D0%B0%D0%B7%D1%8B_%D0%B8_%D0%BF%D0%BE%D1%81%D1%82%D0%B0%D0%B2%D0%BA%D0%B8"
+  },
+  {
+    "text": "Электронные перевозочные документы",
+    "href": "https://saby.ru/tariffs/info#%D0%AD%D0%9F%D0%94"
+  },
+  {
+    "text": "Внутренний ЭДО",
+    "href": "https://saby.ru/tariffs/info#%D0%92%D0%BD%D1%83%D1%82%D1%80%D0%B5%D0%BD%D0%BD%D0%B8%D0%B9_%D0%AD%D0%94%D0%9E"
+  },
+  {
+    "text": "Обмен с иностранными партнерами",
+    "href": "https://saby.ru/tariffs/info#%D0%9E%D0%B1%D0%BC%D0%B5%D0%BD_%D1%81_%D0%B8%D0%BD%D0%BE%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%BD%D1%8B%D0%BC%D0%B8_%D0%BF%D0%B0%D1%80%D1%82%D0%BD%D0%B5%D1%80%D0%B0%D0%BC%D0%B8"
+  },
+  {
+    "text": "ЭДО для участников закупок",
+    "href": "https://saby.ru/tariffs/info#%D0%AD%D0%94%D0%9E_%D0%B4%D0%BB%D1%8F_%D1%83%D1%87%D0%B0%D1%81%D1%82%D0%BD%D0%B8%D0%BA%D0%BE%D0%B2_%D0%B7%D0%B0%D0%BA%D1%83%D0%BF%D0%BE%D0%BA"
+  },
+  {
+    "text": "Стоимость внедрения",
+    "href": "https://saby.ru/tariffs/info#%D0%92%D0%BD%D0%B5%D0%B4%D1%80%D0%B5%D0%BD%D0%B8%D0%B5_%D0%AD%D0%94%D0%9E"
+  },
+  {
+    "text": "Возможности интеграции",
+    "href": "https://saby.ru/tariffs/info#%D0%98%D0%BD%D1%82%D0%B5%D0%B3%D1%80%D0%B0%D1%86%D0%B8%D1%8F_%D0%AD%D0%94%D0%9E"
+  },
+  {
+    "text": "расширений.",
+    "href": "https://saby.ru/tariffs/info#q1_7"
+  },
+  {
+    "text": "расширьте",
+    "href": "https://saby.ru/tariffs/info#q1_7"
+  },
+  {
+    "text": "«Доп. сотрудники»",
+    "href": "https://saby.ru/tariffs?tab=time_management"
+  },
+  {
+    "text": "«Пользователи»",
+    "href": "https://saby.ru/tariffs?tab=added"
+  },
+  {
+    "text": "«Доп. пользователи КЭДО»",
+    "href": "https://saby.ru/tariffs?tab=staff"
+  },
+  {
+    "text": "«Доп. пользователи корпоративного портала»",
+    "href": "https://saby.ru/tariffs?tab=staff"
+  },
+  {
+    "text": "«Доп. пользователи мотивации и геймификации»",
+    "href": "https://saby.ru/tariffs?tab=staff"
+  },
+  {
+    "text": "«Доп. пользователь управления целями и KPI»",
+    "href": "https://saby.ru/tariffs?tab=staff"
+  },
+  {
+    "text": "«Доп. пользователь Profile»",
+    "href": "https://saby.ru/tariffs?tab=contragents"
+  },
+  {
+    "text": "«Доп. пользователь Trade»",
+    "href": "https://saby.ru/tariffs?tab=tenders"
+  },
+  {
+    "text": "«Дополнительные сотрудники»",
+    "href": "https://saby.ru/tariffs?tab=time_management"
+  },
+  {
+    "text": "iOS",
+    "href": "https://apps.apple.com/ru/app/saby/id1156518720"
+  },
+  {
+    "text": "Android",
+    "href": "https://play.google.com/store/apps/details?id=ru.tensor.sbis.droid.saby"
+  },
+  {
+    "text": "тарификации",
+    "href": "https://saby.ru/tariffs/info#%D0%A3%D0%B2%D0%B5%D0%B4%D0%BE%D0%BC%D0%BB%D0%B5%D0%BD%D0%B8%D1%8F_%D0%BE_%D1%81%D0%BE%D0%B1%D1%8B%D1%82%D0%B8%D1%8F%D1%85"
+  },
+  {
+    "text": "ЕФС-1 Подраздел 1.2",
+    "href": "https://formats.saby.ru/report/sfr/131511?scrollTo=filling"
+  },
+  {
+    "text": "ЕФС-1 Раздел 2",
+    "href": "https://formats.saby.ru/report/sfr/131511?scrollTo=filling"
+  },
+  {
+    "text": "СЗВ-КОРР",
+    "href": "https://formats.saby.ru/report/sfr/120288"
+  },
+  {
+    "text": "подтверждение основного вида деятельности (ОВЭД)",
+    "href": "https://formats.saby.ru/report/sfr/132941?scrollTo=filling"
+  },
+  {
+    "text": "заявление на подключение страхователя к электронному документообороту",
+    "href": "https://formats.saby.ru/report/sfr/119761?scrollTo=filling"
+  },
+  {
+    "text": "уведомление об исчисленных налогах для ЕНП",
+    "href": "https://formats.saby.ru/report/fns/128513?scrollTo=filling"
+  },
+  {
+    "text": "заявление на получение патента",
+    "href": "https://formats.saby.ru/report/fns/120344?scrollTo=filling"
+  },
+  {
+    "text": "ЮЛ",
+    "href": "https://formats.saby.ru/report/fns/120283?scrollTo=filling"
+  },
+  {
+    "text": "ИП",
+    "href": "https://formats.saby.ru/report/fns/120347?scrollTo=filling"
+  },
+  {
+    "text": "письма в госорганы",
+    "href": "https://formats.saby.ru/report/sfr/120003"
+  },
+  {
+    "text": "пояснения к декларации",
+    "href": "https://formats.saby.ru/report/fns/117646?scrollTo=filling"
+  },
+  {
+    "text": "пояснение к требованию",
+    "href": "https://formats.saby.ru/report/fns/144556"
+  },
+  {
+    "text": "запрос документов",
+    "href": "https://formats.saby.ru/report/fns/10974?scrollTo=filling"
+  },
+  {
+    "text": "ответ на требование о представлении пояснений к НДС",
+    "href": "https://formats.saby.ru/report/fns/92798"
+  },
+  {
+    "text": "специальный мастер",
+    "href": "https://saby.ru/help/ereport/null/master"
+  },
+  {
+    "text": "Подробно",
+    "href": "https://saby.ru/tariffs/info#%D0%90%D0%A3%D0%A1%D0%9D"
+  },
+  {
+    "text": "ближайший офис",
+    "href": "https://saby.ru/contacts"
+  },
+  {
+    "text": "Подробные условия тарифов",
+    "href": "https://saby.ru/tariffs?tab=ereport"
+  },
+  {
+    "text": "Подробно",
+    "href": "https://saby.ru/tariffs/info#%D0%A1%D1%80%D0%B0%D0%B2%D0%BD%D0%B5%D0%BD%D0%B8%D0%B5_%D0%9E%D1%82%D1%87%D0%B5%D1%82%D0%BD%D0%BE%D1%81%D1%82%D1%8C"
+  },
+  {
+    "text": "Подробно",
+    "href": "https://saby.ru/tariffs/info#%D0%A1%D1%80%D0%B0%D0%B2%D0%BD%D0%B5%D0%BD%D0%B8%D0%B5_%D0%9E%D1%82%D1%87%D0%B5%D1%82%D0%BD%D0%BE%D1%81%D1%82%D1%8C"
+  },
+  {
+    "text": "Приказа Минфина № 14н от 5.02.21",
+    "href": "https://base.garant.ru/400440257/"
+  },
+  {
+    "text": "отправьте",
+    "href": "https://saby.ru/help/edo/saby_docs/tune/invite_roaming"
+  },
+  {
+    "text": "ближайший офис компании",
+    "href": "https://saby.ru/contacts"
+  },
+  {
+    "text": "любой способ интеграции",
+    "href": "https://saby.ru/help/integration"
+  },
+  {
+    "text": "использованием интерфейса личного кабинета Saby",
+    "href": "https://saby.ru/help/edo/make_doc"
+  },
+  {
+    "text": "точек продаж",
+    "href": "https://saby.ru/tariffs/info#%D0%A2%D0%BE%D1%87%D0%BA%D0%B0_%D0%BF%D1%80%D0%BE%D0%B4%D0%B0%D0%B6"
+  },
+  {
+    "text": "Бухгалтерия и учет",
+    "href": "https://saby.ru/accounting"
+  },
+  {
+    "text": "Отчетность через интернет",
+    "href": "https://saby.ru/ereport"
+  },
+  {
+    "text": "Электронный документооборот",
+    "href": "https://saby.ru/edo"
+  },
+  {
+    "text": "Транспорт и логистика",
+    "href": "https://saby.ru/tms"
+  },
+  {
+    "text": "Все о компаниях и владельцах",
+    "href": "https://saby.ru/profile"
+  },
+  {
+    "text": "Торги и закупки",
+    "href": "https://saby.ru/tenders"
+  },
+  {
+    "text": "ОФД",
+    "href": "https://saby.ru/ofd"
+  },
+  {
+    "text": "Автоматизация бизнеса",
+    "href": "https://saby.ru/business_automation"
+  },
+  {
+    "text": "Маркировка",
+    "href": "https://saby.ru/marking"
+  },
+  {
+    "text": "Управление персоналом",
+    "href": "https://saby.ru/staff"
+  },
+  {
+    "text": "Корпоративный портал",
+    "href": "https://saby.ru/business_network"
+  },
+  {
+    "text": "CRM",
+    "href": "https://saby.ru/crm"
+  },
+  {
+    "text": "Электронная подпись",
+    "href": "https://tensor.ru/uc"
+  },
+  {
+    "text": "Удаленный доступ",
+    "href": "https://saby.ru/admin"
+  },
+  {
+    "text": "Крупному бизнесу",
+    "href": "https://saby.ru/corp"
+  },
+  {
+    "text": "Оборудование",
+    "href": "https://saby.ru/catalog"
+  },
+  {
+    "text": "Комплекты оборудования",
+    "href": "https://saby.ru/catalog/equipment_set"
+  },
+  {
+    "text": "Онлайн-кассы",
+    "href": "https://saby.ru/catalog/X39415790352"
+  },
+  {
+    "text": "Фискальные накопители",
+    "href": "https://saby.ru/catalog/X4529679"
+  },
+  {
+    "text": "Кассовые компьютеры",
+    "href": "https://saby.ru/catalog/X56507020578"
+  },
+  {
+    "text": "Кассы самообслуживания",
+    "href": "https://saby.ru/catalog/X7437269"
+  },
+  {
+    "text": "Сканеры штрихкодов",
+    "href": "https://saby.ru/catalog/X42625827648"
+  },
+  {
+    "text": "Принтеры этикеток",
+    "href": "https://saby.ru/catalog/X3153239"
+  },
+  {
+    "text": "Терминалы сбора данных",
+    "href": "https://saby.ru/catalog/X5587415"
+  },
+  {
+    "text": "Электронные весы",
+    "href": "https://saby.ru/catalog/X3178786"
+  },
+  {
+    "text": "Денежные ящики",
+    "href": "https://saby.ru/catalog/X44725880027"
+  },
+  {
+    "text": "Расходные материалы",
+    "href": "https://saby.ru/catalog/X2742314"
+  },
+  {
+    "text": "Доставка и оплата",
+    "href": "https://saby.ru/delivery"
+  },
+  {
+    "text": "Сервисный центр",
+    "href": "https://tensor.ru/cto"
+  },
+  {
+    "text": "Гарантия",
+    "href": "https://saby.ru/guarantee"
+  },
+  {
+    "text": "СБИС теперь Saby",
+    "href": "https://saby.ru/sbis-to-saby"
+  },
+  {
+    "text": "Журнал",
+    "href": "https://saby.ru/articles"
+  },
+  {
+    "text": "Новости",
+    "href": "https://saby.ru/news"
+  },
+  {
+    "text": "Как заполнить отчеты",
+    "href": "https://formats.saby.ru/report"
+  },
+  {
+    "text": "Форматы первичных документов",
+    "href": "https://formats.saby.ru/edo"
+  },
+  {
+    "text": "Поддержка",
+    "href": "https://saby.ru/support"
+  },
+  {
+    "text": "База знаний",
+    "href": "https://saby.ru/help"
+  },
+  {
+    "text": "Мобильные приложения",
+    "href": "https://saby.ru/apps"
+  },
+  {
+    "text": "Мастер настройки",
+    "href": "https://online.saby.ru/reg/"
+  },
+  {
+    "text": "Скачать локальные версии",
+    "href": "https://saby.ru/download"
+  },
+  {
+    "text": "Демо",
+    "href": "https://sso.saby.ru/auth-online/?tab=demo&src=saby.ru/demo&conversion_id="
+  },
+  {
+    "text": "Отзывы о Saby",
+    "href": "https://saby.ru/reviews"
+  },
+  {
+    "text": "Академия Saby",
+    "href": "https://academy.saby.ru/"
+  },
+  {
+    "text": "О компании",
+    "href": "https://tensor.ru/about/dev"
+  },
+  {
+    "text": "Контакты",
+    "href": "https://saby.ru/contacts"
+  },
+  {
+    "text": "Тарифы",
+    "href": "https://saby.ru/tariffs"
+  },
+  {
+    "text": "Партнерам",
+    "href": "https://saby.ru/partners"
+  },
+  {
+    "text": "Агентам",
+    "href": "https://saby.ru/referral"
+  },
+  {
+    "text": "Защита данных",
+    "href": "https://saby.ru/about/tsod"
+  },
+  {
+    "text": "Публичный договор (оферта)",
+    "href": "https://saby.ru/oferta"
+  },
+  {
+    "text": "Регламент использования",
+    "href": "https://saby.ru/reglament"
+  },
+  {
+    "text": "Политика ПДн",
+    "href": "https://tensor.ru/personal_data"
+  },
+  {
+    "text": "Все документы и политики",
+    "href": "https://tensor.ru/doc"
+  },
+  {
+    "text": "Оставить отзыв",
+    "href": "https://site.saby.ru/reviews/5005b302-2d18-4d5f-ad2b-6dab57b04ed2"
+  },
+  {
+    "text": "+7 343 383-51-29",
+    "href": "tel:+7 343 383-51-29"
+  },
+  {
+    "text": "+7 3435 21-10-06",
+    "href": "tel:+7 3435 21-10-06"
+  },
+  {
+    "text": "App Store",
+    "href": "https://apps.apple.com/ru/developer/kompaniya-tenzor-ooo/id1073947416"
+  },
+  {
+    "text": "Google Play",
+    "href": "https://play.google.com/store/apps/dev?id=7523782438448733142"
+  },
+  {
+    "text": "ВКонтакте",
+    "href": "https://vk.com/sbis_saby"
+  },
+  {
+    "text": "Max",
+    "href": "https://max.ru/sbis_saby"
+  },
+  {
+    "text": "Telegram",
+    "href": "https://t.me/+KW0u0SXoY_AyZTYy"
+  },
+  {
+    "text": "Zen",
+    "href": "https://zen.yandex.ru/id/5ea284dc0596fe5c973028b5"
+  },
+  {
+    "text": "Одноклассники",
+    "href": "https://www.ok.ru/group/53902033027279"
+  },
+  {
+    "text": "Youtube",
+    "href": "https://www.youtube.com/channel/UCqLHyINirvgmNvyBI87mzjg"
+  },
+  {
+    "text": "согласие на обработку персональных данных",
+    "href": "https://online.saby.ru/shared/disk/2fd7b7c4-fca8-4089-930e-56237e80a08f"
+  }
+]

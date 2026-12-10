@@ -1,0 +1,86 @@
+{
+  "recordsPreserved": 111,
+  "currentMarketRows": [
+    6,
+    24
+  ],
+  "signalRows": [
+    6,
+    15
+  ],
+  "conclusionRows": [
+    16,
+    19
+  ],
+  "otherMarketRows": [
+    20,
+    24
+  ],
+  "otherCurrentRows": [
+    25,
+    53
+  ],
+  "historyRows": [
+    54,
+    116
+  ],
+  "historicalRecords": 63,
+  "verifiedContentFields": 7077,
+  "userCommentDecisionCellsPreserved": 222,
+  "blankOnlyNormalizations": 1,
+  "threadedCommentsPreserved": true,
+  "notesLinksValidationPreserved": true,
+  "bordersChangedForGrouping": 744,
+  "coverageSheetUnchanged": true,
+  "nativeTablePreserved": true,
+  "filterPreserved": true,
+  "protectedFilesUnchanged": 222,
+  "fullMarketContentUnchanged": true,
+  "files": {
+    "oldReview": "Market — карточки для проверки.html",
+    "newReview": "Market — карточки для проверки — обновление ноябрь 2026.html",
+    "oldFull": "Market — актуальная страница.html",
+    "newFull": "Market — обновление ноябрь 2026.html",
+    "signalRefs": [
+      {
+        "item": 11,
+        "row": 6
+      },
+      {
+        "item": 15,
+        "row": 7
+      },
+      {
+        "item": 3,
+        "row": 8
+      },
+      {
+        "item": 48,
+        "row": 9
+      },
+      {
+        "item": 10,
+        "row": 10
+      }
+    ],
+    "conclusionRefs": [
+      {
+        "item": 1,
+        "row": 16
+      },
+      {
+        "item": 2,
+        "row": 17
+      },
+      {
+        "item": 4,
+        "row": 18
+      },
+      {
+        "item": 5,
+        "row": 19
+      }
+    ]
+  },
+  "publication": false
+}

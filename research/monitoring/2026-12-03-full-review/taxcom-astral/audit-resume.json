@@ -1,0 +1,1383 @@
+{
+  "asOf": "2026-12-03",
+  "reportingMonth": "Ноябрь2026",
+  "eventsCheckedThrough": "2026-12-03",
+  "status": "research_completed_with_explicit_coverage_gaps",
+  "scope": [
+    "taxcom",
+    "astral"
+  ],
+  "authorization": "Проверка и подготовка предложений; применение, таблица согласования, сборка, Git и публикация исключены задачей.",
+  "baseline": {
+    "file": "baseline-profiles.json",
+    "sha256": "6562a65ed4d0bd9585dffd40b5c5b81116f84249bca625fa53960594f7ddd4eb",
+    "source": "src/data/competitors.js",
+    "currentEqualsSavedBaseline": {
+      "taxcom": true,
+      "astral": true
+    },
+    "verification": "node import competitors; JSON.stringify equality, checked in this pass",
+    "workbook": "datacompetitor_metrics_2026H1.xlsx",
+    "workbookExtract": "workbook-input.json",
+    "note": "Исходная книга прочитана через сохранённое извлечение обоих конкурентов; нет новых исходных статистических значений."
+  },
+  "sourceOrigin": "СохранённыеHTML/PDF и txt получены ранее03.12.2026 browser-collect.mjs черезEdge; ихURL/время/hash находятся в *retrieval.json. Этот проход проверил содержание и хеши, а не выдаёт повторную live-загрузку каждого файла за состоявшуюся.",
+  "sources": [
+    {
+      "id": "taxcom_centr",
+      "url": "https://taxcom.ru/centr/",
+      "checkedAt": "2026-12-03",
+      "retrievedAt": "2026-12-03T08:52:42.167Z",
+      "status": 200,
+      "finalUrl": "https://taxcom.ru/ekaterinburg/centr/",
+      "sha256": "c7568b9773b2d117375c9248935baf95cadafbda7f96c5ec10986616b675b024",
+      "provenance": "browser-retrieval.json",
+      "file": "taxcom_centr.html",
+      "actualSha256": "c7568b9773b2d117375c9248935baf95cadafbda7f96c5ec10986616b675b024",
+      "hashMatchesRetrieval": true
+    },
+    {
+      "id": "taxcom_price77",
+      "url": "https://taxcom.ru/upload/price/price_77.pdf",
+      "checkedAt": "2026-12-03",
+      "retrievedAt": "2026-12-03T08:52:43.987Z",
+      "status": 200,
+      "sha256": "0cec4ecdfe8ab1043a99a79db896533f7ab9a45d3aa42a5f5b6faeb1a37a72c7",
+      "provenance": "browser-retrieval.json",
+      "file": "taxcom_price77.pdf",
+      "actualSha256": "0cec4ecdfe8ab1043a99a79db896533f7ab9a45d3aa42a5f5b6faeb1a37a72c7",
+      "hashMatchesRetrieval": true
+    },
+    {
+      "id": "taxcom_priceall",
+      "url": "https://taxcom.ru/upload/price/price_all.pdf",
+      "checkedAt": "2026-12-03",
+      "retrievedAt": "2026-12-03T08:52:44.443Z",
+      "status": 200,
+      "sha256": "5dab52c611a056893935cc5127e82f687a4288afa676106db5244d6c9909bd3a",
+      "provenance": "browser-retrieval.json",
+      "file": "taxcom_priceall.pdf",
+      "actualSha256": "5dab52c611a056893935cc5127e82f687a4288afa676106db5244d6c9909bd3a",
+      "hashMatchesRetrieval": true
+    },
+    {
+      "id": "taxcom_news",
+      "url": "https://taxcom.ru/baza-znaniy/elektronnaya-podpis/novosti/",
+      "checkedAt": "2026-12-03",
+      "retrievedAt": "2026-12-03T08:52:44.739Z",
+      "status": 200,
+      "finalUrl": "https://taxcom.ru/baza-znaniy/elektronnaya-podpis/novosti/",
+      "sha256": "49b8b98cd8d29896021102b7d4eab0f133052cd026812726c868317a32dc3674",
+      "provenance": "browser-retrieval.json",
+      "file": "taxcom_news.html",
+      "actualSha256": "49b8b98cd8d29896021102b7d4eab0f133052cd026812726c868317a32dc3674",
+      "hashMatchesRetrieval": true
+    },
+    {
+      "id": "taxcom_epdnews",
+      "url": "https://taxcom.ru/baza-znaniy/perevozochnye-dokumenty/novosti/",
+      "checkedAt": "2026-12-03",
+      "retrievedAt": "2026-12-03T08:52:46.072Z",
+      "status": 200,
+      "finalUrl": "https://taxcom.ru/baza-znaniy/perevozochnye-dokumenty/novosti/",
+      "sha256": "d5d2e5098fe00419c60cf8939dc9aaea1a649d6b2da635ed8b8dcaa7b3377b1c",
+      "provenance": "browser-retrieval.json",
+      "file": "taxcom_epdnews.html",
+      "actualSha256": "d5d2e5098fe00419c60cf8939dc9aaea1a649d6b2da635ed8b8dcaa7b3377b1c",
+      "hashMatchesRetrieval": true
+    },
+    {
+      "id": "taxcom_promo",
+      "url": "https://taxcom.ru/about/promo/",
+      "checkedAt": "2026-12-03",
+      "retrievedAt": "2026-12-03T08:52:47.459Z",
+      "status": 200,
+      "finalUrl": "https://taxcom.ru/about/promo/",
+      "sha256": "7575caa9d22eb40a2445ef328785b8e191586c48a54fe5828e6c2ac1ac57a903",
+      "provenance": "browser-retrieval.json",
+      "file": "taxcom_promo.html",
+      "actualSha256": "7575caa9d22eb40a2445ef328785b8e191586c48a54fe5828e6c2ac1ac57a903",
+      "hashMatchesRetrieval": true
+    },
+    {
+      "id": "taxcom_licenses",
+      "url": "https://taxcom.ru/about/lic/",
+      "checkedAt": "2026-12-03",
+      "retrievedAt": "2026-12-03T08:52:48.885Z",
+      "status": 200,
+      "finalUrl": "https://taxcom.ru/about/lic/",
+      "sha256": "7260a2b6a5c0e14ce82ba5aabfec0833f1ced43f27fb2b4e2b51da615fe3124f",
+      "provenance": "browser-retrieval.json",
+      "file": "taxcom_licenses.html",
+      "actualSha256": "7260a2b6a5c0e14ce82ba5aabfec0833f1ced43f27fb2b4e2b51da615fe3124f",
+      "hashMatchesRetrieval": true
+    },
+    {
+      "id": "taxcom_partners",
+      "url": "https://taxcom.ru/about/partners/",
+      "checkedAt": "2026-12-03",
+      "retrievedAt": "2026-12-03T08:52:50.277Z",
+      "status": 200,
+      "finalUrl": "https://taxcom.ru/about/partners/",
+      "sha256": "fed9f67f67a28be36e6dde8af5bf332dc59c7f1f4da5534bccdfc051590c2d9b",
+      "provenance": "browser-retrieval.json",
+      "file": "taxcom_partners.html",
+      "actualSha256": "fed9f67f67a28be36e6dde8af5bf332dc59c7f1f4da5534bccdfc051590c2d9b",
+      "hashMatchesRetrieval": true
+    },
+    {
+      "id": "astral_signature",
+      "url": "https://astral.ru/products/astral-et/",
+      "checkedAt": "2026-12-03",
+      "retrievedAt": "2026-12-03T08:52:51.632Z",
+      "status": 200,
+      "finalUrl": "https://astral.ru/products/astral-et/",
+      "sha256": "4b2c718d256898a89505e0a2432d2e4f2d7eac96fe45f219821fe71a7420f16a",
+      "provenance": "browser-retrieval.json",
+      "file": "astral_signature.html",
+      "actualSha256": "4b2c718d256898a89505e0a2432d2e4f2d7eac96fe45f219821fe71a7420f16a",
+      "hashMatchesRetrieval": true
+    },
+    {
+      "id": "astral_fns",
+      "url": "https://astral.ru/products/kep-v-fns/",
+      "checkedAt": "2026-12-03",
+      "retrievedAt": "2026-12-03T08:52:55.504Z",
+      "status": 200,
+      "finalUrl": "https://astral.ru/products/kep-v-fns/",
+      "sha256": "f0541fefef15b85c28805a109d92cb665dcd38a708b867be923f4f157446ef53",
+      "provenance": "browser-retrieval.json",
+      "file": "astral_fns.html",
+      "actualSha256": "f0541fefef15b85c28805a109d92cb665dcd38a708b867be923f4f157446ef53",
+      "hashMatchesRetrieval": true
+    },
+    {
+      "id": "astral_mchd",
+      "url": "https://astral.ru/products/astral-doverennost/",
+      "checkedAt": "2026-12-03",
+      "retrievedAt": "2026-12-03T08:52:58.428Z",
+      "status": 200,
+      "finalUrl": "https://astral.ru/products/astral-doverennost/",
+      "sha256": "5bcfd3c4c8d9c0a257942e3d0caeee8a4c58df249f95e6119ab82c0f1c555a79",
+      "provenance": "browser-retrieval.json",
+      "file": "astral_mchd.html",
+      "actualSha256": "5bcfd3c4c8d9c0a257942e3d0caeee8a4c58df249f95e6119ab82c0f1c555a79",
+      "hashMatchesRetrieval": true
+    },
+    {
+      "id": "astral_kcr",
+      "url": "https://astral.ru/products/kcr/",
+      "checkedAt": "2026-12-03",
+      "retrievedAt": "2026-12-03T08:53:01.364Z",
+      "status": 200,
+      "finalUrl": "https://astral.ru/products/kcr/",
+      "sha256": "e9b94de469c618a7ca6230b07d2486fe4ab4d0d8c29de108f2e50a7d57aeaf98",
+      "provenance": "browser-retrieval.json",
+      "file": "astral_kcr.html",
+      "actualSha256": "e9b94de469c618a7ca6230b07d2486fe4ab4d0d8c29de108f2e50a7d57aeaf98",
+      "hashMatchesRetrieval": true
+    },
+    {
+      "id": "astral_tokens",
+      "url": "https://astral.ru/products/rutoken-etsp-3-0/",
+      "checkedAt": "2026-12-03",
+      "retrievedAt": "2026-12-03T08:53:04.055Z",
+      "status": 200,
+      "finalUrl": "https://astral.ru/products/rutoken-etsp-3-0/",
+      "sha256": "bbd653c28b3039755a8b1702f191d451fa62f79e61bda9a8e069350b90123b39",
+      "provenance": "browser-retrieval.json",
+      "file": "astral_tokens.html",
+      "actualSha256": "bbd653c28b3039755a8b1702f191d451fa62f79e61bda9a8e069350b90123b39",
+      "hashMatchesRetrieval": true
+    },
+    {
+      "id": "astral_csp",
+      "url": "https://astral.ru/products/cryptopro/",
+      "checkedAt": "2026-12-03",
+      "retrievedAt": "2026-12-03T08:53:06.810Z",
+      "status": 200,
+      "finalUrl": "https://astral.ru/products/cryptopro/",
+      "sha256": "dbf4613e415f0e11b41bc5cbe6e1af0fc4a36fea0d1a1f9cb602fd56f2e2dc24",
+      "provenance": "browser-retrieval.json",
+      "file": "astral_csp.html",
+      "actualSha256": "dbf4613e415f0e11b41bc5cbe6e1af0fc4a36fea0d1a1f9cb602fd56f2e2dc24",
+      "hashMatchesRetrieval": true
+    },
+    {
+      "id": "astral_1cetp",
+      "url": "https://astral.ru/products/1c-etp/",
+      "checkedAt": "2026-12-03",
+      "retrievedAt": "2026-12-03T08:53:09.678Z",
+      "status": 200,
+      "finalUrl": "https://astral.ru/products/1c-etp/",
+      "sha256": "bae2085a65c52d44f6959fa9d0dfdd305e17291f7b4b2d47778bef5a9a745bca",
+      "provenance": "browser-retrieval.json",
+      "file": "astral_1cetp.html",
+      "actualSha256": "bae2085a65c52d44f6959fa9d0dfdd305e17291f7b4b2d47778bef5a9a745bca",
+      "hashMatchesRetrieval": true
+    },
+    {
+      "id": "astral_journal",
+      "url": "https://astral.ru/aj/",
+      "checkedAt": "2026-12-03",
+      "retrievedAt": "2026-12-03T08:53:12.915Z",
+      "status": 200,
+      "finalUrl": "https://astral.ru/aj/",
+      "sha256": "f2660f3ad5976d94847731b2d68d637007d6ff6c96c01dda975b8a032dba8fef",
+      "provenance": "browser-retrieval.json",
+      "file": "astral_journal.html",
+      "actualSha256": "f2660f3ad5976d94847731b2d68d637007d6ff6c96c01dda975b8a032dba8fef",
+      "hashMatchesRetrieval": true
+    },
+    {
+      "id": "astral_platformnews",
+      "url": "https://platform.astral.ru/news",
+      "checkedAt": "2026-12-03",
+      "retrievedAt": "2026-12-03T08:53:15.270Z",
+      "status": 200,
+      "finalUrl": "https://platform.astral.ru/news",
+      "sha256": "c4d9996ed19730c08a08db72627947d1d4c8ed474677425c2b8fa1149b16edd4",
+      "provenance": "browser-retrieval.json",
+      "file": "astral_platformnews.html",
+      "actualSha256": "c4d9996ed19730c08a08db72627947d1d4c8ed474677425c2b8fa1149b16edd4",
+      "hashMatchesRetrieval": true
+    },
+    {
+      "id": "astral_api",
+      "url": "https://platform.astral.ru/service/signingDocuments",
+      "checkedAt": "2026-12-03",
+      "retrievedAt": "2026-12-03T08:53:19.257Z",
+      "status": 200,
+      "finalUrl": "https://platform.astral.ru/service/signingDocuments?tab=0&dataIndex=0",
+      "sha256": "f4e4b92d30c183493f66f8d054176a5267e29970db74ea239e2374b4b037958e",
+      "provenance": "browser-retrieval.json",
+      "file": "astral_api.html",
+      "actualSha256": "f4e4b92d30c183493f66f8d054176a5267e29970db74ea239e2374b4b037958e",
+      "hashMatchesRetrieval": true
+    },
+    {
+      "id": "astral_api_mchd",
+      "url": "https://platform.astral.ru/service/dov",
+      "checkedAt": "2026-12-03",
+      "retrievedAt": "2026-12-03T08:53:22.483Z",
+      "status": 200,
+      "finalUrl": "https://platform.astral.ru/service/dov?tab=0&dataIndex=0",
+      "sha256": "1f015267d93f19b3752c3e7eb98c89b2dc5396b5f2f61e0517244bbac8333bfd",
+      "provenance": "browser-retrieval.json",
+      "file": "astral_api_mchd.html",
+      "actualSha256": "1f015267d93f19b3752c3e7eb98c89b2dc5396b5f2f61e0517244bbac8333bfd",
+      "hashMatchesRetrieval": true
+    },
+    {
+      "id": "taxcom_home",
+      "url": "https://taxcom.ru/",
+      "checkedAt": "2026-12-03",
+      "retrievedAt": "2026-12-03T08:53:51.203Z",
+      "status": 200,
+      "finalUrl": "https://taxcom.ru/",
+      "sha256": "91e35f3fdcd5cb059bf318e5d8a6fa6d5e447de0c84d9fef02969228b510de5b",
+      "provenance": "urls2-retrieval.json",
+      "file": "taxcom_home.html",
+      "actualSha256": "91e35f3fdcd5cb059bf318e5d8a6fa6d5e447de0c84d9fef02969228b510de5b",
+      "hashMatchesRetrieval": true
+    },
+    {
+      "id": "taxcom_allnews",
+      "url": "https://taxcom.ru/baza-znaniy/novosti/",
+      "checkedAt": "2026-12-03",
+      "retrievedAt": "2026-12-03T08:53:52.756Z",
+      "status": 404,
+      "finalUrl": "https://taxcom.ru/baza-znaniy/novosti/",
+      "sha256": "d5ea13b4632d15929fd28746ddfe0248fb3c13c62a9ef02b20282f1cfbe7e3a0",
+      "provenance": "urls2-retrieval.json",
+      "file": "taxcom_allnews.html",
+      "actualSha256": "d5ea13b4632d15929fd28746ddfe0248fb3c13c62a9ef02b20282f1cfbe7e3a0",
+      "hashMatchesRetrieval": true
+    },
+    {
+      "id": "taxcom_reportnews",
+      "url": "https://taxcom.ru/baza-znaniy/otchetnost/novosti/",
+      "checkedAt": "2026-12-03",
+      "retrievedAt": "2026-12-03T08:53:54.068Z",
+      "status": 200,
+      "finalUrl": "https://taxcom.ru/baza-znaniy/otchetnost/novosti/",
+      "sha256": "a4f5d3b80a9b0f168ed32c358422dfa6f4be5626f2b24066daf7f5bb5f4245a0",
+      "provenance": "urls2-retrieval.json",
+      "file": "taxcom_reportnews.html",
+      "actualSha256": "a4f5d3b80a9b0f168ed32c358422dfa6f4be5626f2b24066daf7f5bb5f4245a0",
+      "hashMatchesRetrieval": true
+    },
+    {
+      "id": "taxcom_edonews",
+      "url": "https://taxcom.ru/baza-znaniy/elektronnyy-dokumentooborot/novosti/",
+      "checkedAt": "2026-12-03",
+      "retrievedAt": "2026-12-03T08:53:55.405Z",
+      "status": 200,
+      "finalUrl": "https://taxcom.ru/baza-znaniy/elektronnyy-dokumentooborot/novosti/",
+      "sha256": "b2541eda2b74fadde44497de8ffb5fe34667da4ddde48e929264ede1bb51ebe5",
+      "provenance": "urls2-retrieval.json",
+      "file": "taxcom_edonews.html",
+      "actualSha256": "b2541eda2b74fadde44497de8ffb5fe34667da4ddde48e929264ede1bb51ebe5",
+      "hashMatchesRetrieval": true
+    },
+    {
+      "id": "taxcom_alfa",
+      "url": "https://taxcom.ru/about/partner/alfa-bank/accounting-pack/",
+      "checkedAt": "2026-12-03",
+      "retrievedAt": "2026-12-03T08:53:56.810Z",
+      "status": 200,
+      "finalUrl": "https://taxcom.ru/about/partner/alfa-bank/accounting-pack/",
+      "sha256": "1c8028e5f7882243e5a84cca1d5edbcce529459a2e569b1dcfccfff7de44a43c",
+      "provenance": "urls2-retrieval.json",
+      "file": "taxcom_alfa.html",
+      "actualSha256": "1c8028e5f7882243e5a84cca1d5edbcce529459a2e569b1dcfccfff7de44a43c",
+      "hashMatchesRetrieval": true
+    },
+    {
+      "id": "taxcom_ozon",
+      "url": "https://taxcom.ru/about/promo/privedi-druga/",
+      "checkedAt": "2026-12-03",
+      "retrievedAt": "2026-12-03T08:53:58.205Z",
+      "status": 200,
+      "finalUrl": "https://taxcom.ru/about/promo/privedi-druga/",
+      "sha256": "437a264a9a90b452fc29c3c5f6793a4566fe07303d4233769d7b72f6d411f53f",
+      "provenance": "urls2-retrieval.json",
+      "file": "taxcom_ozon.html",
+      "actualSha256": "437a264a9a90b452fc29c3c5f6793a4566fe07303d4233769d7b72f6d411f53f",
+      "hashMatchesRetrieval": true
+    },
+    {
+      "id": "taxcom_referral",
+      "url": "https://taxcom.ru/about/partners/referal/",
+      "checkedAt": "2026-12-03",
+      "retrievedAt": "2026-12-03T08:53:59.604Z",
+      "status": 200,
+      "finalUrl": "https://taxcom.ru/about/partners/referal/",
+      "sha256": "5ba1bec78aac39b535095b932d8dc094a3495f481ad715b9bb412ac8405449ce",
+      "provenance": "urls2-retrieval.json",
+      "file": "taxcom_referral.html",
+      "actualSha256": "5ba1bec78aac39b535095b932d8dc094a3495f481ad715b9bb412ac8405449ce",
+      "hashMatchesRetrieval": true
+    },
+    {
+      "id": "taxcom_corporate",
+      "url": "https://taxcom.ru/centr/korporativnye-resheniya-taxcom/",
+      "checkedAt": "2026-12-03",
+      "retrievedAt": "2026-12-03T08:54:00.986Z",
+      "status": 200,
+      "finalUrl": "https://taxcom.ru/centr/korporativnye-resheniya-taxcom/",
+      "sha256": "b3e3f8669954414e4ef0f41f23190bb01d6a6a39ee5e00c85db94b314227abfd",
+      "provenance": "urls2-retrieval.json",
+      "file": "taxcom_corporate.html",
+      "actualSha256": "b3e3f8669954414e4ef0f41f23190bb01d6a6a39ee5e00c85db94b314227abfd",
+      "hashMatchesRetrieval": true
+    },
+    {
+      "id": "taxcom_tus",
+      "url": "https://taxcom.ru/centr/upravlenie-elektronnymi-podpisyami/",
+      "checkedAt": "2026-12-03",
+      "retrievedAt": "2026-12-03T08:54:02.438Z",
+      "status": 200,
+      "finalUrl": "https://taxcom.ru/centr/upravlenie-elektronnymi-podpisyami/",
+      "sha256": "d828eb6e099077ca4552bbe872ef391cd405c87bdde70c50f1447cdd65c8a66e",
+      "provenance": "urls2-retrieval.json",
+      "file": "taxcom_tus.html",
+      "actualSha256": "d828eb6e099077ca4552bbe872ef391cd405c87bdde70c50f1447cdd65c8a66e",
+      "hashMatchesRetrieval": true
+    },
+    {
+      "id": "taxcom_mchd",
+      "url": "https://taxcom.ru/doverennost/",
+      "checkedAt": "2026-12-03",
+      "retrievedAt": "2026-12-03T08:54:03.873Z",
+      "status": 404,
+      "finalUrl": "https://taxcom.ru/doverennost/",
+      "sha256": "1f0c1f28fa839c1197304f513f5109a8a571477fa4d9bb00257dae00692b0f94",
+      "provenance": "urls2-retrieval.json",
+      "file": "taxcom_mchd.html",
+      "actualSha256": "1f0c1f28fa839c1197304f513f5109a8a571477fa4d9bb00257dae00692b0f94",
+      "hashMatchesRetrieval": true
+    },
+    {
+      "id": "taxcom_fns",
+      "url": "https://taxcom.ru/centr/ep-bez-posesheniya-fns/",
+      "checkedAt": "2026-12-03",
+      "retrievedAt": "2026-12-03T08:54:05.216Z",
+      "status": 200,
+      "finalUrl": "https://taxcom.ru/ekaterinburg/centr/ep-bez-posesheniya-fns/",
+      "sha256": "49808381f214298c3b83e41a7573554b0641981b99f41a57b48850bb6ca03318",
+      "provenance": "urls2-retrieval.json",
+      "file": "taxcom_fns.html",
+      "actualSha256": "49808381f214298c3b83e41a7573554b0641981b99f41a57b48850bb6ca03318",
+      "hashMatchesRetrieval": true
+    },
+    {
+      "id": "taxcom_renewal",
+      "url": "https://taxcom.ru/centr/prodlenie-ecp-fns-bez-poseshcheniya-nalogovoj/",
+      "checkedAt": "2026-12-03",
+      "retrievedAt": "2026-12-03T08:54:06.738Z",
+      "status": 200,
+      "finalUrl": "https://taxcom.ru/centr/prodlenie-ecp-fns-bez-poseshcheniya-nalogovoj/",
+      "sha256": "e75452e8cdbc8b67e2bed407c814801ebdf0dbfc32208d36c958ca4d5644c210",
+      "provenance": "urls2-retrieval.json",
+      "file": "taxcom_renewal.html",
+      "actualSha256": "e75452e8cdbc8b67e2bed407c814801ebdf0dbfc32208d36c958ca4d5644c210",
+      "hashMatchesRetrieval": true
+    },
+    {
+      "id": "astral_remote",
+      "url": "https://astral.ru/aj/elem/kep-dlya-udalennykh-sotrudnikov-poluchenie-sertifikata-cherez-gosklyuch-i-astral-podpis/",
+      "checkedAt": "2026-12-03",
+      "retrievedAt": "2026-12-03T08:54:08.192Z",
+      "status": 200,
+      "finalUrl": "https://astral.ru/aj/elem/kep-dlya-udalennykh-sotrudnikov-poluchenie-sertifikata-cherez-gosklyuch-i-astral-podpis/",
+      "sha256": "4d2864b9afd9b79a097933060d27cb01b7153b209df51f81bd68dceaf1d4a2b8",
+      "provenance": "urls2-retrieval.json",
+      "file": "astral_remote.html",
+      "actualSha256": "4d2864b9afd9b79a097933060d27cb01b7153b209df51f81bd68dceaf1d4a2b8",
+      "hashMatchesRetrieval": true
+    },
+    {
+      "id": "astral_epd",
+      "url": "https://astral.ru/aj/elem/kep-unep-i-mchd-dlya-epd-kakaya-podpis-nuzhna/",
+      "checkedAt": "2026-12-03",
+      "retrievedAt": "2026-12-03T08:54:11.391Z",
+      "status": 200,
+      "finalUrl": "https://astral.ru/aj/elem/kep-unep-i-mchd-dlya-epd-kakaya-podpis-nuzhna/",
+      "sha256": "71bf5fec814b57790271b2b9d624462ba1d2d1d5e2172885db74c6638da69d73",
+      "provenance": "urls2-retrieval.json",
+      "file": "astral_epd.html",
+      "actualSha256": "71bf5fec814b57790271b2b9d624462ba1d2d1d5e2172885db74c6638da69d73",
+      "hashMatchesRetrieval": true
+    },
+    {
+      "id": "astral_signnews",
+      "url": "https://astral.ru/aj/elektronnaya-podpis/",
+      "checkedAt": "2026-12-03",
+      "retrievedAt": "2026-12-03T08:54:13.534Z",
+      "status": 200,
+      "finalUrl": "https://astral.ru/aj/elektronnaya-podpis/",
+      "sha256": "f371ba8234e6a75888a4cdf01b16031798580da933bedc7c08bfa8ce01d61b37",
+      "provenance": "urls2-retrieval.json",
+      "file": "astral_signnews.html",
+      "actualSha256": "f371ba8234e6a75888a4cdf01b16031798580da933bedc7c08bfa8ce01d61b37",
+      "hashMatchesRetrieval": true
+    },
+    {
+      "id": "astral_about",
+      "url": "https://astral.ru/about/",
+      "checkedAt": "2026-12-03",
+      "retrievedAt": "2026-12-03T08:54:15.485Z",
+      "status": 200,
+      "finalUrl": "https://astral.ru/about/",
+      "sha256": "fcd2a6419f808b718b101cb0200247ce23ea2964edb8a1dc05fcf4725b290054",
+      "provenance": "urls2-retrieval.json",
+      "file": "astral_about.html",
+      "actualSha256": "fcd2a6419f808b718b101cb0200247ce23ea2964edb8a1dc05fcf4725b290054",
+      "hashMatchesRetrieval": true
+    },
+    {
+      "id": "astral_partners",
+      "url": "https://astral.ru/partners/",
+      "checkedAt": "2026-12-03",
+      "retrievedAt": "2026-12-03T08:54:17.396Z",
+      "status": 200,
+      "finalUrl": "https://astral.ru/partners/",
+      "sha256": "9d711d771f3368ceb2ca8cffff9a9cd57a0bc3d03339c78da4aea39361956d41",
+      "provenance": "urls2-retrieval.json",
+      "file": "astral_partners.html",
+      "actualSha256": "9d711d771f3368ceb2ca8cffff9a9cd57a0bc3d03339c78da4aea39361956d41",
+      "hashMatchesRetrieval": true
+    },
+    {
+      "id": "astral_dokimobile",
+      "url": "https://astral.ru/products/doki/mobile/",
+      "checkedAt": "2026-12-03",
+      "retrievedAt": "2026-12-03T08:54:19.444Z",
+      "status": 404,
+      "finalUrl": "https://astral.ru/products/doki/mobile/",
+      "sha256": "181f23142eae9432e4c32096b391e1d08a56f8f0b10938c01facebfe886b9f6b",
+      "provenance": "urls2-retrieval.json",
+      "file": "astral_dokimobile.html",
+      "actualSha256": "181f23142eae9432e4c32096b391e1d08a56f8f0b10938c01facebfe886b9f6b",
+      "hashMatchesRetrieval": true
+    },
+    {
+      "id": "taxcom_effectivenews",
+      "url": "https://taxcom.ru/baza-znaniy/effektivnyy-biznes/novosti/",
+      "checkedAt": "2026-12-03",
+      "retrievedAt": "2026-12-03T08:54:51.230Z",
+      "status": 200,
+      "finalUrl": "https://taxcom.ru/baza-znaniy/effektivnyy-biznes/novosti/",
+      "sha256": "1517f4a24bdff9d8b6e86892c18a0ff6d269c017cc856751c6dd3059a2cd43f5",
+      "provenance": "urls3-retrieval.json",
+      "file": "taxcom_effectivenews.html",
+      "actualSha256": "1517f4a24bdff9d8b6e86892c18a0ff6d269c017cc856751c6dd3059a2cd43f5",
+      "hashMatchesRetrieval": true
+    },
+    {
+      "id": "taxcom_reportnews2",
+      "url": "https://taxcom.ru/baza-znaniy/otchetnost/novosti/page/2/",
+      "checkedAt": "2026-12-03",
+      "retrievedAt": "2026-12-03T08:54:52.736Z",
+      "status": 200,
+      "finalUrl": "https://taxcom.ru/baza-znaniy/otchetnost/novosti/page/2/",
+      "sha256": "24f55e79686e9f18aef0e0fe41d8943c6000b68f9673a2f26fc8dfb1f9a64a57",
+      "provenance": "urls3-retrieval.json",
+      "file": "taxcom_reportnews2.html",
+      "actualSha256": "24f55e79686e9f18aef0e0fe41d8943c6000b68f9673a2f26fc8dfb1f9a64a57",
+      "hashMatchesRetrieval": true
+    },
+    {
+      "id": "taxcom_togliatti",
+      "url": "https://taxcom.ru/baza-znaniy/otchetnost/novosti/takskom-prinyal-uchastie-v-tolyattinskom-forume-bukhgalterov/",
+      "checkedAt": "2026-12-03",
+      "retrievedAt": "2026-12-03T08:54:54.057Z",
+      "status": 200,
+      "finalUrl": "https://taxcom.ru/baza-znaniy/otchetnost/novosti/takskom-prinyal-uchastie-v-tolyattinskom-forume-bukhgalterov/",
+      "sha256": "742c52c31110c8a19e0a4c182669c270e373c77ca3646fc4a09fece4a9397b33",
+      "provenance": "urls3-retrieval.json",
+      "file": "taxcom_togliatti.html",
+      "actualSha256": "742c52c31110c8a19e0a4c182669c270e373c77ca3646fc4a09fece4a9397b33",
+      "hashMatchesRetrieval": true
+    },
+    {
+      "id": "taxcom_salesforum",
+      "url": "https://taxcom.ru/baza-znaniy/effektivnyy-biznes/novosti/takskom-prodemonstriroval-resheniya-dlya-torgovli-i-ecommerce-na-forume-revolyutsiya-v-prodazhakh/",
+      "checkedAt": "2026-12-03",
+      "retrievedAt": "2026-12-03T08:54:55.489Z",
+      "status": 200,
+      "finalUrl": "https://taxcom.ru/baza-znaniy/effektivnyy-biznes/novosti/takskom-prodemonstriroval-resheniya-dlya-torgovli-i-ecommerce-na-forume-revolyutsiya-v-prodazhakh/",
+      "sha256": "8f4745bd841f2534afdfda0616c8b67e1988f8d94e7ddd850a6333e41084e17a",
+      "provenance": "urls3-retrieval.json",
+      "file": "taxcom_salesforum.html",
+      "actualSha256": "8f4745bd841f2534afdfda0616c8b67e1988f8d94e7ddd850a6333e41084e17a",
+      "hashMatchesRetrieval": true
+    },
+    {
+      "id": "taxcom_edoforum",
+      "url": "https://taxcom.ru/baza-znaniy/elektronnyy-dokumentooborot/novosti/takskom-predstavit-resheniya-dlya-edo-na-mezhdunarodnom-forume-v-moskve/",
+      "checkedAt": "2026-12-03",
+      "retrievedAt": "2026-12-03T08:54:57.137Z",
+      "status": 200,
+      "finalUrl": "https://taxcom.ru/baza-znaniy/elektronnyy-dokumentooborot/novosti/takskom-predstavit-resheniya-dlya-edo-na-mezhdunarodnom-forume-v-moskve/",
+      "sha256": "ef17f20ad356ae1c48732d9ea7bdcbdb140626602468b3f3d31207e8458c36ba",
+      "provenance": "urls3-retrieval.json",
+      "file": "taxcom_edoforum.html",
+      "actualSha256": "ef17f20ad356ae1c48732d9ea7bdcbdb140626602468b3f3d31207e8458c36ba",
+      "hashMatchesRetrieval": true
+    },
+    {
+      "id": "astral_press",
+      "url": "https://astral.ru/about/media/",
+      "checkedAt": "2026-12-03",
+      "retrievedAt": "2026-12-03T08:54:58.547Z",
+      "status": 200,
+      "finalUrl": "https://astral.ru/about/media/",
+      "sha256": "7ba1c9afc1409fe7f3694d92fa851851540021ed0176e09241747e0e5bd00dd5",
+      "provenance": "urls3-retrieval.json",
+      "file": "astral_press.html",
+      "actualSha256": "7ba1c9afc1409fe7f3694d92fa851851540021ed0176e09241747e0e5bd00dd5",
+      "hashMatchesRetrieval": true
+    },
+    {
+      "id": "astral_discount",
+      "url": "https://astral.ru/discount/",
+      "checkedAt": "2026-12-03",
+      "retrievedAt": "2026-12-03T08:55:02.976Z",
+      "status": 200,
+      "finalUrl": "https://astral.ru/discount/",
+      "sha256": "9406bbbc4e7b9d0b65474d619a3d87f5a99b2f1619f2c52c1f9968cdf921658e",
+      "provenance": "urls3-retrieval.json",
+      "file": "astral_discount.html",
+      "actualSha256": "9406bbbc4e7b9d0b65474d619a3d87f5a99b2f1619f2c52c1f9968cdf921658e",
+      "hashMatchesRetrieval": true
+    },
+    {
+      "id": "astral_newsfilter",
+      "url": "https://astral.ru/aj/?type=1430",
+      "checkedAt": "2026-12-03",
+      "retrievedAt": "2026-12-03T08:55:05.120Z",
+      "status": 200,
+      "finalUrl": "https://astral.ru/aj/?type=1430",
+      "sha256": "ddce702c2148767218a506027f77eaf152a74b3f1c6e4d99b8dcce07c94c8380",
+      "provenance": "urls3-retrieval.json",
+      "file": "astral_newsfilter.html",
+      "actualSha256": "ddce702c2148767218a506027f77eaf152a74b3f1c6e4d99b8dcce07c94c8380",
+      "hashMatchesRetrieval": true
+    },
+    {
+      "id": "astral_journal2",
+      "url": "https://astral.ru/aj/?PAGEN_1=2",
+      "checkedAt": "2026-12-03",
+      "retrievedAt": "2026-12-03T08:55:07.265Z",
+      "status": 200,
+      "finalUrl": "https://astral.ru/aj/?PAGEN_1=2",
+      "sha256": "4c73fe6d9f2fa78e8b912845bd6af95c7c834fea9465376d375a2ee6e56a8c6f",
+      "provenance": "urls3-retrieval.json",
+      "file": "astral_journal2.html",
+      "actualSha256": "4c73fe6d9f2fa78e8b912845bd6af95c7c834fea9465376d375a2ee6e56a8c6f",
+      "hashMatchesRetrieval": true
+    },
+    {
+      "id": "astral_journal3",
+      "url": "https://astral.ru/aj/?PAGEN_1=3",
+      "checkedAt": "2026-12-03",
+      "retrievedAt": "2026-12-03T08:55:09.542Z",
+      "status": 200,
+      "finalUrl": "https://astral.ru/aj/?PAGEN_1=3",
+      "sha256": "34c549d7cf47a6f3bb08360fa93202dc5de616549e9e3b5038d8d9894be498c6",
+      "provenance": "urls3-retrieval.json",
+      "file": "astral_journal3.html",
+      "actualSha256": "34c549d7cf47a6f3bb08360fa93202dc5de616549e9e3b5038d8d9894be498c6",
+      "hashMatchesRetrieval": true
+    },
+    {
+      "id": "taxcom_active_nfc",
+      "url": "https://taxcom.ru/baza-znaniy/effektivnyy-biznes/novosti/elektronnaya-podpis-bez-privyazki-k-ofisu-takskom-i-aktiv-rasshiryayut-vozmozhnosti-dlya-biznesa/",
+      "checkedAt": "2026-12-03",
+      "retrievedAt": "2026-12-03T08:55:58.025Z",
+      "status": 200,
+      "finalUrl": "https://taxcom.ru/baza-znaniy/effektivnyy-biznes/novosti/elektronnaya-podpis-bez-privyazki-k-ofisu-takskom-i-aktiv-rasshiryayut-vozmozhnosti-dlya-biznesa/",
+      "sha256": "62cf448c5c07bc6df4ee12e74ed360b1e93b60e9878b60275074fffd861efe3e",
+      "provenance": "urls4-retrieval.json",
+      "file": "taxcom_active_nfc.html",
+      "actualSha256": "62cf448c5c07bc6df4ee12e74ed360b1e93b60e9878b60275074fffd861efe3e",
+      "hashMatchesRetrieval": true
+    },
+    {
+      "id": "taxcom_alfa_nov",
+      "url": "https://taxcom.ru/baza-znaniy/effektivnyy-biznes/novosti/takskom-i-alfabank-rasshirili-partnyerskuyu-programmu/",
+      "checkedAt": "2026-12-03",
+      "retrievedAt": "2026-12-03T08:56:00.149Z",
+      "status": 200,
+      "finalUrl": "https://taxcom.ru/baza-znaniy/effektivnyy-biznes/novosti/takskom-i-alfabank-rasshirili-partnyerskuyu-programmu/",
+      "sha256": "628e5d9ef3e3755169f33eb222c4afff6a44ce14b6237ac6dbf92f70293586f5",
+      "provenance": "urls4-retrieval.json",
+      "file": "taxcom_alfa_nov.html",
+      "actualSha256": "628e5d9ef3e3755169f33eb222c4afff6a44ce14b6237ac6dbf92f70293586f5",
+      "hashMatchesRetrieval": true
+    },
+    {
+      "id": "taxcom_cnews",
+      "url": "https://taxcom.ru/baza-znaniy/effektivnyy-biznes/novosti/takskom-prinyal-uchastie-v-cnews-forum-2026/",
+      "checkedAt": "2026-12-03",
+      "retrievedAt": "2026-12-03T08:56:01.679Z",
+      "status": 200,
+      "finalUrl": "https://taxcom.ru/baza-znaniy/effektivnyy-biznes/novosti/takskom-prinyal-uchastie-v-cnews-forum-2026/",
+      "sha256": "df14b149c26ba863eb105db71c63b29840be21084699de71ad14297c5939f527",
+      "provenance": "urls4-retrieval.json",
+      "file": "taxcom_cnews.html",
+      "actualSha256": "df14b149c26ba863eb105db71c63b29840be21084699de71ad14297c5939f527",
+      "hashMatchesRetrieval": true
+    },
+    {
+      "id": "taxcom_mchd_actual",
+      "url": "https://taxcom.ru/centr/taxcom-mchd-doverennost/",
+      "checkedAt": "2026-12-03",
+      "retrievedAt": "2026-12-03T08:56:03.131Z",
+      "status": 200,
+      "finalUrl": "https://taxcom.ru/centr/taxcom-mchd-doverennost/",
+      "sha256": "9056925521f18e7b6a6f751b79b6aba33f16164ce16d0f59a80c39d7c9a566e2",
+      "provenance": "urls4-retrieval.json",
+      "file": "taxcom_mchd_actual.html",
+      "actualSha256": "9056925521f18e7b6a6f751b79b6aba33f16164ce16d0f59a80c39d7c9a566e2",
+      "hashMatchesRetrieval": true
+    },
+    {
+      "id": "astral_bundlepromo",
+      "url": "https://astral.ru/discount/common/51952/",
+      "checkedAt": "2026-12-03",
+      "retrievedAt": "2026-12-03T08:56:04.660Z",
+      "status": 200,
+      "finalUrl": "https://astral.ru/discount/common/51952/",
+      "sha256": "a2aacf3ae911e6ddf4238c5753e57190d806e089209f39d22bf819e10bda9016",
+      "provenance": "urls4-retrieval.json",
+      "file": "astral_bundlepromo.html",
+      "actualSha256": "a2aacf3ae911e6ddf4238c5753e57190d806e089209f39d22bf819e10bda9016",
+      "hashMatchesRetrieval": true
+    },
+    {
+      "id": "astral_promo_mchd",
+      "url": "https://astral.ru/discount/astral-doverennost/",
+      "checkedAt": "2026-12-03",
+      "retrievedAt": "2026-12-03T08:56:08.134Z",
+      "status": 200,
+      "finalUrl": "https://astral.ru/discount/astral-doverennost/",
+      "sha256": "4db61cb1e805e0e80f6ae7ad513b08df46923d549b563a973d7bac33414791a5",
+      "provenance": "urls4-retrieval.json",
+      "file": "astral_promo_mchd.html",
+      "actualSha256": "4db61cb1e805e0e80f6ae7ad513b08df46923d549b563a973d7bac33414791a5",
+      "hashMatchesRetrieval": true
+    },
+    {
+      "id": "astral_promo_mchd2",
+      "url": "https://astral.ru/discount/mchd/",
+      "checkedAt": "2026-12-03",
+      "retrievedAt": "2026-12-03T08:56:10.745Z",
+      "status": 200,
+      "finalUrl": "https://astral.ru/discount/mchd/",
+      "sha256": "bc739fa237620f916e4184e2974b9550e55c67c50a8a33b864e70d742c0f6820",
+      "provenance": "urls4-retrieval.json",
+      "file": "astral_promo_mchd2.html",
+      "actualSha256": "bc739fa237620f916e4184e2974b9550e55c67c50a8a33b864e70d742c0f6820",
+      "hashMatchesRetrieval": true
+    },
+    {
+      "id": "astral_mvp",
+      "url": "https://astral.ru/aj/elem/kak-sokratit-razrabotku-mvp-esli-produktu-nuzhny-edo-epd-ili-elektronnaya-podpis/",
+      "checkedAt": "2026-12-03",
+      "retrievedAt": "2026-12-03T08:56:12.588Z",
+      "status": 200,
+      "finalUrl": "https://astral.ru/aj/elem/kak-sokratit-razrabotku-mvp-esli-produktu-nuzhny-edo-epd-ili-elektronnaya-podpis/",
+      "sha256": "6c971aeda27afc3bffc2176ac8470f13ecd6c1dcde21ff429d8a06676b95606b",
+      "provenance": "urls4-retrieval.json",
+      "file": "astral_mvp.html",
+      "actualSha256": "6c971aeda27afc3bffc2176ac8470f13ecd6c1dcde21ff429d8a06676b95606b",
+      "hashMatchesRetrieval": true
+    },
+    {
+      "id": "astral_api_epd",
+      "url": "https://astral.ru/aj/elem/arkhitektura-api-epd-kak-postroit-nadezhnuyu-integratsiyu-s-uchetom-rosta-nagruzki/",
+      "checkedAt": "2026-12-03",
+      "retrievedAt": "2026-12-03T08:56:15.849Z",
+      "status": 200,
+      "finalUrl": "https://astral.ru/aj/elem/arkhitektura-api-epd-kak-postroit-nadezhnuyu-integratsiyu-s-uchetom-rosta-nagruzki/",
+      "sha256": "ba8dfa8dc8707ae50ef2d7f9b66f1c8f4dc2f03929f48a51e607b18ef8db9004",
+      "provenance": "urls4-retrieval.json",
+      "file": "astral_api_epd.html",
+      "actualSha256": "ba8dfa8dc8707ae50ef2d7f9b66f1c8f4dc2f03929f48a51e607b18ef8db9004",
+      "hashMatchesRetrieval": true
+    },
+    {
+      "id": "astral_dokimobile_actual",
+      "url": "https://astral.ru/products/doki/epd/mobilnoe-prilozhenie-voditelya/",
+      "checkedAt": "2026-12-03",
+      "retrievedAt": "2026-12-03T08:57:26.965Z",
+      "status": 200,
+      "finalUrl": "https://astral.ru/products/doki/epd/mobilnoe-prilozhenie-voditelya/",
+      "sha256": "4b0e4590560b15c9450c42a4ab14ca41b09f2e80cd28dee1a151c371c5666bb1",
+      "provenance": "urls5-retrieval.json",
+      "file": "astral_dokimobile_actual.html",
+      "actualSha256": "4b0e4590560b15c9450c42a4ab14ca41b09f2e80cd28dee1a151c371c5666bb1",
+      "hashMatchesRetrieval": true
+    },
+    {
+      "id": "astral_documentation",
+      "url": "https://astral.ru/documentation/",
+      "checkedAt": "2026-12-03",
+      "retrievedAt": "2026-12-03T08:57:29.239Z",
+      "status": 200,
+      "finalUrl": "https://astral.ru/documentation/",
+      "sha256": "b95d533c7cd488b145677b679c553a855ad37468a70329226f0c8cf1d723495f",
+      "provenance": "urls5-retrieval.json",
+      "file": "astral_documentation.html",
+      "actualSha256": "b95d533c7cd488b145677b679c553a855ad37468a70329226f0c8cf1d723495f",
+      "hashMatchesRetrieval": true
+    },
+    {
+      "id": "taxcom_goskey_old",
+      "url": "https://taxcom.ru/baza-znaniy/elektronnyy-dokumentooborot/novosti/gosklyuch-dlya-biznesa-mintsifry-i-takskom-dogovorilis-o-sovmestnoy-rabote/",
+      "checkedAt": "2026-12-03",
+      "retrievedAt": "2026-12-03T08:57:30.831Z",
+      "status": 200,
+      "finalUrl": "https://taxcom.ru/baza-znaniy/elektronnyy-dokumentooborot/novosti/gosklyuch-dlya-biznesa-mintsifry-i-takskom-dogovorilis-o-sovmestnoy-rabote/",
+      "sha256": "822d66ed8148ee30e5c7c64efe015773cd6ea93cb35b268c2d97f02f7370e0d1",
+      "provenance": "urls5-retrieval.json",
+      "file": "taxcom_goskey_old.html",
+      "actualSha256": "822d66ed8148ee30e5c7c64efe015773cd6ea93cb35b268c2d97f02f7370e0d1",
+      "hashMatchesRetrieval": true
+    },
+    {
+      "id": "taxcom_1cepd_old",
+      "url": "https://taxcom.ru/baza-znaniy/perevozochnye-dokumenty/novosti/takskom-predlagaet-biznesu-gotovuyu-infrastrukturu-dlya-raboty-s-epd-v-1s/",
+      "checkedAt": "2026-12-03",
+      "retrievedAt": "2026-12-03T08:57:32.305Z",
+      "status": 200,
+      "finalUrl": "https://taxcom.ru/baza-znaniy/perevozochnye-dokumenty/novosti/takskom-predlagaet-biznesu-gotovuyu-infrastrukturu-dlya-raboty-s-epd-v-1s/",
+      "sha256": "088da981c3a745beeeae7176b29d1fa159b163b4bc47bf742c6d3f6fc7d83715",
+      "provenance": "urls5-retrieval.json",
+      "file": "taxcom_1cepd_old.html",
+      "actualSha256": "088da981c3a745beeeae7176b29d1fa159b163b4bc47bf742c6d3f6fc7d83715",
+      "hashMatchesRetrieval": true
+    },
+    {
+      "id": "taxcom_promotion_old",
+      "url": "https://taxcom.ru/baza-znaniy/elektronnaya-podpis/novosti/chetvyertaya-elektronnaya-podpis-v-podarok-spetsialnoe-predlozhenie-dlya-biznesa/",
+      "checkedAt": "2026-12-03",
+      "retrievedAt": "2026-12-03T08:57:33.655Z",
+      "status": 200,
+      "finalUrl": "https://taxcom.ru/baza-znaniy/elektronnaya-podpis/novosti/chetvyertaya-elektronnaya-podpis-v-podarok-spetsialnoe-predlozhenie-dlya-biznesa/",
+      "sha256": "412db17fc91f89b3b91c5dbbdbd677ea7164cf947b4d67a2072e8b0196511bb2",
+      "provenance": "urls5-retrieval.json",
+      "file": "taxcom_promotion_old.html",
+      "actualSha256": "412db17fc91f89b3b91c5dbbdbd677ea7164cf947b4d67a2072e8b0196511bb2",
+      "hashMatchesRetrieval": true
+    },
+    {
+      "id": "astral_cases",
+      "url": "https://platform.astral.ru/cases",
+      "checkedAt": "2026-12-03",
+      "retrievedAt": "2026-12-03T08:57:35.148Z",
+      "status": 200,
+      "finalUrl": "https://platform.astral.ru/cases",
+      "sha256": "0e536e881bfaf6d60e9887ccd5336ec4afd28d4e2afdd66e9323b7808f8c9d83",
+      "provenance": "urls5-retrieval.json",
+      "file": "astral_cases.html",
+      "actualSha256": "0e536e881bfaf6d60e9887ccd5336ec4afd28d4e2afdd66e9323b7808f8c9d83",
+      "hashMatchesRetrieval": true
+    },
+    {
+      "id": "taxcom_support_nfc",
+      "url": "https://taxcom.ru/support/etoken/",
+      "checkedAt": "2026-12-03",
+      "retrievedAt": "2026-12-03T08:57:37.809Z",
+      "status": 200,
+      "finalUrl": "https://taxcom.ru/support/etoken/",
+      "sha256": "b581d74b00dfef09307b9f61d4e7ba213451805f35d77582d6ae2a646dc3431f",
+      "provenance": "urls5-retrieval.json",
+      "file": "taxcom_support_nfc.html",
+      "actualSha256": "b581d74b00dfef09307b9f61d4e7ba213451805f35d77582d6ae2a646dc3431f",
+      "hashMatchesRetrieval": true
+    },
+    {
+      "id": "taxcom_support_renewal",
+      "url": "https://taxcom.ru/centr/obn-el-pdps/",
+      "checkedAt": "2026-12-03",
+      "retrievedAt": "2026-12-03T08:57:39.267Z",
+      "status": 200,
+      "finalUrl": "https://taxcom.ru/centr/obn-el-pdps/",
+      "sha256": "5dc90356d721876cabc1dcbb6b04fe5ca5193a19fafceb015067c8e8fb6b32dd",
+      "provenance": "urls5-retrieval.json",
+      "file": "taxcom_support_renewal.html",
+      "actualSha256": "5dc90356d721876cabc1dcbb6b04fe5ca5193a19fafceb015067c8e8fb6b32dd",
+      "hashMatchesRetrieval": true
+    },
+    {
+      "id": "astral_help_signature",
+      "url": "https://astral.ru/help/astral-podpis/",
+      "checkedAt": "2026-12-03",
+      "retrievedAt": "2026-12-03T08:57:40.592Z",
+      "status": 200,
+      "finalUrl": "https://astral.ru/help/astral-podpis/",
+      "sha256": "801d7e5be9d6e927eda6a431461fc4e07030c99698d992014f689d10ec061d02",
+      "provenance": "urls5-retrieval.json",
+      "file": "astral_help_signature.html",
+      "actualSha256": "801d7e5be9d6e927eda6a431461fc4e07030c99698d992014f689d10ec061d02",
+      "hashMatchesRetrieval": true
+    },
+    {
+      "id": "astral_doki_help_resume",
+      "url": "https://astral.ru/help/doki/rabota-s-epd/mobilnoe-prilozhenie-dlya-voditelya/",
+      "documentDate": "2026-09-15",
+      "locator": "основной текст статьи, до содержания разделов",
+      "finding": "Документация рекомендует токены Рутокен кроме TLS; при USB/OTG дополнительное ПО на смартфон не требуется.",
+      "checkedAt": "2026-12-03",
+      "provenance": "Новая проверка через web.run в этом проходе. Это извлечение из официальной страницы, не сохранённый HTML. Дата обхода не означает дату запуска функции.",
+      "fetchStatus": "readable"
+    },
+    {
+      "id": "astral_doki_add_resume",
+      "url": "https://astral.ru/help/doki/rabota-s-epd/mobilnoe-prilozhenie-dlya-voditelya/podpisanie-dokumentov-v-mobilnom-prilozhenii/dobavlenie-sertifikata-s-tokena-v-prilozhenie/",
+      "documentDate": "2026-09-25",
+      "locator": "основной текст статьи до комментариев и глобальной навигации",
+      "finding": "Поддерживаются сертификаты на NFC-токене или смарт-карте, а также USB/OTG; сертификат добавляется в профиль. Для сертификата физлица нужна МЧД.",
+      "checkedAt": "2026-12-03",
+      "provenance": "Новая проверка через web.run в этом проходе. Это извлечение из официальной страницы, не сохранённый HTML. Дата обхода не означает дату запуска функции.",
+      "fetchStatus": "readable"
+    },
+    {
+      "id": "astral_doki_sign_resume",
+      "url": "https://astral.ru/help/doki/rabota-s-epd/mobilnoe-prilozhenie-dlya-voditelya/podpisanie-dokumentov-v-mobilnom-prilozhenii/podpisanie-dokumenta-sertifikatom-s-tokena/",
+      "documentDate": "2026-09-25",
+      "locator": "основной текст статьи, шаги подписания XML",
+      "finding": "Есть самостоятельная инструкция подписания документа с токеном в ЭПД Доки через NFC или USB/OTG. Для физлица требуется МЧД в профиле.",
+      "checkedAt": "2026-12-03",
+      "provenance": "Новая проверка через web.run в этом проходе. Это извлечение из официальной страницы, не сохранённый HTML. Дата обхода не означает дату запуска функции.",
+      "fetchStatus": "readable"
+    },
+    {
+      "id": "astral_1cepd_resume",
+      "url": "https://astral.ru/products/1c-epd/",
+      "documentDate": null,
+      "locator": "Мобильное приложение / Для водителей, медиков и диспетчеров",
+      "finding": "Официальный лендинг называет мобильные приложения Android/iOS и подписание с Рутокен через NFC. Это не матрица совместимости конкретного SKU.",
+      "checkedAt": "2026-12-03",
+      "provenance": "Новая проверка через web.run в этом проходе. Это извлечение из официальной страницы, не сохранённый HTML. Дата обхода не означает дату запуска функции.",
+      "fetchStatus": "readable"
+    },
+    {
+      "id": "taxcom_epd_webinar_resume",
+      "url": "https://taxcom.ru/baza-znaniy/perevozochnye-dokumenty/novosti/takskom-i-mintsifry-rf-rasskazhut-o-rabote-s-epd-i-podpisanii-cherez-gosklyuch/",
+      "documentDate": "2026-11-26",
+      "locator": "основной текст новости",
+      "finding": "Анонс бесплатного совместного вебинара Такскома и Минцифры на 07.12.2026, 11:00–12:30; нужна регистрация. Спикер Сергей Жуков назван руководителем отдела внедрения продуктов. На 03.12 это будущее мероприятие.",
+      "checkedAt": "2026-12-03",
+      "provenance": "Новая проверка через web.run в этом проходе. Это извлечение из официальной страницы, не сохранённый HTML. Дата обхода не означает дату запуска функции.",
+      "fetchStatus": "readable"
+    },
+    {
+      "id": "taxcom_ural_resume",
+      "url": "https://taxcom.ru/baza-znaniy/perevozochnye-dokumenty/novosti/takskom-podelilsya-resheniyami-dlya-tsifrovizatsii-perevozok-na-translogistica-ural-2026/",
+      "documentDate": "2026-11-03",
+      "locator": "основной текст новости",
+      "finding": "Отчёт о мероприятии 27–29.10.2026 в Екатеринбурге. Ольга Шешукова выступила на сессии по ЭДО в логистике; представлены Файлер, 1С-ЭПД, Такском-Транспорт.",
+      "checkedAt": "2026-12-03",
+      "provenance": "Новая проверка через web.run в этом проходе. Это извлечение из официальной страницы, не сохранённый HTML. Дата обхода не означает дату запуска функции.",
+      "fetchStatus": "readable"
+    }
+  ],
+  "coverage": [
+    {
+      "page": "taxcom",
+      "block": "1. Профиль конкурента",
+      "checkedAt": "2026-12-03",
+      "status": "partial",
+      "verifiedScope": "Юрлицо и ИНН сопоставлены с workbook-input.json; публичное предложение КЭП ФНС отделено от выпуска собственным УЦ.",
+      "sourceIds": [
+        "taxcom_fns",
+        "taxcom_licenses"
+      ],
+      "remainingGap": "Свежий государственный реестр доверенных лиц ФНС и аккредитации самостоятельно в этом проходе не получен; не объявлять его проверенным по лендингу конкурента.",
+      "action": "Сохранить текущие значения и их исходные периоды; дату показателя автоматически не менять."
+    },
+    {
+      "page": "taxcom",
+      "block": "2. Рыночная позиция",
+      "checkedAt": "2026-12-03",
+      "status": "partial",
+      "verifiedScope": "Режим scale-only обоснован: в исходной книге нет сопоставимых объёмов КЭП/МЧД и доли обоих УЦ. Показатели клиентов экосистемы не превращены в клиентов УЦ.",
+      "sourceIds": [
+        "taxcom_partners",
+        "taxcom_home"
+      ],
+      "remainingGap": "Бухгалтерская отчётность2025 и свежие реестры выпуска отдельно не перечитаны. Нет основания заменять историческую выручку или период.",
+      "action": "Сохранить текущие значения и их исходные периоды; дату показателя автоматически не менять."
+    },
+    {
+      "page": "taxcom",
+      "block": "3. События и изменения",
+      "checkedAt": "2026-12-03",
+      "status": "proposal",
+      "verifiedScope": "Такском: сохранённые разделы ЭП, ЭДО, ЭПД, эффективного бизнеса и отчётности проверены; новые NFC/банковские условия вынесены отдельно. Астрал: журнал1–3, фильтр новостей, подписи, платформа, кейсы и пресс-центр просмотрены; статьи об API не доказывают запуск нового API.",
+      "sourceIds": [
+        "taxcom_news",
+        "taxcom_edonews",
+        "taxcom_epdnews",
+        "taxcom_effectivenews",
+        "taxcom_reportnews",
+        "taxcom_reportnews2",
+        "taxcom_active_nfc",
+        "taxcom_alfa_nov"
+      ],
+      "remainingGap": "Проверка общих журналов Астрала не является исчерпывающим обходом Telegram/всех страниц; отсутствие нового запуска в проверенной выборке не равно отсутствию изменений вообще.",
+      "action": "Изменения не применены; см. предложения."
+    },
+    {
+      "page": "taxcom",
+      "block": "4. Конкурентное предложение",
+      "checkedAt": "2026-12-03",
+      "status": "checked_with_limits",
+      "verifiedScope": "Сохранены позиционирование, четыре целевых сегмента и различие розницы/корпоративного выпуска. Подтверждены ТУС/API с рекомендациями50/200 сотрудников у Такскома и КЦР/онлайн-оформление у Астрала.",
+      "sourceIds": [
+        "taxcom_centr",
+        "taxcom_corporate",
+        "taxcom_tus",
+        "taxcom_partners"
+      ],
+      "remainingGap": "Исторические trust-цифры Астрала23года/140тыс2025/ТОП16 на новом лендинге не найдены; не заменять и не объявлять перепроверенными. У Такскома исторические клиентские кейсы повторно не датированы.",
+      "action": "Сохранить текущие значения и их исходные периоды; дату показателя автоматически не менять."
+    },
+    {
+      "page": "taxcom",
+      "block": "5. Продукты и цены",
+      "checkedAt": "2026-12-03",
+      "status": "proposal",
+      "verifiedScope": "Все базовые цены сверены с сохранённой первичкой. Такском3950/3000/2000, прайс77 действует02.11; Москва/МО. Астрал2400/2900/2900; Базис12мес безМЧД2900, общий подборщик от3600/год сосуществует; КЦР35000/12мес. Акции и CSP вынесены в предложения.",
+      "sourceIds": [
+        "taxcom_price77",
+        "taxcom_priceall",
+        "taxcom_alfa",
+        "taxcom_promotion_old"
+      ],
+      "remainingGap": null,
+      "action": "Изменения не применены; см. предложения."
+    },
+    {
+      "page": "taxcom",
+      "block": "6. Продажи и каналы",
+      "checkedAt": "2026-12-03",
+      "status": "checked_with_limits",
+      "verifiedScope": "Такском: подтверждены партнёр875₽ заЭП и реферальные20% безНДС, перевыпуск через мастер и отдельное сопровождение ФНС. Астрал: подтверждены заявление вЛК, оплата по счёту, удалённое оформление при действующейКЭП/Госключе; корпоративные и розничные сценарии разделены.",
+      "sourceIds": [
+        "taxcom_partners",
+        "taxcom_referral",
+        "taxcom_support_renewal",
+        "taxcom_fns",
+        "taxcom_renewal"
+      ],
+      "remainingGap": "Онлайн-оплата КЭП Астрала/весь фактический путь не проверены практической покупкой; не приписывать функциональность из оплаты Доки.",
+      "action": "Сохранить текущие значения и их исходные периоды; дату показателя автоматически не менять."
+    },
+    {
+      "page": "taxcom",
+      "block": "7. Клиентский путь",
+      "checkedAt": "2026-12-03",
+      "status": "historical_only",
+      "verifiedScope": "В исходной книге/текущем профиле только консультация апреля2026, контрольной покупки нет. Статус «Путь не проверен» сохраняется.",
+      "sourceIds": [],
+      "remainingGap": "Новых звонков, оплаты и выпуска не проводилось; нельзя переносить сегодняшнюю дату на старое наблюдение.",
+      "action": "Сохранить текущие значения и их исходные периоды; дату показателя автоматически не менять."
+    },
+    {
+      "page": "taxcom",
+      "block": "8. Функциональность",
+      "checkedAt": "2026-12-03",
+      "status": "checked_unchanged",
+      "verifiedScope": "Такском: NFC+ФКН только в мобильномФайлере уже описаны корректно; ТУС/API/МЧД и условный удалённый перевыпуск подтверждаются. Астрал: ЛК, дистанционные сценарии, КЦР, APIУКЭП/МЧД подтверждены; найдено прямое доказательство NFC/USBподписания вДоки, прежний unconfirmed требует замены.",
+      "sourceIds": [
+        "taxcom_support_nfc",
+        "taxcom_support_renewal",
+        "taxcom_corporate",
+        "taxcom_mchd_actual"
+      ],
+      "remainingGap": "ЛКТакскома с самостоятельным отзывом и безтокеннаяКЭП собственногоУЦ обоих игроков заново не установлены; не приравнивать общий токен/Госключ к подтверждению собственного мобильногоУЦ.",
+      "action": "Сохранить текущие значения и их исходные периоды; дату показателя автоматически не менять."
+    },
+    {
+      "page": "taxcom",
+      "block": "9. Присутствие и доверие",
+      "checkedAt": "2026-12-03",
+      "status": "proposal",
+      "verifiedScope": "Такском: отобраны новая профессиональная встреча и будущее мероприятие, должностьЖукова уточняется. Астрал: медиацентр просмотрен, рейтинговые статьиvc.ru не принимаются за независимый рейтинг или выступление.",
+      "sourceIds": [
+        "taxcom_togliatti",
+        "taxcom_salesforum",
+        "taxcom_cnews",
+        "taxcom_edoforum",
+        "taxcom_ural_resume",
+        "taxcom_epd_webinar_resume"
+      ],
+      "remainingGap": "ЯндексКарты/2ГИС и все наборы октябрьских оценок в этом проходе не обновлялись. Рейтинги и темы жалоб остаются историческими. Текущие роли всех прежних представителей/мероприятийАстрала не перепроверены.",
+      "action": "Изменения не применены; см. предложения."
+    },
+    {
+      "page": "taxcom",
+      "block": "10. Источники и методика",
+      "checkedAt": "2026-12-03",
+      "status": "proposal",
+      "verifiedScope": "Проверены прямыеURL и происхождение сохранённых исходников, отличены404 и рабочие адреса. Новые первичные доказательства добавлены в реестр этого аудита.",
+      "sourceIds": [
+        "taxcom_mchd",
+        "taxcom_mchd_actual"
+      ],
+      "remainingGap": "После принятия конкретных строк дополнить methodologyV2.sources соответствующими URL; исходные источники и историю не стирать.",
+      "action": "Изменения не применены; см. предложения."
+    },
+    {
+      "page": "astral",
+      "block": "1. Профиль конкурента",
+      "checkedAt": "2026-12-03",
+      "status": "partial",
+      "verifiedScope": "Юрлицо и ИНН сопоставлены с workbook-input.json; публичное предложение КЭП ФНС отделено от выпуска собственным УЦ.",
+      "sourceIds": [
+        "astral_fns",
+        "astral_signature"
+      ],
+      "remainingGap": "Свежий государственный реестр доверенных лиц ФНС и аккредитации самостоятельно в этом проходе не получен; не объявлять его проверенным по лендингу конкурента.",
+      "action": "Сохранить текущие значения и их исходные периоды; дату показателя автоматически не менять."
+    },
+    {
+      "page": "astral",
+      "block": "2. Рыночная позиция",
+      "checkedAt": "2026-12-03",
+      "status": "partial",
+      "verifiedScope": "Режим scale-only обоснован: в исходной книге нет сопоставимых объёмов КЭП/МЧД и доли обоих УЦ. Показатели клиентов экосистемы не превращены в клиентов УЦ.",
+      "sourceIds": [
+        "astral_about",
+        "astral_signature"
+      ],
+      "remainingGap": "Бухгалтерская отчётность2025 и свежие реестры выпуска отдельно не перечитаны. Нет основания заменять историческую выручку или период.",
+      "action": "Сохранить текущие значения и их исходные периоды; дату показателя автоматически не менять."
+    },
+    {
+      "page": "astral",
+      "block": "3. События и изменения",
+      "checkedAt": "2026-12-03",
+      "status": "checked_with_limits",
+      "verifiedScope": "Такском: сохранённые разделы ЭП, ЭДО, ЭПД, эффективного бизнеса и отчётности проверены; новые NFC/банковские условия вынесены отдельно. Астрал: журнал1–3, фильтр новостей, подписи, платформа, кейсы и пресс-центр просмотрены; статьи об API не доказывают запуск нового API.",
+      "sourceIds": [
+        "astral_journal",
+        "astral_journal2",
+        "astral_journal3",
+        "astral_newsfilter",
+        "astral_signnews",
+        "astral_platformnews",
+        "astral_cases",
+        "astral_mvp",
+        "astral_api_epd"
+      ],
+      "remainingGap": "Проверка общих журналов Астрала не является исчерпывающим обходом Telegram/всех страниц; отсутствие нового запуска в проверенной выборке не равно отсутствию изменений вообще.",
+      "action": "Сохранить текущие значения и их исходные периоды; дату показателя автоматически не менять."
+    },
+    {
+      "page": "astral",
+      "block": "4. Конкурентное предложение",
+      "checkedAt": "2026-12-03",
+      "status": "checked_with_limits",
+      "verifiedScope": "Сохранены позиционирование, четыре целевых сегмента и различие розницы/корпоративного выпуска. Подтверждены ТУС/API с рекомендациями50/200 сотрудников у Такскома и КЦР/онлайн-оформление у Астрала.",
+      "sourceIds": [
+        "astral_signature",
+        "astral_kcr",
+        "astral_1cetp"
+      ],
+      "remainingGap": "Исторические trust-цифры Астрала23года/140тыс2025/ТОП16 на новом лендинге не найдены; не заменять и не объявлять перепроверенными. У Такскома исторические клиентские кейсы повторно не датированы.",
+      "action": "Сохранить текущие значения и их исходные периоды; дату показателя автоматически не менять."
+    },
+    {
+      "page": "astral",
+      "block": "5. Продукты и цены",
+      "checkedAt": "2026-12-03",
+      "status": "proposal",
+      "verifiedScope": "Все базовые цены сверены с сохранённой первичкой. Такском3950/3000/2000, прайс77 действует02.11; Москва/МО. Астрал2400/2900/2900; Базис12мес безМЧД2900, общий подборщик от3600/год сосуществует; КЦР35000/12мес. Акции и CSP вынесены в предложения.",
+      "sourceIds": [
+        "astral_signature",
+        "astral_fns",
+        "astral_mchd",
+        "astral_kcr",
+        "astral_csp",
+        "astral_tokens",
+        "astral_bundlepromo"
+      ],
+      "remainingGap": "У Астрала подзаголовки общего подборщика, карточки и квиза не образуют единую федеральную цену. Итоговый удалённый перевыпуск в квизе4500 против услугиот3500 требует выбора комплекта, не является заменой базовой цены.",
+      "action": "Изменения не применены; см. предложения."
+    },
+    {
+      "page": "astral",
+      "block": "6. Продажи и каналы",
+      "checkedAt": "2026-12-03",
+      "status": "checked_with_limits",
+      "verifiedScope": "Такском: подтверждены партнёр875₽ заЭП и реферальные20% безНДС, перевыпуск через мастер и отдельное сопровождение ФНС. Астрал: подтверждены заявление вЛК, оплата по счёту, удалённое оформление при действующейКЭП/Госключе; корпоративные и розничные сценарии разделены.",
+      "sourceIds": [
+        "astral_signature",
+        "astral_fns",
+        "astral_1cetp",
+        "astral_partners",
+        "astral_help_signature"
+      ],
+      "remainingGap": "Онлайн-оплата КЭП Астрала/весь фактический путь не проверены практической покупкой; не приписывать функциональность из оплаты Доки.",
+      "action": "Сохранить текущие значения и их исходные периоды; дату показателя автоматически не менять."
+    },
+    {
+      "page": "astral",
+      "block": "7. Клиентский путь",
+      "checkedAt": "2026-12-03",
+      "status": "historical_only",
+      "verifiedScope": "В исходной книге/текущем профиле только консультация апреля2026, контрольной покупки нет. Статус «Путь не проверен» сохраняется.",
+      "sourceIds": [],
+      "remainingGap": "Новых звонков, оплаты и выпуска не проводилось; нельзя переносить сегодняшнюю дату на старое наблюдение.",
+      "action": "Сохранить текущие значения и их исходные периоды; дату показателя автоматически не менять."
+    },
+    {
+      "page": "astral",
+      "block": "8. Функциональность",
+      "checkedAt": "2026-12-03",
+      "status": "proposal",
+      "verifiedScope": "Такском: NFC+ФКН только в мобильномФайлере уже описаны корректно; ТУС/API/МЧД и условный удалённый перевыпуск подтверждаются. Астрал: ЛК, дистанционные сценарии, КЦР, APIУКЭП/МЧД подтверждены; найдено прямое доказательство NFC/USBподписания вДоки, прежний unconfirmed требует замены.",
+      "sourceIds": [
+        "astral_signature",
+        "astral_help_signature",
+        "astral_kcr",
+        "astral_api",
+        "astral_api_mchd",
+        "astral_dokimobile_actual",
+        "astral_doki_sign_resume"
+      ],
+      "remainingGap": "ЛКТакскома с самостоятельным отзывом и безтокеннаяКЭП собственногоУЦ обоих игроков заново не установлены; не приравнивать общий токен/Госключ к подтверждению собственного мобильногоУЦ.",
+      "action": "Изменения не применены; см. предложения."
+    },
+    {
+      "page": "astral",
+      "block": "9. Присутствие и доверие",
+      "checkedAt": "2026-12-03",
+      "status": "partial",
+      "verifiedScope": "Такском: отобраны новая профессиональная встреча и будущее мероприятие, должностьЖукова уточняется. Астрал: медиацентр просмотрен, рейтинговые статьиvc.ru не принимаются за независимый рейтинг или выступление.",
+      "sourceIds": [
+        "astral_press",
+        "astral_journal"
+      ],
+      "remainingGap": "ЯндексКарты/2ГИС и все наборы октябрьских оценок в этом проходе не обновлялись. Рейтинги и темы жалоб остаются историческими. Текущие роли всех прежних представителей/мероприятийАстрала не перепроверены.",
+      "action": "Сохранить текущие значения и их исходные периоды; дату показателя автоматически не менять."
+    },
+    {
+      "page": "astral",
+      "block": "10. Источники и методика",
+      "checkedAt": "2026-12-03",
+      "status": "proposal",
+      "verifiedScope": "Проверены прямыеURL и происхождение сохранённых исходников, отличены404 и рабочие адреса. Новые первичные доказательства добавлены в реестр этого аудита.",
+      "sourceIds": [
+        "astral_dokimobile",
+        "astral_dokimobile_actual",
+        "astral_promo_mchd",
+        "astral_promo_mchd2"
+      ],
+      "remainingGap": "После принятия конкретных строк дополнить methodologyV2.sources соответствующими URL; исходные источники и историю не стирать.",
+      "action": "Изменения не применены; см. предложения."
+    }
+  ],
+  "confirmedUnchanged": [
+    {
+      "page": "taxcom",
+      "fields": [
+        "productsV2.baseOffers",
+        "productsV2.otherOffers.2.tariffs",
+        "productsV2.addons"
+      ],
+      "finding": "Базы3950/3000/2000 и все представленные варианты; МЧД1500/2500/5000/8000/17000/30000/33000/38000/85000, API90000/год; CSP1850/год; Lite2300(Moscow)/2250(regions), ЭЦП3.03000,NFC3900.",
+      "sourceIds": [
+        "taxcom_price77",
+        "taxcom_priceall"
+      ]
+    },
+    {
+      "page": "taxcom",
+      "fields": [
+        "functionalityV2.user.mobileSignature",
+        "functionalityV2.user.nfc"
+      ],
+      "finding": "Файлер+РутокенЭЦП3.0NFC+ФКН уже опубликованы. Новость05.11 не означает новый запуск функции.",
+      "sourceIds": [
+        "taxcom_support_nfc",
+        "taxcom_active_nfc"
+      ]
+    },
+    {
+      "page": "astral",
+      "fields": [
+        "productsV2.baseOffers.1",
+        "productsV2.baseOffers.2"
+      ],
+      "finding": "2900Базис и пояснениеот3600/год уже вbaseline. HTMLкарточки даёт12месяцевбезМЧД2900,15месяцев3600; общийблок отдельно пишетот3600/год. Не объявлять единым повышением.",
+      "sourceIds": [
+        "astral_signature"
+      ]
+    },
+    {
+      "page": "astral",
+      "fields": [
+        "productsV2.otherOffers",
+        "productsV2.addons.0",
+        "productsV2.addons.1",
+        "productsV2.addons.2",
+        "productsV2.addons.4",
+        "productsV2.addons.5"
+      ],
+      "finding": "МЧД1690,4000,10500,от44000; КЦР35000/12мес; в квизеLite2450,ЭЦП3.031203200,NFC3100SlimA/C4000; встроеннаяCSP1000,годовая2500. Только бессрочная требует4500.",
+      "sourceIds": [
+        "astral_mchd",
+        "astral_kcr",
+        "astral_signature",
+        "astral_csp"
+      ]
+    },
+    {
+      "page": "taxcom",
+      "fields": [
+        "events.0",
+        "events.1"
+      ],
+      "finding": "Сохранить: соглашение30.12.2025(официальная публикация13.01.2026), 1С-ЭПД19.03.2026. Оба внутри окна03.12.2025–03.12.2026.",
+      "sourceIds": [
+        "taxcom_goskey_old",
+        "taxcom_1cepd_old"
+      ]
+    },
+    {
+      "page": "astral",
+      "fields": [
+        "events.0",
+        "events.1"
+      ],
+      "finding": "Дистанционный выпускмарт2026 иATI.SU12.12.2025 остаются внутри окна; новые статьиMVP/API не подменяют запуск. Полные исходныеevent-URL повторно не загружены, подтверждено текущее наличие функциональности/кейс-каталога.",
+      "sourceIds": [
+        "astral_remote",
+        "astral_1cetp",
+        "astral_cases"
+      ]
+    }
+  ],
+  "notSelectedNews": [
+    {
+      "page": "taxcom",
+      "sourceIds": [
+        "taxcom_cnews"
+      ],
+      "decision": "Внутренний журнал",
+      "why": "Общий ИТ-форум без подтверждённого содержательного доклада о КЭП или МЧД."
+    },
+    {
+      "page": "taxcom",
+      "sourceIds": [
+        "taxcom_togliatti",
+        "taxcom_salesforum"
+      ],
+      "decision": "Внутренний журнал",
+      "why": "Консультационные стенды и показ широкого набора сервисов. Для четырёх профильных мероприятий отобраны более тесно связанные с ЭПД и подписанием."
+    },
+    {
+      "page": "taxcom",
+      "sourceIds": [
+        "taxcom_edoforum"
+      ],
+      "decision": "Кандидат профессионального присутствия",
+      "why": "Анонс от 01.12 на 03.12: стенд и запланированная дискуссия Владимира Сенина. Отчёт о состоявшемся выступлении не получен; не выдавать его за состоявшееся."
+    },
+    {
+      "page": "astral",
+      "sourceIds": [
+        "astral_mvp",
+        "astral_api_epd"
+      ],
+      "decision": "Внутренний журнал",
+      "why": "Технические статьи от 03.11 и 13.11 (последняя обновлена 23.11) не доказывают первый запуск API или изменение его условий."
+    },
+    {
+      "page": "astral",
+      "sourceIds": [
+        "astral_newsfilter"
+      ],
+      "decision": "Регуляторные темы и предыдущий срез",
+      "why": "Ноябрьские регуляторные новости не являются изменением УЦ. Октябрьские сообщения о сбое видны в списке, но полная хронология и восстановление в этом проходе не установлены. Отдельный старый статус не предложен как новый ноябрьский сигнал."
+    }
+  ],
+  "unresolved": [
+    "Государственная аккредитация, свежий список доверенных лиц ФНС, финансовая отчётность и октябрьская выборка отзывов не перепроверены. Это пробелы, а не подтверждение отсутствия изменений.",
+    "Астрал: точные модели носителей для каждого приложения не подтверждены матрицей совместимости. Продажа модели NFC 3100 не доказывает её совместимость со всеми приложениями.",
+    "Астрал: промолендинг МЧД 51952 указывает 3 600 ₽ вне связки, а актуальный тариф — 4 000 ₽. /discount/mchd/ противоречит /discount/astral-doverennost/. В предложении цена акции 1 000 ₽ отделена от самостоятельного тарифа; срок использования пяти МЧД не установлен.",
+    "Астрал: общий подборщик — от 3 600 ₽/год, карточка Базис — 2 900 ₽ за 12 месяцев и 3 600 ₽ за 15 месяцев. Причина расхождения витринных сумм не объяснена. Текущий профиль уже содержит эту оговорку.",
+    "Даты запуска NFC Астрала, начала акции 1 000 ₽ и изменения CSP с 4 700 до 4 500 ₽ не установлены. Дата обхода не становится датой события.",
+    "Новая headless Edge-загрузка resume-urls.json не стартовала из-за spawn EPERM. Альтернативный web.run прочитал четыре целевые официальные страницы и две инструкции. Ошибка запуска браузера не означает недоступности сайтов."
+  ],
+  "proposalIds": [
+    "TAXCOM-ALFA-PROMO-20261203",
+    "TAXCOM-NFC-EVENT-20261203",
+    "ASTRAL-NFC-FUNCTIONALITY-20261203",
+    "ASTRAL-CSP-PERPETUAL-20261203",
+    "ASTRAL-MCHD-BUNDLE-PROMO-20261203",
+    "TAXCOM-ZHUKOV-ROLE-20261203",
+    "TAXCOM-PROFESSIONAL-PRESENCE-20261203"
+  ],
+  "mutationLog": {
+    "srcChanged": false,
+    "googleSheetChanged": false,
+    "buildRun": false,
+    "gitChanged": false,
+    "corporateCopyTouched": false,
+    "writesScope": "C:\\Users\\ligue\\Documents\\GitHub\\kep-radar\\research\\monitoring\\2026-12-03-full-review\\taxcom-astral"
+  },
+  "verification": {
+    "jsonFilesParse": true,
+    "baselineBeforeValues": "Все before сформированы непосредственным чтениемbaseline по пути; before дляновыхполейnull.",
+    "approval": "Никакоепредложениенесогласованои неприменено."
+  }
+}

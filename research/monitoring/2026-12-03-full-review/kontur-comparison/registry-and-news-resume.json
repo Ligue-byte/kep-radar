@@ -1,0 +1,267 @@
+{
+  "asOf": "2026-12-03",
+  "scope": "Допроверка ровно двух пробелов: статус и срок аккредитации двух юридических лиц Контура; существенные события 1–11 ноября по сервисам КЭП, МЧД и Диадока. Новая фактура не применялась.",
+  "accreditation": {
+    "heading": "Аккредитация СКБ Контур и Сертум-Про",
+    "status": "Официальный действующий статус обоих УЦ подтверждён в браузере; конец срока по карточкам реестра не установлен",
+    "entities": [
+      {
+        "name": "АО «ПФ «СКБ Контур»",
+        "inn": "6663003127",
+        "ogrn": "1026605606620",
+        "ogrnOfficialSource": "https://kontur.ru/about/policy/adv",
+        "registryUrl": "https://e-trust.gosuslugi.ru/registry/accreditation/1026605606620",
+        "observedRegistryText": "Статус аккредитации: с 07.08.2012 Действует",
+        "status": "Действует",
+        "registryExpiry": null,
+        "companyPublishedExpiry": "2027-05-15",
+        "companyExpirySource": "https://ca.kontur.ru/articles/52319-akkreditovannye_udostoveryayushhie_centry_voprosy"
+      },
+      {
+        "name": "ООО «Сертум-Про»",
+        "inn": "6673240328",
+        "ogrn": "1116673008539",
+        "ogrnOfficialSource": "https://ca.kontur.ru/articles/54832-udostoveryayushchiy_centr_sertum_pro",
+        "registryUrl": "https://e-trust.gosuslugi.ru/registry/accreditation/1116673008539",
+        "observedRegistryText": "Статус аккредитации: с 07.08.2012 Действует",
+        "status": "Действует",
+        "registryExpiry": null,
+        "companyPublishedExpiry": "2027-06-17",
+        "companyExpirySource": "https://ca.kontur.ru/articles/52319-akkreditovannye_udostoveryayushhie_centry_voprosy"
+      }
+    ],
+    "interpretation": "Существующее определение «аккредитованный УЦ» подтверждено и сохраняется. Поле «с 07.08.2012» передаётся как наблюдаемая запись реестра, а не как дата последнего продления. Сроки 15.05.2027 и 17.06.2027 опубликованы самой компанией в статье; это не извлечённый из реестра срок. Сроки корневых сертификатов (включая 2027, 2039 и 2041 годы) относятся к сертификатам и не являются сроками аккредитации.",
+    "actionOnSite": "Сохранить текущую характеристику аккредитованного УЦ. Новые даты окончания в профиль не добавлять без отдельного согласования точного источника и редакции.",
+    "access": "web.run не открыл обе registry URL; Edge headless успешно загрузил содержательные карточки HTTP200. После исходного sandbox EPERM повтор с разрешённым запуском прошёл успешно."
+  },
+  "earlyNovember": {
+    "heading": "События Контура 1–11 ноября",
+    "status": "Пробел существенно сокращён прямыми продуктовыми страницами; исчерпывающий общий листинг пресс-центра не заявляется",
+    "method": "Целевой поиск по официальным ca.kontur.ru, kontur.ru и diadoc.ru; прочитаны конкретные продуктовые статьи и связанные списки новостей, а не только поисковые сниппеты. Полный широкий обход не повторялся.",
+    "findings": [
+      {
+        "id": "KONTUR-EARLYNOV-OIDC",
+        "date": "2026-11-02",
+        "source": "https://www.diadoc.ru/articles/89156-novyj_sposob_avtorizacii_v_module_diadoka_dlya_1s",
+        "title": "Новый способ авторизации в модуле Диадока для 1 С",
+        "fact": "С версии 4.66 вход проходит через портал Контура по OIDC. Прежние способы аутентификации будут отключены; точная дата отключения не указана. После входа сертификат для подписания выбирается отдельно; вход не определяет доступный способ подписи. Токен автоматически обновляется при запуске модуля не реже раза в 30 дней.",
+        "decision": "На сайте в этом выпуске не размещается. Запись хранится во внутреннем журнале источников.",
+        "why": "Меняется технический вход в интеграционный модуль; публикация прямо отделяет вход от подписи. Изменение выпуска КЭП, тарифа, канала продаж или подтверждённое прекращение старого входа на дату обхода не установлено.",
+        "affectedIfLaterSelected": [
+          "kontur.events — только отдельная согласованная карточка обязательного клиентского процесса; не подменять functionalityV2.remoteIssuance/mobileSignature"
+        ]
+      },
+      {
+        "id": "KONTUR-EARLYNOV-1C-REQUIREMENTS",
+        "date": "2026-11-02",
+        "publishedAt": "2026-09-08",
+        "source": "https://www.diadoc.ru/articles/88023-obnovlenie_sistemnyh_trebovanij_modulya_diadoka_dlya_1s",
+        "title": "Минимальная поддерживаемая платформа модуля Диадока — 1 С 8.3.14",
+        "fact": "С 2 ноября минимальная поддерживаемая версия 1 С —8.3.14; рекомендованы 8.3.27LTS и 8.5.x. Отказ от плагина Контур.Крипто заявлен для ближайших релизов после этой даты. Работа более старых платформ может сохраняться, но её корректность и поддержка не гарантируются.",
+        "decision": "На сайте в этом выпуске не размещается. Запись хранится во внутреннем журнале источников.",
+        "why": "Вступившее в действие заранее объявленное техническое условие; не означает отключение 1 С 2 ноября или завершённое удаление плагина. Не самостоятельный новый способ подписи или коммерческая модель УЦ.",
+        "affectedIfLaterSelected": [
+          "События и важные изменения — техническое требование интеграции, если будет отдельно выбрано по значимости"
+        ]
+      },
+      {
+        "id": "KONTUR-EARLYNOV-UKD502",
+        "date": "2026-11-05",
+        "source": "https://www.diadoc.ru/articles/89214-v_diadoke_mozhno_obmenivatsya_ukd_v_novom_formate",
+        "title": "В Диадоке можно обмениваться УКД 5.02",
+        "fact": "Подтверждены отправка, получение и подписание нового УКД в веб-интерфейсе, API и коннекторах. В веб-версии поддержан новый блок полномочий сотрудников. В модуле 1 С отправка доступна только в перечисленных конфигурациях; в остальных названа будущим расширением, получение и подписание уже доступны.",
+        "decision": "На сайте в этом выпуске не размещается. Запись хранится во внутреннем журнале источников.",
+        "why": "Адаптация существующего обмена к новому формату документов; отдельное изменение предложения УЦ, тарифа или аудитории не подтверждено. Не переносить нормативные сроки на все конфигурации модуля.",
+        "affectedIfLaterSelected": [
+          "kontur.events — отдельная согласованная карточка формата; текущие общие функции КЭП/МЧД не переименовывать"
+        ]
+      },
+      {
+        "id": "KONTUR-EARLYNOV-PERSON-1C",
+        "date": "2026-11-05",
+        "source": "https://www.diadoc.ru/articles/89218-podklyuchenie_fizicheskogo_lica",
+        "title": "Подключение физлица к обмену в модуле Диадока для 1 С",
+        "fact": "Компания может пригласить физлицо прямо из модуля и получить документы в учётную систему. Физлицо использует отдельный упрощённый интерфейс Диадока; доступны КЭП и НЭП. Статья описывает текущий порядок, но прямо не датирует запуск этой возможности.",
+        "decision": "Проверенное наблюдение в исследовательском журнале; самостоятельная новая карточка в этом выпуске не предлагается.",
+        "why": "Углубляет уже представленный сценарий работы с физлицами, однако дата запуска не установлена. Нельзя превратить дату инструкции 5 ноября в установленный день появления интеграции или дубль карточки Госключа 12 ноября.",
+        "readyOptionalEnrichment": {
+          "location": "Контур → Что меняется у Контура → существующая карточка «Госключ» расширяет подписание в Диадоке → Подробнее",
+          "status": "Не применять без новой версии и согласования существующей карточки",
+          "newAdditionalSentence": "Компании могут приглашать физических лиц к обмену из модуля Диадока для 1 С и получать документы в учётную систему; физлица работают в отдельном упрощённом интерфейсе. Эта инструкция не устанавливает дату запуска функции."
+        }
+      },
+      {
+        "id": "KONTUR-EARLYNOV-MOBILE-ETRN",
+        "date": "2026-11-03",
+        "secondaryPublication": "2026-11-09",
+        "source": "https://www.diadoc.ru/articles/89282-podpisyvat_etrn_v_mobilnom_prilozhenii",
+        "priorSource": "https://kontur.ru/press/news/89189-etrn_v_mobilnom_prilozhenii_logistiki_ot_konturdiadoka",
+        "fact": "Продуктовая статья 9 ноября повторно подтверждает просмотр и подписание первого титула ЭТрН грузоотправителем со смартфона.",
+        "decision": "Сохранить существующую карточку kontur-mobile-consignors-2026; новую не создавать и дату события 9 ноября не подставлять.",
+        "why": "Повторное описание того же клиентского сценария, уже отражённого по более раннему источнику 3 ноября."
+      },
+      {
+        "id": "KONTUR-EARLYNOV-HIDDEN-LEADERS",
+        "date": "2026-11-09",
+        "source": "https://kontur.ru/press/news/89271-organizacii_so_skrytymi_rukovoditelyami",
+        "fact": "Контур.Доверенность допускает выпуск МЧД компаниями со скрытыми руководителями при отсутствии соответствующих изменений в ЕГРЮЛ за 90 дней до выдачи.",
+        "decision": "Сохранить существующую карточку; отдельный новый дубль не создавать.",
+        "why": "Существенный доступ к клиентскому сценарию уже отражён; сохранённое условие 90 дней не отменяется."
+      }
+    ],
+    "crossChecks": [
+      "В продуктовом связанном списке Диадока прослежены три публикации раннего ноября:02.11 OIDC и 05.11 физлица/УКД 5.02.",
+      "Тематическая транспортная лента diadoc.ru/articles/news просмотрена по датам 09 и 11 ноября; она относится к транспортному ЭДО, не ко всем новостям Диадока.",
+      "Публикацииca.kontur.ru про КЭП/МЧД и прямой источник Контур.Доверенности 09.11 сохранены в предыдущем обходе; новая продуктовая проверка не дала другого подтверждённого существенного изменения УЦ в 01–11 ноября. Это результат конечного целевого поиска, не доказательство отсутствия всех публикаций."
+    ],
+    "limitations": [
+      "Общий пресс-центр с зависшими page-параметрами не объявляется исчерпывающе просмотренным.",
+      "Дата инструкции не приравнивается к дате запуска функции.",
+      "Продуктовые возможности Диадока не означают, что все сертификаты выпущены собственным УЦ Контура.",
+      "Реальная установка модуля и контрольная покупка не выполнялись."
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://e-trust.gosuslugi.ru/registry/accreditation/1026605606620",
+      "checkedAt": "2026-12-03T13:34:10.642Z",
+      "status": 200,
+      "finalUrl": "https://e-trust.gosuslugi.ru/registry/accreditation/1026605606620",
+      "key": "42065e6750c082",
+      "file": "42065e6750c082.html",
+      "log": "registry-news-browser-log.json",
+      "sha256": "b598c63854ab0b30905ee66e396e3fb69436b2f623f6de2fd6d1eb5c08d1f115",
+      "textFile": "42065e6750c082.txt",
+      "textSha256": "6af20cadef2c1306822c26aaeab26086093f8002f3ff24e357bb430b76dc195a"
+    },
+    {
+      "url": "https://e-trust.gosuslugi.ru/registry/accreditation/1116673008539",
+      "checkedAt": "2026-12-03T13:34:10.643Z",
+      "status": 200,
+      "finalUrl": "https://e-trust.gosuslugi.ru/registry/accreditation/1116673008539",
+      "key": "cb5f6d122b4b4e",
+      "file": "cb5f6d122b4b4e.html",
+      "log": "registry-news-browser-log.json",
+      "sha256": "221c5476b6d2fdb87b7bd61aabb9bbfe3fa9b400d3dfc6f1c76e385bfb8463ef",
+      "textFile": "cb5f6d122b4b4e.txt",
+      "textSha256": "579c7c1ed9ed6de14db31af508ca003b8180b9e3a472bef2ad7e15ac732fa123"
+    },
+    {
+      "url": "https://ca.kontur.ru/articles/54832-udostoveryayushchiy_centr_sertum_pro",
+      "checkedAt": "2026-12-03T13:34:10.643Z",
+      "status": 200,
+      "finalUrl": "https://ca.kontur.ru/articles/54832-udostoveryayushchiy_centr_sertum_pro",
+      "key": "9422f36955d7a1",
+      "file": "9422f36955d7a1.html",
+      "log": "registry-news-browser-log.json",
+      "sha256": "b6c0c80ba5c39da116107317fff3892dc4578d0fa35abc255a8859fbbfce0ea5",
+      "textFile": "9422f36955d7a1.txt",
+      "textSha256": "e79a07d222d9374da89f039ba7a70ceac2ee6c7107fde9625d19d521bfbb298d"
+    },
+    {
+      "url": "https://kontur.ru/about/policy/adv",
+      "checkedAt": "2026-12-03T13:34:10.643Z",
+      "status": 200,
+      "finalUrl": "https://kontur.ru/about/policy/adv",
+      "key": "3ed92183b660f5",
+      "file": "3ed92183b660f5.html",
+      "log": "registry-news-browser-log.json",
+      "sha256": "37d54cc4384a811a450eaa685709db2e81ab4d2b062ba41f0050c3ca850315db",
+      "textFile": "3ed92183b660f5.txt",
+      "textSha256": "1d97bb96de1d4ee4dfec64299b65815070efef43b7bd3e973c1efd1dd36320a6"
+    },
+    {
+      "url": "https://www.diadoc.ru/news",
+      "checkedAt": "2026-12-03T13:34:10.644Z",
+      "status": 404,
+      "finalUrl": "https://www.diadoc.ru/news",
+      "key": "12fb80f5416759",
+      "file": "12fb80f5416759.html",
+      "log": "registry-news-browser-log.json",
+      "sha256": "a8f84ca13fbf6936bd63cd066b9b3b1fdb3d0919843ff18b5a20e51b01c486d5",
+      "textFile": "12fb80f5416759.txt",
+      "textSha256": "81c604b956a567b91f0ae9f3c7a805dddbac576df5c6ca07fdeb5c6e0cdf115a"
+    },
+    {
+      "url": "https://ca.kontur.ru/articles/52319-akkreditovannye_udostoveryayushhie_centry_voprosy",
+      "checkedAt": "2026-12-03T13:35:33.809Z",
+      "status": 200,
+      "finalUrl": "https://ca.kontur.ru/articles/52319-akkreditovannye_udostoveryayushhie_centry_voprosy",
+      "key": "8c9b609d18750a",
+      "file": "8c9b609d18750a.html",
+      "log": "registry-news-more-browser-log.json",
+      "sha256": "c256a86cc69d5956e7fe3bd6f4a16b4c22ad220430222c760e59f33497f32d55",
+      "textFile": "8c9b609d18750a.txt",
+      "textSha256": "3c48041348b81c4fb1173667769e296fa571d2b87201578112030995b3f6c472"
+    },
+    {
+      "url": "https://www.diadoc.ru/articles/89156-novyj_sposob_avtorizacii_v_module_diadoka_dlya_1s",
+      "checkedAt": "2026-12-03T13:35:33.810Z",
+      "status": 200,
+      "finalUrl": "https://www.diadoc.ru/articles/89156-novyj_sposob_avtorizacii_v_module_diadoka_dlya_1s",
+      "key": "62cafcff8f2aa7",
+      "file": "62cafcff8f2aa7.html",
+      "log": "registry-news-more-browser-log.json",
+      "sha256": "d08469d79da70e704a522a871a0e8b9a50f004f447497f53e425e5c40ed978a3",
+      "textFile": "62cafcff8f2aa7.txt",
+      "textSha256": "964d0f0df41be6556cd71b78d49d9c060ad4c508cbc2de004956a6d79eecd722"
+    },
+    {
+      "url": "https://www.diadoc.ru/articles/89214-v_diadoke_mozhno_obmenivatsya_ukd_v_novom_formate",
+      "checkedAt": "2026-12-03T13:35:33.810Z",
+      "status": 200,
+      "finalUrl": "https://www.diadoc.ru/articles/89214-v_diadoke_mozhno_obmenivatsya_ukd_v_novom_formate",
+      "key": "4b9813a9e91b29",
+      "file": "4b9813a9e91b29.html",
+      "log": "registry-news-more-browser-log.json",
+      "sha256": "5fb0141d5187a9ecf073963f737cc11394e9951c38d84a75cbd3a3164bb062f4",
+      "textFile": "4b9813a9e91b29.txt",
+      "textSha256": "abaeec681099ef6d62404c33ca91cd49b2cd3c5c71a19869aa740414325c5dde"
+    },
+    {
+      "url": "https://www.diadoc.ru/articles/88023-obnovlenie_sistemnyh_trebovanij_modulya_diadoka_dlya_1s",
+      "checkedAt": "2026-12-03T13:35:33.810Z",
+      "status": 200,
+      "finalUrl": "https://www.diadoc.ru/articles/88023-obnovlenie_sistemnyh_trebovanij_modulya_diadoka_dlya_1s",
+      "key": "5a68b27496ebf4",
+      "file": "5a68b27496ebf4.html",
+      "log": "registry-news-more-browser-log.json",
+      "sha256": "20abaf5f553def00c7238bb0d27be9518d01a65ebdfd18bb57927140aaaea098",
+      "textFile": "5a68b27496ebf4.txt",
+      "textSha256": "8b0dc9ba5880767ae69f7d11ee60854cf5f21873d5fb51cba8191c50a57cd0a6"
+    },
+    {
+      "url": "https://www.diadoc.ru/articles/news",
+      "checkedAt": "2026-12-03T13:35:33.810Z",
+      "status": 200,
+      "finalUrl": "https://www.diadoc.ru/articles/news",
+      "key": "4928b8e376516b",
+      "file": "4928b8e376516b.html",
+      "log": "registry-news-more-browser-log.json",
+      "sha256": "51539f8f767e0ed0f394480313c1e643732c21f2c8619d491f59bd3b945274bc",
+      "textFile": "4928b8e376516b.txt",
+      "textSha256": "0b038a2de6f68abd5f037d91fb4e4728ba2bc0735bdbc12908b9ef11ad214037"
+    },
+    {
+      "url": "https://www.diadoc.ru/articles/89282-podpisyvat_etrn_v_mobilnom_prilozhenii",
+      "checkedAt": "2026-12-03T13:35:40.692Z",
+      "status": 200,
+      "finalUrl": "https://www.diadoc.ru/articles/89282-podpisyvat_etrn_v_mobilnom_prilozhenii",
+      "key": "39ee278ac3a3b2",
+      "file": "39ee278ac3a3b2.html",
+      "log": "registry-news-more-browser-log.json",
+      "sha256": "cb36ef94424b7a422ac4b8ece1c296f27931574622062557b70a4f475c8ae959",
+      "textFile": "39ee278ac3a3b2.txt",
+      "textSha256": "2ceccf0816c55322ac8d27eedd72b00a619baf789a975ad25d37a316fe14a1ce"
+    }
+  ],
+  "webOnlySources": [
+    {
+      "url": "https://www.diadoc.ru/articles/89218-podklyuchenie_fizicheskogo_lica",
+      "checkedAt": "2026-12-03",
+      "method": "web.run full content",
+      "locator": "Раздел от 5 ноября 2026; абзацы подключения физлица и три шага из модуля"
+    }
+  ],
+  "changesMade": "Только исследовательские файлы своей папки; src и Google-таблица не изменялись. Новая фактура не применена."
+}

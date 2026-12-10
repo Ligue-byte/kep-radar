@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-08",
+  "status": "four_full_competitor_pages_ready_for_user_review",
+  "authorization": "User requested next competitor updates as separate pages; earlier HTML deferral revoked for these previews. No publication or reputation work authorized.",
+  "files": ["УЦ Основание — обновление октябрь 2026.html", "УЦ Тензор — Saby — обновление октябрь 2026.html", "УЦ Такском — обновление октябрь 2026.html", "УЦ Калуга Астрал — обновление октябрь 2026.html"],
+  "proposalCounts": {"Основание": 5, "Тензор / Saby": 1, "Такском": 2, "Калуга Астрал": 3},
+  "source": "Live page tabs of Radar agreement spreadsheet; exact proposal snapshots and links in review-rows.json. Original primary sources checked 03.12.2026; no fresh external survey claimed.",
+  "editorial": "Current D versions shown in their actual full page sections. Pending decisions retained as pending; preview generation does not approve any proposal.",
+  "data": "candidate-competitors.json contains isolated preview data. src/data/competitors.js unchanged, checked byte-for-byte against before snapshot. Reputation ratings, complaint themes and public experts unchanged. Taxcom professional event is separate from reputation.",
+  "sheet": "G/I technical status updated for 11 records, old values saved in notes. D, E/F, sources, permanent IDs, publication fields and original history preserved and read back.",
+  "rebuild": "node research/updates/2026-12-08-competitors-preview/build.mjs",
+  "verification": "verification.json: complete standalone JavaScript executes for four routes; all proposed snippets rendered, all product disclosures and addon tables open/close in DOM fixtures, event detail rendering checked. Full existing suite and build-pages passed.",
+  "browser": "No visual browser QA; no workaround of previously blocked local-file browser automation.",
+  "history": "before/ preserves canonical source and previous standalone files. Existing local preview names mirror the new files to keep bookmarks current.",
+  "published": false,
+  "nextAction": "User checks the full competitor pages and records expert comments/decisions on corresponding page tabs. Apply only exact approved versions on explicit integration request. Comparison page is a separate review scope."
+}

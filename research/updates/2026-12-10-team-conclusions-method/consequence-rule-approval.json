@@ -1,0 +1,9 @@
+{
+  "date": "2026-12-10",
+  "instruction": "Не переносить все цифры повторно в вывод; важнее последствия и сутевая часть. Закрепить это для всех карточек событий и выводов всех страниц Radar. Для Контура отразить риск, что текущего роста может быть недостаточно для удержания позиций в будущем.",
+  "contract": "docs/contracts/ANALYTICAL_CONTENT.md",
+  "linkedFrom": ["Market methodology", "Competitor methodology", "Comparison methodology", "Market signals contract", "Block contracts index", "Update review process"],
+  "pageContentChanged": false,
+  "cardOneRevision": "Pending approval of the concrete compact text",
+  "published": false
+}

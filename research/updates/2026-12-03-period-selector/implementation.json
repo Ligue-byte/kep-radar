@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-03",
+  "approval": "по макету ок, накатывай обновления в папке на страницу маркет",
+  "scope": "Working Market, shared period selection across routes, standalone HTML and release build. No remote publication.",
+  "currentPeriod": "2026-10",
+  "visiblePeriods": [
+    "2026-10",
+    "2026-09"
+  ],
+  "archiveFilesChecked": 58,
+  "browserCheckGroups": 9,
+  "browserErrors": 0,
+  "review": "Independent read-only review: no actionable issues; source factual data unchanged.",
+  "githubPublished": false,
+  "gitlabPublished": false,
+  "contentMethodologyAdditions": "Still pending user approval",
+  "gitlabObserved": {
+    "project": 36986,
+    "branch": "MVP-v2",
+    "manualPages": true,
+    "buildCommand": "npm run build",
+    "latestSuccessfulDefaultBranchPipeline": 8915683,
+    "latestSuccessfulDefaultBranchPipelineDate": "2026-11-12"
+  }
+}

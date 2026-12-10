@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-10",
+  "card": {
+    "title": "Рост доли Контура не гарантирует удержания позиций",
+    "fact": "За январь–октябрь выпуск Контура вырос на 20,6% при 11,4% у коммерческих УЦ. Его доля в коммерческом выпуске увеличилась с 13,1% до 14,1%. При этом Тензор и АйТи Мониторинг растут быстрее.",
+    "implication": "Текущего роста может оказаться недостаточно для удержания конкурентной позиции: если разница в темпах сохранится, Тензор продолжит сокращать отставание, а АйТи Мониторинг — увеличивать отрыв."
+  },
+  "approvedInChat": true,
+  "fact": "Exact user wording; three sentences explicitly approved as an exception to the usual one-to-two sentence guideline.",
+  "table": {
+    "sheet": "Market",
+    "row": 22,
+    "item": 5,
+    "card": 1
+  },
+  "crossPageReview": "Kontur and Tensor profiles: same period and growth figures; IT Monitoring grows faster and has larger issuance. Conditional future implication is consistent with current statistics.",
+  "published": false
+}

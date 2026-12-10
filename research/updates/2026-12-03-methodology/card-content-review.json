@@ -1,0 +1,12 @@
+{
+  "date": "2026-12-03",
+  "status": "pending-user-approval",
+  "document": "docs/MARKET_PAGE_METHOD.md",
+  "sections": [
+    "5.7",
+    "5.8"
+  ],
+  "reason": "User requested a single common methodology file; proposed additions moved into the corresponding sections and marked pending approval.",
+  "signalsClarification": "Market significance and editorial selection rather than a news feed",
+  "supersededDraft": "docs/proposals/2026-12-03-market-card-content.md"
+}

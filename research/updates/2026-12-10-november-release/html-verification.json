@@ -1,0 +1,54 @@
+{
+  "report": [
+    {
+      "file": "Market.html",
+      "previewEqual": true,
+      "canonicalDataEqual": true,
+      "actualRouteRendered": true,
+      "novemberTitle": true
+    },
+    {
+      "file": "Контур.html",
+      "previewEqual": true,
+      "canonicalDataEqual": true,
+      "actualRouteRendered": true,
+      "novemberTitle": true
+    },
+    {
+      "file": "Основание.html",
+      "previewEqual": true,
+      "canonicalDataEqual": true,
+      "actualRouteRendered": true,
+      "novemberTitle": true
+    },
+    {
+      "file": "Saby.html",
+      "previewEqual": true,
+      "canonicalDataEqual": true,
+      "actualRouteRendered": true,
+      "novemberTitle": true
+    },
+    {
+      "file": "Такском.html",
+      "previewEqual": true,
+      "canonicalDataEqual": true,
+      "actualRouteRendered": true,
+      "novemberTitle": true
+    },
+    {
+      "file": "Калуга Астрал.html",
+      "previewEqual": true,
+      "canonicalDataEqual": true,
+      "actualRouteRendered": true,
+      "novemberTitle": true
+    },
+    {
+      "file": "Сравнение УЦ.html",
+      "previewEqual": true,
+      "canonicalDataEqual": true,
+      "actualRouteRendered": true,
+      "novemberTitle": true
+    }
+  ],
+  "unrelatedDataPreserved": true
+}

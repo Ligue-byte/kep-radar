@@ -1,0 +1,19 @@
+{
+  "pass": true,
+  "checks": [
+    "Period selector in eyebrow; no publication panel or banner",
+    "Default period has the same visible content as the live GitHub Pages, except the period selector",
+    "Two compact periods newest first, with keyboard navigation",
+    "Route and historical category visibility",
+    "Back, forward and reload",
+    "Picker after competitor navigation",
+    "Historical XLSX exports",
+    "Internal links preserve period",
+    "Unavailable section period selector",
+    "Missing period state",
+    "Long menu stays at five compact rows and scrolls to keyboard focus",
+    "390px mobile menu",
+    "All seven available pages in every saved period"
+  ],
+  "browserErrors": []
+}

@@ -1,0 +1,15 @@
+import fs from 'node:fs/promises';
+const root=new URL('./',import.meta.url),read=async p=>JSON.parse(await fs.readFile(new URL(p,root),'utf8'));
+const rows=[],names={osnovanie:'Основание',saby:'Тензор / Saby',tenzor:'Тензор / Saby',taxcom:'Такском',astral:'Калуга Астрал'};
+const compact=x=>typeof x==='string'?x:JSON.stringify(x);
+const add=(page,block,status,period,action,sources)=>rows.push([page+' → '+block,status,period,action,(sources||[]).map(compact).join('\n'),'03.12.2026']);
+for(const b of (await read('market/audit-resume.json')).blocks)add('Market',b.block,'Проверено · ограничения указаны','КЭП:янв–окт;МЧД:июнь;прочее по03.12',b.result,['https://t.me/ep_uc/5838','https://t.me/EDOB2B/1368']);
+const k=await read('kontur-comparison/audit-resume.json');for(const b of k.coverage)add('Контур',b.block,b.status,b.period,[b.checkedRange,b.whyKeep,b.gap].filter(Boolean).join('\n'),b.sources);
+const o=await read('osnovanie-saby/audit-resume.json');for(const b of o.blocks)add(names[b.competitor]||b.competitor,b.name,b.status,'Собственный период каждого показателя',[b.checked,...(b.verifiedUnchanged||[]),...(b.gaps||[]),b.action].filter(Boolean).join('\n'),b.sourceIds);
+const t=await read('taxcom-astral/audit-resume.json');for(const b of t.coverage)add(names[b.page]||b.page,b.block,b.status,'Тарифы/события по03.12;прочее с исходной датой',[b.verifiedScope,b.remainingGap,b.action].filter(Boolean).join('\n'),b.sourceIds);
+add('Сравнение УЦ','Цены и состав предложения','Проверено','Связанные периоды пяти профилей','50/50 ценовых ячеек совпали с выбранными позициями профилей.13/13 числовых утверждений трёх ценовых выводов подтверждены. CSPАстрала4500₽ — на вычитке; при принятии обновится ячейка и разница.',['src/data/comparison.js','kontur-comparison/audit-resume.json']);
+add('Сравнение УЦ','Функциональность','Проверено','Текущая модель пяти профилей','40ячеек наследуют статусы и условия профилей; NFCАстрала — на вычитке. Обновление цены не доказывает одинаковой комплектации.',['src/data/comparison.js']);
+add('Контур','Аккредитация · дополнительная проверка','Подтверждено','Статус в реестре03.12.2026','ОбаУЦ действуют; ОГРН1026605606620 и1116673008539 подтверждены официальными реквизитами. Реестр не показывает конечную дату; сроки не продлеваются предположением.',['https://e-trust.gosuslugi.ru/registry/accreditation/1026605606620','https://e-trust.gosuslugi.ru/registry/accreditation/1116673008539']);
+for(const [page,ogrn] of [['Такском','1027700071530'],['Калуга Астрал','1024001434049']])add(page,'Аккредитация и доверенное лицо ФНС · дополнительная проверка','Подтверждено','Статус03.12.2026','Реестр аккредитации открыт: действует. Конечная дата не показана. В полном перечне8 доверенныхлицФНС компания отсутствует.',['https://e-trust.gosuslugi.ru/registry/accreditation/'+ogrn,'https://www.nalog.gov.ru/rn77/related_activities/ucfns/dlucfns/']);
+await fs.writeFile(new URL('coverage-resume.json',root),JSON.stringify({rows},null,2));
+console.log('Coverage rows: '+rows.length);

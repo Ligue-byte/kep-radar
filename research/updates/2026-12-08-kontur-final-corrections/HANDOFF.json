@@ -1,0 +1,40 @@
+{
+  "date": "2026-12-08",
+  "status": "requested_corrections_applied_local_only",
+  "fullPage": "УЦ Контур — обновление октябрь 2026.html",
+  "legacyPage": "УЦ Контур — просмотр.html",
+  "sourceWorkbook": "categories-source.json",
+  "sourceEvidence": "Лист2!D4:P7, месяцы D5:N6; контроль P5:P7",
+  "internalCategoriesPeriod": "January–November 2026; October revised to 87505/15974; November added 79489/15525",
+  "publicKepPeriod": "January–October 2026; unchanged",
+  "totals": {
+    "individuals": 949237,
+    "fns": 214351,
+    "total": 1163588
+  },
+  "esmartSource": "https://ca.kontur.ru/certificate/esmart",
+  "esmartCheckedAt": "2026-12-08",
+  "esmartFinding": "Three intended uses and prices; identical listed composition; technical differences not disclosed. Source rows94–137.",
+  "layout": "Detail panels now inserted immediately after selected visual row, before next card row; narrow directly below card; resize and direct links supported.",
+  "methodology": [
+    "docs/COMPETITOR_PAGE_METHOD.md",
+    "docs/contracts/COMPETITOR_PRODUCTS.md"
+  ],
+  "sheet": {
+    "title": "Контур",
+    "newCategoriesItem": 52,
+    "newCategoriesRow": 7,
+    "newEsmartItem": 53,
+    "newEsmartRow": 25,
+    "layoutItem": 50,
+    "layoutRow": 26,
+    "verification": "sheet-verification.json"
+  },
+  "verification": "../2026-12-08-kontur-preview/verification.json",
+  "checks": "All tests and build:pages equivalent passed. Unrelated source facts and 2025 category data match before snapshot.",
+  "history": "before/, categories-source.json, source workbook snapshot, sheet-protected-fields-before.json",
+  "browser": "No visual browser QA; no bypass of prior local-file browser restriction.",
+  "published": false,
+  "reputation": "unchanged",
+  "scope": "Latest categories and ESMART source fields applied to src/data/kontur.js. Other historical proposed Kontur tariffs remain preview data; this task did not approve those pending placements."
+}

@@ -45,7 +45,7 @@ function viewData() {
   return {baseline:b,currentRaw,baseRaw,current:sliceSnapshot(currentRaw,periodState.slice),base:sliceSnapshot(baseRaw,periodState.slice)};
 }
 const nameFor = id => id==='kontur'?'Контур':periodData.entities[id]?.label??periodData.entities[id]?.name??id;
-const tipFor = id => id==='kontur'?'СКБ Контур + Сертум-Про':id==='iit'?'Отдельный аналитический сегмент ИИТ / Госключ; в этой вкладке учитывается вместе с государственными УЦ.':'';
+const tipFor = id => id==='kontur'?'СКБ Контур + Сертум-Про':id==='iit'?`${periodData.entities.iit.fullName}. Отдельный аналитический сегмент ИИТ / Госключ; в этой вкладке учитывается вместе с государственными УЦ.`:'';
 function otherUcTooltip(view) {
   const current=view.current;
   const known=Object.values(current.values).reduce((sum,value)=>sum+(validNumber(value)?value:0),0);
@@ -57,7 +57,7 @@ function periodPlayerName(row,view) {
   const name=href?`<a href="${pe(href)}">${pe(row.name)}</a>`:pe(row.name);
   let tip='',label='';
   if(row.id==='other'){tip=otherUcTooltip(view);label='Как рассчитаны Другие УЦ';}
-  else if(row.id==='iit'&&periodState.slice==='state'){tip=periodData.entities.iit.stateInfo;label='Почему ИИТ в этом срезе';}
+  else if(row.id==='iit'){tip=periodData.entities.iit.fullName+'.'+(periodState.slice==='state'?' '+periodData.entities.iit.stateInfo:'');label=periodState.slice==='state'?'Почему ИИТ в этом срезе':'Полное название ИИТ';}
   else if(row.id==='kontur'){
     const values=view.currentRaw.values;
     tip=`СКБ Контур — ${pnum(values['skb-kontur'])} сертификатов; Сертум-Про — ${pnum(values['sertum-pro'])} сертификатов. ${monthsLabel(periodState.year,periodState.months)}.`;
@@ -150,18 +150,18 @@ function monthsLabel(year,months) {
   if(!ms.length)return 'Период не задан';
   const full=[1,2,3,4].filter(q=>[q*3-2,q*3-1,q*3].every(m=>ms.includes(m)));
   if(full.length*3===ms.length){
-    if(full.length===1)return `${roman[full[0]-1]} квартал ${year}`;
+    if(full.length===1)return `${roman[full[0]-1]} кв. ${year}`;
     const consecutive=full.every((q,i)=>!i||q===full[i-1]+1);
     const title=consecutive?`${roman[full[0]-1]}–${roman[full.at(-1)-1]}`:full.slice(0,-1).map(q=>roman[q-1]).join(', ')+' и '+roman[full.at(-1)-1];
-    return `${title} кварталы ${year}`;
+    return `${title} кв. ${year}`;
   }
+  const labels=['янв','фев','мар','апр','май','июн','июл','авг','сен','окт','ноя','дек'];
   const pieces=[];
   for(let i=0;i<ms.length;){
-    const start=ms[i],q=Math.ceil(start/3);
-    if(full.includes(q)){pieces.push(`${roman[q-1]} квартал`);i+=3;continue;}
+    const start=ms[i];
     let end=start;i++;
-    while(i<ms.length&&ms[i]===end+1&&!full.includes(Math.ceil(ms[i]/3))){end=ms[i];i++;}
-    pieces.push(shortMonths[start-1].toLocaleLowerCase('ru-RU')+(end===start?'':'–'+shortMonths[end-1].toLocaleLowerCase('ru-RU')));
+    while(i<ms.length&&ms[i]===end+1){end=ms[i];i++;}
+    pieces.push(labels[start-1]+(end===start?'':'–'+labels[end-1]));
   }
   const title=pieces.join(', ');
   return title[0].toLocaleUpperCase('ru-RU')+title.slice(1)+` ${year}`;

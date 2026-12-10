@@ -1,0 +1,21 @@
+import fs from 'node:fs/promises';import assert from 'node:assert/strict';
+const dir='research/updates/2026-12-08-market-structure';const before=JSON.parse(await fs.readFile(`${dir}/before.json`,'utf8')).structuredContent;
+const rows=before.sheets[0].data[0].rowData;
+const text=c=>c?.userEnteredValue?.stringValue??c?.formattedValue??'';
+const entries=rows.slice(5).map((r,i)=>({oldRow:i+6,id:text(r.values[15]),item:Number(text(r.values[0])),market:text(r.values[1]).startsWith('Market'),current:text(r.values[13])==='04.12.2026',cells:r.values}));
+assert.equal(entries.length,111);assert.equal(new Set(entries.map(e=>e.id)).size,111);
+const order=[11,15,3,48,10,12,6,13,14,9,1,2,4,5,16,46,47,7,8];
+const market=order.map(n=>{const e=entries.find(e=>e.market&&e.current&&e.item===n);assert.ok(e,n);return e;});
+const otherCurrent=entries.filter(e=>e.current&&!e.market),history=entries.filter(e=>!e.current);
+const target=[...market,...otherCurrent,...history];assert.equal(target.length,111);
+const map=target.map((e,i)=>({id:e.id,item:e.item,oldRow:e.oldRow,newRow:i+6,current:e.current,market:e.market}));
+const rank=new Map(target.map((e,i)=>[e.id,i+1]));
+const requests=[{updateCells:{start:{sheetId:1945117190,rowIndex:5,columnIndex:16},rows:entries.map(e=>({values:[{userEnteredValue:{numberValue:rank.get(e.id)}}]})),fields:'userEnteredValue'}}];
+const cards=[[11,'СИГНАЛЫ РЫНКА',1],[15,'СИГНАЛЫ РЫНКА',2],[3,'СИГНАЛЫ РЫНКА',3],[48,'СИГНАЛЫ РЫНКА',4],[10,'СИГНАЛЫ РЫНКА',5],[1,'ВЫВОДЫ ДЛЯ КОМАНДЫ',1],[2,'ВЫВОДЫ ДЛЯ КОМАНДЫ',2],[4,'ВЫВОДЫ ДЛЯ КОМАНДЫ',3],[5,'ВЫВОДЫ ДЛЯ КОМАНДЫ',4]];
+for(const[item,block,card]of cards){const e=market.find(e=>e.item===item),prev=e.cells[1];const old=text(prev);const value=old.includes(`карточка №${card}`)?old:`${block} · карточка №${card}\n${old}`;const cell={userEnteredValue:{stringValue:value},note:(prev.note??'')+'\n\n08.12.2026: структурная группировка по прямому заданию пользователя. Прежнее место: строка '+e.oldRow+'.\nПрежняя подпись: '+old};requests.push({updateCells:{start:{sheetId:1945117190,rowIndex:e.oldRow-1,columnIndex:1},rows:[{values:[cell]}],fields:'userEnteredValue,note'}});}
+requests.push({sortRange:{range:{sheetId:1945117190,startRowIndex:5,endRowIndex:116,startColumnIndex:0,endColumnIndex:17},sortSpecs:[{dimensionIndex:16,sortOrder:'ASCENDING'}]}});
+requests.push({updateFilterView:{filter:{filterViewId:814538864,title:'Текущая вычитка — ноябрь 2026 · по блокам',sortSpecs:[]},fields:'title,sortSpecs'}});
+requests.push({updateCells:{start:{sheetId:1945117190,rowIndex:3,columnIndex:0},rows:[{values:[{userEnteredValue:{stringValue:'ПОРЯДОК: Market — Сигналы рынка (карточки 1–5, состав и каталог) → Выводы для команды (1–4) → Демография → Рейтинг → Источники. Затем другие страницы. № в A и ID сохранены; строки перемещены целиком. C — было, D — предлагаем; E/F — ваши комментарии и решения. История сохранена в прежнем представлении.'}}]}],fields:'userEnteredValue'}});
+requests.push({autoResizeDimensions:{dimensions:{sheetId:1945117190,dimension:'ROWS',startIndex:5,endIndex:116}}});
+await fs.writeFile(`${dir}/row-map.json`,JSON.stringify(map,null,2));await fs.writeFile(`${dir}/requests.json`,JSON.stringify(requests));
+console.log(JSON.stringify({currentMarket:market.length,otherCurrent:otherCurrent.length,history:history.length,requests:requests.length,newMarketRows:map.filter(e=>e.market&&e.current).map(e=>({item:e.item,row:e.newRow}))}));

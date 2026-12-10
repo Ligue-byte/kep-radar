@@ -1,0 +1,890 @@
+[
+  {
+    "path": "src/assets/competitors/astral.png",
+    "sha256": "7724f4336d6d501d8541160af3b03daffbc926551ef9a47ca6577797806948ed"
+  },
+  {
+    "path": "src/assets/competitors/kontur.png",
+    "sha256": "7a39240efbd3003a8b1fa91bb0c006ed3ce0c2783bb464888c498984d767ee58"
+  },
+  {
+    "path": "src/assets/competitors/kontur.svg",
+    "sha256": "e8969d5bd9fdb5c99135162d454f80293bc18df0f6dc28308e67466b5b841ae9"
+  },
+  {
+    "path": "src/assets/competitors/osnovanie-normalized.png",
+    "sha256": "fcd88eb4214f06ed3f8d1d3453b3cbf35dca0c180b78f37f0b9eef71827c554c"
+  },
+  {
+    "path": "src/assets/competitors/osnovanie.png",
+    "sha256": "356bbb303ea50d64ca9c50cdd127431d93148cd903b88148b3cb3277cb5e7425"
+  },
+  {
+    "path": "src/assets/competitors/taxcom.png",
+    "sha256": "da9e9375adb3f24f11dd362d216b3435f5687c91d14608ef1d8f30e2bef1cfc5"
+  },
+  {
+    "path": "src/assets/competitors/tenzor-normalized.png",
+    "sha256": "7c09cf51a4f6ae0bc7d7c7354bedccb4c411bc1c1919f6bf6a022302a2cc584d"
+  },
+  {
+    "path": "src/assets/competitors/tenzor.png",
+    "sha256": "3c03231aa6bb96dcbd20f1463a344dd43cdac59fb0d132a55c58eb611e9dff1f"
+  },
+  {
+    "path": "src/competitor-events.js",
+    "sha256": "0f22eee337fd7dc05164442ff57a993ced24fea98e0b93494ce9cf0c57257ef1"
+  },
+  {
+    "path": "src/data/comparison.js",
+    "sha256": "1619017f6868b5ffc08a815fbeba51133df0213ff97ff15b9d1e5aacfa37d90f"
+  },
+  {
+    "path": "src/data/competitors.js",
+    "sha256": "2326eb38483ad6273ce9dcb8c11e7db5da029708e4f5e3e5e6b09740fd2b409b"
+  },
+  {
+    "path": "src/data/kontur.js",
+    "sha256": "e0288a28bbd17ada53fe2a41a8f8a4f94f2661b01a4e1c7a8771712cf440fc95"
+  },
+  {
+    "path": "src/data/market-mchd.js",
+    "sha256": "efa0369ed30fe9225111efa1ed36c319ff98c30fa0766663579c78dfba256658"
+  },
+  {
+    "path": "src/data/market-periods.js",
+    "sha256": "fd1869e6d14418b27a95ed44bbce350ad48df4da83b86798fce3019d320b0e32"
+  },
+  {
+    "path": "src/data/market-signals.js",
+    "sha256": "00c27e41b4cead0b6c21d43760ef03fee2d79b618e013063ef5e8dc828e7e0b4"
+  },
+  {
+    "path": "src/data/market.js",
+    "sha256": "61c8de10e6b388f6b35e1dab50341804444a10d41ae25fa7347ab6da4988b2e4"
+  },
+  {
+    "path": "src/main.js",
+    "sha256": "e64ceeb96d34de144cfd35ccd384221dbd584512b711978d4e349b7d5ead2f4f"
+  },
+  {
+    "path": "src/market-mchd.js",
+    "sha256": "b134b3a4c81b2ccf21d9f46544f2a99c220036d2bba43abc1edf0df4756bd572"
+  },
+  {
+    "path": "src/market-periods.js",
+    "sha256": "f8d3cb09ef9856c10eb46a8281612416abc6da4766cb6605c43a5ebd9ab067c9"
+  },
+  {
+    "path": "src/market-signals.js",
+    "sha256": "da933a610647a40c8ec77e9851b9bdbc5a453b7f5e7c741d7dcafd64bb958346"
+  },
+  {
+    "path": "src/publication-history-bootstrap.js",
+    "sha256": "c40fd4cab4f30d58dcb5c58971795fb20d298b2fa7dd3c6556a2839d9dcb7913"
+  },
+  {
+    "path": "src/publication-history.css",
+    "sha256": "dd59f5682146180fe6f4467d01e3f16e67e533ce534120aa8d56283ecc128a53"
+  },
+  {
+    "path": "src/publication-history.js",
+    "sha256": "72a1dedae544bc1ffdbc05b3a4e0ed2cf4b6a335c8379cbd6ac6fdcaa280a957"
+  },
+  {
+    "path": "src/styles.css",
+    "sha256": "1b5321f2a594965bccdc64fcc468f182c23fe7fbe49b7e391005a667dc8d0871"
+  },
+  {
+    "path": "src/xlsx.js",
+    "sha256": "7b5ad16618f4663969ffcde21625ac04d3e1bf57acc521940b1ed74fd9e6903f"
+  },
+  {
+    "path": "dist/.nojekyll",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "dist/index.html",
+    "sha256": "62efbb5c48692cc98d0c745c4dfbafbd7059dd1c79d65bb7fa53923067638bfb"
+  },
+  {
+    "path": "dist/publications/2026-09/.nojekyll",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "dist/publications/2026-09/index.html",
+    "sha256": "c32a42029ae06e42d9c4f430e8c999d500cb48c1b3cdb11a3023866de48c169b"
+  },
+  {
+    "path": "dist/publications/2026-09/reviews/2026-10-29.html",
+    "sha256": "b27ca15db838e4bf0f6643d26f394594b90c7b4281b30658cf786f7f03d4da27"
+  },
+  {
+    "path": "dist/publications/2026-09/reviews/2026-11-01.html",
+    "sha256": "6da8919c26f1c8ea2ae2b04382399c32cf0ace4ad70184dd3b1bf26d88ccd2f6"
+  },
+  {
+    "path": "dist/publications/2026-09/reviews/2026-11-09.html",
+    "sha256": "8c063044b0d541e60523d7c9508a8ea031bcecdd4efeeee4c6496731894c259d"
+  },
+  {
+    "path": "dist/publications/2026-09/reviews/2026-11-28.html",
+    "sha256": "08fcc0e3986585d8be18b9085ccd207ee8a576ade084cb68642481a9233ba4d0"
+  },
+  {
+    "path": "dist/publications/2026-09/src/assets/competitors/astral.png",
+    "sha256": "7724f4336d6d501d8541160af3b03daffbc926551ef9a47ca6577797806948ed"
+  },
+  {
+    "path": "dist/publications/2026-09/src/assets/competitors/kontur.png",
+    "sha256": "7a39240efbd3003a8b1fa91bb0c006ed3ce0c2783bb464888c498984d767ee58"
+  },
+  {
+    "path": "dist/publications/2026-09/src/assets/competitors/kontur.svg",
+    "sha256": "e8969d5bd9fdb5c99135162d454f80293bc18df0f6dc28308e67466b5b841ae9"
+  },
+  {
+    "path": "dist/publications/2026-09/src/assets/competitors/osnovanie-normalized.png",
+    "sha256": "fcd88eb4214f06ed3f8d1d3453b3cbf35dca0c180b78f37f0b9eef71827c554c"
+  },
+  {
+    "path": "dist/publications/2026-09/src/assets/competitors/osnovanie.png",
+    "sha256": "356bbb303ea50d64ca9c50cdd127431d93148cd903b88148b3cb3277cb5e7425"
+  },
+  {
+    "path": "dist/publications/2026-09/src/assets/competitors/taxcom.png",
+    "sha256": "da9e9375adb3f24f11dd362d216b3435f5687c91d14608ef1d8f30e2bef1cfc5"
+  },
+  {
+    "path": "dist/publications/2026-09/src/assets/competitors/tenzor-normalized.png",
+    "sha256": "7c09cf51a4f6ae0bc7d7c7354bedccb4c411bc1c1919f6bf6a022302a2cc584d"
+  },
+  {
+    "path": "dist/publications/2026-09/src/assets/competitors/tenzor.png",
+    "sha256": "3c03231aa6bb96dcbd20f1463a344dd43cdac59fb0d132a55c58eb611e9dff1f"
+  },
+  {
+    "path": "dist/publications/2026-09/src/competitor-events.js",
+    "sha256": "0f22eee337fd7dc05164442ff57a993ced24fea98e0b93494ce9cf0c57257ef1"
+  },
+  {
+    "path": "dist/publications/2026-09/src/data/comparison.js",
+    "sha256": "d7c18e06d157e6285e98f85928ea70f5afc76f498859b52ce41b449ece45e0ff"
+  },
+  {
+    "path": "dist/publications/2026-09/src/data/competitors.js",
+    "sha256": "5a252bc42602f892b171b93217551eb4224f106141c896b73114c55e5a6839f2"
+  },
+  {
+    "path": "dist/publications/2026-09/src/data/kontur.js",
+    "sha256": "1ecfda2eec7ee83e4e1793174aca13460d1c78c1fb50e2affe92214d77a25938"
+  },
+  {
+    "path": "dist/publications/2026-09/src/data/market-mchd.js",
+    "sha256": "efa0369ed30fe9225111efa1ed36c319ff98c30fa0766663579c78dfba256658"
+  },
+  {
+    "path": "dist/publications/2026-09/src/data/market-periods.js",
+    "sha256": "461fdab35e66620a50d6aff16001a645b2413788f9492e2f766f8591747450cd"
+  },
+  {
+    "path": "dist/publications/2026-09/src/data/market-signals.js",
+    "sha256": "e82a3998537c5fb81eca9f6d13869e0d86a11b86412b421b41ae537bd5f4b870"
+  },
+  {
+    "path": "dist/publications/2026-09/src/data/market.js",
+    "sha256": "0a7d1c4be4157450916389a1b3ddd262d1d3006b7f76fe9921a99ff1e3bd534c"
+  },
+  {
+    "path": "dist/publications/2026-09/src/main.js",
+    "sha256": "0f0d19235f7a87305fa967aec160df5cd3a1b330936e8e2fb3288f5704ab6390"
+  },
+  {
+    "path": "dist/publications/2026-09/src/market-mchd.js",
+    "sha256": "b134b3a4c81b2ccf21d9f46544f2a99c220036d2bba43abc1edf0df4756bd572"
+  },
+  {
+    "path": "dist/publications/2026-09/src/market-periods.js",
+    "sha256": "679440a86fc6d5f606944c0b5363689f93b8e0e085ba7a08ba5f1ea9d069116c"
+  },
+  {
+    "path": "dist/publications/2026-09/src/market-signals.js",
+    "sha256": "da933a610647a40c8ec77e9851b9bdbc5a453b7f5e7c741d7dcafd64bb958346"
+  },
+  {
+    "path": "dist/publications/2026-09/src/styles.css",
+    "sha256": "8ffa3b79d9c463be4a030af00167424e9d506b4a142ebf07582bde0c3ac3b3e3"
+  },
+  {
+    "path": "dist/publications/2026-09/src/xlsx.js",
+    "sha256": "6177a136bb4f776278409f6f6a242e3249cb451579a59933505ced21dc79e47f"
+  },
+  {
+    "path": "dist/publications/2026-10/.nojekyll",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "dist/publications/2026-10/index.html",
+    "sha256": "e892e3ba78998288f3ff4a32bcc825b07bd74df5eab25cb8ae5a26d34e7f7d0b"
+  },
+  {
+    "path": "dist/publications/2026-10/reviews/2026-10-29.html",
+    "sha256": "b27ca15db838e4bf0f6643d26f394594b90c7b4281b30658cf786f7f03d4da27"
+  },
+  {
+    "path": "dist/publications/2026-10/reviews/2026-11-01.html",
+    "sha256": "6da8919c26f1c8ea2ae2b04382399c32cf0ace4ad70184dd3b1bf26d88ccd2f6"
+  },
+  {
+    "path": "dist/publications/2026-10/reviews/2026-11-09.html",
+    "sha256": "8c063044b0d541e60523d7c9508a8ea031bcecdd4efeeee4c6496731894c259d"
+  },
+  {
+    "path": "dist/publications/2026-10/reviews/2026-11-28.html",
+    "sha256": "08fcc0e3986585d8be18b9085ccd207ee8a576ade084cb68642481a9233ba4d0"
+  },
+  {
+    "path": "dist/publications/2026-10/reviews/2026-12-01-all-pages.html",
+    "sha256": "197dafc1d1737303db9c256ec7b6c5454ebabd2a6ae3a904bc74a3508e804991"
+  },
+  {
+    "path": "dist/publications/2026-10/reviews/2026-12-01.html",
+    "sha256": "9a4a56077137f238c20e449489f84294cd869903d6d7f28cd26975dcac55dd25"
+  },
+  {
+    "path": "dist/publications/2026-10/src/assets/competitors/astral.png",
+    "sha256": "7724f4336d6d501d8541160af3b03daffbc926551ef9a47ca6577797806948ed"
+  },
+  {
+    "path": "dist/publications/2026-10/src/assets/competitors/kontur.png",
+    "sha256": "7a39240efbd3003a8b1fa91bb0c006ed3ce0c2783bb464888c498984d767ee58"
+  },
+  {
+    "path": "dist/publications/2026-10/src/assets/competitors/kontur.svg",
+    "sha256": "e8969d5bd9fdb5c99135162d454f80293bc18df0f6dc28308e67466b5b841ae9"
+  },
+  {
+    "path": "dist/publications/2026-10/src/assets/competitors/osnovanie-normalized.png",
+    "sha256": "fcd88eb4214f06ed3f8d1d3453b3cbf35dca0c180b78f37f0b9eef71827c554c"
+  },
+  {
+    "path": "dist/publications/2026-10/src/assets/competitors/osnovanie.png",
+    "sha256": "356bbb303ea50d64ca9c50cdd127431d93148cd903b88148b3cb3277cb5e7425"
+  },
+  {
+    "path": "dist/publications/2026-10/src/assets/competitors/taxcom.png",
+    "sha256": "da9e9375adb3f24f11dd362d216b3435f5687c91d14608ef1d8f30e2bef1cfc5"
+  },
+  {
+    "path": "dist/publications/2026-10/src/assets/competitors/tenzor-normalized.png",
+    "sha256": "7c09cf51a4f6ae0bc7d7c7354bedccb4c411bc1c1919f6bf6a022302a2cc584d"
+  },
+  {
+    "path": "dist/publications/2026-10/src/assets/competitors/tenzor.png",
+    "sha256": "3c03231aa6bb96dcbd20f1463a344dd43cdac59fb0d132a55c58eb611e9dff1f"
+  },
+  {
+    "path": "dist/publications/2026-10/src/competitor-events.js",
+    "sha256": "0f22eee337fd7dc05164442ff57a993ced24fea98e0b93494ce9cf0c57257ef1"
+  },
+  {
+    "path": "dist/publications/2026-10/src/data/comparison.js",
+    "sha256": "1619017f6868b5ffc08a815fbeba51133df0213ff97ff15b9d1e5aacfa37d90f"
+  },
+  {
+    "path": "dist/publications/2026-10/src/data/competitors.js",
+    "sha256": "2326eb38483ad6273ce9dcb8c11e7db5da029708e4f5e3e5e6b09740fd2b409b"
+  },
+  {
+    "path": "dist/publications/2026-10/src/data/kontur.js",
+    "sha256": "e0288a28bbd17ada53fe2a41a8f8a4f94f2661b01a4e1c7a8771712cf440fc95"
+  },
+  {
+    "path": "dist/publications/2026-10/src/data/market-mchd.js",
+    "sha256": "efa0369ed30fe9225111efa1ed36c319ff98c30fa0766663579c78dfba256658"
+  },
+  {
+    "path": "dist/publications/2026-10/src/data/market-periods.js",
+    "sha256": "fd1869e6d14418b27a95ed44bbce350ad48df4da83b86798fce3019d320b0e32"
+  },
+  {
+    "path": "dist/publications/2026-10/src/data/market-signals.js",
+    "sha256": "d61e9dae9d67627c2fb5e816a1c896829bf7b52499a51ed49cd858334005ade7"
+  },
+  {
+    "path": "dist/publications/2026-10/src/data/market.js",
+    "sha256": "97e83c4e44b2b49533215da44362edeaacba2918bbd7cdc7722513ed0c0f8471"
+  },
+  {
+    "path": "dist/publications/2026-10/src/main.js",
+    "sha256": "e64ceeb96d34de144cfd35ccd384221dbd584512b711978d4e349b7d5ead2f4f"
+  },
+  {
+    "path": "dist/publications/2026-10/src/market-mchd.js",
+    "sha256": "b134b3a4c81b2ccf21d9f46544f2a99c220036d2bba43abc1edf0df4756bd572"
+  },
+  {
+    "path": "dist/publications/2026-10/src/market-periods.js",
+    "sha256": "679440a86fc6d5f606944c0b5363689f93b8e0e085ba7a08ba5f1ea9d069116c"
+  },
+  {
+    "path": "dist/publications/2026-10/src/market-signals.js",
+    "sha256": "da933a610647a40c8ec77e9851b9bdbc5a453b7f5e7c741d7dcafd64bb958346"
+  },
+  {
+    "path": "dist/publications/2026-10/src/styles.css",
+    "sha256": "1b5321f2a594965bccdc64fcc468f182c23fe7fbe49b7e391005a667dc8d0871"
+  },
+  {
+    "path": "dist/publications/2026-10/src/xlsx.js",
+    "sha256": "6177a136bb4f776278409f6f6a242e3249cb451579a59933505ced21dc79e47f"
+  },
+  {
+    "path": "dist/publications/catalog.json",
+    "sha256": "f050dd904f88c138f8c0da866e006546d1dbe0e0b85740e84e667b368291714a"
+  },
+  {
+    "path": "dist/release.json",
+    "sha256": "1d85834eca329b874e6b24992283ab14ce1590b35c310076a78da4881ac9056c"
+  },
+  {
+    "path": "dist/reviews/2026-10-29.html",
+    "sha256": "1a0085fb06a15ffc43fbc37e4c3cdc49be9ec80f52f19c631a77a1819e0bfa10"
+  },
+  {
+    "path": "dist/reviews/2026-11-01.html",
+    "sha256": "9bb0297697dfa14440dafec27800b38603488686fcdce0ab42e4f8fa2ace5fb3"
+  },
+  {
+    "path": "dist/reviews/2026-11-09.html",
+    "sha256": "8c063044b0d541e60523d7c9508a8ea031bcecdd4efeeee4c6496731894c259d"
+  },
+  {
+    "path": "dist/reviews/2026-11-28.html",
+    "sha256": "fb847220451bdf384c0f1ffc991c88265927e62a6dd0f24e28b8bd3c2e9eb6a1"
+  },
+  {
+    "path": "dist/reviews/2026-12-01-all-pages.html",
+    "sha256": "197dafc1d1737303db9c256ec7b6c5454ebabd2a6ae3a904bc74a3508e804991"
+  },
+  {
+    "path": "dist/reviews/2026-12-01.html",
+    "sha256": "9a4a56077137f238c20e449489f84294cd869903d6d7f28cd26975dcac55dd25"
+  },
+  {
+    "path": "dist/reviews/2026-12-03.html",
+    "sha256": "1959b51c5c0a5b0a9de5c81a906ac0bbdd87f78b5ea37bc2e468338495d4adbf"
+  },
+  {
+    "path": "dist/reviews/mchd/index.html",
+    "sha256": "12d2fd6281ca02fd870b54c91b4dbe0762df040ce608f8f8fd26dc480ed50121"
+  },
+  {
+    "path": "dist/reviews/mchd/preview.css",
+    "sha256": "18698ea382dd1ae0ed654eb8bdb3c38f1cd5379139396c8249fdecec65599f62"
+  },
+  {
+    "path": "dist/reviews/mchd/preview.js",
+    "sha256": "8535c61ac1ce6f51ad84e597837aaf71491c8c7fe1f16e0f48171a6ebc610af9"
+  },
+  {
+    "path": "dist/src/assets/competitors/astral.png",
+    "sha256": "7724f4336d6d501d8541160af3b03daffbc926551ef9a47ca6577797806948ed"
+  },
+  {
+    "path": "dist/src/assets/competitors/kontur.png",
+    "sha256": "7a39240efbd3003a8b1fa91bb0c006ed3ce0c2783bb464888c498984d767ee58"
+  },
+  {
+    "path": "dist/src/assets/competitors/kontur.svg",
+    "sha256": "e8969d5bd9fdb5c99135162d454f80293bc18df0f6dc28308e67466b5b841ae9"
+  },
+  {
+    "path": "dist/src/assets/competitors/osnovanie-normalized.png",
+    "sha256": "fcd88eb4214f06ed3f8d1d3453b3cbf35dca0c180b78f37f0b9eef71827c554c"
+  },
+  {
+    "path": "dist/src/assets/competitors/osnovanie.png",
+    "sha256": "356bbb303ea50d64ca9c50cdd127431d93148cd903b88148b3cb3277cb5e7425"
+  },
+  {
+    "path": "dist/src/assets/competitors/taxcom.png",
+    "sha256": "da9e9375adb3f24f11dd362d216b3435f5687c91d14608ef1d8f30e2bef1cfc5"
+  },
+  {
+    "path": "dist/src/assets/competitors/tenzor-normalized.png",
+    "sha256": "7c09cf51a4f6ae0bc7d7c7354bedccb4c411bc1c1919f6bf6a022302a2cc584d"
+  },
+  {
+    "path": "dist/src/assets/competitors/tenzor.png",
+    "sha256": "3c03231aa6bb96dcbd20f1463a344dd43cdac59fb0d132a55c58eb611e9dff1f"
+  },
+  {
+    "path": "dist/src/competitor-events.js",
+    "sha256": "0f22eee337fd7dc05164442ff57a993ced24fea98e0b93494ce9cf0c57257ef1"
+  },
+  {
+    "path": "dist/src/data/comparison.js",
+    "sha256": "1619017f6868b5ffc08a815fbeba51133df0213ff97ff15b9d1e5aacfa37d90f"
+  },
+  {
+    "path": "dist/src/data/competitors.js",
+    "sha256": "2326eb38483ad6273ce9dcb8c11e7db5da029708e4f5e3e5e6b09740fd2b409b"
+  },
+  {
+    "path": "dist/src/data/kontur.js",
+    "sha256": "e0288a28bbd17ada53fe2a41a8f8a4f94f2661b01a4e1c7a8771712cf440fc95"
+  },
+  {
+    "path": "dist/src/data/market-mchd.js",
+    "sha256": "efa0369ed30fe9225111efa1ed36c319ff98c30fa0766663579c78dfba256658"
+  },
+  {
+    "path": "dist/src/data/market-periods.js",
+    "sha256": "fd1869e6d14418b27a95ed44bbce350ad48df4da83b86798fce3019d320b0e32"
+  },
+  {
+    "path": "dist/src/data/market-signals.js",
+    "sha256": "00c27e41b4cead0b6c21d43760ef03fee2d79b618e013063ef5e8dc828e7e0b4"
+  },
+  {
+    "path": "dist/src/data/market.js",
+    "sha256": "61c8de10e6b388f6b35e1dab50341804444a10d41ae25fa7347ab6da4988b2e4"
+  },
+  {
+    "path": "dist/src/main.js",
+    "sha256": "e64ceeb96d34de144cfd35ccd384221dbd584512b711978d4e349b7d5ead2f4f"
+  },
+  {
+    "path": "dist/src/market-mchd.js",
+    "sha256": "b134b3a4c81b2ccf21d9f46544f2a99c220036d2bba43abc1edf0df4756bd572"
+  },
+  {
+    "path": "dist/src/market-periods.js",
+    "sha256": "f8d3cb09ef9856c10eb46a8281612416abc6da4766cb6605c43a5ebd9ab067c9"
+  },
+  {
+    "path": "dist/src/market-signals.js",
+    "sha256": "da933a610647a40c8ec77e9851b9bdbc5a453b7f5e7c741d7dcafd64bb958346"
+  },
+  {
+    "path": "dist/src/publication-history-bootstrap.js",
+    "sha256": "c40fd4cab4f30d58dcb5c58971795fb20d298b2fa7dd3c6556a2839d9dcb7913"
+  },
+  {
+    "path": "dist/src/publication-history.css",
+    "sha256": "dd59f5682146180fe6f4467d01e3f16e67e533ce534120aa8d56283ecc128a53"
+  },
+  {
+    "path": "dist/src/publication-history.js",
+    "sha256": "72a1dedae544bc1ffdbc05b3a4e0ed2cf4b6a335c8379cbd6ac6fdcaa280a957"
+  },
+  {
+    "path": "dist/src/styles.css",
+    "sha256": "1b5321f2a594965bccdc64fcc468f182c23fe7fbe49b7e391005a667dc8d0871"
+  },
+  {
+    "path": "dist/src/xlsx.js",
+    "sha256": "7b5ad16618f4663969ffcde21625ac04d3e1bf57acc521940b1ed74fd9e6903f"
+  },
+  {
+    "path": "publications/2026-09/.nojekyll",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "publications/2026-09/index.html",
+    "sha256": "c32a42029ae06e42d9c4f430e8c999d500cb48c1b3cdb11a3023866de48c169b"
+  },
+  {
+    "path": "publications/2026-09/reviews/2026-10-29.html",
+    "sha256": "b27ca15db838e4bf0f6643d26f394594b90c7b4281b30658cf786f7f03d4da27"
+  },
+  {
+    "path": "publications/2026-09/reviews/2026-11-01.html",
+    "sha256": "6da8919c26f1c8ea2ae2b04382399c32cf0ace4ad70184dd3b1bf26d88ccd2f6"
+  },
+  {
+    "path": "publications/2026-09/reviews/2026-11-09.html",
+    "sha256": "8c063044b0d541e60523d7c9508a8ea031bcecdd4efeeee4c6496731894c259d"
+  },
+  {
+    "path": "publications/2026-09/reviews/2026-11-28.html",
+    "sha256": "08fcc0e3986585d8be18b9085ccd207ee8a576ade084cb68642481a9233ba4d0"
+  },
+  {
+    "path": "publications/2026-09/src/assets/competitors/astral.png",
+    "sha256": "7724f4336d6d501d8541160af3b03daffbc926551ef9a47ca6577797806948ed"
+  },
+  {
+    "path": "publications/2026-09/src/assets/competitors/kontur.png",
+    "sha256": "7a39240efbd3003a8b1fa91bb0c006ed3ce0c2783bb464888c498984d767ee58"
+  },
+  {
+    "path": "publications/2026-09/src/assets/competitors/kontur.svg",
+    "sha256": "e8969d5bd9fdb5c99135162d454f80293bc18df0f6dc28308e67466b5b841ae9"
+  },
+  {
+    "path": "publications/2026-09/src/assets/competitors/osnovanie-normalized.png",
+    "sha256": "fcd88eb4214f06ed3f8d1d3453b3cbf35dca0c180b78f37f0b9eef71827c554c"
+  },
+  {
+    "path": "publications/2026-09/src/assets/competitors/osnovanie.png",
+    "sha256": "356bbb303ea50d64ca9c50cdd127431d93148cd903b88148b3cb3277cb5e7425"
+  },
+  {
+    "path": "publications/2026-09/src/assets/competitors/taxcom.png",
+    "sha256": "da9e9375adb3f24f11dd362d216b3435f5687c91d14608ef1d8f30e2bef1cfc5"
+  },
+  {
+    "path": "publications/2026-09/src/assets/competitors/tenzor-normalized.png",
+    "sha256": "7c09cf51a4f6ae0bc7d7c7354bedccb4c411bc1c1919f6bf6a022302a2cc584d"
+  },
+  {
+    "path": "publications/2026-09/src/assets/competitors/tenzor.png",
+    "sha256": "3c03231aa6bb96dcbd20f1463a344dd43cdac59fb0d132a55c58eb611e9dff1f"
+  },
+  {
+    "path": "publications/2026-09/src/competitor-events.js",
+    "sha256": "0f22eee337fd7dc05164442ff57a993ced24fea98e0b93494ce9cf0c57257ef1"
+  },
+  {
+    "path": "publications/2026-09/src/data/comparison.js",
+    "sha256": "d7c18e06d157e6285e98f85928ea70f5afc76f498859b52ce41b449ece45e0ff"
+  },
+  {
+    "path": "publications/2026-09/src/data/competitors.js",
+    "sha256": "5a252bc42602f892b171b93217551eb4224f106141c896b73114c55e5a6839f2"
+  },
+  {
+    "path": "publications/2026-09/src/data/kontur.js",
+    "sha256": "1ecfda2eec7ee83e4e1793174aca13460d1c78c1fb50e2affe92214d77a25938"
+  },
+  {
+    "path": "publications/2026-09/src/data/market-mchd.js",
+    "sha256": "efa0369ed30fe9225111efa1ed36c319ff98c30fa0766663579c78dfba256658"
+  },
+  {
+    "path": "publications/2026-09/src/data/market-periods.js",
+    "sha256": "461fdab35e66620a50d6aff16001a645b2413788f9492e2f766f8591747450cd"
+  },
+  {
+    "path": "publications/2026-09/src/data/market-signals.js",
+    "sha256": "e82a3998537c5fb81eca9f6d13869e0d86a11b86412b421b41ae537bd5f4b870"
+  },
+  {
+    "path": "publications/2026-09/src/data/market.js",
+    "sha256": "0a7d1c4be4157450916389a1b3ddd262d1d3006b7f76fe9921a99ff1e3bd534c"
+  },
+  {
+    "path": "publications/2026-09/src/main.js",
+    "sha256": "0f0d19235f7a87305fa967aec160df5cd3a1b330936e8e2fb3288f5704ab6390"
+  },
+  {
+    "path": "publications/2026-09/src/market-mchd.js",
+    "sha256": "b134b3a4c81b2ccf21d9f46544f2a99c220036d2bba43abc1edf0df4756bd572"
+  },
+  {
+    "path": "publications/2026-09/src/market-periods.js",
+    "sha256": "679440a86fc6d5f606944c0b5363689f93b8e0e085ba7a08ba5f1ea9d069116c"
+  },
+  {
+    "path": "publications/2026-09/src/market-signals.js",
+    "sha256": "da933a610647a40c8ec77e9851b9bdbc5a453b7f5e7c741d7dcafd64bb958346"
+  },
+  {
+    "path": "publications/2026-09/src/styles.css",
+    "sha256": "8ffa3b79d9c463be4a030af00167424e9d506b4a142ebf07582bde0c3ac3b3e3"
+  },
+  {
+    "path": "publications/2026-09/src/xlsx.js",
+    "sha256": "6177a136bb4f776278409f6f6a242e3249cb451579a59933505ced21dc79e47f"
+  },
+  {
+    "path": "publications/2026-10/.nojekyll",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "publications/2026-10/index.html",
+    "sha256": "e892e3ba78998288f3ff4a32bcc825b07bd74df5eab25cb8ae5a26d34e7f7d0b"
+  },
+  {
+    "path": "publications/2026-10/reviews/2026-10-29.html",
+    "sha256": "b27ca15db838e4bf0f6643d26f394594b90c7b4281b30658cf786f7f03d4da27"
+  },
+  {
+    "path": "publications/2026-10/reviews/2026-11-01.html",
+    "sha256": "6da8919c26f1c8ea2ae2b04382399c32cf0ace4ad70184dd3b1bf26d88ccd2f6"
+  },
+  {
+    "path": "publications/2026-10/reviews/2026-11-09.html",
+    "sha256": "8c063044b0d541e60523d7c9508a8ea031bcecdd4efeeee4c6496731894c259d"
+  },
+  {
+    "path": "publications/2026-10/reviews/2026-11-28.html",
+    "sha256": "08fcc0e3986585d8be18b9085ccd207ee8a576ade084cb68642481a9233ba4d0"
+  },
+  {
+    "path": "publications/2026-10/reviews/2026-12-01-all-pages.html",
+    "sha256": "197dafc1d1737303db9c256ec7b6c5454ebabd2a6ae3a904bc74a3508e804991"
+  },
+  {
+    "path": "publications/2026-10/reviews/2026-12-01.html",
+    "sha256": "9a4a56077137f238c20e449489f84294cd869903d6d7f28cd26975dcac55dd25"
+  },
+  {
+    "path": "publications/2026-10/src/assets/competitors/astral.png",
+    "sha256": "7724f4336d6d501d8541160af3b03daffbc926551ef9a47ca6577797806948ed"
+  },
+  {
+    "path": "publications/2026-10/src/assets/competitors/kontur.png",
+    "sha256": "7a39240efbd3003a8b1fa91bb0c006ed3ce0c2783bb464888c498984d767ee58"
+  },
+  {
+    "path": "publications/2026-10/src/assets/competitors/kontur.svg",
+    "sha256": "e8969d5bd9fdb5c99135162d454f80293bc18df0f6dc28308e67466b5b841ae9"
+  },
+  {
+    "path": "publications/2026-10/src/assets/competitors/osnovanie-normalized.png",
+    "sha256": "fcd88eb4214f06ed3f8d1d3453b3cbf35dca0c180b78f37f0b9eef71827c554c"
+  },
+  {
+    "path": "publications/2026-10/src/assets/competitors/osnovanie.png",
+    "sha256": "356bbb303ea50d64ca9c50cdd127431d93148cd903b88148b3cb3277cb5e7425"
+  },
+  {
+    "path": "publications/2026-10/src/assets/competitors/taxcom.png",
+    "sha256": "da9e9375adb3f24f11dd362d216b3435f5687c91d14608ef1d8f30e2bef1cfc5"
+  },
+  {
+    "path": "publications/2026-10/src/assets/competitors/tenzor-normalized.png",
+    "sha256": "7c09cf51a4f6ae0bc7d7c7354bedccb4c411bc1c1919f6bf6a022302a2cc584d"
+  },
+  {
+    "path": "publications/2026-10/src/assets/competitors/tenzor.png",
+    "sha256": "3c03231aa6bb96dcbd20f1463a344dd43cdac59fb0d132a55c58eb611e9dff1f"
+  },
+  {
+    "path": "publications/2026-10/src/competitor-events.js",
+    "sha256": "0f22eee337fd7dc05164442ff57a993ced24fea98e0b93494ce9cf0c57257ef1"
+  },
+  {
+    "path": "publications/2026-10/src/data/comparison.js",
+    "sha256": "1619017f6868b5ffc08a815fbeba51133df0213ff97ff15b9d1e5aacfa37d90f"
+  },
+  {
+    "path": "publications/2026-10/src/data/competitors.js",
+    "sha256": "2326eb38483ad6273ce9dcb8c11e7db5da029708e4f5e3e5e6b09740fd2b409b"
+  },
+  {
+    "path": "publications/2026-10/src/data/kontur.js",
+    "sha256": "e0288a28bbd17ada53fe2a41a8f8a4f94f2661b01a4e1c7a8771712cf440fc95"
+  },
+  {
+    "path": "publications/2026-10/src/data/market-mchd.js",
+    "sha256": "efa0369ed30fe9225111efa1ed36c319ff98c30fa0766663579c78dfba256658"
+  },
+  {
+    "path": "publications/2026-10/src/data/market-periods.js",
+    "sha256": "fd1869e6d14418b27a95ed44bbce350ad48df4da83b86798fce3019d320b0e32"
+  },
+  {
+    "path": "publications/2026-10/src/data/market-signals.js",
+    "sha256": "d61e9dae9d67627c2fb5e816a1c896829bf7b52499a51ed49cd858334005ade7"
+  },
+  {
+    "path": "publications/2026-10/src/data/market.js",
+    "sha256": "97e83c4e44b2b49533215da44362edeaacba2918bbd7cdc7722513ed0c0f8471"
+  },
+  {
+    "path": "publications/2026-10/src/main.js",
+    "sha256": "e64ceeb96d34de144cfd35ccd384221dbd584512b711978d4e349b7d5ead2f4f"
+  },
+  {
+    "path": "publications/2026-10/src/market-mchd.js",
+    "sha256": "b134b3a4c81b2ccf21d9f46544f2a99c220036d2bba43abc1edf0df4756bd572"
+  },
+  {
+    "path": "publications/2026-10/src/market-periods.js",
+    "sha256": "679440a86fc6d5f606944c0b5363689f93b8e0e085ba7a08ba5f1ea9d069116c"
+  },
+  {
+    "path": "publications/2026-10/src/market-signals.js",
+    "sha256": "da933a610647a40c8ec77e9851b9bdbc5a453b7f5e7c741d7dcafd64bb958346"
+  },
+  {
+    "path": "publications/2026-10/src/styles.css",
+    "sha256": "1b5321f2a594965bccdc64fcc468f182c23fe7fbe49b7e391005a667dc8d0871"
+  },
+  {
+    "path": "publications/2026-10/src/xlsx.js",
+    "sha256": "6177a136bb4f776278409f6f6a242e3249cb451579a59933505ced21dc79e47f"
+  },
+  {
+    "path": "publications/catalog.json",
+    "sha256": "f050dd904f88c138f8c0da866e006546d1dbe0e0b85740e84e667b368291714a"
+  },
+  {
+    "path": "reviews/2026-10-29.html",
+    "sha256": "1a0085fb06a15ffc43fbc37e4c3cdc49be9ec80f52f19c631a77a1819e0bfa10"
+  },
+  {
+    "path": "reviews/2026-11-01.html",
+    "sha256": "9bb0297697dfa14440dafec27800b38603488686fcdce0ab42e4f8fa2ace5fb3"
+  },
+  {
+    "path": "reviews/2026-11-09.html",
+    "sha256": "8c063044b0d541e60523d7c9508a8ea031bcecdd4efeeee4c6496731894c259d"
+  },
+  {
+    "path": "reviews/2026-11-28.html",
+    "sha256": "fb847220451bdf384c0f1ffc991c88265927e62a6dd0f24e28b8bd3c2e9eb6a1"
+  },
+  {
+    "path": "reviews/2026-12-01-all-pages.html",
+    "sha256": "197dafc1d1737303db9c256ec7b6c5454ebabd2a6ae3a904bc74a3508e804991"
+  },
+  {
+    "path": "reviews/2026-12-01.html",
+    "sha256": "9a4a56077137f238c20e449489f84294cd869903d6d7f28cd26975dcac55dd25"
+  },
+  {
+    "path": "reviews/2026-12-03.html",
+    "sha256": "1959b51c5c0a5b0a9de5c81a906ac0bbdd87f78b5ea37bc2e468338495d4adbf"
+  },
+  {
+    "path": "reviews/mchd/index.html",
+    "sha256": "12d2fd6281ca02fd870b54c91b4dbe0762df040ce608f8f8fd26dc480ed50121"
+  },
+  {
+    "path": "reviews/mchd/preview.css",
+    "sha256": "18698ea382dd1ae0ed654eb8bdb3c38f1cd5379139396c8249fdecec65599f62"
+  },
+  {
+    "path": "reviews/mchd/preview.js",
+    "sha256": "8535c61ac1ce6f51ad84e597837aaf71491c8c7fe1f16e0f48171a6ebc610af9"
+  },
+  {
+    "path": "scripts/build-market-mchd-data.mjs",
+    "sha256": "2da9c4ddf6ceccc610f2e81658afba1b1f2adf5adfedf839d4085faabb9b9b53"
+  },
+  {
+    "path": "scripts/build-market-mchd-preview.mjs",
+    "sha256": "783a81ec32abf11c89b313b838d83890a9cbf22071ef50d085a80e53eadab787"
+  },
+  {
+    "path": "scripts/build-market-periods-data.mjs",
+    "sha256": "3d755b94e75c5063f8b1397b000aaa1c5ebf7f6566f3fc5900e0aeb0a2d9ebac"
+  },
+  {
+    "path": "scripts/build-market-signals-data.mjs",
+    "sha256": "54ed13572ee0146af60047d4096ea95e85218c8cd1c15f336f0ff9d60c42351c"
+  },
+  {
+    "path": "scripts/build-pages.mjs",
+    "sha256": "0f5ef1161abed6ebcb0b20f6215f9688f4fab577a8204912061eed90e47d5c3d"
+  },
+  {
+    "path": "scripts/build.mjs",
+    "sha256": "f7958a8b1fce902c83b76012e99847269d1f8667f35f84c49835a0fdd09b87cc"
+  },
+  {
+    "path": "scripts/check-analysis-labels.mjs",
+    "sha256": "adb75780a3ad483befe5b72788fb274b52f0872933cbf03c20dddb99f2b13d5a"
+  },
+  {
+    "path": "scripts/check-publication-archives.mjs",
+    "sha256": "3a1bc79500b2c12f651b24eacca705f54f1eadfeb6c76cfdbcc9655250af4d25"
+  },
+  {
+    "path": "scripts/export-astral-standalone.mjs",
+    "sha256": "c2f99437578e0cfed1c0618947e7641fbc9f0d11ab8cf667ec0015502e58b01c"
+  },
+  {
+    "path": "scripts/export-comparison-standalone.mjs",
+    "sha256": "833e9ee6441847262009bf051615e4ada0ad4adfeb3d42d98416ae99af2a536a"
+  },
+  {
+    "path": "scripts/export-competitor-standalone.mjs",
+    "sha256": "b8a0842a5d4a028212f3bfd562aa864537ed27a107216146e6fd46eba71ae9e6"
+  },
+  {
+    "path": "scripts/export-kontur-standalone.mjs",
+    "sha256": "605b3a973210726b1a6f69574dd9eaf63e0b687342a5b88895e916b3fb85fead"
+  },
+  {
+    "path": "scripts/export-standalone.mjs",
+    "sha256": "fc674d73123fb5560e4b3ee320490a2a7c27f4cbcfa1c82c8d4796b77c93822a"
+  },
+  {
+    "path": "scripts/export-taxcom-standalone.mjs",
+    "sha256": "108499ec66f219c41cff230c804c7676ddaa5b53fed2cc614b273a0d4a1527a1"
+  },
+  {
+    "path": "scripts/export-tenzor-standalone.mjs",
+    "sha256": "b76e2adf4e04e768bbbacad8f80cad3f03c120c63d4da23b4b412ddb339ff02c"
+  },
+  {
+    "path": "scripts/import-publication-archives.mjs",
+    "sha256": "9af552df38cc4f1167ca06768637580ca206eeff27c11834155408bcda6b3f6f"
+  },
+  {
+    "path": "scripts/lib/demographics.mjs",
+    "sha256": "fd99f3cb5a1c427c8d72e4b57f58f7ac807e8b3e8a547844f00d3c4d150f0a43"
+  },
+  {
+    "path": "scripts/lib/standalone-publications.mjs",
+    "sha256": "3bd334cc0f3c34d31a56755dc8cefca7344d79f6ec083d350335e1887ffbba22"
+  },
+  {
+    "path": "scripts/serve.mjs",
+    "sha256": "7a419e2fc4902a2ce9bc1d5861482df799e8f0453c99cf5f46418513a4edb0b3"
+  },
+  {
+    "path": "scripts/update-demographics.mjs",
+    "sha256": "4a10023b23ef4e75ce2ae2159fc1808a41b306af3cdca2d4e4425612f17c7871"
+  },
+  {
+    "path": "scripts/update-market-kep-overview.mjs",
+    "sha256": "ed796b237673579bce27b17c6847b3e4af4f37df5f535da749100dcf33cb0fd1"
+  },
+  {
+    "path": "scripts/verify-publication-history.mjs",
+    "sha256": "2dcc44036ddfdcf4bb321dd1dc8fa3307c3e4ce435edb84dd041abbd1e34f2d4"
+  },
+  {
+    "path": "index.html",
+    "sha256": "62efbb5c48692cc98d0c745c4dfbafbd7059dd1c79d65bb7fa53923067638bfb"
+  },
+  {
+    "path": "Рынок УЦ — просмотр.html",
+    "sha256": "aebda3688b636a23df8faca4d184b5fd916afcfeb4dab156eb045b1960e2e988"
+  },
+  {
+    "path": "Сравнение УЦ — просмотр.html",
+    "sha256": "7c87c708f99c6d909a25ed0f55e6fc4d4b858c87f41132616687331f1932e2f6"
+  },
+  {
+    "path": "УЦ Калуга Астрал — просмотр.html",
+    "sha256": "995e8d493c666b06f5d4ee511a540e5fa4ab390777a07af97e083f5e483ae1e9"
+  },
+  {
+    "path": "УЦ Контур — просмотр.html",
+    "sha256": "8e2379c553e4030f0d6398ce2ab3e3a0d81609aeb61a787212f032a5ea0dd74e"
+  },
+  {
+    "path": "УЦ Основание — просмотр.html",
+    "sha256": "8926891635716448906e6c4a95d2a302ac9734fa2e392b83e2a87ebd47e89588"
+  },
+  {
+    "path": "УЦ Такском — просмотр.html",
+    "sha256": "853ab6dc8f9ebd12ab520bc5804d12b6743c8a8ee45a27d006194f6032618926"
+  },
+  {
+    "path": "УЦ Тензор — просмотр.html",
+    "sha256": "937745a94dab7575b859e48d9fd7f50b7b3d12d85bb6f6249490176b45600e4c"
+  },
+  {
+    "path": "datacompetitor_metrics_2026H1.xlsx",
+    "sha256": "812cc34ebeb4e6a3b87ce27a99002f20bfb10ba57cdd911bec5b7c4c430cdb48"
+  }
+]

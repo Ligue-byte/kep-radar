@@ -1,0 +1,276 @@
+{
+  "accreditation": {
+    "date": "НОЯ 2026",
+    "eventDate": "2026-11-26",
+    "publishedAt": "2026-12-02",
+    "tags": [
+      "СТАТУС"
+    ],
+    "title": "Основание подтвердило аккредитацию",
+    "summary": "Основание подтвердило государственную аккредитацию: УЦ сохраняет право выпускать квалифицированные сертификаты.",
+    "details": "Решение комиссии по государственной аккредитации принято 26 ноября 2026 года; в реестре Минцифры указан действующий статус УЦ.",
+    "whyItMatters": "Аккредитация позволяет Основанию продолжать выпуск квалифицированных сертификатов.",
+    "sources": [
+      {
+        "shortLabel": "Основание",
+        "label": "Основание — аккредитация",
+        "href": "https://t.me/ucosnovanie/1774"
+      },
+      {
+        "shortLabel": "Минцифры",
+        "label": "Реестр аккредитации Минцифры",
+        "href": "https://e-trust.gosuslugi.ru/registry/accreditation/1105260001175"
+      }
+    ]
+  },
+  "sabyAfter": {
+    "date": "НОЯ–ДЕК 2026",
+    "eventDate": "2026-11-28",
+    "publishedAt": "2026-11-20",
+    "tags": [
+      "НОВЫЙ СЦЕНАРИЙ",
+      "АНОНС"
+    ],
+    "title": "Saby подключает бизнес к ЭДО через Госключ",
+    "summary": "Saby описал регистрацию ЮЛ и ИП и подключение ЭДО через Госключ — вход с государственной КЭП в сервис коммерческого оператора.",
+    "details": "Для регистрации используется сертификат УЦ ФНС на смартфоне дополнительно к ключам на носителе. Собственная мобильная КЭП Тензора — отдельный сценарий.",
+    "whyItMatters": "Клиент может подключиться к ЭДО с государственной КЭП, без покупки сертификата оператора. УЦ конкурируют также за сопровождение подписи и её совместимость с сервисами.",
+    "sources": [
+      {
+        "label": "Saby Docs — журнал обновлений",
+        "href": "https://online.saby.ru/article/93cb5de7-a9fa-4a06-ba42-5ce2b44eea5e",
+        "shortLabel": "Saby Docs"
+      },
+      {
+        "label": "Saby",
+        "href": "https://saby.ru/news/uc/01a1f36a-2db0-7f2a-9e9b-4f0995f9f09c"
+      },
+      {
+        "label": "Saby",
+        "href": "https://saby.ru/news/edo/01a207e2-5984-7094-ace7-84898b46cfc9"
+      }
+    ],
+    "caveat": "Объявленное окно внедрения — 28 ноября–5 декабря; доступность всем клиентам не подтверждена."
+  },
+  "partnerNote": "Агенты — 20 % с оплаченных услуг; интеграторы автоперевыпуска — 50 % с лицензии, подключение после проверки службы безопасности.",
+  "astralChange": [
+    {
+      "page": "Калуга Астрал",
+      "section": "Функциональность → Для пользователя",
+      "card": "Мобильная ЭП",
+      "field": "functionalityV2.user.mobileSignature",
+      "before": {
+        "status": "unconfirmed",
+        "description": "Мобильная КЭП собственного УЦ без токена и конкретная NFC-интеграция не подтверждены. Продажа NFC-носителя не доказывает интеграцию приложения. Астрал отдельно описывает мобильную УНЭП, которую нельзя смешивать с КЭП.",
+        "sources": [
+          {
+            "href": "https://astral.ru/products/rutoken-etsp-3-0/",
+            "label": "Официальная документация ↗"
+          },
+          {
+            "href": "https://platform.astral.ru/news",
+            "label": "Официальная документация ↗"
+          }
+        ],
+        "comparisonNote": "Мобильная КЭП собственного УЦ без токена и конкретная NFC-интеграция не подтверждены. Продажа NFC-носителя не доказывает интеграцию приложения. Астрал отдельно описывает мобильную УНЭП, которую нельзя смешивать с КЭП.",
+        "checkedAt": "2026-11-02"
+      },
+      "after": {
+        "status": "conditional",
+        "description": "КЭП с токена применяется на смартфоне; для подписания от имени организации сертификатом физлица требуется МЧД в профиле.",
+        "sources": [
+          {
+            "href": "https://astral.ru/products/astral-et/",
+            "label": "Астрал ЭТ"
+          },
+          {
+            "href": "https://astral.ru/products/doki/epd/mobilnoe-prilozhenie-voditelya/",
+            "label": "Доки — приложение водителя"
+          },
+          {
+            "href": "https://astral.ru/help/doki/rabota-s-epd/mobilnoe-prilozhenie-dlya-voditelya/",
+            "label": "Доки — документация приложения"
+          },
+          {
+            "href": "https://astral.ru/help/doki/rabota-s-epd/mobilnoe-prilozhenie-dlya-voditelya/podpisanie-dokumentov-v-mobilnom-prilozhenii/dobavlenie-sertifikata-s-tokena-v-prilozhenie/",
+            "label": "Доки — добавление сертификата"
+          },
+          {
+            "href": "https://astral.ru/help/doki/rabota-s-epd/mobilnoe-prilozhenie-dlya-voditelya/podpisanie-dokumentov-v-mobilnom-prilozhenii/podpisanie-dokumenta-sertifikatom-s-tokena/",
+            "label": "Доки — подписание с токеном"
+          },
+          {
+            "href": "https://astral.ru/products/1c-epd/",
+            "label": "1С-ЭПД"
+          }
+        ],
+        "comparisonNote": "КЭП с токена применяется на смартфоне; для подписания от имени организации сертификатом физлица требуется МЧД в профиле.",
+        "checkedAt": "2026-12-03",
+        "solutionName": "Доки"
+      },
+      "route": "#astral"
+    },
+    {
+      "page": "Сравнение УЦ",
+      "section": "Функциональность → Для пользователя",
+      "card": "Подписание через NFC",
+      "field": "functionalityV2.user.nfc",
+      "before": {
+        "description": "Носитель продаётся; приложение и сценарий мобильного подписания КЭП Астрала не установлены.",
+        "comparisonNote": "Носитель продаётся; приложение и сценарий мобильного подписания КЭП Астрала не установлены.",
+        "checkedAt": "2026-11-02",
+        "sources": [
+          {
+            "href": "https://astral.ru/products/rutoken-etsp-3-0/",
+            "label": "Официальная документация ↗"
+          }
+        ],
+        "status": "unconfirmed",
+        "solutionName": "Рутокен ЭЦП 3.0 NFC"
+      },
+      "after": {
+        "description": "«Доки» считывает сертификат с NFC-токена или смарт-карты; «1С-ЭПД» поддерживает Рутокен через NFC.",
+        "comparisonNote": "«Доки» считывает сертификат с NFC-токена или смарт-карты; «1С-ЭПД» поддерживает Рутокен через NFC.",
+        "checkedAt": "2026-12-03",
+        "sources": [
+          {
+            "href": "https://astral.ru/help/doki/rabota-s-epd/mobilnoe-prilozhenie-dlya-voditelya/podpisanie-dokumentov-v-mobilnom-prilozhenii/dobavlenie-sertifikata-s-tokena-v-prilozhenie/",
+            "label": "Доки — добавление сертификата"
+          },
+          {
+            "href": "https://astral.ru/help/doki/rabota-s-epd/mobilnoe-prilozhenie-dlya-voditelya/podpisanie-dokumentov-v-mobilnom-prilozhenii/podpisanie-dokumenta-sertifikatom-s-tokena/",
+            "label": "Доки — подписание с токеном"
+          },
+          {
+            "href": "https://astral.ru/products/1c-epd/",
+            "label": "1С-ЭПД"
+          }
+        ],
+        "status": "conditional",
+        "solutionName": "Доки / 1С-ЭПД"
+      },
+      "route": "#comparison"
+    },
+    {
+      "page": "Сравнение УЦ",
+      "section": "Функциональность → Для пользователя",
+      "card": "Мобильная КЭП без токена",
+      "field": "functionalityV2.user.mobileWithoutToken",
+      "before": {
+        "description": "КЭП без токена не установлена; мобильная УНЭП — отдельный сценарий.",
+        "comparisonNote": "КЭП без токена не установлена; мобильная УНЭП — отдельный сценарий.",
+        "checkedAt": "2026-11-02",
+        "sources": [
+          {
+            "href": "https://platform.astral.ru/news",
+            "label": "Официальная документация ↗"
+          }
+        ],
+        "status": "unconfirmed",
+        "solutionName": ""
+      },
+      "after": {
+        "description": "Собственная КЭП Астрала с ключом на смартфоне не подтверждена. Отправка в Госключ и «Мою подпись» ФНС использует сторонние приложения.",
+        "comparisonNote": "Собственная КЭП Астрала с ключом на смартфоне не подтверждена. Отправка в Госключ и «Мою подпись» ФНС использует сторонние приложения.",
+        "checkedAt": "2026-12-03",
+        "sources": [
+          {
+            "href": "https://astral.ru/products/astral-et/",
+            "label": "Астрал ЭТ"
+          },
+          {
+            "href": "https://astral.ru/products/doki/epd/mobilnoe-prilozhenie-voditelya/",
+            "label": "Доки — приложение водителя"
+          }
+        ],
+        "status": "unconfirmed",
+        "solutionName": ""
+      },
+      "route": "#comparison"
+    }
+  ],
+  "comparisonMchdTooltips": [
+    {
+      "name": "1 МЧД",
+      "price": "1 566 ₽",
+      "old": "Цена онлайн-тарифа. Регион не указан. Доступна только онлайн-оплата.",
+      "extra": "Пакет действует до исчерпания МЧД, но не более 12 месяцев после покупки.",
+      "text": "Цена онлайн-тарифа. Регион не указан. Доступна только онлайн-оплата. Пакет действует до исчерпания МЧД, но не более 12 месяцев после покупки."
+    },
+    {
+      "name": "Пакет 5 МЧД",
+      "price": "4 698 ₽",
+      "old": "Цена онлайн-тарифа. Регион не указан.",
+      "extra": "Пакет действует до исчерпания МЧД, но не более 12 месяцев после покупки.",
+      "text": "Цена онлайн-тарифа. Регион не указан. Пакет действует до исчерпания МЧД, но не более 12 месяцев после покупки."
+    },
+    {
+      "name": "Безлимитный тариф",
+      "price": "49 851 ₽",
+      "old": "Цена онлайн-тарифа. Регион не указан.",
+      "extra": "Тариф действует 12 месяцев после покупки.",
+      "text": "Цена онлайн-тарифа. Регион не указан. Тариф действует 12 месяцев после покупки."
+    }
+  ],
+  "konturPromo": {
+    "label": "СПЕЦПРЕДЛОЖЕНИЕ",
+    "title": "Скидка на Диадок после покупки КЭП",
+    "value": "−10 %",
+    "description": "Для юрлиц, ИП и частнопрактикующих лиц, впервые оплачивающих Диадок. Промокод НОВЫЙУЦ применяется при онлайн-покупке.",
+    "note": "Пакеты 250, 600, 1 200 и 3 000 исходящих документов; до 31.12.2026.",
+    "valueInfo": {
+      "before": "По ",
+      "linkText": "условиям акции",
+      "source": {
+        "href": "https://kontur.ru/Files/userfiles/file/products/ca-site/usloviya-akcii-minus-10.pdf"
+      },
+      "after": " скидка действует в России с 30.03.2026; не применяется к КЭП и носителю и не суммируется с другими акциями. Документ ограничивает набор пакетов, а",
+      "extraSources": [
+        {
+          "text": "лендинг",
+          "href": "https://kontur.ru/lp/kep-diadoc-sale",
+          "after": " заявляет любой объём."
+        }
+      ]
+    }
+  },
+  "taxPromo": {
+    "label": "СПЕЦПРЕДЛОЖЕНИЕ",
+    "title": "Скидки при открытии счёта в Альфа-Банке",
+    "value": "20 % на КЭП · 30 % на ЭДО или ЭПД",
+    "description": "При открытии нового счёта в Альфа-Банке — одно предложение на выбор: скидка на отдельные КЭП, ЭДО или ЭПД.",
+    "note": "До 31 декабря 2026 года; подключение через менеджера после подтверждения счёта.",
+    "valueInfo": {
+      "before": "КЭП для физлиц, ЕГАИС, электронных торгов и сотрудников организаций. ",
+      "linkText": "Условия программы Такскома",
+      "source": {
+        "href": "https://taxcom.ru/about/partner/alfa-bank/accounting-pack/"
+      },
+      "after": "."
+    },
+    "validThrough": "2026-12-31",
+    "checkedAt": "2026-12-03",
+    "source": {
+      "href": "https://taxcom.ru/about/partner/alfa-bank/accounting-pack/"
+    }
+  },
+  "astralPromo": {
+    "label": "СПЕЦПРЕДЛОЖЕНИЕ",
+    "title": "Астрал Отчет 5.0 + Астрал Доверенность",
+    "value": "5 МЧД за 1 000 ₽",
+    "description": "Для новых и действующих клиентов «Астрал Отчет 5.0» — подключение «Астрал Доверенности» через регионального представителя.",
+    "note": "Нужна оплаченная лицензия отчётности; в 1 000 ₽ её стоимость не включена.",
+    "valueInfo": {
+      "before": "Акция бессрочная. Срок использования пяти МЧД не раскрыт. ",
+      "linkText": "Условия акции Астрала",
+      "source": {
+        "href": "https://astral.ru/discount/common/51952/"
+      },
+      "after": "."
+    },
+    "checkedAt": "2026-12-03",
+    "source": {
+      "href": "https://astral.ru/discount/common/51952/"
+    }
+  }
+}

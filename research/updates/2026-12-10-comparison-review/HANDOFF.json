@@ -1,0 +1,58 @@
+{
+  "date": "2026-12-10",
+  "scope": "Comparison inherits approved profile values; preserve comments/history, no publication",
+  "publicBaseline": "Public GitHub Pages modules fetched successfully; see public-fetch.json and published-baseline.json",
+  "priceCells": 50,
+  "pricesChanged": 0,
+  "capabilityCells": 40,
+  "capabilitiesChanged": 1,
+  "change": "Astral profile user.nfc synchronized to approved Doki NFC-token scenario; comparison reads that field directly",
+  "notApplied": "Previous optional tokenless wording rewrite; current unconfirmed status and wording retained",
+  "sourceEvidenceDate": "2026-12-08; no fresh provider price survey",
+  "analysesChanged": false,
+  "tableRows": {
+    "32": 8,
+    "42": 11,
+    "43": 12,
+    "59": 7,
+    "60": 9,
+    "61": 13,
+    "62": 15
+  },
+  "files": [
+    "Сравнение УЦ — обновление октябрь 2026.html",
+    "Сравнение УЦ — просмотр.html"
+  ],
+  "dependentHtml": "Market and all full profile HTML regenerated via their existing generators",
+  "verification": {
+    "suiteTests": 58,
+    "passed": true,
+    "buildPagesPassed": true,
+    "priceCells": 50,
+    "capabilityCells": 40,
+    "standaloneRuntime": true,
+    "comparisonFromMarket": true,
+    "commentsAndDecisionsPreserved": true,
+    "visualBrowserQa": false
+  },
+  "published": false,
+  "reputationUntouched": true,
+  "reviewPresentation": {
+    "date": "2026-12-10",
+    "unchangedRows": [
+      7,
+      8,
+      9,
+      12,
+      13
+    ],
+    "wholeCellReplacement": 11,
+    "sourcesChange": 15,
+    "before": "presentation-before.json",
+    "after": "presentation-after.json",
+    "oldValuesInCellNotes": true,
+    "userCommentsAndDecisionsPreserved": true,
+    "siteChanged": false,
+    "rule": "docs/UPDATE_REVIEW_PROCESS.md: Понятное представление изменений"
+  }
+}

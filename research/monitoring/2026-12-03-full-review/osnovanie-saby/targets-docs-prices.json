@@ -1,0 +1,34 @@
+[
+  {
+    "id": "osnovanie-documents",
+    "url": "https://uc-osnovanie.ru/dokumenty/"
+  },
+  {
+    "id": "osnovanie-certificates",
+    "url": "https://uc-osnovanie.ru/sertifikaty/"
+  },
+  {
+    "id": "osnovanie-lk",
+    "url": "https://lk.uc-osnovanie.ru/"
+  },
+  {
+    "id": "saby-full-tariffs",
+    "url": "https://saby.ru/tariffs"
+  },
+  {
+    "id": "tensor-home",
+    "url": "https://tensor.ru/uc"
+  },
+  {
+    "id": "tensor-contacts",
+    "url": "https://tensor.ru/uc/contacts"
+  },
+  {
+    "id": "tensor-partners",
+    "url": "https://tensor.ru/uc/partners"
+  },
+  {
+    "id": "tensor-documents",
+    "url": "https://tensor.ru/about/documents"
+  }
+]

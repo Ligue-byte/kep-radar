@@ -267,6 +267,8 @@ td a { color: var(--navy); font-weight: 700; }
 }
 .product-detail-panel { margin-top: 12px; padding: 24px; background: var(--orange-soft); border: 1px solid #ffd8c4; }
 .product-detail-panel[hidden] { display: none; }
+.product-row-detail { grid-column: 1 / -1; margin-top: 0; min-width: 0; }
+.product-detail-note { margin: 14px 0 0; color: var(--muted); font-size: 13px; line-height: 1.45; }
 .product-detail-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 18px; margin-bottom: 16px; }
 .product-detail-head h4 { margin: 0; color: var(--navy); font-size: 21px; }
 .product-tariff-table table { table-layout: fixed; background: white; }
@@ -528,6 +530,9 @@ footer { background: var(--navy); color: #dce7ed; padding: 28px max(24px, calc((
 .structure-visual { display: grid; gap: 28px; }
 .market-share-row { display: grid; grid-template-columns: 160px minmax(0, 1fr); gap: 10px 20px; align-items: center; }
 .share-period { color: var(--navy); font-size: 14px; }
+.share-total { grid-column: 1; grid-row: 2; align-self: start; display: grid; gap: 3px; color: var(--muted); font-size: 12px; }
+.share-total b, .share-total em { color: var(--navy); font-size: 12px; }
+.share-total em { font-style: normal; font-weight: 700; }
 .share-bar { display: flex; height: 46px; overflow: hidden; background: var(--soft); }
 .share-bar .segment { display: grid; place-items: center; min-width: 54px; color: white; font-size: 12px; font-weight: 800; }
 .segment.state, .share-legend i.state, .waterfall-item.state i { background: #7f9bb2; }
@@ -1054,6 +1059,7 @@ footer { background: var(--navy); color: #dce7ed; padding: 28px max(24px, calc((
   .positioning-offer-row { grid-template-columns: 1fr; }
   .positioning-offer-row .positioning-analysis { padding-top: 18px; }
   .market-share-row { grid-template-columns: 1fr; }
+  .share-total { grid-row: auto; }
   .share-legend { grid-column: 1; }
   .demographics-v2 { grid-template-columns: 1fr; }
   .sales-module { grid-template-columns: 1fr; gap: 22px; }

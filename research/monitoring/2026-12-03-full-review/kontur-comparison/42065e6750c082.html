@@ -1,0 +1,1341 @@
+<!DOCTYPE html><html lang="ru" data-critters-container="" data-useragent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36 Edg/158.0.0.0" data-platform="Win32"><head>
+    <meta charset="utf-8">
+    <title>Портал УФО</title>
+    <base href="/">
+    <link rel="shortcut icon" href="favicon.ico?ver=1.1">
+    <link rel="shortcut icon" href="favicon.svg?ver=1.1" type="image/svg+xml">
+    <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+    <meta name="description" content="Портал УФО">
+    <meta http-equiv="X-UA-Compatible" content="IE=Edge">
+    <meta name="google" content="notranslate">
+    <style type="text/css">
+        :host {
+            width: 100%
+        }
+
+        .container-app-loader {
+            position: fixed;
+            z-index: 999;
+            width: 88px;
+            height: 100px;
+            left: 50%;
+            top: 50%;
+            margin: -50px 0 0 -44px
+        }
+
+        .throbber-hexagon {
+            text-align: center;
+            display: flex;
+            justify-content: center
+        }
+
+        .throbber-hexagon svg {
+            width: 100%;
+            height: 100%
+        }
+
+        .throbber-hexagon .hexagon {
+            overflow: visible;
+            background-color: transparent;
+            transform: rotateX(180deg)
+        }
+
+        .throbber-hexagon .hexagon .throbber-hexagon-base,
+        .throbber-hexagon .hexagon .throbber-hexagon-line-animation {
+            fill: transparent;
+            stroke-miterlimit: 10;
+            stroke-width: 4px
+        }
+
+        .throbber-hexagon .hexagon .throbber-hexagon-base {
+            stroke: none
+        }
+
+        .throbber-hexagon .hexagon .throbber-hexagon-line-animation {
+            stroke: #f9c12c;
+            stroke-linecap: round;
+            animation: dash 2.5s linear;
+            animation-iteration-count: infinite
+        }
+
+        .throbber-hexagon .hexagon .throbber-hexagon-dot-animation {
+            stroke: #f9c12c;
+            fill: transparent;
+            stroke-linecap: round;
+            animation: dash2 2.5s linear;
+            animation-iteration-count: infinite;
+            stroke-width: 10px;
+            stroke-miterlimit: 10
+        }
+
+        @keyframes dash {
+            0% {
+                stroke-dasharray: 260.22 173.48;
+                stroke-dashoffset: -867.4
+            }
+
+            25% {
+                stroke: #57dee1
+            }
+
+            50% {
+                stroke-dasharray: 260.22 173.48;
+                stroke: #f51047
+            }
+
+            75% {
+                stroke: #33bf02
+            }
+
+            100% {
+                stroke-dasharray: 260.22 173.48;
+                stroke-dashoffset: 0
+            }
+        }
+
+        @keyframes dash2 {
+            0% {
+                stroke-dasharray: 1 431.7;
+                stroke-dashoffset: -867.4
+            }
+
+            25% {
+                stroke: #57dee1
+            }
+
+            50% {
+                stroke-dasharray: 1 431.7;
+                stroke: #f51047
+            }
+
+            75% {
+                stroke: #33bf02
+            }
+
+            100% {
+                stroke-dasharray: 1 431.7;
+                stroke-dashoffset: 0
+            }
+        }
+    </style>
+<style>@charset "UTF-8";html,body,div{margin:0;padding:0;border:0;font-size:100%;font:inherit;vertical-align:baseline}body{line-height:1}html{height:100%}body{display:flex;flex-direction:column}body{font-family:Lato,Arial,sans-serif,-apple-system}*,*:after,*:before{box-sizing:border-box}@media print{*{-webkit-print-color-adjust:exact;print-color-adjust:exact}@page{size:A4;margin:1cm}body{display:block!important}body ::-webkit-scrollbar{width:0!important}}@media print{html,body{height:auto;margin:0!important;padding:0!important}}@font-face{font-family:Lato;src:url(/lib-assets/fonts/Lato-Regular-v3.woff2) format("woff2"),url(/lib-assets/fonts/Lato-Regular-v3.woff) format("woff");font-weight:400;font-style:normal;font-display:swap}@font-face{font-family:Lato;src:url(/lib-assets/fonts/Lato-Bold-v3.woff2) format("woff2"),url(/lib-assets/fonts/Lato-Bold-v3.woff) format("woff");font-weight:700;font-style:normal;font-display:swap}body,.app-root{display:flex;min-height:100vh;flex-direction:column;background:var(--Fondazione, #FAFCFF)}</style><link rel="stylesheet" href="styles.d33b47996f52671b.css" media="all" onload="this.media='all'"><noscript><link rel="stylesheet" href="styles.d33b47996f52671b.css"></noscript><style type="text/css"></style><style>.main-banner[_ngcontent-ng-c4241957400]{background:linear-gradient(247deg,#2160ec 10.58%,#739efe 87.82%)}.main-banner[_ngcontent-ng-c4241957400]   .title-h1[_ngcontent-ng-c4241957400], .main-banner[_ngcontent-ng-c4241957400]   .description[_ngcontent-ng-c4241957400]{color:#fff}.main-banner[_ngcontent-ng-c4241957400]   .description[_ngcontent-ng-c4241957400]{display:none;font-size:18px}.main-banner[_ngcontent-ng-c4241957400]   .banner[_ngcontent-ng-c4241957400]{margin-top:56px}@media all and (min-width: 1216px){.main-banner[_ngcontent-ng-c4241957400]   .banner[_ngcontent-ng-c4241957400]{padding:0 64px;margin-top:0}.main-banner[_ngcontent-ng-c4241957400]   .description[_ngcontent-ng-c4241957400]{display:block}.text-block[_ngcontent-ng-c4241957400]{max-width:800px}}</style><style>.header[_ngcontent-ng-c1699881324]{padding-top:14px;padding-bottom:14px;background:#fff}</style><style>a[_ngcontent-ng-c1520956623]:focus-visible, button[_ngcontent-ng-c1520956623]:focus-visible{outline:2px solid #9B3BE5;outline-offset:2px}.light[_ngcontent-ng-c1520956623]   a[_ngcontent-ng-c1520956623], .light[_ngcontent-ng-c1520956623]   button[_ngcontent-ng-c1520956623]{font-weight:400;font-size:14px;line-height:20px;color:#0d4cd3;background-color:#e4ecfd;padding:6px 16px;border-radius:8px}.light[_ngcontent-ng-c1520956623]   a.md[_ngcontent-ng-c1520956623], .light[_ngcontent-ng-c1520956623]   button.md[_ngcontent-ng-c1520956623]{font-size:16px;line-height:24px;padding:12px 32px}a[_ngcontent-ng-c1520956623], button[_ngcontent-ng-c1520956623]{display:inline-block;font-family:Lato,Arial,sans-serif;width:100%;outline:none;border:2px solid transparent;border-radius:8px;padding:12px 38px;text-align:center;font-size:16px;line-height:24px;color:#fff;background-color:#0d4cd3;cursor:pointer;white-space:nowrap}a[_ngcontent-ng-c1520956623]:hover, a[_ngcontent-ng-c1520956623]:focus, button[_ngcontent-ng-c1520956623]:hover, button[_ngcontent-ng-c1520956623]:focus{color:#fff;background-color:#1d5deb}a[_ngcontent-ng-c1520956623]:active, button[_ngcontent-ng-c1520956623]:active, a.active[_ngcontent-ng-c1520956623], button.active[_ngcontent-ng-c1520956623]{color:#fff;background-color:#0b40b3}a.transparent[_ngcontent-ng-c1520956623], button.transparent[_ngcontent-ng-c1520956623]{background-color:transparent}a.red[_ngcontent-ng-c1520956623], button.red[_ngcontent-ng-c1520956623]{color:#eb5757;border:2px solid #EB5757;background:#fff}a.red.disabled[_ngcontent-ng-c1520956623], button.red.disabled[_ngcontent-ng-c1520956623]{opacity:.5}a.red[_ngcontent-ng-c1520956623]:hover, a.red[_ngcontent-ng-c1520956623]:focus, a.red[_ngcontent-ng-c1520956623]:active, button.red[_ngcontent-ng-c1520956623]:hover, button.red[_ngcontent-ng-c1520956623]:focus, button.red[_ngcontent-ng-c1520956623]:active{color:#eb5757;border:2px solid #EB5757;background:#fff}a.blue[_ngcontent-ng-c1520956623], button.blue[_ngcontent-ng-c1520956623]{color:#fff}a.gosblue[_ngcontent-ng-c1520956623], button.gosblue[_ngcontent-ng-c1520956623]{background-color:#0d4cd3}a.gosblue[_ngcontent-ng-c1520956623]:hover, a.gosblue[_ngcontent-ng-c1520956623]:focus, button.gosblue[_ngcontent-ng-c1520956623]:hover, button.gosblue[_ngcontent-ng-c1520956623]:focus{color:#fff;background-color:#1d5deb}a.gosblue[_ngcontent-ng-c1520956623]:active, button.gosblue[_ngcontent-ng-c1520956623]:active, a.gosblue.active[_ngcontent-ng-c1520956623], button.gosblue.active[_ngcontent-ng-c1520956623]{color:#fff;background-color:#0b40b3}a.gosblue.transparent[_ngcontent-ng-c1520956623], button.gosblue.transparent[_ngcontent-ng-c1520956623]{background-color:transparent}a.gosblue.disabled[_ngcontent-ng-c1520956623], button.gosblue.disabled[_ngcontent-ng-c1520956623]{color:#86909c;background-color:#e5eaf5}a.white[_ngcontent-ng-c1520956623], button.white[_ngcontent-ng-c1520956623]{border:2px solid #0D4CD3;color:#0d4cd3;background-color:#fff}a.white[_ngcontent-ng-c1520956623]:hover, a.white[_ngcontent-ng-c1520956623]:focus, button.white[_ngcontent-ng-c1520956623]:hover, button.white[_ngcontent-ng-c1520956623]:focus{border-color:#1d5deb;color:#1d5deb;background-color:#f5f7fa}a.white[_ngcontent-ng-c1520956623]:active, button.white[_ngcontent-ng-c1520956623]:active, a.white.active[_ngcontent-ng-c1520956623], button.white.active[_ngcontent-ng-c1520956623]{border-color:#0b40b3;color:#0b40b3;background-color:#f5f7fa}a.white.disabled[_ngcontent-ng-c1520956623], button.white.disabled[_ngcontent-ng-c1520956623]{border-color:#e5eaf5;color:#86909c;background-color:#e5eaf5}a.disabled[_ngcontent-ng-c1520956623], button.disabled[_ngcontent-ng-c1520956623]{color:#86909c;background-color:#e5eaf5;cursor:default}a.search[_ngcontent-ng-c1520956623], button.search[_ngcontent-ng-c1520956623]{height:40px;border:none;padding:8px 16px}a.search[_ngcontent-ng-c1520956623]   .icon[_ngcontent-ng-c1520956623], button.search[_ngcontent-ng-c1520956623]   .icon[_ngcontent-ng-c1520956623]{display:block;width:24px;height:24px;background:url('data:image/svg+xml,<svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">%0A<path fill-rule="evenodd" clip-rule="evenodd" d="M10.6667 6.22222C10.6667 8.7081 8.63276 10.6667 6.22222 10.6667C3.73634 10.6667 1.77777 8.63277 1.77777 6.22222C1.77777 3.81168 3.73634 1.77778 6.22222 1.77778C8.70809 1.77778 10.6667 3.81168 10.6667 6.22222ZM11.3176 9.72354C12.0349 8.68742 12.4334 7.49191 12.4334 6.21669C12.4334 2.78954 9.64384 0 6.21669 0C2.78954 0 0 2.78954 0 6.21669C0 9.64384 2.78954 12.4334 6.21669 12.4334C7.49191 12.4334 8.76712 12.0349 9.72354 11.3176L14.3462 15.9402C14.4259 16.0199 14.5853 16.0199 14.665 15.9402L15.9402 14.665C16.0199 14.5853 16.0199 14.4259 15.9402 14.3462L11.3176 9.72354Z" fill="%23ffffff"/>%0A</svg>%0A') no-repeat center;background-size:100%}a.search.md[_ngcontent-ng-c1520956623], a.search.lg[_ngcontent-ng-c1520956623], button.search.md[_ngcontent-ng-c1520956623], button.search.lg[_ngcontent-ng-c1520956623]{height:48px;padding:12px 24px}a.search.disabled[_ngcontent-ng-c1520956623]   .icon[_ngcontent-ng-c1520956623], button.search.disabled[_ngcontent-ng-c1520956623]   .icon[_ngcontent-ng-c1520956623]{background-image:url('data:image/svg+xml,<svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">%0A<path d="M16.9763 14.5853C18.0523 13.0311 18.6501 11.2378 18.6501 9.32502C18.6501 4.18429 14.4658 0 9.32503 0C4.18431 0 0 4.18429 0 9.32502C0 14.4657 4.18431 18.6501 9.32503 18.6501C11.2379 18.6501 13.1507 18.0523 14.5853 16.9764L21.5193 23.9103C21.6389 24.0299 21.878 24.0299 21.9975 23.9103L23.9103 21.9975C24.0299 21.878 24.0299 21.6389 23.9103 21.5193L16.9763 14.5853ZM9.32503 2.15192C13.2702 2.15192 16.3786 5.37984 16.3786 9.20549C16.3786 13.1507 13.1507 16.2591 9.32503 16.2591C5.37983 16.2591 2.27148 13.0311 2.27148 9.20549C2.27148 5.37984 5.37983 2.15192 9.32503 2.15192Z" fill="%239DB3E1"/>%0A</svg>%0A')}a.dynamic[_ngcontent-ng-c1520956623], button.dynamic[_ngcontent-ng-c1520956623]{padding:15px;height:auto;white-space:unset;line-height:18px}a.loader[_ngcontent-ng-c1520956623], button.loader[_ngcontent-ng-c1520956623]{min-width:100px}a.inline[_ngcontent-ng-c1520956623], button.inline[_ngcontent-ng-c1520956623]{padding:0;background-color:transparent;color:#0d4cd3}a.inline[_ngcontent-ng-c1520956623]:active, a.inline.active[_ngcontent-ng-c1520956623], button.inline[_ngcontent-ng-c1520956623]:active, button.inline.active[_ngcontent-ng-c1520956623]{color:#1d5deb}a.inline[_ngcontent-ng-c1520956623]:focus, button.inline[_ngcontent-ng-c1520956623]:focus{color:#1d5deb}a[_ngcontent-ng-c1520956623]:focus-visible, button[_ngcontent-ng-c1520956623]:focus-visible{outline-offset:2px}@supports not (font: -apple-system-body){a[_ngcontent-ng-c1520956623]:focus-visible, button[_ngcontent-ng-c1520956623]:focus-visible{background:#fef0cc!important}a[_ngcontent-ng-c1520956623]:focus-visible, a[_ngcontent-ng-c1520956623]:focus-visible   *[_ngcontent-ng-c1520956623], button[_ngcontent-ng-c1520956623]:focus-visible, button[_ngcontent-ng-c1520956623]:focus-visible   *[_ngcontent-ng-c1520956623]{color:#0b1f33!important;font-family:Lato,Arial,sans-serif;font-weight:700;font-style:normal}a[_ngcontent-ng-c1520956623]:focus-visible   figure[_ngcontent-ng-c1520956623], button[_ngcontent-ng-c1520956623]:focus-visible   figure[_ngcontent-ng-c1520956623]{background-color:#0b1f33!important}}.small-paddings[_ngcontent-ng-c1520956623]   a[_ngcontent-ng-c1520956623], .small-paddings[_ngcontent-ng-c1520956623]   button[_ngcontent-ng-c1520956623]{padding-left:22px;padding-right:22px}button[_ngcontent-ng-c1520956623]::-moz-focus-inner{border:0}.button-container[_ngcontent-ng-c1520956623]{display:block}.button-container.wide[_ngcontent-ng-c1520956623]{width:100%}@media all and (min-width: 768px){.button-container[_ngcontent-ng-c1520956623]{display:inline-block}a[_ngcontent-ng-c1520956623], button[_ngcontent-ng-c1520956623]{width:auto}a.wide[_ngcontent-ng-c1520956623], button.wide[_ngcontent-ng-c1520956623]{width:100%}}@media all and (min-width: 1140px){a.font-13[_ngcontent-ng-c1520956623], button.font-13[_ngcontent-ng-c1520956623]{font-size:13px}.light[_ngcontent-ng-c1520956623]   button[_ngcontent-ng-c1520956623]:hover{background-color:#1d5deb2e}}</style><style>.menu-links[_ngcontent-ng-c3393734826]   .select-route[_ngcontent-ng-c3393734826]{padding:8px 8px 8px 16px;background-color:#fafcff;border-radius:8px 8px 0 0;cursor:pointer}.menu-links[_ngcontent-ng-c3393734826]   .select-route[_ngcontent-ng-c3393734826]   .icon[_ngcontent-ng-c3393734826]{display:inline-block}.menu-links[_ngcontent-ng-c3393734826]   .desktop[_ngcontent-ng-c3393734826]{position:relative}.menu-links[_ngcontent-ng-c3393734826]   .desktop[_ngcontent-ng-c3393734826]   .menu[_ngcontent-ng-c3393734826]   li[_ngcontent-ng-c3393734826]   button[_ngcontent-ng-c3393734826]{padding:8px 16px;color:#fff;border-radius:8px 8px 0 0;margin-right:4px}.menu-links[_ngcontent-ng-c3393734826]   .desktop[_ngcontent-ng-c3393734826]   .menu[_ngcontent-ng-c3393734826]   li[_ngcontent-ng-c3393734826]   button.has-child[_ngcontent-ng-c3393734826]{padding:8px 8px 8px 16px}.menu-links[_ngcontent-ng-c3393734826]   .desktop[_ngcontent-ng-c3393734826]   .menu[_ngcontent-ng-c3393734826]   li[_ngcontent-ng-c3393734826]   button.active[_ngcontent-ng-c3393734826]{background-color:#fafcff;color:#0b1f33;cursor:default}.menu-links[_ngcontent-ng-c3393734826]   .desktop[_ngcontent-ng-c3393734826]   .menu[_ngcontent-ng-c3393734826]   li[_ngcontent-ng-c3393734826]   button.active[_ngcontent-ng-c3393734826] + .sub-menu[_ngcontent-ng-c3393734826]{display:block;z-index:1}.menu-links[_ngcontent-ng-c3393734826]   .desktop[_ngcontent-ng-c3393734826]   .menu[_ngcontent-ng-c3393734826]   li[_ngcontent-ng-c3393734826]   button[_ngcontent-ng-c3393734826]:hover{background-color:#fafcff;color:#0b1f33}.menu-links[_ngcontent-ng-c3393734826]   .desktop[_ngcontent-ng-c3393734826]   .menu[_ngcontent-ng-c3393734826]   li[_ngcontent-ng-c3393734826]   button[_ngcontent-ng-c3393734826]:hover   i[_ngcontent-ng-c3393734826]{background-color:#0b1f33!important}.menu-links[_ngcontent-ng-c3393734826]   .desktop[_ngcontent-ng-c3393734826]   .menu[_ngcontent-ng-c3393734826]   li[_ngcontent-ng-c3393734826]   .sub-menu[_ngcontent-ng-c3393734826]{position:absolute;left:0;top:100%;padding:16px 0;background-color:#fafcff;width:100%;display:none}.menu-links[_ngcontent-ng-c3393734826]   .desktop[_ngcontent-ng-c3393734826]   .menu[_ngcontent-ng-c3393734826]   li[_ngcontent-ng-c3393734826]   .sub-menu[_ngcontent-ng-c3393734826]   a[_ngcontent-ng-c3393734826]{color:#1d5deb;padding:8px 16px;font-size:16px;line-height:24px;border-radius:8px;margin-right:4px}.menu-links[_ngcontent-ng-c3393734826]   .desktop[_ngcontent-ng-c3393734826]   .menu[_ngcontent-ng-c3393734826]   li[_ngcontent-ng-c3393734826]   .sub-menu[_ngcontent-ng-c3393734826]   a.submenu-active[_ngcontent-ng-c3393734826], .menu-links[_ngcontent-ng-c3393734826]   .desktop[_ngcontent-ng-c3393734826]   .menu[_ngcontent-ng-c3393734826]   li[_ngcontent-ng-c3393734826]   .sub-menu[_ngcontent-ng-c3393734826]   a[_ngcontent-ng-c3393734826]:hover{background-color:#edf2fe;color:#0b1f33}.menu-links[_ngcontent-ng-c3393734826]   .desktop[_ngcontent-ng-c3393734826]   .menu[_ngcontent-ng-c3393734826]   li[_ngcontent-ng-c3393734826]   .sub-menu.show-submenu[_ngcontent-ng-c3393734826]{display:block;z-index:2}</style><style>.footer[_ngcontent-ng-c3223871008]{background:var(--Granito-fresco, #EFF5F9);padding:64px 0;font-size:18px;line-height:24px}.footer[_ngcontent-ng-c3223871008]   a[_ngcontent-ng-c3223871008]{color:#66727f;font-size:18px;line-height:24px}.footer[_ngcontent-ng-c3223871008]   a[_ngcontent-ng-c3223871008]:hover{color:#0b1f33}.footer[_ngcontent-ng-c3223871008]   .bold[_ngcontent-ng-c3223871008]{font-weight:700}.footer[_ngcontent-ng-c3223871008]   .summer-night[_ngcontent-ng-c3223871008]{color:#0b1f33}@media all and (max-width: 1215px){.hide-md-d[_ngcontent-ng-c3223871008]{display:none}.grid-row-d[_ngcontent-ng-c3223871008]{grid-gap:24px}.support[_ngcontent-ng-c3223871008]{margin-top:0}}@media all and (min-width: 1216px){.grid-row-d[_ngcontent-ng-c3223871008]{row-gap:0}}</style><style>.separator[_ngcontent-ng-c2606504977]{border-top:1px solid #E1E1E1}</style><style>.panel-container.spoiler[_ngcontent-ng-c3270390417]   button.panel-header[_ngcontent-ng-c3270390417]:focus-visible, .panel-container.accordion[_ngcontent-ng-c3270390417]   button.panel-header[_ngcontent-ng-c3270390417]:focus-visible, .panel-container[_ngcontent-ng-c3270390417]   button[_ngcontent-ng-c3270390417]:not(.panel-header):focus-visible{outline:2px solid #9B3BE5;outline-offset:2px}.panel-container[_ngcontent-ng-c3270390417]{position:relative;-webkit-user-select:none;user-select:none}.panel-container[_ngcontent-ng-c3270390417]   .panel-header[_ngcontent-ng-c3270390417]{cursor:pointer}@supports not (font: -apple-system-body){.panel-container[_ngcontent-ng-c3270390417]   button[_ngcontent-ng-c3270390417]:not(.panel-header):focus-visible{background:#fef0cc!important}.panel-container[_ngcontent-ng-c3270390417]   button[_ngcontent-ng-c3270390417]:not(.panel-header):focus-visible, .panel-container[_ngcontent-ng-c3270390417]   button[_ngcontent-ng-c3270390417]:not(.panel-header):focus-visible   *[_ngcontent-ng-c3270390417]{color:#0b1f33!important;font-family:Lato,Arial,sans-serif;font-weight:700;font-style:normal}.panel-container[_ngcontent-ng-c3270390417]   button[_ngcontent-ng-c3270390417]:not(.panel-header):focus-visible   figure[_ngcontent-ng-c3270390417]{background-color:#0b1f33!important}}.panel-container.accordion[_ngcontent-ng-c3270390417]{background-color:#fff;border-radius:12px}.panel-container.accordion.box-shadow[_ngcontent-ng-c3270390417]{box-shadow:0 1px 4px #e3ebfc,0 6px 16px #e6ebf5cc}.panel-container.accordion[_ngcontent-ng-c3270390417]   button.panel-header[_ngcontent-ng-c3270390417]:focus-visible{border-radius:12px;outline-offset:0}@supports not (font: -apple-system-body){.panel-container.accordion[_ngcontent-ng-c3270390417]   button.panel-header[_ngcontent-ng-c3270390417]:focus-visible{background:#fef0cc!important}.panel-container.accordion[_ngcontent-ng-c3270390417]   button.panel-header[_ngcontent-ng-c3270390417]:focus-visible, .panel-container.accordion[_ngcontent-ng-c3270390417]   button.panel-header[_ngcontent-ng-c3270390417]:focus-visible   *[_ngcontent-ng-c3270390417]{color:#0b1f33!important;font-family:Lato,Arial,sans-serif;font-weight:700;font-style:normal}.panel-container.accordion[_ngcontent-ng-c3270390417]   button.panel-header[_ngcontent-ng-c3270390417]:focus-visible   figure[_ngcontent-ng-c3270390417]{background-color:#0b1f33!important}}.panel-container.accordion[_ngcontent-ng-c3270390417]   .panel-header[_ngcontent-ng-c3270390417]{padding:24px}.panel-container.accordion[_ngcontent-ng-c3270390417]   .panel-header[_ngcontent-ng-c3270390417]   .panel-title[_ngcontent-ng-c3270390417]{padding-right:16px}.panel-container.accordion[_ngcontent-ng-c3270390417]   .panel-header[_ngcontent-ng-c3270390417]   .panel-arrow[_ngcontent-ng-c3270390417]{width:24px;height:24px;background:#e4ecfd url('data:image/svg+xml,<svg viewBox="0 0 10 6" fill="none" xmlns="http://www.w3.org/2000/svg">%0A<path d="M0.246139 1.47381C-0.0820465 1.13666 -0.0820465 0.590022 0.246139 0.252867C0.574324 -0.0842891 1.10642 -0.0842891 1.4346 0.252867L5.59423 4.52619C5.92241 4.86334 5.92241 5.40998 5.59423 5.74713C5.26604 6.08429 4.73395 6.08429 4.40576 5.74713L0.246139 1.47381Z" fill="%230D4CD3"/>%0A<path d="M8.5654 0.252997C8.89358 -0.0841583 9.42568 -0.0841584 9.75386 0.252997C10.082 0.590153 10.082 1.13679 9.75386 1.47395L5.59423 5.74713C5.26604 6.08429 4.73395 6.08429 4.40576 5.74713C4.07758 5.40998 4.07759 4.86347 4.40577 4.52632L8.5654 0.252997Z" fill="%230D4CD3"/>%0A</svg>%0A') 50% no-repeat;border-radius:50%;background-size:10px 6px}.panel-container.accordion[_ngcontent-ng-c3270390417]   .panel-body[_ngcontent-ng-c3270390417]{padding:0 24px 24px}@media not screen and (hover: none) and (pointer: coarse){.panel-container.accordion.with-hover[_ngcontent-ng-c3270390417]:hover{background-color:#edf2fe;color:red}}.panel-container.accordion.disabled[_ngcontent-ng-c3270390417]{background-color:#e5eaf5}.panel-container.accordion.disabled[_ngcontent-ng-c3270390417]   .panel-header[_ngcontent-ng-c3270390417]{cursor:auto}.panel-container.accordion.disabled[_ngcontent-ng-c3270390417]   .panel-header[_ngcontent-ng-c3270390417]   .panel-arrow[_ngcontent-ng-c3270390417]{background:#d1d5df url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="10" height="6" viewBox="0 0 10 6" fill="none">%0A  <path d="M1.51725 0.50356C1.23826 0.22523 0.786656 0.225146 0.507568 0.503374C0.22745 0.782627 0.227312 1.23626 0.507261 1.51568L4.29356 5.29488C4.68393 5.68452 5.31607 5.68452 5.70644 5.29488L9.49274 1.51568C9.77269 1.23626 9.77255 0.782627 9.49243 0.503374C9.21334 0.225146 8.76174 0.22523 8.48275 0.50356L5 3.97813L1.51725 0.50356Z" fill="%2386909C"/>%0A</svg>%0A') 50% no-repeat}.panel-container.accordion.opened[_ngcontent-ng-c3270390417]{-webkit-user-select:auto;user-select:auto}.panel-container.accordion.opened[_ngcontent-ng-c3270390417]   .panel-header[_ngcontent-ng-c3270390417]{padding:24px 24px 16px}.panel-container.accordion.opened[_ngcontent-ng-c3270390417]   .panel-header.p-24[_ngcontent-ng-c3270390417]{padding:24px}.panel-container.spoiler[_ngcontent-ng-c3270390417]   button.panel-header[_ngcontent-ng-c3270390417]:focus-visible{border-radius:0;outline-offset:2px}@supports not (font: -apple-system-body){.panel-container.spoiler[_ngcontent-ng-c3270390417]   button.panel-header[_ngcontent-ng-c3270390417]:focus-visible{background:#fef0cc!important}.panel-container.spoiler[_ngcontent-ng-c3270390417]   button.panel-header[_ngcontent-ng-c3270390417]:focus-visible, .panel-container.spoiler[_ngcontent-ng-c3270390417]   button.panel-header[_ngcontent-ng-c3270390417]:focus-visible   *[_ngcontent-ng-c3270390417]{color:#0b1f33!important;font-family:Lato,Arial,sans-serif;font-weight:700;font-style:normal}.panel-container.spoiler[_ngcontent-ng-c3270390417]   button.panel-header[_ngcontent-ng-c3270390417]:focus-visible   figure[_ngcontent-ng-c3270390417]{background-color:#0b1f33!important}}.panel-container.spoiler[_ngcontent-ng-c3270390417]   .panel-header[_ngcontent-ng-c3270390417]   .panel-arrow[_ngcontent-ng-c3270390417]{width:10px;height:6px;background:url('data:image/svg+xml,<svg viewBox="0 0 10 6" fill="none" xmlns="http://www.w3.org/2000/svg">%0A<path d="M0.246139 1.47381C-0.0820465 1.13666 -0.0820465 0.590022 0.246139 0.252867C0.574324 -0.0842891 1.10642 -0.0842891 1.4346 0.252867L5.59423 4.52619C5.92241 4.86334 5.92241 5.40998 5.59423 5.74713C5.26604 6.08429 4.73395 6.08429 4.40576 5.74713L0.246139 1.47381Z" fill="%230D4CD3"/>%0A<path d="M8.5654 0.252997C8.89358 -0.0841583 9.42568 -0.0841584 9.75386 0.252997C10.082 0.590153 10.082 1.13679 9.75386 1.47395L5.59423 5.74713C5.26604 6.08429 4.73395 6.08429 4.40576 5.74713C4.07758 5.40998 4.07759 4.86347 4.40577 4.52632L8.5654 0.252997Z" fill="%230D4CD3"/>%0A</svg>%0A') 0 0 no-repeat;background-size:10px 6px;margin-top:8px}.panel-container.spoiler[_ngcontent-ng-c3270390417]   .panel-header[_ngcontent-ng-c3270390417]   .panel-title[_ngcontent-ng-c3270390417]{margin-left:14px}.panel-container.spoiler[_ngcontent-ng-c3270390417]   .panel-body[_ngcontent-ng-c3270390417]{padding-top:8px;padding-left:24px}.panel-container.opened[_ngcontent-ng-c3270390417]{-webkit-user-select:auto;user-select:auto}.panel-container.opened[_ngcontent-ng-c3270390417]   .panel-header[_ngcontent-ng-c3270390417]   .panel-arrow[_ngcontent-ng-c3270390417]{transform:rotate(180deg)}.panel-container.informer-panel[_ngcontent-ng-c3270390417]{overflow:visible}.panel-container.draft.accordion[_ngcontent-ng-c3270390417]   .panel-header[_ngcontent-ng-c3270390417]{padding:16px}.panel-container.draft.accordion[_ngcontent-ng-c3270390417]   .panel-header[_ngcontent-ng-c3270390417]   .panel-arrow[_ngcontent-ng-c3270390417]{width:24px;height:24px;background:url('data:image/svg+xml,<svg viewBox="0 0 10 6" fill="none" xmlns="http://www.w3.org/2000/svg">%0A<path d="M0.246139 1.47381C-0.0820465 1.13666 -0.0820465 0.590022 0.246139 0.252867C0.574324 -0.0842891 1.10642 -0.0842891 1.4346 0.252867L5.59423 4.52619C5.92241 4.86334 5.92241 5.40998 5.59423 5.74713C5.26604 6.08429 4.73395 6.08429 4.40576 5.74713L0.246139 1.47381Z" fill="%230D4CD3"/>%0A<path d="M8.5654 0.252997C8.89358 -0.0841583 9.42568 -0.0841584 9.75386 0.252997C10.082 0.590153 10.082 1.13679 9.75386 1.47395L5.59423 5.74713C5.26604 6.08429 4.73395 6.08429 4.40576 5.74713C4.07758 5.40998 4.07759 4.86347 4.40577 4.52632L8.5654 0.252997Z" fill="%230D4CD3"/>%0A</svg>%0A') 50% no-repeat;background-size:10px 6px}.panel-container.draft.accordion[_ngcontent-ng-c3270390417]   .panel-body[_ngcontent-ng-c3270390417]{padding:16px}.panel-container.draft.accordion.opened[_ngcontent-ng-c3270390417]   .panel-header[_ngcontent-ng-c3270390417]{padding:16px;border-bottom:1px solid #E4ECFD}@media all and (min-width: 768px){.panel-container.accordion.box-shadow[_ngcontent-ng-c3270390417]{box-shadow:0 1px 4px #e3ebfc,0 24px 48px #e6ebf566}}</style><style>.legend[_ngcontent-ng-c3932865644]   li[_ngcontent-ng-c3932865644]{padding-left:20px;position:relative}.legend[_ngcontent-ng-c3932865644]   li[_ngcontent-ng-c3932865644]:before{content:"";position:absolute;width:8px;height:8px;left:0;top:8px;border-radius:8px;background-color:#2dc36a}.legend[_ngcontent-ng-c3932865644]   li.dot-yellow[_ngcontent-ng-c3932865644]:before{background-color:#f8b200}.legend[_ngcontent-ng-c3932865644]   li.dot-red[_ngcontent-ng-c3932865644]:before{background-color:#ee3f58}.width-for-chart[_ngcontent-ng-c3932865644]{width:1120px}.block[_ngcontent-ng-c3932865644]{overflow-x:auto}</style></head>
+
+<body>
+    <div app-root="" class="app-root" _nghost-ng-c4241957400="" ng-version="17.3.12"><app-header _ngcontent-ng-c4241957400="" _nghost-ng-c1699881324=""><div _ngcontent-ng-c1699881324="" class="container-d grid-row-d header">
+    <div _ngcontent-ng-c1699881324="" class="col-d-2 col-d-lg-12">
+        <a _ngcontent-ng-c1699881324="" href="/">
+            <svg _ngcontent-ng-c1699881324="" width="124" height="22" viewBox="0 0 124 22" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <g _ngcontent-ng-c1699881324="" id="Logo">
+                    <path _ngcontent-ng-c1699881324="" id="Vector" d="M71.7498 16.3847H68.3078C68.1927 16.3847 68.109 16.273 68.1404 16.1613C68.7158 14.2027 69.3156 11.9857 69.7306 9.52792C70.1561 6.98627 70.3793 4.64363 70.4734 2.55235C70.4769 2.45809 70.5536 2.38477 70.6478 2.38477H80.8769C80.9733 2.38477 81.0514 2.46293 81.0514 2.55934V16.2102C81.0514 16.3066 80.9733 16.3847 80.8769 16.3847H77.5253C77.4288 16.3847 77.3507 16.3066 77.3507 16.2102V5.66657H73.9862C73.8625 7.22257 73.654 8.89451 73.3121 10.659C72.9146 12.7259 72.4438 14.6007 71.9137 16.266C71.8928 16.3359 71.823 16.3847 71.7498 16.3847Z" fill="#EE2F53"></path>
+                    <path _ngcontent-ng-c1699881324="" id="Vector_2" d="M0 2.55934C0 2.46293 0.0781548 2.38477 0.174564 2.38477H10.0567C10.1801 2.38477 10.2636 2.5119 10.2157 2.62682L8.9919 5.55996C8.95958 5.63743 8.88566 5.67268 8.81548 5.6657C8.80973 5.66628 8.8039 5.66657 8.798 5.66657H3.70075V16.2102C3.70075 16.3066 3.62259 16.3847 3.52618 16.3847H0.174564C0.0781548 16.3847 0 16.3066 0 16.2102V2.55934Z" fill="#0066B3"></path>
+                    <path _ngcontent-ng-c1699881324="" id="Vector_3" d="M99.3223 2.55934C99.3223 2.46293 99.4005 2.38477 99.4969 2.38477H109.379C109.502 2.38477 109.586 2.5119 109.538 2.62682L108.314 5.55996C108.282 5.63743 108.208 5.67268 108.138 5.6657C108.132 5.66628 108.126 5.66657 108.12 5.66657H103.023V16.2102C103.023 16.3066 102.945 16.3847 102.848 16.3847H99.4969C99.4005 16.3847 99.3223 16.3066 99.3223 16.2102V2.55934Z" fill="#EE2F53"></path>
+                    <path _ngcontent-ng-c1699881324="" id="Vector_4" d="M39.9967 2.38477C39.8756 2.38477 39.7914 2.50394 39.833 2.61645L44.9253 16.387C44.2067 17.8978 43.4084 19.488 42.4953 21.2606C42.4355 21.3766 42.5188 21.5169 42.6496 21.5169H46.2722C46.338 21.5169 46.3987 21.4792 46.4284 21.4206C49.109 15.9658 51.0816 11.1304 53.7785 2.61545C53.8153 2.50288 53.732 2.38477 53.6134 2.38477H50.2486C50.1705 2.38477 50.1015 2.43794 50.0802 2.51287C49.0418 6.15312 48.0845 9.00243 46.9748 11.7484L43.5539 2.49796C43.5288 2.42998 43.4634 2.38477 43.3903 2.38477H39.9967Z" fill="#EE2F53"></path>
+                    <path _ngcontent-ng-c1699881324="" id="Vector_5" d="M83.319 2.38477C83.1979 2.38477 83.1137 2.50394 83.1553 2.61645L88.2476 16.387C87.5291 17.8978 86.7307 19.488 85.8176 21.2606C85.7578 21.3766 85.8411 21.5169 85.9719 21.5169H89.5945C89.6603 21.5169 89.721 21.4792 89.7507 21.4206C92.4313 15.9658 94.4039 11.1304 97.1009 2.61545C97.1376 2.50288 97.0543 2.38477 96.9357 2.38477H93.5709C93.4928 2.38477 93.4238 2.43794 93.4025 2.51287C92.3641 6.15312 91.4068 9.00243 90.2971 11.7484L86.8762 2.49796C86.8511 2.42998 86.7857 2.38477 86.7126 2.38477H83.319Z" fill="#EE2F53"></path>
+                    <path _ngcontent-ng-c1699881324="" id="Vector_6" d="M65.5508 13.0804C65.5335 13.0355 65.4989 12.9976 65.4538 12.9769C65.4088 12.9562 65.3568 12.9562 65.3118 12.97C64.5081 13.2667 63.0011 13.5081 61.9514 13.5081C59.6545 13.5081 58.5597 12.8906 58.5597 9.38232C58.5597 6.57773 58.8958 5.2565 61.9514 5.2565C62.8175 5.2565 63.6212 5.38069 64.6432 5.67736C64.7263 5.70151 64.8164 5.66356 64.8545 5.58767C65.2356 4.87359 65.6963 4.00082 66.216 2.93141C66.2403 2.88312 66.2403 2.82792 66.2195 2.77963C66.1987 2.73133 66.1571 2.69339 66.1051 2.67614C64.761 2.24838 63.157 2 61.7123 2C56.9003 2 54.7559 4.25954 54.7559 9.33058C54.7559 14.4741 56.9003 16.7681 61.7123 16.7681C62.9179 16.7681 65.2945 16.5163 66.4412 16.0609C66.5313 16.023 66.5798 15.9195 66.5451 15.8298L65.5508 13.0804Z" fill="#EE2F53"></path>
+                    <path _ngcontent-ng-c1699881324="" id="Vector_7" d="M37.3946 13.0804C37.3772 13.0355 37.3426 12.9976 37.2976 12.9769C37.2525 12.9562 37.2006 12.9562 37.1555 12.97C36.3518 13.2667 34.8448 13.5081 33.7951 13.5081C31.4982 13.5081 30.4035 12.8906 30.4035 9.38232C30.4035 6.57773 30.7395 5.2565 33.7951 5.2565C34.6612 5.2565 35.4649 5.38069 36.4869 5.67736C36.57 5.70151 36.6601 5.66356 36.6982 5.58767C37.0793 4.87359 37.5401 4.00082 38.0597 2.93141C38.084 2.88312 38.084 2.82792 38.0632 2.77963C38.0424 2.73133 38.0008 2.69339 37.9489 2.67614C36.6047 2.24838 35.0007 2 33.556 2C28.744 2 26.5996 4.25954 26.5996 9.33058C26.5996 14.4741 28.744 16.7681 33.556 16.7681C34.7616 16.7681 37.1382 16.5163 38.2849 16.0609C38.375 16.023 38.4235 15.9195 38.3888 15.8298L37.3946 13.0804Z" fill="#0066B3"></path>
+                    <path _ngcontent-ng-c1699881324="" id="Vector_8" d="M17.5801 2C12.8757 2 11.0439 4.0549 11.0439 9.32997C11.0439 14.6853 12.8757 16.7681 17.5801 16.7681C22.3222 16.7681 24.1711 14.6853 24.1711 9.32997C24.1711 4.0549 22.3222 2 17.5801 2ZM17.5801 13.6945C15.4368 13.6945 14.7691 13.1014 14.7691 9.3823C14.7691 5.42251 15.4984 5.07014 17.5801 5.07014C19.7029 5.07014 20.4459 5.42251 20.4459 9.3823C20.4459 13.1014 19.7646 13.6945 17.5801 13.6945Z" fill="#0066B3"></path>
+                    <path _ngcontent-ng-c1699881324="" id="Vector_9" d="M123.41 2.38477H120.061C119.963 2.38477 119.886 2.46141 119.886 2.55896V13.1075C119.16 13.3095 118.435 13.407 117.618 13.407C115.587 13.407 114.998 12.8357 114.921 10.4529V2.55896C114.921 2.46141 114.844 2.38477 114.746 2.38477H111.397C111.299 2.38477 111.222 2.46141 111.222 2.55896V2.57986C111.222 2.57986 111.222 10.5191 111.226 10.5295C111.306 15.013 112.932 16.7688 116.948 16.7688C119.293 16.7688 121.91 16.1731 123.463 15.5809C123.536 15.5565 123.581 15.4868 123.581 15.4102V2.57986V2.55896C123.585 2.46141 123.508 2.38477 123.41 2.38477Z" fill="#EE2F53"></path>
+                </g>
+            </svg>
+        </a>
+    </div>
+</div>
+</app-header>
+
+<div _ngcontent-ng-c4241957400="" class="main-banner">
+  <div _ngcontent-ng-c4241957400="" class="container-d grid-row-d">
+    <div _ngcontent-ng-c4241957400="" class="col-d-2 col-d-lg-12 flex-container-d-md justify-between-d-md align-items-center-d-md">
+      <div _ngcontent-ng-c4241957400="" class="flex-0-d-md flex-order-last">
+        <div _ngcontent-ng-c4241957400="" class="banner text-center">
+          <img _ngcontent-ng-c4241957400="" src="/assets/svg/banner.svg">
+        </div>
+      </div>
+      <div _ngcontent-ng-c4241957400="" class="text-block">
+        <h1 _ngcontent-ng-c4241957400="" class="title-h1 mt-32">Портал уполномоченного федерального органа в сфере использования электронной подписи
+        </h1>
+        <p _ngcontent-ng-c4241957400="" class="mt-16 text-plain description">Портал предоставляет сервисы проверки электронной подписи (ЭП) и
+          машиночитаемой доверенности (МЧД), получения реестра аккредитованных удостоверяющих центров (АУЦ)
+          и&nbsp;корневых
+          сертификатов головного удостоверяющего центра (ГУЦ)</p>
+        <div _ngcontent-ng-c4241957400="" class="mt-32">
+          <lib-button _ngcontent-ng-c4241957400="" type="anchor" link="https://e-trust.gosuslugi.ru/app/scc/portal/api/v1/portal/ca/getxml" _nghost-ng-c1520956623=""><div _ngcontent-ng-c1520956623="" role="presentation" class="button-container">
+
+  
+      
+        <a _ngcontent-ng-c1520956623="" role="button" target="_self" href="https://e-trust.gosuslugi.ru/app/scc/portal/api/v1/portal/ca/getxml" tabindex="0" class="anchor">
+          
+  <span _ngcontent-ng-c1520956623="">Скачать TSL</span>
+<!---->
+        </a>
+      <!----><!----><!----><!----><!----><!---->
+</div>
+
+<!---->
+</lib-button>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div _ngcontent-ng-c4241957400="" class="container-d grid-row-d mt-32">
+    <div _ngcontent-ng-c4241957400="" class="col-d-2 col-d-lg-12">
+      <app-menu _ngcontent-ng-c4241957400="" _nghost-ng-c3393734826=""><div _ngcontent-ng-c3393734826="" class="menu-links">
+  <div _ngcontent-ng-c3393734826="" class="mobile flex-container align-items-center hidden-lg-d">
+    <span _ngcontent-ng-c3393734826="" class="text-plain color-white">
+      Категория:
+    </span>
+    <button _ngcontent-ng-c3393734826="" class="reset text-plain select-route flex-container ml-8">
+      Реестры
+      <i _ngcontent-ng-c3393734826="" lib-icon="" code="b15" group="text_symbols_menu_items" color="color-summer-night" class="ml-8 color-summer-night" style="mask-image: url(https://gu-st.ru/content/lib/icons/text_symbols_menu_items/b15.svg); -webkit-mask-image: url(https://gu-st.ru/content/lib/icons/text_symbols_menu_items/b15.svg);background-color: rgb(11, 31, 51);"></i>
+    </button>
+  </div>
+  <div _ngcontent-ng-c3393734826="" class="desktop color-white hidden-md-d">
+
+    <ul _ngcontent-ng-c3393734826="" class="menu flex-container">
+      
+      <li _ngcontent-ng-c3393734826="">
+        <button _ngcontent-ng-c3393734826="" class="reset flex-container link-plain has-child">
+          Проверка ЭП
+          
+            <i _ngcontent-ng-c3393734826="" lib-icon="" code="b15" group="text_symbols_menu_items" class="ml-8 color-white" style="mask-image: url(https://gu-st.ru/content/lib/icons/text_symbols_menu_items/b15.svg); -webkit-mask-image: url(https://gu-st.ru/content/lib/icons/text_symbols_menu_items/b15.svg);background-color: rgb(255, 255, 255);"></i>
+          <!----></button>
+        
+          <div _ngcontent-ng-c3393734826="" class="sub-menu">
+            <ul _ngcontent-ng-c3393734826="" class="flex-container">
+              
+              <li _ngcontent-ng-c3393734826="">
+                <a _ngcontent-ng-c3393734826="" class="flex-container" href="/check/sign">
+                  Проверка квалифицированной ЭП
+                </a>
+              </li>
+              
+              <li _ngcontent-ng-c3393734826="">
+                <a _ngcontent-ng-c3393734826="" class="flex-container" href="/check/sign-unep">
+                  Проверка УНЭП
+                </a>
+              </li>
+              
+              <li _ngcontent-ng-c3393734826="">
+                <a _ngcontent-ng-c3393734826="" class="flex-container" href="/check/cert">
+                  Проверка cертификата
+                </a>
+              </li>
+              <!----></ul>
+          </div>
+        <!----></li>
+      
+      <li _ngcontent-ng-c3393734826="">
+        <button _ngcontent-ng-c3393734826="" class="reset flex-container link-plain has-child">
+          Проверка МЧД
+          
+            <i _ngcontent-ng-c3393734826="" lib-icon="" code="b15" group="text_symbols_menu_items" class="ml-8 color-white" style="mask-image: url(https://gu-st.ru/content/lib/icons/text_symbols_menu_items/b15.svg); -webkit-mask-image: url(https://gu-st.ru/content/lib/icons/text_symbols_menu_items/b15.svg);background-color: rgb(255, 255, 255);"></i>
+          <!----></button>
+        
+          <div _ngcontent-ng-c3393734826="" class="sub-menu">
+            <ul _ngcontent-ng-c3393734826="" class="flex-container">
+              
+              <li _ngcontent-ng-c3393734826="">
+                <a _ngcontent-ng-c3393734826="" class="flex-container" href="/check-emchd/once">
+                  Проверка МЧД
+                </a>
+              </li>
+              
+              <li _ngcontent-ng-c3393734826="">
+                <a _ngcontent-ng-c3393734826="" class="flex-container" href="/check-emchd/cert">
+                  Проверка МЧД и&nbsp;сертификата&nbsp;представителя
+                </a>
+              </li>
+              
+              <li _ngcontent-ng-c3393734826="">
+                <a _ngcontent-ng-c3393734826="" class="flex-container" href="/check-emchd/sign">
+                  Проверка МЧД и&nbsp;ЭП&nbsp;представителя
+                </a>
+              </li>
+              <!----></ul>
+          </div>
+        <!----></li>
+      
+      <li _ngcontent-ng-c3393734826="">
+        <button _ngcontent-ng-c3393734826="" class="reset flex-container link-plain has-child active">
+          Реестры
+          
+            <i _ngcontent-ng-c3393734826="" lib-icon="" code="b15" group="text_symbols_menu_items" class="ml-8 color-summer-night" style="mask-image: url(https://gu-st.ru/content/lib/icons/text_symbols_menu_items/b15.svg); -webkit-mask-image: url(https://gu-st.ru/content/lib/icons/text_symbols_menu_items/b15.svg);background-color: rgb(11, 31, 51);"></i>
+          <!----></button>
+        
+          <div _ngcontent-ng-c3393734826="" class="sub-menu show-submenu">
+            <ul _ngcontent-ng-c3393734826="" class="flex-container">
+              
+              <li _ngcontent-ng-c3393734826="">
+                <a _ngcontent-ng-c3393734826="" class="flex-container submenu-active" href="/registry/accreditation">
+                  Аккредитованные УЦ
+                </a>
+              </li>
+              
+              <li _ngcontent-ng-c3393734826="">
+                <a _ngcontent-ng-c3393734826="" class="flex-container" href="/registry/main">
+                  Головной УЦ
+                </a>
+              </li>
+              
+              <li _ngcontent-ng-c3393734826="">
+                <a _ngcontent-ng-c3393734826="" class="flex-container" href="/registry/cert">
+                  Сертификаты УФО
+                </a>
+              </li>
+              
+              <li _ngcontent-ng-c3393734826="">
+                <a _ngcontent-ng-c3393734826="" class="flex-container" href="/registry/cert-auc">
+                  Сертификаты, переданные АУЦ
+                </a>
+              </li>
+              <!----></ul>
+          </div>
+        <!----></li>
+      
+      <li _ngcontent-ng-c3393734826="">
+        <button _ngcontent-ng-c3393734826="" class="reset flex-container link-plain">
+          Мониторинг АУЦ
+          <!----></button>
+        <!----></li>
+      <!----></ul>
+  </div>
+</div></app-menu>
+    </div>
+  </div>
+</div>
+
+<div _ngcontent-ng-c4241957400="" id="print-page" class="main-container mb-64 mt-48 mt-d-lg-72">
+  <div _ngcontent-ng-c4241957400="" class="container-d">
+    <router-outlet _ngcontent-ng-c4241957400=""></router-outlet><app-details _nghost-ng-c2606504977="">
+    
+        <h2 _ngcontent-ng-c2606504977="" class="title-h2 mb-24 mt-8">Акционерное общество «Производственная фирма «СКБ Контур»</h2>
+        <div _ngcontent-ng-c2606504977="" class="block mb-32">
+            <h3 _ngcontent-ng-c2606504977="" class="title-h3 mb-24">Общие сведения</h3>
+            <div _ngcontent-ng-c2606504977="" class="grid-row-d">
+                <div _ngcontent-ng-c2606504977="" class="col-d-2 col-d-lg-3">
+                    <p _ngcontent-ng-c2606504977="" class="small-text color-interlineare mb-4">Статус аккредитации</p>
+                    
+                        <p _ngcontent-ng-c2606504977="" class="text-plain">с 07.08.2012 <span _ngcontent-ng-c2606504977="">Действует</span></p>
+                    <!----></div>
+                <div _ngcontent-ng-c2606504977="" class="col-d-2 col-d-lg-3">
+                    <p _ngcontent-ng-c2606504977="" class="small-text color-interlineare mb-4">ИНН</p>
+                    <p _ngcontent-ng-c2606504977="" class="text-plain">6663003127</p>
+                </div>
+                <div _ngcontent-ng-c2606504977="" class="col-d-2 col-d-lg-3">
+                    <p _ngcontent-ng-c2606504977="" class="small-text color-interlineare mb-4">ОГРН</p>
+                    <p _ngcontent-ng-c2606504977="" class="text-plain">1026605606620</p>
+                </div>
+            </div>
+
+            <div _ngcontent-ng-c2606504977="" class="separator mt-24 mb-24"></div>
+
+            <div _ngcontent-ng-c2606504977="" class="grid-row-d">
+                <div _ngcontent-ng-c2606504977="" class="col-d-2 col-d-lg-3">
+                    <p _ngcontent-ng-c2606504977="" class="small-text color-interlineare mb-4">Эл. почта</p>
+                    <p _ngcontent-ng-c2606504977="" class="text-plain">ca@skbkontur.ru</p>
+                </div>
+                <div _ngcontent-ng-c2606504977="" class="col-d-2 col-d-lg-3">
+                    <p _ngcontent-ng-c2606504977="" class="small-text color-interlineare mb-4">Web-сайт УЦ</p>
+                    <p _ngcontent-ng-c2606504977="" class="text-plain word-break">
+                        <a _ngcontent-ng-c2606504977="" target="_blank" class="link-plain" href="http://ca.kontur.ru">http://ca.kontur.ru</a>
+                    </p>
+                </div>
+                <div _ngcontent-ng-c2606504977="" class="col-d-2 col-d-lg-6">
+                    <p _ngcontent-ng-c2606504977="" class="small-text color-interlineare mb-4">Адрес</p>
+                    
+                        <p _ngcontent-ng-c2606504977="" class="text-plain">Екатеринбург, улица Народной воли, строение 19А</p>
+                    <!----></div>
+            </div>
+        </div>
+
+        
+            <div _ngcontent-ng-c2606504977="" class="block">
+                <app-chart _ngcontent-ng-c2606504977="" _nghost-ng-c3932865644=""><h4 _ngcontent-ng-c3932865644="" class="title-h4 mb-24">Доступность (Количество проверок)</h4>
+<div _ngcontent-ng-c3932865644="" class="block graf-bg mb-24">
+    <div _ngcontent-ng-c3932865644="" class="width-for-chart"></div>
+    <div _ngcontent-ng-c3932865644="" class="chart" style="width: 1120px; height: 168px;">
+        <canvas _ngcontent-ng-c3932865644="" id="myCanvas" width="1120" height="168" style="display: block; box-sizing: border-box; height: 168px; width: 1120px;"></canvas>
+    </div>
+</div>
+
+<ul _ngcontent-ng-c3932865644="" class="legend">
+    <li _ngcontent-ng-c3932865644="" class="text-plain color-interlineare mb-16">Выявлено, что все CRL доступны и корректны</li>
+    <li _ngcontent-ng-c3932865644="" class="text-plain color-interlineare mb-16 dot-yellow">Выявлено наличие сертификатов, по которым не все CRL
+        доступны или корректны</li>
+    <li _ngcontent-ng-c3932865644="" class="text-plain color-interlineare dot-red">Выявлено, что не по каждому сертификату АУЦ доступен хотя бы один
+        CRL</li>
+</ul></app-chart>
+            </div>
+        <!---->
+            
+                <div _ngcontent-ng-c2606504977="" class="mt-32">
+                    <lib-expansion-panel _ngcontent-ng-c2606504977="" _nghost-ng-c3270390417=""><div _ngcontent-ng-c3270390417="" class="panel-container accordion box-shadow">
+  <button _ngcontent-ng-c3270390417="" role="button" class="panel-header flex-container reset text-left width-full" id="header-22a7494064e8b8" aria-controls="panel-22a7494064e8b8" aria-expanded="false">
+    <div _ngcontent-ng-c3270390417="" class="panel-title flex-1">
+      
+        
+          <span _ngcontent-ng-c3270390417="" class="title-h5">АО "ПФ "СКБ Контур"</span>
+        <!----><!----><!----><!---->
+    </div>
+    <span _ngcontent-ng-c3270390417="" class="panel-arrow flex-0"></span>
+  </button>
+  <div _ngcontent-ng-c3270390417="" role="region" class="panel-body text-plain" hidden="" id="panel-22a7494064e8b8" aria-labelledby="header-22a7494064e8b8">
+      
+                        <div _ngcontent-ng-c2606504977="">
+                            <p _ngcontent-ng-c2606504977="" class="small-text color-interlineare mb-4">Класс средств ЭП</p>
+                            <p _ngcontent-ng-c2606504977="" class="text-plain mb-16">КС2</p>
+
+                            <p _ngcontent-ng-c2606504977="" class="small-text color-interlineare mb-4">Средства УЦ</p>
+                            <p _ngcontent-ng-c2606504977="" class="text-plain mb-16">КриптоПро УЦ 2.0</p>
+
+                            <p _ngcontent-ng-c2606504977="" class="small-text color-interlineare mb-4">Адрес</p>
+                            <p _ngcontent-ng-c2606504977="" class="text-plain">Екатеринбург, Малопрудная ул., 5</p>
+                        </div>
+
+                        
+                            <div _ngcontent-ng-c2606504977="" class="block tagline-bg mt-24">
+                                <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-8">Идентификатор ключа</h5>
+                                <p _ngcontent-ng-c2606504977="" class="text-plain word-break">F6B4D888FE09E7D15CBB0E800AC77038EAC6340A</p>
+                            </div>
+
+                            <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-24 mt-24">Сертификаты ключа проверки ЭП</h5>
+
+                            
+                                <div _ngcontent-ng-c2606504977="" class="block tagline-bg mt-24">
+                                    <h4 _ngcontent-ng-c2606504977="" class="title-h4 mb-24">Сертификат 1</h4>
+
+                                    <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-8">Кому выдан</h5>
+                                    <p _ngcontent-ng-c2606504977="" class="text-plain mb-24">CN=АО "ПФ "СКБ Контур", O=АО "ПФ "СКБ Контур", OU=Удостоверяющий центр, STREET=Пр. Космонавтов д. 56, L=Екатеринбург, S=66 Свердловская область, C=RU, ИНН=006663003127, ОГРН=1026605606620, E=ca@skbkontur.ru</p>
+
+                                    <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-8">Кем выдан</h5>
+                                    <p _ngcontent-ng-c2606504977="" class="text-plain mb-24">CN=Головной удостоверяющий центр, ИНН=007710474375, ОГРН=1047702026701, O=Минкомсвязь России, STREET=125375 г. Москва, ул. Тверская, д. 7, L=Москва, S=77 г. Москва, C=RU, E=dit@minsvyaz.ru</p>
+
+                                    <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-8">Серийный номер</h5>
+                                    <p _ngcontent-ng-c2606504977="" class="text-plain mb-24">00D68E5FD9000000000329</p>
+
+                                    <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-8">Действует</h5>
+                                    <p _ngcontent-ng-c2606504977="" class="text-plain mb-24">с 17.10.2018 по 17.10.2026</p>
+
+                                    <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-8">Отпечаток</h5>
+                                    <p _ngcontent-ng-c2606504977="" class="text-plain word-break"><a _ngcontent-ng-c2606504977="" class="link-plain" href="/app/scc/portal/api/v1/portal/ca/download/A2BD7528E6C9467947E6C5F0E984109FD5EE0F71">A2BD7528E6C9467947E6C5F0E984109FD5EE0F71</a></p>
+                                </div>
+                            <!---->
+                                <p _ngcontent-ng-c2606504977="" class="small-text color-interlineare mt-24">Адреса публикации списков аннулированных сертификатов</p>
+                                
+                                    <p _ngcontent-ng-c2606504977="" class="mt-4 word-break"><a _ngcontent-ng-c2606504977="" class="link-plain word-break" href="http://cdp2.skbkontur.ru/cdp/kontur-q-2018.crl">http://cdp2.skbkontur.ru/cdp/kontur-q-2018.crl</a></p>
+                                
+                                    <p _ngcontent-ng-c2606504977="" class="mt-4 word-break"><a _ngcontent-ng-c2606504977="" class="link-plain word-break" href="http://cdp.skbkontur.ru/cdp/kontur-q-2018.crl">http://cdp.skbkontur.ru/cdp/kontur-q-2018.crl</a></p>
+                                <!----><!----><!---->
+  </div>
+</div>
+</lib-expansion-panel>
+                </div>
+            
+                <div _ngcontent-ng-c2606504977="" class="mt-32">
+                    <lib-expansion-panel _ngcontent-ng-c2606504977="" _nghost-ng-c3270390417=""><div _ngcontent-ng-c3270390417="" class="panel-container accordion box-shadow">
+  <button _ngcontent-ng-c3270390417="" role="button" class="panel-header flex-container reset text-left width-full" id="header-6e61304c90d29" aria-controls="panel-6e61304c90d29" aria-expanded="false">
+    <div _ngcontent-ng-c3270390417="" class="panel-title flex-1">
+      
+        
+          <span _ngcontent-ng-c3270390417="" class="title-h5">АО "ПФ "СКБ Контур"</span>
+        <!----><!----><!----><!---->
+    </div>
+    <span _ngcontent-ng-c3270390417="" class="panel-arrow flex-0"></span>
+  </button>
+  <div _ngcontent-ng-c3270390417="" role="region" class="panel-body text-plain" hidden="" id="panel-6e61304c90d29" aria-labelledby="header-6e61304c90d29">
+      
+                        <div _ngcontent-ng-c2606504977="">
+                            <p _ngcontent-ng-c2606504977="" class="small-text color-interlineare mb-4">Класс средств ЭП</p>
+                            <p _ngcontent-ng-c2606504977="" class="text-plain mb-16">КС2</p>
+
+                            <p _ngcontent-ng-c2606504977="" class="small-text color-interlineare mb-4">Средства УЦ</p>
+                            <p _ngcontent-ng-c2606504977="" class="text-plain mb-16">КриптоПро УЦ 2.0</p>
+
+                            <p _ngcontent-ng-c2606504977="" class="small-text color-interlineare mb-4">Адрес</p>
+                            <p _ngcontent-ng-c2606504977="" class="text-plain">Екатеринбург, Малопрудная ул., 5</p>
+                        </div>
+
+                        
+                            <div _ngcontent-ng-c2606504977="" class="block tagline-bg mt-24">
+                                <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-8">Идентификатор ключа</h5>
+                                <p _ngcontent-ng-c2606504977="" class="text-plain word-break">E4F36975850B692BA1F26521B583079F59D2A639</p>
+                            </div>
+
+                            <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-24 mt-24">Сертификаты ключа проверки ЭП</h5>
+
+                            
+                                <div _ngcontent-ng-c2606504977="" class="block tagline-bg mt-24">
+                                    <h4 _ngcontent-ng-c2606504977="" class="title-h4 mb-24">Сертификат 1</h4>
+
+                                    <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-8">Кому выдан</h5>
+                                    <p _ngcontent-ng-c2606504977="" class="text-plain mb-24">CN=АО "ПФ "СКБ Контур", O=АО "ПФ "СКБ Контур", OU=Удостоверяющий центр, STREET=улица Народной воли, строение 19А, L=Екатеринбург, ST=66 Свердловская область, C=RU, ИННЮЛ=6663003127, ОГРН=1026605606620, E=ca@skbkontur.ru</p>
+
+                                    <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-8">Кем выдан</h5>
+                                    <p _ngcontent-ng-c2606504977="" class="text-plain mb-24">CN=Минцифры России, ИННЮЛ=7710474375, ОГРН=1047702026701, O=Минцифры России, STREET=Пресненская набережная, дом 10, строение 2, L=г. Москва, ST=77 Москва, C=RU, E=dit@digital.gov.ru</p>
+
+                                    <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-8">Серийный номер</h5>
+                                    <p _ngcontent-ng-c2606504977="" class="text-plain mb-24">00BB4E9B0A000000000B35</p>
+
+                                    <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-8">Действует</h5>
+                                    <p _ngcontent-ng-c2606504977="" class="text-plain mb-24">с 03.07.2025 по 03.07.2039</p>
+
+                                    <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-8">Отпечаток</h5>
+                                    <p _ngcontent-ng-c2606504977="" class="text-plain word-break"><a _ngcontent-ng-c2606504977="" class="link-plain" href="/app/scc/portal/api/v1/portal/ca/download/AE6A6E2B96815A832538BF72086E02C22594C30D">AE6A6E2B96815A832538BF72086E02C22594C30D</a></p>
+                                </div>
+                            <!---->
+                                <p _ngcontent-ng-c2606504977="" class="small-text color-interlineare mt-24">Адреса публикации списков аннулированных сертификатов</p>
+                                
+                                    <p _ngcontent-ng-c2606504977="" class="mt-4 word-break"><a _ngcontent-ng-c2606504977="" class="link-plain word-break" href="http://cdp2.skbkontur.ru/cdp/kontur-q-2025.crl">http://cdp2.skbkontur.ru/cdp/kontur-q-2025.crl</a></p>
+                                
+                                    <p _ngcontent-ng-c2606504977="" class="mt-4 word-break"><a _ngcontent-ng-c2606504977="" class="link-plain word-break" href="http://cdp.skbkontur.ru/cdp/kontur-q-2025.crl">http://cdp.skbkontur.ru/cdp/kontur-q-2025.crl</a></p>
+                                <!----><!---->
+                            <div _ngcontent-ng-c2606504977="" class="block tagline-bg mt-24">
+                                <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-8">Идентификатор ключа</h5>
+                                <p _ngcontent-ng-c2606504977="" class="text-plain word-break">8070CF3E2EE479B3448877490E554716F0C3ADD6</p>
+                            </div>
+
+                            <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-24 mt-24">Сертификаты ключа проверки ЭП</h5>
+
+                            
+                                <div _ngcontent-ng-c2606504977="" class="block tagline-bg mt-24">
+                                    <h4 _ngcontent-ng-c2606504977="" class="title-h4 mb-24">Сертификат 1</h4>
+
+                                    <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-8">Кому выдан</h5>
+                                    <p _ngcontent-ng-c2606504977="" class="text-plain mb-24">CN=АО "ПФ "СКБ Контур", O=АО "ПФ "СКБ Контур", OU=Удостоверяющий центр, STREET=Пр. Космонавтов д. 56, L=Екатеринбург, S=66 Свердловская область, C=RU, ИНН=006663003127, ОГРН=1026605606620, E=ca@skbkontur.ru</p>
+
+                                    <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-8">Кем выдан</h5>
+                                    <p _ngcontent-ng-c2606504977="" class="text-plain mb-24">CN=Головной удостоверяющий центр, ИНН=007710474375, ОГРН=1047702026701, O=Минкомсвязь России, STREET=125375 г. Москва, ул. Тверская, д. 7, L=Москва, S=77 г. Москва, C=RU, E=dit@minsvyaz.ru</p>
+
+                                    <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-8">Серийный номер</h5>
+                                    <p _ngcontent-ng-c2606504977="" class="text-plain mb-24">00ED73CCAE00000000017A</p>
+
+                                    <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-8">Действует</h5>
+                                    <p _ngcontent-ng-c2606504977="" class="text-plain mb-24">с 13.09.2017 по 13.09.2026</p>
+
+                                    <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-8">Отпечаток</h5>
+                                    <p _ngcontent-ng-c2606504977="" class="text-plain word-break"><a _ngcontent-ng-c2606504977="" class="link-plain" href="/app/scc/portal/api/v1/portal/ca/download/AD7758D649BE895DD179D9A9DE255AD60BD51A4D">AD7758D649BE895DD179D9A9DE255AD60BD51A4D</a></p>
+                                </div>
+                            <!---->
+                                <p _ngcontent-ng-c2606504977="" class="small-text color-interlineare mt-24">Адреса публикации списков аннулированных сертификатов</p>
+                                
+                                    <p _ngcontent-ng-c2606504977="" class="mt-4 word-break"><a _ngcontent-ng-c2606504977="" class="link-plain word-break" href="http://cdp2.skbkontur.ru/cdp/kontur-q-2017.crl">http://cdp2.skbkontur.ru/cdp/kontur-q-2017.crl</a></p>
+                                
+                                    <p _ngcontent-ng-c2606504977="" class="mt-4 word-break"><a _ngcontent-ng-c2606504977="" class="link-plain word-break" href="http://cdp.skbkontur.ru/cdp/kontur-q-2017.crl">http://cdp.skbkontur.ru/cdp/kontur-q-2017.crl</a></p>
+                                <!----><!---->
+                            <div _ngcontent-ng-c2606504977="" class="block tagline-bg mt-24">
+                                <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-8">Идентификатор ключа</h5>
+                                <p _ngcontent-ng-c2606504977="" class="text-plain word-break">398A1EDDB083FB9A7CB81A638558F31CC1A7A467</p>
+                            </div>
+
+                            <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-24 mt-24">Сертификаты ключа проверки ЭП</h5>
+
+                            
+                                <div _ngcontent-ng-c2606504977="" class="block tagline-bg mt-24">
+                                    <h4 _ngcontent-ng-c2606504977="" class="title-h4 mb-24">Сертификат 1</h4>
+
+                                    <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-8">Кому выдан</h5>
+                                    <p _ngcontent-ng-c2606504977="" class="text-plain mb-24">CN=АО "ПФ "СКБ Контур", O=АО "ПФ "СКБ Контур", OU=Удостоверяющий центр, STREET=улица Народной воли, строение 19А, L=Екатеринбург, ST=66 Свердловская область, C=RU, ОГРН=1026605606620, E=ca@skbkontur.ru, ИННЮЛ=6663003127</p>
+
+                                    <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-8">Кем выдан</h5>
+                                    <p _ngcontent-ng-c2606504977="" class="text-plain mb-24">CN=Минцифры России, ИННЮЛ=7710474375, ОГРН=1047702026701, O=Минцифры России, STREET=Пресненская набережная, дом 10, строение 2, L=г. Москва, ST=77 Москва, C=RU, E=dit@digital.gov.ru</p>
+
+                                    <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-8">Серийный номер</h5>
+                                    <p _ngcontent-ng-c2606504977="" class="text-plain mb-24">00884837E90000000008F7</p>
+
+                                    <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-8">Действует</h5>
+                                    <p _ngcontent-ng-c2606504977="" class="text-plain mb-24">с 23.01.2024 по 23.01.2039</p>
+
+                                    <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-8">Отпечаток</h5>
+                                    <p _ngcontent-ng-c2606504977="" class="text-plain word-break"><a _ngcontent-ng-c2606504977="" class="link-plain" href="/app/scc/portal/api/v1/portal/ca/download/1B2F8D6BECA768F9A57393B534C8C225FA6E644F">1B2F8D6BECA768F9A57393B534C8C225FA6E644F</a></p>
+                                </div>
+                            <!---->
+                                <p _ngcontent-ng-c2606504977="" class="small-text color-interlineare mt-24">Адреса публикации списков аннулированных сертификатов</p>
+                                
+                                    <p _ngcontent-ng-c2606504977="" class="mt-4 word-break"><a _ngcontent-ng-c2606504977="" class="link-plain word-break" href="http://cdp.skbkontur.ru/cdp/skbkontur-q-2024.crl">http://cdp.skbkontur.ru/cdp/skbkontur-q-2024.crl</a></p>
+                                
+                                    <p _ngcontent-ng-c2606504977="" class="mt-4 word-break"><a _ngcontent-ng-c2606504977="" class="link-plain word-break" href="http://cdp2.skbkontur.ru/cdp/skbkontur-q-2024.crl">http://cdp2.skbkontur.ru/cdp/skbkontur-q-2024.crl</a></p>
+                                <!----><!---->
+                            <div _ngcontent-ng-c2606504977="" class="block tagline-bg mt-24">
+                                <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-8">Идентификатор ключа</h5>
+                                <p _ngcontent-ng-c2606504977="" class="text-plain word-break">CF9B5C7E0DA7ED8AD32B48734A2FB4DB995E7162</p>
+                            </div>
+
+                            <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-24 mt-24">Сертификаты ключа проверки ЭП</h5>
+
+                            
+                                <div _ngcontent-ng-c2606504977="" class="block tagline-bg mt-24">
+                                    <h4 _ngcontent-ng-c2606504977="" class="title-h4 mb-24">Сертификат 1</h4>
+
+                                    <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-8">Кому выдан</h5>
+                                    <p _ngcontent-ng-c2606504977="" class="text-plain mb-24">CN=АО "ПФ "СКБ Контур", O=АО "ПФ "СКБ Контур", OU=Удостоверяющий центр, STREET=улица Народной воли, строение 19А, L=Екатеринбург, ST=66 Свердловская область, C=RU, ОГРН=1026605606620, E=ca@skbkontur.ru, ИННЮЛ=6663003127</p>
+
+                                    <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-8">Кем выдан</h5>
+                                    <p _ngcontent-ng-c2606504977="" class="text-plain mb-24">CN=Минцифры России, ИННЮЛ=7710474375, ОГРН=1047702026701, O=Минцифры России, STREET=Пресненская набережная, дом 10, строение 2, L=г. Москва, ST=77 Москва, C=RU, E=dit@digital.gov.ru</p>
+
+                                    <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-8">Серийный номер</h5>
+                                    <p _ngcontent-ng-c2606504977="" class="text-plain mb-24">346527C30000000006D3</p>
+
+                                    <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-8">Действует</h5>
+                                    <p _ngcontent-ng-c2606504977="" class="text-plain mb-24">с 31.10.2022 по 31.10.2037</p>
+
+                                    <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-8">Отпечаток</h5>
+                                    <p _ngcontent-ng-c2606504977="" class="text-plain word-break"><a _ngcontent-ng-c2606504977="" class="link-plain" href="/app/scc/portal/api/v1/portal/ca/download/F64A1515BECB1C9AB5F2EA065112E3FAC3C851A0">F64A1515BECB1C9AB5F2EA065112E3FAC3C851A0</a></p>
+                                </div>
+                            <!---->
+                                <p _ngcontent-ng-c2606504977="" class="small-text color-interlineare mt-24">Адреса публикации списков аннулированных сертификатов</p>
+                                
+                                    <p _ngcontent-ng-c2606504977="" class="mt-4 word-break"><a _ngcontent-ng-c2606504977="" class="link-plain word-break" href="http://cdp.skbkontur.ru/cdp/skbkontur-q-2022.crl">http://cdp.skbkontur.ru/cdp/skbkontur-q-2022.crl</a></p>
+                                
+                                    <p _ngcontent-ng-c2606504977="" class="mt-4 word-break"><a _ngcontent-ng-c2606504977="" class="link-plain word-break" href="http://cdp2.skbkontur.ru/cdp/skbkontur-q-2022.crl">http://cdp2.skbkontur.ru/cdp/skbkontur-q-2022.crl</a></p>
+                                <!----><!---->
+                            <div _ngcontent-ng-c2606504977="" class="block tagline-bg mt-24">
+                                <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-8">Идентификатор ключа</h5>
+                                <p _ngcontent-ng-c2606504977="" class="text-plain word-break">D5324F8AC6D3048722D20A673CAF237F2A52D916</p>
+                            </div>
+
+                            <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-24 mt-24">Сертификаты ключа проверки ЭП</h5>
+
+                            
+                                <div _ngcontent-ng-c2606504977="" class="block tagline-bg mt-24">
+                                    <h4 _ngcontent-ng-c2606504977="" class="title-h4 mb-24">Сертификат 1</h4>
+
+                                    <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-8">Кому выдан</h5>
+                                    <p _ngcontent-ng-c2606504977="" class="text-plain mb-24">CN=АО "ПФ "СКБ Контур", O=АО "ПФ "СКБ Контур", OU=Удостоверяющий центр, STREET=улица Народной воли, строение 19А, L=Екатеринбург, ST=66 Свердловская область, C=RU, ОГРН=1026605606620, E=ca@skbkontur.ru, ИННЮЛ=6663003127</p>
+
+                                    <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-8">Кем выдан</h5>
+                                    <p _ngcontent-ng-c2606504977="" class="text-plain mb-24">CN=Минцифры России, ИННЮЛ=7710474375, ОГРН=1047702026701, O=Минцифры России, STREET=Пресненская набережная, дом 10, строение 2, L=г. Москва, ST=77 Москва, C=RU, E=dit@digital.gov.ru</p>
+
+                                    <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-8">Серийный номер</h5>
+                                    <p _ngcontent-ng-c2606504977="" class="text-plain mb-24">00E7B45D64000000000AD0</p>
+
+                                    <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-8">Действует</h5>
+                                    <p _ngcontent-ng-c2606504977="" class="text-plain mb-24">с 25.03.2025 по 25.03.2039</p>
+
+                                    <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-8">Отпечаток</h5>
+                                    <p _ngcontent-ng-c2606504977="" class="text-plain word-break"><a _ngcontent-ng-c2606504977="" class="link-plain" href="/app/scc/portal/api/v1/portal/ca/download/5563F210B130B5DBA670E1E9242194AAD78CECA1">5563F210B130B5DBA670E1E9242194AAD78CECA1</a></p>
+                                </div>
+                            <!---->
+                                <p _ngcontent-ng-c2606504977="" class="small-text color-interlineare mt-24">Адреса публикации списков аннулированных сертификатов</p>
+                                
+                                    <p _ngcontent-ng-c2606504977="" class="mt-4 word-break"><a _ngcontent-ng-c2606504977="" class="link-plain word-break" href="http://cdp.skbkontur.ru/cdp/skbkontur-q-2025.crl">http://cdp.skbkontur.ru/cdp/skbkontur-q-2025.crl</a></p>
+                                
+                                    <p _ngcontent-ng-c2606504977="" class="mt-4 word-break"><a _ngcontent-ng-c2606504977="" class="link-plain word-break" href="http://cdp2.skbkontur.ru/cdp/skbkontur-q-2025.crl">http://cdp2.skbkontur.ru/cdp/skbkontur-q-2025.crl</a></p>
+                                <!----><!----><!---->
+  </div>
+</div>
+</lib-expansion-panel>
+                </div>
+            
+                <div _ngcontent-ng-c2606504977="" class="mt-32">
+                    <lib-expansion-panel _ngcontent-ng-c2606504977="" _nghost-ng-c3270390417=""><div _ngcontent-ng-c3270390417="" class="panel-container accordion box-shadow">
+  <button _ngcontent-ng-c3270390417="" role="button" class="panel-header flex-container reset text-left width-full" id="header-abc7ddedea07c8" aria-controls="panel-abc7ddedea07c8" aria-expanded="false">
+    <div _ngcontent-ng-c3270390417="" class="panel-title flex-1">
+      
+        
+          <span _ngcontent-ng-c3270390417="" class="title-h5">АО "ПФ "СКБ Контур"</span>
+        <!----><!----><!----><!---->
+    </div>
+    <span _ngcontent-ng-c3270390417="" class="panel-arrow flex-0"></span>
+  </button>
+  <div _ngcontent-ng-c3270390417="" role="region" class="panel-body text-plain" hidden="" id="panel-abc7ddedea07c8" aria-labelledby="header-abc7ddedea07c8">
+      
+                        <div _ngcontent-ng-c2606504977="">
+                            <p _ngcontent-ng-c2606504977="" class="small-text color-interlineare mb-4">Класс средств ЭП</p>
+                            <p _ngcontent-ng-c2606504977="" class="text-plain mb-16">КС3</p>
+
+                            <p _ngcontent-ng-c2606504977="" class="small-text color-interlineare mb-4">Средства УЦ</p>
+                            <p _ngcontent-ng-c2606504977="" class="text-plain mb-16">КриптоПро УЦ 2.0</p>
+
+                            <p _ngcontent-ng-c2606504977="" class="small-text color-interlineare mb-4">Адрес</p>
+                            <p _ngcontent-ng-c2606504977="" class="text-plain">Екатеринбург, ул. Малопрудная, 5</p>
+                        </div>
+
+                        
+                            <div _ngcontent-ng-c2606504977="" class="block tagline-bg mt-24">
+                                <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-8">Идентификатор ключа</h5>
+                                <p _ngcontent-ng-c2606504977="" class="text-plain word-break">4084D7097C1D62D387532FBB62071579DD5E988E</p>
+                            </div>
+
+                            <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-24 mt-24">Сертификаты ключа проверки ЭП</h5>
+
+                            
+                                <div _ngcontent-ng-c2606504977="" class="block tagline-bg mt-24">
+                                    <h4 _ngcontent-ng-c2606504977="" class="title-h4 mb-24">Сертификат 1</h4>
+
+                                    <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-8">Кому выдан</h5>
+                                    <p _ngcontent-ng-c2606504977="" class="text-plain mb-24">CN=АО "ПФ "СКБ Контур", O=АО "ПФ "СКБ Контур", OU=Удостоверяющий центр, STREET=улица Народной воли, строение 19А, L=Екатеринбург, ST=66 Свердловская область, C=RU, ИННЮЛ=6663003127, ОГРН=1026605606620, E=ca@skbkontur.ru</p>
+
+                                    <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-8">Кем выдан</h5>
+                                    <p _ngcontent-ng-c2606504977="" class="text-plain mb-24">CN=Минцифры России, ИННЮЛ=7710474375, ОГРН=1047702026701, O=Минцифры России, STREET=Пресненская набережная, дом 10, строение 2, L=г. Москва, ST=77 Москва, C=RU, E=dit@digital.gov.ru</p>
+
+                                    <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-8">Серийный номер</h5>
+                                    <p _ngcontent-ng-c2606504977="" class="text-plain mb-24">00C85A948D000000000C84</p>
+
+                                    <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-8">Действует</h5>
+                                    <p _ngcontent-ng-c2606504977="" class="text-plain mb-24">с 10.09.2026 по 10.09.2041</p>
+
+                                    <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-8">Отпечаток</h5>
+                                    <p _ngcontent-ng-c2606504977="" class="text-plain word-break"><a _ngcontent-ng-c2606504977="" class="link-plain" href="/app/scc/portal/api/v1/portal/ca/download/0BD03405E504AED7D8C45260A589B3D8C9B6DD40">0BD03405E504AED7D8C45260A589B3D8C9B6DD40</a></p>
+                                </div>
+                            <!---->
+                                <p _ngcontent-ng-c2606504977="" class="small-text color-interlineare mt-24">Адреса публикации списков аннулированных сертификатов</p>
+                                
+                                    <p _ngcontent-ng-c2606504977="" class="mt-4 word-break"><a _ngcontent-ng-c2606504977="" class="link-plain word-break" href="http://cdp2.skbkontur.ru/cdp/kontur-q-2026.crl">http://cdp2.skbkontur.ru/cdp/kontur-q-2026.crl</a></p>
+                                
+                                    <p _ngcontent-ng-c2606504977="" class="mt-4 word-break"><a _ngcontent-ng-c2606504977="" class="link-plain word-break" href="http://cdp.skbkontur.ru/cdp/kontur-q-2026.crl">http://cdp.skbkontur.ru/cdp/kontur-q-2026.crl</a></p>
+                                <!----><!----><!---->
+  </div>
+</div>
+</lib-expansion-panel>
+                </div>
+            
+                <div _ngcontent-ng-c2606504977="" class="mt-32">
+                    <lib-expansion-panel _ngcontent-ng-c2606504977="" _nghost-ng-c3270390417=""><div _ngcontent-ng-c3270390417="" class="panel-container accordion box-shadow">
+  <button _ngcontent-ng-c3270390417="" role="button" class="panel-header flex-container reset text-left width-full" id="header-9e8f5ccbe166b8" aria-controls="panel-9e8f5ccbe166b8" aria-expanded="false">
+    <div _ngcontent-ng-c3270390417="" class="panel-title flex-1">
+      
+        
+          <span _ngcontent-ng-c3270390417="" class="title-h5">АО "ПФ "СКБ КОНТУР"</span>
+        <!----><!----><!----><!---->
+    </div>
+    <span _ngcontent-ng-c3270390417="" class="panel-arrow flex-0"></span>
+  </button>
+  <div _ngcontent-ng-c3270390417="" role="region" class="panel-body text-plain" hidden="" id="panel-9e8f5ccbe166b8" aria-labelledby="header-9e8f5ccbe166b8">
+      
+                        <div _ngcontent-ng-c2606504977="">
+                            <p _ngcontent-ng-c2606504977="" class="small-text color-interlineare mb-4">Класс средств ЭП</p>
+                            <p _ngcontent-ng-c2606504977="" class="text-plain mb-16">КС2</p>
+
+                            <p _ngcontent-ng-c2606504977="" class="small-text color-interlineare mb-4">Средства УЦ</p>
+                            <p _ngcontent-ng-c2606504977="" class="text-plain mb-16">КриптоПро УЦ 2.0</p>
+
+                            <p _ngcontent-ng-c2606504977="" class="small-text color-interlineare mb-4">Адрес</p>
+                            <p _ngcontent-ng-c2606504977="" class="text-plain">Екатеринбург, Малопрудная ул., 5</p>
+                        </div>
+
+                        
+                            <div _ngcontent-ng-c2606504977="" class="block tagline-bg mt-24">
+                                <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-8">Идентификатор ключа</h5>
+                                <p _ngcontent-ng-c2606504977="" class="text-plain word-break">AC38C0F2FF28C5A44B6A6F51CB5C6E1F84F3D21B</p>
+                            </div>
+
+                            <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-24 mt-24">Сертификаты ключа проверки ЭП</h5>
+
+                            
+                                <div _ngcontent-ng-c2606504977="" class="block tagline-bg mt-24">
+                                    <h4 _ngcontent-ng-c2606504977="" class="title-h4 mb-24">Сертификат 1</h4>
+
+                                    <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-8">Кому выдан</h5>
+                                    <p _ngcontent-ng-c2606504977="" class="text-plain mb-24">CN=АО "ПФ "СКБ КОНТУР", O=АО "ПФ "СКБ КОНТУР", OU=Удостоверяющий центр, STREET=улица Народной воли, строение 19А, L=Екатеринбург, ST=66 Свердловская область, C=RU, ИНН=006663003127, ОГРН=1026605606620, E=ca@skbkontur.ru</p>
+
+                                    <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-8">Кем выдан</h5>
+                                    <p _ngcontent-ng-c2606504977="" class="text-plain mb-24">CN=Минкомсвязь России, ИНН=007710474375, ОГРН=1047702026701, O=Минкомсвязь России, STREET=улица Тверская, дом 7, L=г. Москва, ST=77 Москва, C=RU, E=dit@minsvyaz.ru</p>
+
+                                    <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-8">Серийный номер</h5>
+                                    <p _ngcontent-ng-c2606504977="" class="text-plain mb-24">01F8E8510000000005C8</p>
+
+                                    <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-8">Действует</h5>
+                                    <p _ngcontent-ng-c2606504977="" class="text-plain mb-24">с 17.08.2021 по 17.08.2036</p>
+
+                                    <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-8">Отпечаток</h5>
+                                    <p _ngcontent-ng-c2606504977="" class="text-plain word-break"><a _ngcontent-ng-c2606504977="" class="link-plain" href="/app/scc/portal/api/v1/portal/ca/download/16159C984E6548BDCD0A2C518E493B8194BB0E33">16159C984E6548BDCD0A2C518E493B8194BB0E33</a></p>
+                                </div>
+                            <!---->
+                                <p _ngcontent-ng-c2606504977="" class="small-text color-interlineare mt-24">Адреса публикации списков аннулированных сертификатов</p>
+                                
+                                    <p _ngcontent-ng-c2606504977="" class="mt-4 word-break"><a _ngcontent-ng-c2606504977="" class="link-plain word-break" href="http://cdp.skbkontur.ru/cdp/skbkontur-q1-2021.crl">http://cdp.skbkontur.ru/cdp/skbkontur-q1-2021.crl</a></p>
+                                
+                                    <p _ngcontent-ng-c2606504977="" class="mt-4 word-break"><a _ngcontent-ng-c2606504977="" class="link-plain word-break" href="http://cdp2.skbkontur.ru/cdp/skbkontur-q1-2021.crl">http://cdp2.skbkontur.ru/cdp/skbkontur-q1-2021.crl</a></p>
+                                <!----><!---->
+                            <div _ngcontent-ng-c2606504977="" class="block tagline-bg mt-24">
+                                <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-8">Идентификатор ключа</h5>
+                                <p _ngcontent-ng-c2606504977="" class="text-plain word-break">3B8B69A82AE2565585925F6ACE269D320D1E2DEA</p>
+                            </div>
+
+                            <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-24 mt-24">Сертификаты ключа проверки ЭП</h5>
+
+                            
+                                <div _ngcontent-ng-c2606504977="" class="block tagline-bg mt-24">
+                                    <h4 _ngcontent-ng-c2606504977="" class="title-h4 mb-24">Сертификат 1</h4>
+
+                                    <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-8">Кому выдан</h5>
+                                    <p _ngcontent-ng-c2606504977="" class="text-plain mb-24">CN=АО "ПФ "СКБ КОНТУР", O=АО "ПФ "СКБ КОНТУР", OU=Удостоверяющий центр, STREET=Проспект Космонавтов, дом 56, L=Екатеринбург, S=66 Свердловская область, C=RU, ИНН=006663003127, ОГРН=1026605606620, E=ca@skbkontur.ru</p>
+
+                                    <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-8">Кем выдан</h5>
+                                    <p _ngcontent-ng-c2606504977="" class="text-plain mb-24">CN=Минкомсвязь России, ИНН=007710474375, ОГРН=1047702026701, O=Минкомсвязь России, STREET=улица Тверская, дом 7, L=г. Москва, S=77 Москва, C=RU, E=dit@minsvyaz.ru</p>
+
+                                    <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-8">Серийный номер</h5>
+                                    <p _ngcontent-ng-c2606504977="" class="text-plain mb-24">25507A2B000000000386</p>
+
+                                    <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-8">Действует</h5>
+                                    <p _ngcontent-ng-c2606504977="" class="text-plain mb-24">с 25.12.2019 по 25.12.2034</p>
+
+                                    <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-8">Отпечаток</h5>
+                                    <p _ngcontent-ng-c2606504977="" class="text-plain word-break"><a _ngcontent-ng-c2606504977="" class="link-plain" href="/app/scc/portal/api/v1/portal/ca/download/13E418CD7EA9F7832195FEA36B82F3A60CD34574">13E418CD7EA9F7832195FEA36B82F3A60CD34574</a></p>
+                                </div>
+                            <!---->
+                                <p _ngcontent-ng-c2606504977="" class="small-text color-interlineare mt-24">Адреса публикации списков аннулированных сертификатов</p>
+                                
+                                    <p _ngcontent-ng-c2606504977="" class="mt-4 word-break"><a _ngcontent-ng-c2606504977="" class="link-plain word-break" href="http://cdp2.skbkontur.ru/cdp/skbkontur-q1-2019.crl">http://cdp2.skbkontur.ru/cdp/skbkontur-q1-2019.crl</a></p>
+                                
+                                    <p _ngcontent-ng-c2606504977="" class="mt-4 word-break"><a _ngcontent-ng-c2606504977="" class="link-plain word-break" href="http://cdp.skbkontur.ru/cdp/skbkontur-q1-2019.crl">http://cdp.skbkontur.ru/cdp/skbkontur-q1-2019.crl</a></p>
+                                <!----><!---->
+                            <div _ngcontent-ng-c2606504977="" class="block tagline-bg mt-24">
+                                <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-8">Идентификатор ключа</h5>
+                                <p _ngcontent-ng-c2606504977="" class="text-plain word-break">33CCF1E91A0E2663CFA48465595C86771B7F7E4A</p>
+                            </div>
+
+                            <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-24 mt-24">Сертификаты ключа проверки ЭП</h5>
+
+                            
+                                <div _ngcontent-ng-c2606504977="" class="block tagline-bg mt-24">
+                                    <h4 _ngcontent-ng-c2606504977="" class="title-h4 mb-24">Сертификат 1</h4>
+
+                                    <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-8">Кому выдан</h5>
+                                    <p _ngcontent-ng-c2606504977="" class="text-plain mb-24">CN=АО "ПФ "СКБ КОНТУР", O=АО "ПФ "СКБ КОНТУР", OU=Удостоверяющий центр, STREET=улица Народной воли, строение 19А, L=Екатеринбург, ST=66 Свердловская область, C=RU, ИНН=006663003127, ОГРН=1026605606620, E=ca@skbkontur.ru</p>
+
+                                    <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-8">Кем выдан</h5>
+                                    <p _ngcontent-ng-c2606504977="" class="text-plain mb-24">CN=Минкомсвязь России, ИНН=007710474375, ОГРН=1047702026701, O=Минкомсвязь России, STREET=улица Тверская, дом 7, L=г. Москва, ST=77 Москва, C=RU, E=dit@minsvyaz.ru</p>
+
+                                    <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-8">Серийный номер</h5>
+                                    <p _ngcontent-ng-c2606504977="" class="text-plain mb-24">00DF9D4CE7000000000476</p>
+
+                                    <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-8">Действует</h5>
+                                    <p _ngcontent-ng-c2606504977="" class="text-plain mb-24">с 08.09.2020 по 08.09.2035</p>
+
+                                    <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-8">Отпечаток</h5>
+                                    <p _ngcontent-ng-c2606504977="" class="text-plain word-break"><a _ngcontent-ng-c2606504977="" class="link-plain" href="/app/scc/portal/api/v1/portal/ca/download/CEC84B866D895E85522A7CF463ACB7ADAB60F2FA">CEC84B866D895E85522A7CF463ACB7ADAB60F2FA</a></p>
+                                </div>
+                            <!---->
+                                <p _ngcontent-ng-c2606504977="" class="small-text color-interlineare mt-24">Адреса публикации списков аннулированных сертификатов</p>
+                                
+                                    <p _ngcontent-ng-c2606504977="" class="mt-4 word-break"><a _ngcontent-ng-c2606504977="" class="link-plain word-break" href="http://cdp2.skbkontur.ru/cdp/skbkontur-q1-2020.crl">http://cdp2.skbkontur.ru/cdp/skbkontur-q1-2020.crl</a></p>
+                                
+                                    <p _ngcontent-ng-c2606504977="" class="mt-4 word-break"><a _ngcontent-ng-c2606504977="" class="link-plain word-break" href="http://cdp.skbkontur.ru/cdp/skbkontur-q1-2020.crl">http://cdp.skbkontur.ru/cdp/skbkontur-q1-2020.crl</a></p>
+                                <!----><!----><!---->
+  </div>
+</div>
+</lib-expansion-panel>
+                </div>
+            
+                <div _ngcontent-ng-c2606504977="" class="mt-32">
+                    <lib-expansion-panel _ngcontent-ng-c2606504977="" _nghost-ng-c3270390417=""><div _ngcontent-ng-c3270390417="" class="panel-container accordion box-shadow">
+  <button _ngcontent-ng-c3270390417="" role="button" class="panel-header flex-container reset text-left width-full" id="header-bdd489a63df1a8" aria-controls="panel-bdd489a63df1a8" aria-expanded="false">
+    <div _ngcontent-ng-c3270390417="" class="panel-title flex-1">
+      
+        
+          <span _ngcontent-ng-c3270390417="" class="title-h5">АО "ПФ "СКБ КОНТУР"</span>
+        <!----><!----><!----><!---->
+    </div>
+    <span _ngcontent-ng-c3270390417="" class="panel-arrow flex-0"></span>
+  </button>
+  <div _ngcontent-ng-c3270390417="" role="region" class="panel-body text-plain" hidden="" id="panel-bdd489a63df1a8" aria-labelledby="header-bdd489a63df1a8">
+      
+                        <div _ngcontent-ng-c2606504977="">
+                            <p _ngcontent-ng-c2606504977="" class="small-text color-interlineare mb-4">Класс средств ЭП</p>
+                            <p _ngcontent-ng-c2606504977="" class="text-plain mb-16">КС2</p>
+
+                            <p _ngcontent-ng-c2606504977="" class="small-text color-interlineare mb-4">Средства УЦ</p>
+                            <p _ngcontent-ng-c2606504977="" class="text-plain mb-16">КриптоПро УЦ 2.0</p>
+
+                            <p _ngcontent-ng-c2606504977="" class="small-text color-interlineare mb-4">Адрес</p>
+                            <p _ngcontent-ng-c2606504977="" class="text-plain">Екатеринбург, Малопрудная ул., 5</p>
+                        </div>
+
+                        
+                            <div _ngcontent-ng-c2606504977="" class="block tagline-bg mt-24">
+                                <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-8">Идентификатор ключа</h5>
+                                <p _ngcontent-ng-c2606504977="" class="text-plain word-break">6BE0126700B8637679CBBE424DF8C6892CFD2079</p>
+                            </div>
+
+                            <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-24 mt-24">Сертификаты ключа проверки ЭП</h5>
+
+                            
+                                <div _ngcontent-ng-c2606504977="" class="block tagline-bg mt-24">
+                                    <h4 _ngcontent-ng-c2606504977="" class="title-h4 mb-24">Сертификат 1</h4>
+
+                                    <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-8">Кому выдан</h5>
+                                    <p _ngcontent-ng-c2606504977="" class="text-plain mb-24">CN=АО "ПФ "СКБ КОНТУР", O=АО "ПФ "СКБ КОНТУР", OU=Удостоверяющий центр, STREET=Пр. Космонавтов д. 56, L=Екатеринбург, S=66 Свердловская область, C=RU, ИНН=006663003127, ОГРН=1026605606620, E=ca@skbkontur.ru</p>
+
+                                    <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-8">Кем выдан</h5>
+                                    <p _ngcontent-ng-c2606504977="" class="text-plain mb-24">CN=Минкомсвязь России, ИНН=007710474375, ОГРН=1047702026701, O=Минкомсвязь России, STREET=улица Тверская, дом 7, L=г. Москва, S=77 Москва, C=RU, E=dit@minsvyaz.ru</p>
+
+                                    <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-8">Серийный номер</h5>
+                                    <p _ngcontent-ng-c2606504977="" class="text-plain mb-24">008C4BEBAD000000000088</p>
+
+                                    <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-8">Действует</h5>
+                                    <p _ngcontent-ng-c2606504977="" class="text-plain mb-24">с 31.07.2018 по 31.07.2033</p>
+
+                                    <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-8">Отпечаток</h5>
+                                    <p _ngcontent-ng-c2606504977="" class="text-plain word-break"><a _ngcontent-ng-c2606504977="" class="link-plain" href="/app/scc/portal/api/v1/portal/ca/download/541EB1FB306CB440A71068443E80ACCF5E7C2106">541EB1FB306CB440A71068443E80ACCF5E7C2106</a></p>
+                                </div>
+                            <!---->
+                                <p _ngcontent-ng-c2606504977="" class="small-text color-interlineare mt-24">Адреса публикации списков аннулированных сертификатов</p>
+                                
+                                    <p _ngcontent-ng-c2606504977="" class="mt-4 word-break"><a _ngcontent-ng-c2606504977="" class="link-plain word-break" href="http://cdp2.skbkontur.ru/cdp/skbkontur-q1-2018.crl">http://cdp2.skbkontur.ru/cdp/skbkontur-q1-2018.crl</a></p>
+                                
+                                    <p _ngcontent-ng-c2606504977="" class="mt-4 word-break"><a _ngcontent-ng-c2606504977="" class="link-plain word-break" href="http://cdp.skbkontur.ru/cdp/skbkontur-q1-2018.crl">http://cdp.skbkontur.ru/cdp/skbkontur-q1-2018.crl</a></p>
+                                <!----><!----><!---->
+  </div>
+</div>
+</lib-expansion-panel>
+                </div>
+            
+                <div _ngcontent-ng-c2606504977="" class="mt-32">
+                    <lib-expansion-panel _ngcontent-ng-c2606504977="" _nghost-ng-c3270390417=""><div _ngcontent-ng-c3270390417="" class="panel-container accordion box-shadow">
+  <button _ngcontent-ng-c3270390417="" role="button" class="panel-header flex-container reset text-left width-full" id="header-bd347a361272d" aria-controls="panel-bd347a361272d" aria-expanded="false">
+    <div _ngcontent-ng-c3270390417="" class="panel-title flex-1">
+      
+        
+          <span _ngcontent-ng-c3270390417="" class="title-h5">АО "ПФ "СКБ КОНТУР"</span>
+        <!----><!----><!----><!---->
+    </div>
+    <span _ngcontent-ng-c3270390417="" class="panel-arrow flex-0"></span>
+  </button>
+  <div _ngcontent-ng-c3270390417="" role="region" class="panel-body text-plain" hidden="" id="panel-bd347a361272d" aria-labelledby="header-bd347a361272d">
+      
+                        <div _ngcontent-ng-c2606504977="">
+                            <p _ngcontent-ng-c2606504977="" class="small-text color-interlineare mb-4">Класс средств ЭП</p>
+                            <p _ngcontent-ng-c2606504977="" class="text-plain mb-16">КС2</p>
+
+                            <p _ngcontent-ng-c2606504977="" class="small-text color-interlineare mb-4">Средства УЦ</p>
+                            <p _ngcontent-ng-c2606504977="" class="text-plain mb-16">КриптоПро УЦ 2.0</p>
+
+                            <p _ngcontent-ng-c2606504977="" class="small-text color-interlineare mb-4">Адрес</p>
+                            <p _ngcontent-ng-c2606504977="" class="text-plain">Екатеринбург, Малопрудная ул., 5 </p>
+                        </div>
+
+                        
+                            <div _ngcontent-ng-c2606504977="" class="block tagline-bg mt-24">
+                                <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-8">Идентификатор ключа</h5>
+                                <p _ngcontent-ng-c2606504977="" class="text-plain word-break">DDFBA7C325297DAD495FDBE22272D8846D70515D</p>
+                            </div>
+
+                            <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-24 mt-24">Сертификаты ключа проверки ЭП</h5>
+
+                            
+                                <div _ngcontent-ng-c2606504977="" class="block tagline-bg mt-24">
+                                    <h4 _ngcontent-ng-c2606504977="" class="title-h4 mb-24">Сертификат 1</h4>
+
+                                    <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-8">Кому выдан</h5>
+                                    <p _ngcontent-ng-c2606504977="" class="text-plain mb-24">CN=АО "ПФ "СКБ КОНТУР", O=АО "ПФ "СКБ КОНТУР", OU=Удостоверяющий центр, STREET=улица Народной воли, строение 19А, L=Екатеринбург, ST=66 Свердловская область, C=RU, ОГРН=1026605606620, E=ca@skbkontur.ru, ИННЮЛ=6663003127</p>
+
+                                    <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-8">Кем выдан</h5>
+                                    <p _ngcontent-ng-c2606504977="" class="text-plain mb-24">CN=Минцифры России, ИННЮЛ=7710474375, ОГРН=1047702026701, O=Минцифры России, STREET=Пресненская набережная, дом 10, строение 2, L=г. Москва, ST=77 Москва, C=RU, E=dit@digital.gov.ru</p>
+
+                                    <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-8">Серийный номер</h5>
+                                    <p _ngcontent-ng-c2606504977="" class="text-plain mb-24">00A11873B00000000006D4</p>
+
+                                    <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-8">Действует</h5>
+                                    <p _ngcontent-ng-c2606504977="" class="text-plain mb-24">с 31.10.2022 по 31.10.2037</p>
+
+                                    <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-8">Отпечаток</h5>
+                                    <p _ngcontent-ng-c2606504977="" class="text-plain word-break"><a _ngcontent-ng-c2606504977="" class="link-plain" href="/app/scc/portal/api/v1/portal/ca/download/AB1E8B32FBC0FDC4C3EB615C14A86D3A65FA0FF8">AB1E8B32FBC0FDC4C3EB615C14A86D3A65FA0FF8</a></p>
+                                </div>
+                            <!---->
+                                <p _ngcontent-ng-c2606504977="" class="small-text color-interlineare mt-24">Адреса публикации списков аннулированных сертификатов</p>
+                                
+                                    <p _ngcontent-ng-c2606504977="" class="mt-4 word-break"><a _ngcontent-ng-c2606504977="" class="link-plain word-break" href="http://cdp2.skbkontur.ru/cdp/skbkontur-q1-2022.crl">http://cdp2.skbkontur.ru/cdp/skbkontur-q1-2022.crl</a></p>
+                                
+                                    <p _ngcontent-ng-c2606504977="" class="mt-4 word-break"><a _ngcontent-ng-c2606504977="" class="link-plain word-break" href="http://cdp.skbkontur.ru/cdp/skbkontur-q1-2022.crl">http://cdp.skbkontur.ru/cdp/skbkontur-q1-2022.crl</a></p>
+                                <!----><!---->
+                            <div _ngcontent-ng-c2606504977="" class="block tagline-bg mt-24">
+                                <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-8">Идентификатор ключа</h5>
+                                <p _ngcontent-ng-c2606504977="" class="text-plain word-break">A064BD8B834A654A43B35CFD995C57A6F3F87B45</p>
+                            </div>
+
+                            <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-24 mt-24">Сертификаты ключа проверки ЭП</h5>
+
+                            
+                                <div _ngcontent-ng-c2606504977="" class="block tagline-bg mt-24">
+                                    <h4 _ngcontent-ng-c2606504977="" class="title-h4 mb-24">Сертификат 1</h4>
+
+                                    <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-8">Кому выдан</h5>
+                                    <p _ngcontent-ng-c2606504977="" class="text-plain mb-24">CN=АО "ПФ "СКБ КОНТУР", O=АО "ПФ "СКБ КОНТУР", OU=Удостоверяющий центр, STREET=Пр. Космонавтов д. 56, L=Екатеринбург, S=66 Свердловская область, C=RU, ИНН=006663003127, ОГРН=1026605606620, E=ca@skbkontur.ru</p>
+
+                                    <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-8">Кем выдан</h5>
+                                    <p _ngcontent-ng-c2606504977="" class="text-plain mb-24">CN=Головной удостоверяющий центр, ИНН=007710474375, ОГРН=1047702026701, O=Минкомсвязь России, STREET=125375 г. Москва, ул. Тверская, д. 7, L=Москва, S=77 г. Москва, C=RU, E=dit@minsvyaz.ru</p>
+
+                                    <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-8">Серийный номер</h5>
+                                    <p _ngcontent-ng-c2606504977="" class="text-plain mb-24">3EC589F4000000000179</p>
+
+                                    <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-8">Действует</h5>
+                                    <p _ngcontent-ng-c2606504977="" class="text-plain mb-24">с 13.09.2017 по 13.09.2026</p>
+
+                                    <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-8">Отпечаток</h5>
+                                    <p _ngcontent-ng-c2606504977="" class="text-plain word-break"><a _ngcontent-ng-c2606504977="" class="link-plain" href="/app/scc/portal/api/v1/portal/ca/download/703B8B1CB7F8AE54DCEC86F33C783E0AC6094B8A">703B8B1CB7F8AE54DCEC86F33C783E0AC6094B8A</a></p>
+                                </div>
+                            <!---->
+                                <p _ngcontent-ng-c2606504977="" class="small-text color-interlineare mt-24">Адреса публикации списков аннулированных сертификатов</p>
+                                
+                                    <p _ngcontent-ng-c2606504977="" class="mt-4 word-break"><a _ngcontent-ng-c2606504977="" class="link-plain word-break" href="http://cdp.skbkontur.ru/cdp/kontur-q1-2017.crl">http://cdp.skbkontur.ru/cdp/kontur-q1-2017.crl</a></p>
+                                
+                                    <p _ngcontent-ng-c2606504977="" class="mt-4 word-break"><a _ngcontent-ng-c2606504977="" class="link-plain word-break" href="http://cdp2.skbkontur.ru/cdp/kontur-q1-2017.crl">http://cdp2.skbkontur.ru/cdp/kontur-q1-2017.crl</a></p>
+                                <!----><!----><!---->
+  </div>
+</div>
+</lib-expansion-panel>
+                </div>
+            
+                <div _ngcontent-ng-c2606504977="" class="mt-32">
+                    <lib-expansion-panel _ngcontent-ng-c2606504977="" _nghost-ng-c3270390417=""><div _ngcontent-ng-c3270390417="" class="panel-container accordion box-shadow">
+  <button _ngcontent-ng-c3270390417="" role="button" class="panel-header flex-container reset text-left width-full" id="header-32294f2b279d7" aria-controls="panel-32294f2b279d7" aria-expanded="false">
+    <div _ngcontent-ng-c3270390417="" class="panel-title flex-1">
+      
+        
+          <span _ngcontent-ng-c3270390417="" class="title-h5">АО "ПФ "СКБ Контур"</span>
+        <!----><!----><!----><!---->
+    </div>
+    <span _ngcontent-ng-c3270390417="" class="panel-arrow flex-0"></span>
+  </button>
+  <div _ngcontent-ng-c3270390417="" role="region" class="panel-body text-plain" hidden="" id="panel-32294f2b279d7" aria-labelledby="header-32294f2b279d7">
+      
+                        <div _ngcontent-ng-c2606504977="">
+                            <p _ngcontent-ng-c2606504977="" class="small-text color-interlineare mb-4">Класс средств ЭП</p>
+                            <p _ngcontent-ng-c2606504977="" class="text-plain mb-16">КС2</p>
+
+                            <p _ngcontent-ng-c2606504977="" class="small-text color-interlineare mb-4">Средства УЦ</p>
+                            <p _ngcontent-ng-c2606504977="" class="text-plain mb-16">КриптоПро УЦ 2.0</p>
+
+                            <p _ngcontent-ng-c2606504977="" class="small-text color-interlineare mb-4">Адрес</p>
+                            <p _ngcontent-ng-c2606504977="" class="text-plain">Екатеринбург, Малопрудная ул., 5</p>
+                        </div>
+
+                        
+                            <div _ngcontent-ng-c2606504977="" class="block tagline-bg mt-24">
+                                <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-8">Идентификатор ключа</h5>
+                                <p _ngcontent-ng-c2606504977="" class="text-plain word-break">1E18BAD00238CAA30E5AFBD3A9F9FAAA7394C0A4</p>
+                            </div>
+
+                            <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-24 mt-24">Сертификаты ключа проверки ЭП</h5>
+
+                            
+                                <div _ngcontent-ng-c2606504977="" class="block tagline-bg mt-24">
+                                    <h4 _ngcontent-ng-c2606504977="" class="title-h4 mb-24">Сертификат 1</h4>
+
+                                    <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-8">Кому выдан</h5>
+                                    <p _ngcontent-ng-c2606504977="" class="text-plain mb-24">CN=АО "ПФ "СКБ Контур", O=АО "ПФ "СКБ Контур", OU=Удостоверяющий центр, STREET=улица Народной воли, строение 19А, L=Екатеринбург, ST=66 Свердловская область, C=RU, ИНН=006663003127, ОГРН=1026605606620, E=ca@skbkontur.ru</p>
+
+                                    <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-8">Кем выдан</h5>
+                                    <p _ngcontent-ng-c2606504977="" class="text-plain mb-24">CN=Минкомсвязь России, ИНН=007710474375, ОГРН=1047702026701, O=Минкомсвязь России, STREET=улица Тверская, дом 7, L=г. Москва, ST=77 Москва, C=RU, E=dit@minsvyaz.ru</p>
+
+                                    <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-8">Серийный номер</h5>
+                                    <p _ngcontent-ng-c2606504977="" class="text-plain mb-24">2A9AE0180000000005C7</p>
+
+                                    <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-8">Действует</h5>
+                                    <p _ngcontent-ng-c2606504977="" class="text-plain mb-24">с 17.08.2021 по 17.08.2036</p>
+
+                                    <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-8">Отпечаток</h5>
+                                    <p _ngcontent-ng-c2606504977="" class="text-plain word-break"><a _ngcontent-ng-c2606504977="" class="link-plain" href="/app/scc/portal/api/v1/portal/ca/download/2471EF4004DA57A7B5939355C66C30DCAC26A794">2471EF4004DA57A7B5939355C66C30DCAC26A794</a></p>
+                                </div>
+                            <!---->
+                                <p _ngcontent-ng-c2606504977="" class="small-text color-interlineare mt-24">Адреса публикации списков аннулированных сертификатов</p>
+                                
+                                    <p _ngcontent-ng-c2606504977="" class="mt-4 word-break"><a _ngcontent-ng-c2606504977="" class="link-plain word-break" href="http://cdp2.skbkontur.ru/cdp/skbkontur-q-2021.crl">http://cdp2.skbkontur.ru/cdp/skbkontur-q-2021.crl</a></p>
+                                
+                                    <p _ngcontent-ng-c2606504977="" class="mt-4 word-break"><a _ngcontent-ng-c2606504977="" class="link-plain word-break" href="http://cdp.skbkontur.ru/cdp/skbkontur-q-2021.crl">http://cdp.skbkontur.ru/cdp/skbkontur-q-2021.crl</a></p>
+                                <!----><!---->
+                            <div _ngcontent-ng-c2606504977="" class="block tagline-bg mt-24">
+                                <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-8">Идентификатор ключа</h5>
+                                <p _ngcontent-ng-c2606504977="" class="text-plain word-break">C7BF5879097CEF02604599A83EE1DEF6F48B12A7</p>
+                            </div>
+
+                            <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-24 mt-24">Сертификаты ключа проверки ЭП</h5>
+
+                            
+                                <div _ngcontent-ng-c2606504977="" class="block tagline-bg mt-24">
+                                    <h4 _ngcontent-ng-c2606504977="" class="title-h4 mb-24">Сертификат 1</h4>
+
+                                    <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-8">Кому выдан</h5>
+                                    <p _ngcontent-ng-c2606504977="" class="text-plain mb-24">CN=АО "ПФ "СКБ Контур", O=АО "ПФ "СКБ Контур", OU=Удостоверяющий центр, STREET=улица Народной воли, строение 19А, L=Екатеринбург, ST=66 Свердловская область, C=RU, ИНН=006663003127, ОГРН=1026605606620, E=ca@skbkontur.ru</p>
+
+                                    <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-8">Кем выдан</h5>
+                                    <p _ngcontent-ng-c2606504977="" class="text-plain mb-24">CN=Минкомсвязь России, ИНН=007710474375, ОГРН=1047702026701, O=Минкомсвязь России, STREET=улица Тверская, дом 7, L=г. Москва, ST=77 Москва, C=RU, E=dit@minsvyaz.ru</p>
+
+                                    <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-8">Серийный номер</h5>
+                                    <p _ngcontent-ng-c2606504977="" class="text-plain mb-24">5233289E000000000477</p>
+
+                                    <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-8">Действует</h5>
+                                    <p _ngcontent-ng-c2606504977="" class="text-plain mb-24">с 08.09.2020 по 08.09.2035</p>
+
+                                    <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-8">Отпечаток</h5>
+                                    <p _ngcontent-ng-c2606504977="" class="text-plain word-break"><a _ngcontent-ng-c2606504977="" class="link-plain" href="/app/scc/portal/api/v1/portal/ca/download/624F3915FF7E12B6374D3918501C637078E7F8C7">624F3915FF7E12B6374D3918501C637078E7F8C7</a></p>
+                                </div>
+                            <!---->
+                                <p _ngcontent-ng-c2606504977="" class="small-text color-interlineare mt-24">Адреса публикации списков аннулированных сертификатов</p>
+                                
+                                    <p _ngcontent-ng-c2606504977="" class="mt-4 word-break"><a _ngcontent-ng-c2606504977="" class="link-plain word-break" href="http://cdp2.skbkontur.ru/cdp/skbkontur-q-2020.crl">http://cdp2.skbkontur.ru/cdp/skbkontur-q-2020.crl</a></p>
+                                
+                                    <p _ngcontent-ng-c2606504977="" class="mt-4 word-break"><a _ngcontent-ng-c2606504977="" class="link-plain word-break" href="http://cdp.skbkontur.ru/cdp/skbkontur-q-2020.crl">http://cdp.skbkontur.ru/cdp/skbkontur-q-2020.crl</a></p>
+                                <!----><!---->
+                            <div _ngcontent-ng-c2606504977="" class="block tagline-bg mt-24">
+                                <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-8">Идентификатор ключа</h5>
+                                <p _ngcontent-ng-c2606504977="" class="text-plain word-break">AAC5C3934CC7B269CD93011F12803EB6318C477C</p>
+                            </div>
+
+                            <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-24 mt-24">Сертификаты ключа проверки ЭП</h5>
+
+                            
+                                <div _ngcontent-ng-c2606504977="" class="block tagline-bg mt-24">
+                                    <h4 _ngcontent-ng-c2606504977="" class="title-h4 mb-24">Сертификат 1</h4>
+
+                                    <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-8">Кому выдан</h5>
+                                    <p _ngcontent-ng-c2606504977="" class="text-plain mb-24">CN=АО "ПФ "СКБ Контур", O=АО "ПФ "СКБ Контур", OU=Удостоверяющий центр, STREET=Проспект Космонавтов, дом 56, L=Екатеринбург, S=66 Свердловская область, C=RU, ИНН=006663003127, ОГРН=1026605606620, E=ca@skbkontur.ru</p>
+
+                                    <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-8">Кем выдан</h5>
+                                    <p _ngcontent-ng-c2606504977="" class="text-plain mb-24">CN=Минкомсвязь России, ИНН=007710474375, ОГРН=1047702026701, O=Минкомсвязь России, STREET=улица Тверская, дом 7, L=г. Москва, S=77 Москва, C=RU, E=dit@minsvyaz.ru</p>
+
+                                    <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-8">Серийный номер</h5>
+                                    <p _ngcontent-ng-c2606504977="" class="text-plain mb-24">05BF9181000000000385</p>
+
+                                    <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-8">Действует</h5>
+                                    <p _ngcontent-ng-c2606504977="" class="text-plain mb-24">с 25.12.2019 по 25.12.2034</p>
+
+                                    <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-8">Отпечаток</h5>
+                                    <p _ngcontent-ng-c2606504977="" class="text-plain word-break"><a _ngcontent-ng-c2606504977="" class="link-plain" href="/app/scc/portal/api/v1/portal/ca/download/E5280BBAD16EC10CECF25262E54ED278A8B2CEA8">E5280BBAD16EC10CECF25262E54ED278A8B2CEA8</a></p>
+                                </div>
+                            <!---->
+                                <p _ngcontent-ng-c2606504977="" class="small-text color-interlineare mt-24">Адреса публикации списков аннулированных сертификатов</p>
+                                
+                                    <p _ngcontent-ng-c2606504977="" class="mt-4 word-break"><a _ngcontent-ng-c2606504977="" class="link-plain word-break" href="http://cdp.skbkontur.ru/cdp/skbkontur-q-2019.crl">http://cdp.skbkontur.ru/cdp/skbkontur-q-2019.crl</a></p>
+                                
+                                    <p _ngcontent-ng-c2606504977="" class="mt-4 word-break"><a _ngcontent-ng-c2606504977="" class="link-plain word-break" href="http://cdp2.skbkontur.ru/cdp/skbkontur-q-2019.crl">http://cdp2.skbkontur.ru/cdp/skbkontur-q-2019.crl</a></p>
+                                <!----><!----><!---->
+  </div>
+</div>
+</lib-expansion-panel>
+                </div>
+            
+                <div _ngcontent-ng-c2606504977="" class="mt-32">
+                    <lib-expansion-panel _ngcontent-ng-c2606504977="" _nghost-ng-c3270390417=""><div _ngcontent-ng-c3270390417="" class="panel-container accordion box-shadow">
+  <button _ngcontent-ng-c3270390417="" role="button" class="panel-header flex-container reset text-left width-full" id="header-f9fd976f684758" aria-controls="panel-f9fd976f684758" aria-expanded="false">
+    <div _ngcontent-ng-c3270390417="" class="panel-title flex-1">
+      
+        
+          <span _ngcontent-ng-c3270390417="" class="title-h5">АО "ПФ "СКБ КОНТУР"</span>
+        <!----><!----><!----><!---->
+    </div>
+    <span _ngcontent-ng-c3270390417="" class="panel-arrow flex-0"></span>
+  </button>
+  <div _ngcontent-ng-c3270390417="" role="region" class="panel-body text-plain" hidden="" id="panel-f9fd976f684758" aria-labelledby="header-f9fd976f684758">
+      
+                        <div _ngcontent-ng-c2606504977="">
+                            <p _ngcontent-ng-c2606504977="" class="small-text color-interlineare mb-4">Класс средств ЭП</p>
+                            <p _ngcontent-ng-c2606504977="" class="text-plain mb-16">КС2</p>
+
+                            <p _ngcontent-ng-c2606504977="" class="small-text color-interlineare mb-4">Средства УЦ</p>
+                            <p _ngcontent-ng-c2606504977="" class="text-plain mb-16">КриптоПро УЦ 2.0</p>
+
+                            <p _ngcontent-ng-c2606504977="" class="small-text color-interlineare mb-4">Адрес</p>
+                            <p _ngcontent-ng-c2606504977="" class="text-plain">Екатеринбург, Малопрудная ул., 5</p>
+                        </div>
+
+                        
+                            <div _ngcontent-ng-c2606504977="" class="block tagline-bg mt-24">
+                                <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-8">Идентификатор ключа</h5>
+                                <p _ngcontent-ng-c2606504977="" class="text-plain word-break">F40439AB2621AAA763D45ADAB635BF149137714E</p>
+                            </div>
+
+                            <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-24 mt-24">Сертификаты ключа проверки ЭП</h5>
+
+                            
+                                <div _ngcontent-ng-c2606504977="" class="block tagline-bg mt-24">
+                                    <h4 _ngcontent-ng-c2606504977="" class="title-h4 mb-24">Сертификат 1</h4>
+
+                                    <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-8">Кому выдан</h5>
+                                    <p _ngcontent-ng-c2606504977="" class="text-plain mb-24">CN=АО "ПФ "СКБ КОНТУР", O=АО "ПФ "СКБ КОНТУР", OU=Удостоверяющий центр, STREET=Пр. Космонавтов д. 56, L=Екатеринбург, S=66 Свердловская область, C=RU, ИНН=006663003127, ОГРН=1026605606620, E=ca@skbkontur.ru</p>
+
+                                    <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-8">Кем выдан</h5>
+                                    <p _ngcontent-ng-c2606504977="" class="text-plain mb-24">CN=Головной удостоверяющий центр, ИНН=007710474375, ОГРН=1047702026701, O=Минкомсвязь России, STREET=125375 г. Москва, ул. Тверская, д. 7, L=Москва, S=77 г. Москва, C=RU, E=dit@minsvyaz.ru</p>
+
+                                    <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-8">Серийный номер</h5>
+                                    <p _ngcontent-ng-c2606504977="" class="text-plain mb-24">0B6926070000000002D1</p>
+
+                                    <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-8">Действует</h5>
+                                    <p _ngcontent-ng-c2606504977="" class="text-plain mb-24">с 23.06.2018 по 23.06.2027</p>
+
+                                    <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-8">Отпечаток</h5>
+                                    <p _ngcontent-ng-c2606504977="" class="text-plain word-break"><a _ngcontent-ng-c2606504977="" class="link-plain" href="/app/scc/portal/api/v1/portal/ca/download/9EDEC37F9BB6A5A72D92C7F89F5895C394CE7C8B">9EDEC37F9BB6A5A72D92C7F89F5895C394CE7C8B</a></p>
+                                </div>
+                            <!---->
+                                <p _ngcontent-ng-c2606504977="" class="small-text color-interlineare mt-24">Адреса публикации списков аннулированных сертификатов</p>
+                                
+                                    <p _ngcontent-ng-c2606504977="" class="mt-4 word-break"><a _ngcontent-ng-c2606504977="" class="link-plain word-break" href="http://cdp.skbkontur.ru/cdp/kontur-q1-2018.crl">http://cdp.skbkontur.ru/cdp/kontur-q1-2018.crl</a></p>
+                                
+                                    <p _ngcontent-ng-c2606504977="" class="mt-4 word-break"><a _ngcontent-ng-c2606504977="" class="link-plain word-break" href="http://cdp2.skbkontur.ru/cdp/kontur-q1-2018.crl">http://cdp2.skbkontur.ru/cdp/kontur-q1-2018.crl</a></p>
+                                <!----><!----><!---->
+  </div>
+</div>
+</lib-expansion-panel>
+                </div>
+            
+                <div _ngcontent-ng-c2606504977="" class="mt-32">
+                    <lib-expansion-panel _ngcontent-ng-c2606504977="" _nghost-ng-c3270390417=""><div _ngcontent-ng-c3270390417="" class="panel-container accordion box-shadow">
+  <button _ngcontent-ng-c3270390417="" role="button" class="panel-header flex-container reset text-left width-full" id="header-36405adbdf5c6" aria-controls="panel-36405adbdf5c6" aria-expanded="false">
+    <div _ngcontent-ng-c3270390417="" class="panel-title flex-1">
+      
+        
+          <span _ngcontent-ng-c3270390417="" class="title-h5">АО "ПФ "СКБ Контур"</span>
+        <!----><!----><!----><!---->
+    </div>
+    <span _ngcontent-ng-c3270390417="" class="panel-arrow flex-0"></span>
+  </button>
+  <div _ngcontent-ng-c3270390417="" role="region" class="panel-body text-plain" hidden="" id="panel-36405adbdf5c6" aria-labelledby="header-36405adbdf5c6">
+      
+                        <div _ngcontent-ng-c2606504977="">
+                            <p _ngcontent-ng-c2606504977="" class="small-text color-interlineare mb-4">Класс средств ЭП</p>
+                            <p _ngcontent-ng-c2606504977="" class="text-plain mb-16">КС2</p>
+
+                            <p _ngcontent-ng-c2606504977="" class="small-text color-interlineare mb-4">Средства УЦ</p>
+                            <p _ngcontent-ng-c2606504977="" class="text-plain mb-16">КриптоПро УЦ 2.0</p>
+
+                            <p _ngcontent-ng-c2606504977="" class="small-text color-interlineare mb-4">Адрес</p>
+                            <p _ngcontent-ng-c2606504977="" class="text-plain">Екатеринбург, улица Народной воли, строение 19А</p>
+                        </div>
+
+                        
+                            <div _ngcontent-ng-c2606504977="" class="block tagline-bg mt-24">
+                                <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-8">Идентификатор ключа</h5>
+                                <p _ngcontent-ng-c2606504977="" class="text-plain word-break">FA8C96F9F91B9C101A5775C914291C0B24C7E79F</p>
+                            </div>
+
+                            <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-24 mt-24">Сертификаты ключа проверки ЭП</h5>
+
+                            
+                                <div _ngcontent-ng-c2606504977="" class="block tagline-bg mt-24">
+                                    <h4 _ngcontent-ng-c2606504977="" class="title-h4 mb-24">Сертификат 1</h4>
+
+                                    <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-8">Кому выдан</h5>
+                                    <p _ngcontent-ng-c2606504977="" class="text-plain mb-24">CN=АО "ПФ "СКБ Контур", O=АО "ПФ "СКБ Контур", OU=Удостоверяющий центр, STREET=Пр. Космонавтов д. 56, L=Екатеринбург, S=66 Свердловская область, C=RU, ИНН=006663003127, ОГРН=1026605606620, E=ca@skbkontur.ru</p>
+
+                                    <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-8">Кем выдан</h5>
+                                    <p _ngcontent-ng-c2606504977="" class="text-plain mb-24">CN=Минкомсвязь России, ИНН=007710474375, ОГРН=1047702026701, O=Минкомсвязь России, STREET=улица Тверская, дом 7, L=г. Москва, S=77 Москва, C=RU, E=dit@minsvyaz.ru</p>
+
+                                    <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-8">Серийный номер</h5>
+                                    <p _ngcontent-ng-c2606504977="" class="text-plain mb-24">6FF9406D000000000089</p>
+
+                                    <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-8">Действует</h5>
+                                    <p _ngcontent-ng-c2606504977="" class="text-plain mb-24">с 31.07.2018 по 31.07.2033</p>
+
+                                    <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-8">Отпечаток</h5>
+                                    <p _ngcontent-ng-c2606504977="" class="text-plain word-break"><a _ngcontent-ng-c2606504977="" class="link-plain" href="/app/scc/portal/api/v1/portal/ca/download/699CA433E4B8E49069171558DE10BD170E12F0E4">699CA433E4B8E49069171558DE10BD170E12F0E4</a></p>
+                                </div>
+                            <!---->
+                                <p _ngcontent-ng-c2606504977="" class="small-text color-interlineare mt-24">Адреса публикации списков аннулированных сертификатов</p>
+                                
+                                    <p _ngcontent-ng-c2606504977="" class="mt-4 word-break"><a _ngcontent-ng-c2606504977="" class="link-plain word-break" href="http://cdp2.skbkontur.ru/cdp/skbkontur-q-2018.crl">http://cdp2.skbkontur.ru/cdp/skbkontur-q-2018.crl</a></p>
+                                
+                                    <p _ngcontent-ng-c2606504977="" class="mt-4 word-break"><a _ngcontent-ng-c2606504977="" class="link-plain word-break" href="http://cdp.skbkontur.ru/cdp/skbkontur-q-2018.crl">http://cdp.skbkontur.ru/cdp/skbkontur-q-2018.crl</a></p>
+                                <!----><!----><!---->
+  </div>
+</div>
+</lib-expansion-panel>
+                </div>
+            <!----><!----><!----><!----><!----><!----></app-details><!---->
+  </div>
+</div>
+
+<app-footer _ngcontent-ng-c4241957400="" _nghost-ng-c3223871008=""><div _ngcontent-ng-c3223871008="" class="footer">
+    <div _ngcontent-ng-c3223871008="" class="container-d grid-row-d">
+        <div _ngcontent-ng-c3223871008="" class="col-d-2 col-d-lg-9">
+            <div _ngcontent-ng-c3223871008="" class="grid-row-d">
+                
+                    <div _ngcontent-ng-c3223871008="" class="col-d-2 col-d-lg-4">
+                        <ul _ngcontent-ng-c3223871008="">
+                            <li _ngcontent-ng-c3223871008="">
+                                <a _ngcontent-ng-c3223871008="" class="bold summer-night" href="/check">Проверка ЭП</a>
+                            </li>
+                            
+                            <li _ngcontent-ng-c3223871008="" class="mt-12 hide-md-d">
+                                <a _ngcontent-ng-c3223871008="" href="/check/sign">Проверка квалифицированной ЭП</a>
+                            </li>
+                            
+                            <li _ngcontent-ng-c3223871008="" class="mt-12 hide-md-d">
+                                <a _ngcontent-ng-c3223871008="" href="/check/sign-unep">Проверка УНЭП</a>
+                            </li>
+                            
+                            <li _ngcontent-ng-c3223871008="" class="mt-12 hide-md-d">
+                                <a _ngcontent-ng-c3223871008="" href="/check/cert">Проверка cертификата</a>
+                            </li>
+                            <!----></ul>
+                    </div>
+                
+                    <div _ngcontent-ng-c3223871008="" class="col-d-2 col-d-lg-4">
+                        <ul _ngcontent-ng-c3223871008="">
+                            <li _ngcontent-ng-c3223871008="">
+                                <a _ngcontent-ng-c3223871008="" class="bold summer-night" href="/check-emchd">Проверка МЧД</a>
+                            </li>
+                            
+                            <li _ngcontent-ng-c3223871008="" class="mt-12 hide-md-d">
+                                <a _ngcontent-ng-c3223871008="" href="/check-emchd/once">Проверка МЧД</a>
+                            </li>
+                            
+                            <li _ngcontent-ng-c3223871008="" class="mt-12 hide-md-d">
+                                <a _ngcontent-ng-c3223871008="" href="/check-emchd/cert">Проверка МЧД и&nbsp;сертификата&nbsp;представителя</a>
+                            </li>
+                            
+                            <li _ngcontent-ng-c3223871008="" class="mt-12 hide-md-d">
+                                <a _ngcontent-ng-c3223871008="" href="/check-emchd/sign">Проверка МЧД и&nbsp;ЭП&nbsp;представителя</a>
+                            </li>
+                            <!----></ul>
+                    </div>
+                
+                    <div _ngcontent-ng-c3223871008="" class="col-d-2 col-d-lg-4">
+                        <ul _ngcontent-ng-c3223871008="">
+                            <li _ngcontent-ng-c3223871008="">
+                                <a _ngcontent-ng-c3223871008="" class="bold summer-night" href="/registry">Реестры</a>
+                            </li>
+                            
+                            <li _ngcontent-ng-c3223871008="" class="mt-12 hide-md-d">
+                                <a _ngcontent-ng-c3223871008="" href="/registry/accreditation">Аккредитованные УЦ</a>
+                            </li>
+                            
+                            <li _ngcontent-ng-c3223871008="" class="mt-12 hide-md-d">
+                                <a _ngcontent-ng-c3223871008="" href="/registry/main">Головной УЦ</a>
+                            </li>
+                            
+                            <li _ngcontent-ng-c3223871008="" class="mt-12 hide-md-d">
+                                <a _ngcontent-ng-c3223871008="" href="/registry/cert">Сертификаты УФО</a>
+                            </li>
+                            
+                            <li _ngcontent-ng-c3223871008="" class="mt-12 hide-md-d">
+                                <a _ngcontent-ng-c3223871008="" href="/registry/cert-auc">Сертификаты, переданные АУЦ</a>
+                            </li>
+                            <!----></ul>
+                    </div>
+                
+                    <div _ngcontent-ng-c3223871008="" class="col-d-2 col-d-lg-4">
+                        <ul _ngcontent-ng-c3223871008="">
+                            <li _ngcontent-ng-c3223871008="">
+                                <a _ngcontent-ng-c3223871008="" class="bold summer-night" href="/monitoring">Мониторинг АУЦ</a>
+                            </li>
+                            <!----></ul>
+                    </div>
+                <!----></div>
+        </div>
+
+        <div _ngcontent-ng-c3223871008="" class="col-d-2 col-d-lg-3">
+            <ul _ngcontent-ng-c3223871008="">
+                <li _ngcontent-ng-c3223871008=""><a _ngcontent-ng-c3223871008="" href="https://digital.gov.ru/" target="_blank" class="bold summer-night hide-md-d">Минцифры
+                        России</a></li>
+                <li _ngcontent-ng-c3223871008="" class="mt-4 hide-md-d"><a _ngcontent-ng-c3223871008="" href="tel:+7(495)7718000">+7&nbsp;(495)&nbsp;771&nbsp;8000</a></li>
+                <li _ngcontent-ng-c3223871008="" class="mt-12 summer-night hide-md-d">Для&nbsp;организаций</li>
+                <li _ngcontent-ng-c3223871008="" class="mt-4 hide-md-d"><a _ngcontent-ng-c3223871008="" href="mailto:office@digital.gov.ru">office@digital.gov.ru</a></li>
+                <li _ngcontent-ng-c3223871008="" class="mt-12 summer-night hide-md-d">Для&nbsp;обращений граждан</li>
+                <li _ngcontent-ng-c3223871008="" class="mt-4 hide-md-d"><a _ngcontent-ng-c3223871008="" href="https://digital.gov.ru/ru/appeals/license/" target="_blank">digital.gov.ru/ru/appeals/license/</a></li>
+
+                <li _ngcontent-ng-c3223871008="" class="mt-24 bold summer-night support">Служба поддержки</li>
+                <li _ngcontent-ng-c3223871008="" class="mt-4"><a _ngcontent-ng-c3223871008="" href="tel:8(800)2002139" target="_blank">8&nbsp;(800)&nbsp;200&nbsp;2139</a></li>
+                <li _ngcontent-ng-c3223871008="" class="mt-4 hide-md-d"><a _ngcontent-ng-c3223871008="" href="mailto:sd@sc.digital.gov.ru" target="_blank">sd@sc.digital.gov.ru</a></li>
+            </ul>
+        </div>
+    </div>
+</div></app-footer>
+<lib-modal-placeholder _ngcontent-ng-c4241957400="">
+    <div></div><!---->
+    <div id="modal-overlay"></div></lib-modal-placeholder>
+</div>
+    
+<script src="runtime.de03b4a845857bfe.js" type="module"></script><script src="polyfills.84059376f8c33550.js" type="module"></script><script src="scripts.64013e0a5e885baf.js" defer=""></script><script src="main.503be8dbe65c3f77.js" type="module"></script>
+
+
+</body></html>

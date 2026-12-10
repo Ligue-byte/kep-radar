@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-09",
-  "reviewStatus": "approved-with-period-correction",
+  "updatedAt": "2026-12-08",
+  "reviewStatus": "approved",
   "observations": [
     {
       "id": "legalEntities-2025-11-01",
@@ -733,34 +733,54 @@
       "locator": "Отчет 1-ИП_2026_10_01(1).xls; Российская Федерация!C13; row code 1010, column 1",
       "status": "verified",
       "revision": 1
+    },
+    {
+      "id": "npd-2026-10-31",
+      "metric": "npd",
+      "asOf": "2026-10-31",
+      "value": 17961088,
+      "unit": "people",
+      "scope": "Russian Federation; registered NPD taxpayers",
+      "precision": "exact",
+      "sourceUrl": "https://geochecki-vpd.nalog.gov.ru/api/api/v1/self-employers/count-dynamics/2026",
+      "sourceType": "official-api",
+      "retrievedAt": "2026-12-03",
+      "file": "research/monitoring/2026-12-03-full-review/market/fns-npd-bcb5af6ac570.json",
+      "sha256": "c7c67aeec2b3ff6b2859784cf1e0f88c3a1178bc8fab47d303dc564e2fc72231",
+      "locator": "selfEmployersCountDynamics.series[caption=\"Общее количество\"].values[9]; categories[9]=\"октябрь\"",
+      "status": "verified",
+      "revision": 1
     }
   ],
   "displayPoints": {
     "legalEntities": [
       "2025-10-01",
       "2026-08-01",
-      "2026-10-01"
+      "2026-10-01",
+      "2026-11-01"
     ],
     "entrepreneursAndFarms": [
       "2025-10-01",
       "2026-08-01",
-      "2026-10-01"
+      "2026-10-01",
+      "2026-11-01"
     ],
     "npd": [
-      "2025-09-30",
+      "2025-10-31",
       "2026-06-30",
-      "2026-09-30"
+      "2026-10-31"
     ]
   },
   "reportingPeriod": {
     "start": "2026-01-01",
-    "end": "2026-09-30",
-    "label": "Январь–сентябрь 2026",
+    "end": "2026-10-31",
+    "label": "ЮЛ, ИП и НПД — октябрь 2026",
     "stockCutoffs": {
-      "legalEntities": "2026-10-01",
-      "entrepreneursAndFarms": "2026-10-01",
-      "npd": "2026-09-30"
-    }
+      "legalEntities": "2026-11-01",
+      "entrepreneursAndFarms": "2026-11-01",
+      "npd": "2026-10-31"
+    },
+    "caveat": "ЮЛ и ИП/КФХ показаны на 1 ноября, после окончания октября. НПД — на 31 октября. Это число зарегистрированных субъектов на дату, а не новые регистрации за месяц. Динамика — к той же дате годом ранее. Плательщиков НПД нельзя прибавлять к ИП: группы пересекаются."
   },
-  "approvalBasis": "User chat: общий период январь–сентябрь; обновить только за этот период и выложить на странице."
+  "approvalBasis": "User explicitly approved October NPD and demographic conclusion in chat 07.12, confirmed synchronization into source and generators 08.12.2026. Previous history saved in research/updates/2026-12-08-market-sync/before/research/demographics/history.json"
 }

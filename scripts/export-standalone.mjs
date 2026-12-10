@@ -1,29 +1,34 @@
+import {previewOutput} from './lib/preview-output.mjs';
 import { readFile, writeFile } from 'node:fs/promises';
 import { join } from 'node:path';
 import { checkAnalysisLabels } from './check-analysis-labels.mjs';
+import { addStandalonePublications } from './lib/standalone-publications.mjs';
+import {market as marketData} from '../src/data/market.js';
+import {marketOutputNames} from './lib/market-output.mjs';
 
+await import('./generate-market-data.mjs');
 const root = process.cwd();
-const dist = join(root, 'dist');
+const sourceRoot = root;
 const [main, competitorEvents, marketPeriods, periodsData, marketSignals, signalsData, marketMchdModule, mchdData, market, competitors, kontur, comparison, xlsx, styles, osnovanieLogo, tenzorLogo, taxcomLogo, astralLogo, konturLogo] = await Promise.all([
-  readFile(join(dist, 'src', 'main.js'), 'utf8'),
-  readFile(join(dist, 'src', 'competitor-events.js'), 'utf8'),
-  readFile(join(dist, 'src', 'market-periods.js'), 'utf8'),
-  readFile(join(dist, 'src', 'data', 'market-periods.js'), 'utf8'),
-  readFile(join(dist, 'src', 'market-signals.js'), 'utf8'),
-  readFile(join(dist, 'src', 'data', 'market-signals.js'), 'utf8'),
-  readFile(join(dist, 'src', 'market-mchd.js'), 'utf8'),
-  readFile(join(dist, 'src', 'data', 'market-mchd.js'), 'utf8'),
-  readFile(join(dist, 'src', 'data', 'market.js'), 'utf8'),
-  readFile(join(dist, 'src', 'data', 'competitors.js'), 'utf8'),
-  readFile(join(dist, 'src', 'data', 'kontur.js'), 'utf8'),
-  readFile(join(dist, 'src', 'data', 'comparison.js'), 'utf8'),
-  readFile(join(dist, 'src', 'xlsx.js'), 'utf8'),
-  readFile(join(dist, 'src', 'styles.css'), 'utf8'),
-  readFile(join(dist, 'src', 'assets', 'competitors', 'osnovanie-normalized.png')),
-  readFile(join(dist, 'src', 'assets', 'competitors', 'tenzor-normalized.png')),
-  readFile(join(dist, 'src', 'assets', 'competitors', 'taxcom.png')),
-  readFile(join(dist, 'src', 'assets', 'competitors', 'astral.png')),
-  readFile(join(dist, 'src', 'assets', 'competitors', 'kontur.png')),
+  readFile(join(sourceRoot, 'src', 'main.js'), 'utf8'),
+  readFile(join(sourceRoot, 'src', 'competitor-events.js'), 'utf8'),
+  readFile(join(sourceRoot, 'src', 'market-periods.js'), 'utf8'),
+  readFile(join(sourceRoot, 'src', 'data', 'market-periods.js'), 'utf8'),
+  readFile(join(sourceRoot, 'src', 'market-signals.js'), 'utf8'),
+  readFile(join(sourceRoot, 'src', 'data', 'market-signals.js'), 'utf8'),
+  readFile(join(sourceRoot, 'src', 'market-mchd.js'), 'utf8'),
+  readFile(join(sourceRoot, 'src', 'data', 'market-mchd.js'), 'utf8'),
+  readFile(join(sourceRoot, 'src', 'data', 'market.js'), 'utf8'),
+  readFile(join(sourceRoot, 'src', 'data', 'competitors.js'), 'utf8'),
+  readFile(join(sourceRoot, 'src', 'data', 'kontur.js'), 'utf8'),
+  readFile(join(sourceRoot, 'src', 'data', 'comparison.js'), 'utf8'),
+  readFile(join(sourceRoot, 'src', 'xlsx.js'), 'utf8'),
+  readFile(join(sourceRoot, 'src', 'styles.css'), 'utf8'),
+  readFile(join(sourceRoot, 'src', 'assets', 'competitors', 'osnovanie-normalized.png')),
+  readFile(join(sourceRoot, 'src', 'assets', 'competitors', 'tenzor-normalized.png')),
+  readFile(join(sourceRoot, 'src', 'assets', 'competitors', 'taxcom.png')),
+  readFile(join(sourceRoot, 'src', 'assets', 'competitors', 'astral.png')),
+  readFile(join(sourceRoot, 'src', 'assets', 'competitors', 'kontur.png')),
 ]);
 
 const inlineModule = (source) => source
@@ -33,7 +38,7 @@ const inlineModule = (source) => source
 // The market standalone preview is an entry point of its own.  Always reset
 // a hash left by a previous in-app navigation so reopening this file starts
 // on the market page rather than on a competitor route.
-const script = `history.replaceState(null, '', '#market');\n${inlineModule(marketPeriods)}\n${inlineModule(periodsData)}
+const script = `if (!new URL(location.href).searchParams.has('period')) history.replaceState(null, '', '#market');\n${inlineModule(marketPeriods)}\n${inlineModule(periodsData)}
 ${inlineModule(marketSignals)}
 ${inlineModule(signalsData)}
 ${inlineModule(marketMchdModule)}
@@ -51,7 +56,7 @@ const html = `<!doctype html>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="Радар рынка удостоверяющих центров">
-  <title>Радар рынка УЦ</title>
+  <title>${marketOutputNames(marketData.kepOverview.periodEnd).full.replace(/\.html$/,'')}</title>
   <style>${styles}</style>
 </head>
 <body>
@@ -61,7 +66,8 @@ const html = `<!doctype html>
 </html>
 `;
 
-const output = join(root, 'Рынок УЦ — просмотр.html');
-await writeFile(output, html, 'utf8');
+const output = await previewOutput('market');
+const result=await addStandalonePublications(html);
+await writeFile(output, result, 'utf8');
 await checkAnalysisLabels([output]);
 console.log(`Standalone preview written to ${output}`);

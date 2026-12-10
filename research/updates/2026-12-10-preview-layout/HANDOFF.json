@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-10",
+  "files": [
+    "preview/Market.html",
+    "preview/Saby.html",
+    "preview/Калуга Астрал.html",
+    "preview/Контур.html",
+    "preview/Основание.html",
+    "preview/Сравнение УЦ.html",
+    "preview/Такском.html"
+  ],
+  "rootHtml": [
+    "index.html"
+  ],
+  "archivedFiles": 15,
+  "allArchiveHashesMatch": true,
+  "repeatedExportKeepsSevenFiles": true,
+  "publicationLinksResolved": true,
+  "testsPassed": 58,
+  "published": false
+}

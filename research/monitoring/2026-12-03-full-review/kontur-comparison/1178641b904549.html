@@ -1,0 +1,2213 @@
+<!DOCTYPE html><html class="tdc mobile-friendly" prefix="og: http://ogp.me/ns# ya: http://webmaster.yandex.ru/vocabularies/" lang="ru" style="opacity: 1"><head>
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta http-equiv="Content-Type" content="text/html;charset=utf-8">
+    <meta http-equiv="PICS-Label" content="(PICS-1.1 &quot;http://www.icra.org/pics/vocabularyv03/&quot; l gen true r (n 0 s 0 v 0 l 0) &quot;http://www.icra.org/ratingsv02.html&quot; l gen true r (nz 1 vz 1 lz 1 oz 1 cz 1) &quot;http://www.rsac.org/ratingsv01.html&quot; l gen true r (n 0 s 0 v 0 l 0))">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<!---->
+<script async="" src="https://abt.s3.yandex.net/expjs/latest/exp.js"></script><script async="" src="//www.googletagmanager.com/gtm.js?id=GTM-NR6K2M"></script><script async="">
+	if (!isSearchBot()) {
+		document.documentElement.setAttribute("style", "opacity: 0 !important");
+	}
+	
+	let whiteScreenTimer;
+	
+	init();
+
+	function init() {
+		const supporttedBrowsers = {
+			firefox: 115,
+			chrome: 109,
+			edge: 130,
+			safari: 17
+		};
+
+		const [currentBrowserBrand, currentBrowserVersion] = sayWho();
+
+		if (currentBrowserVersion < supporttedBrowsers[currentBrowserBrand]) {
+			killWhiteScreen();
+			return;
+		}
+		console.debug(currentBrowserBrand, currentBrowserVersion);
+
+		whiteScreenTimer = setTimeout(killWhiteScreen, 4000);
+
+		createAndAppendScript();
+	}
+
+	function createAndAppendScript() {
+		const script = document.createElement('script');
+		script.src = 'https://services.kontur.ru/abtests/api/v1/scripts/main?v=13&cookiePartition=1';
+		script.async = true;
+		script.onerror = killWhiteScreen;
+
+		document.head.append(script);
+	}
+
+	function sayWho() {
+		const { userAgent } = navigator;
+		const match = userAgent.match(/(opera|chrome|safari|firefox|msie|trident(?=\/))\/?\s*(\d+)/i) || [];
+		let temp;
+
+		// Chromium-производные: у них собственный токен версии, а в match попадает Chrome.
+		if (match[1] && /chrome/i.test(match[1])) {
+			temp = userAgent.match(/\bOPR\/(\d+)/);
+			if (temp !== null) return ['opera', parseInt(temp[1], 10)];
+
+			temp = userAgent.match(/\bEdg(?:e|A|iOS)?\/(\d+)/); // Edg/, EdgA/, EdgiOS/, Edge/
+			if (temp !== null) return ['edge', parseInt(temp[1], 10)];
+		}
+
+		const brand = match[1] ? match[1].toLowerCase() : navigator.appName;
+		let version = match[2] ? parseInt(match[2], 10) : NaN;
+
+		temp = userAgent.match(/version\/(\d+)/i);
+		if (temp !== null) version = parseInt(temp[1], 10);
+
+		return [brand, version];
+	}
+
+	function isSearchBot() {
+		const ua = navigator.userAgent;
+
+		if (/googlebot|google-inspectiontool|storebot-google|adsbot-google|mediapartners-google|googleother|apis-google/i.test(ua)) {
+			return true;
+		}
+
+		if (/Yandex(Bot|MobileBot|Images|Video|Media|Webmaster|Pagechecker|RenderResourcesBot|ScreenshotBot|AccessibilityBot|Metrika)/i.test(ua)) {
+			return true;
+		}
+		return false;
+	}
+
+	function killWhiteScreen() {
+		clearTimeout(whiteScreenTimer);
+		document.documentElement.setAttribute("style", "opacity: 1")
+	}
+</script><script src="https://services.kontur.ru/abtests/api/v1/scripts/main?v=13&amp;cookiePartition=1" async=""></script>
+    <meta content="Станьте официальным представителем Контура и зарабатывайте до 50% с каждой продажи бизнес-сервисов. Увеличивайте свой доход с надежным партнером." name="description"><link href="https://kontur.ru/partnership/sclegal" rel="canonical"><meta content="summary" name="twitter:card">
+<meta content="@skbkontur" name="twitter:site">
+<meta content="@skbkontur" name="twitter:creator"><meta content="article" property="og:type">
+<meta content="https://kontur.ru/partnership/sclegal" property="og:url">
+<meta content="Официальный представитель Контура: Заработок до 60% от оплаты ваших клиентов" property="og:title">
+<meta content="Партнёрство с Контуром" property="og:site_name">
+<meta content="Станьте официальным представителем Контура и зарабатывайте до 50% с каждой продажи бизнес-сервисов. Увеличивайте свой доход с надежным партнером." property="og:description">
+<meta content="https://s.kontur.ru/common-v2/icons-products/kontur/avatar/kontur-avatar-512.png" property="og:image">
+<link href="https://s.kontur.ru/common-v2/icons-products/kontur/avatar/kontur-avatar-512.png" rel="image_src"><link href="/press/news/rss" rel="alternate" title="Партнёрство с Контуром RSS" type="application/rss+xml">
+
+    
+
+
+        <link rel="preconnect" href="https://s.kontur.ru" crossorigin="">
+        <link rel="dns-prefetch" href="https://s.kontur.ru">
+        <link rel="preload" href="https://s.kontur.ru/common-v2/fonts/LabGrotesque/LabGrotesque-Regular.woff2" as="font" type="font/woff2" crossorigin="anonymous">
+        <link rel="preload" href="https://s.kontur.ru/common-v2/fonts/LabGrotesque/LabGrotesque-Medium.woff2" as="font" type="font/woff2" crossorigin="anonymous">
+        <link rel="preload" href="https://s.kontur.ru/common-v2/fonts/LabGrotesque/LabGrotesque-Bold.woff2" as="font" type="font/woff2" crossorigin="anonymous">
+        <link rel="preload" href="https://s.kontur.ru/common-v2/fonts/LabGrotesque/LabGrotesque-Black.woff2" as="font" type="font/woff2" crossorigin="anonymous">
+        <link rel="preload" href="https://s.kontur.ru/web-sites/libs/konturIconic/1.0.346/konturIconic20/Kontur-Iconic-eco-20px.woff2" as="font" type="font/woff2" crossorigin="anonymous">
+        <link rel="preload" href="https://s.kontur.ru/web-sites/libs/konturIconic/1.0.346/konturIconic/Kontur-Iconic-eco-webfont.woff2" as="font" type="font/woff2" crossorigin="anonymous">
+
+        <link rel="icon" href="https://s.kontur.ru/common-v2/icons-products/kontur/favicon/favicon.ico" sizes="any">
+        <link rel="icon" href="https://s.kontur.ru/common-v2/icons-products/kontur/favicon/kontur-favicon.svg" type="image/svg+xml">
+        <link rel="apple-touch-icon" href="https://s.kontur.ru/common-v2/icons-products/kontur/favicon/kontur-favicon-180.png">
+            <link rel="manifest" href="/theme/ver-1588503041/manifest.json">
+
+
+
+
+            <link rel="preload" href="https://kontur.ru/front/ver-453722396/build/css/_common/page-template.css" as="style">
+            <link rel="stylesheet" href="https://kontur.ru/front/ver-453722396/build/css/_common/page-template.css" media="all" onload="this.media='all'">
+            <noscript>
+                <link rel="stylesheet" href="https://kontur.ru/front/ver-453722396/build/css/_common/page-template.css">
+            </noscript>
+<link rel="stylesheet" href="https://kontur.ru/front/ver-453722396/build/css/_common/fonts.deprecated.css">
+            <link rel="preload" href="https://kontur.ru/front/ver-453722396/build/css/_common/main-part-1.css" as="style">
+            <link rel="stylesheet" href="https://kontur.ru/front/ver-453722396/build/css/_common/main-part-1.css" media="all" onload="this.media='all'">
+            <noscript>
+                <link rel="stylesheet" href="https://kontur.ru/front/ver-453722396/build/css/_common/main-part-1.css">
+            </noscript>
+            <link rel="preload" href="https://kontur.ru/front/ver-453722396/build/css/_common/main-part-2.css" as="style">
+            <link rel="stylesheet" href="https://kontur.ru/front/ver-453722396/build/css/_common/main-part-2.css" media="all" onload="this.media='all'">
+            <noscript>
+                <link rel="stylesheet" href="https://kontur.ru/front/ver-453722396/build/css/_common/main-part-2.css">
+            </noscript>
+            <link rel="preload" href="https://kontur.ru/front/ver-453722396/build/css/_common/main-part-3.css" as="style">
+            <link rel="stylesheet" href="https://kontur.ru/front/ver-453722396/build/css/_common/main-part-3.css" media="all" onload="this.media='all'">
+            <noscript>
+                <link rel="stylesheet" href="https://kontur.ru/front/ver-453722396/build/css/_common/main-part-3.css">
+            </noscript>
+
+            <link rel="preload" href="https://kontur.ru/front/ver-453722396/build/css/_common/lp-styles.css" as="style">
+            <link rel="stylesheet" href="https://kontur.ru/front/ver-453722396/build/css/_common/lp-styles.css" media="all" onload="this.media='all'">
+            <noscript>
+                <link rel="stylesheet" href="https://kontur.ru/front/ver-453722396/build/css/_common/lp-styles.css">
+            </noscript>
+            <link rel="preload" href="https://kontur.ru/front/ver-453722396/build/css/_common/lp-styles.deprecated.css" as="style">
+            <link rel="stylesheet" href="https://kontur.ru/front/ver-453722396/build/css/_common/lp-styles.deprecated.css" media="all" onload="this.media='all'">
+            <noscript>
+                <link rel="stylesheet" href="https://kontur.ru/front/ver-453722396/build/css/_common/lp-styles.deprecated.css">
+            </noscript>
+
+<link media="print" rel="stylesheet" href="https://kontur.ru/front/ver-453722396/build/css/print.css">
+
+<script>
+</script>
+
+
+
+        <script type="application/json" id="referalLinksStatistics" data-container-encoded="false">{"siteUrl":"https://kontur.ru","statisticsUrl":"https://kontur.ru/ajax/partnership/linkConversion","debug":false}</script>
+
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/babel-polyfill/6.26.0/polyfill.min.js" nomodule=""></script>
+        <script src="https://s.kontur.ru/web-sites/libs/jquery/jquery-1.11.3.min.js" crossorigin="anonymous"></script>
+<script type="text/javascript" src="https://kontur.ru/front/ver-453722396/build/js/modules/regenerator-runtime.js"></script><script type="text/javascript" src="https://kontur.ru/front/ver-453722396/build/js/partnership/wr~partnership.js"></script><script type="text/javascript" src="https://kontur.ru/front/ver-453722396/build/js/konturru-main/index.deprecated.js"></script>
+
+<script type="text/javascript" src="https://kontur.ru/front/ver-453722396/build/js/modules/lp-styles.js"></script>
+
+
+
+<link rel="stylesheet" href="https://kontur.ru/front/ver-453722396/build/css/_common/header.css"><script type="text/javascript" src="https://kontur.ru/front/ver-453722396/build/js/modules/header.js"></script>
+    <script>
+        var data = {};
+            data['userRegionId'] = '66';
+        data['isStaff'] = 1;
+
+        dataLayer = [data];
+    </script>
+<meta name="google-site-verification" content="ghPciw-Z-OGUFXy3B64yA4rePI-Hq61wRaMZhk-u2-g">
+<meta name="google-site-verification" content="jQDMm3pKdfpGqf6ocYjc2o5rIdH_eTqivK3hytrEVpg">
+<meta name="google-site-verification" content="kwIXnWcJ2n2R1ee34o5nY36RkYTMSUUxWaSKGul4VLI">
+<meta name="google-site-verification" content="j7rdN6nk6AaX6D2qWhfYHGvK0EdXSkllkRL6nzx5Cic">
+<meta name="yandex-verification" content="43acf0690c9ca29d">
+<meta name="yandex-verification" content="a3beca8ed330da51">
+<meta name="msvalidate.01" content="AB3273100D58FFB9BC112C13EE07C50C">
+
+<script>
+    var footerContactsRemove = function () {
+        var products = ['elba', 'diadoc', 'mercury', 'market', 'edi'];
+        var pathName = document.location.pathname.split('/')[1];
+
+        products.forEach(function (item) {
+            if (item === pathName) {
+                var footerContacts = document.querySelector('[data-footer-contacts]');
+                if (footerContacts) {
+                    //var callback = footerContacts.querySelector('[data-support-callback-link]').remove();
+                    //mail && callback.remove();
+
+                    var tel = footerContacts.querySelector('a[href*="tel:"]');
+                    tel && tel.parentElement.remove();
+                }
+
+            }
+        })
+    };
+    document.addEventListener("DOMContentLoaded", footerContactsRemove);
+
+    window.WebSitesSentryTracing = 0
+</script>
+
+
+<style>
+    /* old ver img - /nds */
+    .image_autosize {
+        max-width: calc(100vw + 16px);
+    }
+</style>
+
+    
+    <script>
+        window.__konturRuBaseUrl = 'https://kontur.ru';
+    </script>
+
+    <link rel="stylesheet" href="https://kontur.ru/front/ver-453722396/build/css/_common/blocks/showcase-widget-reserve.css">
+
+    
+    <style>
+    :root {
+    --color-primary-product: #15151D;
+    }
+</style>
+
+<script type="text/javascript" src="https://kontur.ru/front/ver-453722396/build/js/partnership/legal.js"></script>    <link rel="stylesheet" href="https://kontur.ru/front/ver-453722396/build/css/partnership/legal.css">
+
+
+
+        <script src="https://services.kontur.ru/kstoreproxy/script.js" type="text/javascript" defer=""></script>
+
+
+
+
+
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'//www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-NR6K2M');</script>
+
+<!-- Kontur.Metrika counter --> 
+<script>
+    var web_sitesQueue = web_sitesQueue || [];
+    var _paq = web_sitesQueue;
+    var abtestMetricValue = localStorage.getItem('abtest_active');
+    if (abtestMetricValue) {
+        web_sitesQueue.push(['setEventsContext', { abtest: abtestMetricValue }]);
+    }
+</script>
+
+<script>
+(function(){
+    function getIosOrMacOsInfo() {
+        const userAgent = navigator.userAgent || navigator.vendor || window.opera;
+    
+        let osVersion = null;
+    
+        if (/iPad|iPhone|iPod/.test(userAgent) && !window.MSStream) {
+            osVersion = userAgent.match(/OS (\d+)_(\d+)_?(\d+)?/);
+            if (osVersion) {
+                osVersion = osVersion[1] + '.' + (osVersion[2] || 0);
+            }
+        } else if (/(Macintosh|MacIntel|MacPPC|Mac68K)/.test(userAgent)) {
+            osVersion = userAgent.match(/Mac OS X ([\d_]+)/);
+            if (osVersion) {
+                osVersion = osVersion[1].replace('_', '.');
+            }
+        }
+    
+        let browserName = null;
+        let browserVersion = null;
+    
+        if (/Safari/.test(userAgent)) {
+            browserName = 'Safari';
+            browserVersion = userAgent.match(/Version\/(\d+(\.\d+)*)/);
+            if (browserVersion) {
+                browserVersion = browserVersion[1];
+            }
+        } else if (/Chrome/.test(userAgent)) {
+            browserName = 'Chrome';
+            browserVersion = userAgent.match(/Chrome\/(\d+(\.\d+)*)/);
+            if (browserVersion) {
+                browserVersion = browserVersion[1];
+            }
+        } else if (/Firefox/.test(userAgent)) {
+            browserName = 'Firefox';
+            browserVersion = userAgent.match(/Firefox\/(\d+(\.\d+)*)/);
+            if (browserVersion) {
+                browserVersion = browserVersion[1];
+            }
+        } else if (/Edge/.test(userAgent)) {
+            browserName = 'Edge';
+            browserVersion = userAgent.match(/Edge\/(\d+(\.\d+)*)/);
+            if (browserVersion) {
+                browserVersion = browserVersion[1];
+            }
+        }
+    
+        return {
+            os: {
+                version: osVersion
+            },
+            browser: {
+                name: browserName,
+                version: browserVersion
+            }
+        };
+    }
+
+    const systemAndBrowserInfo = getIosOrMacOsInfo();
+    const isMetrikaLoadPrevented = systemAndBrowserInfo && (
+        systemAndBrowserInfo.browser.name === 'Safari' && systemAndBrowserInfo.browser.version?.startsWith('26')
+        || systemAndBrowserInfo.os.version?.startsWith('26')
+    );
+
+    if (isMetrikaLoadPrevented) {
+        console.log('metrika load prevented');
+    } else {
+        console.log('metrika loading');
+        const metrikaScript = document.createElement('script');
+        metrikaScript.src = 'https://metrika.kontur.ru/tracker/web_sites.js';
+        metrikaScript.async = true;
+        document.head.append(metrikaScript);
+    }
+})();
+</script><script src="https://metrika.kontur.ru/tracker/web_sites.js" async=""></script>
+<!--<script src="https://metrika.kontur.ru/tracker/web_sites.js" async=""></script>-->
+<!--/Kontur.Metrika counter -->
+
+<script>
+    if(document.domain.indexOf('playsmallgame') != -1) {
+        window.location.replace('https://ko' + 'ntur.ru' + window.location.pathname + window.location.search);
+    }
+</script>
+
+<!-- Varioqub experiments -->
+<style>.varioqub-antiflicker {opacity: 0 !important;}</style>
+<script>
+    (function (a, n, t, i, f, li, c, k, e, r) {
+        a[t] = a[t] || function () { (a[t].a = a[t].a || []).push(arguments) }; n.classList.add(i); c = function () { n.classList.remove(i) }; li.callback = c; a[t].antiFlicker = li; setTimeout(c, f);
+    })(window, document.documentElement, 'ymab', 'varioqub-antiflicker', 4000, { 'metrika.70514191': true });
+</script>
+
+<script>
+(function(e, x, pe, r, i, me, nt){
+e[i]=e[i]||function(){(e[i].a=e[i].a||[]).push(arguments)},
+me=x.createElement(pe),me.async=1,me.src=r,nt=x.getElementsByTagName(pe)[0],nt.parentNode.insertBefore(me,nt),me.onerror;me.onerror=document.documentElement.classList && document.documentElement.classList.remove('varioqub-antiflicker')})
+(window, document, 'script', 'https://abt.s3.yandex.net/expjs/latest/exp.js', 'ymab');
+ymab('metrika.70514191', 'init', {}, function() { document.documentElement.classList.remove("async-hide"); });
+</script>
+<!-- End Varioqub experiments -->
+    <!--Crutches-->
+    <script type="text/javascript" async="" src="https://metrika.kontur.ru/static/js/tracker.new.js"></script><script charset="utf-8" data-webpack="skbkontur-site:chunk-610" src="https://kontur.ru/front/ver-453722396/build/js/konturru-main/610.index.deprecated.js"></script><script src="https://tp.kontur.ru/support/support_center.js" async=""></script><iframe src="about:blank"></iframe></head><body data-authenticated="true" data-theme-path="/theme/ver-1588503041" class="header-is-fixed"><noindex>
+        <style>
+
+    .header .all-products-menu-category-list__link img {
+        width: 24px;
+        height: 24px;
+    }
+
+    @media screen and (min-width: 768px) {
+        .main-header__inner {
+            min-height: 80px;
+        }
+    }
+    
+    /* WS-90285 */.lp-styles.text.invert.button:not(.button_transparent):not(.button_link):hover {
+        color: #15151D;
+    }
+    
+    /* WS-90557 */.invert.termTitle:after {
+        color: white!important;
+    }
+    
+    /* в блоке .price убрать <br> */
+    .price__current + br {
+        display: none !important;
+    }
+    
+    [data-responses] [class*="col-sm-4"] + span {
+        display: none;
+    }
+    
+    .invert .slider__item.slider__item.slider__item {
+        color: white;
+    }
+
+    /*для всплывашке на компасе*/
+    .product-popup .button.button_link {
+        color: var(--color-primary-product);
+    }
+    
+    /*для старых табов в ценах*/
+    .btn.tabs-links__item_active {
+        color: #fff !important;
+        background: #15151D !important;
+        background: var(--color-primary-product) !important;
+        box-shadow: inset 0 0 0 1px #15151D !important;
+        box-shadow: inset 0 0 0 1px var(--color-primary-product) !important;
+    }
+    
+    .header-menu__list {
+        max-height: none;
+    }
+    
+    .teaser-list__sizes > .t-medium.m-t-3:first-child {
+        margin-top: 0 !important;
+    }
+    
+    @media screen and (min-width: 992px) {
+        .header-menu__list {
+            max-height: 36px;
+        }
+    }
+    
+    /* WS-99516 */
+    .kontur-logo__item [src*="logo-stream-32.svg"],
+    .kontur-logo__item [src*="logo-stream-32.svg"] + .kontur-logo-image-invert {
+        width: 183px;
+    }
+    
+    /* WS-100946 */
+    .is-additional-menu-open .kontur-logo_product {
+        display: none !important;
+    }
+    
+    .is-additional-menu-open [data-logo-menu] {
+        display: block !important;
+    }
+    
+    /* WS-101065 */
+    .all-products-menu__drop.all-products-menu__drop {
+        width: calc(100% - 16px);
+    }
+    
+    @media screen and (max-width: 1260px) {
+        .all-products-menu__.landings-layoutclose {
+            display: none;
+        }
+    }
+    
+    dialog.entry-links {
+        max-width: none;
+    }
+    
+    dialog.entry-links:not([open]) {
+        visibility: hidden;
+    }
+    
+    .landings-layout {
+        overflow-x: clip;
+    }
+    /* баг счетчика на странице /career/vacancies */
+    input[onclick^="_tmr.push({ type:"] {
+     display: none !important;
+    }
+    
+    @media screen and (min-width: 375px) {
+        .cover-buttons .button.button_arrow:after {
+            min-width: 22px;
+        }
+    }
+    
+    /*fix специфичности иконки в тултипе. Убрать после патча WS-122609 */
+    .lp-styles [data-popover] .icon-ui.icon-ui_info, 
+    .lp-styles [data-tooltip] .icon-ui.icon-ui_info {
+        width: 16px;
+        height: 16px
+    }
+    /*костыль для лого в отзывах */
+    .review-author img {
+        max-width: 200px!important;
+    }
+</style>
+<script src="/script/text/CrutchManagerJS" async=""></script>    </noindex>
+    <!--#block_Crutches-->
+        <title>Официальный представитель Контура: Заработок до 60% от оплаты ваших клиентов — Партнёрство с Контуром</title>
+
+    <link rel="preconnect" href="https://esm.kontur.host" crossorigin="">
+<script type="module" src="https://services.kontur.ru/showcase/widget/loader"></script>
+
+
+
+
+<script type="application/json" data-showcase-widget="true" data-container-encoded="false">{"placementId":"ws_konturru_default","placementAreaId":"nonproduct","showcaseFormats":["Lightbox"],"count":1}</script>
+<noscript><iframe src="//www.googletagmanager.com/ns.html?id=GTM-NR6K2M" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>    <svg version="1.1" width="0" height="0" viewBox="0 0 0 0" display="none">
+        <defs>
+            
+            <g id="svg-chevrons" stroke="none" stroke-width="1" fill="currentColor" fill-rule="evenodd">
+                <g id="svg-chevron-up" transform="translate(-180.000000, -61.000000)" fill="currentColor">
+                    <path d="M199.565118,76 L190.60872,66.8629876 L190,66.2419917 L191.217441,65 L191.826161,65.6209959 L201.39128,75.3790041 L202,76 L201.69564,76.3104979 L201.39128,76.6209959 L191.826161,86.3790041 L191.217441,87 L190,85.7580083 L190.60872,85.1370124 L199.565118,76 L199.565118,76 Z" transform="translate(196.000000, 76.000000) scale(-1, -1) rotate(-270.000000) translate(-196.000000, -76.000000) "></path>
+                </g>
+                <g id="svg-chevron-down" transform="translate(-220.000000, -61.000000)" fill="currentColor">
+                    <path d="M239.565118,78 L230.60872,68.8629876 L230,68.2419917 L231.217441,67 L231.826161,67.6209959 L241.39128,77.3790041 L242,78 L241.69564,78.3104979 L241.39128,78.6209959 L231.826161,88.3790041 L231.217441,89 L230,87.7580083 L230.60872,87.1370124 L239.565118,78 L239.565118,78 Z" transform="translate(236.000000, 78.000000) scale(-1, 1) rotate(-270.000000) translate(-236.000000, -78.000000) "></path>
+                </g>
+                <g id="svg-chevron-left" transform="translate(-140.000000, -61.000000)" fill="currentColor">
+                    <path d="M158.565118,77 L149.60872,67.8629876 L149,67.2419917 L150.217441,66 L150.826161,66.6209959 L160.39128,76.3790041 L161,77 L160.69564,77.3104979 L160.39128,77.6209959 L150.826161,87.3790041 L150.217441,88 L149,86.7580083 L149.60872,86.1370124 L158.565118,77 L158.565118,77 Z" transform="translate(155.000000, 77.000000) scale(-1, 1) translate(-155.000000, -77.000000) "></path>
+                </g>
+                <g id="svg-chevron-right" transform="translate(-260.000000, -61.000000)" fill="currentColor">
+                    <path d="M280.565118,77 L271.60872,67.8629876 L271,67.2419917 L272.217441,66 L272.826161,66.6209959 L282.39128,76.3790041 L283,77 L282.69564,77.3104979 L282.39128,77.6209959 L272.826161,87.3790041 L272.217441,88 L271,86.7580083 L271.60872,86.1370124 L280.565118,77 L280.565118,77 Z"></path>
+                </g>
+            </g>
+            <g id="svg-arrows" stroke="none" stroke-width="1" fill="currentColor" fill-rule="evenodd">
+                <g id="svg-arrow-to-right" fill="none">
+                    <path d="M15 5L24 14L15 23" stroke="currentColor" stroke-width="2"></path>
+                    <path d="M23.5 14L2 14" stroke="currentColor" stroke-width="2"></path>
+                </g>
+            </g>
+            <g id="svg-check" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+                <g transform="translate(-100.000000, -61.000000)" stroke="currentColor" stroke-width="1.39999998">
+                    <g transform="translate(105.000000, 64.000000)">
+                        <path d="M16.6182806,3.54101428 C14.9738855,2.5621996 13.0525971,2 11,2 C4.92486775,2 0,6.92486775 0,13 C0,19.0751322 4.92486775,24 11,24 C17.0751322,24 22,19.0751322 22,13 C22,11.6104574 21.742352,10.2810917 21.2722228,9.05706984"></path>
+                        <path d="M5.74511719,11.9272461 L10.262207,17.1264648 L22.7993164,0.911621094"></path>
+                    </g>
+                </g>
+            </g>
+            <g id="svg-lupe" stroke="none" stroke-width="1" fill="none">
+                <circle cx="17.5" cy="17.5" r="11.25" stroke="#fff" stroke-width="2.5"></circle>
+                <path d="M34.9393 37.0607C35.5251 37.6464 36.4749 37.6464 37.0607 37.0607C37.6464 36.4749 37.6464 35.5251 37.0607 34.9393L34.9393 37.0607ZM23.9393 26.0607L34.9393 37.0607L37.0607 34.9393L26.0607 23.9393L23.9393 26.0607Z" fill="#fff"></path>
+            </g>
+            <g id="svg-play" stroke="none" stroke-width="1" fill="none">
+                <path d="M37.3794 19.8507C37.8789 20.1395 37.8789 20.8605 37.3794 21.1493L11.3754 36.1829C10.8754 36.4719 10.25 36.1111 10.25 35.5336L10.25 5.46643C10.25 4.88888 10.8754 4.52806 11.3754 4.81712L37.3794 19.8507Z" stroke="#fff" stroke-width="2.5"></path>
+            </g>
+            <g id="svg-arrow-to-forward" fill="none">
+                <path d="M4.80078 1.59961L11.2008 7.99961L4.80078 14.3996" stroke="currentColor" stroke-width="2"></path>
+            </g>
+            <g id="svg-mail" fill="none">
+                <path d="M22.9941 14.0039C22.985 14.569 22.7891 15.043 22.4062 15.4258C22.0234 15.8086 21.554 16 20.998 16H3.00586C2.44987 16 1.97591 15.8041 1.58398 15.4121C1.19206 15.0202 0.996094 14.5508 0.996094 14.0039V3.05275L6.05469 6.94924C7.16667 8.00653 8.19206 8.78127 9.13086 9.27346C10.0697 9.76564 11.0221 9.98439 11.9883 9.92971C12.9544 9.87502 13.9115 9.61525 14.8594 9.15041C15.8073 8.67645 16.9147 7.94273 18.1816 6.94924L22.9941 3.24416V14.0039ZM20.998 0.00392433C21.39 0.00392433 21.7773 0.1452 22.1602 0.427752L14.7227 6.30666C13.9935 6.87176 13.1276 7.17254 12.125 7.209C11.1224 7.24546 10.252 6.9857 9.51367 6.42971L1.93945 0.345721C2.30404 0.108742 2.65951 -0.00519025 3.00586 0.00392433H20.998Z" fill="currentColor"></path>
+            </g>
+            <g id="quote" fill="none">
+                <path fill="currentColor" fill-rule="evenodd" clip-rule="evenodd" d="M19.6534 19.8832C18.4516 20.3716 17.1103 20.5649 15.732 20.3846C11.4929 19.83 8.50896 15.9513 9.06713 11.7213C9.6253 7.49132 13.5142 4.51182 17.7533 5.06642C17.8387 5.0776 17.9237 5.09014 18.0081 5.104L18.0085 5.10203C23.2765 5.93436 29.1024 10.4525 27.0936 21.0973C25.687 28.5507 19.6567 33.2223 15.8147 35.5954C14.582 36.3568 12.988 36.0059 12.1049 34.8581C11.111 33.5662 11.3931 31.7665 12.7377 30.8435C14.9714 29.3102 17.5944 27.2101 18.9814 23.41C19.4326 22.1739 19.6326 20.9907 19.6534 19.8832ZM42.8585 19.8832C41.6567 20.3716 40.3154 20.5649 38.9371 20.3846C34.698 19.83 31.7141 15.9513 32.2722 11.7213C32.8304 7.49132 36.7193 4.51182 40.9584 5.06642C41.0438 5.0776 41.1288 5.09014 41.2132 5.104L41.2136 5.10203C46.4816 5.93436 52.3075 10.4525 50.2987 21.0973C48.8921 28.5507 42.8618 33.2223 39.0198 35.5954C37.7871 36.3568 36.1931 36.0059 35.31 34.8581C34.3161 33.5662 34.5982 31.7665 35.9428 30.8435C38.1765 29.3102 40.7995 27.2101 42.1865 23.41C42.6377 22.1739 42.8377 20.9907 42.8585 19.8832Z"></path>
+            </g>
+             <g id="svg-arrow-right" fill="none">
+                <path fill-rule="evenodd" clip-rule="evenodd" d="M17.1575 9.99997L0.713871 10L0.713867 8L17.1574 7.99997L11.1503 1.99283L12.5645 0.578613L20.9859 9.00001L12.5645 17.4214L11.1503 16.0072L17.1575 9.99997Z" fill="currentColor"></path>
+            </g>
+         
+        </defs>
+    </svg>
+
+
+        <div id="pageWrapper" class="page-layout">
+            <div class="page-layout__inner">
+                        <div class="page-layout__banner">
+            <div data-browser-update-toolbar="" style="position: relative;"></div>
+        <script src="https://kontur.ru/front/ver-453722396/build/js/modules/old-browser-warning.js" nomodule=""></script>
+
+
+         </div>
+                <div class="page-layout__header">
+
+
+<header class="header header_fixed  header_with-custom-sticky-logo " data-header="" data-header-sticky="true">
+    <div id="smallBannerContainer"></div>
+    <div class="header__inner" data-header-inner="">
+            <div class="header__item header__item_area-secondary-buttons">
+        <div class="all-products-menu" data-all-products-menu="">
+        <button type="button" class="burger" data-header-submenu-control="" data-burger-control="" data-id="622dec24-8b24-4cb0-83b6-34f0f569ba7d" aria-label="Контрол дополнительного меню">
+            <span class="burger__top"></span>
+            <span class="burger__middle"></span>
+            <span class="burger__bottom"></span>
+        </button>
+            <div id="622dec24-8b24-4cb0-83b6-34f0f569ba7d" class="all-products-menu__drop" data-all-product-menu-drop="">
+
+                <div class="all-products-menu__inner">
+                    <div class="all-products-menu__grid all-products-menu__grid_two-columns">
+                            <div class="all-products-menu__title">Экосистема продуктов для бизнеса</div>
+                        <div class="all-products-menu__nav">
+                <div class="all-products-menu__categories" data-menu-task="">
+        <div class="all-products-menu-category-list" role="list">
+                <div class="all-products-menu-category-list__group">
+        <div class="all-products-menu-category-list__item ">
+                <a class="all-products-menu-category-list__link" data-category-link="" href="https://kontur.ru/products/docs?using=switcher&amp;from=kontur.ru%2fpartnership" data-event-name="docs">
+        <img src="https://s.kontur.ru/common-v2/icons-ui/black/doc-arrow-sync/doc-arrow-sync-24-regular.svg" width="24" height="24" aria-hidden="true">
+                    Электронный документооборот
+                </a>
+        </div>
+        <div class="all-products-menu-category-list__item ">
+                <a class="all-products-menu-category-list__link" data-category-link="" href="https://kontur.ru/products/reporting?using=switcher&amp;from=kontur.ru%2fpartnership" data-event-name="reporting">
+        <img src="https://s.kontur.ru/common-v2/icons-ui/black/check-circle-cut/check-circle-cut-24-regular.svg" width="24" height="24" aria-hidden="true">
+                    Учет и&nbsp;отчетность
+                </a>
+        </div>
+                </div>
+                <div class="all-products-menu-category-list__group">
+        <div class="all-products-menu-category-list__item ">
+                <a class="all-products-menu-category-list__link" data-category-link="" href="https://kontur.ru/products/check?using=switcher&amp;from=kontur.ru%2fpartnership" data-event-name="check">
+        <img src="https://s.kontur.ru/common-v2/icons-ui/black/security-shield/security-shield-24-regular.svg" width="24" height="24" aria-hidden="true">
+                    Проверка контрагентов
+                </a>
+        </div>
+        <div class="all-products-menu-category-list__item ">
+                <a class="all-products-menu-category-list__link" data-category-link="" href="https://kontur.ru/products/retail?using=switcher&amp;from=kontur.ru%2fpartnership" data-event-name="retail">
+        <img src="https://s.kontur.ru/common-v2/icons-ui/black/market-register-classic/market-register-classic-24-regular.svg" width="24" height="24" aria-hidden="true">
+                    Торговля и&nbsp;кассы
+                </a>
+        </div>
+                </div>
+                <div class="all-products-menu-category-list__group">
+        <div class="all-products-menu-category-list__item ">
+                <a class="all-products-menu-category-list__link" data-category-link="" href="https://kontur.ru/products/trades?using=switcher&amp;from=kontur.ru%2fpartnership" data-event-name="trades">
+        <img src="https://s.kontur.ru/common-v2/icons-ui/black/delivery-box-iso-closed/delivery-box-iso-closed-24-regular.svg" width="24" height="24" aria-hidden="true">
+                    Участие в&nbsp;закупках
+                </a>
+        </div>
+        <div class="all-products-menu-category-list__item ">
+                <a class="all-products-menu-category-list__link" data-category-link="" href="https://kontur.ru/products/nedvizhimost?using=switcher&amp;from=kontur.ru%2fpartnership" data-event-name="nedvizhimost">
+        <img src="https://s.kontur.ru/common-v2/icons-ui/black/building-office-alt/building-office-alt-24-regular.svg" width="24" height="24" aria-hidden="true">
+                    Сделки с&nbsp;недвижимостью
+                </a>
+        </div>
+                </div>
+                <div class="all-products-menu-category-list__group">
+        <div class="all-products-menu-category-list__item ">
+                <a class="all-products-menu-category-list__link" data-category-link="" href="https://kontur.ru/products/markirovka?using=switcher&amp;from=kontur.ru%2fpartnership" data-event-name="markirovka">
+        <img src="https://s.kontur.ru/common-v2/icons-ui/black/delivery-box-iso/delivery-box-iso-24-regular.svg" width="24" height="24" aria-hidden="true">
+                    Маркировка товаров
+                </a>
+        </div>
+        <div class="all-products-menu-category-list__item ">
+                <a class="all-products-menu-category-list__link" data-category-link="" href="https://kontur.ru/products/communications?using=switcher&amp;from=kontur.ru%2fpartnership" data-event-name="communications">
+        <img src="https://s.kontur.ru/common-v2/icons-ui/black/tech-cam-video/tech-cam-video-24-regular.svg" width="24" height="24" aria-hidden="true">
+                    Коммуникации
+                </a>
+        </div>
+                </div>
+                <div class="all-products-menu-category-list__group">
+        <div class="all-products-menu-category-list__item ">
+                <a class="all-products-menu-category-list__link" data-category-link="" href="https://kontur.ru/products/otkrytie-scheta?using=switcher&amp;from=kontur.ru%2fpartnership" data-event-name="otkrytie-scheta">
+        <img src="https://s.kontur.ru/common-v2/icons-ui/black/money-wallet-a/money-wallet-a-24-regular.svg" width="24" height="24" aria-hidden="true">
+                    Банковские услуги
+                </a>
+        </div>
+        <div class="all-products-menu-category-list__item ">
+                <a class="all-products-menu-category-list__link" data-category-link="" href="https://kontur.ru/products/sales-and-marketing?using=switcher&amp;from=kontur.ru%2fpartnership" data-event-name="sales-and-marketing">
+        <img src="https://s.kontur.ru/common-v2/icons-ui/black/data-chart-pie-a-1/data-chart-pie-a-1-24-regular.svg" width="24" height="24" aria-hidden="true">
+                    Поиск клиентов
+                </a>
+        </div>
+                </div>
+                <div class="all-products-menu-category-list__group">
+        <div class="all-products-menu-category-list__item ">
+                <a class="all-products-menu-category-list__link" data-category-link="" href="https://kontur.ru/products/information-security?using=switcher&amp;from=kontur.ru%2fpartnership" data-event-name="information-security">
+        <img src="https://s.kontur.ru/common-v2/icons-ui/black/security-lock-closed/security-lock-closed-24-regular.svg" width="24" height="24" aria-hidden="true">
+                    Информационная безопасность
+                </a>
+        </div>
+        <div class="all-products-menu-category-list__item ">
+                <a class="all-products-menu-category-list__link" data-category-link="" href="https://kontur.ru/products/ep?using=switcher&amp;from=kontur.ru%2fpartnership" data-event-name="ep">
+        <img src="https://s.kontur.ru/common-v2/icons-ui/black/cert-signature/cert-signature-24-regular.svg" width="24" height="24" aria-hidden="true">
+                    Электронные подписи
+                </a>
+        </div>
+                </div>
+        </div>
+                </div>
+                <div class="all-products-menu__categories" data-menu-segment="">
+        <div class="all-products-menu-category-list all-products-menu-category-list_separator" role="list">
+                <div class="all-products-menu-category-list__group">
+        <div class="all-products-menu-category-list__item ">
+                <a class="all-products-menu-category-list__link" data-category-link="" href="https://kontur.ru/products/start?using=switcher&amp;from=kontur.ru%2fpartnership" data-event-name="start">
+                    Новому бизнесу
+                </a>
+        </div>
+        <div class="all-products-menu-category-list__item ">
+                <a class="all-products-menu-category-list__link" data-category-link="" href="https://kontur.ru/products/suppliers?using=switcher&amp;from=kontur.ru%2fpartnership" data-event-name="suppliers">
+                    Ритейлу и&nbsp;поставщикам
+                </a>
+        </div>
+                </div>
+                <div class="all-products-menu-category-list__group">
+        <div class="all-products-menu-category-list__item ">
+                <a class="all-products-menu-category-list__link" data-category-link="" href="https://kontur.ru/products/big-business?using=switcher&amp;from=kontur.ru%2fpartnership" data-event-name="big-business">
+                    Крупному бизнесу
+                </a>
+        </div>
+        <div class="all-products-menu-category-list__item ">
+                <a class="all-products-menu-category-list__link" data-category-link="" href="https://kontur.ru/products/gis?using=switcher&amp;from=kontur.ru%2fpartnership" data-event-name="gis">
+                    Работа с&nbsp;госсистемами
+                </a>
+        </div>
+                </div>
+                <div class="all-products-menu-category-list__group">
+        <div class="all-products-menu-category-list__item ">
+                <a class="all-products-menu-category-list__link" data-category-link="" href="https://kontur.ru/products/state?using=switcher&amp;from=kontur.ru%2fpartnership" data-event-name="state">
+                    Государству
+                </a>
+        </div>
+        <div class="all-products-menu-category-list__item ">
+                <a class="all-products-menu-category-list__link" data-category-link="" href="https://kontur.ru/products/logistika?using=switcher&amp;from=kontur.ru%2fpartnership" data-event-name="logistika">
+                    Транспортный ЭДО 2026
+                </a>
+        </div>
+                </div>
+        </div>
+                </div>
+        <a class="all-products-menu__link" href="https://kontur.ru/products?using=switcher&amp;from=kontur.ru%2fpartnership" data-event-name="event_switcher_all_products">
+            Все продукты и решения
+            <img src="https://s.kontur.ru/web-sites/images/icons-ui/white/arrow-a-up-right/arrow-a-up-right-56.svg" width="24" height="24" alt="" aria-hidden="true">
+        </a>
+                        </div>
+
+                            <div class="all-products-menu__products">
+                                <script type="application/json" data-showcase-widget="true" data-container-encoded="false">{"placementId":"ws_konturru_offers","showcaseFormats":["CardGraphic"],"viewType":"Slider1","count":1}</script>
+                            </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+            </div>
+
+        <div class="header__item header__item_area-logo">
+        <div class="kontur-logo" data-logo-default="">
+            <a class="kontur-logo__item" href="/">
+                <img src="https://s.kontur.ru/common-v2/logos/logo-kontur-32.svg" alt="Контур" width="auto" height="32" class="kontur-logo-image">
+                
+            </a>
+            <a class="kontur-logo__item kontur-logo__item_suffix" href="/partnership">
+                <img src="/theme/ver-1588503041/images/logo/skbkontur-partnership-text.svg" alt="Партнерство" width="auto" height="32" class="kontur-logo-image">
+                
+            </a>
+        </div>
+        <span class="kontur-logo" data-logo-menu="" hidden="" data-event-name="event_switcher_logo_click">
+            <a class="kontur-logo__item" href="https://kontur.ru">
+                <img src="https://s.kontur.ru/common-v2/logos/logo-kontur-32.svg" alt="Контур" width="auto" height="32" class="kontur-logo-image">
+                
+            </a>
+        </span>
+        </div>
+            <div class="header__item header__item_area-logo-sticky">
+            <a href="/partnership" class="sticky-header-logo sticky-header-logo_link">
+        <div class="sticky-header-logo__product-name sticky-header-logo__product-name_only">Партнерство</div>
+            </a>
+            </div>
+        <nav class="header__item header__item_area-main-navigation">
+            
+
+<ul class="header-menu header-menu_align-right" aria-label="navigation" data-desktop-menu="" role="menubar">
+
+        <li class="header-menu__item header-menu__item_desktop header-menu__item_active" data-desktop-menu-item="" data-id="28850356-a33d-4301-80b1-ac858dcbe306" data-type="complex" role="none" style="order: 0">
+        <button type="button" class="header-menu__link header-menu__link_submenu-control" data-header-submenu-control="" data-id="02721504-3c84-4c12-9c6b-ea2df917826c" data-event-name="event-menu-/partnership/formats-click" role="menuitem" tabindex="0">
+            Форматы сотрудничества
+        <svg class="submenu-control-arrow" width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path fill-rule="evenodd" clip-rule="evenodd" d="M2.96967 5.46967C3.26257 5.17678 3.73744 5.17678 4.03033 5.46967L7.8232 9.26256C7.92083 9.36019 8.07912 9.36019 8.17675 9.26256L11.9697 5.46967C12.2626 5.17678 12.7374 5.17678 13.0303 5.46967C13.3232 5.76257 13.3232 6.23744 13.0303 6.53033L9.23741 10.3232C8.55399 11.0066 7.44595 11.0066 6.76254 10.3232L2.96967 6.53033C2.67678 6.23743 2.67678 5.76256 2.96967 5.46967Z" fill="currentColor"></path>
+        </svg>
+        </button>
+        <div id="02721504-3c84-4c12-9c6b-ea2df917826c" class="header-flex-menu header-flex-menu_one-column" role="listbox" hidden="" data-header-flex-menu="" style="max-height: 640px;">
+            <div class="header-flex-menu__body">
+                    <div class="header-flex-menu__item-wrap header-flex-menu__item-wrap_without-submenu">
+                        <div class="header-flex-menu__item-main">
+        <span class="header-flex-menu__item header-flex-menu__item_active" role="menuitem">
+            Официальный представитель
+        </span>
+                        </div>
+
+                    </div>
+                    <div class="header-flex-menu__item-wrap header-flex-menu__item-wrap_without-submenu">
+                        <div class="header-flex-menu__item-main">
+        <a href="/partnership/online" data-event-name="event-menu-/partnership/online-click" class="header-flex-menu__item" role="menuitem">
+            Реферальная программа
+        </a>
+                        </div>
+
+                    </div>
+                    <div class="header-flex-menu__item-wrap header-flex-menu__item-wrap_without-submenu">
+                        <div class="header-flex-menu__item-main">
+        <a href="/lp/partnership-cabinet" data-event-name="event-menu-/lp/partnership-cabinet-click" class="header-flex-menu__item" role="menuitem">
+            Лицензионное партнерство
+        </a>
+                        </div>
+
+                    </div>
+                    <div class="header-flex-menu__item-wrap header-flex-menu__item-wrap_without-submenu">
+                        <div class="header-flex-menu__item-main">
+        <a href="/partnership/partner-tech" data-event-name="event-menu-/partnership/partner-tech-click" class="header-flex-menu__item" role="menuitem">
+            Технологическое партнерство
+        </a>
+                        </div>
+
+                    </div>
+                    <div class="header-flex-menu__item-wrap header-flex-menu__item-wrap_without-submenu">
+                        <div class="header-flex-menu__item-main">
+        <a href="/partnership/hybrid" data-event-name="event-menu-/partnership/hybrid-click" class="header-flex-menu__item" role="menuitem">
+            Гибридный формат
+        </a>
+                        </div>
+
+                    </div>
+            </div>
+        </div>
+        </li>
+        <li class="header-menu__item header-menu__item_desktop" data-desktop-menu-item="" data-id="51e8d95d-4811-4b97-bada-4da0fd331b66" data-type="simple" role="none" style="order: 1">
+    <a class="header-menu__link" href="/partnership/blog" data-event-name="event-menu-/partnership/blog-click" role="menuitem" tabindex="0">
+        Блог
+    </a>
+        </li>
+
+    <li class="header-menu__item header-menu__item_adaptive is-hidden" data-flex-menu-parent="" role="none" style="order: 2">
+    <a class="header-menu__link header-menu__link_submenu-control" data-header-submenu-control="" data-id="d8b7aa7f-1365-40b0-b34d-7afdb6c85b27" aria-label="Контролл выпадающего десктопного меню" tabindex="-1" role="menuitem">
+        <span data-flex-menu-toggle="" data-locale="ru">
+            Ещё
+        </span>
+        <svg class="submenu-control-arrow" width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path fill-rule="evenodd" clip-rule="evenodd" d="M2.96967 5.46967C3.26257 5.17678 3.73744 5.17678 4.03033 5.46967L7.8232 9.26256C7.92083 9.36019 8.07912 9.36019 8.17675 9.26256L11.9697 5.46967C12.2626 5.17678 12.7374 5.17678 13.0303 5.46967C13.3232 5.76257 13.3232 6.23744 13.0303 6.53033L9.23741 10.3232C8.55399 11.0066 7.44595 11.0066 6.76254 10.3232L2.96967 6.53033C2.67678 6.23743 2.67678 5.76256 2.96967 5.46967Z" fill="currentColor"></path>
+        </svg>
+    </a>
+    <button type="button" class="burger" data-header-submenu-control="" data-id="d8b7aa7f-1365-40b0-b34d-7afdb6c85b27" aria-label="Контролл основного меню">
+        <span class="burger__top"></span>
+        <span class="burger__middle"></span>
+        <span class="burger__bottom"></span>
+    </button>
+    <div id="d8b7aa7f-1365-40b0-b34d-7afdb6c85b27" class="header-flex-menu header-flex-menu_sm-align-right header-flex-menu_simple" data-flex-menu-popup="" hidden="">
+    <ul class="header-flex-menu__body" data-flex-menu="" data-flex-menu-mobile="" data-type="complex" role="tree" hidden="">
+                        <li class="header-flex-menu__group is-hidden " role="treeitem" data-flex-menu-item="">
+                            <div class="flex-menu-collapse" data-header-flex-menu-collapse="">
+                                <div class="flex-menu-collapse__title">
+        <a href="/partnership/sclegal" data-event-name="event-menu-/partnership/formats-click" class="header-flex-menu__item header-flex-menu__item_title" role="menuitem">
+            Форматы сотрудничества
+        </a>
+                                    <button class="flex-menu-collapse__button" data-flex-menu-collapse-toggle="">
+                                        <div class="flex-menu-collapse__icon-wrap">
+                                            <img src="https://s.kontur.ru/common-v2/icons-ui/black/arrow-c-down/arrow-c-down-20-regular.svg" alt="" loading="lazy">
+                                        </div>
+                                    </button>
+                                </div>
+                                <div class="flex-menu-collapse__content">
+                                        <div class="flex-menu-collapse__subTitle ">
+        <span class="header-flex-menu__item header-flex-menu__item_active" role="menuitem">
+            Официальный представитель
+        </span>
+                                        </div>
+                                        <div class="flex-menu-collapse__subTitle ">
+        <a href="/partnership/online" data-event-name="event-menu-/partnership/online-click" class="header-flex-menu__item" role="menuitem">
+            Реферальная программа
+        </a>
+                                        </div>
+                                        <div class="flex-menu-collapse__subTitle ">
+        <a href="/lp/partnership-cabinet" data-event-name="event-menu-/lp/partnership-cabinet-click" class="header-flex-menu__item" role="menuitem">
+            Лицензионное партнерство
+        </a>
+                                        </div>
+                                        <div class="flex-menu-collapse__subTitle ">
+        <a href="/partnership/partner-tech" data-event-name="event-menu-/partnership/partner-tech-click" class="header-flex-menu__item" role="menuitem">
+            Технологическое партнерство
+        </a>
+                                        </div>
+                                        <div class="flex-menu-collapse__subTitle ">
+        <a href="/partnership/hybrid" data-event-name="event-menu-/partnership/hybrid-click" class="header-flex-menu__item" role="menuitem">
+            Гибридный формат
+        </a>
+                                        </div>
+                                </div>
+                            </div>
+                        </li>
+                        <li class="header-flex-menu__group is-hidden header-flex-menu__group_without-submenu" role="treeitem" data-flex-menu-item="">
+    <div>
+        <a href="/partnership/blog" data-event-name="event-menu-/partnership/blog-click" class="header-flex-menu__item header-flex-menu__item_title" role="menuitem">
+            Блог
+        </a>
+
+    </div>
+                        </li>
+            </ul>
+    <ul class="header-flex-menu__body" data-flex-menu="" data-flex-menu-desktop="" data-type="complex" role="tree">
+                        <li class="header-flex-menu__group is-hidden " role="treeitem" data-flex-menu-item="">
+                            <div class="flex-menu-collapse" data-header-flex-menu-collapse="">
+                                <div class="flex-menu-collapse__title">
+        <a href="/partnership/sclegal" data-event-name="event-menu-/partnership/formats-click" class="header-flex-menu__item header-flex-menu__item_title" role="menuitem">
+            Форматы сотрудничества
+        </a>
+                                    <button class="flex-menu-collapse__button" data-flex-menu-collapse-toggle="">
+                                        <div class="flex-menu-collapse__icon-wrap">
+                                            <img src="https://s.kontur.ru/common-v2/icons-ui/black/arrow-c-down/arrow-c-down-20-regular.svg" alt="" loading="lazy">
+                                        </div>
+                                    </button>
+                                </div>
+                                <div class="flex-menu-collapse__content">
+                                        <div class="flex-menu-collapse__subTitle ">
+        <span class="header-flex-menu__item header-flex-menu__item_active" role="menuitem">
+            Официальный представитель
+        </span>
+                                        </div>
+                                        <div class="flex-menu-collapse__subTitle ">
+        <a href="/partnership/online" data-event-name="event-menu-/partnership/online-click" class="header-flex-menu__item" role="menuitem">
+            Реферальная программа
+        </a>
+                                        </div>
+                                        <div class="flex-menu-collapse__subTitle ">
+        <a href="/lp/partnership-cabinet" data-event-name="event-menu-/lp/partnership-cabinet-click" class="header-flex-menu__item" role="menuitem">
+            Лицензионное партнерство
+        </a>
+                                        </div>
+                                        <div class="flex-menu-collapse__subTitle ">
+        <a href="/partnership/partner-tech" data-event-name="event-menu-/partnership/partner-tech-click" class="header-flex-menu__item" role="menuitem">
+            Технологическое партнерство
+        </a>
+                                        </div>
+                                        <div class="flex-menu-collapse__subTitle ">
+        <a href="/partnership/hybrid" data-event-name="event-menu-/partnership/hybrid-click" class="header-flex-menu__item" role="menuitem">
+            Гибридный формат
+        </a>
+                                        </div>
+                                </div>
+                            </div>
+                        </li>
+                        <li class="header-flex-menu__group is-hidden header-flex-menu__group_without-submenu" role="treeitem" data-flex-menu-item="">
+    <div>
+        <a href="/partnership/blog" data-event-name="event-menu-/partnership/blog-click" class="header-flex-menu__item header-flex-menu__item_title" role="menuitem">
+            Блог
+        </a>
+
+    </div>
+                        </li>
+            </ul>
+
+            <div class="header-flex-menu__footer">
+                
+
+    <div class="header-menu header-menu_target-list header-menu_fill">
+        <div class="header-menu__item header-menu__item_all-product-link">
+    <a class="header-menu__link" href="https://kontur.ru/products" role="menuitem" tabindex="0">
+        Все продукты Контура
+    </a>
+        </div>
+    </div>
+
+
+<ul class="header-menu header-menu_target-buttons">
+</ul>
+            </div>
+    </div>
+    </li>
+</ul>
+        </nav>
+    </div>
+</header>
+
+         </div>
+                <main class="page-layout__content">
+            <div class="lp-styles" data-lp-styles="">
+                <div class="lp-forms">
+                    
+
+
+
+
+
+
+
+
+
+
+
+<!-- #block_CoverContentButtonsIllustration -->
+<section class="cover-section cover-section_no-indents-bottom">
+  <div class="cover-block">
+    <div class="cover-block__inner">
+      <div class="m-b-n-2 m-b-0">
+        <div class="cover-block__illustration">
+          <img src="https://kontur.ru/Files/userfiles/image/partnership/sclegal-1.png" class="image" loading="lazy" alt="">
+        </div>
+      </div>
+      <div class="cover-block__content cover-block__content_align-left">
+        <div class="row">
+          <div class="col-sm-6 col-md-7">
+            <div class="m-b-medium">
+              <h1 class="h1 m-b-small">Официальный представитель</h1>
+              <p class="t-large">Зарабатывайте до&nbsp;60% с&nbsp;продаж сервисов для&nbsp;бизнеса и&nbsp;монетизируйте
+                существующую
+                клиентскую базу: более 70 продуктов для&nbsp;продаж, быстрый старт, обучение и&nbsp;поддержка.</p>
+            </div>
+            <div class="cover-buttons cover-buttons_align-left">
+              <a href="#order" class="button button_size-xlarge button_secondary" data-event-name="visual-button-click" data-open-partnership-lightbox="">Стать
+                партнером</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- END #block_CoverContentButtonsIllustration -->
+
+<section class="section section_no-indents">
+  <div class="section-block section-block_no-indents-top">
+    <div class="section-block__header section-block__header_width-full section-block__header_align-left">
+      <h2 class="chapter">Партнерство, которое приносит доход</h2>
+    </div>
+    <div class="section-block__content">
+      <div class="card card_size-xsmall card_fill-accent box-shadow-none bg-xs-only-hide bg-cover bg-center bg-lg-right bg-no-repeat h-100 p-a-sm-2" style="background-image: url(https://kontur.ru/Files/userfiles/image/partnership/img-sclegal-1.png);">
+        <div class="row justify-content-between">
+          <div class="col-sm-5 col-lg-4">
+            <p class="chapter text-semibold invert m-t-sm-3 m-l-sm-3">Подключайтесь к&nbsp;программе за&nbsp;7&nbsp;дней
+            </p>
+          </div>
+          <div class="col-sm-5 col-md-4">
+            <div class="card card_size-xsmall card_fill-white box-shadow-none">
+              <p class="t-preset-28 text-semibold m-b-2">Всё для&nbsp;старта</p>
+              <p class="t-medium">Обучение, база знаний и&nbsp;материалы для&nbsp;продаж</p>
+              <hr class="m-y-2 m-y-sm-3">
+              <p class="t-preset-28 text-semibold m-b-2">Техподдержка 24/7</p>
+              <p class="t-medium">Техподдержка для&nbsp;ваших клиентов и&nbsp;помощь для&nbsp;вас </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="section-block section-block_no-indents-top">
+    <div class="section-block__header section-block__header_width-full section-block__header_align-left">
+      <h2 class="chapter">Кому подойдет</h2>
+    </div>
+    <div class="section-block__content">
+      <div class="row compact-gutters">
+        <div class="col-sm-5">
+          <div class="card card_size-xsmall box-shadow-none h-100" style="background:rgba(132, 75, 236, 1); ">
+            <p class="t-preset-28 text-semibold invert">Тем, кто хочет строить полноценное направление продаж</p>
+          </div>
+        </div>
+        <div class="col-sm-7">
+          <div class="row compact-gutters">
+            <div class="col-sm-7 col-md-6 col-lg-5">
+              <div class="card card_size-medium card_fill-white box-shadow-none border-radius-medium border-medium p-a-3 p-a-sm-2 p-a-md-3 h-100">
+                <p class="t-large">Предпринимателям</p>
+              </div>
+            </div>
+            <div class="col-sm-5 col-md-6 col-lg-7">
+              <div class="card card_size-medium card_fill-white box-shadow-none border-radius-medium border-medium p-a-3 p-a-sm-2 p-a-md-3 h-100">
+                <p class="t-large">Региональным партнерам</p>
+              </div>
+            </div>
+            <div class="col-sm-6 col-lg-7">
+              <div class="card card_size-medium card_fill-white box-shadow-none border-radius-medium border-medium p-a-3 p-a-sm-2 p-a-md-3 h-100">
+                <p class="t-large">Командам, которые готовы вести клиентов</p>
+              </div>
+            </div>
+            <div class="col-sm-6 col-lg-5">
+              <div class="card card_size-medium card_fill-white box-shadow-none border-radius-medium border-medium p-a-3 p-a-sm-2 p-a-md-3 h-100">
+                <p class="t-large">Менеджерам по&nbsp;продажам</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="section-block section-block_no-indents-top">
+    <div class="section-block__header section-block__header_width-full section-block__header_align-left">
+      <h2 class="chapter">Как это работает</h2>
+    </div>
+    <div class="section-block__content">
+
+      <!-- #AdvantagesThreeColumnsLineIcons -->
+      <div class="row">
+        <div class="col-sm-10 col-md-4 m-b-3 m-b-sm-4 m-b-md-0">
+          <div class="d-sm-flex flex-md-column text-left">
+            <div class="flex-shrink-0"><img src="https://s.kontur.ru/common-v2/icons-ui/black/ui-cursor-a-window/ui-cursor-a-window-64-regular.svg" width="64" height="64" class="icon-ui icon-ui_primary" loading="lazy" aria-hidden="true" alt=""></div>
+            <div class="m-l-sm-2 m-l-md-0 m-t-2 m-t-sm-0 m-t-md-2">
+              <p class="t-preset-28 text-semibold m-b-2">Привлекаете нового клиента</p>
+              <p class="t-medium">Предлагаете готовые решения как официальный партнер</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-sm-10 col-md-4 m-b-3 m-b-sm-4 m-b-md-0">
+          <div class="d-sm-flex flex-md-column text-left">
+            <div class="flex-shrink-0"><img src="https://s.kontur.ru/common-v2/icons-ui/black/face-a-happy/face-a-happy-64-regular.svg" width="64" height="64" class="icon-ui icon-ui_primary" loading="lazy" aria-hidden="true" alt=""></div>
+            <div class="m-l-sm-2 m-l-md-0 m-t-2 m-t-sm-0 m-t-md-2">
+              <p class="t-preset-28 text-semibold m-b-2">Продаете сервисы Контура</p>
+              <p class="t-medium">Сопровождаете подключение клиента и&nbsp;сохраняете его в&nbsp;своей базе</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-sm-10 col-md-4 m-b-3 m-b-sm-4 m-b-md-0">
+          <div class="d-sm-flex flex-md-column text-left">
+            <div class="flex-shrink-0"><img src="https://s.kontur.ru/common-v2/icons-ui/black/money-type-coins/money-type-coins-64-regular.svg" width="64" height="64" class="icon-ui icon-ui_primary" loading="lazy" aria-hidden="true" alt=""></div>
+            <div class="m-l-sm-2 m-l-md-0 m-t-2 m-t-sm-0 m-t-md-2">
+              <p class="t-preset-28 text-semibold m-b-2">Получаете вознаграждение</p>
+              <p class="t-medium">Зарабатываете на&nbsp;подключении сервисов и&nbsp;выводите бонусы ежемесячно</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- END #AdvantagesThreeColumnsLineIcons -->
+
+    </div>
+  </div>
+</section>
+
+<!-- #FeaturesSectionGrayWithCards -->
+<section class="section section_rounded section_no-indents section_width-fixed bg-sm-down-hide" style="background-color:#15151d;">
+  <div class="section-block section-block_compact">
+    <div class="section-block__content">
+      <div class="row">
+        <div class="col-sm-6 invert">
+          <h2 class="chapter m-b-small">Понятная схема дохода и&nbsp;развития</h2>
+          <p class="t-medium m-b-2 m-b-sm-3">Подключите 10 клиентов со&nbsp;средним чеком 10&nbsp;000&nbsp;₽. Оборот
+            составит 100&nbsp;000
+            ₽, а
+            вознаграждение — до&nbsp;60&nbsp;000&nbsp;₽. Дополнительно вы получаете доход с&nbsp;каждого продления.</p>
+          <a href="#order" data-open-partnership-lightbox="" class="button button_size-medium" data-event-name="button-click">Присоединиться к
+            программе</a>
+        </div>
+        <div class="col-sm-6">
+          <img class="image" src="https://kontur.ru/Files/userfiles/image/partnership/img-sclegal-2.png">
+        </div>
+      </div>
+      <div class="m-t-large">
+        <div class="row compact-gutters">
+          <div class="col-md-4">
+            <div class="card card_size-xsmall h-100 box-shadow-none invert" style="background: #313239; ">
+              <p class="t-preset-28 text-semibold">Старт</p>
+              <ul class="list-icons list-icons_icon-custom list-icons_size-medium invert m-t-2" style="background-image:url(https://s.kontur.ru/common-v2/icons-ui/white/check-a/check-a-32-regular%402x.png)">
+                <li>Подключение к&nbsp;партнерской программе</li>
+                <li>Изучение продуктов Контура</li>
+                <li>Подготовка к&nbsp;первым продажам</li>
+              </ul>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="card card_size-xsmall h-100 box-shadow-none invert" style="background:#313239; ">
+              <p class="t-preset-28 text-semibold">Рост</p>
+              <ul class="list-icons list-icons_icon-custom list-icons_size-medium invert m-t-2" style="background-image:url(https://s.kontur.ru/common-v2/icons-ui/white/check-a/check-a-32-regular%402x.png)">
+                <li>Первые подключения клиентов</li>
+                <li>Расширение продуктовой линейки</li>
+                <li>Ориентир — от&nbsp;200&nbsp;000&nbsp;₽ за&nbsp;6 месяцев</li>
+              </ul>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="card card_size-xsmall h-100 box-shadow-none invert" style="background:#313239; ">
+              <p class="t-preset-28 text-semibold">Развитие</p>
+              <ul class="list-icons list-icons_icon-custom list-icons_size-medium invert m-t-2" style="background-image:url(https://s.kontur.ru/common-v2/icons-ui/white/check-a/check-a-32-regular%402x.png)">
+                <li>Масштабирование продаж</li>
+                <li>Работа с&nbsp;региональной командой</li>
+                <li>Ориентир — 500&nbsp;000&nbsp;₽ в&nbsp;первый год и&nbsp;1&nbsp;200&nbsp;000&nbsp;₽ во&nbsp;второй
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- END #FeaturesSectionGrayWithCards -->
+
+<!-- #StepsRight -->
+<section class="section section_no-indents section_width-full">
+  <div class="section-block">
+    <div class="section-block__content">
+      <div class="row">
+        <div class="col-sm-5  m-b-2 m-b-md-0">
+          <h2 class="chapter">Несколько шагов к&nbsp;заработку</h2>
+        </div>
+        <div class="col-sm-7">
+          <div class="row  m-b-n-3">
+            <div class="col-sm-1 col-md-3 m-b-2 m-b-sm-5">
+              <div class="text-numbers-monospace text-md-right"><span class="chapter">1<!-- -->.</span>
+              </div>
+            </div>
+            <div class="col m-b-small">
+              <p class="t-medium">Заполните анкету партнера и&nbsp;подпишите заявление о&nbsp;присоединении
+                к&nbsp;оферте</p>
+            </div>
+          </div>
+          <div class="row m-t-3 m-t-sm-5 m-b-n-3 align-items-center">
+            <div class="col-sm-1 col-md-3 m-b-2 m-b-sm-5">
+              <div class="text-numbers-monospace text-md-right"><span class="chapter">2<!-- -->.</span>
+              </div>
+            </div>
+            <div class="col m-b-small">
+              <p class="t-medium">Выберите формат работы и&nbsp;пройдите обучение</p>
+            </div>
+          </div>
+          <div class="row m-t-3 m-t-sm-5 m-b-n-3">
+            <div class="col-sm-1 col-md-3 m-b-2 m-b-sm-5">
+              <div class="text-numbers-monospace text-md-right"><span class="chapter">3<!-- -->.</span>
+              </div>
+            </div>
+            <div class="col m-b-small">
+              <p class="t-medium">Начните продавать — уже через&nbsp;неделю после подключения к&nbsp;программе</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+  <!-- #CardsWithProductIconLarge -->
+  <!-- Несколько блоков.section-block стоит объединять в один блок.section (этаж), если они выводятся на общем фоне -->
+  <div class="section-block section-block_no-indents-top">
+    <div class="section-block__content">
+      <div class="card card_size-medium card_fill-accent box-shadow-none bg-xs-only-hide bg-cover bg-right bg-no-repeat h-100" style="background-image: url(https://kontur.ru/Files/userfiles/image/partnership/img-sclegal-3.png);">
+        <div class="row align-items-center m-y-sm-4">
+          <div class="col-sm-6 invert">
+
+            <h3 class="chapter m-b-2 m-b-md-3">Присоединяйтесь к&nbsp;партнерской программе Контура</h3>
+            <a href="#order" data-open-partnership-lightbox="" class="button button_primary button_size-large" data-event-name="button-click">Стать
+              партнером</a>
+
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <!-- END #CardsWithProductIconLarge -->
+
+
+  <!-- #ReviewItemsSliderArrowsOutsideText -->
+  <!-- Несколько блоков.section-block стоит объединять в один блок.section (этаж), если они выводятся на общем фоне -->
+  <div class="d-none section-block section-block_no-indents-top">
+    <div class="section-block__header section-block__header_width-full section-block__header_align-left">
+      <div class="d-flex justify-content-between align-items-end">
+        <h2 class="chapter m-b-0">Опыт партнеров</h2>
+        <div id="ReviewItemsSliderArrowsOutsideText__slider-arrows"><div class="splide__arrows slider__arrows slider__arrows_outside splide__arrows--ltr"><button type="button" data-event-name="event-slider-click" class="slider__arrow splide__arrow slider__arrow_prev splide__arrow--prev slider__arrow_type-secondary" disabled="" aria-label="Предыдущий слайд" aria-controls="splide01-track"><svg class="slider__arrow-icon" viewBox="0 0 64 64"><g class="slider__arrow-icon__line"><line x1="18" y1="32" x2="46" y2="32"></line></g><polyline class="slider__arrow-icon__polyline" points="28 22, 18 32, 28 42"></polyline></svg></button><button type="button" data-event-name="event-slider-click" class="slider__arrow splide__arrow slider__arrow_next splide__arrow--next slider__arrow_type-secondary" disabled="" aria-label="Следующий слайд" aria-controls="splide01-track"><svg class="slider__arrow-icon" viewBox="0 0 64 64"><g class="slider__arrow-icon__line"><line x1="18" y1="32" x2="46" y2="32"></line></g><polyline class="slider__arrow-icon__polyline" points="28 22, 18 32, 28 42"></polyline></svg></button></div></div>
+      </div>
+    </div>
+    <div class="section-block__content">
+      <div class="slider slider_compact splide slider_animation-slide splide--slide splide--ltr splide--draggable is-active is-initialized" data-slider="" data-slider-animation="slide" data-slider-arrows-type="secondary" data-slider-arrows-container="ReviewItemsSliderArrowsOutsideText__slider-arrows" data-slider-per-page="1" data-slider-per-page-sm="2" data-slider-arrows="false" data-slider-arrows-md="true" id="splide01" role="region" aria-roledescription="carousel">
+        <!--div class="slider__item">
+          <div class="card card_size-small card_fill-gray box-shadow-none h-100">
+            <div class="m-b-2 m-b-sm-3">
+              <figure class="review-author">
+                <figcaption class="review-author__info">
+                  <div class="review-author__title"><span class="review-author__name">Иван Парамонов</span></div><cite
+                    class="review-author__description">Промышленный дизайнер</cite>
+                </figcaption>
+              </figure>
+            </div>
+            <blockquote class="t-medium flex-grow-1 m-x-0">Благодарю команду сервиса Контур.Декларант
+              за&nbsp;оперативные
+              квалифицированные действия, проявленную внимательность и&nbsp;качество выполняемой работы. Особенно отмечу
+              индивидуальный подход при&nbsp;решении любых вопросов, возникающих в&nbsp;процессе работы,
+              и&nbsp;профессионализм
+              сотрудников. <a href="#url" class="button_link button_primary">Подробнее</a></blockquote>
+          </div>
+        </div>
+        <div class="slider__item">
+          <div class="card card_size-small card_fill-gray box-shadow-none h-100">
+            <div class="m-b-2 m-b-sm-3">
+              <figure class="review-author">
+                <figcaption class="review-author__info">
+                  <div class="review-author__title"><span class="review-author__name">Иван Парамонов</span></div><cite
+                    class="review-author__description">Промышленный дизайнер</cite>
+                </figcaption>
+              </figure>
+            </div>
+            <blockquote class="t-medium flex-grow-1 m-x-0">Это эффективный, надежный и&nbsp;экономичный инструмент,
+              благодаря
+              которому мы накопили опыт работы с&nbsp;таможенными органами и&nbsp;получили ценные знания в&nbsp;этой
+              области.
+            </blockquote>
+          </div>
+        </div-->
+      <div class="splide__track slider__track splide__track--slide splide__track--ltr splide__track--draggable" id="splide01-track" style="padding-left: 0px; padding-right: 0px;" aria-live="polite" aria-atomic="true"><div class="splide__list" id="splide01-list" role="presentation" style="transform: translateX(0px);"></div></div></div>
+    </div>
+  </div>
+
+  <!-- Несколько блоков.section-block стоит объединять в один блок.section (этаж), если они выводятся на общем фоне -->
+  <div class="section-block section-block_no-indents-top">
+    <div class="section-block__header section-block__header_width-full section-block__header_align-left">
+      <h2 class="chapter">Другие форматы сотрудничества</h2>
+    </div>
+    <div class="section-block__content">
+      <!-- #block_CardsClickableTargetBlankWithArrow -->
+      <div class="row compact-gutters">
+        <div class="col-sm-6">
+          <a class="card card_size-small card_fill-white border-medium card_hover-position box-shadow-none h-100 p-a-2 p-a-sm-4" href="/partnership/online">
+            <div class="card__inner h-100">
+              <div class="card__container">
+                <div>
+                  <p class="t-preset-28 text-semibold">Реферальная программа</p>
+                </div>
+                <div class="card__footer">
+                  <div class="m-t-1 m-t-md-2 text-right">
+                    <picture>
+                      <source media="(min-width: 768px)" srcset="https://s.kontur.ru/common-v2/icons-ui/black/arrow-a-up-right/arrow-a-up-right-32-regular.svg" class="icon-ui icon-ui_primary">
+                      <img src="https://s.kontur.ru/common-v2/icons-ui/black/arrow-a-up-right/arrow-a-up-right-24-regular.svg" alt="" class="icon-ui icon-ui_primary" loading="lazy">
+                    </picture>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </a>
+        </div>
+        <div class="col-sm-6">
+          <a class="card card_size-small card_fill-white border-medium card_hover-position box-shadow-none h-100 p-a-2 p-a-sm-4" href="/lp/partnership-cabinet">
+            <div class="card__inner h-100">
+              <div class="card__container">
+                <div>
+                  <p class="t-preset-28 text-semibold">Лицензионное партнерство</p>
+                </div>
+                <div class="card__footer">
+                  <div class="m-t-1 m-t-md-2 text-right">
+                    <picture>
+                      <source media="(min-width: 768px)" srcset="https://s.kontur.ru/common-v2/icons-ui/black/arrow-a-up-right/arrow-a-up-right-32-regular.svg" class="icon-ui icon-ui_primary">
+                      <img src="https://s.kontur.ru/common-v2/icons-ui/black/arrow-a-up-right/arrow-a-up-right-24-regular.svg" alt="" class="icon-ui icon-ui_primary" loading="lazy">
+                    </picture>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </a>
+        </div>
+        <div class="col-sm-6">
+          <a class="card card_size-small card_fill-white border-medium card_hover-position box-shadow-none h-100 p-a-2 p-a-sm-4" href="/partner-tech">
+            <div class="card__inner h-100">
+              <div class="card__container">
+                <div>
+                  <p class="t-preset-28 text-semibold">Технологическое партнерство</p>
+                </div>
+                <div class="card__footer">
+                  <div class="m-t-1 m-t-md-2 text-right">
+                    <picture>
+                      <source media="(min-width: 768px)" srcset="https://s.kontur.ru/common-v2/icons-ui/black/arrow-a-up-right/arrow-a-up-right-32-regular.svg" class="icon-ui icon-ui_primary">
+                      <img src="https://s.kontur.ru/common-v2/icons-ui/black/arrow-a-up-right/arrow-a-up-right-24-regular.svg" alt="" class="icon-ui icon-ui_primary" loading="lazy">
+                    </picture>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </a>
+        </div>
+        <div class="col-sm-6">
+          <a class="card card_size-small card_fill-white border-medium card_hover-position box-shadow-none h-100 p-a-2 p-a-sm-4" href="/partnership/hybrid">
+            <div class="card__inner h-100">
+              <div class="card__container">
+                <div>
+                  <p class="t-preset-28 text-semibold">Гибридный формат</p>
+                </div>
+                <div class="card__footer">
+                  <div class="m-t-1 m-t-md-2 text-right">
+                    <picture>
+                      <source media="(min-width: 768px)" srcset="https://s.kontur.ru/common-v2/icons-ui/black/arrow-a-up-right/arrow-a-up-right-32-regular.svg" class="icon-ui icon-ui_primary">
+                      <img src="https://s.kontur.ru/common-v2/icons-ui/black/arrow-a-up-right/arrow-a-up-right-24-regular.svg" alt="" class="icon-ui icon-ui_primary" loading="lazy">
+                    </picture>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </a>
+        </div>
+      </div>
+      <!-- END #block_CardsClickableTargetBlankWithArrow -->
+    </div>
+  </div>
+
+  <!-- END #ReviewItemsSliderArrowsOutsideText -->
+  <div class="d-none section-block section-block_no-indents-top">
+    <div class="section-block__content">
+      <!-- #block_AdvantagesOneColumnLineIcons -->
+      <div class="row justify-content-between">
+        <div class="col-md-4 m-b-3 m-b-md-0">
+          <h2 class="chapter">Вопросы и&nbsp;ответы</h2>
+        </div>
+        <div class="col-md-8">
+          
+
+
+<div class="faq__lists" data-component="faq-list">
+        <div class="faq__item">
+                <div class="collapse collapse_border" data-landings-collapse="" data-lp-collapse-no-conflict="" id="faq-2624" data-faq-item="2624">
+                    <button class="collapse__title" data-faq-question="" aria-controls="lp_collapse_0" aria-expanded="false" data-event-name="event-collapse-click-lp_collapse_0">
+                        <span class="collapse__icon collapse__icon_preset-plus"></span>Кто может стать партнёром?
+                    </button>
+                    <div class="collapse__content" data-faq-answer="" id="lp_collapse_0">
+                        <div class="text"><p>Любой: физлицо, ИП, ООО. Не&nbsp;могут участвовать самозанятые в&nbsp;своём статусе.</p></div>
+                    </div>
+                </div>
+                <div class="collapse collapse_border" data-landings-collapse="" data-lp-collapse-no-conflict="" id="faq-2625" data-faq-item="2625">
+                    <button class="collapse__title" data-faq-question="" aria-controls="lp_collapse_1" aria-expanded="false" data-event-name="event-collapse-click-lp_collapse_1">
+                        <span class="collapse__icon collapse__icon_preset-plus"></span>Сколько платят за клиента Эльбы?
+                    </button>
+                    <div class="collapse__content" data-faq-answer="" id="lp_collapse_1">
+                        <div class="text"><p>От&nbsp;1&nbsp;500&nbsp;рублей фиксировано за&nbsp;пробный год до&nbsp;16&nbsp;450&nbsp;за&nbsp;годовой «Супер Премиум».&nbsp;</p></div>
+                    </div>
+                </div>
+                <div class="collapse collapse_border" data-landings-collapse="" data-lp-collapse-no-conflict="" id="faq-2626" data-faq-item="2626">
+                    <button class="collapse__title" data-faq-question="" aria-controls="lp_collapse_2" aria-expanded="false" data-event-name="event-collapse-click-lp_collapse_2">
+                        <span class="collapse__icon collapse__icon_preset-plus"></span>Как отслеживать лиды?
+                    </button>
+                    <div class="collapse__content" data-faq-answer="" id="lp_collapse_2">
+                        <div class="text"><p>В&nbsp;статистике кабинета партнера видны переходы и&nbsp;оплаты.&nbsp;</p></div>
+                    </div>
+                </div>
+                <div class="collapse collapse_border" data-landings-collapse="" data-lp-collapse-no-conflict="" id="faq-2627" data-faq-item="2627">
+                    <button class="collapse__title" data-faq-question="" aria-controls="lp_collapse_3" aria-expanded="false" data-event-name="event-collapse-click-lp_collapse_3">
+                        <span class="collapse__icon collapse__icon_preset-plus"></span>А если клиент откажется?
+                    </button>
+                    <div class="collapse__content" data-faq-answer="" id="lp_collapse_3">
+                        <div class="text"><p>Ничего страшного&nbsp;— пробуете с&nbsp;следующим. Конверсия от&nbsp;рекомендаций профи&nbsp;— 15–30%.</p></div>
+                    </div>
+                </div>
+        </div>
+</div>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"\u041A\u0442\u043E \u043C\u043E\u0436\u0435\u0442 \u0441\u0442\u0430\u0442\u044C \u043F\u0430\u0440\u0442\u043D\u0451\u0440\u043E\u043C?","acceptedAnswer":{"@type":"Answer","text":"\u003Cp\u003E\u041B\u044E\u0431\u043E\u0439: \u0444\u0438\u0437\u043B\u0438\u0446\u043E, \u0418\u041F, \u041E\u041E\u041E. \u041D\u0435\u0026nbsp;\u043C\u043E\u0433\u0443\u0442 \u0443\u0447\u0430\u0441\u0442\u0432\u043E\u0432\u0430\u0442\u044C \u0441\u0430\u043C\u043E\u0437\u0430\u043D\u044F\u0442\u044B\u0435 \u0432\u0026nbsp;\u0441\u0432\u043E\u0451\u043C \u0441\u0442\u0430\u0442\u0443\u0441\u0435.\u003C/p\u003E"}},{"@type":"Question","name":"\u0421\u043A\u043E\u043B\u044C\u043A\u043E \u043F\u043B\u0430\u0442\u044F\u0442 \u0437\u0430 \u043A\u043B\u0438\u0435\u043D\u0442\u0430 \u042D\u043B\u044C\u0431\u044B?","acceptedAnswer":{"@type":"Answer","text":"\u003Cp\u003E\u041E\u0442\u0026nbsp;1\u0026nbsp;500\u0026nbsp;\u0440\u0443\u0431\u043B\u0435\u0439 \u0444\u0438\u043A\u0441\u0438\u0440\u043E\u0432\u0430\u043D\u043E \u0437\u0430\u0026nbsp;\u043F\u0440\u043E\u0431\u043D\u044B\u0439 \u0433\u043E\u0434 \u0434\u043E\u0026nbsp;16\u0026nbsp;450\u0026nbsp;\u0437\u0430\u0026nbsp;\u0433\u043E\u0434\u043E\u0432\u043E\u0439 \u00AB\u0421\u0443\u043F\u0435\u0440 \u041F\u0440\u0435\u043C\u0438\u0443\u043C\u00BB.\u0026nbsp;\u003C/p\u003E"}},{"@type":"Question","name":"\u041A\u0430\u043A \u043E\u0442\u0441\u043B\u0435\u0436\u0438\u0432\u0430\u0442\u044C \u043B\u0438\u0434\u044B?","acceptedAnswer":{"@type":"Answer","text":"\u003Cp\u003E\u0412\u0026nbsp;\u0441\u0442\u0430\u0442\u0438\u0441\u0442\u0438\u043A\u0435 \u043A\u0430\u0431\u0438\u043D\u0435\u0442\u0430 \u043F\u0430\u0440\u0442\u043D\u0435\u0440\u0430 \u0432\u0438\u0434\u043D\u044B \u043F\u0435\u0440\u0435\u0445\u043E\u0434\u044B \u0438\u0026nbsp;\u043E\u043F\u043B\u0430\u0442\u044B.\u0026nbsp;\u003C/p\u003E"}},{"@type":"Question","name":"\u0410 \u0435\u0441\u043B\u0438 \u043A\u043B\u0438\u0435\u043D\u0442 \u043E\u0442\u043A\u0430\u0436\u0435\u0442\u0441\u044F?","acceptedAnswer":{"@type":"Answer","text":"\u003Cp\u003E\u041D\u0438\u0447\u0435\u0433\u043E \u0441\u0442\u0440\u0430\u0448\u043D\u043E\u0433\u043E\u0026nbsp;\u0026mdash; \u043F\u0440\u043E\u0431\u0443\u0435\u0442\u0435 \u0441\u0026nbsp;\u0441\u043B\u0435\u0434\u0443\u044E\u0449\u0438\u043C. \u041A\u043E\u043D\u0432\u0435\u0440\u0441\u0438\u044F \u043E\u0442\u0026nbsp;\u0440\u0435\u043A\u043E\u043C\u0435\u043D\u0434\u0430\u0446\u0438\u0439 \u043F\u0440\u043E\u0444\u0438\u0026nbsp;\u0026mdash; 15\u0026ndash;30%.\u003C/p\u003E"}}]}</script>
+        </div>
+
+      </div>
+      <!-- END #block_AdvantagesOneColumnLineIcons -->
+    </div>
+  </div>
+</section>
+<!-- END #StepsRight -->
+
+<div hidden="">
+    
+<div id="partnership-agent-form-lightbox">
+    <div class="lp-styles">
+        <div class="lp-forms">
+            <div class="h3 text-center m-b-medium">Заявка на партнерство</div>
+            
+
+<form action="/partnership/sclegal" id="PartnershipForm" method="post" novalidate="novalidate">    <div class="form form-horizontal centered">
+        <div class="message-"><span class="field-validation-valid" data-valmsg-for="Form" data-valmsg-replace="true"></span></div>
+
+        <div class="form-group">
+            
+        <div class="form-row">
+            
+        <div class="form-label-wrap">
+            <label class="form-label">Страна</label>
+        </div>
+                <div class="form-input-wrap">
+                    <select class="form-input " data-val="true" data-val-length="Длина не должна превышать 255 символов" data-val-length-max="255" data-val-required="Заполните поле" data-val-requiredlocalized="Заполните поле" id="PartnershipForm_Country" name="PartnershipForm.Country"><option value="RU">Россия</option>
+<option value="IL">Израиль</option>
+<option value="TH">Таиланд</option>
+<option value="AB">Абхазия</option>
+<option value="ET">Эфиопия</option>
+<option value="US">США</option>
+<option value="GE">Грузия</option>
+<option value="SK">Словакия</option>
+<option value="GB">Соединенное Королевство</option>
+<option value="NG">Нигерия</option>
+<option value="UZ">Узбекистан</option>
+<option value="DE">Германия</option>
+<option value="AM">Армения</option>
+<option value="AZ">Азербайджан</option>
+<option value="BY">Беларусь</option>
+<option value="IE">Ирландия</option>
+<option value="FI">Финляндия</option>
+<option value="RS">Сербия</option>
+<option value="AT">Австрия</option>
+<option value="MD">Молдова</option>
+<option value="BE">Бельгия</option>
+<option value="BG">Болгария</option>
+<option value="HU">Венгрия</option>
+<option value="LV">Латвия</option>
+<option value="GR">Греция</option>
+<option value="CZ">Чехия</option>
+<option value="DK">Дания</option>
+<option value="ES">Испания</option>
+<option value="IT">Италия</option>
+<option value="TR">Турция</option>
+<option value="CY">Кипр</option>
+<option value="LT">Литва</option>
+<option value="LU">Люксембург</option>
+<option value="MT">Мальта</option>
+<option value="NL">Нидерланды</option>
+<option value="PL">Польша</option>
+<option value="PT">Португалия</option>
+<option value="RO">Румыния</option>
+<option value="KG">Киргизия</option>
+<option value="SI">Словения</option>
+<option value="HR">Хорватия</option>
+<option value="SE">Швеция</option>
+<option value="EE">Эстония</option>
+<option value="FR">Франция</option>
+<option value="KZ">Казахстан</option>
+</select>
+                    <span class="field-validation-valid" data-valmsg-for="PartnershipForm.Country" data-valmsg-replace="true"></span>
+                </div>
+             
+        </div>
+        <div class="form-row js-region-container">
+            
+        <div class="form-label-wrap">
+            <label class="form-label">Регион</label>
+        </div>
+                <div class="form-input-wrap">
+                    <select class="form-input " id="PartnershipForm_RegionId" name="PartnershipForm.RegionId"><option value="1">01 – Республика Адыгея</option>
+<option value="2">02 – Республика Башкортостан</option>
+<option value="3">03 – Республика Бурятия</option>
+<option value="4">04 – Республика Алтай</option>
+<option value="5">05 – Республика Дагестан</option>
+<option value="6">06 – Республика Ингушетия</option>
+<option value="7">07 – Республика Кабардино-Балкария</option>
+<option value="8">08 – Республика Калмыкия</option>
+<option value="9">09 – Республика Карачаево-Черкесия</option>
+<option value="10">10 – Республика Карелия</option>
+<option value="11">11 – Республика Коми</option>
+<option value="12">12 – Республика Марий Эл</option>
+<option value="13">13 – Республика Мордовия</option>
+<option value="14">14 – Республика Саха (Якутия)</option>
+<option value="15">15 – Республика Северная Осетия - Алания</option>
+<option value="16">16 – Республика Татарстан</option>
+<option value="17">17 – Республика Тыва</option>
+<option value="18">18 – Республика Удмуртия</option>
+<option value="19">19 – Республика Хакасия</option>
+<option value="20">20 – Республика Чечня</option>
+<option value="21">21 – Республика Чувашия</option>
+<option value="22">22 – Алтайский край</option>
+<option value="23">23 – Краснодарский край</option>
+<option value="24">24 – Красноярский край</option>
+<option value="25">25 – Приморский край</option>
+<option value="26">26 – Ставропольский край</option>
+<option value="27">27 – Хабаровский край</option>
+<option value="28">28 – Амурская область</option>
+<option value="29">29 – Архангельская область</option>
+<option value="30">30 – Астраханская область</option>
+<option value="31">31 – Белгородская область</option>
+<option value="32">32 – Брянская область</option>
+<option value="33">33 – Владимирская область</option>
+<option value="34">34 – Волгоградская область</option>
+<option value="35">35 – Вологодская область</option>
+<option value="36">36 – Воронежская область</option>
+<option value="37">37 – Ивановская область</option>
+<option value="38">38 – Иркутская область</option>
+<option value="39">39 – Калининградская область</option>
+<option value="40">40 – Калужская область</option>
+<option value="41">41 – Камчатский край</option>
+<option value="42">42 – Кемеровская область</option>
+<option value="43">43 – Кировская область</option>
+<option value="44">44 – Костромская область</option>
+<option value="45">45 – Курганская область</option>
+<option value="46">46 – Курская область</option>
+<option value="47">47 – Ленинградская область</option>
+<option value="48">48 – Липецкая область</option>
+<option value="49">49 – Магаданская область</option>
+<option value="50">50 – Московская область</option>
+<option value="51">51 – Мурманская область</option>
+<option value="52">52 – Нижегородская область</option>
+<option value="53">53 – Новгородская область</option>
+<option value="54">54 – Новосибирская область</option>
+<option value="55">55 – Омская область</option>
+<option value="56">56 – Оренбургская область</option>
+<option value="57">57 – Орловская область</option>
+<option value="58">58 – Пензенская область</option>
+<option value="59">59 – Пермский край</option>
+<option value="60">60 – Псковская область</option>
+<option value="61">61 – Ростовская область</option>
+<option value="62">62 – Рязанская область</option>
+<option value="63">63 – Самарская область</option>
+<option value="64">64 – Саратовская область</option>
+<option value="65">65 – Сахалинская область</option>
+<option selected="selected" value="66">66 – Свердловская область</option>
+<option value="67">67 – Смоленская область</option>
+<option value="68">68 – Тамбовская область</option>
+<option value="69">69 – Тверская область</option>
+<option value="70">70 – Томская область</option>
+<option value="71">71 – Тульская область</option>
+<option value="72">72 – Тюменская область</option>
+<option value="73">73 – Ульяновская область</option>
+<option value="74">74 – Челябинская область</option>
+<option value="75">75 – Забайкальский край</option>
+<option value="76">76 – Ярославская область</option>
+<option value="77">77 – Москва</option>
+<option value="78">78 – Санкт-Петербург</option>
+<option value="79">79 – Еврейская АО</option>
+<option value="83">83 – Ненецкий АО</option>
+<option value="86">86 – Ханты-Мансийский АО</option>
+<option value="87">87 – Чукотский АО</option>
+<option value="89">89 – Ямало-Ненецкий АО</option>
+<option value="90">90 – Запорожская область</option>
+<option value="91">91 – Республика Крым</option>
+<option value="92">92 – Севастополь</option>
+<option value="93">93 – Донецкая народная республика</option>
+<option value="94">94 – Луганская народная республика</option>
+<option value="95">95 – Херсонская область</option>
+<option value="99">99 – Байконур</option>
+</select>
+                    <span class="field-validation-valid" data-valmsg-for="PartnershipForm.RegionId" data-valmsg-replace="true"></span>
+                </div>
+             
+        </div>
+        <div class="form-row organization-suggest-wrap">
+            
+        <div class="form-label-wrap">
+            <label class="form-label">Город</label>
+        </div>
+                <div class="form-input-wrap">
+                    <input class="form-input " data-val="true" data-val-length="Длина не должна превышать 255 символов" data-val-length-max="255" data-val-required="Заполните поле" data-val-requiredlocalized="Заполните поле" id="PartnershipForm_City" maxlength="255" name="PartnershipForm.City" placeholder="" type="text" value="Екатеринбург">
+                    <span class="field-validation-valid" data-valmsg-for="PartnershipForm.City" data-valmsg-replace="true"></span>
+                </div>
+             
+        </div>
+                <input type="hidden" name="PartnershipForm.CountryName" data-country-name="" value="Россия">
+             
+        </div>
+
+        <div class="form-group">
+            
+                <div class="form-row">
+                    <div class="form-label-wrap">
+                        <label class="form-label" for="PartnershipForm.ContactFio">Контактное лицо</label>
+                    </div>
+
+                    <div class="form-input-wrap">
+                        <input autocomplete="name" class="form-input" data-val="true" data-val-length="Длина не должна превышать 50 символов" data-val-length-max="50" data-val-regex="Разрешены только буквы." data-val-regex-pattern="[A-Za-zА-Яа-яЁёЙй\s\.\-—]+" data-val-required="Заполните поле" data-val-requiredlocalized="Заполните поле" id="PartnershipForm_ContactFio" maxlength="50" name="PartnershipForm.ContactFio" placeholder="Фамилия Имя Отчество" type="text" value="">
+                        <span class="field-validation-valid" data-valmsg-for="PartnershipForm.ContactFio" data-valmsg-replace="true"></span>
+                    </div>
+
+                </div>
+
+        <div class="form-row">
+            
+        <div class="form-label-wrap">
+            <label class="form-label">Электронная почта</label>
+        </div>
+                <div class="form-input-wrap">
+                    <input class="form-input " data-val="true" data-val-emaillocalized="Некорректный адрес электронной почты" data-val-length="Длина не должна превышать 255 символов" data-val-length-max="255" data-val-required="Заполните поле" data-val-requiredlocalized="Заполните поле" id="PartnershipForm_Liame" maxlength="255" name="PartnershipForm.Liame" placeholder="" type="text" value="">
+                    <span class="field-validation-valid" data-valmsg-for="PartnershipForm.Liame" data-valmsg-replace="true"></span>
+                </div>
+             
+        </div>
+                <input id="PartnershipForm_Email" name="PartnershipForm.Email" type="hidden" value="">
+        <div class="form-row js-memorized">
+            
+        <div class="form-label-wrap">
+            <label class="form-label">Телефон</label>
+        </div>
+                <div class="form-input-wrap">
+                    <input canonicalphone="Неверный формат телефона. Допустимы только цифры." class="form-input js-phone" data-val="true" data-val-length="Длина не должна превышать 255 символов" data-val-length-max="255" data-val-required="Заполните поле" data-val-requiredlocalized="Заполните поле" id="PartnershipForm_ContactPhone" maxlength="255" name="PartnershipForm.ContactPhone" placeholder="+7" type="text" value="" im-insert="true">
+                    <span class="field-validation-valid" data-valmsg-for="PartnershipForm.ContactPhone" data-valmsg-replace="true"></span>
+                        <div class="form-input-comment">Например: +7&nbsp;343&nbsp;256-56-56</div>
+                </div>
+             
+        </div>
+                <input type="hidden" name="PartnershipForm.CountryName" data-country-name="">
+             
+        </div>
+
+        <div class="form-group">
+            
+                <div class="form-row organization-suggest-wrap js-organization-title-container">
+        <div class="form-label-wrap">
+            <label class="form-label">Название компании</label>
+        </div>
+                    <div class="form-input-wrap">
+                        <div class="organization-suggest-preloader">
+                            <input class="form-input organization-suggest-input js-organization-input" data-val="true" data-val-length="Длина не должна превышать 255 символов" data-val-length-max="255" data-val-required="Заполните поле" data-val-requiredlocalized="Заполните поле" id="PartnershipForm_Title" maxlength="255" name="PartnershipForm.Title" type="text" value="">
+                            <input class="form-input js-organization-autocomplete-input organization-suggest-background-input" tabindex="-1" readonly="" autocomplete="off">
+                            <span class="field-validation-valid" data-valmsg-for="PartnershipForm.Title" data-valmsg-replace="true"></span>
+                        <div class="organization-suggest-container" style="position: absolute; display: none; width: calc(100% + 4px); max-height: 300px; z-index: 15001;"></div></div>
+                    </div>
+                </div>
+
+                <div class="form-row js-inn-container">
+        <div class="form-label-wrap">
+            <label class="form-label">ИНН - КПП</label>
+        </div>
+                    <div class="form-input-wrap d-flex align-items-baseline">
+                        <div class="form-inn-wrap">
+                            <input class="form-input js-inn-input" data-val="true" data-val-inn="Неверное значение поля" id="PartnershipForm_Inn" maxlength="12" name="PartnershipForm.Inn" type="text" value="">
+                            <span class="field-validation-valid" data-valmsg-for="PartnershipForm.Inn" data-valmsg-replace="true"></span>
+                        </div>
+                        &nbsp;—&nbsp;
+                        <div class="form-kpp-wrap">
+                            <input class="form-input js-kpp-input" data-val="true" data-val-length="Неверное значение поля" data-val-length-max="9" id="PartnershipForm_Kpp" maxlength="9" name="PartnershipForm.Kpp" type="text" value="">
+                            <span class="field-validation-valid" data-valmsg-for="PartnershipForm.Kpp" data-valmsg-replace="true"></span>
+                        </div>
+                    </div>
+                </div>
+
+        <div class="form-row hide">
+            
+        <div class="form-label-wrap">
+            <label class="form-label"></label>
+        </div>
+                <div class="form-input-wrap">
+                    <input class="form-input js-specific-data" id="PartnershipForm_SpecificData" name="PartnershipForm.SpecificData" placeholder="" type="text" value="">
+                    <span class="field-validation-valid" data-valmsg-for="PartnershipForm.SpecificData" data-valmsg-replace="true"></span>
+                </div>
+             
+        </div>
+             
+        </div>
+
+          <hr class="m-y-small">
+        <div class="row justify-content-center text-center">
+            <div class="col-sm-8">
+                <div class="m-t-2 m-b-3">
+                    <button class="button button_size-medium" type="submit" data-submit-button="">Отправить заявку</button>
+                </div>
+                <div class="t-14 color-dark-gray">
+
+            Заполняя форму, вы&nbsp;подтверждаете <a target="_blank" class="" href="https://kontur.ru/about/policy/web">согласие</a> на&nbsp;обработку персональных данных лиц из&nbsp;формы.
+                        </div>
+            </div>
+        </div>
+
+        <script type="application/json" id="agent-form-settings" data-container-encoded="false">{"formId":"PartnershipForm","countryElementId":"PartnershipForm_Country","cityElementId":"PartnershipForm_City","suggestUrl":"https://organization-suggest.kontur.ru/api/v2/organizations/suggest","autocompleteUrl":"https://organization-suggest.kontur.ru/api/organizations/autocomplete","needAutocomplete":true}</script>
+    </div>
+<input name="__RequestVerificationToken" type="hidden" value="CfDJ8ItPP39o9DBPgpct3KmQHWoCVTyXilXCXHotqeYe84ouTbl9rvl9dOO3-IZYKo___TApkjtsZN-BSgn6rVKxovvi3EIPsjJUNNwkim19Qf5X7pGXiwDZWTSiYoJ56hq8KrCty9icsuk6ll_XD2OiaAg"></form>
+        </div>
+    </div>
+</div>
+
+<div id="partnership-form-success">
+    <div class="lp-styles">
+        <div class="row justify-content-center text-center">
+    <div class="col-md-11">
+        <div class="h3 m-b-medium">Заявка отправлена</div>
+        <div class="t-medium m-b-small">Ваша анкета передана менеджеру по&nbsp;развитию партнерской сети. Срок ответа составляет 2–3 рабочих дня. Спасибо за&nbsp;интерес к&nbsp;сотрудничеству с&nbsp;нашей компанией.
+        </div>
+        <div class="t-medium">Телефон для&nbsp;справок: <a href="tel:88005002160" style="color: #15151D!important" rel="nofollow"><b><span class="type-phone">8&nbsp;800&nbsp;500-21-60</span></b></a>.</div>
+    </div>
+</div>
+    </div>
+</div>
+</div>
+
+
+
+
+                </div>
+            </div>
+         </main>
+                <div class="page-layout__footer">
+
+
+            <link rel="preload" href="https://kontur.ru/front/ver-453722396/build/css/_common/footer/base.css" as="style">
+            <link rel="stylesheet" href="https://kontur.ru/front/ver-453722396/build/css/_common/footer/base.css" media="all" onload="this.media='all'">
+            <noscript>
+                <link rel="stylesheet" href="https://kontur.ru/front/ver-453722396/build/css/_common/footer/base.css">
+            </noscript>
+            <link rel="preload" href="https://kontur.ru/front/ver-453722396/build/css/_common/blocks/region-choice-lightbox.css" as="style">
+            <link rel="stylesheet" href="https://kontur.ru/front/ver-453722396/build/css/_common/blocks/region-choice-lightbox.css" media="all" onload="this.media='all'">
+            <noscript>
+                <link rel="stylesheet" href="https://kontur.ru/front/ver-453722396/build/css/_common/blocks/region-choice-lightbox.css">
+            </noscript>
+
+            <link rel="preload" href="https://kontur.ru/front/ver-453722396/build/css/_common/footer/custom-v2.css" as="style">
+            <link rel="stylesheet" href="https://kontur.ru/front/ver-453722396/build/css/_common/footer/custom-v2.css" media="all" onload="this.media='all'">
+            <noscript>
+                <link rel="stylesheet" href="https://kontur.ru/front/ver-453722396/build/css/_common/footer/custom-v2.css">
+            </noscript>
+<script type="text/javascript" src="https://kontur.ru/front/ver-453722396/build/js/modules/footer.js"></script>    <div class="footer">
+        <div class="footer__inner">
+            <div class="footer__nav">
+                
+
+<div class="footer-nav">
+        <div class="footer-nav__item">
+    <div class="footer-menu-title">
+        <button type="button" class="arrow-control" data-footer-collapse="fa703a04-1aad-44fe-9454-ecb17edd2e30">
+<svg width="18" height="18" viewBox="0 0 32 32" class="arrow-control__item-open" focusable="false">
+    <use xlink:href="#svg-chevron-down"></use>
+</svg>
+<svg width="18" height="18" viewBox="0 0 32 32" class="arrow-control__item-close" focusable="false">
+    <use xlink:href="#svg-chevron-up"></use>
+</svg>
+        </button>
+        <a href="/about" data-event-name="event-footer-about-click" class="footer-menu-title__link">
+            Компания
+        </a>
+    </div>
+            <ul id="fa703a04-1aad-44fe-9454-ecb17edd2e30" class="footer-menu" hidden="">
+                    <li class="footer-menu__item">
+    <a href="/press" data-event-name="event-footer-press-click" class="footer-link">Пресс-центр</a>
+                    </li>
+                    <li class="footer-menu__item">
+    <a href="/lp/kso" data-event-name="event-footer-kso-click" class="footer-link">Контур для&nbsp;общества</a>
+                    </li>
+                    <li class="footer-menu__item">
+    <a href="/about/zakupki" data-event-name="event-footer-zakupki-click" class="footer-link">Наши закупки</a>
+                    </li>
+                    <li class="footer-menu__item">
+    <a href="/cybersecurity_for_users" data-event-name="event-footer-cybersecurity-for-users-click" class="footer-link">Безопасность в&nbsp;сети</a>
+                    </li>
+                    <li class="footer-menu__item">
+    <a href="https://kontur.ru/files/userfiles/file/about/ispolzuemoe-po.pdf" target="_blank" data-event-name="event-footer-tech-stack-click" class="footer-link">Технологический стек</a>
+                    </li>
+                    <li class="footer-menu__item">
+    <a href="/contacts" data-event-name="event-footer-contacts-click" class="footer-link">Контакты</a>
+    <button type="button" data-lb-open-link="" data-lb-selector="#main-contacts-lightbox" data-lb-show-footer="false" data-lb-auto-open="false">
+<svg width="16" height="16" viewBox="0 0 32 32" focusable="false" role="&quot;img&quot;">
+    <use xlink:href="#svg-chevron-down"></use>
+</svg>
+    </button>
+                    </li>
+            </ul>
+        </div>
+        <div class="footer-nav__item">
+    <div class="footer-menu-title">
+        <button type="button" class="arrow-control" data-footer-collapse="c3421d92-7482-4d02-bc56-7524910a27fd">
+<svg width="18" height="18" viewBox="0 0 32 32" class="arrow-control__item-open" focusable="false">
+    <use xlink:href="#svg-chevron-down"></use>
+</svg>
+<svg width="18" height="18" viewBox="0 0 32 32" class="arrow-control__item-close" focusable="false">
+    <use xlink:href="#svg-chevron-up"></use>
+</svg>
+        </button>
+        <a href="/career" data-event-name="event-footer-career-click" class="footer-menu-title__link">
+            Работа у&nbsp;нас
+        </a>
+    </div>
+            <ul id="c3421d92-7482-4d02-bc56-7524910a27fd" class="footer-menu" hidden="">
+                    <li class="footer-menu__item">
+    <a href="/career/vacancies" data-event-name="event-footer-vacancies-click" class="footer-link">Вакансии</a>
+                    </li>
+                    <li class="footer-menu__item">
+    <a href="/career/vacancies/conditions" data-event-name="event-footer-conditions-click" class="footer-link">Кандидатам</a>
+                    </li>
+                    <li class="footer-menu__item">
+    <a href="/education" data-event-name="event-footer-education-click" class="footer-link">Начинающим</a>
+                    </li>
+                    <li class="footer-menu__item">
+    <a href="/education/internship" data-event-name="event-footer-internship-click" class="footer-link">Стажировка в&nbsp;IT</a>
+                    </li>
+            </ul>
+        </div>
+        <div class="footer-nav__item">
+    <div class="footer-menu-title">
+        <button type="button" class="arrow-control" data-footer-collapse="aa80ceb9-a022-4695-9296-8ff88ae6241f">
+<svg width="18" height="18" viewBox="0 0 32 32" class="arrow-control__item-open" focusable="false">
+    <use xlink:href="#svg-chevron-down"></use>
+</svg>
+<svg width="18" height="18" viewBox="0 0 32 32" class="arrow-control__item-close" focusable="false">
+    <use xlink:href="#svg-chevron-up"></use>
+</svg>
+        </button>
+        <a href="/products" data-event-name="event-footer-products-click" class="footer-menu-title__link">
+            Продукты
+        </a>
+    </div>
+            <ul id="aa80ceb9-a022-4695-9296-8ff88ae6241f" class="footer-menu" hidden="">
+                    <li class="footer-menu__item">
+    <a href="/products" data-event-name="event-footer-products-click" class="footer-link">Все продукты</a>
+                    </li>
+                    <li class="footer-menu__item">
+    <a href="/business/big" data-event-name="event-footer-big-click" class="footer-link">Крупному бизнесу</a>
+                    </li>
+                    <li class="footer-menu__item">
+    <a href="/start" data-event-name="event-footer-start-click" class="footer-link">Новым бизнесам</a>
+                    </li>
+                    <li class="footer-menu__item">
+    <a href="/state" data-event-name="event-footer-state-click" class="footer-link">Государству</a>
+                    </li>
+                    <li class="footer-menu__item">
+    <a href="/suppliers" data-event-name="event-footer-suppliers-click" class="footer-link">Ритейлу</a>
+                    </li>
+                    <li class="footer-menu__item">
+    <a href="/podval-main-markirovka" data-event-name="event-footer-podval-main-markirovka-click" class="footer-link">Маркировка</a>
+                    </li>
+                    <li class="footer-menu__item">
+    <a href="/podval-main-tedo" data-event-name="event-footer-tedo-click" class="footer-link">Транспортный ЭДО</a>
+                    </li>
+            </ul>
+        </div>
+        <div class="footer-nav__item">
+    <div class="footer-menu-title">
+        <button type="button" class="arrow-control" data-footer-collapse="6fb2703a-ebe1-4395-9321-295f1eab52fa">
+<svg width="18" height="18" viewBox="0 0 32 32" class="arrow-control__item-open" focusable="false">
+    <use xlink:href="#svg-chevron-down"></use>
+</svg>
+<svg width="18" height="18" viewBox="0 0 32 32" class="arrow-control__item-close" focusable="false">
+    <use xlink:href="#svg-chevron-up"></use>
+</svg>
+        </button>
+        <a href="/articles" data-event-name="event-footer-articles-click" class="footer-menu-title__link">
+            Журнал
+        </a>
+    </div>
+            <ul id="6fb2703a-ebe1-4395-9321-295f1eab52fa" class="footer-menu" hidden="">
+                    <li class="footer-menu__item">
+    <a href="/articles?from=footer" data-event-name="event-footer-articles-from-footer-click" class="footer-link">Статьи</a>
+                    </li>
+                    <li class="footer-menu__item">
+    <a href="/cases" data-event-name="event-footer-cases-click" class="footer-link">Кейсы</a>
+                    </li>
+                    <li class="footer-menu__item">
+    <a href="/qa" data-event-name="event-footer-qa-click" class="footer-link">Вопрос эксперту</a>
+                    </li>
+                    <li class="footer-menu__item">
+    <a href="https://event.kontur.ru/?p=1210&amp;utm_startpage=kontur.ru%2Fpartnership%2Fsclegal&amp;utm_orderpage=kontur.ru%2Fpartnership%2Fsclegal" target="_blank" data-event-name="event-footer-events-click" class="footer-link">События</a>
+                    </li>
+            </ul>
+        </div>
+        <div class="footer-nav__item">
+    <div class="footer-menu-title">
+        <button type="button" class="arrow-control" data-footer-collapse="3100c740-6b42-44e5-875e-1103be7a3ac0">
+<svg width="18" height="18" viewBox="0 0 32 32" class="arrow-control__item-open" focusable="false">
+    <use xlink:href="#svg-chevron-down"></use>
+</svg>
+<svg width="18" height="18" viewBox="0 0 32 32" class="arrow-control__item-close" focusable="false">
+    <use xlink:href="#svg-chevron-up"></use>
+</svg>
+        </button>
+        <a href="/partnership" data-event-name="event-footer-partnership-click" class="footer-menu-title__link">
+            Партнёрство
+        </a>
+    </div>
+            <ul id="3100c740-6b42-44e5-875e-1103be7a3ac0" class="footer-menu" hidden="">
+                    <li class="footer-menu__item">
+    <a href="/partnership/online" data-event-name="event-footer-online-click" class="footer-link">Реферальная программа</a>
+                    </li>
+                    <li class="footer-menu__item">
+    <a href="/partnership/sclegal" data-event-name="event-footer-sclegal-click" class="footer-link">Официальный представитель</a>
+                    </li>
+                    <li class="footer-menu__item">
+    <a href="https://kontur.ru/lp/ref-franchise" target="_blank" data-event-name="event-footer-ref-franchise-click" class="footer-link">Для&nbsp;франшиз</a>
+                    </li>
+                    <li class="footer-menu__item">
+    <a href="/brandbook" data-event-name="event-footer-brandbook-click" class="footer-link">Брендбук</a>
+                    </li>
+            </ul>
+        </div>
+    <div class="footer-nav__item footer-nav__item_contacts">
+            <div class="footer-menu-title">
+                <a href="/support" class="footer-menu-title__link" data-event-name="event-footer-support-click">
+                    Поддержка
+                </a>
+            </div>
+        <ul class="footer-menu" data-footer-contacts="">
+        <li class="footer-menu__item">
+            
+                    <a href="tel:88005002160" class="footer-link" data-event-name="event-footer-phone-click">
+                        8&nbsp;800&nbsp;500-21-60
+                    </a>
+             
+        </li>
+        <li class="footer-menu__item">
+            
+                    <button type="button" class="footer-link" data-support-callback-link="">Заказать звонок</button>
+             
+        </li>
+        <li class="footer-menu__item">
+            
+                    <button type="button" class="footer-link" data-support-chat-link="">Написать в чат</button>
+             
+        </li>
+        <li class="footer-menu__item">
+            
+                    <button type="button" class="footer-link" data-support-mail-link="">Написать письмо</button>
+             
+        </li>
+        </ul>
+    </div>
+</div>
+
+
+            </div>
+            <div class="footer__service-area">
+        <div class="footer-service-area">
+            <div class="footer-service-area__info-content">
+                <div class="footer-service-area__item footer-service-area__item_info">
+                    <div class="footer-companyname">©&nbsp;1988–2026 СКБ&nbsp;Контур</div>
+                    <div class="footer-policy">
+    Используем cookies для&nbsp;корректной работы сайта, персонализации пользователей и&nbsp;других целей, предусмотренных
+    <a href="https://kontur.ru/about/policy" class="footer-policy__link" target="_blank">политикой обработки персональных данных</a>.
+    На&nbsp;сайте применяются <a href="https://kontur.ru/about/policy/recomendation" class="footer-policy__link" target="_blank">рекомендательные технологии</a>.
+</div>
+                </div>
+            </div>
+
+            <div class="footer-service-area__additional-content">
+                        <div class="footer-service-area__item footer-service-area__item_other">
+        <div class="footer-social-icon-wrapper">
+        <a href="https://vk.com/skbkontur" target="_blank" rel="nofollow noopener noreferrer" data-event-name="event-footer-social-vkontakte-click" class="footer-social-icon footer-social-icon_vkontakte" aria-label="Перейти на vkontakte">
+                <img src="https://s.kontur.ru/common-v2/icons-ui/black/logo-vk/logo-vk-16-solid.svg" width="16" height="16" alt="LogoVk">
+        </a>
+        <a href="https://t.me/kontur_referral" target="_blank" rel="nofollow noopener noreferrer" data-event-name="event-footer-social-telegramm-click" class="footer-social-icon footer-social-icon_telegramm" aria-label="Перейти на telegramm">
+                <img src="https://s.kontur.ru/common-v2/icons-ui/black/logo-telegram/logo-telegram-16-solid.svg" width="16" height="16" alt="LogoTelegram">
+        </a>
+        </div>
+        <a href="https://kontur-inc.com/?hashtoken=48e0532faf8826780559276d4ae7b62c&amp;p=1210&amp;utm_startpage=kontur.ru%2Fpartnership%2Fsclegal&amp;utm_orderpage=kontur.ru%2Fpartnership%2Fsclegal" rel="noopener noreferrer nofollow" target="_blank" data-event-name="event-footer-eng-click" class="footer-change-lang">
+            <svg class="footer-change-lang__icon" width="16" height="16" viewBox="0 0 16 16" fill="none" focusable="false" role="img">
+                    <defs>
+                        <path id="reuse-0" fill="#fff" d="M0 0h16v16H0z"></path>
+                    </defs>
+                    <g clip-path="url(#a)">
+                        <mask id="b" width="16" height="16" x="0" y="0" maskUnits="userSpaceOnUse" style="mask-type:alpha">
+                            <circle cx="8" cy="8" r="8" fill="#C4C4C4"></circle>
+                        </mask>
+                        <g mask="url(#b)">
+                            <use xlink:href="#reuse-0"></use>
+                            <mask id="c" width="16" height="16" x="0" y="0" maskUnits="userSpaceOnUse" style="mask-type:alpha">
+                                <path fill="#C4C4C4" d="M0 0h16v16H0z"></path>
+                            </mask>
+                            <g mask="url(#c)">
+                                <path fill="#0059C6" d="M0 0v16h16V0H0Z"></path><path fill="#fff" d="m-12.2619-2.12738-.0035 2.291947L3.46255 8.0228-12.261 15.874l-.0056 2.2511 4.52947.0055 15.72772-7.8482 15.75561 7.8483 4.5195.0027-.0001-2.2381L12.52 8.02282 28.2647.162884l.002-2.295374-4.5035-.00081L7.99055 5.76194-7.81102-2.12945l-4.45088.00207Z"></path><path fill="#DE2038" d="m7.98217 8.02512 3.02103-.01088 17.2635 8.65186-.0283 1.4557L7.98217 8.02512ZM25.2069-2.13327l2.9276.00419L7.98054 8.02989l-.00135-1.52252L25.2069-2.13327ZM-3.66318 3.65779-12.2666-.656613V-2.1333L7.98486 8.02167l-2.98455.00392-8.66349-4.3678Zm11.64436 4.364v1.47668L-9.24448 18.1315l-3.01242.0019L7.98118 8.02179Z"></path><path fill="#fff" d="M5.3334 0v5.33333h-9.6v5.33337h9.6V16h5.3333v-5.3333h9.9556V5.33333h-9.9556V0H5.3334Z"></path><path fill="#DE2038" d="M6.40007 0v6.4H-4.2666v3.2H6.40007V16h3.19999V9.6H20.6223V6.4H9.60006V0H6.40007Z"></path>
+                            </g><rect width="15" height="15" x=".5" y=".5" stroke="#ECECEC" rx="7.5"></rect>
+                        </g>
+                    </g>
+                    <defs>
+                        <clipPath id="a">
+                            <use xlink:href="#reuse-0"></use>
+                        </clipPath>
+                    </defs>
+            </svg>
+            <span class="footer-change-lang__text">In English</span>
+        </a>
+                        </div>
+
+
+        <div class="footer-service-area__item footer-service-area__item_search ">
+            
+
+
+<form action="/search" class="footer-search" method="get">
+    <input type="text" name="query" class="footer-search__input" placeholder="Поиск по сайту" autocomplete="off" aria-label="Поиск по сайту">
+    <input type="hidden" name="site" value="portal">
+</form>
+        </div>
+            </div>
+        </div>
+            </div>
+        </div>
+    </div>
+
+
+<div hidden="">
+    
+</div>
+
+<script>
+    document.addEventListener('DOMContentLoaded', function () {
+        var lightbox = document.getElementById('main-contacts-lightbox');
+        var links = lightbox.querySelectorAll('a');
+
+        [].forEach.call(links, function(link) {
+            link.addEventListener('click', function () {
+                window.location = link.href;
+                window.location.reload()
+            })
+        })
+    })
+</script>
+
+<div hidden="">
+    <div id="seo-products" class="region-choice-lightbox" data-event-name="footer-products">
+        <span class="region-choice-lightbox__title">Продукты</span>
+        <ul class="region-choice-lightbox__region-list">
+                <li class="region-choice-lightbox__region">
+                        <a href="https://kontur.ru/extern">Экстерн</a>   
+                </li>
+                <li class="region-choice-lightbox__region">
+                        <a href="https://www.diadoc.ru/?hashtoken=48e0532faf8826780559276d4ae7b62c&amp;p=1210&amp;utm_startpage=kontur.ru%2Fpartnership%2Fsclegal&amp;utm_orderpage=kontur.ru%2Fpartnership%2Fsclegal">Диадок</a>   
+                </li>
+                <li class="region-choice-lightbox__region">
+                        <a href="https://kontur.ru/elba">Эльба</a>   
+                </li>
+                <li class="region-choice-lightbox__region">
+                        <a href="https://kontur.ru/talk">Толк</a>   
+                </li>
+                <li class="region-choice-lightbox__region">
+                        <a href="https://kontur.ru/market">Маркет</a>   
+                </li>
+                <li class="region-choice-lightbox__region">
+                        <a href="https://focus.kontur.ru/site?p=1210&amp;utm_startpage=kontur.ru%2Fpartnership%2Fsclegal&amp;utm_orderpage=kontur.ru%2Fpartnership%2Fsclegal">Фокус</a>   
+                </li>
+                <li class="region-choice-lightbox__region">
+                        <a href="https://kontur.ru/ca">Удостоверяющий центр</a>   
+                </li>
+                <li class="region-choice-lightbox__region">
+                        <a href="https://zakupki.kontur.ru/site?p=1210&amp;utm_startpage=kontur.ru%2Fpartnership%2Fsclegal&amp;utm_orderpage=kontur.ru%2Fpartnership%2Fsclegal">Закупки</a>   
+                </li>
+                <li class="region-choice-lightbox__region">
+                        <a href="https://kontur.ru/ofd">ОФД</a>   
+                </li>
+        </ul>
+        <div class="region-choice-lightbox__all-items">
+            <a href="/products">Все продукты</a>
+        </div>
+    </div>
+</div>
+
+<script type="application/json" data-showcase-widget="true" data-container-encoded="false">{"placementId":"ws_konturru_default","placementAreaId":"nonproduct","showcaseFormats":["Popup"],"count":1}</script>        <div class="policy-notification" data-policy-notification="" data-tid="PolicyNotification">
+            <p class="policy-notification__text">Используя сайт, вы соглашаетесь на&nbsp;обработку данных в&nbsp;Cookies для&nbsp;корректной работы сайта. <a href="https://kontur.ru/about/policy/cookies" target="_blank" rel="nofollow">Подробнее</a>.</p>
+            <button type="button" class="policy-notification__button" data-policy-notification-accept="">Понятно</button>
+            <button type="button" class="policy-notification__close" data-policy-notification-close="" aria-label="Закрыть"></button>
+        </div>
+            <link rel="preload" href="https://kontur.ru/front/ver-453722396/build/css/policy-notification.css" as="style">
+            <link rel="stylesheet" href="https://kontur.ru/front/ver-453722396/build/css/policy-notification.css" media="all" onload="this.media='all'">
+            <noscript>
+                <link rel="stylesheet" href="https://kontur.ru/front/ver-453722396/build/css/policy-notification.css">
+            </noscript>
+<script type="text/javascript" src="https://kontur.ru/front/ver-453722396/build/js/modules/policy-notification.js"></script>         </div>
+            </div>
+        </div>
+
+
+        <script type="application/json" id="support-settings" data-container-encoded="false">{"integrationId":"kontur.ru","defaultIntegrationId":"kontur.ru","segment":"partnership-sclegal","button":{"icon":"Chat","size":"Big","forceInitButton":false,"forceHideButton":false},"pallet":{"primary":{"background":"#15151D","text":"#ffffff"}},"marketingParams":{"userId":null,"productId":null}}</script>
+            <link rel="preload" href="https://kontur.ru/front/ver-453722396/build/css/_common/support-center.css" as="style">
+            <link rel="stylesheet" href="https://kontur.ru/front/ver-453722396/build/css/_common/support-center.css" media="all" onload="this.media='all'">
+            <noscript>
+                <link rel="stylesheet" href="https://kontur.ru/front/ver-453722396/build/css/_common/support-center.css">
+            </noscript>
+<script type="text/javascript" src="https://kontur.ru/front/ver-453722396/build/js/modules/support-center.js"></script>
+<script type="module" defer="" src="https://s.kontur.ru/web-sites/libs/sentry/8.x/sentry.js?beta-1" crossorigin="anonymous"></script> <script src="/script/partial/SentryInit?oC=LegalPartnership&amp;oA=Index" defer=""></script>
+
+
+
+        <div id="utm-inserter-config" data-utm-inserter-parameters="{&quot;urlWhitelist&quot;:[&quot;https://auth.kontur.ru&quot;,&quot;.kontur.ru&quot;,&quot;.diadoc.ru&quot;,&quot;.kontur-extern.ru&quot;,&quot;.b-kontur.ru&quot;,&quot;.buhonline.ru&quot;,&quot;.e-kontur.ru&quot;,&quot;.elba.ru&quot;,&quot;.kontur-inc.com&quot;,&quot;.kontur-ep.ru&quot;,&quot;.kontur-lp.ru&quot;,&quot;.kontur-event.ru&quot;,&quot;.product-start.ru&quot;,&quot;.hr-polls.ru&quot;,&quot;.ktalk.ru&quot;,&quot;voronkanaima.ru&quot;,&quot;survey.alchemer.eu&quot;,&quot;konturbank.ru&quot;],&quot;QUERY_NAME&quot;:&quot;p&quot;,&quot;filterSelector&quot;:null,&quot;urlBlacklist&quot;:[&quot;online-sales.kontur.ru&quot;],&quot;forceIncludeCurrentHostInBlacklist&quot;:true,&quot;debug&quot;:false}" data-utm-inserter-product-name="">
+        </div>
+
+
+
+
+
+
+
+
+
+
+<div class="lightbox-veil" id="lightbox-veil"></div><div class="lightbox2" style="display: none;">
+    <div class="lightbox-window" role="dialog" aria-modal="true">
+        <div class="lightbox-window__inner lp-styles" style="width: 100%; max-width: 895px;">
+            <button class="lightbox-window__close" aria-label="Закрыть">
+                <span class="lightbox-window__cross"></span>
+            </button>
+            <div class="lightbox-window__content" role="document"><div id="main-contacts-lightbox" class="region-choice-lightbox" data-event-name="footer-contacts">
+        <span class="region-choice-lightbox__title">Выберите город</span>
+        <ul class="region-choice-lightbox__region-list">
+                    <li class="region-choice-lightbox__region">
+                        <a href="/contacts/66/city-5457">Екатеринбург</a>
+                    </li>
+                    <li class="region-choice-lightbox__region">
+                        <a href="/contacts/77/city-5919">Москва</a>
+                    </li>
+                    <li class="region-choice-lightbox__region">
+                        <a href="/contacts/78/city-6240">Санкт-Петербург</a>
+                    </li>
+                    <li class="region-choice-lightbox__region">
+                        <a href="/contacts/22/city-5160">Барнаул</a>
+                    </li>
+                    <li class="region-choice-lightbox__region">
+                        <a href="/contacts/25/city-5320">Владивосток</a>
+                    </li>
+                    <li class="region-choice-lightbox__region">
+                        <a href="/contacts/33/city-5322">Владимир</a>
+                    </li>
+                    <li class="region-choice-lightbox__region">
+                        <a href="/contacts/34/city-5326">Волгоград</a>
+                    </li>
+                    <li class="region-choice-lightbox__region">
+                        <a href="/contacts/36/city-5339">Воронеж</a>
+                    </li>
+                    <li class="region-choice-lightbox__region">
+                        <a href="/contacts/18/city-5541">Ижевск</a>
+                    </li>
+                    <li class="region-choice-lightbox__region">
+                        <a href="/contacts/16/city-5574">Казань</a>
+                    </li>
+                    <li class="region-choice-lightbox__region">
+                        <a href="/contacts/39/city-5582">Калининград</a>
+                    </li>
+                    <li class="region-choice-lightbox__region">
+                        <a href="/contacts/23/city-5734">Краснодар</a>
+                    </li>
+                    <li class="region-choice-lightbox__region">
+                        <a href="/contacts/24/city-5746">Красноярск</a>
+                    </li>
+                    <li class="region-choice-lightbox__region">
+                        <a href="/contacts/7/city-5947">Нальчик</a>
+                    </li>
+                    <li class="region-choice-lightbox__region">
+                        <a href="/contacts/52/city-5977">Нижний Новгород</a>
+                    </li>
+                    <li class="region-choice-lightbox__region">
+                        <a href="/contacts/54/city-6012">Новосибирск</a>
+                    </li>
+                    <li class="region-choice-lightbox__region">
+                        <a href="/contacts/55/city-6069">Омск</a>
+                    </li>
+                    <li class="region-choice-lightbox__region">
+                        <a href="/contacts/59/city-6120">Пермь</a>
+                    </li>
+                    <li class="region-choice-lightbox__region">
+                        <a href="/contacts/10/city-6126">Петрозаводск</a>
+                    </li>
+                    <li class="region-choice-lightbox__region">
+                        <a href="/contacts/61/city-6218">Ростов-на-Дону</a>
+                    </li>
+                    <li class="region-choice-lightbox__region">
+                        <a href="/contacts/63/city-6238">Самара</a>
+                    </li>
+                    <li class="region-choice-lightbox__region">
+                        <a href="/contacts/26/city-6334">Ставрополь</a>
+                    </li>
+                    <li class="region-choice-lightbox__region">
+                        <a href="/contacts/70/city-6429">Томск</a>
+                    </li>
+                    <li class="region-choice-lightbox__region">
+                        <a href="/contacts/72/city-6468">Тюмень</a>
+                    </li>
+                    <li class="region-choice-lightbox__region">
+                        <a href="/contacts/2/city-6532">Уфа</a>
+                    </li>
+                    <li class="region-choice-lightbox__region">
+                        <a href="/contacts/27/city-6542">Хабаровск</a>
+                    </li>
+                    <li class="region-choice-lightbox__region">
+                        <a href="/contacts/86/city-6545">Ханты-Мансийск</a>
+                    </li>
+                    <li class="region-choice-lightbox__region">
+                        <a href="/contacts/74/city-6590">Челябинск</a>
+                    </li>
+        </ul>
+            <div class="region-choice-lightbox__all-items">
+                <a href="/contacts/all">Все города</a>
+            </div>
+    </div></div>
+        </div>
+    </div>
+</div><style id="slider-prevent-page-scroll-style">body { overflow-x: hidden; overflow-x: clip; }</style></body></html>

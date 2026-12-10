@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-03",
+  "status": "user-proposed-transition-order",
+  "sequence": [
+    "Apply approved content in the working folder",
+    "Publish ready build to GitHub Pages and verify",
+    "Transfer the same approved source revision to GitLab MVP-v2",
+    "Run create-pages and verify GitLab Pages"
+  ],
+  "future": "GitLab-only publication after explicit transition command",
+  "repositories": {
+    "sourceGitHub": {
+      "name": "Ligue-byte/kep-radar",
+      "defaultBranch": "MVP-v2",
+      "observedVisibility": "public"
+    },
+    "siteGitHub": {
+      "name": "Ligue-byte/kep-radar-site",
+      "defaultBranch": "main",
+      "role": "ready static build"
+    },
+    "gitLab": {
+      "name": "kep-radar/kep-radar",
+      "defaultBranch": "MVP-v2",
+      "manualPagesJob": "create-pages"
+    }
+  },
+  "localRemote": "origin currently points only to GitHub source repository",
+  "remotePublicationPerformed": false
+}

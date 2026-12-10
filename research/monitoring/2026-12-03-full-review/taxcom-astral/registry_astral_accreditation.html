@@ -1,0 +1,1626 @@
+<!DOCTYPE html><html lang="ru" data-critters-container="" data-useragent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36 Edg/158.0.0.0" data-platform="Win32"><head>
+    <meta charset="utf-8">
+    <title>Портал УФО</title>
+    <base href="/">
+    <link rel="shortcut icon" href="favicon.ico?ver=1.1">
+    <link rel="shortcut icon" href="favicon.svg?ver=1.1" type="image/svg+xml">
+    <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+    <meta name="description" content="Портал УФО">
+    <meta http-equiv="X-UA-Compatible" content="IE=Edge">
+    <meta name="google" content="notranslate">
+    <style type="text/css">
+        :host {
+            width: 100%
+        }
+
+        .container-app-loader {
+            position: fixed;
+            z-index: 999;
+            width: 88px;
+            height: 100px;
+            left: 50%;
+            top: 50%;
+            margin: -50px 0 0 -44px
+        }
+
+        .throbber-hexagon {
+            text-align: center;
+            display: flex;
+            justify-content: center
+        }
+
+        .throbber-hexagon svg {
+            width: 100%;
+            height: 100%
+        }
+
+        .throbber-hexagon .hexagon {
+            overflow: visible;
+            background-color: transparent;
+            transform: rotateX(180deg)
+        }
+
+        .throbber-hexagon .hexagon .throbber-hexagon-base,
+        .throbber-hexagon .hexagon .throbber-hexagon-line-animation {
+            fill: transparent;
+            stroke-miterlimit: 10;
+            stroke-width: 4px
+        }
+
+        .throbber-hexagon .hexagon .throbber-hexagon-base {
+            stroke: none
+        }
+
+        .throbber-hexagon .hexagon .throbber-hexagon-line-animation {
+            stroke: #f9c12c;
+            stroke-linecap: round;
+            animation: dash 2.5s linear;
+            animation-iteration-count: infinite
+        }
+
+        .throbber-hexagon .hexagon .throbber-hexagon-dot-animation {
+            stroke: #f9c12c;
+            fill: transparent;
+            stroke-linecap: round;
+            animation: dash2 2.5s linear;
+            animation-iteration-count: infinite;
+            stroke-width: 10px;
+            stroke-miterlimit: 10
+        }
+
+        @keyframes dash {
+            0% {
+                stroke-dasharray: 260.22 173.48;
+                stroke-dashoffset: -867.4
+            }
+
+            25% {
+                stroke: #57dee1
+            }
+
+            50% {
+                stroke-dasharray: 260.22 173.48;
+                stroke: #f51047
+            }
+
+            75% {
+                stroke: #33bf02
+            }
+
+            100% {
+                stroke-dasharray: 260.22 173.48;
+                stroke-dashoffset: 0
+            }
+        }
+
+        @keyframes dash2 {
+            0% {
+                stroke-dasharray: 1 431.7;
+                stroke-dashoffset: -867.4
+            }
+
+            25% {
+                stroke: #57dee1
+            }
+
+            50% {
+                stroke-dasharray: 1 431.7;
+                stroke: #f51047
+            }
+
+            75% {
+                stroke: #33bf02
+            }
+
+            100% {
+                stroke-dasharray: 1 431.7;
+                stroke-dashoffset: 0
+            }
+        }
+    </style>
+<style>@charset "UTF-8";html,body,div{margin:0;padding:0;border:0;font-size:100%;font:inherit;vertical-align:baseline}body{line-height:1}html{height:100%}body{display:flex;flex-direction:column}body{font-family:Lato,Arial,sans-serif,-apple-system}*,*:after,*:before{box-sizing:border-box}@media print{*{-webkit-print-color-adjust:exact;print-color-adjust:exact}@page{size:A4;margin:1cm}body{display:block!important}body ::-webkit-scrollbar{width:0!important}}@media print{html,body{height:auto;margin:0!important;padding:0!important}}@font-face{font-family:Lato;src:url(/lib-assets/fonts/Lato-Regular-v3.woff2) format("woff2"),url(/lib-assets/fonts/Lato-Regular-v3.woff) format("woff");font-weight:400;font-style:normal;font-display:swap}@font-face{font-family:Lato;src:url(/lib-assets/fonts/Lato-Bold-v3.woff2) format("woff2"),url(/lib-assets/fonts/Lato-Bold-v3.woff) format("woff");font-weight:700;font-style:normal;font-display:swap}body,.app-root{display:flex;min-height:100vh;flex-direction:column;background:var(--Fondazione, #FAFCFF)}</style><link rel="stylesheet" href="styles.d33b47996f52671b.css" media="all" onload="this.media='all'"><noscript><link rel="stylesheet" href="styles.d33b47996f52671b.css"></noscript><style type="text/css"></style><style>.main-banner[_ngcontent-ng-c4241957400]{background:linear-gradient(247deg,#2160ec 10.58%,#739efe 87.82%)}.main-banner[_ngcontent-ng-c4241957400]   .title-h1[_ngcontent-ng-c4241957400], .main-banner[_ngcontent-ng-c4241957400]   .description[_ngcontent-ng-c4241957400]{color:#fff}.main-banner[_ngcontent-ng-c4241957400]   .description[_ngcontent-ng-c4241957400]{display:none;font-size:18px}.main-banner[_ngcontent-ng-c4241957400]   .banner[_ngcontent-ng-c4241957400]{margin-top:56px}@media all and (min-width: 1216px){.main-banner[_ngcontent-ng-c4241957400]   .banner[_ngcontent-ng-c4241957400]{padding:0 64px;margin-top:0}.main-banner[_ngcontent-ng-c4241957400]   .description[_ngcontent-ng-c4241957400]{display:block}.text-block[_ngcontent-ng-c4241957400]{max-width:800px}}</style><style>.header[_ngcontent-ng-c1699881324]{padding-top:14px;padding-bottom:14px;background:#fff}</style><style>a[_ngcontent-ng-c1520956623]:focus-visible, button[_ngcontent-ng-c1520956623]:focus-visible{outline:2px solid #9B3BE5;outline-offset:2px}.light[_ngcontent-ng-c1520956623]   a[_ngcontent-ng-c1520956623], .light[_ngcontent-ng-c1520956623]   button[_ngcontent-ng-c1520956623]{font-weight:400;font-size:14px;line-height:20px;color:#0d4cd3;background-color:#e4ecfd;padding:6px 16px;border-radius:8px}.light[_ngcontent-ng-c1520956623]   a.md[_ngcontent-ng-c1520956623], .light[_ngcontent-ng-c1520956623]   button.md[_ngcontent-ng-c1520956623]{font-size:16px;line-height:24px;padding:12px 32px}a[_ngcontent-ng-c1520956623], button[_ngcontent-ng-c1520956623]{display:inline-block;font-family:Lato,Arial,sans-serif;width:100%;outline:none;border:2px solid transparent;border-radius:8px;padding:12px 38px;text-align:center;font-size:16px;line-height:24px;color:#fff;background-color:#0d4cd3;cursor:pointer;white-space:nowrap}a[_ngcontent-ng-c1520956623]:hover, a[_ngcontent-ng-c1520956623]:focus, button[_ngcontent-ng-c1520956623]:hover, button[_ngcontent-ng-c1520956623]:focus{color:#fff;background-color:#1d5deb}a[_ngcontent-ng-c1520956623]:active, button[_ngcontent-ng-c1520956623]:active, a.active[_ngcontent-ng-c1520956623], button.active[_ngcontent-ng-c1520956623]{color:#fff;background-color:#0b40b3}a.transparent[_ngcontent-ng-c1520956623], button.transparent[_ngcontent-ng-c1520956623]{background-color:transparent}a.red[_ngcontent-ng-c1520956623], button.red[_ngcontent-ng-c1520956623]{color:#eb5757;border:2px solid #EB5757;background:#fff}a.red.disabled[_ngcontent-ng-c1520956623], button.red.disabled[_ngcontent-ng-c1520956623]{opacity:.5}a.red[_ngcontent-ng-c1520956623]:hover, a.red[_ngcontent-ng-c1520956623]:focus, a.red[_ngcontent-ng-c1520956623]:active, button.red[_ngcontent-ng-c1520956623]:hover, button.red[_ngcontent-ng-c1520956623]:focus, button.red[_ngcontent-ng-c1520956623]:active{color:#eb5757;border:2px solid #EB5757;background:#fff}a.blue[_ngcontent-ng-c1520956623], button.blue[_ngcontent-ng-c1520956623]{color:#fff}a.gosblue[_ngcontent-ng-c1520956623], button.gosblue[_ngcontent-ng-c1520956623]{background-color:#0d4cd3}a.gosblue[_ngcontent-ng-c1520956623]:hover, a.gosblue[_ngcontent-ng-c1520956623]:focus, button.gosblue[_ngcontent-ng-c1520956623]:hover, button.gosblue[_ngcontent-ng-c1520956623]:focus{color:#fff;background-color:#1d5deb}a.gosblue[_ngcontent-ng-c1520956623]:active, button.gosblue[_ngcontent-ng-c1520956623]:active, a.gosblue.active[_ngcontent-ng-c1520956623], button.gosblue.active[_ngcontent-ng-c1520956623]{color:#fff;background-color:#0b40b3}a.gosblue.transparent[_ngcontent-ng-c1520956623], button.gosblue.transparent[_ngcontent-ng-c1520956623]{background-color:transparent}a.gosblue.disabled[_ngcontent-ng-c1520956623], button.gosblue.disabled[_ngcontent-ng-c1520956623]{color:#86909c;background-color:#e5eaf5}a.white[_ngcontent-ng-c1520956623], button.white[_ngcontent-ng-c1520956623]{border:2px solid #0D4CD3;color:#0d4cd3;background-color:#fff}a.white[_ngcontent-ng-c1520956623]:hover, a.white[_ngcontent-ng-c1520956623]:focus, button.white[_ngcontent-ng-c1520956623]:hover, button.white[_ngcontent-ng-c1520956623]:focus{border-color:#1d5deb;color:#1d5deb;background-color:#f5f7fa}a.white[_ngcontent-ng-c1520956623]:active, button.white[_ngcontent-ng-c1520956623]:active, a.white.active[_ngcontent-ng-c1520956623], button.white.active[_ngcontent-ng-c1520956623]{border-color:#0b40b3;color:#0b40b3;background-color:#f5f7fa}a.white.disabled[_ngcontent-ng-c1520956623], button.white.disabled[_ngcontent-ng-c1520956623]{border-color:#e5eaf5;color:#86909c;background-color:#e5eaf5}a.disabled[_ngcontent-ng-c1520956623], button.disabled[_ngcontent-ng-c1520956623]{color:#86909c;background-color:#e5eaf5;cursor:default}a.search[_ngcontent-ng-c1520956623], button.search[_ngcontent-ng-c1520956623]{height:40px;border:none;padding:8px 16px}a.search[_ngcontent-ng-c1520956623]   .icon[_ngcontent-ng-c1520956623], button.search[_ngcontent-ng-c1520956623]   .icon[_ngcontent-ng-c1520956623]{display:block;width:24px;height:24px;background:url('data:image/svg+xml,<svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">%0A<path fill-rule="evenodd" clip-rule="evenodd" d="M10.6667 6.22222C10.6667 8.7081 8.63276 10.6667 6.22222 10.6667C3.73634 10.6667 1.77777 8.63277 1.77777 6.22222C1.77777 3.81168 3.73634 1.77778 6.22222 1.77778C8.70809 1.77778 10.6667 3.81168 10.6667 6.22222ZM11.3176 9.72354C12.0349 8.68742 12.4334 7.49191 12.4334 6.21669C12.4334 2.78954 9.64384 0 6.21669 0C2.78954 0 0 2.78954 0 6.21669C0 9.64384 2.78954 12.4334 6.21669 12.4334C7.49191 12.4334 8.76712 12.0349 9.72354 11.3176L14.3462 15.9402C14.4259 16.0199 14.5853 16.0199 14.665 15.9402L15.9402 14.665C16.0199 14.5853 16.0199 14.4259 15.9402 14.3462L11.3176 9.72354Z" fill="%23ffffff"/>%0A</svg>%0A') no-repeat center;background-size:100%}a.search.md[_ngcontent-ng-c1520956623], a.search.lg[_ngcontent-ng-c1520956623], button.search.md[_ngcontent-ng-c1520956623], button.search.lg[_ngcontent-ng-c1520956623]{height:48px;padding:12px 24px}a.search.disabled[_ngcontent-ng-c1520956623]   .icon[_ngcontent-ng-c1520956623], button.search.disabled[_ngcontent-ng-c1520956623]   .icon[_ngcontent-ng-c1520956623]{background-image:url('data:image/svg+xml,<svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">%0A<path d="M16.9763 14.5853C18.0523 13.0311 18.6501 11.2378 18.6501 9.32502C18.6501 4.18429 14.4658 0 9.32503 0C4.18431 0 0 4.18429 0 9.32502C0 14.4657 4.18431 18.6501 9.32503 18.6501C11.2379 18.6501 13.1507 18.0523 14.5853 16.9764L21.5193 23.9103C21.6389 24.0299 21.878 24.0299 21.9975 23.9103L23.9103 21.9975C24.0299 21.878 24.0299 21.6389 23.9103 21.5193L16.9763 14.5853ZM9.32503 2.15192C13.2702 2.15192 16.3786 5.37984 16.3786 9.20549C16.3786 13.1507 13.1507 16.2591 9.32503 16.2591C5.37983 16.2591 2.27148 13.0311 2.27148 9.20549C2.27148 5.37984 5.37983 2.15192 9.32503 2.15192Z" fill="%239DB3E1"/>%0A</svg>%0A')}a.dynamic[_ngcontent-ng-c1520956623], button.dynamic[_ngcontent-ng-c1520956623]{padding:15px;height:auto;white-space:unset;line-height:18px}a.loader[_ngcontent-ng-c1520956623], button.loader[_ngcontent-ng-c1520956623]{min-width:100px}a.inline[_ngcontent-ng-c1520956623], button.inline[_ngcontent-ng-c1520956623]{padding:0;background-color:transparent;color:#0d4cd3}a.inline[_ngcontent-ng-c1520956623]:active, a.inline.active[_ngcontent-ng-c1520956623], button.inline[_ngcontent-ng-c1520956623]:active, button.inline.active[_ngcontent-ng-c1520956623]{color:#1d5deb}a.inline[_ngcontent-ng-c1520956623]:focus, button.inline[_ngcontent-ng-c1520956623]:focus{color:#1d5deb}a[_ngcontent-ng-c1520956623]:focus-visible, button[_ngcontent-ng-c1520956623]:focus-visible{outline-offset:2px}@supports not (font: -apple-system-body){a[_ngcontent-ng-c1520956623]:focus-visible, button[_ngcontent-ng-c1520956623]:focus-visible{background:#fef0cc!important}a[_ngcontent-ng-c1520956623]:focus-visible, a[_ngcontent-ng-c1520956623]:focus-visible   *[_ngcontent-ng-c1520956623], button[_ngcontent-ng-c1520956623]:focus-visible, button[_ngcontent-ng-c1520956623]:focus-visible   *[_ngcontent-ng-c1520956623]{color:#0b1f33!important;font-family:Lato,Arial,sans-serif;font-weight:700;font-style:normal}a[_ngcontent-ng-c1520956623]:focus-visible   figure[_ngcontent-ng-c1520956623], button[_ngcontent-ng-c1520956623]:focus-visible   figure[_ngcontent-ng-c1520956623]{background-color:#0b1f33!important}}.small-paddings[_ngcontent-ng-c1520956623]   a[_ngcontent-ng-c1520956623], .small-paddings[_ngcontent-ng-c1520956623]   button[_ngcontent-ng-c1520956623]{padding-left:22px;padding-right:22px}button[_ngcontent-ng-c1520956623]::-moz-focus-inner{border:0}.button-container[_ngcontent-ng-c1520956623]{display:block}.button-container.wide[_ngcontent-ng-c1520956623]{width:100%}@media all and (min-width: 768px){.button-container[_ngcontent-ng-c1520956623]{display:inline-block}a[_ngcontent-ng-c1520956623], button[_ngcontent-ng-c1520956623]{width:auto}a.wide[_ngcontent-ng-c1520956623], button.wide[_ngcontent-ng-c1520956623]{width:100%}}@media all and (min-width: 1140px){a.font-13[_ngcontent-ng-c1520956623], button.font-13[_ngcontent-ng-c1520956623]{font-size:13px}.light[_ngcontent-ng-c1520956623]   button[_ngcontent-ng-c1520956623]:hover{background-color:#1d5deb2e}}</style><style>.menu-links[_ngcontent-ng-c3393734826]   .select-route[_ngcontent-ng-c3393734826]{padding:8px 8px 8px 16px;background-color:#fafcff;border-radius:8px 8px 0 0;cursor:pointer}.menu-links[_ngcontent-ng-c3393734826]   .select-route[_ngcontent-ng-c3393734826]   .icon[_ngcontent-ng-c3393734826]{display:inline-block}.menu-links[_ngcontent-ng-c3393734826]   .desktop[_ngcontent-ng-c3393734826]{position:relative}.menu-links[_ngcontent-ng-c3393734826]   .desktop[_ngcontent-ng-c3393734826]   .menu[_ngcontent-ng-c3393734826]   li[_ngcontent-ng-c3393734826]   button[_ngcontent-ng-c3393734826]{padding:8px 16px;color:#fff;border-radius:8px 8px 0 0;margin-right:4px}.menu-links[_ngcontent-ng-c3393734826]   .desktop[_ngcontent-ng-c3393734826]   .menu[_ngcontent-ng-c3393734826]   li[_ngcontent-ng-c3393734826]   button.has-child[_ngcontent-ng-c3393734826]{padding:8px 8px 8px 16px}.menu-links[_ngcontent-ng-c3393734826]   .desktop[_ngcontent-ng-c3393734826]   .menu[_ngcontent-ng-c3393734826]   li[_ngcontent-ng-c3393734826]   button.active[_ngcontent-ng-c3393734826]{background-color:#fafcff;color:#0b1f33;cursor:default}.menu-links[_ngcontent-ng-c3393734826]   .desktop[_ngcontent-ng-c3393734826]   .menu[_ngcontent-ng-c3393734826]   li[_ngcontent-ng-c3393734826]   button.active[_ngcontent-ng-c3393734826] + .sub-menu[_ngcontent-ng-c3393734826]{display:block;z-index:1}.menu-links[_ngcontent-ng-c3393734826]   .desktop[_ngcontent-ng-c3393734826]   .menu[_ngcontent-ng-c3393734826]   li[_ngcontent-ng-c3393734826]   button[_ngcontent-ng-c3393734826]:hover{background-color:#fafcff;color:#0b1f33}.menu-links[_ngcontent-ng-c3393734826]   .desktop[_ngcontent-ng-c3393734826]   .menu[_ngcontent-ng-c3393734826]   li[_ngcontent-ng-c3393734826]   button[_ngcontent-ng-c3393734826]:hover   i[_ngcontent-ng-c3393734826]{background-color:#0b1f33!important}.menu-links[_ngcontent-ng-c3393734826]   .desktop[_ngcontent-ng-c3393734826]   .menu[_ngcontent-ng-c3393734826]   li[_ngcontent-ng-c3393734826]   .sub-menu[_ngcontent-ng-c3393734826]{position:absolute;left:0;top:100%;padding:16px 0;background-color:#fafcff;width:100%;display:none}.menu-links[_ngcontent-ng-c3393734826]   .desktop[_ngcontent-ng-c3393734826]   .menu[_ngcontent-ng-c3393734826]   li[_ngcontent-ng-c3393734826]   .sub-menu[_ngcontent-ng-c3393734826]   a[_ngcontent-ng-c3393734826]{color:#1d5deb;padding:8px 16px;font-size:16px;line-height:24px;border-radius:8px;margin-right:4px}.menu-links[_ngcontent-ng-c3393734826]   .desktop[_ngcontent-ng-c3393734826]   .menu[_ngcontent-ng-c3393734826]   li[_ngcontent-ng-c3393734826]   .sub-menu[_ngcontent-ng-c3393734826]   a.submenu-active[_ngcontent-ng-c3393734826], .menu-links[_ngcontent-ng-c3393734826]   .desktop[_ngcontent-ng-c3393734826]   .menu[_ngcontent-ng-c3393734826]   li[_ngcontent-ng-c3393734826]   .sub-menu[_ngcontent-ng-c3393734826]   a[_ngcontent-ng-c3393734826]:hover{background-color:#edf2fe;color:#0b1f33}.menu-links[_ngcontent-ng-c3393734826]   .desktop[_ngcontent-ng-c3393734826]   .menu[_ngcontent-ng-c3393734826]   li[_ngcontent-ng-c3393734826]   .sub-menu.show-submenu[_ngcontent-ng-c3393734826]{display:block;z-index:2}</style><style>.footer[_ngcontent-ng-c3223871008]{background:var(--Granito-fresco, #EFF5F9);padding:64px 0;font-size:18px;line-height:24px}.footer[_ngcontent-ng-c3223871008]   a[_ngcontent-ng-c3223871008]{color:#66727f;font-size:18px;line-height:24px}.footer[_ngcontent-ng-c3223871008]   a[_ngcontent-ng-c3223871008]:hover{color:#0b1f33}.footer[_ngcontent-ng-c3223871008]   .bold[_ngcontent-ng-c3223871008]{font-weight:700}.footer[_ngcontent-ng-c3223871008]   .summer-night[_ngcontent-ng-c3223871008]{color:#0b1f33}@media all and (max-width: 1215px){.hide-md-d[_ngcontent-ng-c3223871008]{display:none}.grid-row-d[_ngcontent-ng-c3223871008]{grid-gap:24px}.support[_ngcontent-ng-c3223871008]{margin-top:0}}@media all and (min-width: 1216px){.grid-row-d[_ngcontent-ng-c3223871008]{row-gap:0}}</style><style>.separator[_ngcontent-ng-c2606504977]{border-top:1px solid #E1E1E1}</style><style>.panel-container.spoiler[_ngcontent-ng-c3270390417]   button.panel-header[_ngcontent-ng-c3270390417]:focus-visible, .panel-container.accordion[_ngcontent-ng-c3270390417]   button.panel-header[_ngcontent-ng-c3270390417]:focus-visible, .panel-container[_ngcontent-ng-c3270390417]   button[_ngcontent-ng-c3270390417]:not(.panel-header):focus-visible{outline:2px solid #9B3BE5;outline-offset:2px}.panel-container[_ngcontent-ng-c3270390417]{position:relative;-webkit-user-select:none;user-select:none}.panel-container[_ngcontent-ng-c3270390417]   .panel-header[_ngcontent-ng-c3270390417]{cursor:pointer}@supports not (font: -apple-system-body){.panel-container[_ngcontent-ng-c3270390417]   button[_ngcontent-ng-c3270390417]:not(.panel-header):focus-visible{background:#fef0cc!important}.panel-container[_ngcontent-ng-c3270390417]   button[_ngcontent-ng-c3270390417]:not(.panel-header):focus-visible, .panel-container[_ngcontent-ng-c3270390417]   button[_ngcontent-ng-c3270390417]:not(.panel-header):focus-visible   *[_ngcontent-ng-c3270390417]{color:#0b1f33!important;font-family:Lato,Arial,sans-serif;font-weight:700;font-style:normal}.panel-container[_ngcontent-ng-c3270390417]   button[_ngcontent-ng-c3270390417]:not(.panel-header):focus-visible   figure[_ngcontent-ng-c3270390417]{background-color:#0b1f33!important}}.panel-container.accordion[_ngcontent-ng-c3270390417]{background-color:#fff;border-radius:12px}.panel-container.accordion.box-shadow[_ngcontent-ng-c3270390417]{box-shadow:0 1px 4px #e3ebfc,0 6px 16px #e6ebf5cc}.panel-container.accordion[_ngcontent-ng-c3270390417]   button.panel-header[_ngcontent-ng-c3270390417]:focus-visible{border-radius:12px;outline-offset:0}@supports not (font: -apple-system-body){.panel-container.accordion[_ngcontent-ng-c3270390417]   button.panel-header[_ngcontent-ng-c3270390417]:focus-visible{background:#fef0cc!important}.panel-container.accordion[_ngcontent-ng-c3270390417]   button.panel-header[_ngcontent-ng-c3270390417]:focus-visible, .panel-container.accordion[_ngcontent-ng-c3270390417]   button.panel-header[_ngcontent-ng-c3270390417]:focus-visible   *[_ngcontent-ng-c3270390417]{color:#0b1f33!important;font-family:Lato,Arial,sans-serif;font-weight:700;font-style:normal}.panel-container.accordion[_ngcontent-ng-c3270390417]   button.panel-header[_ngcontent-ng-c3270390417]:focus-visible   figure[_ngcontent-ng-c3270390417]{background-color:#0b1f33!important}}.panel-container.accordion[_ngcontent-ng-c3270390417]   .panel-header[_ngcontent-ng-c3270390417]{padding:24px}.panel-container.accordion[_ngcontent-ng-c3270390417]   .panel-header[_ngcontent-ng-c3270390417]   .panel-title[_ngcontent-ng-c3270390417]{padding-right:16px}.panel-container.accordion[_ngcontent-ng-c3270390417]   .panel-header[_ngcontent-ng-c3270390417]   .panel-arrow[_ngcontent-ng-c3270390417]{width:24px;height:24px;background:#e4ecfd url('data:image/svg+xml,<svg viewBox="0 0 10 6" fill="none" xmlns="http://www.w3.org/2000/svg">%0A<path d="M0.246139 1.47381C-0.0820465 1.13666 -0.0820465 0.590022 0.246139 0.252867C0.574324 -0.0842891 1.10642 -0.0842891 1.4346 0.252867L5.59423 4.52619C5.92241 4.86334 5.92241 5.40998 5.59423 5.74713C5.26604 6.08429 4.73395 6.08429 4.40576 5.74713L0.246139 1.47381Z" fill="%230D4CD3"/>%0A<path d="M8.5654 0.252997C8.89358 -0.0841583 9.42568 -0.0841584 9.75386 0.252997C10.082 0.590153 10.082 1.13679 9.75386 1.47395L5.59423 5.74713C5.26604 6.08429 4.73395 6.08429 4.40576 5.74713C4.07758 5.40998 4.07759 4.86347 4.40577 4.52632L8.5654 0.252997Z" fill="%230D4CD3"/>%0A</svg>%0A') 50% no-repeat;border-radius:50%;background-size:10px 6px}.panel-container.accordion[_ngcontent-ng-c3270390417]   .panel-body[_ngcontent-ng-c3270390417]{padding:0 24px 24px}@media not screen and (hover: none) and (pointer: coarse){.panel-container.accordion.with-hover[_ngcontent-ng-c3270390417]:hover{background-color:#edf2fe;color:red}}.panel-container.accordion.disabled[_ngcontent-ng-c3270390417]{background-color:#e5eaf5}.panel-container.accordion.disabled[_ngcontent-ng-c3270390417]   .panel-header[_ngcontent-ng-c3270390417]{cursor:auto}.panel-container.accordion.disabled[_ngcontent-ng-c3270390417]   .panel-header[_ngcontent-ng-c3270390417]   .panel-arrow[_ngcontent-ng-c3270390417]{background:#d1d5df url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="10" height="6" viewBox="0 0 10 6" fill="none">%0A  <path d="M1.51725 0.50356C1.23826 0.22523 0.786656 0.225146 0.507568 0.503374C0.22745 0.782627 0.227312 1.23626 0.507261 1.51568L4.29356 5.29488C4.68393 5.68452 5.31607 5.68452 5.70644 5.29488L9.49274 1.51568C9.77269 1.23626 9.77255 0.782627 9.49243 0.503374C9.21334 0.225146 8.76174 0.22523 8.48275 0.50356L5 3.97813L1.51725 0.50356Z" fill="%2386909C"/>%0A</svg>%0A') 50% no-repeat}.panel-container.accordion.opened[_ngcontent-ng-c3270390417]{-webkit-user-select:auto;user-select:auto}.panel-container.accordion.opened[_ngcontent-ng-c3270390417]   .panel-header[_ngcontent-ng-c3270390417]{padding:24px 24px 16px}.panel-container.accordion.opened[_ngcontent-ng-c3270390417]   .panel-header.p-24[_ngcontent-ng-c3270390417]{padding:24px}.panel-container.spoiler[_ngcontent-ng-c3270390417]   button.panel-header[_ngcontent-ng-c3270390417]:focus-visible{border-radius:0;outline-offset:2px}@supports not (font: -apple-system-body){.panel-container.spoiler[_ngcontent-ng-c3270390417]   button.panel-header[_ngcontent-ng-c3270390417]:focus-visible{background:#fef0cc!important}.panel-container.spoiler[_ngcontent-ng-c3270390417]   button.panel-header[_ngcontent-ng-c3270390417]:focus-visible, .panel-container.spoiler[_ngcontent-ng-c3270390417]   button.panel-header[_ngcontent-ng-c3270390417]:focus-visible   *[_ngcontent-ng-c3270390417]{color:#0b1f33!important;font-family:Lato,Arial,sans-serif;font-weight:700;font-style:normal}.panel-container.spoiler[_ngcontent-ng-c3270390417]   button.panel-header[_ngcontent-ng-c3270390417]:focus-visible   figure[_ngcontent-ng-c3270390417]{background-color:#0b1f33!important}}.panel-container.spoiler[_ngcontent-ng-c3270390417]   .panel-header[_ngcontent-ng-c3270390417]   .panel-arrow[_ngcontent-ng-c3270390417]{width:10px;height:6px;background:url('data:image/svg+xml,<svg viewBox="0 0 10 6" fill="none" xmlns="http://www.w3.org/2000/svg">%0A<path d="M0.246139 1.47381C-0.0820465 1.13666 -0.0820465 0.590022 0.246139 0.252867C0.574324 -0.0842891 1.10642 -0.0842891 1.4346 0.252867L5.59423 4.52619C5.92241 4.86334 5.92241 5.40998 5.59423 5.74713C5.26604 6.08429 4.73395 6.08429 4.40576 5.74713L0.246139 1.47381Z" fill="%230D4CD3"/>%0A<path d="M8.5654 0.252997C8.89358 -0.0841583 9.42568 -0.0841584 9.75386 0.252997C10.082 0.590153 10.082 1.13679 9.75386 1.47395L5.59423 5.74713C5.26604 6.08429 4.73395 6.08429 4.40576 5.74713C4.07758 5.40998 4.07759 4.86347 4.40577 4.52632L8.5654 0.252997Z" fill="%230D4CD3"/>%0A</svg>%0A') 0 0 no-repeat;background-size:10px 6px;margin-top:8px}.panel-container.spoiler[_ngcontent-ng-c3270390417]   .panel-header[_ngcontent-ng-c3270390417]   .panel-title[_ngcontent-ng-c3270390417]{margin-left:14px}.panel-container.spoiler[_ngcontent-ng-c3270390417]   .panel-body[_ngcontent-ng-c3270390417]{padding-top:8px;padding-left:24px}.panel-container.opened[_ngcontent-ng-c3270390417]{-webkit-user-select:auto;user-select:auto}.panel-container.opened[_ngcontent-ng-c3270390417]   .panel-header[_ngcontent-ng-c3270390417]   .panel-arrow[_ngcontent-ng-c3270390417]{transform:rotate(180deg)}.panel-container.informer-panel[_ngcontent-ng-c3270390417]{overflow:visible}.panel-container.draft.accordion[_ngcontent-ng-c3270390417]   .panel-header[_ngcontent-ng-c3270390417]{padding:16px}.panel-container.draft.accordion[_ngcontent-ng-c3270390417]   .panel-header[_ngcontent-ng-c3270390417]   .panel-arrow[_ngcontent-ng-c3270390417]{width:24px;height:24px;background:url('data:image/svg+xml,<svg viewBox="0 0 10 6" fill="none" xmlns="http://www.w3.org/2000/svg">%0A<path d="M0.246139 1.47381C-0.0820465 1.13666 -0.0820465 0.590022 0.246139 0.252867C0.574324 -0.0842891 1.10642 -0.0842891 1.4346 0.252867L5.59423 4.52619C5.92241 4.86334 5.92241 5.40998 5.59423 5.74713C5.26604 6.08429 4.73395 6.08429 4.40576 5.74713L0.246139 1.47381Z" fill="%230D4CD3"/>%0A<path d="M8.5654 0.252997C8.89358 -0.0841583 9.42568 -0.0841584 9.75386 0.252997C10.082 0.590153 10.082 1.13679 9.75386 1.47395L5.59423 5.74713C5.26604 6.08429 4.73395 6.08429 4.40576 5.74713C4.07758 5.40998 4.07759 4.86347 4.40577 4.52632L8.5654 0.252997Z" fill="%230D4CD3"/>%0A</svg>%0A') 50% no-repeat;background-size:10px 6px}.panel-container.draft.accordion[_ngcontent-ng-c3270390417]   .panel-body[_ngcontent-ng-c3270390417]{padding:16px}.panel-container.draft.accordion.opened[_ngcontent-ng-c3270390417]   .panel-header[_ngcontent-ng-c3270390417]{padding:16px;border-bottom:1px solid #E4ECFD}@media all and (min-width: 768px){.panel-container.accordion.box-shadow[_ngcontent-ng-c3270390417]{box-shadow:0 1px 4px #e3ebfc,0 24px 48px #e6ebf566}}</style><style>.legend[_ngcontent-ng-c3932865644]   li[_ngcontent-ng-c3932865644]{padding-left:20px;position:relative}.legend[_ngcontent-ng-c3932865644]   li[_ngcontent-ng-c3932865644]:before{content:"";position:absolute;width:8px;height:8px;left:0;top:8px;border-radius:8px;background-color:#2dc36a}.legend[_ngcontent-ng-c3932865644]   li.dot-yellow[_ngcontent-ng-c3932865644]:before{background-color:#f8b200}.legend[_ngcontent-ng-c3932865644]   li.dot-red[_ngcontent-ng-c3932865644]:before{background-color:#ee3f58}.width-for-chart[_ngcontent-ng-c3932865644]{width:1120px}.block[_ngcontent-ng-c3932865644]{overflow-x:auto}</style></head>
+
+<body>
+    <div app-root="" class="app-root" _nghost-ng-c4241957400="" ng-version="17.3.12"><app-header _ngcontent-ng-c4241957400="" _nghost-ng-c1699881324=""><div _ngcontent-ng-c1699881324="" class="container-d grid-row-d header">
+    <div _ngcontent-ng-c1699881324="" class="col-d-2 col-d-lg-12">
+        <a _ngcontent-ng-c1699881324="" href="/">
+            <svg _ngcontent-ng-c1699881324="" width="124" height="22" viewBox="0 0 124 22" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <g _ngcontent-ng-c1699881324="" id="Logo">
+                    <path _ngcontent-ng-c1699881324="" id="Vector" d="M71.7498 16.3847H68.3078C68.1927 16.3847 68.109 16.273 68.1404 16.1613C68.7158 14.2027 69.3156 11.9857 69.7306 9.52792C70.1561 6.98627 70.3793 4.64363 70.4734 2.55235C70.4769 2.45809 70.5536 2.38477 70.6478 2.38477H80.8769C80.9733 2.38477 81.0514 2.46293 81.0514 2.55934V16.2102C81.0514 16.3066 80.9733 16.3847 80.8769 16.3847H77.5253C77.4288 16.3847 77.3507 16.3066 77.3507 16.2102V5.66657H73.9862C73.8625 7.22257 73.654 8.89451 73.3121 10.659C72.9146 12.7259 72.4438 14.6007 71.9137 16.266C71.8928 16.3359 71.823 16.3847 71.7498 16.3847Z" fill="#EE2F53"></path>
+                    <path _ngcontent-ng-c1699881324="" id="Vector_2" d="M0 2.55934C0 2.46293 0.0781548 2.38477 0.174564 2.38477H10.0567C10.1801 2.38477 10.2636 2.5119 10.2157 2.62682L8.9919 5.55996C8.95958 5.63743 8.88566 5.67268 8.81548 5.6657C8.80973 5.66628 8.8039 5.66657 8.798 5.66657H3.70075V16.2102C3.70075 16.3066 3.62259 16.3847 3.52618 16.3847H0.174564C0.0781548 16.3847 0 16.3066 0 16.2102V2.55934Z" fill="#0066B3"></path>
+                    <path _ngcontent-ng-c1699881324="" id="Vector_3" d="M99.3223 2.55934C99.3223 2.46293 99.4005 2.38477 99.4969 2.38477H109.379C109.502 2.38477 109.586 2.5119 109.538 2.62682L108.314 5.55996C108.282 5.63743 108.208 5.67268 108.138 5.6657C108.132 5.66628 108.126 5.66657 108.12 5.66657H103.023V16.2102C103.023 16.3066 102.945 16.3847 102.848 16.3847H99.4969C99.4005 16.3847 99.3223 16.3066 99.3223 16.2102V2.55934Z" fill="#EE2F53"></path>
+                    <path _ngcontent-ng-c1699881324="" id="Vector_4" d="M39.9967 2.38477C39.8756 2.38477 39.7914 2.50394 39.833 2.61645L44.9253 16.387C44.2067 17.8978 43.4084 19.488 42.4953 21.2606C42.4355 21.3766 42.5188 21.5169 42.6496 21.5169H46.2722C46.338 21.5169 46.3987 21.4792 46.4284 21.4206C49.109 15.9658 51.0816 11.1304 53.7785 2.61545C53.8153 2.50288 53.732 2.38477 53.6134 2.38477H50.2486C50.1705 2.38477 50.1015 2.43794 50.0802 2.51287C49.0418 6.15312 48.0845 9.00243 46.9748 11.7484L43.5539 2.49796C43.5288 2.42998 43.4634 2.38477 43.3903 2.38477H39.9967Z" fill="#EE2F53"></path>
+                    <path _ngcontent-ng-c1699881324="" id="Vector_5" d="M83.319 2.38477C83.1979 2.38477 83.1137 2.50394 83.1553 2.61645L88.2476 16.387C87.5291 17.8978 86.7307 19.488 85.8176 21.2606C85.7578 21.3766 85.8411 21.5169 85.9719 21.5169H89.5945C89.6603 21.5169 89.721 21.4792 89.7507 21.4206C92.4313 15.9658 94.4039 11.1304 97.1009 2.61545C97.1376 2.50288 97.0543 2.38477 96.9357 2.38477H93.5709C93.4928 2.38477 93.4238 2.43794 93.4025 2.51287C92.3641 6.15312 91.4068 9.00243 90.2971 11.7484L86.8762 2.49796C86.8511 2.42998 86.7857 2.38477 86.7126 2.38477H83.319Z" fill="#EE2F53"></path>
+                    <path _ngcontent-ng-c1699881324="" id="Vector_6" d="M65.5508 13.0804C65.5335 13.0355 65.4989 12.9976 65.4538 12.9769C65.4088 12.9562 65.3568 12.9562 65.3118 12.97C64.5081 13.2667 63.0011 13.5081 61.9514 13.5081C59.6545 13.5081 58.5597 12.8906 58.5597 9.38232C58.5597 6.57773 58.8958 5.2565 61.9514 5.2565C62.8175 5.2565 63.6212 5.38069 64.6432 5.67736C64.7263 5.70151 64.8164 5.66356 64.8545 5.58767C65.2356 4.87359 65.6963 4.00082 66.216 2.93141C66.2403 2.88312 66.2403 2.82792 66.2195 2.77963C66.1987 2.73133 66.1571 2.69339 66.1051 2.67614C64.761 2.24838 63.157 2 61.7123 2C56.9003 2 54.7559 4.25954 54.7559 9.33058C54.7559 14.4741 56.9003 16.7681 61.7123 16.7681C62.9179 16.7681 65.2945 16.5163 66.4412 16.0609C66.5313 16.023 66.5798 15.9195 66.5451 15.8298L65.5508 13.0804Z" fill="#EE2F53"></path>
+                    <path _ngcontent-ng-c1699881324="" id="Vector_7" d="M37.3946 13.0804C37.3772 13.0355 37.3426 12.9976 37.2976 12.9769C37.2525 12.9562 37.2006 12.9562 37.1555 12.97C36.3518 13.2667 34.8448 13.5081 33.7951 13.5081C31.4982 13.5081 30.4035 12.8906 30.4035 9.38232C30.4035 6.57773 30.7395 5.2565 33.7951 5.2565C34.6612 5.2565 35.4649 5.38069 36.4869 5.67736C36.57 5.70151 36.6601 5.66356 36.6982 5.58767C37.0793 4.87359 37.5401 4.00082 38.0597 2.93141C38.084 2.88312 38.084 2.82792 38.0632 2.77963C38.0424 2.73133 38.0008 2.69339 37.9489 2.67614C36.6047 2.24838 35.0007 2 33.556 2C28.744 2 26.5996 4.25954 26.5996 9.33058C26.5996 14.4741 28.744 16.7681 33.556 16.7681C34.7616 16.7681 37.1382 16.5163 38.2849 16.0609C38.375 16.023 38.4235 15.9195 38.3888 15.8298L37.3946 13.0804Z" fill="#0066B3"></path>
+                    <path _ngcontent-ng-c1699881324="" id="Vector_8" d="M17.5801 2C12.8757 2 11.0439 4.0549 11.0439 9.32997C11.0439 14.6853 12.8757 16.7681 17.5801 16.7681C22.3222 16.7681 24.1711 14.6853 24.1711 9.32997C24.1711 4.0549 22.3222 2 17.5801 2ZM17.5801 13.6945C15.4368 13.6945 14.7691 13.1014 14.7691 9.3823C14.7691 5.42251 15.4984 5.07014 17.5801 5.07014C19.7029 5.07014 20.4459 5.42251 20.4459 9.3823C20.4459 13.1014 19.7646 13.6945 17.5801 13.6945Z" fill="#0066B3"></path>
+                    <path _ngcontent-ng-c1699881324="" id="Vector_9" d="M123.41 2.38477H120.061C119.963 2.38477 119.886 2.46141 119.886 2.55896V13.1075C119.16 13.3095 118.435 13.407 117.618 13.407C115.587 13.407 114.998 12.8357 114.921 10.4529V2.55896C114.921 2.46141 114.844 2.38477 114.746 2.38477H111.397C111.299 2.38477 111.222 2.46141 111.222 2.55896V2.57986C111.222 2.57986 111.222 10.5191 111.226 10.5295C111.306 15.013 112.932 16.7688 116.948 16.7688C119.293 16.7688 121.91 16.1731 123.463 15.5809C123.536 15.5565 123.581 15.4868 123.581 15.4102V2.57986V2.55896C123.585 2.46141 123.508 2.38477 123.41 2.38477Z" fill="#EE2F53"></path>
+                </g>
+            </svg>
+        </a>
+    </div>
+</div>
+</app-header>
+
+<div _ngcontent-ng-c4241957400="" class="main-banner">
+  <div _ngcontent-ng-c4241957400="" class="container-d grid-row-d">
+    <div _ngcontent-ng-c4241957400="" class="col-d-2 col-d-lg-12 flex-container-d-md justify-between-d-md align-items-center-d-md">
+      <div _ngcontent-ng-c4241957400="" class="flex-0-d-md flex-order-last">
+        <div _ngcontent-ng-c4241957400="" class="banner text-center">
+          <img _ngcontent-ng-c4241957400="" src="/assets/svg/banner.svg">
+        </div>
+      </div>
+      <div _ngcontent-ng-c4241957400="" class="text-block">
+        <h1 _ngcontent-ng-c4241957400="" class="title-h1 mt-32">Портал уполномоченного федерального органа в сфере использования электронной подписи
+        </h1>
+        <p _ngcontent-ng-c4241957400="" class="mt-16 text-plain description">Портал предоставляет сервисы проверки электронной подписи (ЭП) и
+          машиночитаемой доверенности (МЧД), получения реестра аккредитованных удостоверяющих центров (АУЦ)
+          и&nbsp;корневых
+          сертификатов головного удостоверяющего центра (ГУЦ)</p>
+        <div _ngcontent-ng-c4241957400="" class="mt-32">
+          <lib-button _ngcontent-ng-c4241957400="" type="anchor" link="https://e-trust.gosuslugi.ru/app/scc/portal/api/v1/portal/ca/getxml" _nghost-ng-c1520956623=""><div _ngcontent-ng-c1520956623="" role="presentation" class="button-container">
+
+  
+      
+        <a _ngcontent-ng-c1520956623="" role="button" target="_self" href="https://e-trust.gosuslugi.ru/app/scc/portal/api/v1/portal/ca/getxml" tabindex="0" class="anchor">
+          
+  <span _ngcontent-ng-c1520956623="">Скачать TSL</span>
+<!---->
+        </a>
+      <!----><!----><!----><!----><!----><!---->
+</div>
+
+<!---->
+</lib-button>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div _ngcontent-ng-c4241957400="" class="container-d grid-row-d mt-32">
+    <div _ngcontent-ng-c4241957400="" class="col-d-2 col-d-lg-12">
+      <app-menu _ngcontent-ng-c4241957400="" _nghost-ng-c3393734826=""><div _ngcontent-ng-c3393734826="" class="menu-links">
+  <div _ngcontent-ng-c3393734826="" class="mobile flex-container align-items-center hidden-lg-d">
+    <span _ngcontent-ng-c3393734826="" class="text-plain color-white">
+      Категория:
+    </span>
+    <button _ngcontent-ng-c3393734826="" class="reset text-plain select-route flex-container ml-8">
+      Реестры
+      <i _ngcontent-ng-c3393734826="" lib-icon="" code="b15" group="text_symbols_menu_items" color="color-summer-night" class="ml-8 color-summer-night" style="mask-image: url(https://gu-st.ru/content/lib/icons/text_symbols_menu_items/b15.svg); -webkit-mask-image: url(https://gu-st.ru/content/lib/icons/text_symbols_menu_items/b15.svg);background-color: rgb(11, 31, 51);"></i>
+    </button>
+  </div>
+  <div _ngcontent-ng-c3393734826="" class="desktop color-white hidden-md-d">
+
+    <ul _ngcontent-ng-c3393734826="" class="menu flex-container">
+      
+      <li _ngcontent-ng-c3393734826="">
+        <button _ngcontent-ng-c3393734826="" class="reset flex-container link-plain has-child">
+          Проверка ЭП
+          
+            <i _ngcontent-ng-c3393734826="" lib-icon="" code="b15" group="text_symbols_menu_items" class="ml-8 color-white" style="mask-image: url(https://gu-st.ru/content/lib/icons/text_symbols_menu_items/b15.svg); -webkit-mask-image: url(https://gu-st.ru/content/lib/icons/text_symbols_menu_items/b15.svg);background-color: rgb(255, 255, 255);"></i>
+          <!----></button>
+        
+          <div _ngcontent-ng-c3393734826="" class="sub-menu">
+            <ul _ngcontent-ng-c3393734826="" class="flex-container">
+              
+              <li _ngcontent-ng-c3393734826="">
+                <a _ngcontent-ng-c3393734826="" class="flex-container" href="/check/sign">
+                  Проверка квалифицированной ЭП
+                </a>
+              </li>
+              
+              <li _ngcontent-ng-c3393734826="">
+                <a _ngcontent-ng-c3393734826="" class="flex-container" href="/check/sign-unep">
+                  Проверка УНЭП
+                </a>
+              </li>
+              
+              <li _ngcontent-ng-c3393734826="">
+                <a _ngcontent-ng-c3393734826="" class="flex-container" href="/check/cert">
+                  Проверка cертификата
+                </a>
+              </li>
+              <!----></ul>
+          </div>
+        <!----></li>
+      
+      <li _ngcontent-ng-c3393734826="">
+        <button _ngcontent-ng-c3393734826="" class="reset flex-container link-plain has-child">
+          Проверка МЧД
+          
+            <i _ngcontent-ng-c3393734826="" lib-icon="" code="b15" group="text_symbols_menu_items" class="ml-8 color-white" style="mask-image: url(https://gu-st.ru/content/lib/icons/text_symbols_menu_items/b15.svg); -webkit-mask-image: url(https://gu-st.ru/content/lib/icons/text_symbols_menu_items/b15.svg);background-color: rgb(255, 255, 255);"></i>
+          <!----></button>
+        
+          <div _ngcontent-ng-c3393734826="" class="sub-menu">
+            <ul _ngcontent-ng-c3393734826="" class="flex-container">
+              
+              <li _ngcontent-ng-c3393734826="">
+                <a _ngcontent-ng-c3393734826="" class="flex-container" href="/check-emchd/once">
+                  Проверка МЧД
+                </a>
+              </li>
+              
+              <li _ngcontent-ng-c3393734826="">
+                <a _ngcontent-ng-c3393734826="" class="flex-container" href="/check-emchd/cert">
+                  Проверка МЧД и&nbsp;сертификата&nbsp;представителя
+                </a>
+              </li>
+              
+              <li _ngcontent-ng-c3393734826="">
+                <a _ngcontent-ng-c3393734826="" class="flex-container" href="/check-emchd/sign">
+                  Проверка МЧД и&nbsp;ЭП&nbsp;представителя
+                </a>
+              </li>
+              <!----></ul>
+          </div>
+        <!----></li>
+      
+      <li _ngcontent-ng-c3393734826="">
+        <button _ngcontent-ng-c3393734826="" class="reset flex-container link-plain has-child active">
+          Реестры
+          
+            <i _ngcontent-ng-c3393734826="" lib-icon="" code="b15" group="text_symbols_menu_items" class="ml-8 color-summer-night" style="mask-image: url(https://gu-st.ru/content/lib/icons/text_symbols_menu_items/b15.svg); -webkit-mask-image: url(https://gu-st.ru/content/lib/icons/text_symbols_menu_items/b15.svg);background-color: rgb(11, 31, 51);"></i>
+          <!----></button>
+        
+          <div _ngcontent-ng-c3393734826="" class="sub-menu show-submenu">
+            <ul _ngcontent-ng-c3393734826="" class="flex-container">
+              
+              <li _ngcontent-ng-c3393734826="">
+                <a _ngcontent-ng-c3393734826="" class="flex-container submenu-active" href="/registry/accreditation">
+                  Аккредитованные УЦ
+                </a>
+              </li>
+              
+              <li _ngcontent-ng-c3393734826="">
+                <a _ngcontent-ng-c3393734826="" class="flex-container" href="/registry/main">
+                  Головной УЦ
+                </a>
+              </li>
+              
+              <li _ngcontent-ng-c3393734826="">
+                <a _ngcontent-ng-c3393734826="" class="flex-container" href="/registry/cert">
+                  Сертификаты УФО
+                </a>
+              </li>
+              
+              <li _ngcontent-ng-c3393734826="">
+                <a _ngcontent-ng-c3393734826="" class="flex-container" href="/registry/cert-auc">
+                  Сертификаты, переданные АУЦ
+                </a>
+              </li>
+              <!----></ul>
+          </div>
+        <!----></li>
+      
+      <li _ngcontent-ng-c3393734826="">
+        <button _ngcontent-ng-c3393734826="" class="reset flex-container link-plain">
+          Мониторинг АУЦ
+          <!----></button>
+        <!----></li>
+      <!----></ul>
+  </div>
+</div></app-menu>
+    </div>
+  </div>
+</div>
+
+<div _ngcontent-ng-c4241957400="" id="print-page" class="main-container mb-64 mt-48 mt-d-lg-72">
+  <div _ngcontent-ng-c4241957400="" class="container-d">
+    <router-outlet _ngcontent-ng-c4241957400=""></router-outlet><app-details _nghost-ng-c2606504977="">
+    
+        <h2 _ngcontent-ng-c2606504977="" class="title-h2 mb-24 mt-8">Акционерное общество «КАЛУГА АСТРАЛ»</h2>
+        <div _ngcontent-ng-c2606504977="" class="block mb-32">
+            <h3 _ngcontent-ng-c2606504977="" class="title-h3 mb-24">Общие сведения</h3>
+            <div _ngcontent-ng-c2606504977="" class="grid-row-d">
+                <div _ngcontent-ng-c2606504977="" class="col-d-2 col-d-lg-3">
+                    <p _ngcontent-ng-c2606504977="" class="small-text color-interlineare mb-4">Статус аккредитации</p>
+                    
+                        <p _ngcontent-ng-c2606504977="" class="text-plain">с 02.10.2024 <span _ngcontent-ng-c2606504977="">Действует</span></p>
+                    <!----></div>
+                <div _ngcontent-ng-c2606504977="" class="col-d-2 col-d-lg-3">
+                    <p _ngcontent-ng-c2606504977="" class="small-text color-interlineare mb-4">ИНН</p>
+                    <p _ngcontent-ng-c2606504977="" class="text-plain">4029017981</p>
+                </div>
+                <div _ngcontent-ng-c2606504977="" class="col-d-2 col-d-lg-3">
+                    <p _ngcontent-ng-c2606504977="" class="small-text color-interlineare mb-4">ОГРН</p>
+                    <p _ngcontent-ng-c2606504977="" class="text-plain">1024001434049</p>
+                </div>
+            </div>
+
+            <div _ngcontent-ng-c2606504977="" class="separator mt-24 mb-24"></div>
+
+            <div _ngcontent-ng-c2606504977="" class="grid-row-d">
+                <div _ngcontent-ng-c2606504977="" class="col-d-2 col-d-lg-3">
+                    <p _ngcontent-ng-c2606504977="" class="small-text color-interlineare mb-4">Эл. почта</p>
+                    <p _ngcontent-ng-c2606504977="" class="text-plain">ca@astral.ru</p>
+                </div>
+                <div _ngcontent-ng-c2606504977="" class="col-d-2 col-d-lg-3">
+                    <p _ngcontent-ng-c2606504977="" class="small-text color-interlineare mb-4">Web-сайт УЦ</p>
+                    <p _ngcontent-ng-c2606504977="" class="text-plain word-break">
+                        <a _ngcontent-ng-c2606504977="" target="_blank" class="link-plain" href="http://astral.ru/">http://astral.ru/</a>
+                    </p>
+                </div>
+                <div _ngcontent-ng-c2606504977="" class="col-d-2 col-d-lg-6">
+                    <p _ngcontent-ng-c2606504977="" class="small-text color-interlineare mb-4">Адрес</p>
+                    
+                        <p _ngcontent-ng-c2606504977="" class="text-plain">Калуга, Переулок Теренинский, д.6</p>
+                    <!----></div>
+            </div>
+        </div>
+
+        
+            <div _ngcontent-ng-c2606504977="" class="block">
+                <app-chart _ngcontent-ng-c2606504977="" _nghost-ng-c3932865644=""><h4 _ngcontent-ng-c3932865644="" class="title-h4 mb-24">Доступность (Количество проверок)</h4>
+<div _ngcontent-ng-c3932865644="" class="block graf-bg mb-24">
+    <div _ngcontent-ng-c3932865644="" class="width-for-chart"></div>
+    <div _ngcontent-ng-c3932865644="" class="chart" style="width: 1120px; height: 168px;">
+        <canvas _ngcontent-ng-c3932865644="" id="myCanvas" width="1120" height="168" style="display: block; box-sizing: border-box; height: 168px; width: 1120px;"></canvas>
+    </div>
+</div>
+
+<ul _ngcontent-ng-c3932865644="" class="legend">
+    <li _ngcontent-ng-c3932865644="" class="text-plain color-interlineare mb-16">Выявлено, что все CRL доступны и корректны</li>
+    <li _ngcontent-ng-c3932865644="" class="text-plain color-interlineare mb-16 dot-yellow">Выявлено наличие сертификатов, по которым не все CRL
+        доступны или корректны</li>
+    <li _ngcontent-ng-c3932865644="" class="text-plain color-interlineare dot-red">Выявлено, что не по каждому сертификату АУЦ доступен хотя бы один
+        CRL</li>
+</ul></app-chart>
+            </div>
+        <!---->
+            
+                <div _ngcontent-ng-c2606504977="" class="mt-32">
+                    <lib-expansion-panel _ngcontent-ng-c2606504977="" _nghost-ng-c3270390417=""><div _ngcontent-ng-c3270390417="" class="panel-container accordion box-shadow">
+  <button _ngcontent-ng-c3270390417="" role="button" class="panel-header flex-container reset text-left width-full" id="header-c8b6c2df78cd8" aria-controls="panel-c8b6c2df78cd8" aria-expanded="false">
+    <div _ngcontent-ng-c3270390417="" class="panel-title flex-1">
+      
+        
+          <span _ngcontent-ng-c3270390417="" class="title-h5">ЗАО "КАЛУГА АСТРАЛ"</span>
+        <!----><!----><!----><!---->
+    </div>
+    <span _ngcontent-ng-c3270390417="" class="panel-arrow flex-0"></span>
+  </button>
+  <div _ngcontent-ng-c3270390417="" role="region" class="panel-body text-plain" hidden="" id="panel-c8b6c2df78cd8" aria-labelledby="header-c8b6c2df78cd8">
+      
+                        <div _ngcontent-ng-c2606504977="">
+                            <p _ngcontent-ng-c2606504977="" class="small-text color-interlineare mb-4">Класс средств ЭП</p>
+                            <p _ngcontent-ng-c2606504977="" class="text-plain mb-16">КС2</p>
+
+                            <p _ngcontent-ng-c2606504977="" class="small-text color-interlineare mb-4">Средства УЦ</p>
+                            <p _ngcontent-ng-c2606504977="" class="text-plain mb-16">ViPNet УЦ 4</p>
+
+                            <p _ngcontent-ng-c2606504977="" class="small-text color-interlineare mb-4">Адрес</p>
+                            <p _ngcontent-ng-c2606504977="" class="text-plain">Калуга, улица Циолковского, дом 4</p>
+                        </div>
+
+                        
+                            <div _ngcontent-ng-c2606504977="" class="block tagline-bg mt-24">
+                                <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-8">Идентификатор ключа</h5>
+                                <p _ngcontent-ng-c2606504977="" class="text-plain word-break">9D547FC0C391397B2904962560951329C9506D8E</p>
+                            </div>
+
+                            <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-24 mt-24">Сертификаты ключа проверки ЭП</h5>
+
+                            
+                                <div _ngcontent-ng-c2606504977="" class="block tagline-bg mt-24">
+                                    <h4 _ngcontent-ng-c2606504977="" class="title-h4 mb-24">Сертификат 1</h4>
+
+                                    <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-8">Кому выдан</h5>
+                                    <p _ngcontent-ng-c2606504977="" class="text-plain mb-24">CN=ЗАО "КАЛУГА АСТРАЛ", O=ЗАО "КАЛУГА АСТРАЛ", E=ca@astralnalog.ru, S=40 Калужская область, L=г. Калуга, C=RU, ИНН=004029017981, STREET=пер. Теренинский, д. 6, ОГРН=1024001434049</p>
+
+                                    <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-8">Кем выдан</h5>
+                                    <p _ngcontent-ng-c2606504977="" class="text-plain mb-24">CN=Головной удостоверяющий центр, ИНН=007710474375, ОГРН=1047702026701, O=Минкомсвязь России, STREET=125375 г. Москва, ул. Тверская, д. 7, L=Москва, S=77 г. Москва, C=RU, E=dit@minsvyaz.ru</p>
+
+                                    <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-8">Серийный номер</h5>
+                                    <p _ngcontent-ng-c2606504977="" class="text-plain mb-24">00D60C531E0000000002E9</p>
+
+                                    <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-8">Действует</h5>
+                                    <p _ngcontent-ng-c2606504977="" class="text-plain mb-24">с 16.07.2018 по 16.07.2027</p>
+
+                                    <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-8">Отпечаток</h5>
+                                    <p _ngcontent-ng-c2606504977="" class="text-plain word-break"><a _ngcontent-ng-c2606504977="" class="link-plain" href="/app/scc/portal/api/v1/portal/ca/download/67B9C3C524378EA2493F336A3F09811F3F6A7EA4">67B9C3C524378EA2493F336A3F09811F3F6A7EA4</a></p>
+                                </div>
+                            <!---->
+                                <p _ngcontent-ng-c2606504977="" class="small-text color-interlineare mt-24">Адреса публикации списков аннулированных сертификатов</p>
+                                
+                                    <p _ngcontent-ng-c2606504977="" class="mt-4 word-break"><a _ngcontent-ng-c2606504977="" class="link-plain word-break" href="http://www.dp-tender.keydisk.ru/cdp/12130/astral-12130-2018.crl">http://www.dp-tender.keydisk.ru/cdp/12130/astral-12130-2018.crl</a></p>
+                                
+                                    <p _ngcontent-ng-c2606504977="" class="mt-4 word-break"><a _ngcontent-ng-c2606504977="" class="link-plain word-break" href="http://www.dp.keydisk.ru/cdp/12130/astral-12130-2018.crl">http://www.dp.keydisk.ru/cdp/12130/astral-12130-2018.crl</a></p>
+                                <!----><!----><!---->
+  </div>
+</div>
+</lib-expansion-panel>
+                </div>
+            
+                <div _ngcontent-ng-c2606504977="" class="mt-32">
+                    <lib-expansion-panel _ngcontent-ng-c2606504977="" _nghost-ng-c3270390417=""><div _ngcontent-ng-c3270390417="" class="panel-container accordion box-shadow">
+  <button _ngcontent-ng-c3270390417="" role="button" class="panel-header flex-container reset text-left width-full" id="header-8fcfa4e7f0b4" aria-controls="panel-8fcfa4e7f0b4" aria-expanded="false">
+    <div _ngcontent-ng-c3270390417="" class="panel-title flex-1">
+      
+        
+          <span _ngcontent-ng-c3270390417="" class="title-h5">ЗАО "КАЛУГА АСТРАЛ"</span>
+        <!----><!----><!----><!---->
+    </div>
+    <span _ngcontent-ng-c3270390417="" class="panel-arrow flex-0"></span>
+  </button>
+  <div _ngcontent-ng-c3270390417="" role="region" class="panel-body text-plain" hidden="" id="panel-8fcfa4e7f0b4" aria-labelledby="header-8fcfa4e7f0b4">
+      
+                        <div _ngcontent-ng-c2606504977="">
+                            <p _ngcontent-ng-c2606504977="" class="small-text color-interlineare mb-4">Класс средств ЭП</p>
+                            <p _ngcontent-ng-c2606504977="" class="text-plain mb-16">КС2</p>
+
+                            <p _ngcontent-ng-c2606504977="" class="small-text color-interlineare mb-4">Средства УЦ</p>
+                            <p _ngcontent-ng-c2606504977="" class="text-plain mb-16">КриптоПро УЦ 2.0</p>
+
+                            <p _ngcontent-ng-c2606504977="" class="small-text color-interlineare mb-4">Адрес</p>
+                            <p _ngcontent-ng-c2606504977="" class="text-plain">Калуга, Улица Циолковского, дом 4</p>
+                        </div>
+
+                        
+                            <div _ngcontent-ng-c2606504977="" class="block tagline-bg mt-24">
+                                <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-8">Идентификатор ключа</h5>
+                                <p _ngcontent-ng-c2606504977="" class="text-plain word-break">ED95B8902E28261325A3068A57F4B276D7712190</p>
+                            </div>
+
+                            <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-24 mt-24">Сертификаты ключа проверки ЭП</h5>
+
+                            
+                                <div _ngcontent-ng-c2606504977="" class="block tagline-bg mt-24">
+                                    <h4 _ngcontent-ng-c2606504977="" class="title-h4 mb-24">Сертификат 1</h4>
+
+                                    <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-8">Кому выдан</h5>
+                                    <p _ngcontent-ng-c2606504977="" class="text-plain mb-24">CN=ЗАО "КАЛУГА АСТРАЛ", O=ЗАО "КАЛУГА АСТРАЛ", STREET=пер. Теренинский, д 6, L=Калуга, S=40 Калужская область, C=RU, ИНН=004029017981, ОГРН=1024001434049</p>
+
+                                    <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-8">Кем выдан</h5>
+                                    <p _ngcontent-ng-c2606504977="" class="text-plain mb-24">CN=Головной удостоверяющий центр, ИНН=007710474375, ОГРН=1047702026701, O=Минкомсвязь России, STREET=125375 г. Москва, ул. Тверская, д. 7, L=Москва, S=77 г. Москва, C=RU, E=dit@minsvyaz.ru</p>
+
+                                    <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-8">Серийный номер</h5>
+                                    <p _ngcontent-ng-c2606504977="" class="text-plain mb-24">00ED2166EC00000000018D</p>
+
+                                    <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-8">Действует</h5>
+                                    <p _ngcontent-ng-c2606504977="" class="text-plain mb-24">с 04.10.2017 по 04.10.2026</p>
+
+                                    <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-8">Отпечаток</h5>
+                                    <p _ngcontent-ng-c2606504977="" class="text-plain word-break"><a _ngcontent-ng-c2606504977="" class="link-plain" href="/app/scc/portal/api/v1/portal/ca/download/1F239F5FAB34A143F695609982A7B4584B5D7D2A">1F239F5FAB34A143F695609982A7B4584B5D7D2A</a></p>
+                                </div>
+                            <!---->
+                                <p _ngcontent-ng-c2606504977="" class="small-text color-interlineare mt-24">Адреса публикации списков аннулированных сертификатов</p>
+                                
+                                    <p _ngcontent-ng-c2606504977="" class="mt-4 word-break"><a _ngcontent-ng-c2606504977="" class="link-plain word-break" href="http://www.dp-tender.keydisk.ru/cdp/cp/astral-cp-2017.crl">http://www.dp-tender.keydisk.ru/cdp/cp/astral-cp-2017.crl</a></p>
+                                
+                                    <p _ngcontent-ng-c2606504977="" class="mt-4 word-break"><a _ngcontent-ng-c2606504977="" class="link-plain word-break" href="http://www.dp.keydisk.ru/cdp/cp/astral-cp-2017.crl">http://www.dp.keydisk.ru/cdp/cp/astral-cp-2017.crl</a></p>
+                                <!----><!----><!---->
+  </div>
+</div>
+</lib-expansion-panel>
+                </div>
+            
+                <div _ngcontent-ng-c2606504977="" class="mt-32">
+                    <lib-expansion-panel _ngcontent-ng-c2606504977="" _nghost-ng-c3270390417=""><div _ngcontent-ng-c3270390417="" class="panel-container accordion box-shadow">
+  <button _ngcontent-ng-c3270390417="" role="button" class="panel-header flex-container reset text-left width-full" id="header-775d869acf3f48" aria-controls="panel-775d869acf3f48" aria-expanded="false">
+    <div _ngcontent-ng-c3270390417="" class="panel-title flex-1">
+      
+        
+          <span _ngcontent-ng-c3270390417="" class="title-h5">АО "КАЛУГА АСТРАЛ"</span>
+        <!----><!----><!----><!---->
+    </div>
+    <span _ngcontent-ng-c3270390417="" class="panel-arrow flex-0"></span>
+  </button>
+  <div _ngcontent-ng-c3270390417="" role="region" class="panel-body text-plain" hidden="" id="panel-775d869acf3f48" aria-labelledby="header-775d869acf3f48">
+      
+                        <div _ngcontent-ng-c2606504977="">
+                            <p _ngcontent-ng-c2606504977="" class="small-text color-interlineare mb-4">Класс средств ЭП</p>
+                            <p _ngcontent-ng-c2606504977="" class="text-plain mb-16">КС2</p>
+
+                            <p _ngcontent-ng-c2606504977="" class="small-text color-interlineare mb-4">Средства УЦ</p>
+                            <p _ngcontent-ng-c2606504977="" class="text-plain mb-16">ViPNet УЦ 4</p>
+
+                            <p _ngcontent-ng-c2606504977="" class="small-text color-interlineare mb-4">Адрес</p>
+                            <p _ngcontent-ng-c2606504977="" class="text-plain">Калуга, Улица Циолковского, д. 4</p>
+                        </div>
+
+                        
+                            <div _ngcontent-ng-c2606504977="" class="block tagline-bg mt-24">
+                                <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-8">Идентификатор ключа</h5>
+                                <p _ngcontent-ng-c2606504977="" class="text-plain word-break">F966A3E954434FC5CFF3B12552DF394E95E5AAC4</p>
+                            </div>
+
+                            <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-24 mt-24">Сертификаты ключа проверки ЭП</h5>
+
+                            
+                                <div _ngcontent-ng-c2606504977="" class="block tagline-bg mt-24">
+                                    <h4 _ngcontent-ng-c2606504977="" class="title-h4 mb-24">Сертификат 1</h4>
+
+                                    <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-8">Кому выдан</h5>
+                                    <p _ngcontent-ng-c2606504977="" class="text-plain mb-24">ОГРН=1024001434049, ИНН=004029017981, STREET=переулок Теренинский, д. 6, E=ca@astral.ru, L=г. Калуга, S=40 Калужская область, C=RU, O=АО "КАЛУГА АСТРАЛ", CN=АО "КАЛУГА АСТРАЛ"</p>
+
+                                    <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-8">Кем выдан</h5>
+                                    <p _ngcontent-ng-c2606504977="" class="text-plain mb-24">CN=Минкомсвязь России, ИНН=007710474375, ОГРН=1047702026701, O=Минкомсвязь России, STREET=улица Тверская, дом 7, L=г. Москва, S=77 Москва, C=RU, E=dit@minsvyaz.ru</p>
+
+                                    <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-8">Серийный номер</h5>
+                                    <p _ngcontent-ng-c2606504977="" class="text-plain mb-24">00FBE5FA7F0000000003F8</p>
+
+                                    <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-8">Действует</h5>
+                                    <p _ngcontent-ng-c2606504977="" class="text-plain mb-24">с 01.04.2020 по 01.04.2035</p>
+
+                                    <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-8">Отпечаток</h5>
+                                    <p _ngcontent-ng-c2606504977="" class="text-plain word-break"><a _ngcontent-ng-c2606504977="" class="link-plain" href="/app/scc/portal/api/v1/portal/ca/download/D5C8A317E22DE8F6BD5CD139500529962E9D4175">D5C8A317E22DE8F6BD5CD139500529962E9D4175</a></p>
+                                </div>
+                            <!---->
+                                <p _ngcontent-ng-c2606504977="" class="small-text color-interlineare mt-24">Адреса публикации списков аннулированных сертификатов</p>
+                                
+                                    <p _ngcontent-ng-c2606504977="" class="mt-4 word-break"><a _ngcontent-ng-c2606504977="" class="link-plain word-break" href="http://www.dp-tender.keydisk.ru/cdp/12130/astral-12130-2020.crl">http://www.dp-tender.keydisk.ru/cdp/12130/astral-12130-2020.crl</a></p>
+                                
+                                    <p _ngcontent-ng-c2606504977="" class="mt-4 word-break"><a _ngcontent-ng-c2606504977="" class="link-plain word-break" href="http://www.dp.keydisk.ru/cdp/12130/astral-12130-2020.crl">http://www.dp.keydisk.ru/cdp/12130/astral-12130-2020.crl</a></p>
+                                <!----><!---->
+                            <div _ngcontent-ng-c2606504977="" class="block tagline-bg mt-24">
+                                <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-8">Идентификатор ключа</h5>
+                                <p _ngcontent-ng-c2606504977="" class="text-plain word-break">54B569197BEF207413FEDF4945EE0F02B3E78ACC</p>
+                            </div>
+
+                            <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-24 mt-24">Сертификаты ключа проверки ЭП</h5>
+
+                            
+                                <div _ngcontent-ng-c2606504977="" class="block tagline-bg mt-24">
+                                    <h4 _ngcontent-ng-c2606504977="" class="title-h4 mb-24">Сертификат 1</h4>
+
+                                    <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-8">Кому выдан</h5>
+                                    <p _ngcontent-ng-c2606504977="" class="text-plain mb-24">CN=АО "КАЛУГА АСТРАЛ", O=АО "КАЛУГА АСТРАЛ", E=ca@astral.ru, S=40 Калужская область, L=г. Калуга, C=RU, ИНН=004029017981, STREET=переулок Теренинский, д. 6, ОГРН=1024001434049</p>
+
+                                    <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-8">Кем выдан</h5>
+                                    <p _ngcontent-ng-c2606504977="" class="text-plain mb-24">CN=Минкомсвязь России, ИНН=007710474375, ОГРН=1047702026701, O=Минкомсвязь России, STREET=улица Тверская, дом 7, L=г. Москва, S=77 Москва, C=RU, E=dit@minsvyaz.ru</p>
+
+                                    <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-8">Серийный номер</h5>
+                                    <p _ngcontent-ng-c2606504977="" class="text-plain mb-24">24A3E39D00000000020F</p>
+
+                                    <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-8">Действует</h5>
+                                    <p _ngcontent-ng-c2606504977="" class="text-plain mb-24">с 09.04.2019 по 09.04.2034</p>
+
+                                    <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-8">Отпечаток</h5>
+                                    <p _ngcontent-ng-c2606504977="" class="text-plain word-break"><a _ngcontent-ng-c2606504977="" class="link-plain" href="/app/scc/portal/api/v1/portal/ca/download/9C6FECB48BF9BF2918AF4302056A8CEB818BA250">9C6FECB48BF9BF2918AF4302056A8CEB818BA250</a></p>
+                                </div>
+                            <!---->
+                                <p _ngcontent-ng-c2606504977="" class="small-text color-interlineare mt-24">Адреса публикации списков аннулированных сертификатов</p>
+                                
+                                    <p _ngcontent-ng-c2606504977="" class="mt-4 word-break"><a _ngcontent-ng-c2606504977="" class="link-plain word-break" href="http://www.dp-tender.keydisk.ru/cdp/12130/astral-12130-2019n.crl">http://www.dp-tender.keydisk.ru/cdp/12130/astral-12130-2019n.crl</a></p>
+                                
+                                    <p _ngcontent-ng-c2606504977="" class="mt-4 word-break"><a _ngcontent-ng-c2606504977="" class="link-plain word-break" href="http://www.dp.keydisk.ru/cdp/12130/astral-12130-2019n.crl">http://www.dp.keydisk.ru/cdp/12130/astral-12130-2019n.crl</a></p>
+                                <!----><!---->
+                            <div _ngcontent-ng-c2606504977="" class="block tagline-bg mt-24">
+                                <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-8">Идентификатор ключа</h5>
+                                <p _ngcontent-ng-c2606504977="" class="text-plain word-break">E48C89026CA5A8C7A503121EE3C3D1D5F4A21437</p>
+                            </div>
+
+                            <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-24 mt-24">Сертификаты ключа проверки ЭП</h5>
+
+                            
+                                <div _ngcontent-ng-c2606504977="" class="block tagline-bg mt-24">
+                                    <h4 _ngcontent-ng-c2606504977="" class="title-h4 mb-24">Сертификат 1</h4>
+
+                                    <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-8">Кому выдан</h5>
+                                    <p _ngcontent-ng-c2606504977="" class="text-plain mb-24">ОГРН=1024001434049, ИНН=004029017981, STREET=переулок Теренинский, д. 6, E=ca@astral.ru, L=г. Калуга, ST=40 Калужская область, C=RU, O=АО "КАЛУГА АСТРАЛ", CN=АО "КАЛУГА АСТРАЛ"</p>
+
+                                    <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-8">Кем выдан</h5>
+                                    <p _ngcontent-ng-c2606504977="" class="text-plain mb-24">CN=Минкомсвязь России, ИНН=007710474375, ОГРН=1047702026701, O=Минкомсвязь России, STREET=улица Тверская, дом 7, L=г. Москва, ST=77 Москва, C=RU, E=dit@minsvyaz.ru</p>
+
+                                    <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-8">Серийный номер</h5>
+                                    <p _ngcontent-ng-c2606504977="" class="text-plain mb-24">00FDFCFC35000000000560</p>
+
+                                    <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-8">Действует</h5>
+                                    <p _ngcontent-ng-c2606504977="" class="text-plain mb-24">с 29.03.2021 по 29.03.2036</p>
+
+                                    <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-8">Отпечаток</h5>
+                                    <p _ngcontent-ng-c2606504977="" class="text-plain word-break"><a _ngcontent-ng-c2606504977="" class="link-plain" href="/app/scc/portal/api/v1/portal/ca/download/8C631E4A93CBC45D33185D7190959DEB72EBB9B0">8C631E4A93CBC45D33185D7190959DEB72EBB9B0</a></p>
+                                </div>
+                            <!---->
+                                <p _ngcontent-ng-c2606504977="" class="small-text color-interlineare mt-24">Адреса публикации списков аннулированных сертификатов</p>
+                                
+                                    <p _ngcontent-ng-c2606504977="" class="mt-4 word-break"><a _ngcontent-ng-c2606504977="" class="link-plain word-break" href="http://www.dp.keydisk.ru/cdp/12130/astral-12130-2021.crl">http://www.dp.keydisk.ru/cdp/12130/astral-12130-2021.crl</a></p>
+                                
+                                    <p _ngcontent-ng-c2606504977="" class="mt-4 word-break"><a _ngcontent-ng-c2606504977="" class="link-plain word-break" href="http://www.dp-tender.keydisk.ru/cdp/12130/astral-12130-2021.crl">http://www.dp-tender.keydisk.ru/cdp/12130/astral-12130-2021.crl</a></p>
+                                <!----><!----><!---->
+  </div>
+</div>
+</lib-expansion-panel>
+                </div>
+            
+                <div _ngcontent-ng-c2606504977="" class="mt-32">
+                    <lib-expansion-panel _ngcontent-ng-c2606504977="" _nghost-ng-c3270390417=""><div _ngcontent-ng-c3270390417="" class="panel-container accordion box-shadow">
+  <button _ngcontent-ng-c3270390417="" role="button" class="panel-header flex-container reset text-left width-full" id="header-639635a94424d" aria-controls="panel-639635a94424d" aria-expanded="false">
+    <div _ngcontent-ng-c3270390417="" class="panel-title flex-1">
+      
+        
+          <span _ngcontent-ng-c3270390417="" class="title-h5">ЗАО "КАЛУГА АСТРАЛ"</span>
+        <!----><!----><!----><!---->
+    </div>
+    <span _ngcontent-ng-c3270390417="" class="panel-arrow flex-0"></span>
+  </button>
+  <div _ngcontent-ng-c3270390417="" role="region" class="panel-body text-plain" hidden="" id="panel-639635a94424d" aria-labelledby="header-639635a94424d">
+      
+                        <div _ngcontent-ng-c2606504977="">
+                            <p _ngcontent-ng-c2606504977="" class="small-text color-interlineare mb-4">Класс средств ЭП</p>
+                            <p _ngcontent-ng-c2606504977="" class="text-plain mb-16">КС2</p>
+
+                            <p _ngcontent-ng-c2606504977="" class="small-text color-interlineare mb-4">Средства УЦ</p>
+                            <p _ngcontent-ng-c2606504977="" class="text-plain mb-16">КриптоПро УЦ 2.0</p>
+
+                            <p _ngcontent-ng-c2606504977="" class="small-text color-interlineare mb-4">Адрес</p>
+                            <p _ngcontent-ng-c2606504977="" class="text-plain">Калуга, Улица Циолковского дом 4</p>
+                        </div>
+
+                        
+                            <div _ngcontent-ng-c2606504977="" class="block tagline-bg mt-24">
+                                <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-8">Идентификатор ключа</h5>
+                                <p _ngcontent-ng-c2606504977="" class="text-plain word-break">21E188022F2652E6DCD93C1189C60D86B16765FA</p>
+                            </div>
+
+                            <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-24 mt-24">Сертификаты ключа проверки ЭП</h5>
+
+                            
+                                <div _ngcontent-ng-c2606504977="" class="block tagline-bg mt-24">
+                                    <h4 _ngcontent-ng-c2606504977="" class="title-h4 mb-24">Сертификат 1</h4>
+
+                                    <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-8">Кому выдан</h5>
+                                    <p _ngcontent-ng-c2606504977="" class="text-plain mb-24">CN=ЗАО "КАЛУГА АСТРАЛ", O=ЗАО "КАЛУГА АСТРАЛ", STREET=пер. Теренинский, д 6, L=Калуга, S=40 Калужская область, C=RU, ИНН=004029017981, ОГРН=1024001434049, E=ca@astralnalog.ru</p>
+
+                                    <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-8">Кем выдан</h5>
+                                    <p _ngcontent-ng-c2606504977="" class="text-plain mb-24">CN=Головной удостоверяющий центр, ИНН=007710474375, ОГРН=1047702026701, O=Минкомсвязь России, STREET=125375 г. Москва, ул. Тверская, д. 7, L=Москва, S=77 г. Москва, C=RU, E=dit@minsvyaz.ru</p>
+
+                                    <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-8">Серийный номер</h5>
+                                    <p _ngcontent-ng-c2606504977="" class="text-plain mb-24">7B91313200000000031C</p>
+
+                                    <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-8">Действует</h5>
+                                    <p _ngcontent-ng-c2606504977="" class="text-plain mb-24">с 06.10.2018 по 06.10.2026</p>
+
+                                    <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-8">Отпечаток</h5>
+                                    <p _ngcontent-ng-c2606504977="" class="text-plain word-break"><a _ngcontent-ng-c2606504977="" class="link-plain" href="/app/scc/portal/api/v1/portal/ca/download/9FEB14D2C780CA9AC12EA1310DF7B682FF1D5E69">9FEB14D2C780CA9AC12EA1310DF7B682FF1D5E69</a></p>
+                                </div>
+                            <!---->
+                                <p _ngcontent-ng-c2606504977="" class="small-text color-interlineare mt-24">Адреса публикации списков аннулированных сертификатов</p>
+                                
+                                    <p _ngcontent-ng-c2606504977="" class="mt-4 word-break"><a _ngcontent-ng-c2606504977="" class="link-plain word-break" href="http://www.dp.keydisk.ru/cdp/cp/astral-cp-2018.crl">http://www.dp.keydisk.ru/cdp/cp/astral-cp-2018.crl</a></p>
+                                
+                                    <p _ngcontent-ng-c2606504977="" class="mt-4 word-break"><a _ngcontent-ng-c2606504977="" class="link-plain word-break" href="http://www.dp-tender.keydisk.ru/cdp/cp/astral-cp-2018.crl">http://www.dp-tender.keydisk.ru/cdp/cp/astral-cp-2018.crl</a></p>
+                                <!----><!----><!---->
+  </div>
+</div>
+</lib-expansion-panel>
+                </div>
+            
+                <div _ngcontent-ng-c2606504977="" class="mt-32">
+                    <lib-expansion-panel _ngcontent-ng-c2606504977="" _nghost-ng-c3270390417=""><div _ngcontent-ng-c3270390417="" class="panel-container accordion box-shadow">
+  <button _ngcontent-ng-c3270390417="" role="button" class="panel-header flex-container reset text-left width-full" id="header-559e53bc71cd98" aria-controls="panel-559e53bc71cd98" aria-expanded="false">
+    <div _ngcontent-ng-c3270390417="" class="panel-title flex-1">
+      
+        
+          <span _ngcontent-ng-c3270390417="" class="title-h5">ЗАО "КАЛУГА АСТРАЛ"</span>
+        <!----><!----><!----><!---->
+    </div>
+    <span _ngcontent-ng-c3270390417="" class="panel-arrow flex-0"></span>
+  </button>
+  <div _ngcontent-ng-c3270390417="" role="region" class="panel-body text-plain" hidden="" id="panel-559e53bc71cd98" aria-labelledby="header-559e53bc71cd98">
+      
+                        <div _ngcontent-ng-c2606504977="">
+                            <p _ngcontent-ng-c2606504977="" class="small-text color-interlineare mb-4">Класс средств ЭП</p>
+                            <p _ngcontent-ng-c2606504977="" class="text-plain mb-16">КС2</p>
+
+                            <p _ngcontent-ng-c2606504977="" class="small-text color-interlineare mb-4">Средства УЦ</p>
+                            <p _ngcontent-ng-c2606504977="" class="text-plain mb-16">КриптоПро УЦ 2.0</p>
+
+                            <p _ngcontent-ng-c2606504977="" class="small-text color-interlineare mb-4">Адрес</p>
+                            <p _ngcontent-ng-c2606504977="" class="text-plain">Калуга, Улица Циолковского дом 4</p>
+                        </div>
+
+                        
+                            <div _ngcontent-ng-c2606504977="" class="block tagline-bg mt-24">
+                                <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-8">Идентификатор ключа</h5>
+                                <p _ngcontent-ng-c2606504977="" class="text-plain word-break">BEF33DEB7C40A4F8EED2462250FE03519F584E25</p>
+                            </div>
+
+                            <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-24 mt-24">Сертификаты ключа проверки ЭП</h5>
+
+                            
+                                <div _ngcontent-ng-c2606504977="" class="block tagline-bg mt-24">
+                                    <h4 _ngcontent-ng-c2606504977="" class="title-h4 mb-24">Сертификат 1</h4>
+
+                                    <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-8">Кому выдан</h5>
+                                    <p _ngcontent-ng-c2606504977="" class="text-plain mb-24">CN=ЗАО "КАЛУГА АСТРАЛ", O=ЗАО "КАЛУГА АСТРАЛ", STREET=пер. Теренинский, д 6, L=Калуга, S=40 Калужская область, C=RU, ИНН=004029017981, ОГРН=1024001434049, E=ca@astral.ru</p>
+
+                                    <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-8">Кем выдан</h5>
+                                    <p _ngcontent-ng-c2606504977="" class="text-plain mb-24">CN=Головной удостоверяющий центр, ИНН=007710474375, ОГРН=1047702026701, O=Минкомсвязь России, STREET=125375 г. Москва, ул. Тверская, д. 7, L=Москва, S=77 г. Москва, C=RU, E=dit@minsvyaz.ru</p>
+
+                                    <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-8">Серийный номер</h5>
+                                    <p _ngcontent-ng-c2606504977="" class="text-plain mb-24">00E962046900000000036B</p>
+
+                                    <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-8">Действует</h5>
+                                    <p _ngcontent-ng-c2606504977="" class="text-plain mb-24">с 14.12.2018 по 14.12.2026</p>
+
+                                    <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-8">Отпечаток</h5>
+                                    <p _ngcontent-ng-c2606504977="" class="text-plain word-break"><a _ngcontent-ng-c2606504977="" class="link-plain" href="/app/scc/portal/api/v1/portal/ca/download/DD79EDBA345A0C95A236A2F5714E140E1C14A9A6">DD79EDBA345A0C95A236A2F5714E140E1C14A9A6</a></p>
+                                </div>
+                            <!---->
+                                <p _ngcontent-ng-c2606504977="" class="small-text color-interlineare mt-24">Адреса публикации списков аннулированных сертификатов</p>
+                                
+                                    <p _ngcontent-ng-c2606504977="" class="mt-4 word-break"><a _ngcontent-ng-c2606504977="" class="link-plain word-break" href="http://www.dp-tender.keydisk.ru/cdp/cp/astral-cp-2019.crl">http://www.dp-tender.keydisk.ru/cdp/cp/astral-cp-2019.crl</a></p>
+                                
+                                    <p _ngcontent-ng-c2606504977="" class="mt-4 word-break"><a _ngcontent-ng-c2606504977="" class="link-plain word-break" href="http://www.dp.keydisk.ru/cdp/cp/astral-cp-2019.crl">http://www.dp.keydisk.ru/cdp/cp/astral-cp-2019.crl</a></p>
+                                <!----><!----><!---->
+  </div>
+</div>
+</lib-expansion-panel>
+                </div>
+            
+                <div _ngcontent-ng-c2606504977="" class="mt-32">
+                    <lib-expansion-panel _ngcontent-ng-c2606504977="" _nghost-ng-c3270390417=""><div _ngcontent-ng-c3270390417="" class="panel-container accordion box-shadow">
+  <button _ngcontent-ng-c3270390417="" role="button" class="panel-header flex-container reset text-left width-full" id="header-ec2a3afdf7d0d8" aria-controls="panel-ec2a3afdf7d0d8" aria-expanded="false">
+    <div _ngcontent-ng-c3270390417="" class="panel-title flex-1">
+      
+        
+          <span _ngcontent-ng-c3270390417="" class="title-h5">ЗАО "КАЛУГА АСТРАЛ"</span>
+        <!----><!----><!----><!---->
+    </div>
+    <span _ngcontent-ng-c3270390417="" class="panel-arrow flex-0"></span>
+  </button>
+  <div _ngcontent-ng-c3270390417="" role="region" class="panel-body text-plain" hidden="" id="panel-ec2a3afdf7d0d8" aria-labelledby="header-ec2a3afdf7d0d8">
+      
+                        <div _ngcontent-ng-c2606504977="">
+                            <p _ngcontent-ng-c2606504977="" class="small-text color-interlineare mb-4">Класс средств ЭП</p>
+                            <p _ngcontent-ng-c2606504977="" class="text-plain mb-16">КС2</p>
+
+                            <p _ngcontent-ng-c2606504977="" class="small-text color-interlineare mb-4">Средства УЦ</p>
+                            <p _ngcontent-ng-c2606504977="" class="text-plain mb-16">ViPNet УЦ 4</p>
+
+                            <p _ngcontent-ng-c2606504977="" class="small-text color-interlineare mb-4">Адрес</p>
+                            <p _ngcontent-ng-c2606504977="" class="text-plain">Калуга, Улица Циолковского дом 4</p>
+                        </div>
+
+                        
+                            <div _ngcontent-ng-c2606504977="" class="block tagline-bg mt-24">
+                                <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-8">Идентификатор ключа</h5>
+                                <p _ngcontent-ng-c2606504977="" class="text-plain word-break">D59EDBA309AA1BAED20CC68084A4EBA772FE67FF</p>
+                            </div>
+
+                            <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-24 mt-24">Сертификаты ключа проверки ЭП</h5>
+
+                            
+                                <div _ngcontent-ng-c2606504977="" class="block tagline-bg mt-24">
+                                    <h4 _ngcontent-ng-c2606504977="" class="title-h4 mb-24">Сертификат 1</h4>
+
+                                    <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-8">Кому выдан</h5>
+                                    <p _ngcontent-ng-c2606504977="" class="text-plain mb-24">ОГРН=1024001434049, ИНН=004029017981, STREET=Переулок Теренинский, д.6, E=ca@astral.ru, L=Калуга, S=40 Калужская область, C=RU, O=ЗАО "КАЛУГА АСТРАЛ", CN=ЗАО "КАЛУГА АСТРАЛ"</p>
+
+                                    <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-8">Кем выдан</h5>
+                                    <p _ngcontent-ng-c2606504977="" class="text-plain mb-24">CN=Головной удостоверяющий центр, ИНН=007710474375, ОГРН=1047702026701, O=Минкомсвязь России, STREET=125375 г. Москва, ул. Тверская, д. 7, L=Москва, S=77 г. Москва, C=RU, E=dit@minsvyaz.ru</p>
+
+                                    <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-8">Серийный номер</h5>
+                                    <p _ngcontent-ng-c2606504977="" class="text-plain mb-24">2E02188D000000000374</p>
+
+                                    <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-8">Действует</h5>
+                                    <p _ngcontent-ng-c2606504977="" class="text-plain mb-24">с 24.12.2018 по 24.12.2026</p>
+
+                                    <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-8">Отпечаток</h5>
+                                    <p _ngcontent-ng-c2606504977="" class="text-plain word-break"><a _ngcontent-ng-c2606504977="" class="link-plain" href="/app/scc/portal/api/v1/portal/ca/download/0352EB33D7B67B37254AD56CA97EDFC4733C25D8">0352EB33D7B67B37254AD56CA97EDFC4733C25D8</a></p>
+                                </div>
+                            <!---->
+                                <p _ngcontent-ng-c2606504977="" class="small-text color-interlineare mt-24">Адреса публикации списков аннулированных сертификатов</p>
+                                
+                                    <p _ngcontent-ng-c2606504977="" class="mt-4 word-break"><a _ngcontent-ng-c2606504977="" class="link-plain word-break" href="http://www.dp.keydisk.ru/cdp/1154/astral-1154-2019-1.crl">http://www.dp.keydisk.ru/cdp/1154/astral-1154-2019-1.crl</a></p>
+                                
+                                    <p _ngcontent-ng-c2606504977="" class="mt-4 word-break"><a _ngcontent-ng-c2606504977="" class="link-plain word-break" href="http://www.dp-tender.keydisk.ru/cdp/1154/astral-1154-2019-1.crl">http://www.dp-tender.keydisk.ru/cdp/1154/astral-1154-2019-1.crl</a></p>
+                                <!----><!----><!---->
+  </div>
+</div>
+</lib-expansion-panel>
+                </div>
+            
+                <div _ngcontent-ng-c2606504977="" class="mt-32">
+                    <lib-expansion-panel _ngcontent-ng-c2606504977="" _nghost-ng-c3270390417=""><div _ngcontent-ng-c3270390417="" class="panel-container accordion box-shadow">
+  <button _ngcontent-ng-c3270390417="" role="button" class="panel-header flex-container reset text-left width-full" id="header-75069298ffb818" aria-controls="panel-75069298ffb818" aria-expanded="false">
+    <div _ngcontent-ng-c3270390417="" class="panel-title flex-1">
+      
+        
+          <span _ngcontent-ng-c3270390417="" class="title-h5">АО "КАЛУГА АСТРАЛ"</span>
+        <!----><!----><!----><!---->
+    </div>
+    <span _ngcontent-ng-c3270390417="" class="panel-arrow flex-0"></span>
+  </button>
+  <div _ngcontent-ng-c3270390417="" role="region" class="panel-body text-plain" hidden="" id="panel-75069298ffb818" aria-labelledby="header-75069298ffb818">
+      
+                        <div _ngcontent-ng-c2606504977="">
+                            <p _ngcontent-ng-c2606504977="" class="small-text color-interlineare mb-4">Класс средств ЭП</p>
+                            <p _ngcontent-ng-c2606504977="" class="text-plain mb-16">КС2</p>
+
+                            <p _ngcontent-ng-c2606504977="" class="small-text color-interlineare mb-4">Средства УЦ</p>
+                            <p _ngcontent-ng-c2606504977="" class="text-plain mb-16">ViPNet УЦ 4</p>
+
+                            <p _ngcontent-ng-c2606504977="" class="small-text color-interlineare mb-4">Адрес</p>
+                            <p _ngcontent-ng-c2606504977="" class="text-plain">Калуга, Улица Циолковского, д. 4</p>
+                        </div>
+
+                        
+                            <div _ngcontent-ng-c2606504977="" class="block tagline-bg mt-24">
+                                <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-8">Идентификатор ключа</h5>
+                                <p _ngcontent-ng-c2606504977="" class="text-plain word-break">B377CA57B3EEA4BD65F027005112B603DA00ADF2</p>
+                            </div>
+
+                            <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-24 mt-24">Сертификаты ключа проверки ЭП</h5>
+
+                            
+                                <div _ngcontent-ng-c2606504977="" class="block tagline-bg mt-24">
+                                    <h4 _ngcontent-ng-c2606504977="" class="title-h4 mb-24">Сертификат 1</h4>
+
+                                    <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-8">Кому выдан</h5>
+                                    <p _ngcontent-ng-c2606504977="" class="text-plain mb-24">ОГРН=1024001434049, ИНН=004029017981, STREET=переулок Теренинский, д. 6, E=ca@astral.ru, L=г. Калуга, S=40 Калужская область, C=RU, O=АО "КАЛУГА АСТРАЛ", CN=АО "КАЛУГА АСТРАЛ"</p>
+
+                                    <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-8">Кем выдан</h5>
+                                    <p _ngcontent-ng-c2606504977="" class="text-plain mb-24">CN=Минкомсвязь России, ИНН=007710474375, ОГРН=1047702026701, O=Минкомсвязь России, STREET=улица Тверская, дом 7, L=г. Москва, S=77 Москва, C=RU, E=dit@minsvyaz.ru</p>
+
+                                    <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-8">Серийный номер</h5>
+                                    <p _ngcontent-ng-c2606504977="" class="text-plain mb-24">0A30C4AA000000000213</p>
+
+                                    <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-8">Действует</h5>
+                                    <p _ngcontent-ng-c2606504977="" class="text-plain mb-24">с 09.04.2019 по 09.04.2034</p>
+
+                                    <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-8">Отпечаток</h5>
+                                    <p _ngcontent-ng-c2606504977="" class="text-plain word-break"><a _ngcontent-ng-c2606504977="" class="link-plain" href="/app/scc/portal/api/v1/portal/ca/download/AD8F6264C320B21899A0916C8CA73C8D8F4FFB19">AD8F6264C320B21899A0916C8CA73C8D8F4FFB19</a></p>
+                                </div>
+                            <!---->
+                                <p _ngcontent-ng-c2606504977="" class="small-text color-interlineare mt-24">Адреса публикации списков аннулированных сертификатов</p>
+                                
+                                    <p _ngcontent-ng-c2606504977="" class="mt-4 word-break"><a _ngcontent-ng-c2606504977="" class="link-plain word-break" href="http://www.dp.keydisk.ru/cdp/1154/astral-1154-2019n.crl">http://www.dp.keydisk.ru/cdp/1154/astral-1154-2019n.crl</a></p>
+                                
+                                    <p _ngcontent-ng-c2606504977="" class="mt-4 word-break"><a _ngcontent-ng-c2606504977="" class="link-plain word-break" href="http://www.dp-tender.keydisk.ru/cdp/1154/astral-1154-2019n.crl">http://www.dp-tender.keydisk.ru/cdp/1154/astral-1154-2019n.crl</a></p>
+                                <!----><!---->
+                            <div _ngcontent-ng-c2606504977="" class="block tagline-bg mt-24">
+                                <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-8">Идентификатор ключа</h5>
+                                <p _ngcontent-ng-c2606504977="" class="text-plain word-break">7A0655B814E9C14FB4BB63BD45B045EC4E01AD43</p>
+                            </div>
+
+                            <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-24 mt-24">Сертификаты ключа проверки ЭП</h5>
+
+                            
+                                <div _ngcontent-ng-c2606504977="" class="block tagline-bg mt-24">
+                                    <h4 _ngcontent-ng-c2606504977="" class="title-h4 mb-24">Сертификат 1</h4>
+
+                                    <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-8">Кому выдан</h5>
+                                    <p _ngcontent-ng-c2606504977="" class="text-plain mb-24">ОГРН=1024001434049, ИНН=004029017981, STREET=переулок Теренинский, д. 6, E=ca@astral.ru, L=г. Калуга, ST=40 Калужская область, C=RU, O=АО "КАЛУГА АСТРАЛ", CN=АО "КАЛУГА АСТРАЛ"</p>
+
+                                    <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-8">Кем выдан</h5>
+                                    <p _ngcontent-ng-c2606504977="" class="text-plain mb-24">CN=Минкомсвязь России, ИНН=007710474375, ОГРН=1047702026701, O=Минкомсвязь России, STREET=улица Тверская, дом 7, L=г. Москва, ST=77 Москва, C=RU, E=dit@minsvyaz.ru</p>
+
+                                    <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-8">Серийный номер</h5>
+                                    <p _ngcontent-ng-c2606504977="" class="text-plain mb-24">009109F60B000000000564</p>
+
+                                    <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-8">Действует</h5>
+                                    <p _ngcontent-ng-c2606504977="" class="text-plain mb-24">с 30.03.2021 по 30.03.2036</p>
+
+                                    <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-8">Отпечаток</h5>
+                                    <p _ngcontent-ng-c2606504977="" class="text-plain word-break"><a _ngcontent-ng-c2606504977="" class="link-plain" href="/app/scc/portal/api/v1/portal/ca/download/462CB9329703867DF3FF882A038BD3C20E57C74F">462CB9329703867DF3FF882A038BD3C20E57C74F</a></p>
+                                </div>
+                            <!---->
+                                <p _ngcontent-ng-c2606504977="" class="small-text color-interlineare mt-24">Адреса публикации списков аннулированных сертификатов</p>
+                                
+                                    <p _ngcontent-ng-c2606504977="" class="mt-4 word-break"><a _ngcontent-ng-c2606504977="" class="link-plain word-break" href="http://www.dp.keydisk.ru/cdp/1154/astral-1154-2021.crl">http://www.dp.keydisk.ru/cdp/1154/astral-1154-2021.crl</a></p>
+                                
+                                    <p _ngcontent-ng-c2606504977="" class="mt-4 word-break"><a _ngcontent-ng-c2606504977="" class="link-plain word-break" href="http://www.dp-tender.keydisk.ru/cdp/1154/astral-1154-2021.crl">http://www.dp-tender.keydisk.ru/cdp/1154/astral-1154-2021.crl</a></p>
+                                <!----><!---->
+                            <div _ngcontent-ng-c2606504977="" class="block tagline-bg mt-24">
+                                <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-8">Идентификатор ключа</h5>
+                                <p _ngcontent-ng-c2606504977="" class="text-plain word-break">8EB17661903790816B927C6F6ED3E230C2F86180</p>
+                            </div>
+
+                            <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-24 mt-24">Сертификаты ключа проверки ЭП</h5>
+
+                            
+                                <div _ngcontent-ng-c2606504977="" class="block tagline-bg mt-24">
+                                    <h4 _ngcontent-ng-c2606504977="" class="title-h4 mb-24">Сертификат 1</h4>
+
+                                    <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-8">Кому выдан</h5>
+                                    <p _ngcontent-ng-c2606504977="" class="text-plain mb-24">ОГРН=1024001434049, ИНН=004029017981, STREET=переулок Теренинский, д. 6, E=ca@astral.ru, L=г. Калуга, S=40 Калужская область, C=RU, O=АО "КАЛУГА АСТРАЛ", CN=АО "КАЛУГА АСТРАЛ"</p>
+
+                                    <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-8">Кем выдан</h5>
+                                    <p _ngcontent-ng-c2606504977="" class="text-plain mb-24">CN=Минкомсвязь России, ИНН=007710474375, ОГРН=1047702026701, O=Минкомсвязь России, STREET=улица Тверская, дом 7, L=г. Москва, S=77 Москва, C=RU, E=dit@minsvyaz.ru</p>
+
+                                    <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-8">Серийный номер</h5>
+                                    <p _ngcontent-ng-c2606504977="" class="text-plain mb-24">211595900000000003F7</p>
+
+                                    <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-8">Действует</h5>
+                                    <p _ngcontent-ng-c2606504977="" class="text-plain mb-24">с 01.04.2020 по 01.04.2035</p>
+
+                                    <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-8">Отпечаток</h5>
+                                    <p _ngcontent-ng-c2606504977="" class="text-plain word-break"><a _ngcontent-ng-c2606504977="" class="link-plain" href="/app/scc/portal/api/v1/portal/ca/download/CBE97184CDD60BC2C42CD13ABA6F278864027FBF">CBE97184CDD60BC2C42CD13ABA6F278864027FBF</a></p>
+                                </div>
+                            <!---->
+                                <p _ngcontent-ng-c2606504977="" class="small-text color-interlineare mt-24">Адреса публикации списков аннулированных сертификатов</p>
+                                
+                                    <p _ngcontent-ng-c2606504977="" class="mt-4 word-break"><a _ngcontent-ng-c2606504977="" class="link-plain word-break" href="http://www.dp-tender.keydisk.ru/cdp/1154/astral-1154-2020.crl">http://www.dp-tender.keydisk.ru/cdp/1154/astral-1154-2020.crl</a></p>
+                                
+                                    <p _ngcontent-ng-c2606504977="" class="mt-4 word-break"><a _ngcontent-ng-c2606504977="" class="link-plain word-break" href="http://www.dp.keydisk.ru/cdp/1154/astral-1154-2020.crl">http://www.dp.keydisk.ru/cdp/1154/astral-1154-2020.crl</a></p>
+                                <!----><!----><!---->
+  </div>
+</div>
+</lib-expansion-panel>
+                </div>
+            
+                <div _ngcontent-ng-c2606504977="" class="mt-32">
+                    <lib-expansion-panel _ngcontent-ng-c2606504977="" _nghost-ng-c3270390417=""><div _ngcontent-ng-c3270390417="" class="panel-container accordion box-shadow">
+  <button _ngcontent-ng-c3270390417="" role="button" class="panel-header flex-container reset text-left width-full" id="header-07d897013bc598" aria-controls="panel-07d897013bc598" aria-expanded="false">
+    <div _ngcontent-ng-c3270390417="" class="panel-title flex-1">
+      
+        
+          <span _ngcontent-ng-c3270390417="" class="title-h5">ЗАО "КАЛУГА АСТРАЛ"</span>
+        <!----><!----><!----><!---->
+    </div>
+    <span _ngcontent-ng-c3270390417="" class="panel-arrow flex-0"></span>
+  </button>
+  <div _ngcontent-ng-c3270390417="" role="region" class="panel-body text-plain" hidden="" id="panel-07d897013bc598" aria-labelledby="header-07d897013bc598">
+      
+                        <div _ngcontent-ng-c2606504977="">
+                            <p _ngcontent-ng-c2606504977="" class="small-text color-interlineare mb-4">Класс средств ЭП</p>
+                            <p _ngcontent-ng-c2606504977="" class="text-plain mb-16">КС2</p>
+
+                            <p _ngcontent-ng-c2606504977="" class="small-text color-interlineare mb-4">Средства УЦ</p>
+                            <p _ngcontent-ng-c2606504977="" class="text-plain mb-16">ViPNet УЦ 4</p>
+
+                            <p _ngcontent-ng-c2606504977="" class="small-text color-interlineare mb-4">Адрес</p>
+                            <p _ngcontent-ng-c2606504977="" class="text-plain">Калуга, Улица Циолковского дом 4</p>
+                        </div>
+
+                        
+                            <div _ngcontent-ng-c2606504977="" class="block tagline-bg mt-24">
+                                <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-8">Идентификатор ключа</h5>
+                                <p _ngcontent-ng-c2606504977="" class="text-plain word-break">90ACC0001F898AD78D6EA38B98D073C8C3D0A948</p>
+                            </div>
+
+                            <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-24 mt-24">Сертификаты ключа проверки ЭП</h5>
+
+                            
+                                <div _ngcontent-ng-c2606504977="" class="block tagline-bg mt-24">
+                                    <h4 _ngcontent-ng-c2606504977="" class="title-h4 mb-24">Сертификат 1</h4>
+
+                                    <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-8">Кому выдан</h5>
+                                    <p _ngcontent-ng-c2606504977="" class="text-plain mb-24">CN=ЗАО "КАЛУГА АСТРАЛ", O=ЗАО "КАЛУГА АСТРАЛ", E=ca@astralnalog.ru, S=40 Калужская область, L=Калуга, C=RU, ИНН=004029017981, ОГРН=1024001434049, STREET=переулок Теренинский, д. 6</p>
+
+                                    <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-8">Кем выдан</h5>
+                                    <p _ngcontent-ng-c2606504977="" class="text-plain mb-24">CN=Минкомсвязь России, ИНН=007710474375, ОГРН=1047702026701, O=Минкомсвязь России, STREET=улица Тверская, дом 7, L=г. Москва, S=77 Москва, C=RU, E=dit@minsvyaz.ru</p>
+
+                                    <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-8">Серийный номер</h5>
+                                    <p _ngcontent-ng-c2606504977="" class="text-plain mb-24">009F9D3FF7000000000026</p>
+
+                                    <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-8">Действует</h5>
+                                    <p _ngcontent-ng-c2606504977="" class="text-plain mb-24">с 20.07.2018 по 20.07.2033</p>
+
+                                    <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-8">Отпечаток</h5>
+                                    <p _ngcontent-ng-c2606504977="" class="text-plain word-break"><a _ngcontent-ng-c2606504977="" class="link-plain" href="/app/scc/portal/api/v1/portal/ca/download/012EEABCF4FB1F3C3A7941F6235C389F6DFD024A">012EEABCF4FB1F3C3A7941F6235C389F6DFD024A</a></p>
+                                </div>
+                            <!---->
+                                <p _ngcontent-ng-c2606504977="" class="small-text color-interlineare mt-24">Адреса публикации списков аннулированных сертификатов</p>
+                                
+                                    <p _ngcontent-ng-c2606504977="" class="mt-4 word-break"><a _ngcontent-ng-c2606504977="" class="link-plain word-break" href="http://www.dp-tender.keydisk.ru/cdp/833/astral-833-2018n.crl">http://www.dp-tender.keydisk.ru/cdp/833/astral-833-2018n.crl</a></p>
+                                
+                                    <p _ngcontent-ng-c2606504977="" class="mt-4 word-break"><a _ngcontent-ng-c2606504977="" class="link-plain word-break" href="http://www.dp.keydisk.ru/cdp/833/astral-833-2018n.crl">http://www.dp.keydisk.ru/cdp/833/astral-833-2018n.crl</a></p>
+                                <!----><!----><!---->
+  </div>
+</div>
+</lib-expansion-panel>
+                </div>
+            
+                <div _ngcontent-ng-c2606504977="" class="mt-32">
+                    <lib-expansion-panel _ngcontent-ng-c2606504977="" _nghost-ng-c3270390417=""><div _ngcontent-ng-c3270390417="" class="panel-container accordion box-shadow">
+  <button _ngcontent-ng-c3270390417="" role="button" class="panel-header flex-container reset text-left width-full" id="header-435241dc8531e" aria-controls="panel-435241dc8531e" aria-expanded="false">
+    <div _ngcontent-ng-c3270390417="" class="panel-title flex-1">
+      
+        
+          <span _ngcontent-ng-c3270390417="" class="title-h5">ЗАО "КАЛУГА АСТРАЛ"</span>
+        <!----><!----><!----><!---->
+    </div>
+    <span _ngcontent-ng-c3270390417="" class="panel-arrow flex-0"></span>
+  </button>
+  <div _ngcontent-ng-c3270390417="" role="region" class="panel-body text-plain" hidden="" id="panel-435241dc8531e" aria-labelledby="header-435241dc8531e">
+      
+                        <div _ngcontent-ng-c2606504977="">
+                            <p _ngcontent-ng-c2606504977="" class="small-text color-interlineare mb-4">Класс средств ЭП</p>
+                            <p _ngcontent-ng-c2606504977="" class="text-plain mb-16">КС2</p>
+
+                            <p _ngcontent-ng-c2606504977="" class="small-text color-interlineare mb-4">Средства УЦ</p>
+                            <p _ngcontent-ng-c2606504977="" class="text-plain mb-16">ViPNet УЦ 4</p>
+
+                            <p _ngcontent-ng-c2606504977="" class="small-text color-interlineare mb-4">Адрес</p>
+                            <p _ngcontent-ng-c2606504977="" class="text-plain">Калуга, Улица Циолковского дом 4</p>
+                        </div>
+
+                        
+                            <div _ngcontent-ng-c2606504977="" class="block tagline-bg mt-24">
+                                <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-8">Идентификатор ключа</h5>
+                                <p _ngcontent-ng-c2606504977="" class="text-plain word-break">92E24ECF2B3AF55FC71465A5F9912086BB714F35</p>
+                            </div>
+
+                            <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-24 mt-24">Сертификаты ключа проверки ЭП</h5>
+
+                            
+                                <div _ngcontent-ng-c2606504977="" class="block tagline-bg mt-24">
+                                    <h4 _ngcontent-ng-c2606504977="" class="title-h4 mb-24">Сертификат 1</h4>
+
+                                    <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-8">Кому выдан</h5>
+                                    <p _ngcontent-ng-c2606504977="" class="text-plain mb-24">CN=ЗАО "КАЛУГА АСТРАЛ", O=ЗАО "КАЛУГА АСТРАЛ", E=ca@astral.ru, S=40 Калужская область, L=г. Калуга, C=RU, ИНН=004029017981, STREET=пер. Теренинский, д. 6, ОГРН=1024001434049</p>
+
+                                    <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-8">Кем выдан</h5>
+                                    <p _ngcontent-ng-c2606504977="" class="text-plain mb-24">CN=Головной удостоверяющий центр, ИНН=007710474375, ОГРН=1047702026701, O=Минкомсвязь России, STREET=125375 г. Москва, ул. Тверская, д. 7, L=Москва, S=77 г. Москва, C=RU, E=dit@minsvyaz.ru</p>
+
+                                    <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-8">Серийный номер</h5>
+                                    <p _ngcontent-ng-c2606504977="" class="text-plain mb-24">67BA790D000000000368</p>
+
+                                    <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-8">Действует</h5>
+                                    <p _ngcontent-ng-c2606504977="" class="text-plain mb-24">с 14.12.2018 по 14.12.2026</p>
+
+                                    <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-8">Отпечаток</h5>
+                                    <p _ngcontent-ng-c2606504977="" class="text-plain word-break"><a _ngcontent-ng-c2606504977="" class="link-plain" href="/app/scc/portal/api/v1/portal/ca/download/979D7C5BB56EC1CF66C929523191EBED200DB20E">979D7C5BB56EC1CF66C929523191EBED200DB20E</a></p>
+                                </div>
+                            <!---->
+                                <p _ngcontent-ng-c2606504977="" class="small-text color-interlineare mt-24">Адреса публикации списков аннулированных сертификатов</p>
+                                
+                                    <p _ngcontent-ng-c2606504977="" class="mt-4 word-break"><a _ngcontent-ng-c2606504977="" class="link-plain word-break" href="http://www.dp.keydisk.ru/cdp/12130/astral-12130-2019.crl">http://www.dp.keydisk.ru/cdp/12130/astral-12130-2019.crl</a></p>
+                                
+                                    <p _ngcontent-ng-c2606504977="" class="mt-4 word-break"><a _ngcontent-ng-c2606504977="" class="link-plain word-break" href="http://www.dp-tender.keydisk.ru/cdp/12130/astral-12130-2019.crl">http://www.dp-tender.keydisk.ru/cdp/12130/astral-12130-2019.crl</a></p>
+                                <!----><!----><!---->
+  </div>
+</div>
+</lib-expansion-panel>
+                </div>
+            
+                <div _ngcontent-ng-c2606504977="" class="mt-32">
+                    <lib-expansion-panel _ngcontent-ng-c2606504977="" _nghost-ng-c3270390417=""><div _ngcontent-ng-c3270390417="" class="panel-container accordion box-shadow">
+  <button _ngcontent-ng-c3270390417="" role="button" class="panel-header flex-container reset text-left width-full" id="header-b91780c20ee238" aria-controls="panel-b91780c20ee238" aria-expanded="false">
+    <div _ngcontent-ng-c3270390417="" class="panel-title flex-1">
+      
+        
+          <span _ngcontent-ng-c3270390417="" class="title-h5">АО "КАЛУГА АСТРАЛ"</span>
+        <!----><!----><!----><!---->
+    </div>
+    <span _ngcontent-ng-c3270390417="" class="panel-arrow flex-0"></span>
+  </button>
+  <div _ngcontent-ng-c3270390417="" role="region" class="panel-body text-plain" hidden="" id="panel-b91780c20ee238" aria-labelledby="header-b91780c20ee238">
+      
+                        <div _ngcontent-ng-c2606504977="">
+                            <p _ngcontent-ng-c2606504977="" class="small-text color-interlineare mb-4">Класс средств ЭП</p>
+                            <p _ngcontent-ng-c2606504977="" class="text-plain mb-16">КС2</p>
+
+                            <p _ngcontent-ng-c2606504977="" class="small-text color-interlineare mb-4">Средства УЦ</p>
+                            <p _ngcontent-ng-c2606504977="" class="text-plain mb-16">ViPNet УЦ 4</p>
+
+                            <p _ngcontent-ng-c2606504977="" class="small-text color-interlineare mb-4">Адрес</p>
+                            <p _ngcontent-ng-c2606504977="" class="text-plain">Калуга, Улица Циолковского, д. 4</p>
+                        </div>
+
+                        
+                            <div _ngcontent-ng-c2606504977="" class="block tagline-bg mt-24">
+                                <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-8">Идентификатор ключа</h5>
+                                <p _ngcontent-ng-c2606504977="" class="text-plain word-break">B55BAE7C228BA478BA41AAE52793D27ED5722E26</p>
+                            </div>
+
+                            <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-24 mt-24">Сертификаты ключа проверки ЭП</h5>
+
+                            
+                                <div _ngcontent-ng-c2606504977="" class="block tagline-bg mt-24">
+                                    <h4 _ngcontent-ng-c2606504977="" class="title-h4 mb-24">Сертификат 1</h4>
+
+                                    <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-8">Кому выдан</h5>
+                                    <p _ngcontent-ng-c2606504977="" class="text-plain mb-24">ОГРН=1024001434049, ИНН=004029017981, STREET=переулок Теренинский, д. 6, E=ca@astral.ru, L=г. Калуга, ST=40 Калужская область, C=RU, O=АО "КАЛУГА АСТРАЛ", CN=АО "КАЛУГА АСТРАЛ"</p>
+
+                                    <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-8">Кем выдан</h5>
+                                    <p _ngcontent-ng-c2606504977="" class="text-plain mb-24">CN=Минкомсвязь России, ИНН=007710474375, ОГРН=1047702026701, O=Минкомсвязь России, STREET=улица Тверская, дом 7, L=г. Москва, ST=77 Москва, C=RU, E=dit@minsvyaz.ru</p>
+
+                                    <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-8">Серийный номер</h5>
+                                    <p _ngcontent-ng-c2606504977="" class="text-plain mb-24">2376AE4D000000000563</p>
+
+                                    <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-8">Действует</h5>
+                                    <p _ngcontent-ng-c2606504977="" class="text-plain mb-24">с 30.03.2021 по 30.03.2036</p>
+
+                                    <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-8">Отпечаток</h5>
+                                    <p _ngcontent-ng-c2606504977="" class="text-plain word-break"><a _ngcontent-ng-c2606504977="" class="link-plain" href="/app/scc/portal/api/v1/portal/ca/download/2509CAF90D37F5FC64DAE650CAA9B6E223907964">2509CAF90D37F5FC64DAE650CAA9B6E223907964</a></p>
+                                </div>
+                            <!---->
+                                <p _ngcontent-ng-c2606504977="" class="small-text color-interlineare mt-24">Адреса публикации списков аннулированных сертификатов</p>
+                                
+                                    <p _ngcontent-ng-c2606504977="" class="mt-4 word-break"><a _ngcontent-ng-c2606504977="" class="link-plain word-break" href="http://www.dp.keydisk.ru/cdp/833/astral-833-2021.crl">http://www.dp.keydisk.ru/cdp/833/astral-833-2021.crl</a></p>
+                                
+                                    <p _ngcontent-ng-c2606504977="" class="mt-4 word-break"><a _ngcontent-ng-c2606504977="" class="link-plain word-break" href="http://www.dp-tender.keydisk.ru/cdp/833/astral-833-2021.crl">http://www.dp-tender.keydisk.ru/cdp/833/astral-833-2021.crl</a></p>
+                                <!----><!---->
+                            <div _ngcontent-ng-c2606504977="" class="block tagline-bg mt-24">
+                                <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-8">Идентификатор ключа</h5>
+                                <p _ngcontent-ng-c2606504977="" class="text-plain word-break">F73AFEED8204A04F1839606B65A2C4D0A3B23130</p>
+                            </div>
+
+                            <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-24 mt-24">Сертификаты ключа проверки ЭП</h5>
+
+                            
+                                <div _ngcontent-ng-c2606504977="" class="block tagline-bg mt-24">
+                                    <h4 _ngcontent-ng-c2606504977="" class="title-h4 mb-24">Сертификат 1</h4>
+
+                                    <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-8">Кому выдан</h5>
+                                    <p _ngcontent-ng-c2606504977="" class="text-plain mb-24">ОГРН=1024001434049, ИНН=004029017981, STREET=переулок Теренинский, д. 6, E=ca@astral.ru, L=г. Калуга, S=40 Калужская область, C=RU, O=АО "КАЛУГА АСТРАЛ", CN=АО "КАЛУГА АСТРАЛ"</p>
+
+                                    <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-8">Кем выдан</h5>
+                                    <p _ngcontent-ng-c2606504977="" class="text-plain mb-24">CN=Минкомсвязь России, ИНН=007710474375, ОГРН=1047702026701, O=Минкомсвязь России, STREET=улица Тверская, дом 7, L=г. Москва, S=77 Москва, C=RU, E=dit@minsvyaz.ru</p>
+
+                                    <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-8">Серийный номер</h5>
+                                    <p _ngcontent-ng-c2606504977="" class="text-plain mb-24">008DBAD4E5000000000211</p>
+
+                                    <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-8">Действует</h5>
+                                    <p _ngcontent-ng-c2606504977="" class="text-plain mb-24">с 09.04.2019 по 09.04.2034</p>
+
+                                    <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-8">Отпечаток</h5>
+                                    <p _ngcontent-ng-c2606504977="" class="text-plain word-break"><a _ngcontent-ng-c2606504977="" class="link-plain" href="/app/scc/portal/api/v1/portal/ca/download/E84FD1D705D155D0E99233B17EA33075695D0D9C">E84FD1D705D155D0E99233B17EA33075695D0D9C</a></p>
+                                </div>
+                            <!---->
+                                <p _ngcontent-ng-c2606504977="" class="small-text color-interlineare mt-24">Адреса публикации списков аннулированных сертификатов</p>
+                                
+                                    <p _ngcontent-ng-c2606504977="" class="mt-4 word-break"><a _ngcontent-ng-c2606504977="" class="link-plain word-break" href="http://www.dp-tender.keydisk.ru/cdp/833/astral-833-2019n.crl">http://www.dp-tender.keydisk.ru/cdp/833/astral-833-2019n.crl</a></p>
+                                
+                                    <p _ngcontent-ng-c2606504977="" class="mt-4 word-break"><a _ngcontent-ng-c2606504977="" class="link-plain word-break" href="http://www.dp.keydisk.ru/cdp/833/astral-833-2019n.crl">http://www.dp.keydisk.ru/cdp/833/astral-833-2019n.crl</a></p>
+                                <!----><!----><!---->
+  </div>
+</div>
+</lib-expansion-panel>
+                </div>
+            
+                <div _ngcontent-ng-c2606504977="" class="mt-32">
+                    <lib-expansion-panel _ngcontent-ng-c2606504977="" _nghost-ng-c3270390417=""><div _ngcontent-ng-c3270390417="" class="panel-container accordion box-shadow">
+  <button _ngcontent-ng-c3270390417="" role="button" class="panel-header flex-container reset text-left width-full" id="header-8583bde0c2f988" aria-controls="panel-8583bde0c2f988" aria-expanded="false">
+    <div _ngcontent-ng-c3270390417="" class="panel-title flex-1">
+      
+        
+          <span _ngcontent-ng-c3270390417="" class="title-h5">АО "КАЛУГА АСТРАЛ"</span>
+        <!----><!----><!----><!---->
+    </div>
+    <span _ngcontent-ng-c3270390417="" class="panel-arrow flex-0"></span>
+  </button>
+  <div _ngcontent-ng-c3270390417="" role="region" class="panel-body text-plain" hidden="" id="panel-8583bde0c2f988" aria-labelledby="header-8583bde0c2f988">
+      
+                        <div _ngcontent-ng-c2606504977="">
+                            <p _ngcontent-ng-c2606504977="" class="small-text color-interlineare mb-4">Класс средств ЭП</p>
+                            <p _ngcontent-ng-c2606504977="" class="text-plain mb-16">КС2</p>
+
+                            <p _ngcontent-ng-c2606504977="" class="small-text color-interlineare mb-4">Средства УЦ</p>
+                            <p _ngcontent-ng-c2606504977="" class="text-plain mb-16">КриптоПро УЦ 2.0</p>
+
+                            <p _ngcontent-ng-c2606504977="" class="small-text color-interlineare mb-4">Адрес</p>
+                            <p _ngcontent-ng-c2606504977="" class="text-plain">Калуга, Улица Циолковского, д. 4</p>
+                        </div>
+
+                        
+                            <div _ngcontent-ng-c2606504977="" class="block tagline-bg mt-24">
+                                <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-8">Идентификатор ключа</h5>
+                                <p _ngcontent-ng-c2606504977="" class="text-plain word-break">215374D99EF1AE01D65010019F0D49B79DCF83EF</p>
+                            </div>
+
+                            <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-24 mt-24">Сертификаты ключа проверки ЭП</h5>
+
+                            
+                                <div _ngcontent-ng-c2606504977="" class="block tagline-bg mt-24">
+                                    <h4 _ngcontent-ng-c2606504977="" class="title-h4 mb-24">Сертификат 1</h4>
+
+                                    <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-8">Кому выдан</h5>
+                                    <p _ngcontent-ng-c2606504977="" class="text-plain mb-24">CN=АО "КАЛУГА АСТРАЛ", O=АО "КАЛУГА АСТРАЛ", STREET=переулок Теренинский, д. 6, L=г. Калуга, ST=40 Калужская область, C=RU, ОГРН=1024001434049, E=ca@astral.ru, ИННЮЛ=4029017981</p>
+
+                                    <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-8">Кем выдан</h5>
+                                    <p _ngcontent-ng-c2606504977="" class="text-plain mb-24">CN=Минцифры России, ИННЮЛ=7710474375, ОГРН=1047702026701, O=Минцифры России, STREET=Пресненская набережная, дом 10, строение 2, L=г. Москва, ST=77 Москва, C=RU, E=dit@digital.gov.ru</p>
+
+                                    <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-8">Серийный номер</h5>
+                                    <p _ngcontent-ng-c2606504977="" class="text-plain mb-24">28A0E77C000000000861</p>
+
+                                    <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-8">Действует</h5>
+                                    <p _ngcontent-ng-c2606504977="" class="text-plain mb-24">с 19.09.2023 по 19.09.2038</p>
+
+                                    <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-8">Отпечаток</h5>
+                                    <p _ngcontent-ng-c2606504977="" class="text-plain word-break"><a _ngcontent-ng-c2606504977="" class="link-plain" href="/app/scc/portal/api/v1/portal/ca/download/677034CB53AE046927764C71E1946DFB3CAD757E">677034CB53AE046927764C71E1946DFB3CAD757E</a></p>
+                                </div>
+                            <!---->
+                                <p _ngcontent-ng-c2606504977="" class="small-text color-interlineare mt-24">Адреса публикации списков аннулированных сертификатов</p>
+                                
+                                    <p _ngcontent-ng-c2606504977="" class="mt-4 word-break"><a _ngcontent-ng-c2606504977="" class="link-plain word-break" href="http://www.dp-tender.keydisk.ru/cdp/cp/astral-cp-2023.crl">http://www.dp-tender.keydisk.ru/cdp/cp/astral-cp-2023.crl</a></p>
+                                
+                                    <p _ngcontent-ng-c2606504977="" class="mt-4 word-break"><a _ngcontent-ng-c2606504977="" class="link-plain word-break" href="http://www.dp.keydisk.ru/cdp/cp/astral-cp-2023.crl">http://www.dp.keydisk.ru/cdp/cp/astral-cp-2023.crl</a></p>
+                                <!----><!---->
+                            <div _ngcontent-ng-c2606504977="" class="block tagline-bg mt-24">
+                                <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-8">Идентификатор ключа</h5>
+                                <p _ngcontent-ng-c2606504977="" class="text-plain word-break">8491734D64C8F7B03C7AF231D6E1E1E50ACF6E72</p>
+                            </div>
+
+                            <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-24 mt-24">Сертификаты ключа проверки ЭП</h5>
+
+                            
+                                <div _ngcontent-ng-c2606504977="" class="block tagline-bg mt-24">
+                                    <h4 _ngcontent-ng-c2606504977="" class="title-h4 mb-24">Сертификат 1</h4>
+
+                                    <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-8">Кому выдан</h5>
+                                    <p _ngcontent-ng-c2606504977="" class="text-plain mb-24">CN=АО "КАЛУГА АСТРАЛ", O=АО "КАЛУГА АСТРАЛ", STREET=переулок Теренинский, д. 6, L=г. Калуга, ST=40 Калужская область, C=RU, ОГРН=1024001434049, E=ca@astral.ru, ИННЮЛ=4029017981</p>
+
+                                    <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-8">Кем выдан</h5>
+                                    <p _ngcontent-ng-c2606504977="" class="text-plain mb-24">CN=Минцифры России, ИННЮЛ=7710474375, ОГРН=1047702026701, O=Минцифры России, STREET=Пресненская набережная, дом 10, строение 2, L=г. Москва, ST=77 Москва, C=RU, E=dit@digital.gov.ru</p>
+
+                                    <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-8">Серийный номер</h5>
+                                    <p _ngcontent-ng-c2606504977="" class="text-plain mb-24">00F1CAC35C000000000BCF</p>
+
+                                    <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-8">Действует</h5>
+                                    <p _ngcontent-ng-c2606504977="" class="text-plain mb-24">с 23.12.2025 по 23.12.2039</p>
+
+                                    <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-8">Отпечаток</h5>
+                                    <p _ngcontent-ng-c2606504977="" class="text-plain word-break"><a _ngcontent-ng-c2606504977="" class="link-plain" href="/app/scc/portal/api/v1/portal/ca/download/39745F7B1B179D2CDCDF424AF93E88A0F7CB3CA9">39745F7B1B179D2CDCDF424AF93E88A0F7CB3CA9</a></p>
+                                </div>
+                            <!---->
+                                <p _ngcontent-ng-c2606504977="" class="small-text color-interlineare mt-24">Адреса публикации списков аннулированных сертификатов</p>
+                                
+                                    <p _ngcontent-ng-c2606504977="" class="mt-4 word-break"><a _ngcontent-ng-c2606504977="" class="link-plain word-break" href="http://www.dp.keydisk.ru/cdp/cp/astral-cp-2026.crl">http://www.dp.keydisk.ru/cdp/cp/astral-cp-2026.crl</a></p>
+                                
+                                    <p _ngcontent-ng-c2606504977="" class="mt-4 word-break"><a _ngcontent-ng-c2606504977="" class="link-plain word-break" href="http://www.dp-tender.keydisk.ru/cdp/cp/astral-cp-2026.crl">http://www.dp-tender.keydisk.ru/cdp/cp/astral-cp-2026.crl</a></p>
+                                <!----><!---->
+                            <div _ngcontent-ng-c2606504977="" class="block tagline-bg mt-24">
+                                <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-8">Идентификатор ключа</h5>
+                                <p _ngcontent-ng-c2606504977="" class="text-plain word-break">032309F79822496496226FAECC0519BFC3A1CEA2</p>
+                            </div>
+
+                            <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-24 mt-24">Сертификаты ключа проверки ЭП</h5>
+
+                            
+                                <div _ngcontent-ng-c2606504977="" class="block tagline-bg mt-24">
+                                    <h4 _ngcontent-ng-c2606504977="" class="title-h4 mb-24">Сертификат 1</h4>
+
+                                    <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-8">Кому выдан</h5>
+                                    <p _ngcontent-ng-c2606504977="" class="text-plain mb-24">CN=АО "КАЛУГА АСТРАЛ", O=АО "КАЛУГА АСТРАЛ", STREET=переулок Теренинский, д. 6, L=г. Калуга, S=40 Калужская область, C=RU, ИНН=004029017981, ОГРН=1024001434049, E=ca@astral.ru</p>
+
+                                    <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-8">Кем выдан</h5>
+                                    <p _ngcontent-ng-c2606504977="" class="text-plain mb-24">CN=Минкомсвязь России, ИНН=007710474375, ОГРН=1047702026701, O=Минкомсвязь России, STREET=улица Тверская, дом 7, L=г. Москва, S=77 Москва, C=RU, E=dit@minsvyaz.ru</p>
+
+                                    <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-8">Серийный номер</h5>
+                                    <p _ngcontent-ng-c2606504977="" class="text-plain mb-24">3D121ABE000000000210</p>
+
+                                    <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-8">Действует</h5>
+                                    <p _ngcontent-ng-c2606504977="" class="text-plain mb-24">с 09.04.2019 по 09.04.2034</p>
+
+                                    <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-8">Отпечаток</h5>
+                                    <p _ngcontent-ng-c2606504977="" class="text-plain word-break"><a _ngcontent-ng-c2606504977="" class="link-plain" href="/app/scc/portal/api/v1/portal/ca/download/50013E685B5E3886FAFD9CE07BE17DF57F1137D2">50013E685B5E3886FAFD9CE07BE17DF57F1137D2</a></p>
+                                </div>
+                            <!---->
+                                <p _ngcontent-ng-c2606504977="" class="small-text color-interlineare mt-24">Адреса публикации списков аннулированных сертификатов</p>
+                                
+                                    <p _ngcontent-ng-c2606504977="" class="mt-4 word-break"><a _ngcontent-ng-c2606504977="" class="link-plain word-break" href="http://www.dp-tender.keydisk.ru/cdp/cp/astral-cp-2019n.crl">http://www.dp-tender.keydisk.ru/cdp/cp/astral-cp-2019n.crl</a></p>
+                                
+                                    <p _ngcontent-ng-c2606504977="" class="mt-4 word-break"><a _ngcontent-ng-c2606504977="" class="link-plain word-break" href="http://www.dp.keydisk.ru/cdp/cp/astral-cp-2019n.crl">http://www.dp.keydisk.ru/cdp/cp/astral-cp-2019n.crl</a></p>
+                                <!----><!---->
+                            <div _ngcontent-ng-c2606504977="" class="block tagline-bg mt-24">
+                                <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-8">Идентификатор ключа</h5>
+                                <p _ngcontent-ng-c2606504977="" class="text-plain word-break">3F9BAD3F4598F156479870E124199C721A510451</p>
+                            </div>
+
+                            <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-24 mt-24">Сертификаты ключа проверки ЭП</h5>
+
+                            
+                                <div _ngcontent-ng-c2606504977="" class="block tagline-bg mt-24">
+                                    <h4 _ngcontent-ng-c2606504977="" class="title-h4 mb-24">Сертификат 1</h4>
+
+                                    <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-8">Кому выдан</h5>
+                                    <p _ngcontent-ng-c2606504977="" class="text-plain mb-24">CN=АО "КАЛУГА АСТРАЛ", O=АО "КАЛУГА АСТРАЛ", STREET=переулок Теренинский, д. 6, L=г. Калуга, ST=40 Калужская область, C=RU, ОГРН=1024001434049, E=ca@astral.ru, ИННЮЛ=4029017981</p>
+
+                                    <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-8">Кем выдан</h5>
+                                    <p _ngcontent-ng-c2606504977="" class="text-plain mb-24">CN=Минцифры России, ИННЮЛ=7710474375, ОГРН=1047702026701, O=Минцифры России, STREET=Пресненская набережная, дом 10, строение 2, L=г. Москва, ST=77 Москва, C=RU, E=dit@digital.gov.ru</p>
+
+                                    <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-8">Серийный номер</h5>
+                                    <p _ngcontent-ng-c2606504977="" class="text-plain mb-24">00CB7FEDE5000000000A08</p>
+
+                                    <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-8">Действует</h5>
+                                    <p _ngcontent-ng-c2606504977="" class="text-plain mb-24">с 10.10.2024 по 10.10.2039</p>
+
+                                    <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-8">Отпечаток</h5>
+                                    <p _ngcontent-ng-c2606504977="" class="text-plain word-break"><a _ngcontent-ng-c2606504977="" class="link-plain" href="/app/scc/portal/api/v1/portal/ca/download/66D49CFAB1AE0C215DF704385EEDAAAAEDBB6D26">66D49CFAB1AE0C215DF704385EEDAAAAEDBB6D26</a></p>
+                                </div>
+                            <!---->
+                                <p _ngcontent-ng-c2606504977="" class="small-text color-interlineare mt-24">Адреса публикации списков аннулированных сертификатов</p>
+                                
+                                    <p _ngcontent-ng-c2606504977="" class="mt-4 word-break"><a _ngcontent-ng-c2606504977="" class="link-plain word-break" href="http://www.dp-tender.keydisk.ru/cdp/cp/astral-cp-2024.crl">http://www.dp-tender.keydisk.ru/cdp/cp/astral-cp-2024.crl</a></p>
+                                
+                                    <p _ngcontent-ng-c2606504977="" class="mt-4 word-break"><a _ngcontent-ng-c2606504977="" class="link-plain word-break" href="http://www.dp.keydisk.ru/cdp/cp/astral-cp-2024.crl">http://www.dp.keydisk.ru/cdp/cp/astral-cp-2024.crl</a></p>
+                                <!----><!---->
+                            <div _ngcontent-ng-c2606504977="" class="block tagline-bg mt-24">
+                                <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-8">Идентификатор ключа</h5>
+                                <p _ngcontent-ng-c2606504977="" class="text-plain word-break">210ED273EE3990BF94A98F5FA32AC81CD26AA09B</p>
+                            </div>
+
+                            <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-24 mt-24">Сертификаты ключа проверки ЭП</h5>
+
+                            
+                                <div _ngcontent-ng-c2606504977="" class="block tagline-bg mt-24">
+                                    <h4 _ngcontent-ng-c2606504977="" class="title-h4 mb-24">Сертификат 1</h4>
+
+                                    <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-8">Кому выдан</h5>
+                                    <p _ngcontent-ng-c2606504977="" class="text-plain mb-24">CN=АО "КАЛУГА АСТРАЛ", O=АО "КАЛУГА АСТРАЛ", STREET=переулок Теренинский, д. 6, L=г. Калуга, ST=40 Калужская область, C=RU, ОГРН=1024001434049, E=ca@astral.ru, ИННЮЛ=4029017981</p>
+
+                                    <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-8">Кем выдан</h5>
+                                    <p _ngcontent-ng-c2606504977="" class="text-plain mb-24">CN=Минцифры России, ИННЮЛ=7710474375, ОГРН=1047702026701, O=Минцифры России, STREET=Пресненская набережная, дом 10, строение 2, L=г. Москва, ST=77 Москва, C=RU, E=dit@digital.gov.ru</p>
+
+                                    <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-8">Серийный номер</h5>
+                                    <p _ngcontent-ng-c2606504977="" class="text-plain mb-24">00848AA73E000000000670</p>
+
+                                    <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-8">Действует</h5>
+                                    <p _ngcontent-ng-c2606504977="" class="text-plain mb-24">с 20.06.2022 по 20.06.2037</p>
+
+                                    <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-8">Отпечаток</h5>
+                                    <p _ngcontent-ng-c2606504977="" class="text-plain word-break"><a _ngcontent-ng-c2606504977="" class="link-plain" href="/app/scc/portal/api/v1/portal/ca/download/38DA9E51A9A49B17CE3C7463054310A5FF438957">38DA9E51A9A49B17CE3C7463054310A5FF438957</a></p>
+                                </div>
+                            <!---->
+                                <p _ngcontent-ng-c2606504977="" class="small-text color-interlineare mt-24">Адреса публикации списков аннулированных сертификатов</p>
+                                
+                                    <p _ngcontent-ng-c2606504977="" class="mt-4 word-break"><a _ngcontent-ng-c2606504977="" class="link-plain word-break" href="http://www.dp-tender.keydisk.ru/cdp/cp/astral-cp-2022.crl">http://www.dp-tender.keydisk.ru/cdp/cp/astral-cp-2022.crl</a></p>
+                                
+                                    <p _ngcontent-ng-c2606504977="" class="mt-4 word-break"><a _ngcontent-ng-c2606504977="" class="link-plain word-break" href="http://www.dp.keydisk.ru/cdp/cp/astral-cp-2022.crl">http://www.dp.keydisk.ru/cdp/cp/astral-cp-2022.crl</a></p>
+                                <!----><!---->
+                            <div _ngcontent-ng-c2606504977="" class="block tagline-bg mt-24">
+                                <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-8">Идентификатор ключа</h5>
+                                <p _ngcontent-ng-c2606504977="" class="text-plain word-break">D4090AF254F7FDD03E2ACEB15C9AD2CEB03E3B41</p>
+                            </div>
+
+                            <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-24 mt-24">Сертификаты ключа проверки ЭП</h5>
+
+                            
+                                <div _ngcontent-ng-c2606504977="" class="block tagline-bg mt-24">
+                                    <h4 _ngcontent-ng-c2606504977="" class="title-h4 mb-24">Сертификат 1</h4>
+
+                                    <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-8">Кому выдан</h5>
+                                    <p _ngcontent-ng-c2606504977="" class="text-plain mb-24">CN=АО "КАЛУГА АСТРАЛ", O=АО "КАЛУГА АСТРАЛ", STREET=переулок Теренинский, д. 6, L=г. Калуга, S=40 Калужская область, C=RU, ИНН=004029017981, ОГРН=1024001434049, E=ca@astral.ru</p>
+
+                                    <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-8">Кем выдан</h5>
+                                    <p _ngcontent-ng-c2606504977="" class="text-plain mb-24">CN=Минкомсвязь России, ИНН=007710474375, ОГРН=1047702026701, O=Минкомсвязь России, STREET=улица Тверская, дом 7, L=г. Москва, S=77 Москва, C=RU, E=dit@minsvyaz.ru</p>
+
+                                    <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-8">Серийный номер</h5>
+                                    <p _ngcontent-ng-c2606504977="" class="text-plain mb-24">00E9217C610000000003F9</p>
+
+                                    <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-8">Действует</h5>
+                                    <p _ngcontent-ng-c2606504977="" class="text-plain mb-24">с 01.04.2020 по 01.04.2035</p>
+
+                                    <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-8">Отпечаток</h5>
+                                    <p _ngcontent-ng-c2606504977="" class="text-plain word-break"><a _ngcontent-ng-c2606504977="" class="link-plain" href="/app/scc/portal/api/v1/portal/ca/download/CF721C710FACC4C8F9519800A4623378034A8343">CF721C710FACC4C8F9519800A4623378034A8343</a></p>
+                                </div>
+                            <!---->
+                                <p _ngcontent-ng-c2606504977="" class="small-text color-interlineare mt-24">Адреса публикации списков аннулированных сертификатов</p>
+                                
+                                    <p _ngcontent-ng-c2606504977="" class="mt-4 word-break"><a _ngcontent-ng-c2606504977="" class="link-plain word-break" href="http://www.dp-tender.keydisk.ru/cdp/cp/astral-cp-2020.crl">http://www.dp-tender.keydisk.ru/cdp/cp/astral-cp-2020.crl</a></p>
+                                
+                                    <p _ngcontent-ng-c2606504977="" class="mt-4 word-break"><a _ngcontent-ng-c2606504977="" class="link-plain word-break" href="http://www.dp.keydisk.ru/cdp/cp/astral-cp-2020.crl">http://www.dp.keydisk.ru/cdp/cp/astral-cp-2020.crl</a></p>
+                                <!----><!----><!---->
+  </div>
+</div>
+</lib-expansion-panel>
+                </div>
+            
+                <div _ngcontent-ng-c2606504977="" class="mt-32">
+                    <lib-expansion-panel _ngcontent-ng-c2606504977="" _nghost-ng-c3270390417=""><div _ngcontent-ng-c3270390417="" class="panel-container accordion box-shadow">
+  <button _ngcontent-ng-c3270390417="" role="button" class="panel-header flex-container reset text-left width-full" id="header-3664d45d84153" aria-controls="panel-3664d45d84153" aria-expanded="false">
+    <div _ngcontent-ng-c3270390417="" class="panel-title flex-1">
+      
+        
+          <span _ngcontent-ng-c3270390417="" class="title-h5">ЗАО "КАЛУГА АСТРАЛ"</span>
+        <!----><!----><!----><!---->
+    </div>
+    <span _ngcontent-ng-c3270390417="" class="panel-arrow flex-0"></span>
+  </button>
+  <div _ngcontent-ng-c3270390417="" role="region" class="panel-body text-plain" hidden="" id="panel-3664d45d84153" aria-labelledby="header-3664d45d84153">
+      
+                        <div _ngcontent-ng-c2606504977="">
+                            <p _ngcontent-ng-c2606504977="" class="small-text color-interlineare mb-4">Класс средств ЭП</p>
+                            <p _ngcontent-ng-c2606504977="" class="text-plain mb-16">КС2</p>
+
+                            <p _ngcontent-ng-c2606504977="" class="small-text color-interlineare mb-4">Средства УЦ</p>
+                            <p _ngcontent-ng-c2606504977="" class="text-plain mb-16">ViPNet УЦ 4</p>
+
+                            <p _ngcontent-ng-c2606504977="" class="small-text color-interlineare mb-4">Адрес</p>
+                            <p _ngcontent-ng-c2606504977="" class="text-plain">Калуга, Улица Циолковского дом 4</p>
+                        </div>
+
+                        
+                            <div _ngcontent-ng-c2606504977="" class="block tagline-bg mt-24">
+                                <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-8">Идентификатор ключа</h5>
+                                <p _ngcontent-ng-c2606504977="" class="text-plain word-break">FD87D39F8B4A659724E7F1DA0B726C733C4D0E4C</p>
+                            </div>
+
+                            <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-24 mt-24">Сертификаты ключа проверки ЭП</h5>
+
+                            
+                                <div _ngcontent-ng-c2606504977="" class="block tagline-bg mt-24">
+                                    <h4 _ngcontent-ng-c2606504977="" class="title-h4 mb-24">Сертификат 1</h4>
+
+                                    <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-8">Кому выдан</h5>
+                                    <p _ngcontent-ng-c2606504977="" class="text-plain mb-24">CN=ЗАО "КАЛУГА АСТРАЛ", O=ЗАО "КАЛУГА АСТРАЛ", STREET=пер. Теренинский, д 6, L=Калуга, S=40 Калужская область, C=RU, ИНН=004029017981, ОГРН=1024001434049, E=ca@astralnalog.ru</p>
+
+                                    <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-8">Кем выдан</h5>
+                                    <p _ngcontent-ng-c2606504977="" class="text-plain mb-24">CN=Минкомсвязь России, ИНН=007710474375, ОГРН=1047702026701, O=Минкомсвязь России, STREET=улица Тверская, дом 7, L=г. Москва, S=77 Москва, C=RU, E=dit@minsvyaz.ru</p>
+
+                                    <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-8">Серийный номер</h5>
+                                    <p _ngcontent-ng-c2606504977="" class="text-plain mb-24">00F2EDE1F3000000000028</p>
+
+                                    <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-8">Действует</h5>
+                                    <p _ngcontent-ng-c2606504977="" class="text-plain mb-24">с 20.07.2018 по 20.07.2033</p>
+
+                                    <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-8">Отпечаток</h5>
+                                    <p _ngcontent-ng-c2606504977="" class="text-plain word-break"><a _ngcontent-ng-c2606504977="" class="link-plain" href="/app/scc/portal/api/v1/portal/ca/download/42D968FC97460C9F9B3561B18F3D6C3B4E21C6FF">42D968FC97460C9F9B3561B18F3D6C3B4E21C6FF</a></p>
+                                </div>
+                            <!---->
+                                <p _ngcontent-ng-c2606504977="" class="small-text color-interlineare mt-24">Адреса публикации списков аннулированных сертификатов</p>
+                                
+                                    <p _ngcontent-ng-c2606504977="" class="mt-4 word-break"><a _ngcontent-ng-c2606504977="" class="link-plain word-break" href="http://www.dp.keydisk.ru/cdp/cp/astral-cp-2018n.crl">http://www.dp.keydisk.ru/cdp/cp/astral-cp-2018n.crl</a></p>
+                                
+                                    <p _ngcontent-ng-c2606504977="" class="mt-4 word-break"><a _ngcontent-ng-c2606504977="" class="link-plain word-break" href="http://www.dp-tender.keydisk.ru/cdp/cp/astral-cp-2018n.crl">http://www.dp-tender.keydisk.ru/cdp/cp/astral-cp-2018n.crl</a></p>
+                                <!----><!----><!---->
+  </div>
+</div>
+</lib-expansion-panel>
+                </div>
+            
+                <div _ngcontent-ng-c2606504977="" class="mt-32">
+                    <lib-expansion-panel _ngcontent-ng-c2606504977="" _nghost-ng-c3270390417=""><div _ngcontent-ng-c3270390417="" class="panel-container accordion box-shadow">
+  <button _ngcontent-ng-c3270390417="" role="button" class="panel-header flex-container reset text-left width-full" id="header-c04754c38081b8" aria-controls="panel-c04754c38081b8" aria-expanded="false">
+    <div _ngcontent-ng-c3270390417="" class="panel-title flex-1">
+      
+        
+          <span _ngcontent-ng-c3270390417="" class="title-h5">ЗАО "КАЛУГА АСТРАЛ"</span>
+        <!----><!----><!----><!---->
+    </div>
+    <span _ngcontent-ng-c3270390417="" class="panel-arrow flex-0"></span>
+  </button>
+  <div _ngcontent-ng-c3270390417="" role="region" class="panel-body text-plain" hidden="" id="panel-c04754c38081b8" aria-labelledby="header-c04754c38081b8">
+      
+                        <div _ngcontent-ng-c2606504977="">
+                            <p _ngcontent-ng-c2606504977="" class="small-text color-interlineare mb-4">Класс средств ЭП</p>
+                            <p _ngcontent-ng-c2606504977="" class="text-plain mb-16">КС2</p>
+
+                            <p _ngcontent-ng-c2606504977="" class="small-text color-interlineare mb-4">Средства УЦ</p>
+                            <p _ngcontent-ng-c2606504977="" class="text-plain mb-16">ViPNet УЦ 4</p>
+
+                            <p _ngcontent-ng-c2606504977="" class="small-text color-interlineare mb-4">Адрес</p>
+                            <p _ngcontent-ng-c2606504977="" class="text-plain">Калуга, Улица Циолковского дом 4</p>
+                        </div>
+
+                        
+                            <div _ngcontent-ng-c2606504977="" class="block tagline-bg mt-24">
+                                <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-8">Идентификатор ключа</h5>
+                                <p _ngcontent-ng-c2606504977="" class="text-plain word-break">24983F4BD005D4CEE4D0AED6FFD9E42B603DCE39</p>
+                            </div>
+
+                            <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-24 mt-24">Сертификаты ключа проверки ЭП</h5>
+
+                            
+                                <div _ngcontent-ng-c2606504977="" class="block tagline-bg mt-24">
+                                    <h4 _ngcontent-ng-c2606504977="" class="title-h4 mb-24">Сертификат 1</h4>
+
+                                    <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-8">Кому выдан</h5>
+                                    <p _ngcontent-ng-c2606504977="" class="text-plain mb-24">CN=ЗАО "КАЛУГА АСТРАЛ", O=ЗАО "КАЛУГА АСТРАЛ", E=ca@astralnalog.ru, S=40 Калужская область, L=г. Калуга, C=RU, ИНН=004029017981, STREET=пер. Теренинский, д. 6, ОГРН=1024001434049</p>
+
+                                    <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-8">Кем выдан</h5>
+                                    <p _ngcontent-ng-c2606504977="" class="text-plain mb-24">CN=Минкомсвязь России, ИНН=007710474375, ОГРН=1047702026701, O=Минкомсвязь России, STREET=улица Тверская, дом 7, L=г. Москва, S=77 Москва, C=RU, E=dit@minsvyaz.ru</p>
+
+                                    <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-8">Серийный номер</h5>
+                                    <p _ngcontent-ng-c2606504977="" class="text-plain mb-24">538B2C42000000000025</p>
+
+                                    <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-8">Действует</h5>
+                                    <p _ngcontent-ng-c2606504977="" class="text-plain mb-24">с 20.07.2018 по 20.07.2033</p>
+
+                                    <h5 _ngcontent-ng-c2606504977="" class="title-h5 mb-8">Отпечаток</h5>
+                                    <p _ngcontent-ng-c2606504977="" class="text-plain word-break"><a _ngcontent-ng-c2606504977="" class="link-plain" href="/app/scc/portal/api/v1/portal/ca/download/4BD034C214B25746746FA478965BB8BCA9BE93F0">4BD034C214B25746746FA478965BB8BCA9BE93F0</a></p>
+                                </div>
+                            <!---->
+                                <p _ngcontent-ng-c2606504977="" class="small-text color-interlineare mt-24">Адреса публикации списков аннулированных сертификатов</p>
+                                
+                                    <p _ngcontent-ng-c2606504977="" class="mt-4 word-break"><a _ngcontent-ng-c2606504977="" class="link-plain word-break" href="http://www.dp.keydisk.ru/cdp/12130/astral-12130-2018n.crl">http://www.dp.keydisk.ru/cdp/12130/astral-12130-2018n.crl</a></p>
+                                
+                                    <p _ngcontent-ng-c2606504977="" class="mt-4 word-break"><a _ngcontent-ng-c2606504977="" class="link-plain word-break" href="http://www.dp-tender.keydisk.ru/cdp/12130/astral-12130-2018n.crl">http://www.dp-tender.keydisk.ru/cdp/12130/astral-12130-2018n.crl</a></p>
+                                <!----><!----><!---->
+  </div>
+</div>
+</lib-expansion-panel>
+                </div>
+            <!----><!----><!----><!----><!----><!----></app-details><!---->
+  </div>
+</div>
+
+<app-footer _ngcontent-ng-c4241957400="" _nghost-ng-c3223871008=""><div _ngcontent-ng-c3223871008="" class="footer">
+    <div _ngcontent-ng-c3223871008="" class="container-d grid-row-d">
+        <div _ngcontent-ng-c3223871008="" class="col-d-2 col-d-lg-9">
+            <div _ngcontent-ng-c3223871008="" class="grid-row-d">
+                
+                    <div _ngcontent-ng-c3223871008="" class="col-d-2 col-d-lg-4">
+                        <ul _ngcontent-ng-c3223871008="">
+                            <li _ngcontent-ng-c3223871008="">
+                                <a _ngcontent-ng-c3223871008="" class="bold summer-night" href="/check">Проверка ЭП</a>
+                            </li>
+                            
+                            <li _ngcontent-ng-c3223871008="" class="mt-12 hide-md-d">
+                                <a _ngcontent-ng-c3223871008="" href="/check/sign">Проверка квалифицированной ЭП</a>
+                            </li>
+                            
+                            <li _ngcontent-ng-c3223871008="" class="mt-12 hide-md-d">
+                                <a _ngcontent-ng-c3223871008="" href="/check/sign-unep">Проверка УНЭП</a>
+                            </li>
+                            
+                            <li _ngcontent-ng-c3223871008="" class="mt-12 hide-md-d">
+                                <a _ngcontent-ng-c3223871008="" href="/check/cert">Проверка cертификата</a>
+                            </li>
+                            <!----></ul>
+                    </div>
+                
+                    <div _ngcontent-ng-c3223871008="" class="col-d-2 col-d-lg-4">
+                        <ul _ngcontent-ng-c3223871008="">
+                            <li _ngcontent-ng-c3223871008="">
+                                <a _ngcontent-ng-c3223871008="" class="bold summer-night" href="/check-emchd">Проверка МЧД</a>
+                            </li>
+                            
+                            <li _ngcontent-ng-c3223871008="" class="mt-12 hide-md-d">
+                                <a _ngcontent-ng-c3223871008="" href="/check-emchd/once">Проверка МЧД</a>
+                            </li>
+                            
+                            <li _ngcontent-ng-c3223871008="" class="mt-12 hide-md-d">
+                                <a _ngcontent-ng-c3223871008="" href="/check-emchd/cert">Проверка МЧД и&nbsp;сертификата&nbsp;представителя</a>
+                            </li>
+                            
+                            <li _ngcontent-ng-c3223871008="" class="mt-12 hide-md-d">
+                                <a _ngcontent-ng-c3223871008="" href="/check-emchd/sign">Проверка МЧД и&nbsp;ЭП&nbsp;представителя</a>
+                            </li>
+                            <!----></ul>
+                    </div>
+                
+                    <div _ngcontent-ng-c3223871008="" class="col-d-2 col-d-lg-4">
+                        <ul _ngcontent-ng-c3223871008="">
+                            <li _ngcontent-ng-c3223871008="">
+                                <a _ngcontent-ng-c3223871008="" class="bold summer-night" href="/registry">Реестры</a>
+                            </li>
+                            
+                            <li _ngcontent-ng-c3223871008="" class="mt-12 hide-md-d">
+                                <a _ngcontent-ng-c3223871008="" href="/registry/accreditation">Аккредитованные УЦ</a>
+                            </li>
+                            
+                            <li _ngcontent-ng-c3223871008="" class="mt-12 hide-md-d">
+                                <a _ngcontent-ng-c3223871008="" href="/registry/main">Головной УЦ</a>
+                            </li>
+                            
+                            <li _ngcontent-ng-c3223871008="" class="mt-12 hide-md-d">
+                                <a _ngcontent-ng-c3223871008="" href="/registry/cert">Сертификаты УФО</a>
+                            </li>
+                            
+                            <li _ngcontent-ng-c3223871008="" class="mt-12 hide-md-d">
+                                <a _ngcontent-ng-c3223871008="" href="/registry/cert-auc">Сертификаты, переданные АУЦ</a>
+                            </li>
+                            <!----></ul>
+                    </div>
+                
+                    <div _ngcontent-ng-c3223871008="" class="col-d-2 col-d-lg-4">
+                        <ul _ngcontent-ng-c3223871008="">
+                            <li _ngcontent-ng-c3223871008="">
+                                <a _ngcontent-ng-c3223871008="" class="bold summer-night" href="/monitoring">Мониторинг АУЦ</a>
+                            </li>
+                            <!----></ul>
+                    </div>
+                <!----></div>
+        </div>
+
+        <div _ngcontent-ng-c3223871008="" class="col-d-2 col-d-lg-3">
+            <ul _ngcontent-ng-c3223871008="">
+                <li _ngcontent-ng-c3223871008=""><a _ngcontent-ng-c3223871008="" href="https://digital.gov.ru/" target="_blank" class="bold summer-night hide-md-d">Минцифры
+                        России</a></li>
+                <li _ngcontent-ng-c3223871008="" class="mt-4 hide-md-d"><a _ngcontent-ng-c3223871008="" href="tel:+7(495)7718000">+7&nbsp;(495)&nbsp;771&nbsp;8000</a></li>
+                <li _ngcontent-ng-c3223871008="" class="mt-12 summer-night hide-md-d">Для&nbsp;организаций</li>
+                <li _ngcontent-ng-c3223871008="" class="mt-4 hide-md-d"><a _ngcontent-ng-c3223871008="" href="mailto:office@digital.gov.ru">office@digital.gov.ru</a></li>
+                <li _ngcontent-ng-c3223871008="" class="mt-12 summer-night hide-md-d">Для&nbsp;обращений граждан</li>
+                <li _ngcontent-ng-c3223871008="" class="mt-4 hide-md-d"><a _ngcontent-ng-c3223871008="" href="https://digital.gov.ru/ru/appeals/license/" target="_blank">digital.gov.ru/ru/appeals/license/</a></li>
+
+                <li _ngcontent-ng-c3223871008="" class="mt-24 bold summer-night support">Служба поддержки</li>
+                <li _ngcontent-ng-c3223871008="" class="mt-4"><a _ngcontent-ng-c3223871008="" href="tel:8(800)2002139" target="_blank">8&nbsp;(800)&nbsp;200&nbsp;2139</a></li>
+                <li _ngcontent-ng-c3223871008="" class="mt-4 hide-md-d"><a _ngcontent-ng-c3223871008="" href="mailto:sd@sc.digital.gov.ru" target="_blank">sd@sc.digital.gov.ru</a></li>
+            </ul>
+        </div>
+    </div>
+</div></app-footer>
+<lib-modal-placeholder _ngcontent-ng-c4241957400="">
+    <div></div><!---->
+    <div id="modal-overlay"></div></lib-modal-placeholder>
+</div>
+    
+<script src="runtime.de03b4a845857bfe.js" type="module"></script><script src="polyfills.84059376f8c33550.js" type="module"></script><script src="scripts.64013e0a5e885baf.js" defer=""></script><script src="main.503be8dbe65c3f77.js" type="module"></script>
+
+
+</body></html>

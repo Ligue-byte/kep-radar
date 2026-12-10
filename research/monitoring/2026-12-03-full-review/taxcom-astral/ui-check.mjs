@@ -1,0 +1,11 @@
+import fs from 'node:fs/promises';
+import { chromium } from 'file:///C:/Program%20Files/WindowsApps/OpenAI.CodexPrimaryRuntime.v26-1201-1055-0_26.1201.1055.0_x64__3k8sg7r9htsxt/dependencies/node/node_modules/playwright/index.mjs';
+const root=new URL('./',import.meta.url), b=await chromium.launch({channel:'msedge',headless:true}),c=await b.newContext({viewport:{width:1440,height:1000}}),p=await c.newPage();
+await p.goto('https://astral.ru/products/astral-et/',{waitUntil:'domcontentloaded'});
+await p.waitForTimeout(1000);
+await p.locator('.js-bxmaker__geoip__city__line-question-btn-no').click();
+await p.waitForTimeout(500);
+await fs.writeFile(new URL('astral-city-dialog.txt',root),await p.locator('body').innerText());
+console.log((await p.locator('body').innerText()).slice(-8000));
+console.log(await p.locator('input:visible').evaluateAll(e=>e.map(x=>({placeholder:x.placeholder,class:x.className}))));
+await b.close();

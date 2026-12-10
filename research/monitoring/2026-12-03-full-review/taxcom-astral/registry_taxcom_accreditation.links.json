@@ -1,0 +1,214 @@
+[
+  {
+    "text": "",
+    "href": "https://e-trust.gosuslugi.ru/"
+  },
+  {
+    "text": "Скачать TSL",
+    "href": "https://e-trust.gosuslugi.ru/app/scc/portal/api/v1/portal/ca/getxml"
+  },
+  {
+    "text": "\n                  Проверка квалифицированной ЭП\n                ",
+    "href": "https://e-trust.gosuslugi.ru/check/sign"
+  },
+  {
+    "text": "\n                  Проверка УНЭП\n                ",
+    "href": "https://e-trust.gosuslugi.ru/check/sign-unep"
+  },
+  {
+    "text": "\n                  Проверка cертификата\n                ",
+    "href": "https://e-trust.gosuslugi.ru/check/cert"
+  },
+  {
+    "text": "\n                  Проверка МЧД\n                ",
+    "href": "https://e-trust.gosuslugi.ru/check-emchd/once"
+  },
+  {
+    "text": "\n                  Проверка МЧД и сертификата представителя\n                ",
+    "href": "https://e-trust.gosuslugi.ru/check-emchd/cert"
+  },
+  {
+    "text": "\n                  Проверка МЧД и ЭП представителя\n                ",
+    "href": "https://e-trust.gosuslugi.ru/check-emchd/sign"
+  },
+  {
+    "text": "Аккредитованные УЦ",
+    "href": "https://e-trust.gosuslugi.ru/registry/accreditation"
+  },
+  {
+    "text": "Головной УЦ",
+    "href": "https://e-trust.gosuslugi.ru/registry/main"
+  },
+  {
+    "text": "Сертификаты УФО",
+    "href": "https://e-trust.gosuslugi.ru/registry/cert"
+  },
+  {
+    "text": "Сертификаты, переданные АУЦ",
+    "href": "https://e-trust.gosuslugi.ru/registry/cert-auc"
+  },
+  {
+    "text": "http://www.taxcom.ru/products/centr/",
+    "href": "http://www.taxcom.ru/products/centr/"
+  },
+  {
+    "text": "111472D2C8CDEFB986F59C1BB57AA3C48278327B",
+    "href": "https://e-trust.gosuslugi.ru/app/scc/portal/api/v1/portal/ca/download/111472D2C8CDEFB986F59C1BB57AA3C48278327B"
+  },
+  {
+    "text": "http://crl.taxcom.ru/d1e7e4722250cf20e02fbcf936a09ae181e9f36b.crl",
+    "href": "http://crl.taxcom.ru/d1e7e4722250cf20e02fbcf936a09ae181e9f36b.crl"
+  },
+  {
+    "text": "395B6307686E969C3629C1AF4A16D5625DAC0A6D",
+    "href": "https://e-trust.gosuslugi.ru/app/scc/portal/api/v1/portal/ca/download/395B6307686E969C3629C1AF4A16D5625DAC0A6D"
+  },
+  {
+    "text": "http://crl.taxcom.ru/9ADA38706CD34DE26E4184903A3391CFD8201933.crl",
+    "href": "http://crl.taxcom.ru/9ADA38706CD34DE26E4184903A3391CFD8201933.crl"
+  },
+  {
+    "text": "5953E0932448FB4317DB5AFFD2C5A814DB96FE98",
+    "href": "https://e-trust.gosuslugi.ru/app/scc/portal/api/v1/portal/ca/download/5953E0932448FB4317DB5AFFD2C5A814DB96FE98"
+  },
+  {
+    "text": "http://crl.taxcom.ru/88AFAEF6252DF4D92CF50F967A14FA1189B7C8A4.crl",
+    "href": "http://crl.taxcom.ru/88AFAEF6252DF4D92CF50F967A14FA1189B7C8A4.crl"
+  },
+  {
+    "text": "4DE8E4E1EF794121CCF541994CBEAE0E31B8E350",
+    "href": "https://e-trust.gosuslugi.ru/app/scc/portal/api/v1/portal/ca/download/4DE8E4E1EF794121CCF541994CBEAE0E31B8E350"
+  },
+  {
+    "text": "http://crl.taxcom.ru/b59f8f1fa9401b03e4eabf132313f4d24c24d6b4.crl",
+    "href": "http://crl.taxcom.ru/b59f8f1fa9401b03e4eabf132313f4d24c24d6b4.crl"
+  },
+  {
+    "text": "1D4116A04F692CBD6D62BD4FC581FD4FE1BEFA9E",
+    "href": "https://e-trust.gosuslugi.ru/app/scc/portal/api/v1/portal/ca/download/1D4116A04F692CBD6D62BD4FC581FD4FE1BEFA9E"
+  },
+  {
+    "text": "http://crl.taxcom.ru/aba3d790f0af304b3e1c29d2e6ed2fabfd5c90c3.crl",
+    "href": "http://crl.taxcom.ru/aba3d790f0af304b3e1c29d2e6ed2fabfd5c90c3.crl"
+  },
+  {
+    "text": "F14DF1BB2FE7A1762756876AF8729BD0D2DA1290",
+    "href": "https://e-trust.gosuslugi.ru/app/scc/portal/api/v1/portal/ca/download/F14DF1BB2FE7A1762756876AF8729BD0D2DA1290"
+  },
+  {
+    "text": "http://crl.taxcom.ru/6329EF0A4523512FA97FD68A82706DEB8F3D306A.crl",
+    "href": "http://crl.taxcom.ru/6329EF0A4523512FA97FD68A82706DEB8F3D306A.crl"
+  },
+  {
+    "text": "0E23986502D88FDA5FA226AC9545BEC0B407029D",
+    "href": "https://e-trust.gosuslugi.ru/app/scc/portal/api/v1/portal/ca/download/0E23986502D88FDA5FA226AC9545BEC0B407029D"
+  },
+  {
+    "text": "http://crl.taxcom.ru/2f689c6aa7f93c293200a3a4aea35a212e5abc2b.crl",
+    "href": "http://crl.taxcom.ru/2f689c6aa7f93c293200a3a4aea35a212e5abc2b.crl"
+  },
+  {
+    "text": "11F28746776AA490B52BFE8FBE84A0865A94924B",
+    "href": "https://e-trust.gosuslugi.ru/app/scc/portal/api/v1/portal/ca/download/11F28746776AA490B52BFE8FBE84A0865A94924B"
+  },
+  {
+    "text": "http://crl.taxcom.ru/9e7797eb688627a3b54407d820f553b35206afb6.crl",
+    "href": "http://crl.taxcom.ru/9e7797eb688627a3b54407d820f553b35206afb6.crl"
+  },
+  {
+    "text": "AF24416518FF5A32B999DCD3F3E99EFD2A917DD9",
+    "href": "https://e-trust.gosuslugi.ru/app/scc/portal/api/v1/portal/ca/download/AF24416518FF5A32B999DCD3F3E99EFD2A917DD9"
+  },
+  {
+    "text": "http://crl.taxcom.ru/06acc982c665aad3041204b79a47ef24e21aa0c0.crl",
+    "href": "http://crl.taxcom.ru/06acc982c665aad3041204b79a47ef24e21aa0c0.crl"
+  },
+  {
+    "text": "B38F99CCDF79D3754068FE19CE40C4C647546E95",
+    "href": "https://e-trust.gosuslugi.ru/app/scc/portal/api/v1/portal/ca/download/B38F99CCDF79D3754068FE19CE40C4C647546E95"
+  },
+  {
+    "text": "http://crl.taxcom.ru/a3e72717782915ba45f5503535dd1be315efd652.crl",
+    "href": "http://crl.taxcom.ru/a3e72717782915ba45f5503535dd1be315efd652.crl"
+  },
+  {
+    "text": "Проверка ЭП",
+    "href": "https://e-trust.gosuslugi.ru/check"
+  },
+  {
+    "text": "Проверка квалифицированной ЭП",
+    "href": "https://e-trust.gosuslugi.ru/check/sign"
+  },
+  {
+    "text": "Проверка УНЭП",
+    "href": "https://e-trust.gosuslugi.ru/check/sign-unep"
+  },
+  {
+    "text": "Проверка cертификата",
+    "href": "https://e-trust.gosuslugi.ru/check/cert"
+  },
+  {
+    "text": "Проверка МЧД",
+    "href": "https://e-trust.gosuslugi.ru/check-emchd"
+  },
+  {
+    "text": "Проверка МЧД",
+    "href": "https://e-trust.gosuslugi.ru/check-emchd/once"
+  },
+  {
+    "text": "Проверка МЧД и сертификата представителя",
+    "href": "https://e-trust.gosuslugi.ru/check-emchd/cert"
+  },
+  {
+    "text": "Проверка МЧД и ЭП представителя",
+    "href": "https://e-trust.gosuslugi.ru/check-emchd/sign"
+  },
+  {
+    "text": "Реестры",
+    "href": "https://e-trust.gosuslugi.ru/registry"
+  },
+  {
+    "text": "Аккредитованные УЦ",
+    "href": "https://e-trust.gosuslugi.ru/registry/accreditation"
+  },
+  {
+    "text": "Головной УЦ",
+    "href": "https://e-trust.gosuslugi.ru/registry/main"
+  },
+  {
+    "text": "Сертификаты УФО",
+    "href": "https://e-trust.gosuslugi.ru/registry/cert"
+  },
+  {
+    "text": "Сертификаты, переданные АУЦ",
+    "href": "https://e-trust.gosuslugi.ru/registry/cert-auc"
+  },
+  {
+    "text": "Мониторинг АУЦ",
+    "href": "https://e-trust.gosuslugi.ru/monitoring"
+  },
+  {
+    "text": "Минцифры России",
+    "href": "https://digital.gov.ru/"
+  },
+  {
+    "text": "+7 (495) 771 8000",
+    "href": "tel:+7(495)7718000"
+  },
+  {
+    "text": "office@digital.gov.ru",
+    "href": "mailto:office@digital.gov.ru"
+  },
+  {
+    "text": "digital.gov.ru/ru/appeals/license/",
+    "href": "https://digital.gov.ru/ru/appeals/license/"
+  },
+  {
+    "text": "8 (800) 200 2139",
+    "href": "tel:8(800)2002139"
+  },
+  {
+    "text": "sd@sc.digital.gov.ru",
+    "href": "mailto:sd@sc.digital.gov.ru"
+  }
+]

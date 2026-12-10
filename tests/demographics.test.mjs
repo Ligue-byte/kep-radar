@@ -2,7 +2,16 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFile } from 'node:fs/promises';
 import { buildDemographics } from '../scripts/lib/demographics.mjs';
-const history = JSON.parse(await readFile(new URL('../research/demographics/history.json', import.meta.url), 'utf8'));
+const approvedHistory = JSON.parse(await readFile(new URL('../research/demographics/history.json', import.meta.url), 'utf8'));
+const history = JSON.parse(JSON.parse(await readFile(new URL('../research/monitoring/2026-12-03-full-review/data-before-resume.json', import.meta.url), 'utf8')).history);
+
+test('approved October stocks and NPD use their corresponding October annual baselines',()=>{
+ const data=buildDemographics(approvedHistory,{});
+ assert.deepEqual(data.indicators.map(x=>x.current.replace(/\s/g,'')),['3045174','5113265','17961088']);
+ assert.deepEqual(data.indicators.map(x=>x.change),['−3,8%','+5,9%','+20,5%']);
+ assert.deepEqual(data.indicators.map(x=>x.currentAsOf),['01.11.2026','01.11.2026','31.10.2026']);
+ assert.equal(data.caveat,approvedHistory.reportingPeriod.caveat);
+});
 test('demographics keeps indicator-specific dates, correct annual baselines and official sources', () => {
  const data = buildDemographics(history, {});
  assert.deepEqual(data.indicators.map(x => x.current.replace(/\s/g, '')), ['3058737', '5071884', '17678467']);

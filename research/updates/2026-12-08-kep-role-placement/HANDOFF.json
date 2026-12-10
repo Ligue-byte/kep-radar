@@ -1,0 +1,45 @@
+{
+  "date": "2026-12-08",
+  "status": "role_placement_and_approved_osnovanie_integrated",
+  "authorization": [
+    "User approved rule and requested role verification, moving EGAIS/ESMART, table update and both full HTML, no publication",
+    "Later user explicitly approved all Osnovanie changes and requested transfer to the page"
+  ],
+  "methodology": [
+    "docs/COMPETITOR_PAGE_METHOD.md",
+    "docs/contracts/COMPETITOR_PRODUCTS.md"
+  ],
+  "roles": {
+    "osnovanie": {
+      "tariff": 1059,
+      "role": "Сотрудник",
+      "excludedTariff": 1060
+    },
+    "kontur": {
+      "employee": [
+        "Сотруднику",
+        "Медработнику"
+      ],
+      "individual": [
+        "Для личных целей"
+      ],
+      "director": []
+    }
+  },
+  "evidence": "role-evidence.json and fresh API snapshot osnovanie-tariffs-2026-12-08.json",
+  "canonicalScope": "All five Osnovanie review proposals integrated in src/data/competitors.js; ESMART role transfer integrated in src/data/kontur.js. Unrelated competitor facts and all reputation data preserved.",
+  "files": [
+    "УЦ Основание — обновление октябрь 2026.html",
+    "УЦ Контур — обновление октябрь 2026.html"
+  ],
+  "legacyFiles": "Matching old просмотр.html filenames also refreshed.",
+  "table": "table-final-map.json; Основание item34 row10; Контур item49 row22 and item53 row23. Records moved with full rows into Базовые КЭП. Original E/F and history preserved; agreement in chat recorded in G/M.",
+  "builds": [
+    "node research/updates/2026-12-08-kontur-preview/build.mjs",
+    "node research/updates/2026-12-08-competitors-preview/build.mjs",
+    "node scripts/build-pages.mjs"
+  ],
+  "verification": "verification.json; per-page full-script runtime/disclosure reports remain in preview directories. No visual browser QA or bypass of prior local-file restriction.",
+  "history": "before/, table-changes.json and table-final-map.json; old texts saved in cell notes.",
+  "published": false
+}

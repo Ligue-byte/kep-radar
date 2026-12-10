@@ -1,0 +1,155 @@
+[
+  {
+    "sheet": "Основание",
+    "row": 7,
+    "id": "OSN-ACCREDITATION-8PR",
+    "comment": {
+      "userEnteredValue": {
+        "stringValue": "Слишком длинный текст. Сверься с методологией. Сократи"
+      }
+    },
+    "decision": {
+      "userEnteredValue": {
+        "stringValue": "Нужна доработка"
+      }
+    }
+  },
+  {
+    "sheet": "Основание",
+    "row": 9,
+    "id": "OSN-EXPERT-9280",
+    "comment": {},
+    "decision": {
+      "userEnteredValue": {
+        "stringValue": "Согласовано"
+      }
+    }
+  },
+  {
+    "sheet": "Основание",
+    "row": 10,
+    "id": "OSN-EGAIS-4850",
+    "comment": {
+      "userEnteredValue": {
+        "stringValue": "не понимаю, как это будет на странице, дай ссылку на макет карточки в блоке. Вообще не понимаю что за варианты "
+      }
+    },
+    "decision": {
+      "userEnteredValue": {
+        "stringValue": "Нужна доработка"
+      }
+    }
+  },
+  {
+    "sheet": "Основание",
+    "row": 11,
+    "id": "OSN-PRICE-ANALYSIS",
+    "comment": {
+      "userEnteredValue": {
+        "stringValue": "Что меняется на что и зачем? Где это место на странице. Подумай как упростить мне жизнь. я не понимаю что ты меняешь по какой причине и на что. Давай это будем отражать в таблице"
+      }
+    },
+    "decision": {
+      "userEnteredValue": {
+        "stringValue": "Нужна доработка"
+      }
+    }
+  },
+  {
+    "sheet": "Основание",
+    "row": 13,
+    "id": "OSN-PARTNER-AUTORENEWAL",
+    "comment": {
+      "userEnteredValue": {
+        "stringValue": "Что меняем и зачем, непонятно. Ты просто увеличиваешь текст или что? Сократи"
+      }
+    },
+    "decision": {
+      "userEnteredValue": {
+        "stringValue": "Нужна доработка"
+      }
+    }
+  },
+  {
+    "sheet": "Тензор — Saby",
+    "row": 7,
+    "id": "MA-20261202-SABY-GOSKEY",
+    "comment": {
+      "userEnteredValue": {
+        "stringValue": "Для Контура и тому подобное  - убери фразы, это есть в методологии проверь и усиль, елси ты допустил ошибку. Сократи текст, убери подробности, оставь в чем суть для рынка УЦ в первую очередь. На мой взгляд в том, что сейчас вс УЦ начинают сотрудничество с гос УЦ и госключом, это есть рыночная необходимость. Подумай еще сам над значимостью события, поищи информацию в открытом доступе и сформулируй текст заново.  "
+      }
+    },
+    "decision": {
+      "userEnteredValue": {
+        "stringValue": "Нужна доработка"
+      }
+    }
+  },
+  {
+    "sheet": "Такском",
+    "row": 7,
+    "id": "TAXCOM-ALFA-PROMO-20261203",
+    "comment": {
+      "userEnteredValue": {
+        "stringValue": "проверь текст на объем, сократи, если первышает."
+      }
+    },
+    "decision": {
+      "userEnteredValue": {
+        "stringValue": "Нужна доработка"
+      }
+    }
+  },
+  {
+    "sheet": "Такском",
+    "row": 9,
+    "id": "TAXCOM-PROFESSIONAL-PRESENCE-20261203",
+    "comment": {
+      "userEnteredValue": {
+        "stringValue": "неправильная подача мероприяти , смотри методологию. "
+      }
+    },
+    "decision": {}
+  },
+  {
+    "sheet": "Калуга Астрал",
+    "row": 7,
+    "id": "ASTRAL-CSP-PERPETUAL-20261203",
+    "comment": {
+      "userEnteredValue": {
+        "stringValue": "Что это? где ты хочешь это разместить? Это тултип? Что это за бред про ячейки. В таком виде не публиковать!!"
+      }
+    },
+    "decision": {
+      "userEnteredValue": {
+        "stringValue": "Нужна доработка"
+      }
+    }
+  },
+  {
+    "sheet": "Калуга Астрал",
+    "row": 8,
+    "id": "ASTRAL-MCHD-BUNDLE-PROMO-20261203",
+    "comment": {
+      "userEnteredValue": {
+        "stringValue": "сократить текст согласно методологии. "
+      }
+    },
+    "decision": {
+      "userEnteredValue": {
+        "stringValue": "Нужна доработка"
+      }
+    }
+  },
+  {
+    "sheet": "Калуга Астрал",
+    "row": 10,
+    "id": "ASTRAL-NFC-FUNCTIONALITY-20261203",
+    "comment": {
+      "userEnteredValue": {
+        "stringValue": "что это такое? Это тултип ? какое место на странице сомтреть?"
+      }
+    },
+    "decision": {}
+  }
+]

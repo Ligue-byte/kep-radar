@@ -1,0 +1,410 @@
+[
+  {
+    "text": "",
+    "href": "https://e-trust.gosuslugi.ru/"
+  },
+  {
+    "text": "Скачать TSL",
+    "href": "https://e-trust.gosuslugi.ru/app/scc/portal/api/v1/portal/ca/getxml"
+  },
+  {
+    "text": "\n                  Проверка квалифицированной ЭП\n                ",
+    "href": "https://e-trust.gosuslugi.ru/check/sign"
+  },
+  {
+    "text": "\n                  Проверка УНЭП\n                ",
+    "href": "https://e-trust.gosuslugi.ru/check/sign-unep"
+  },
+  {
+    "text": "\n                  Проверка cертификата\n                ",
+    "href": "https://e-trust.gosuslugi.ru/check/cert"
+  },
+  {
+    "text": "\n                  Проверка МЧД\n                ",
+    "href": "https://e-trust.gosuslugi.ru/check-emchd/once"
+  },
+  {
+    "text": "\n                  Проверка МЧД и сертификата представителя\n                ",
+    "href": "https://e-trust.gosuslugi.ru/check-emchd/cert"
+  },
+  {
+    "text": "\n                  Проверка МЧД и ЭП представителя\n                ",
+    "href": "https://e-trust.gosuslugi.ru/check-emchd/sign"
+  },
+  {
+    "text": "Аккредитованные УЦ",
+    "href": "https://e-trust.gosuslugi.ru/registry/accreditation"
+  },
+  {
+    "text": "Головной УЦ",
+    "href": "https://e-trust.gosuslugi.ru/registry/main"
+  },
+  {
+    "text": "Сертификаты УФО",
+    "href": "https://e-trust.gosuslugi.ru/registry/cert"
+  },
+  {
+    "text": "Сертификаты, переданные АУЦ",
+    "href": "https://e-trust.gosuslugi.ru/registry/cert-auc"
+  },
+  {
+    "text": "http://astral.ru/",
+    "href": "http://astral.ru/"
+  },
+  {
+    "text": "67B9C3C524378EA2493F336A3F09811F3F6A7EA4",
+    "href": "https://e-trust.gosuslugi.ru/app/scc/portal/api/v1/portal/ca/download/67B9C3C524378EA2493F336A3F09811F3F6A7EA4"
+  },
+  {
+    "text": "http://www.dp-tender.keydisk.ru/cdp/12130/astral-12130-2018.crl",
+    "href": "http://www.dp-tender.keydisk.ru/cdp/12130/astral-12130-2018.crl"
+  },
+  {
+    "text": "http://www.dp.keydisk.ru/cdp/12130/astral-12130-2018.crl",
+    "href": "http://www.dp.keydisk.ru/cdp/12130/astral-12130-2018.crl"
+  },
+  {
+    "text": "1F239F5FAB34A143F695609982A7B4584B5D7D2A",
+    "href": "https://e-trust.gosuslugi.ru/app/scc/portal/api/v1/portal/ca/download/1F239F5FAB34A143F695609982A7B4584B5D7D2A"
+  },
+  {
+    "text": "http://www.dp-tender.keydisk.ru/cdp/cp/astral-cp-2017.crl",
+    "href": "http://www.dp-tender.keydisk.ru/cdp/cp/astral-cp-2017.crl"
+  },
+  {
+    "text": "http://www.dp.keydisk.ru/cdp/cp/astral-cp-2017.crl",
+    "href": "http://www.dp.keydisk.ru/cdp/cp/astral-cp-2017.crl"
+  },
+  {
+    "text": "D5C8A317E22DE8F6BD5CD139500529962E9D4175",
+    "href": "https://e-trust.gosuslugi.ru/app/scc/portal/api/v1/portal/ca/download/D5C8A317E22DE8F6BD5CD139500529962E9D4175"
+  },
+  {
+    "text": "http://www.dp-tender.keydisk.ru/cdp/12130/astral-12130-2020.crl",
+    "href": "http://www.dp-tender.keydisk.ru/cdp/12130/astral-12130-2020.crl"
+  },
+  {
+    "text": "http://www.dp.keydisk.ru/cdp/12130/astral-12130-2020.crl",
+    "href": "http://www.dp.keydisk.ru/cdp/12130/astral-12130-2020.crl"
+  },
+  {
+    "text": "9C6FECB48BF9BF2918AF4302056A8CEB818BA250",
+    "href": "https://e-trust.gosuslugi.ru/app/scc/portal/api/v1/portal/ca/download/9C6FECB48BF9BF2918AF4302056A8CEB818BA250"
+  },
+  {
+    "text": "http://www.dp-tender.keydisk.ru/cdp/12130/astral-12130-2019n.crl",
+    "href": "http://www.dp-tender.keydisk.ru/cdp/12130/astral-12130-2019n.crl"
+  },
+  {
+    "text": "http://www.dp.keydisk.ru/cdp/12130/astral-12130-2019n.crl",
+    "href": "http://www.dp.keydisk.ru/cdp/12130/astral-12130-2019n.crl"
+  },
+  {
+    "text": "8C631E4A93CBC45D33185D7190959DEB72EBB9B0",
+    "href": "https://e-trust.gosuslugi.ru/app/scc/portal/api/v1/portal/ca/download/8C631E4A93CBC45D33185D7190959DEB72EBB9B0"
+  },
+  {
+    "text": "http://www.dp.keydisk.ru/cdp/12130/astral-12130-2021.crl",
+    "href": "http://www.dp.keydisk.ru/cdp/12130/astral-12130-2021.crl"
+  },
+  {
+    "text": "http://www.dp-tender.keydisk.ru/cdp/12130/astral-12130-2021.crl",
+    "href": "http://www.dp-tender.keydisk.ru/cdp/12130/astral-12130-2021.crl"
+  },
+  {
+    "text": "9FEB14D2C780CA9AC12EA1310DF7B682FF1D5E69",
+    "href": "https://e-trust.gosuslugi.ru/app/scc/portal/api/v1/portal/ca/download/9FEB14D2C780CA9AC12EA1310DF7B682FF1D5E69"
+  },
+  {
+    "text": "http://www.dp.keydisk.ru/cdp/cp/astral-cp-2018.crl",
+    "href": "http://www.dp.keydisk.ru/cdp/cp/astral-cp-2018.crl"
+  },
+  {
+    "text": "http://www.dp-tender.keydisk.ru/cdp/cp/astral-cp-2018.crl",
+    "href": "http://www.dp-tender.keydisk.ru/cdp/cp/astral-cp-2018.crl"
+  },
+  {
+    "text": "DD79EDBA345A0C95A236A2F5714E140E1C14A9A6",
+    "href": "https://e-trust.gosuslugi.ru/app/scc/portal/api/v1/portal/ca/download/DD79EDBA345A0C95A236A2F5714E140E1C14A9A6"
+  },
+  {
+    "text": "http://www.dp-tender.keydisk.ru/cdp/cp/astral-cp-2019.crl",
+    "href": "http://www.dp-tender.keydisk.ru/cdp/cp/astral-cp-2019.crl"
+  },
+  {
+    "text": "http://www.dp.keydisk.ru/cdp/cp/astral-cp-2019.crl",
+    "href": "http://www.dp.keydisk.ru/cdp/cp/astral-cp-2019.crl"
+  },
+  {
+    "text": "0352EB33D7B67B37254AD56CA97EDFC4733C25D8",
+    "href": "https://e-trust.gosuslugi.ru/app/scc/portal/api/v1/portal/ca/download/0352EB33D7B67B37254AD56CA97EDFC4733C25D8"
+  },
+  {
+    "text": "http://www.dp.keydisk.ru/cdp/1154/astral-1154-2019-1.crl",
+    "href": "http://www.dp.keydisk.ru/cdp/1154/astral-1154-2019-1.crl"
+  },
+  {
+    "text": "http://www.dp-tender.keydisk.ru/cdp/1154/astral-1154-2019-1.crl",
+    "href": "http://www.dp-tender.keydisk.ru/cdp/1154/astral-1154-2019-1.crl"
+  },
+  {
+    "text": "AD8F6264C320B21899A0916C8CA73C8D8F4FFB19",
+    "href": "https://e-trust.gosuslugi.ru/app/scc/portal/api/v1/portal/ca/download/AD8F6264C320B21899A0916C8CA73C8D8F4FFB19"
+  },
+  {
+    "text": "http://www.dp.keydisk.ru/cdp/1154/astral-1154-2019n.crl",
+    "href": "http://www.dp.keydisk.ru/cdp/1154/astral-1154-2019n.crl"
+  },
+  {
+    "text": "http://www.dp-tender.keydisk.ru/cdp/1154/astral-1154-2019n.crl",
+    "href": "http://www.dp-tender.keydisk.ru/cdp/1154/astral-1154-2019n.crl"
+  },
+  {
+    "text": "462CB9329703867DF3FF882A038BD3C20E57C74F",
+    "href": "https://e-trust.gosuslugi.ru/app/scc/portal/api/v1/portal/ca/download/462CB9329703867DF3FF882A038BD3C20E57C74F"
+  },
+  {
+    "text": "http://www.dp.keydisk.ru/cdp/1154/astral-1154-2021.crl",
+    "href": "http://www.dp.keydisk.ru/cdp/1154/astral-1154-2021.crl"
+  },
+  {
+    "text": "http://www.dp-tender.keydisk.ru/cdp/1154/astral-1154-2021.crl",
+    "href": "http://www.dp-tender.keydisk.ru/cdp/1154/astral-1154-2021.crl"
+  },
+  {
+    "text": "CBE97184CDD60BC2C42CD13ABA6F278864027FBF",
+    "href": "https://e-trust.gosuslugi.ru/app/scc/portal/api/v1/portal/ca/download/CBE97184CDD60BC2C42CD13ABA6F278864027FBF"
+  },
+  {
+    "text": "http://www.dp-tender.keydisk.ru/cdp/1154/astral-1154-2020.crl",
+    "href": "http://www.dp-tender.keydisk.ru/cdp/1154/astral-1154-2020.crl"
+  },
+  {
+    "text": "http://www.dp.keydisk.ru/cdp/1154/astral-1154-2020.crl",
+    "href": "http://www.dp.keydisk.ru/cdp/1154/astral-1154-2020.crl"
+  },
+  {
+    "text": "012EEABCF4FB1F3C3A7941F6235C389F6DFD024A",
+    "href": "https://e-trust.gosuslugi.ru/app/scc/portal/api/v1/portal/ca/download/012EEABCF4FB1F3C3A7941F6235C389F6DFD024A"
+  },
+  {
+    "text": "http://www.dp-tender.keydisk.ru/cdp/833/astral-833-2018n.crl",
+    "href": "http://www.dp-tender.keydisk.ru/cdp/833/astral-833-2018n.crl"
+  },
+  {
+    "text": "http://www.dp.keydisk.ru/cdp/833/astral-833-2018n.crl",
+    "href": "http://www.dp.keydisk.ru/cdp/833/astral-833-2018n.crl"
+  },
+  {
+    "text": "979D7C5BB56EC1CF66C929523191EBED200DB20E",
+    "href": "https://e-trust.gosuslugi.ru/app/scc/portal/api/v1/portal/ca/download/979D7C5BB56EC1CF66C929523191EBED200DB20E"
+  },
+  {
+    "text": "http://www.dp.keydisk.ru/cdp/12130/astral-12130-2019.crl",
+    "href": "http://www.dp.keydisk.ru/cdp/12130/astral-12130-2019.crl"
+  },
+  {
+    "text": "http://www.dp-tender.keydisk.ru/cdp/12130/astral-12130-2019.crl",
+    "href": "http://www.dp-tender.keydisk.ru/cdp/12130/astral-12130-2019.crl"
+  },
+  {
+    "text": "2509CAF90D37F5FC64DAE650CAA9B6E223907964",
+    "href": "https://e-trust.gosuslugi.ru/app/scc/portal/api/v1/portal/ca/download/2509CAF90D37F5FC64DAE650CAA9B6E223907964"
+  },
+  {
+    "text": "http://www.dp.keydisk.ru/cdp/833/astral-833-2021.crl",
+    "href": "http://www.dp.keydisk.ru/cdp/833/astral-833-2021.crl"
+  },
+  {
+    "text": "http://www.dp-tender.keydisk.ru/cdp/833/astral-833-2021.crl",
+    "href": "http://www.dp-tender.keydisk.ru/cdp/833/astral-833-2021.crl"
+  },
+  {
+    "text": "E84FD1D705D155D0E99233B17EA33075695D0D9C",
+    "href": "https://e-trust.gosuslugi.ru/app/scc/portal/api/v1/portal/ca/download/E84FD1D705D155D0E99233B17EA33075695D0D9C"
+  },
+  {
+    "text": "http://www.dp-tender.keydisk.ru/cdp/833/astral-833-2019n.crl",
+    "href": "http://www.dp-tender.keydisk.ru/cdp/833/astral-833-2019n.crl"
+  },
+  {
+    "text": "http://www.dp.keydisk.ru/cdp/833/astral-833-2019n.crl",
+    "href": "http://www.dp.keydisk.ru/cdp/833/astral-833-2019n.crl"
+  },
+  {
+    "text": "677034CB53AE046927764C71E1946DFB3CAD757E",
+    "href": "https://e-trust.gosuslugi.ru/app/scc/portal/api/v1/portal/ca/download/677034CB53AE046927764C71E1946DFB3CAD757E"
+  },
+  {
+    "text": "http://www.dp-tender.keydisk.ru/cdp/cp/astral-cp-2023.crl",
+    "href": "http://www.dp-tender.keydisk.ru/cdp/cp/astral-cp-2023.crl"
+  },
+  {
+    "text": "http://www.dp.keydisk.ru/cdp/cp/astral-cp-2023.crl",
+    "href": "http://www.dp.keydisk.ru/cdp/cp/astral-cp-2023.crl"
+  },
+  {
+    "text": "39745F7B1B179D2CDCDF424AF93E88A0F7CB3CA9",
+    "href": "https://e-trust.gosuslugi.ru/app/scc/portal/api/v1/portal/ca/download/39745F7B1B179D2CDCDF424AF93E88A0F7CB3CA9"
+  },
+  {
+    "text": "http://www.dp.keydisk.ru/cdp/cp/astral-cp-2026.crl",
+    "href": "http://www.dp.keydisk.ru/cdp/cp/astral-cp-2026.crl"
+  },
+  {
+    "text": "http://www.dp-tender.keydisk.ru/cdp/cp/astral-cp-2026.crl",
+    "href": "http://www.dp-tender.keydisk.ru/cdp/cp/astral-cp-2026.crl"
+  },
+  {
+    "text": "50013E685B5E3886FAFD9CE07BE17DF57F1137D2",
+    "href": "https://e-trust.gosuslugi.ru/app/scc/portal/api/v1/portal/ca/download/50013E685B5E3886FAFD9CE07BE17DF57F1137D2"
+  },
+  {
+    "text": "http://www.dp-tender.keydisk.ru/cdp/cp/astral-cp-2019n.crl",
+    "href": "http://www.dp-tender.keydisk.ru/cdp/cp/astral-cp-2019n.crl"
+  },
+  {
+    "text": "http://www.dp.keydisk.ru/cdp/cp/astral-cp-2019n.crl",
+    "href": "http://www.dp.keydisk.ru/cdp/cp/astral-cp-2019n.crl"
+  },
+  {
+    "text": "66D49CFAB1AE0C215DF704385EEDAAAAEDBB6D26",
+    "href": "https://e-trust.gosuslugi.ru/app/scc/portal/api/v1/portal/ca/download/66D49CFAB1AE0C215DF704385EEDAAAAEDBB6D26"
+  },
+  {
+    "text": "http://www.dp-tender.keydisk.ru/cdp/cp/astral-cp-2024.crl",
+    "href": "http://www.dp-tender.keydisk.ru/cdp/cp/astral-cp-2024.crl"
+  },
+  {
+    "text": "http://www.dp.keydisk.ru/cdp/cp/astral-cp-2024.crl",
+    "href": "http://www.dp.keydisk.ru/cdp/cp/astral-cp-2024.crl"
+  },
+  {
+    "text": "38DA9E51A9A49B17CE3C7463054310A5FF438957",
+    "href": "https://e-trust.gosuslugi.ru/app/scc/portal/api/v1/portal/ca/download/38DA9E51A9A49B17CE3C7463054310A5FF438957"
+  },
+  {
+    "text": "http://www.dp-tender.keydisk.ru/cdp/cp/astral-cp-2022.crl",
+    "href": "http://www.dp-tender.keydisk.ru/cdp/cp/astral-cp-2022.crl"
+  },
+  {
+    "text": "http://www.dp.keydisk.ru/cdp/cp/astral-cp-2022.crl",
+    "href": "http://www.dp.keydisk.ru/cdp/cp/astral-cp-2022.crl"
+  },
+  {
+    "text": "CF721C710FACC4C8F9519800A4623378034A8343",
+    "href": "https://e-trust.gosuslugi.ru/app/scc/portal/api/v1/portal/ca/download/CF721C710FACC4C8F9519800A4623378034A8343"
+  },
+  {
+    "text": "http://www.dp-tender.keydisk.ru/cdp/cp/astral-cp-2020.crl",
+    "href": "http://www.dp-tender.keydisk.ru/cdp/cp/astral-cp-2020.crl"
+  },
+  {
+    "text": "http://www.dp.keydisk.ru/cdp/cp/astral-cp-2020.crl",
+    "href": "http://www.dp.keydisk.ru/cdp/cp/astral-cp-2020.crl"
+  },
+  {
+    "text": "42D968FC97460C9F9B3561B18F3D6C3B4E21C6FF",
+    "href": "https://e-trust.gosuslugi.ru/app/scc/portal/api/v1/portal/ca/download/42D968FC97460C9F9B3561B18F3D6C3B4E21C6FF"
+  },
+  {
+    "text": "http://www.dp.keydisk.ru/cdp/cp/astral-cp-2018n.crl",
+    "href": "http://www.dp.keydisk.ru/cdp/cp/astral-cp-2018n.crl"
+  },
+  {
+    "text": "http://www.dp-tender.keydisk.ru/cdp/cp/astral-cp-2018n.crl",
+    "href": "http://www.dp-tender.keydisk.ru/cdp/cp/astral-cp-2018n.crl"
+  },
+  {
+    "text": "4BD034C214B25746746FA478965BB8BCA9BE93F0",
+    "href": "https://e-trust.gosuslugi.ru/app/scc/portal/api/v1/portal/ca/download/4BD034C214B25746746FA478965BB8BCA9BE93F0"
+  },
+  {
+    "text": "http://www.dp.keydisk.ru/cdp/12130/astral-12130-2018n.crl",
+    "href": "http://www.dp.keydisk.ru/cdp/12130/astral-12130-2018n.crl"
+  },
+  {
+    "text": "http://www.dp-tender.keydisk.ru/cdp/12130/astral-12130-2018n.crl",
+    "href": "http://www.dp-tender.keydisk.ru/cdp/12130/astral-12130-2018n.crl"
+  },
+  {
+    "text": "Проверка ЭП",
+    "href": "https://e-trust.gosuslugi.ru/check"
+  },
+  {
+    "text": "Проверка квалифицированной ЭП",
+    "href": "https://e-trust.gosuslugi.ru/check/sign"
+  },
+  {
+    "text": "Проверка УНЭП",
+    "href": "https://e-trust.gosuslugi.ru/check/sign-unep"
+  },
+  {
+    "text": "Проверка cертификата",
+    "href": "https://e-trust.gosuslugi.ru/check/cert"
+  },
+  {
+    "text": "Проверка МЧД",
+    "href": "https://e-trust.gosuslugi.ru/check-emchd"
+  },
+  {
+    "text": "Проверка МЧД",
+    "href": "https://e-trust.gosuslugi.ru/check-emchd/once"
+  },
+  {
+    "text": "Проверка МЧД и сертификата представителя",
+    "href": "https://e-trust.gosuslugi.ru/check-emchd/cert"
+  },
+  {
+    "text": "Проверка МЧД и ЭП представителя",
+    "href": "https://e-trust.gosuslugi.ru/check-emchd/sign"
+  },
+  {
+    "text": "Реестры",
+    "href": "https://e-trust.gosuslugi.ru/registry"
+  },
+  {
+    "text": "Аккредитованные УЦ",
+    "href": "https://e-trust.gosuslugi.ru/registry/accreditation"
+  },
+  {
+    "text": "Головной УЦ",
+    "href": "https://e-trust.gosuslugi.ru/registry/main"
+  },
+  {
+    "text": "Сертификаты УФО",
+    "href": "https://e-trust.gosuslugi.ru/registry/cert"
+  },
+  {
+    "text": "Сертификаты, переданные АУЦ",
+    "href": "https://e-trust.gosuslugi.ru/registry/cert-auc"
+  },
+  {
+    "text": "Мониторинг АУЦ",
+    "href": "https://e-trust.gosuslugi.ru/monitoring"
+  },
+  {
+    "text": "Минцифры России",
+    "href": "https://digital.gov.ru/"
+  },
+  {
+    "text": "+7 (495) 771 8000",
+    "href": "tel:+7(495)7718000"
+  },
+  {
+    "text": "office@digital.gov.ru",
+    "href": "mailto:office@digital.gov.ru"
+  },
+  {
+    "text": "digital.gov.ru/ru/appeals/license/",
+    "href": "https://digital.gov.ru/ru/appeals/license/"
+  },
+  {
+    "text": "8 (800) 200 2139",
+    "href": "tel:8(800)2002139"
+  },
+  {
+    "text": "sd@sc.digital.gov.ru",
+    "href": "mailto:sd@sc.digital.gov.ru"
+  }
+]

@@ -1,0 +1,426 @@
+[
+  {
+    "page": "Market",
+    "sheetId": 2026120801,
+    "row": 7,
+    "sourceRow": 6,
+    "item": 11,
+    "id": "MA-20261202-TREASURY-FEE"
+  },
+  {
+    "page": "Market",
+    "sheetId": 2026120801,
+    "row": 8,
+    "sourceRow": 7,
+    "item": 15,
+    "id": "MA-20261202-SIGNALS-SELECTION-PLACE-RPN-MCHD-REPRESENTATIVES-2026"
+  },
+  {
+    "page": "Market",
+    "sheetId": 2026120801,
+    "row": 9,
+    "sourceRow": 8,
+    "item": 3,
+    "id": "MA-20261202-CONCLUSION-2-TBANK-EVENT"
+  },
+  {
+    "page": "Market",
+    "sheetId": 2026120801,
+    "row": 10,
+    "sourceRow": 9,
+    "item": "48",
+    "id": "MA-20261207-GOSKEY-MARKET-SIGNAL"
+  },
+  {
+    "page": "Market",
+    "sheetId": 2026120801,
+    "row": 11,
+    "sourceRow": 10,
+    "item": 10,
+    "id": "MA-20261202-MCHD-DRAFT"
+  },
+  {
+    "page": "Market",
+    "sheetId": 2026120801,
+    "row": 12,
+    "sourceRow": 11,
+    "item": 12,
+    "id": "MA-20261202-SIGNALS-SELECTION"
+  },
+  {
+    "page": "Market",
+    "sheetId": 2026120801,
+    "row": 13,
+    "sourceRow": 12,
+    "item": 6,
+    "id": "MA-20261202-EPD"
+  },
+  {
+    "page": "Market",
+    "sheetId": 2026120801,
+    "row": 14,
+    "sourceRow": 13,
+    "item": 13,
+    "id": "MA-20261202-SIGNALS-SELECTION-PLACE-SFR-KEY-USAGE"
+  },
+  {
+    "page": "Market",
+    "sheetId": 2026120801,
+    "row": 15,
+    "sourceRow": 14,
+    "item": 14,
+    "id": "MA-20261202-SIGNALS-SELECTION-PLACE-MCHD-UNIFIED-2027"
+  },
+  {
+    "page": "Market",
+    "sheetId": 2026120801,
+    "row": 16,
+    "sourceRow": 15,
+    "item": 9,
+    "id": "MA-20261202-PASSPORT"
+  },
+  {
+    "page": "Market",
+    "sheetId": 2026120801,
+    "row": 18,
+    "sourceRow": 16,
+    "item": 1,
+    "id": "MA-20261202-CONCLUSION-1"
+  },
+  {
+    "page": "Market",
+    "sheetId": 2026120801,
+    "row": 19,
+    "sourceRow": 17,
+    "item": 2,
+    "id": "MA-20261202-CONCLUSION-2"
+  },
+  {
+    "page": "Market",
+    "sheetId": 2026120801,
+    "row": 20,
+    "sourceRow": 18,
+    "item": 4,
+    "id": "MA-20261202-CONCLUSION-3"
+  },
+  {
+    "page": "Market",
+    "sheetId": 2026120801,
+    "row": 21,
+    "sourceRow": 19,
+    "item": 5,
+    "id": "MA-20261202-CONCLUSION-4"
+  },
+  {
+    "page": "Market",
+    "sheetId": 2026120801,
+    "row": 23,
+    "sourceRow": 20,
+    "item": 16,
+    "id": "MA-20261203-NPD-OCT"
+  },
+  {
+    "page": "Market",
+    "sheetId": 2026120801,
+    "row": 24,
+    "sourceRow": 21,
+    "item": "46",
+    "id": "MA-20261207-DEMOGRAPHY-CONCLUSION"
+  },
+  {
+    "page": "Market",
+    "sheetId": 2026120801,
+    "row": 26,
+    "sourceRow": 22,
+    "item": "47",
+    "id": "MA-20261207-IIT-FULL-NAME"
+  },
+  {
+    "page": "Market",
+    "sheetId": 2026120801,
+    "row": 28,
+    "sourceRow": 23,
+    "item": 7,
+    "id": "MA-20261202-SOURCES"
+  },
+  {
+    "page": "Market",
+    "sheetId": 2026120801,
+    "row": 29,
+    "sourceRow": 24,
+    "item": 8,
+    "id": "MA-20261202-SOURCES-MCHD-SOURCE"
+  },
+  {
+    "page": "Контур",
+    "sheetId": 2026120802,
+    "row": 10,
+    "sourceRow": 28,
+    "item": 20,
+    "id": "KONTUR-20261203-CATALOG-1-TARIFF-2"
+  },
+  {
+    "page": "Контур",
+    "sheetId": 2026120802,
+    "row": 11,
+    "sourceRow": 27,
+    "item": 19,
+    "id": "KONTUR-20261203-CATALOG-1-TARIFF-1"
+  },
+  {
+    "page": "Контур",
+    "sheetId": 2026120802,
+    "row": 12,
+    "sourceRow": 29,
+    "item": 21,
+    "id": "KONTUR-20261203-CATALOG-1-TARIFF-3"
+  },
+  {
+    "page": "Контур",
+    "sheetId": 2026120802,
+    "row": 13,
+    "sourceRow": 30,
+    "item": 22,
+    "id": "KONTUR-20261203-CATALOG-1-TARIFF-4"
+  },
+  {
+    "page": "Контур",
+    "sheetId": 2026120802,
+    "row": 14,
+    "sourceRow": 31,
+    "item": 23,
+    "id": "KONTUR-20261203-CATALOG-1-TARIFF-5"
+  },
+  {
+    "page": "Контур",
+    "sheetId": 2026120802,
+    "row": 15,
+    "sourceRow": 34,
+    "item": 26,
+    "id": "KONTUR-20261203-CATALOG-2-TARIFF-3"
+  },
+  {
+    "page": "Контур",
+    "sheetId": 2026120802,
+    "row": 16,
+    "sourceRow": 33,
+    "item": 25,
+    "id": "KONTUR-20261203-CATALOG-2-TARIFF-2"
+  },
+  {
+    "page": "Контур",
+    "sheetId": 2026120802,
+    "row": 17,
+    "sourceRow": 32,
+    "item": 24,
+    "id": "KONTUR-20261203-CATALOG-2-TARIFF-1"
+  },
+  {
+    "page": "Контур",
+    "sheetId": 2026120802,
+    "row": 18,
+    "sourceRow": 35,
+    "item": 27,
+    "id": "KONTUR-20261203-CATALOG-2-TARIFF-4"
+  },
+  {
+    "page": "Контур",
+    "sheetId": 2026120802,
+    "row": 19,
+    "sourceRow": 36,
+    "item": 28,
+    "id": "KONTUR-20261203-CATALOG-2-TARIFF-5"
+  },
+  {
+    "page": "Контур",
+    "sheetId": 2026120802,
+    "row": 20,
+    "sourceRow": 37,
+    "item": 29,
+    "id": "KONTUR-20261203-CATALOG-3-TARIFF-1"
+  },
+  {
+    "page": "Контур",
+    "sheetId": 2026120802,
+    "row": 21,
+    "sourceRow": 38,
+    "item": 30,
+    "id": "KONTUR-20261203-CATALOG-3-TARIFF-2"
+  },
+  {
+    "page": "Контур",
+    "sheetId": 2026120802,
+    "row": 23,
+    "sourceRow": 39,
+    "item": 31,
+    "id": "KONTUR-20261203-MCHD-TERM"
+  },
+  {
+    "page": "Контур",
+    "sheetId": 2026120802,
+    "row": 24,
+    "sourceRow": null,
+    "item": 49,
+    "id": "KONTUR-ESMART-DISTINCTION-20261208"
+  },
+  {
+    "page": "Контур",
+    "sheetId": 2026120802,
+    "row": 26,
+    "sourceRow": null,
+    "item": 50,
+    "id": "KONTUR-PRODUCT-GRID-20261208"
+  },
+  {
+    "page": "Контур",
+    "sheetId": 2026120802,
+    "row": 28,
+    "sourceRow": null,
+    "item": 51,
+    "id": "KONTUR-ADDONS-DISCLOSURE-20261208"
+  },
+  {
+    "page": "Контур",
+    "sheetId": 2026120802,
+    "row": 30,
+    "sourceRow": 25,
+    "item": 17,
+    "id": "KONTUR-20261203-PROMO-REPLACE"
+  },
+  {
+    "page": "Контур",
+    "sheetId": 2026120802,
+    "row": 31,
+    "sourceRow": 26,
+    "item": 18,
+    "id": "KONTUR-20261203-KEP-MCHD-TOOLTIP"
+  },
+  {
+    "page": "Основание",
+    "sheetId": 2026120803,
+    "row": 7,
+    "sourceRow": 43,
+    "item": 35,
+    "id": "OSN-ACCREDITATION-8PR"
+  },
+  {
+    "page": "Основание",
+    "sheetId": 2026120803,
+    "row": 9,
+    "sourceRow": 41,
+    "item": 33,
+    "id": "OSN-EXPERT-9280"
+  },
+  {
+    "page": "Основание",
+    "sheetId": 2026120803,
+    "row": 10,
+    "sourceRow": 42,
+    "item": 34,
+    "id": "OSN-EGAIS-4850"
+  },
+  {
+    "page": "Основание",
+    "sheetId": 2026120803,
+    "row": 11,
+    "sourceRow": 45,
+    "item": 37,
+    "id": "OSN-PRICE-ANALYSIS"
+  },
+  {
+    "page": "Основание",
+    "sheetId": 2026120803,
+    "row": 13,
+    "sourceRow": 44,
+    "item": 36,
+    "id": "OSN-PARTNER-AUTORENEWAL"
+  },
+  {
+    "page": "Тензор — Saby",
+    "sheetId": 2026120804,
+    "row": 7,
+    "sourceRow": 46,
+    "item": 38,
+    "id": "MA-20261202-SABY-GOSKEY"
+  },
+  {
+    "page": "Такском",
+    "sheetId": 2026120805,
+    "row": 7,
+    "sourceRow": 47,
+    "item": 39,
+    "id": "TAXCOM-ALFA-PROMO-20261203"
+  },
+  {
+    "page": "Такском",
+    "sheetId": 2026120805,
+    "row": 9,
+    "sourceRow": 48,
+    "item": 40,
+    "id": "TAXCOM-PROFESSIONAL-PRESENCE-20261203"
+  },
+  {
+    "page": "Калуга Астрал",
+    "sheetId": 2026120806,
+    "row": 7,
+    "sourceRow": 52,
+    "item": 44,
+    "id": "ASTRAL-CSP-PERPETUAL-20261203"
+  },
+  {
+    "page": "Калуга Астрал",
+    "sheetId": 2026120806,
+    "row": 8,
+    "sourceRow": 53,
+    "item": 45,
+    "id": "ASTRAL-MCHD-BUNDLE-PROMO-20261203"
+  },
+  {
+    "page": "Калуга Астрал",
+    "sheetId": 2026120806,
+    "row": 10,
+    "sourceRow": 49,
+    "item": 41,
+    "id": "ASTRAL-NFC-FUNCTIONALITY-20261203"
+  },
+  {
+    "page": "Сравнение УЦ",
+    "sheetId": 2026120807,
+    "row": 7,
+    "sourceRow": 40,
+    "item": 32,
+    "id": "KONTUR-20261203-MCHD-TERM-COMPARISON-TERM"
+  },
+  {
+    "page": "Сравнение УЦ",
+    "sheetId": 2026120807,
+    "row": 9,
+    "sourceRow": 50,
+    "item": 42,
+    "id": "ASTRAL-NFC-FUNCTIONALITY-20261203-NFC-COMPARISON"
+  },
+  {
+    "page": "Сравнение УЦ",
+    "sheetId": 2026120807,
+    "row": 10,
+    "sourceRow": 51,
+    "item": 43,
+    "id": "ASTRAL-NFC-FUNCTIONALITY-20261203-TOKENLESS-COMPARISON"
+  },
+  {
+    "page": "Контур",
+    "sheetId": 2026120802,
+    "row": 7,
+    "item": 52,
+    "id": "KONTUR-CATEGORIES-NOV2026-20261208",
+    "sourceRow": null
+  },
+  {
+    "page": "Контур",
+    "sheetId": 2026120802,
+    "row": 25,
+    "item": 53,
+    "id": "KONTUR-ESMART-TARIFF-DIFFERENCES-20261208",
+    "sourceRow": null
+  }
+]

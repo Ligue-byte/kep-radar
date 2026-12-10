@@ -1,0 +1,135 @@
+[
+  {
+    "id": "taxcom_centr",
+    "url": "https://taxcom.ru/centr/",
+    "checkedAt": "2026-12-03",
+    "retrievedAt": "2026-12-03T08:51:29.521262+00:00",
+    "error": "<urlopen error Tunnel connection failed: 403 Forbidden>"
+  },
+  {
+    "id": "taxcom_price77",
+    "url": "https://taxcom.ru/upload/price/price_77.pdf",
+    "checkedAt": "2026-12-03",
+    "retrievedAt": "2026-12-03T08:51:29.618644+00:00",
+    "error": "<urlopen error Tunnel connection failed: 403 Forbidden>"
+  },
+  {
+    "id": "taxcom_priceall",
+    "url": "https://taxcom.ru/upload/price/price_all.pdf",
+    "checkedAt": "2026-12-03",
+    "retrievedAt": "2026-12-03T08:51:29.658511+00:00",
+    "error": "<urlopen error Tunnel connection failed: 403 Forbidden>"
+  },
+  {
+    "id": "taxcom_news",
+    "url": "https://taxcom.ru/baza-znaniy/elektronnaya-podpis/novosti/",
+    "checkedAt": "2026-12-03",
+    "retrievedAt": "2026-12-03T08:51:29.678332+00:00",
+    "error": "<urlopen error Tunnel connection failed: 403 Forbidden>"
+  },
+  {
+    "id": "taxcom_epdnews",
+    "url": "https://taxcom.ru/baza-znaniy/perevozochnye-dokumenty/novosti/",
+    "checkedAt": "2026-12-03",
+    "retrievedAt": "2026-12-03T08:51:29.708355+00:00",
+    "error": "<urlopen error Tunnel connection failed: 403 Forbidden>"
+  },
+  {
+    "id": "taxcom_promo",
+    "url": "https://taxcom.ru/about/promo/",
+    "checkedAt": "2026-12-03",
+    "retrievedAt": "2026-12-03T08:51:29.748618+00:00",
+    "error": "<urlopen error Tunnel connection failed: 403 Forbidden>"
+  },
+  {
+    "id": "taxcom_licenses",
+    "url": "https://taxcom.ru/about/lic/",
+    "checkedAt": "2026-12-03",
+    "retrievedAt": "2026-12-03T08:51:29.788417+00:00",
+    "error": "<urlopen error Tunnel connection failed: 403 Forbidden>"
+  },
+  {
+    "id": "taxcom_partners",
+    "url": "https://taxcom.ru/about/partners/",
+    "checkedAt": "2026-12-03",
+    "retrievedAt": "2026-12-03T08:51:29.808875+00:00",
+    "error": "<urlopen error Tunnel connection failed: 403 Forbidden>"
+  },
+  {
+    "id": "astral_signature",
+    "url": "https://astral.ru/products/astral-et/",
+    "checkedAt": "2026-12-03",
+    "retrievedAt": "2026-12-03T08:51:29.828456+00:00",
+    "error": "<urlopen error Tunnel connection failed: 403 Forbidden>"
+  },
+  {
+    "id": "astral_fns",
+    "url": "https://astral.ru/products/kep-v-fns/",
+    "checkedAt": "2026-12-03",
+    "retrievedAt": "2026-12-03T08:51:29.879731+00:00",
+    "error": "<urlopen error Tunnel connection failed: 403 Forbidden>"
+  },
+  {
+    "id": "astral_mchd",
+    "url": "https://astral.ru/products/astral-doverennost/",
+    "checkedAt": "2026-12-03",
+    "retrievedAt": "2026-12-03T08:51:29.898354+00:00",
+    "error": "<urlopen error Tunnel connection failed: 403 Forbidden>"
+  },
+  {
+    "id": "astral_kcr",
+    "url": "https://astral.ru/products/kcr/",
+    "checkedAt": "2026-12-03",
+    "retrievedAt": "2026-12-03T08:51:29.918671+00:00",
+    "error": "<urlopen error Tunnel connection failed: 403 Forbidden>"
+  },
+  {
+    "id": "astral_tokens",
+    "url": "https://astral.ru/products/rutoken-etsp-3-0/",
+    "checkedAt": "2026-12-03",
+    "retrievedAt": "2026-12-03T08:51:29.938306+00:00",
+    "error": "<urlopen error Tunnel connection failed: 403 Forbidden>"
+  },
+  {
+    "id": "astral_csp",
+    "url": "https://astral.ru/products/cryptopro/",
+    "checkedAt": "2026-12-03",
+    "retrievedAt": "2026-12-03T08:51:29.958212+00:00",
+    "error": "<urlopen error Tunnel connection failed: 403 Forbidden>"
+  },
+  {
+    "id": "astral_1cetp",
+    "url": "https://astral.ru/products/1c-etp/",
+    "checkedAt": "2026-12-03",
+    "retrievedAt": "2026-12-03T08:51:29.988170+00:00",
+    "error": "<urlopen error Tunnel connection failed: 403 Forbidden>"
+  },
+  {
+    "id": "astral_journal",
+    "url": "https://astral.ru/aj/",
+    "checkedAt": "2026-12-03",
+    "retrievedAt": "2026-12-03T08:51:30.031558+00:00",
+    "error": "<urlopen error Tunnel connection failed: 403 Forbidden>"
+  },
+  {
+    "id": "astral_platformnews",
+    "url": "https://platform.astral.ru/news",
+    "checkedAt": "2026-12-03",
+    "retrievedAt": "2026-12-03T08:51:30.048397+00:00",
+    "error": "<urlopen error Tunnel connection failed: 403 Forbidden>"
+  },
+  {
+    "id": "astral_api",
+    "url": "https://platform.astral.ru/service/signingDocuments",
+    "checkedAt": "2026-12-03",
+    "retrievedAt": "2026-12-03T08:51:30.098532+00:00",
+    "error": "<urlopen error Tunnel connection failed: 403 Forbidden>"
+  },
+  {
+    "id": "astral_api_mchd",
+    "url": "https://platform.astral.ru/service/dov",
+    "checkedAt": "2026-12-03",
+    "retrievedAt": "2026-12-03T08:51:30.118454+00:00",
+    "error": "<urlopen error Tunnel connection failed: 403 Forbidden>"
+  }
+]

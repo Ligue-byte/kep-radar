@@ -1,0 +1,12 @@
+{
+  "file": "datacompetitor_metrics_2026H1.xlsx",
+  "sha256": "812cc34ebeb4e6a3b87ce27a99002f20bfb10ba57cdd911bec5b7c4c430cdb48",
+  "sheet": "конкуренты",
+  "columns": {
+    "osnovanie": "M:N",
+    "tenzor": "O:P"
+  },
+  "rowsCompared": 62,
+  "differences": [],
+  "reader": "OOXML typed values: shared strings, boolean, string, numeric, blank; read-only stdlib"
+}

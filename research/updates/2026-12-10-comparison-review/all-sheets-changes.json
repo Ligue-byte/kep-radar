@@ -1,0 +1,457 @@
+[
+  {
+    "sheet": "Market",
+    "row": 7,
+    "item": 11,
+    "action": "presentation"
+  },
+  {
+    "sheet": "Market",
+    "row": 8,
+    "item": 15,
+    "action": "presentation"
+  },
+  {
+    "sheet": "Market",
+    "row": 8,
+    "item": 15,
+    "decision": "Согласовано",
+    "basis": "Прямое поручение 10.12: уже перенесённые правки пометить согласованными; остальное согласовано."
+  },
+  {
+    "sheet": "Market",
+    "row": 9,
+    "item": 3,
+    "action": "presentation"
+  },
+  {
+    "sheet": "Market",
+    "row": 9,
+    "item": 3,
+    "decision": "Согласовано",
+    "basis": "Прямое поручение 10.12: уже перенесённые правки пометить согласованными; остальное согласовано."
+  },
+  {
+    "sheet": "Market",
+    "row": 10,
+    "item": 48,
+    "action": "presentation"
+  },
+  {
+    "sheet": "Market",
+    "row": 10,
+    "item": 48,
+    "decision": "Согласовано",
+    "basis": "Прямое поручение 10.12: уже перенесённые правки пометить согласованными; остальное согласовано."
+  },
+  {
+    "sheet": "Market",
+    "row": 11,
+    "item": 10,
+    "action": "presentation"
+  },
+  {
+    "sheet": "Market",
+    "row": 11,
+    "item": 10,
+    "decision": "Согласовано",
+    "basis": "Прямое поручение 10.12: уже перенесённые правки пометить согласованными; остальное согласовано."
+  },
+  {
+    "sheet": "Market",
+    "row": 12,
+    "item": 12,
+    "action": "presentation"
+  },
+  {
+    "sheet": "Market",
+    "row": 12,
+    "item": 12,
+    "decision": "Согласовано",
+    "basis": "Прямое поручение 10.12: уже перенесённые правки пометить согласованными; остальное согласовано."
+  },
+  {
+    "sheet": "Market",
+    "row": 13,
+    "item": 6,
+    "action": "presentation"
+  },
+  {
+    "sheet": "Market",
+    "row": 14,
+    "item": 13,
+    "action": "presentation"
+  },
+  {
+    "sheet": "Market",
+    "row": 14,
+    "item": 13,
+    "decision": "Согласовано",
+    "basis": "Прямое поручение 10.12: уже перенесённые правки пометить согласованными; остальное согласовано."
+  },
+  {
+    "sheet": "Market",
+    "row": 15,
+    "item": 14,
+    "action": "presentation"
+  },
+  {
+    "sheet": "Market",
+    "row": 15,
+    "item": 14,
+    "decision": "Согласовано",
+    "basis": "Прямое поручение 10.12: уже перенесённые правки пометить согласованными; остальное согласовано."
+  },
+  {
+    "sheet": "Market",
+    "row": 16,
+    "item": 9,
+    "action": "presentation"
+  },
+  {
+    "sheet": "Market",
+    "row": 18,
+    "item": 1,
+    "action": "presentation"
+  },
+  {
+    "sheet": "Market",
+    "row": 19,
+    "item": 2,
+    "action": "presentation"
+  },
+  {
+    "sheet": "Market",
+    "row": 20,
+    "item": 4,
+    "action": "presentation"
+  },
+  {
+    "sheet": "Market",
+    "row": 21,
+    "item": 5,
+    "action": "presentation"
+  },
+  {
+    "sheet": "Market",
+    "row": 21,
+    "item": 5,
+    "decision": "Согласовано",
+    "basis": "Прямое поручение 10.12: уже перенесённые правки пометить согласованными; остальное согласовано."
+  },
+  {
+    "sheet": "Market",
+    "row": 23,
+    "item": 16,
+    "action": "presentation"
+  },
+  {
+    "sheet": "Market",
+    "row": 24,
+    "item": 46,
+    "action": "presentation"
+  },
+  {
+    "sheet": "Market",
+    "row": 24,
+    "item": 46,
+    "decision": "Согласовано",
+    "basis": "Прямое поручение 10.12: уже перенесённые правки пометить согласованными; остальное согласовано."
+  },
+  {
+    "sheet": "Market",
+    "row": 26,
+    "item": 47,
+    "action": "presentation"
+  },
+  {
+    "sheet": "Market",
+    "row": 26,
+    "item": 47,
+    "decision": "Согласовано",
+    "basis": "Прямое поручение 10.12: уже перенесённые правки пометить согласованными; остальное согласовано."
+  },
+  {
+    "sheet": "Market",
+    "row": 28,
+    "item": 7,
+    "action": "presentation"
+  },
+  {
+    "sheet": "Market",
+    "row": 29,
+    "item": 8,
+    "action": "presentation"
+  },
+  {
+    "sheet": "Контур",
+    "row": 7,
+    "item": 52,
+    "action": "presentation"
+  },
+  {
+    "sheet": "Контур",
+    "row": 7,
+    "item": 52,
+    "decision": "Согласовано",
+    "basis": "Прямое поручение 10.12: уже перенесённые правки пометить согласованными; остальное согласовано."
+  },
+  {
+    "sheet": "Контур",
+    "row": 10,
+    "item": 20,
+    "action": "presentation"
+  },
+  {
+    "sheet": "Контур",
+    "row": 11,
+    "item": 19,
+    "action": "presentation"
+  },
+  {
+    "sheet": "Контур",
+    "row": 12,
+    "item": 21,
+    "action": "presentation"
+  },
+  {
+    "sheet": "Контур",
+    "row": 13,
+    "item": 22,
+    "action": "presentation"
+  },
+  {
+    "sheet": "Контур",
+    "row": 14,
+    "item": 23,
+    "action": "presentation"
+  },
+  {
+    "sheet": "Контур",
+    "row": 15,
+    "item": 26,
+    "action": "presentation"
+  },
+  {
+    "sheet": "Контур",
+    "row": 16,
+    "item": 25,
+    "action": "presentation"
+  },
+  {
+    "sheet": "Контур",
+    "row": 17,
+    "item": 24,
+    "action": "presentation"
+  },
+  {
+    "sheet": "Контур",
+    "row": 18,
+    "item": 27,
+    "action": "presentation"
+  },
+  {
+    "sheet": "Контур",
+    "row": 19,
+    "item": 28,
+    "action": "presentation"
+  },
+  {
+    "sheet": "Контур",
+    "row": 20,
+    "item": 29,
+    "action": "presentation"
+  },
+  {
+    "sheet": "Контур",
+    "row": 21,
+    "item": 30,
+    "action": "presentation"
+  },
+  {
+    "sheet": "Контур",
+    "row": 22,
+    "item": 49,
+    "action": "presentation"
+  },
+  {
+    "sheet": "Контур",
+    "row": 22,
+    "item": 49,
+    "decision": "Согласовано",
+    "basis": "Прямое поручение 10.12: уже перенесённые правки пометить согласованными; остальное согласовано."
+  },
+  {
+    "sheet": "Контур",
+    "row": 23,
+    "item": 53,
+    "action": "presentation"
+  },
+  {
+    "sheet": "Контур",
+    "row": 23,
+    "item": 53,
+    "decision": "Согласовано",
+    "basis": "Прямое поручение 10.12: уже перенесённые правки пометить согласованными; остальное согласовано."
+  },
+  {
+    "sheet": "Контур",
+    "row": 25,
+    "item": 31,
+    "action": "presentation"
+  },
+  {
+    "sheet": "Контур",
+    "row": 26,
+    "item": 50,
+    "action": "presentation"
+  },
+  {
+    "sheet": "Контур",
+    "row": 26,
+    "item": 50,
+    "decision": "Согласовано",
+    "basis": "Прямое поручение 10.12: уже перенесённые правки пометить согласованными; остальное согласовано."
+  },
+  {
+    "sheet": "Контур",
+    "row": 28,
+    "item": 51,
+    "action": "presentation"
+  },
+  {
+    "sheet": "Контур",
+    "row": 30,
+    "item": 17,
+    "action": "presentation"
+  },
+  {
+    "sheet": "Контур",
+    "row": 31,
+    "item": 18,
+    "action": "presentation"
+  },
+  {
+    "sheet": "Основание",
+    "row": 7,
+    "item": 35,
+    "action": "presentation"
+  },
+  {
+    "sheet": "Основание",
+    "row": 9,
+    "item": 33,
+    "action": "presentation"
+  },
+  {
+    "sheet": "Основание",
+    "row": 10,
+    "item": 34,
+    "action": "presentation"
+  },
+  {
+    "sheet": "Основание",
+    "row": 11,
+    "item": 37,
+    "action": "presentation"
+  },
+  {
+    "sheet": "Основание",
+    "row": 13,
+    "item": 36,
+    "action": "presentation"
+  },
+  {
+    "sheet": "Тензор — Saby",
+    "row": 7,
+    "item": 56,
+    "action": "presentation"
+  },
+  {
+    "sheet": "Тензор — Saby",
+    "row": 9,
+    "item": 38,
+    "action": "presentation"
+  },
+  {
+    "sheet": "Тензор — Saby",
+    "row": 10,
+    "item": 55,
+    "action": "presentation"
+  },
+  {
+    "sheet": "Тензор — Saby",
+    "row": 12,
+    "item": 54,
+    "action": "presentation"
+  },
+  {
+    "sheet": "Такском",
+    "row": 7,
+    "item": 39,
+    "action": "presentation"
+  },
+  {
+    "sheet": "Такском",
+    "row": 9,
+    "item": 40,
+    "action": "presentation"
+  },
+  {
+    "sheet": "Калуга Астрал",
+    "row": 7,
+    "item": 57,
+    "action": "presentation"
+  },
+  {
+    "sheet": "Калуга Астрал",
+    "row": 7,
+    "item": 57,
+    "decision": "Не публиковать"
+  },
+  {
+    "sheet": "Калуга Астрал",
+    "row": 8,
+    "item": 58,
+    "action": "presentation"
+  },
+  {
+    "sheet": "Калуга Астрал",
+    "row": 8,
+    "item": 58,
+    "decision": "Согласовано",
+    "basis": "Прямое поручение 10.12: уже перенесённые правки пометить согласованными; остальное согласовано."
+  },
+  {
+    "sheet": "Калуга Астрал",
+    "row": 10,
+    "item": 44,
+    "action": "presentation"
+  },
+  {
+    "sheet": "Калуга Астрал",
+    "row": 11,
+    "item": 45,
+    "action": "presentation"
+  },
+  {
+    "sheet": "Калуга Астрал",
+    "row": 13,
+    "item": 41,
+    "action": "presentation"
+  },
+  {
+    "sheet": "Сравнение УЦ",
+    "row": 11,
+    "item": 42,
+    "decision": "Согласовано",
+    "basis": "Прямое поручение 10.12: уже перенесённые правки пометить согласованными; остальное согласовано."
+  },
+  {
+    "sheet": "Сравнение УЦ",
+    "row": 15,
+    "item": 62,
+    "decision": "Согласовано",
+    "basis": "Прямое поручение 10.12: уже перенесённые правки пометить согласованными; остальное согласовано."
+  }
+]

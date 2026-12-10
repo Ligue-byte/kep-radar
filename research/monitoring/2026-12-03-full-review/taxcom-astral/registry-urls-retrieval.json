@@ -1,0 +1,47 @@
+[
+  {
+    "id": "registry_taxcom_requisites",
+    "url": "https://taxcom.ru/about/rekvizity/",
+    "checkedAt": "2026-12-03",
+    "retrievedAt": "2026-12-03T13:34:01.016Z",
+    "status": 200,
+    "finalUrl": "https://taxcom.ru/about/rekvizity/",
+    "sha256": "262f22fad1a96941e741fb98d997735b6a8b101c6e8660735ee1642c4b2cebe2"
+  },
+  {
+    "id": "registry_astral_requisites",
+    "url": "https://is.astral.ru/company/requisites/",
+    "checkedAt": "2026-12-03",
+    "retrievedAt": "2026-12-03T13:34:02.557Z",
+    "status": 200,
+    "finalUrl": "https://is.astral.ru/company/requisites/",
+    "sha256": "b6c9c5e1a243336b9a29afa856966c17af2d08d39b0449751ab1983169b86ece"
+  },
+  {
+    "id": "registry_fns_trusted",
+    "url": "https://www.nalog.gov.ru/rn77/related_activities/ucfns/dlucfns/",
+    "checkedAt": "2026-12-03",
+    "retrievedAt": "2026-12-03T13:34:04.284Z",
+    "status": 200,
+    "finalUrl": "https://www.nalog.gov.ru/rn77/related_activities/ucfns/dlucfns/",
+    "sha256": "a13033185bc10c45d14946d99d4720f27006dbea306d42bbf2cece66a6516acc"
+  },
+  {
+    "id": "registry_taxcom_accreditation",
+    "url": "https://e-trust.gosuslugi.ru/registry/accreditation/1027700071530",
+    "checkedAt": "2026-12-03",
+    "retrievedAt": "2026-12-03T13:34:09.840Z",
+    "status": 200,
+    "finalUrl": "https://e-trust.gosuslugi.ru/registry/accreditation/1027700071530",
+    "sha256": "f362cadc90efcd51ae026dd163e2a369dd26171d8581fcb83a48026b7428005b"
+  },
+  {
+    "id": "registry_astral_accreditation",
+    "url": "https://e-trust.gosuslugi.ru/registry/accreditation/1024001434049",
+    "checkedAt": "2026-12-03",
+    "retrievedAt": "2026-12-03T13:34:11.663Z",
+    "status": 200,
+    "finalUrl": "https://e-trust.gosuslugi.ru/registry/accreditation/1024001434049",
+    "sha256": "15cd68ce2d06f78c8396f4a98be3df32ce64db9fd816efcab7132633458ee390"
+  }
+]

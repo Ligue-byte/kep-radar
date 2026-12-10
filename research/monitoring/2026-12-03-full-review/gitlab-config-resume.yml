@@ -1,0 +1,12 @@
+image: docker-proxy.kontur.host/node:22.18.0
+create-pages:
+  pages:
+    publish: public
+  script:
+    - npm install
+    - npm run build:pages
+    - cp release.json dist/release.json
+    - node scripts/check-approved-release.mjs
+    - mkdir -p public
+    - cp -r dist/. public/
+  when: manual

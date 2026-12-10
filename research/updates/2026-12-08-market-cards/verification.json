@@ -1,0 +1,11 @@
+{
+  "signals": 5,
+  "conclusions": 4,
+  "blocksGrouped": true,
+  "exactTextMatch": true,
+  "anchorsVerified": true,
+  "fullMarketCopyExact": true,
+  "protectedFilesUnchanged": 222,
+  "publication": false,
+  "browserVisualCheck": "Not attempted: local file protocol is blocked by browser policy; checked generated HTML structure and exact content."
+}

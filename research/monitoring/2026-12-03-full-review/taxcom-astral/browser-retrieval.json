@@ -1,0 +1,171 @@
+[
+  {
+    "id": "taxcom_centr",
+    "url": "https://taxcom.ru/centr/",
+    "checkedAt": "2026-12-03",
+    "retrievedAt": "2026-12-03T08:52:42.167Z",
+    "status": 200,
+    "finalUrl": "https://taxcom.ru/ekaterinburg/centr/",
+    "sha256": "c7568b9773b2d117375c9248935baf95cadafbda7f96c5ec10986616b675b024"
+  },
+  {
+    "id": "taxcom_price77",
+    "url": "https://taxcom.ru/upload/price/price_77.pdf",
+    "checkedAt": "2026-12-03",
+    "retrievedAt": "2026-12-03T08:52:43.987Z",
+    "status": 200,
+    "sha256": "0cec4ecdfe8ab1043a99a79db896533f7ab9a45d3aa42a5f5b6faeb1a37a72c7"
+  },
+  {
+    "id": "taxcom_priceall",
+    "url": "https://taxcom.ru/upload/price/price_all.pdf",
+    "checkedAt": "2026-12-03",
+    "retrievedAt": "2026-12-03T08:52:44.443Z",
+    "status": 200,
+    "sha256": "5dab52c611a056893935cc5127e82f687a4288afa676106db5244d6c9909bd3a"
+  },
+  {
+    "id": "taxcom_news",
+    "url": "https://taxcom.ru/baza-znaniy/elektronnaya-podpis/novosti/",
+    "checkedAt": "2026-12-03",
+    "retrievedAt": "2026-12-03T08:52:44.739Z",
+    "status": 200,
+    "finalUrl": "https://taxcom.ru/baza-znaniy/elektronnaya-podpis/novosti/",
+    "sha256": "49b8b98cd8d29896021102b7d4eab0f133052cd026812726c868317a32dc3674"
+  },
+  {
+    "id": "taxcom_epdnews",
+    "url": "https://taxcom.ru/baza-znaniy/perevozochnye-dokumenty/novosti/",
+    "checkedAt": "2026-12-03",
+    "retrievedAt": "2026-12-03T08:52:46.072Z",
+    "status": 200,
+    "finalUrl": "https://taxcom.ru/baza-znaniy/perevozochnye-dokumenty/novosti/",
+    "sha256": "d5d2e5098fe00419c60cf8939dc9aaea1a649d6b2da635ed8b8dcaa7b3377b1c"
+  },
+  {
+    "id": "taxcom_promo",
+    "url": "https://taxcom.ru/about/promo/",
+    "checkedAt": "2026-12-03",
+    "retrievedAt": "2026-12-03T08:52:47.459Z",
+    "status": 200,
+    "finalUrl": "https://taxcom.ru/about/promo/",
+    "sha256": "7575caa9d22eb40a2445ef328785b8e191586c48a54fe5828e6c2ac1ac57a903"
+  },
+  {
+    "id": "taxcom_licenses",
+    "url": "https://taxcom.ru/about/lic/",
+    "checkedAt": "2026-12-03",
+    "retrievedAt": "2026-12-03T08:52:48.885Z",
+    "status": 200,
+    "finalUrl": "https://taxcom.ru/about/lic/",
+    "sha256": "7260a2b6a5c0e14ce82ba5aabfec0833f1ced43f27fb2b4e2b51da615fe3124f"
+  },
+  {
+    "id": "taxcom_partners",
+    "url": "https://taxcom.ru/about/partners/",
+    "checkedAt": "2026-12-03",
+    "retrievedAt": "2026-12-03T08:52:50.277Z",
+    "status": 200,
+    "finalUrl": "https://taxcom.ru/about/partners/",
+    "sha256": "fed9f67f67a28be36e6dde8af5bf332dc59c7f1f4da5534bccdfc051590c2d9b"
+  },
+  {
+    "id": "astral_signature",
+    "url": "https://astral.ru/products/astral-et/",
+    "checkedAt": "2026-12-03",
+    "retrievedAt": "2026-12-03T08:52:51.632Z",
+    "status": 200,
+    "finalUrl": "https://astral.ru/products/astral-et/",
+    "sha256": "4b2c718d256898a89505e0a2432d2e4f2d7eac96fe45f219821fe71a7420f16a"
+  },
+  {
+    "id": "astral_fns",
+    "url": "https://astral.ru/products/kep-v-fns/",
+    "checkedAt": "2026-12-03",
+    "retrievedAt": "2026-12-03T08:52:55.504Z",
+    "status": 200,
+    "finalUrl": "https://astral.ru/products/kep-v-fns/",
+    "sha256": "f0541fefef15b85c28805a109d92cb665dcd38a708b867be923f4f157446ef53"
+  },
+  {
+    "id": "astral_mchd",
+    "url": "https://astral.ru/products/astral-doverennost/",
+    "checkedAt": "2026-12-03",
+    "retrievedAt": "2026-12-03T08:52:58.428Z",
+    "status": 200,
+    "finalUrl": "https://astral.ru/products/astral-doverennost/",
+    "sha256": "5bcfd3c4c8d9c0a257942e3d0caeee8a4c58df249f95e6119ab82c0f1c555a79"
+  },
+  {
+    "id": "astral_kcr",
+    "url": "https://astral.ru/products/kcr/",
+    "checkedAt": "2026-12-03",
+    "retrievedAt": "2026-12-03T08:53:01.364Z",
+    "status": 200,
+    "finalUrl": "https://astral.ru/products/kcr/",
+    "sha256": "e9b94de469c618a7ca6230b07d2486fe4ab4d0d8c29de108f2e50a7d57aeaf98"
+  },
+  {
+    "id": "astral_tokens",
+    "url": "https://astral.ru/products/rutoken-etsp-3-0/",
+    "checkedAt": "2026-12-03",
+    "retrievedAt": "2026-12-03T08:53:04.055Z",
+    "status": 200,
+    "finalUrl": "https://astral.ru/products/rutoken-etsp-3-0/",
+    "sha256": "bbd653c28b3039755a8b1702f191d451fa62f79e61bda9a8e069350b90123b39"
+  },
+  {
+    "id": "astral_csp",
+    "url": "https://astral.ru/products/cryptopro/",
+    "checkedAt": "2026-12-03",
+    "retrievedAt": "2026-12-03T08:53:06.810Z",
+    "status": 200,
+    "finalUrl": "https://astral.ru/products/cryptopro/",
+    "sha256": "dbf4613e415f0e11b41bc5cbe6e1af0fc4a36fea0d1a1f9cb602fd56f2e2dc24"
+  },
+  {
+    "id": "astral_1cetp",
+    "url": "https://astral.ru/products/1c-etp/",
+    "checkedAt": "2026-12-03",
+    "retrievedAt": "2026-12-03T08:53:09.678Z",
+    "status": 200,
+    "finalUrl": "https://astral.ru/products/1c-etp/",
+    "sha256": "bae2085a65c52d44f6959fa9d0dfdd305e17291f7b4b2d47778bef5a9a745bca"
+  },
+  {
+    "id": "astral_journal",
+    "url": "https://astral.ru/aj/",
+    "checkedAt": "2026-12-03",
+    "retrievedAt": "2026-12-03T08:53:12.915Z",
+    "status": 200,
+    "finalUrl": "https://astral.ru/aj/",
+    "sha256": "f2660f3ad5976d94847731b2d68d637007d6ff6c96c01dda975b8a032dba8fef"
+  },
+  {
+    "id": "astral_platformnews",
+    "url": "https://platform.astral.ru/news",
+    "checkedAt": "2026-12-03",
+    "retrievedAt": "2026-12-03T08:53:15.270Z",
+    "status": 200,
+    "finalUrl": "https://platform.astral.ru/news",
+    "sha256": "c4d9996ed19730c08a08db72627947d1d4c8ed474677425c2b8fa1149b16edd4"
+  },
+  {
+    "id": "astral_api",
+    "url": "https://platform.astral.ru/service/signingDocuments",
+    "checkedAt": "2026-12-03",
+    "retrievedAt": "2026-12-03T08:53:19.257Z",
+    "status": 200,
+    "finalUrl": "https://platform.astral.ru/service/signingDocuments?tab=0&dataIndex=0",
+    "sha256": "f4e4b92d30c183493f66f8d054176a5267e29970db74ea239e2374b4b037958e"
+  },
+  {
+    "id": "astral_api_mchd",
+    "url": "https://platform.astral.ru/service/dov",
+    "checkedAt": "2026-12-03",
+    "retrievedAt": "2026-12-03T08:53:22.483Z",
+    "status": 200,
+    "finalUrl": "https://platform.astral.ru/service/dov?tab=0&dataIndex=0",
+    "sha256": "1f015267d93f19b3752c3e7eb98c89b2dc5396b5f2f61e0517244bbac8333bfd"
+  }
+]

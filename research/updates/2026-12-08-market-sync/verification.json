@@ -1,0 +1,34 @@
+{
+  "sourceAndHtmlSynchronized": true,
+  "generatorsIdempotent": true,
+  "fullPage": "Market — обновление октябрь 2026.html",
+  "readingPage": "Market — карточки для проверки — обновление октябрь 2026.html",
+  "legacyMarketMatches": true,
+  "npd": {
+    "value": 17961088,
+    "date": "2026-10-31",
+    "growth": "+20,5%"
+  },
+  "currentSignals": 5,
+  "teamConclusions": 4,
+  "treasuryEffectiveAt": "2027-04-01",
+  "editorialInstructionRemoved": true,
+  "tableEntriesApplied": 18,
+  "coverageRowsUpdated": [
+    6,
+    7,
+    8,
+    9
+  ],
+  "untouchedTableCells": 2253,
+  "userCommentDecisionCellsPreserved": 232,
+  "backupFilesVerified": 162,
+  "oldObservationsPreserved": 43,
+  "oldSignalRegistryPreserved": true,
+  "competitorAndReputationDataUnchanged": true,
+  "tests": "All tests/*.test.mjs passed in no-isolation mode",
+  "build": "node scripts/build-pages.mjs passed; archives 58 files verified",
+  "browserQa": "file:// automation remains blocked; no browser workaround attempted. Rendered signal/ranking behavior tested with existing controller fixtures; HTML content and syntax checked.",
+  "published": false,
+  "fullHtmlSha256": "606ceb7c7371af2b1a12513c5d59ee69709750bb97b878ea39a0ca217e077866"
+}

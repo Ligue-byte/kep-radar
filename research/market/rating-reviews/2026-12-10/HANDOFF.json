@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-10",
+  "source": "https://t.me/ep_uc/5948",
+  "publishedAt": "2026-12-04T05:03:20Z",
+  "period": "January–November 2026",
+  "sourceVerifiedVisually": true,
+  "sourceTranscription": "new-rating.json",
+  "workbook": "outputs/kep-rating-review/Рейтинг КЭП.xlsx",
+  "archivedWorkbook": "research/market/rating-reviews/2026-12-10/Рейтинг КЭП — ноябрь 2026.xlsx",
+  "checksums": {
+    "ep_uc-5948.jpg": "71d3bf5510e8962981c9d48a92f115f30e93209c5d02ced6f98da680b531235b",
+    "Рейтинг КЭП — ноябрь 2026.xlsx": "8c8f37144050d61812f418be09b154f16964bce0e378b0974f7f1235889d9b58"
+  },
+  "checks": {
+    "formula": true,
+    "style": true,
+    "worksheetXmlOrder": true,
+    "savedValues": true,
+    "nativeHyperlinks": true,
+    "renderedAllFourSheets": true,
+    "sourceInputChangeRecalculatedSummary": true
+  },
+  "siteDataChanged": false,
+  "tableChanged": false,
+  "published": false,
+  "next": "Review November 2025 calculated base and new statistics; synchronize all dependent Market/Kontur/Tenzor statistics and conclusions via approval workflow. Preserve current approved editorial text until its period-specific replacement is agreed."
+}

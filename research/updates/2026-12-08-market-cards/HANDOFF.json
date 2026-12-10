@@ -1,0 +1,84 @@
+{
+  "date": "2026-12-08",
+  "request": "Create a separate readable page listing Market signals and conclusions; keep all review material grouped by block; make current files discoverable in repository root",
+  "status": "completed_local_review_pages",
+  "reviewPage": "Market — карточки для проверки.html",
+  "fullMarketPage": "Market — актуальная страница.html",
+  "sourceData": "research/updates/2026-12-07-market-feedback/approved-candidate-data.json",
+  "sourceFullHtml": "research/updates/2026-12-07-market-feedback/view/Market — вычитка 07.12.2026.html",
+  "signals": [
+    {
+      "card": 1,
+      "title": "Казначейство будет выдавать часть КЭП за плату",
+      "item": 11,
+      "row": 68
+    },
+    {
+      "card": 2,
+      "title": "Росприроднадзор вводит МЧД для представителей с 4 декабря",
+      "item": 15,
+      "row": 72
+    },
+    {
+      "card": 3,
+      "title": "Т-Банк вошёл в топ-10 УЦ по выпуску КЭП",
+      "item": 3,
+      "row": 53
+    },
+    {
+      "card": 4,
+      "title": "Операторы ЭДО расширяют сценарии работы с Госключом",
+      "item": 48,
+      "row": 116
+    },
+    {
+      "card": 5,
+      "title": "Минцифры предложило уточнить сведения в МЧД и реестрах УЦ",
+      "item": 10,
+      "row": 67
+    }
+  ],
+  "conclusions": [
+    {
+      "card": 1,
+      "title": "Основной прирост рынка обеспечивает ИИТ / Госключ",
+      "item": 1,
+      "row": 51
+    },
+    {
+      "card": 2,
+      "title": "Т-Банк усиливает банковский канал выпуска КЭП",
+      "item": 2,
+      "row": 52
+    },
+    {
+      "card": 3,
+      "title": "Расширение ЭДО может обходиться без отдельной покупки КЭП",
+      "item": 4,
+      "row": 54
+    },
+    {
+      "card": 4,
+      "title": "Контур укрепляет позиции внутри коммерческого сегмента",
+      "item": 5,
+      "row": 55
+    }
+  ],
+  "methodology": "docs/UPDATE_REVIEW_PROCESS.md §4, structural review requirement 08.12.2026",
+  "verification": {
+    "signals": 5,
+    "conclusions": 4,
+    "blocksGrouped": true,
+    "exactTextMatch": true,
+    "anchorsVerified": true,
+    "fullMarketCopyExact": true,
+    "protectedFilesUnchanged": 222,
+    "publication": false,
+    "browserVisualCheck": "Not attempted: local file protocol is blocked by browser policy; checked generated HTML structure and exact content."
+  },
+  "publication": false,
+  "reputation": "Untouched",
+  "spreadsheet": "No edits this turn. Existing row/item references shown on the review page. Historical rows and decisions retained.",
+  "workflow": "Review by complete blocks: Signals 1–5, then Conclusions 1–4. User cites block/card/field; agent maintains table/history and synchronizes the two stable root filenames after agreed changes. This workflow is proposed on the review page; no extra approval tool added.",
+  "nextAction": "Use the two root HTML files for user review. Preserve their current contents and historical source snapshots before applying further corrections. Do not direct user back to an older nested preview or stale root legacy HTML."
+}

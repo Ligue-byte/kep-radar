@@ -1,6 +1,9 @@
+import {previewOutput} from './lib/preview-output.mjs';
 import { readFile, writeFile } from 'node:fs/promises';
 import { join } from 'node:path';
 import { checkAnalysisLabels } from './check-analysis-labels.mjs';
+import { marketOutputNames } from './lib/market-output.mjs';
+import { market as marketData } from '../src/data/market.js';
 
 const root = process.cwd();
 const dist = join(root, 'dist');
@@ -48,7 +51,7 @@ const html = `<!doctype html>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="Сравнение цен и состава предложений удостоверяющих центров">
-  <title>Сравнение УЦ — Радар рынка УЦ</title>
+  <title>${marketOutputNames(marketData.kepOverview.periodEnd).full.replace(/^Market/,'Сравнение УЦ').replace(/\.html$/,'')}</title>
   <style>${styles}</style>
 </head>
 <body>
@@ -58,7 +61,7 @@ const html = `<!doctype html>
 </html>
 `;
 
-const output = join(root, 'Сравнение УЦ — просмотр.html');
+const output = await previewOutput('comparison');
 await writeFile(output, html, 'utf8');
 await checkAnalysisLabels([output]);
 console.log(`Standalone comparison preview written to ${output}`);

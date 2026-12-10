@@ -1,0 +1,11 @@
+{
+  "checkedAt": "2026-12-04T07:56:30.517Z",
+  "originalRecordsAudited": 88,
+  "newRows": 20,
+  "currentRows": 45,
+  "originalUserAndPublicationCellsPreserved": 616,
+  "failures": [],
+  "changedProtectedSiteFiles": [],
+  "tableRange": "A5:P113",
+  "notes": "Comments and decisions follow original IDs. New child decisions blank. Historical combined records retained, not reopened."
+}

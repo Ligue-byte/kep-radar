@@ -1,0 +1,7 @@
+[
+ {"id":"osnovanie-home","url":"https://uc-osnovanie.ru/","screenshot":true},
+ {"id":"osnovanie-tariffs","url":"https://api.uc-osnovanie.ru/api/tariffs"},
+ {"id":"osnovanie-telegram","url":"https://t.me/s/ucosnovanie"},
+ {"id":"tensor-tariffs","url":"https://tensor.ru/uc/tariffs"},
+ {"id":"saby-tariffs-info","url":"https://saby.ru/tariffs/info"}
+]

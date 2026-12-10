@@ -1,0 +1,374 @@
+[
+  {
+    "text": "",
+    "href": "https://e-trust.gosuslugi.ru/"
+  },
+  {
+    "text": "Скачать TSL",
+    "href": "https://e-trust.gosuslugi.ru/app/scc/portal/api/v1/portal/ca/getxml"
+  },
+  {
+    "text": "\n                  Проверка квалифицированной ЭП\n                ",
+    "href": "https://e-trust.gosuslugi.ru/check/sign"
+  },
+  {
+    "text": "\n                  Проверка УНЭП\n                ",
+    "href": "https://e-trust.gosuslugi.ru/check/sign-unep"
+  },
+  {
+    "text": "\n                  Проверка cертификата\n                ",
+    "href": "https://e-trust.gosuslugi.ru/check/cert"
+  },
+  {
+    "text": "\n                  Проверка МЧД\n                ",
+    "href": "https://e-trust.gosuslugi.ru/check-emchd/once"
+  },
+  {
+    "text": "\n                  Проверка МЧД и сертификата представителя\n                ",
+    "href": "https://e-trust.gosuslugi.ru/check-emchd/cert"
+  },
+  {
+    "text": "\n                  Проверка МЧД и ЭП представителя\n                ",
+    "href": "https://e-trust.gosuslugi.ru/check-emchd/sign"
+  },
+  {
+    "text": "Аккредитованные УЦ",
+    "href": "https://e-trust.gosuslugi.ru/registry/accreditation"
+  },
+  {
+    "text": "Головной УЦ",
+    "href": "https://e-trust.gosuslugi.ru/registry/main"
+  },
+  {
+    "text": "Сертификаты УФО",
+    "href": "https://e-trust.gosuslugi.ru/registry/cert"
+  },
+  {
+    "text": "Сертификаты, переданные АУЦ",
+    "href": "https://e-trust.gosuslugi.ru/registry/cert-auc"
+  },
+  {
+    "text": "https://tensor.ru/yaroslavl/uc",
+    "href": "https://tensor.ru/yaroslavl/uc"
+  },
+  {
+    "text": "9075A8C2AADE976BFD0CA4FC55E3442FB2809CFE",
+    "href": "https://e-trust.gosuslugi.ru/app/scc/portal/api/v1/portal/ca/download/9075A8C2AADE976BFD0CA4FC55E3442FB2809CFE"
+  },
+  {
+    "text": "http://crl3.tensor.ru/tax4/ca/crl/tensorca-2018_cp_gost2012.crl",
+    "href": "http://crl3.tensor.ru/tax4/ca/crl/tensorca-2018_cp_gost2012.crl"
+  },
+  {
+    "text": "http://tensor.ru/ca/tensorca-2018_cp_gost2012.crl",
+    "href": "http://tensor.ru/ca/tensorca-2018_cp_gost2012.crl"
+  },
+  {
+    "text": "http://tax4.tensor.ru/tensorca-2018_cp_gost2012/certenroll/tensorca-2018_cp_gost2012.crl",
+    "href": "http://tax4.tensor.ru/tensorca-2018_cp_gost2012/certenroll/tensorca-2018_cp_gost2012.crl"
+  },
+  {
+    "text": "http://crl.tensor.ru/tax4/ca/crl/tensorca-2018_cp_gost2012.crl",
+    "href": "http://crl.tensor.ru/tax4/ca/crl/tensorca-2018_cp_gost2012.crl"
+  },
+  {
+    "text": "http://crl2.tensor.ru/tax4/ca/crl/tensorca-2018_cp_gost2012.crl",
+    "href": "http://crl2.tensor.ru/tax4/ca/crl/tensorca-2018_cp_gost2012.crl"
+  },
+  {
+    "text": "2F74CA49F9B4573EC5F449148E94FAD06ADB5798",
+    "href": "https://e-trust.gosuslugi.ru/app/scc/portal/api/v1/portal/ca/download/2F74CA49F9B4573EC5F449148E94FAD06ADB5798"
+  },
+  {
+    "text": "http://crl2.tensor.ru/tax4/ca/crl/tensorca-2021_cp_gost2012.crl",
+    "href": "http://crl2.tensor.ru/tax4/ca/crl/tensorca-2021_cp_gost2012.crl"
+  },
+  {
+    "text": "http://crl.tensor.ru/tax4/ca/crl/tensorca-2021_cp_gost2012.crl",
+    "href": "http://crl.tensor.ru/tax4/ca/crl/tensorca-2021_cp_gost2012.crl"
+  },
+  {
+    "text": "http://tax4.tensor.ru/tensorca-2021_cp_gost2012/certenroll/tensorca-2021_cp_gost2012.crl",
+    "href": "http://tax4.tensor.ru/tensorca-2021_cp_gost2012/certenroll/tensorca-2021_cp_gost2012.crl"
+  },
+  {
+    "text": "http://crl3.tensor.ru/tax4/ca/crl/tensorca-2021_cp_gost2012.crl",
+    "href": "http://crl3.tensor.ru/tax4/ca/crl/tensorca-2021_cp_gost2012.crl"
+  },
+  {
+    "text": "http://tensor.ru/ca/tensorca-2021_cp_gost2012.crl",
+    "href": "http://tensor.ru/ca/tensorca-2021_cp_gost2012.crl"
+  },
+  {
+    "text": "5C4108DB7E08972FB2522178EE7FE6306AADC211",
+    "href": "https://e-trust.gosuslugi.ru/app/scc/portal/api/v1/portal/ca/download/5C4108DB7E08972FB2522178EE7FE6306AADC211"
+  },
+  {
+    "text": "http://tax4.tensor.ru/tensorca-2019_cp_gost2012/certenroll/tensorca-2019_cp_gost2012.crl",
+    "href": "http://tax4.tensor.ru/tensorca-2019_cp_gost2012/certenroll/tensorca-2019_cp_gost2012.crl"
+  },
+  {
+    "text": "http://crl.tensor.ru/tax4/ca/crl/tensorca-2019_cp_gost2012.crl",
+    "href": "http://crl.tensor.ru/tax4/ca/crl/tensorca-2019_cp_gost2012.crl"
+  },
+  {
+    "text": "http://crl3.tensor.ru/tax4/ca/crl/tensorca-2019_cp_gost2012.crl",
+    "href": "http://crl3.tensor.ru/tax4/ca/crl/tensorca-2019_cp_gost2012.crl"
+  },
+  {
+    "text": "http://crl2.tensor.ru/tax4/ca/crl/tensorca-2019_cp_gost2012.crl",
+    "href": "http://crl2.tensor.ru/tax4/ca/crl/tensorca-2019_cp_gost2012.crl"
+  },
+  {
+    "text": "http://tensor.ru/ca/tensorca-2019_cp_gost2012.crl",
+    "href": "http://tensor.ru/ca/tensorca-2019_cp_gost2012.crl"
+  },
+  {
+    "text": "52CB393BFE5DEFFA2A3C2CC4CF68435FDAA34C75",
+    "href": "https://e-trust.gosuslugi.ru/app/scc/portal/api/v1/portal/ca/download/52CB393BFE5DEFFA2A3C2CC4CF68435FDAA34C75"
+  },
+  {
+    "text": "http://crl.tensor.ru/tax4/ca/crl/tensorca-2021_gost2012.crl",
+    "href": "http://crl.tensor.ru/tax4/ca/crl/tensorca-2021_gost2012.crl"
+  },
+  {
+    "text": "http://tax4.tensor.ru/tensorca-2021_gost2012/certenroll/tensorca-2021_gost2012.crl",
+    "href": "http://tax4.tensor.ru/tensorca-2021_gost2012/certenroll/tensorca-2021_gost2012.crl"
+  },
+  {
+    "text": "http://tensor.ru/ca/tensorca-2021_gost2012.crl",
+    "href": "http://tensor.ru/ca/tensorca-2021_gost2012.crl"
+  },
+  {
+    "text": "http://crl3.tensor.ru/tax4/ca/crl/tensorca-2021_gost2012.crl",
+    "href": "http://crl3.tensor.ru/tax4/ca/crl/tensorca-2021_gost2012.crl"
+  },
+  {
+    "text": "http://crl2.tensor.ru/tax4/ca/crl/tensorca-2021_gost2012.crl",
+    "href": "http://crl2.tensor.ru/tax4/ca/crl/tensorca-2021_gost2012.crl"
+  },
+  {
+    "text": "211C572242D4345B7B31A58DC71DE89F54A88DCC",
+    "href": "https://e-trust.gosuslugi.ru/app/scc/portal/api/v1/portal/ca/download/211C572242D4345B7B31A58DC71DE89F54A88DCC"
+  },
+  {
+    "text": "http://crl3.tensor.ru/tax4/ca/crl/tensorca-2024_gost2012.crl",
+    "href": "http://crl3.tensor.ru/tax4/ca/crl/tensorca-2024_gost2012.crl"
+  },
+  {
+    "text": "http://crl2.tensor.ru/tax4/ca/crl/tensorca-2024_gost2012.crl",
+    "href": "http://crl2.tensor.ru/tax4/ca/crl/tensorca-2024_gost2012.crl"
+  },
+  {
+    "text": "http://tensor.ru/ca/tensorca-2024_gost2012.crl",
+    "href": "http://tensor.ru/ca/tensorca-2024_gost2012.crl"
+  },
+  {
+    "text": "http://crl.tensor.ru/tax4/ca/crl/tensorca-2024_gost2012.crl",
+    "href": "http://crl.tensor.ru/tax4/ca/crl/tensorca-2024_gost2012.crl"
+  },
+  {
+    "text": "http://tax4.tensor.ru/tensorca-2024_gost2012/certenroll/tensorca-2024_gost2012.crl",
+    "href": "http://tax4.tensor.ru/tensorca-2024_gost2012/certenroll/tensorca-2024_gost2012.crl"
+  },
+  {
+    "text": "90D3F6D06324623325E6B998BB3EA629BC4578A6",
+    "href": "https://e-trust.gosuslugi.ru/app/scc/portal/api/v1/portal/ca/download/90D3F6D06324623325E6B998BB3EA629BC4578A6"
+  },
+  {
+    "text": "http://tax4.tensor.ru/tensorca-2025_gost2012/certenroll/tensorca-2025_gost2012.crl",
+    "href": "http://tax4.tensor.ru/tensorca-2025_gost2012/certenroll/tensorca-2025_gost2012.crl"
+  },
+  {
+    "text": "http://crl3.tensor.ru/tax4/ca/crl/tensorca-2025_gost2012.crl",
+    "href": "http://crl3.tensor.ru/tax4/ca/crl/tensorca-2025_gost2012.crl"
+  },
+  {
+    "text": "http://crl.tensor.ru/tax4/ca/crl/tensorca-2025_gost2012.crl",
+    "href": "http://crl.tensor.ru/tax4/ca/crl/tensorca-2025_gost2012.crl"
+  },
+  {
+    "text": "http://crl2.tensor.ru/tax4/ca/crl/tensorca-2025_gost2012.crl",
+    "href": "http://crl2.tensor.ru/tax4/ca/crl/tensorca-2025_gost2012.crl"
+  },
+  {
+    "text": "http://tensor.ru/ca/tensorca-2025_gost2012.crl",
+    "href": "http://tensor.ru/ca/tensorca-2025_gost2012.crl"
+  },
+  {
+    "text": "2F9BF317F6FDEFA76C8B15BF0F100AAADE79089B",
+    "href": "https://e-trust.gosuslugi.ru/app/scc/portal/api/v1/portal/ca/download/2F9BF317F6FDEFA76C8B15BF0F100AAADE79089B"
+  },
+  {
+    "text": "http://crl3.tensor.ru/tax4/ca/crl/tensorca-2023_gost2012.crl",
+    "href": "http://crl3.tensor.ru/tax4/ca/crl/tensorca-2023_gost2012.crl"
+  },
+  {
+    "text": "http://tax4.tensor.ru/tensorca-2023_gost2012/certenroll/tensorca-2023_gost2012.crl",
+    "href": "http://tax4.tensor.ru/tensorca-2023_gost2012/certenroll/tensorca-2023_gost2012.crl"
+  },
+  {
+    "text": "http://crl.tensor.ru/tax4/ca/crl/tensorca-2023_gost2012.crl",
+    "href": "http://crl.tensor.ru/tax4/ca/crl/tensorca-2023_gost2012.crl"
+  },
+  {
+    "text": "http://tensor.ru/ca/tensorca-2023_gost2012.crl",
+    "href": "http://tensor.ru/ca/tensorca-2023_gost2012.crl"
+  },
+  {
+    "text": "http://crl2.tensor.ru/tax4/ca/crl/tensorca-2023_gost2012.crl",
+    "href": "http://crl2.tensor.ru/tax4/ca/crl/tensorca-2023_gost2012.crl"
+  },
+  {
+    "text": "36A65621849AD229277B3616D5A41E7152221E11",
+    "href": "https://e-trust.gosuslugi.ru/app/scc/portal/api/v1/portal/ca/download/36A65621849AD229277B3616D5A41E7152221E11"
+  },
+  {
+    "text": "http://crl.tensor.ru/tax4/ca/crl/tensorca-2022_gost2012.crl",
+    "href": "http://crl.tensor.ru/tax4/ca/crl/tensorca-2022_gost2012.crl"
+  },
+  {
+    "text": "http://tax4.tensor.ru/tensorca-2022_gost2012/certenroll/tensorca-2022_gost2012.crl",
+    "href": "http://tax4.tensor.ru/tensorca-2022_gost2012/certenroll/tensorca-2022_gost2012.crl"
+  },
+  {
+    "text": "http://crl3.tensor.ru/tax4/ca/crl/tensorca-2022_gost2012.crl",
+    "href": "http://crl3.tensor.ru/tax4/ca/crl/tensorca-2022_gost2012.crl"
+  },
+  {
+    "text": "http://crl2.tensor.ru/tax4/ca/crl/tensorca-2022_gost2012.crl",
+    "href": "http://crl2.tensor.ru/tax4/ca/crl/tensorca-2022_gost2012.crl"
+  },
+  {
+    "text": "http://tensor.ru/ca/tensorca-2022_gost2012.crl",
+    "href": "http://tensor.ru/ca/tensorca-2022_gost2012.crl"
+  },
+  {
+    "text": "C81FFB77E66BB5AA4B5EEB0A5B8D05775D9C7ABD",
+    "href": "https://e-trust.gosuslugi.ru/app/scc/portal/api/v1/portal/ca/download/C81FFB77E66BB5AA4B5EEB0A5B8D05775D9C7ABD"
+  },
+  {
+    "text": "http://tax4.tensor.ru/ca/ca-tensor-kt_2025.crl",
+    "href": "http://tax4.tensor.ru/ca/ca-tensor-kt_2025.crl"
+  },
+  {
+    "text": "http://crl.tensor.ru/tax4/ca/crl/ca-tensor-kt_2025.crl",
+    "href": "http://crl.tensor.ru/tax4/ca/crl/ca-tensor-kt_2025.crl"
+  },
+  {
+    "text": "http://crl3.tensor.ru/tax4/ca/crl/ca-tensor-kt_2025.crl",
+    "href": "http://crl3.tensor.ru/tax4/ca/crl/ca-tensor-kt_2025.crl"
+  },
+  {
+    "text": "http://crl2.tensor.ru/tax4/ca/crl/ca-tensor-kt_2025.crl",
+    "href": "http://crl2.tensor.ru/tax4/ca/crl/ca-tensor-kt_2025.crl"
+  },
+  {
+    "text": "http://tensor.ru/ca/ca-tensor-kt_2025.crl",
+    "href": "http://tensor.ru/ca/ca-tensor-kt_2025.crl"
+  },
+  {
+    "text": "60829D70661ACD75D101BC291F892B3F20659248",
+    "href": "https://e-trust.gosuslugi.ru/app/scc/portal/api/v1/portal/ca/download/60829D70661ACD75D101BC291F892B3F20659248"
+  },
+  {
+    "text": "http://tensor.ru/ca/ca-tensor-kt_2026.crl",
+    "href": "http://tensor.ru/ca/ca-tensor-kt_2026.crl"
+  },
+  {
+    "text": "http://crl.tensor.ru/tax4/ca/crl/ca-tensor-kt_2026.crl",
+    "href": "http://crl.tensor.ru/tax4/ca/crl/ca-tensor-kt_2026.crl"
+  },
+  {
+    "text": "http://crl3.tensor.ru/tax4/ca/crl/ca-tensor-kt_2026.crl",
+    "href": "http://crl3.tensor.ru/tax4/ca/crl/ca-tensor-kt_2026.crl"
+  },
+  {
+    "text": "http://crl2.tensor.ru/tax4/ca/crl/ca-tensor-kt_2026.crl",
+    "href": "http://crl2.tensor.ru/tax4/ca/crl/ca-tensor-kt_2026.crl"
+  },
+  {
+    "text": "http://tax4.tensor.ru/ca/ca-tensor-kt_2026.crl",
+    "href": "http://tax4.tensor.ru/ca/ca-tensor-kt_2026.crl"
+  },
+  {
+    "text": "Проверка ЭП",
+    "href": "https://e-trust.gosuslugi.ru/check"
+  },
+  {
+    "text": "Проверка квалифицированной ЭП",
+    "href": "https://e-trust.gosuslugi.ru/check/sign"
+  },
+  {
+    "text": "Проверка УНЭП",
+    "href": "https://e-trust.gosuslugi.ru/check/sign-unep"
+  },
+  {
+    "text": "Проверка cертификата",
+    "href": "https://e-trust.gosuslugi.ru/check/cert"
+  },
+  {
+    "text": "Проверка МЧД",
+    "href": "https://e-trust.gosuslugi.ru/check-emchd"
+  },
+  {
+    "text": "Проверка МЧД",
+    "href": "https://e-trust.gosuslugi.ru/check-emchd/once"
+  },
+  {
+    "text": "Проверка МЧД и сертификата представителя",
+    "href": "https://e-trust.gosuslugi.ru/check-emchd/cert"
+  },
+  {
+    "text": "Проверка МЧД и ЭП представителя",
+    "href": "https://e-trust.gosuslugi.ru/check-emchd/sign"
+  },
+  {
+    "text": "Реестры",
+    "href": "https://e-trust.gosuslugi.ru/registry"
+  },
+  {
+    "text": "Аккредитованные УЦ",
+    "href": "https://e-trust.gosuslugi.ru/registry/accreditation"
+  },
+  {
+    "text": "Головной УЦ",
+    "href": "https://e-trust.gosuslugi.ru/registry/main"
+  },
+  {
+    "text": "Сертификаты УФО",
+    "href": "https://e-trust.gosuslugi.ru/registry/cert"
+  },
+  {
+    "text": "Сертификаты, переданные АУЦ",
+    "href": "https://e-trust.gosuslugi.ru/registry/cert-auc"
+  },
+  {
+    "text": "Мониторинг АУЦ",
+    "href": "https://e-trust.gosuslugi.ru/monitoring"
+  },
+  {
+    "text": "Минцифры России",
+    "href": "https://digital.gov.ru/"
+  },
+  {
+    "text": "+7 (495) 771 8000",
+    "href": "tel:+7(495)7718000"
+  },
+  {
+    "text": "office@digital.gov.ru",
+    "href": "mailto:office@digital.gov.ru"
+  },
+  {
+    "text": "digital.gov.ru/ru/appeals/license/",
+    "href": "https://digital.gov.ru/ru/appeals/license/"
+  },
+  {
+    "text": "8 (800) 200 2139",
+    "href": "tel:8(800)2002139"
+  },
+  {
+    "text": "sd@sc.digital.gov.ru",
+    "href": "mailto:sd@sc.digital.gov.ru"
+  }
+]

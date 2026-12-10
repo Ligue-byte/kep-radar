@@ -1,0 +1,38 @@
+{
+  "date": "2026-12-10",
+  "scope": "All seven pages approved data integration; no publication",
+  "remainingFound": "Kontur had 4/6/3 tariff variants in canonical source versus approved 9/11/5 in full preview; MCD description and promo corrections were preview-only",
+  "integratedItems": [
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31
+  ],
+  "canonical": "src/data/kontur.js",
+  "singleExporter": "node scripts/export-all-pages.mjs; npm run export:all",
+  "overlaysRemoved": [
+    "research/updates/2026-12-08-kontur-preview/build-data.mjs",
+    "research/updates/2026-12-08-competitors-preview/build-data.mjs"
+  ],
+  "verification": "verification.json: all seven embedded profile datasets equal canonical data; only logo assets normalized; full scripts execute",
+  "tests": 58,
+  "passed": true,
+  "table": "Kontur applied statuses updated; E/F and history preserved",
+  "excluded": [
+    "Market item9 remains deferred: primary act absent",
+    "Astral item57 remains excluded by agreement"
+  ],
+  "published": false,
+  "reputationUntouched": true
+}

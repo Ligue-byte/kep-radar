@@ -1,0 +1,355 @@
+[
+  {
+    "id": "osnovanie-home",
+    "url": "https://uc-osnovanie.ru/",
+    "checkedAt": "2026-12-03T08:51:43.275Z",
+    "method": "Edge headless Playwright",
+    "status": 200,
+    "finalUrl": "https://uc-osnovanie.ru/",
+    "title": "Удостоверяющий центр «Основание» — получение электронной подписи для физлиц и бизнеса",
+    "sha256": "7bbff32a0e09fe563b03e81c617419b45eb073a2759449b811688150cef7c4d6",
+    "textLength": 3288
+  },
+  {
+    "id": "osnovanie-tariffs",
+    "url": "https://api.uc-osnovanie.ru/api/tariffs",
+    "checkedAt": "2026-12-03T08:51:48.684Z",
+    "method": "Edge headless Playwright",
+    "status": 200,
+    "finalUrl": "https://api.uc-osnovanie.ru/api/tariffs",
+    "title": "",
+    "sha256": "f0cf3853abbcdeef6e33909319733933c95fb65008dfffeb3a96649b7e92a55c",
+    "textLength": 17564
+  },
+  {
+    "id": "osnovanie-telegram",
+    "url": "https://t.me/s/ucosnovanie",
+    "checkedAt": "2026-12-03T08:51:50.752Z",
+    "method": "Edge headless Playwright",
+    "status": 200,
+    "finalUrl": "https://t.me/s/ucosnovanie",
+    "title": "УЦ «Основание» – Telegram",
+    "sha256": "e02ece3397291b2e375c99be7b70e15115fa9fe4d48d2a239f1bc7a90a64a129",
+    "textLength": 31228
+  },
+  {
+    "id": "tensor-tariffs",
+    "url": "https://tensor.ru/uc/tariffs",
+    "checkedAt": "2026-12-03T08:51:53.451Z",
+    "method": "Edge headless Playwright",
+    "status": 200,
+    "finalUrl": "https://tensor.ru/uc/tariffs",
+    "title": "Тарифы и цены УЦ Тензор",
+    "sha256": "5e07a69f29bdf2ca9c9475af9022702c36a9557db22a46aacc2ddc6e70b1e51c",
+    "textLength": 1476
+  },
+  {
+    "id": "saby-tariffs-info",
+    "url": "https://saby.ru/tariffs/info",
+    "checkedAt": "2026-12-03T08:51:55.955Z",
+    "method": "Edge headless Playwright",
+    "status": 200,
+    "finalUrl": "https://saby.ru/tariffs/info",
+    "title": "Пояснения по тарифам Saby (СБИС)",
+    "sha256": "c715be2fc30794ed02a446c5ed98c1cd28f582001b0044fb32e228d0eac9f40e",
+    "textLength": 2626
+  },
+  {
+    "id": "osnovanie-product",
+    "url": "https://uc-osnovanie.ru/uslugi/poluchit-ep/",
+    "checkedAt": "2026-12-03T08:52:37.643Z",
+    "method": "Edge headless Playwright",
+    "status": 200,
+    "finalUrl": "https://uc-osnovanie.ru/uslugi/poluchit-ep/",
+    "title": "Получить электронную подпись в УЦ «Основание» | Онлайн-запись на получение сертификата ЭП",
+    "sha256": "b803f11f8af7d5359fb13c1d235464429f478f9e2ccbfcd4a9f83b5b73cc1562",
+    "textLength": 7019
+  },
+  {
+    "id": "osnovanie-corporate",
+    "url": "https://uc-osnovanie.ru/uslugi/poluchit-ep/korporativnym-klientam/",
+    "checkedAt": "2026-12-03T08:52:40.114Z",
+    "method": "Edge headless Playwright",
+    "status": 200,
+    "finalUrl": "https://uc-osnovanie.ru/uslugi/poluchit-ep/korporativnym-klientam/",
+    "title": "Корпоративный центр регистрации УЦ «Основание»",
+    "sha256": "29b49a042bdba6526f11cecc7004df781f350648e2bd2955a67f261b9fb122a0",
+    "textLength": 2863
+  },
+  {
+    "id": "osnovanie-nep",
+    "url": "https://uc-osnovanie.ru/uslugi/nep/",
+    "checkedAt": "2026-12-03T08:52:41.949Z",
+    "method": "Edge headless Playwright",
+    "status": 200,
+    "finalUrl": "https://uc-osnovanie.ru/uslugi/nep/",
+    "title": "НЭП – УЦ «Основание»",
+    "sha256": "77ed8b62cb6ec5b7040c259620e56d7e5cd8c97827aff9a9578808e28f96a237",
+    "textLength": 5364
+  },
+  {
+    "id": "osnovanie-mobile",
+    "url": "https://uc-osnovanie.ru/uslugi/moy-kluch-prilozhenie-ep/",
+    "checkedAt": "2026-12-03T08:52:43.858Z",
+    "method": "Edge headless Playwright",
+    "status": 200,
+    "finalUrl": "https://uc-osnovanie.ru/uslugi/moy-kluch-prilozhenie-ep/",
+    "title": "Мой ключ — скачать приложение для ЭП в УЦ «Основание»",
+    "sha256": "3ec5ee9a2ba64d64ecf214587057ce21ffc48b33d389cef0465d37a6fb539c3f",
+    "textLength": 2305
+  },
+  {
+    "id": "osnovanie-foreign",
+    "url": "https://uc-osnovanie.ru/uslugi/poluchit-ep/za-granicey/",
+    "checkedAt": "2026-12-03T08:52:45.692Z",
+    "method": "Edge headless Playwright",
+    "status": 200,
+    "finalUrl": "https://uc-osnovanie.ru/uslugi/poluchit-ep/za-granicey/",
+    "title": "ЭП за границей — получить электронную подпись с УЦ «Основание»",
+    "sha256": "93ce29b2771e4dc7f9071919f3eb69b21bb347464b501fdcf75e5ce26d21df86",
+    "textLength": 4251
+  },
+  {
+    "id": "osnovanie-partners",
+    "url": "https://uc-osnovanie.ru/partnerstvo/",
+    "checkedAt": "2026-12-03T08:52:47.603Z",
+    "method": "Edge headless Playwright",
+    "status": 200,
+    "finalUrl": "https://uc-osnovanie.ru/partnerstvo/",
+    "title": "Партнерская программа УЦ «Основание»",
+    "sha256": "2f54993ac6bc476d9c0495463d5e6264a7db6c24bf3239beb99b2d982e6271e5",
+    "textLength": 3931
+  },
+  {
+    "id": "osnovanie-company",
+    "url": "https://uc-osnovanie.ru/o-kompanii/",
+    "checkedAt": "2026-12-03T08:52:49.508Z",
+    "method": "Edge headless Playwright",
+    "status": 200,
+    "finalUrl": "https://uc-osnovanie.ru/o-kompanii/",
+    "title": "Информация об УЦ «Основание»",
+    "sha256": "6dd3c72edc5397de9d35619d2501e2877afff220d51f0f66e22006a451775ad0",
+    "textLength": 3053
+  },
+  {
+    "id": "saby-news-uc",
+    "url": "https://saby.ru/news/uc",
+    "checkedAt": "2026-12-03T08:53:17.021Z",
+    "method": "Edge headless Playwright",
+    "status": 200,
+    "finalUrl": "https://saby.ru/news/uc",
+    "title": "Удостоверяющий центр — Новости",
+    "sha256": "bb3d00282fcdd2c2f328296af672c1918209b4b7389f023fbf4c2a4a4a8f6fd9",
+    "textLength": 4255
+  },
+  {
+    "id": "saby-news-edo",
+    "url": "https://saby.ru/news/edo",
+    "checkedAt": "2026-12-03T08:53:22.075Z",
+    "method": "Edge headless Playwright",
+    "status": 200,
+    "finalUrl": "https://saby.ru/news/edo",
+    "title": "Электронный документооборот — Новости",
+    "sha256": "7fd2448b2fac74c6a4d9251d092ba413788c4f9b5287086b8ea159631cd3458e",
+    "textLength": 6304
+  },
+  {
+    "id": "saby-e-cmr-belarus",
+    "url": "https://saby.ru/news/edo/01a1edfa-8f8f-7cb2-9781-2eebda4798ef",
+    "checkedAt": "2026-12-03T08:53:25.279Z",
+    "method": "Edge headless Playwright",
+    "status": 200,
+    "finalUrl": "https://saby.ru/news/edo/01a1edfa-8f8f-7cb2-9781-2eebda4798ef",
+    "title": "Первый обмен e-CMR в ЕАЭС: Saby и СТТ протестировали транспортный ТЭДО | Электронный документооборот",
+    "sha256": "50f0b8d402c4477981ce8a19f1052dd87654ac6fb8be43d337c31e9e5790dacc",
+    "textLength": 6054
+  },
+  {
+    "id": "saby-update-ep",
+    "url": "https://saby.ru/news/uc/01a1f36a-2db0-7f2a-9e9b-4f0995f9f09c",
+    "checkedAt": "2026-12-03T08:53:27.731Z",
+    "method": "Edge headless Playwright",
+    "status": 200,
+    "finalUrl": "https://saby.ru/news/uc/01a1f36a-2db0-7f2a-9e9b-4f0995f9f09c",
+    "title": "Декабрьские обновления для работы с электронной подписью | Удостоверяющий центр",
+    "sha256": "00af7f9bfd22e9d607505bba42bfd5761d4c79032944855720d62d466a5ca528",
+    "textLength": 3161
+  },
+  {
+    "id": "saby-update-docs",
+    "url": "https://saby.ru/news/edo/01a207e2-5984-7094-ace7-84898b46cfc9",
+    "checkedAt": "2026-12-03T08:53:30.272Z",
+    "method": "Edge headless Playwright",
+    "status": 200,
+    "finalUrl": "https://saby.ru/news/edo/01a207e2-5984-7094-ace7-84898b46cfc9",
+    "title": "Обновления Saby Docs в декабре | Электронный документооборот",
+    "sha256": "6983c655d66ab623c58f47727b96e500ec6defaf7d1e215e2c7285105d38a69f",
+    "textLength": 3301
+  },
+  {
+    "id": "saby-forum",
+    "url": "https://saby.ru/news/edo/01a10c3c-02b2-7246-ba55-e0473ee0f9e8",
+    "checkedAt": "2026-12-03T08:53:32.415Z",
+    "method": "Edge headless Playwright",
+    "status": 200,
+    "finalUrl": "https://saby.ru/news/edo/01a10c3c-02b2-7246-ba55-e0473ee0f9e8",
+    "title": "Saby на Международном форуме по электронному документообороту | Электронный документооборот",
+    "sha256": "58e52e24ca16f8d56616318f89a7f8841610ad989ca836ab3dd8a435059dad61",
+    "textLength": 3567
+  },
+  {
+    "id": "saby-accreditation",
+    "url": "https://saby.ru/news/uc/01a0c327-3b4e-79ac-b01c-eb5213982e4f",
+    "checkedAt": "2026-12-03T08:53:34.661Z",
+    "method": "Edge headless Playwright",
+    "status": 200,
+    "finalUrl": "https://saby.ru/news/uc/01a0c327-3b4e-79ac-b01c-eb5213982e4f",
+    "title": "Удостоверяющий центр «Тензор» аккредитован еще на 3 года | Удостоверяющий центр",
+    "sha256": "8baee2805f945046512455875382361d6e2fb09bd2241dc50e0b62be1dec3680",
+    "textLength": 3094
+  },
+  {
+    "id": "osnovanie-documents",
+    "url": "https://uc-osnovanie.ru/dokumenty/",
+    "checkedAt": "2026-12-03T08:54:30.663Z",
+    "method": "Edge headless Playwright",
+    "error": "Error: page.goto: net::ERR_CONNECTION_TIMED_OUT at https://uc-osnovanie.ru/dokumenty/\nCall log:\n\u001b[2m  - navigating to \"https://uc-osnovanie.ru/dokumenty/\", waiting until \"domcontentloaded\"\u001b[22m\n"
+  },
+  {
+    "id": "osnovanie-certificates",
+    "url": "https://uc-osnovanie.ru/sertifikaty/",
+    "checkedAt": "2026-12-03T08:54:52.097Z",
+    "method": "Edge headless Playwright",
+    "error": "Error: page.goto: net::ERR_CONNECTION_TIMED_OUT at https://uc-osnovanie.ru/sertifikaty/\nCall log:\n\u001b[2m  - navigating to \"https://uc-osnovanie.ru/sertifikaty/\", waiting until \"domcontentloaded\"\u001b[22m\n"
+  },
+  {
+    "id": "osnovanie-lk",
+    "url": "https://lk.uc-osnovanie.ru/",
+    "checkedAt": "2026-12-03T08:55:13.335Z",
+    "method": "Edge headless Playwright",
+    "error": "Error: page.goto: net::ERR_CONNECTION_TIMED_OUT at https://lk.uc-osnovanie.ru/\nCall log:\n\u001b[2m  - navigating to \"https://lk.uc-osnovanie.ru/\", waiting until \"domcontentloaded\"\u001b[22m\n"
+  },
+  {
+    "id": "saby-full-tariffs",
+    "url": "https://saby.ru/tariffs",
+    "checkedAt": "2026-12-03T08:55:35.077Z",
+    "method": "Edge headless Playwright",
+    "status": 200,
+    "finalUrl": "https://saby.ru/tariffs",
+    "title": "Тарифы и цены Saby (СБИС)",
+    "sha256": "b4c4665d1f4d0c4377f029bf7632121e52f666a712143d68826565ab01369113",
+    "textLength": 2992
+  },
+  {
+    "id": "tensor-home",
+    "url": "https://tensor.ru/uc",
+    "checkedAt": "2026-12-03T08:55:42.368Z",
+    "method": "Edge headless Playwright",
+    "status": 200,
+    "finalUrl": "https://tensor.ru/ekaterinburg/uc",
+    "title": "Купить ЭЦП в Екатеринбурге от 2000 руб. | Получить электронную подпись в Удостоверяющем центре (УЦ) Тензор",
+    "sha256": "d2e15432a5f3cd2d28fdb6078ec520771f9d51cca04e641c82a266921572f5f2",
+    "textLength": 3565
+  },
+  {
+    "id": "tensor-contacts",
+    "url": "https://tensor.ru/uc/contacts",
+    "checkedAt": "2026-12-03T08:55:45.936Z",
+    "method": "Edge headless Playwright",
+    "status": 200,
+    "finalUrl": "https://tensor.ru/uc/contacts/66-sverdlovskaya-oblast?tab=clients",
+    "title": "УЦ Тензор - Контакты — Свердловская область",
+    "sha256": "249d78eb1a38d23308b4cc5ec2e7fa30e1a7f6fba72dac115b106319ad2bb1fe",
+    "textLength": 1863
+  },
+  {
+    "id": "tensor-partners",
+    "url": "https://tensor.ru/uc/partners",
+    "checkedAt": "2026-12-03T08:55:48.263Z",
+    "method": "Edge headless Playwright",
+    "status": 200,
+    "finalUrl": "https://tensor.ru/uc/partners",
+    "title": "Партнерская программа - Тензор",
+    "sha256": "b44e319bc02dd4b0a9527d3af6dd7246bc6411e9508504394fc7755cc56fe1b7",
+    "textLength": 2418
+  },
+  {
+    "id": "tensor-documents",
+    "url": "https://tensor.ru/about/documents",
+    "checkedAt": "2026-12-03T08:55:50.326Z",
+    "method": "Edge headless Playwright",
+    "status": 404,
+    "finalUrl": "https://tensor.ru/about/documents",
+    "title": "404",
+    "sha256": "578a6c7bf7b96b95e2ec4a1ed79b93613d8bac4df1bc965f042e054945519547",
+    "textLength": 418
+  },
+  {
+    "id": "osnovanie-mchd",
+    "url": "https://uc-osnovanie.ru/mchd/",
+    "checkedAt": "2026-12-03T08:56:36.071Z",
+    "method": "Edge headless Playwright",
+    "error": "Error: page.goto: net::ERR_CONNECTION_TIMED_OUT at https://uc-osnovanie.ru/mchd/\nCall log:\n\u001b[2m  - navigating to \"https://uc-osnovanie.ru/mchd/\", waiting until \"domcontentloaded\"\u001b[22m\n"
+  },
+  {
+    "id": "osnovanie-longread",
+    "url": "https://uc-osnovanie.ru/longread/",
+    "checkedAt": "2026-12-03T08:56:57.504Z",
+    "method": "Edge headless Playwright",
+    "error": "Error: page.goto: net::ERR_CONNECTION_TIMED_OUT at https://uc-osnovanie.ru/longread/\nCall log:\n\u001b[2m  - navigating to \"https://uc-osnovanie.ru/longread/\", waiting until \"domcontentloaded\"\u001b[22m\n"
+  },
+  {
+    "id": "osnovanie-news",
+    "url": "https://uc-osnovanie.ru/novosti/",
+    "checkedAt": "2026-12-03T08:57:18.634Z",
+    "method": "Edge headless Playwright",
+    "error": "Error: page.goto: net::ERR_CONNECTION_TIMED_OUT at https://uc-osnovanie.ru/novosti/\nCall log:\n\u001b[2m  - navigating to \"https://uc-osnovanie.ru/novosti/\", waiting until \"domcontentloaded\"\u001b[22m\n"
+  },
+  {
+    "id": "osnovanie-expert",
+    "url": "https://uc-osnovanie.ru/preapplication/?partnerId=1&source=uc&tariffId=956",
+    "checkedAt": "2026-12-03T08:57:18.896Z",
+    "method": "Edge headless Playwright",
+    "error": "Error: page.goto: net::ERR_CONNECTION_TIMED_OUT at https://uc-osnovanie.ru/preapplication/?partnerId=1&source=uc&tariffId=956\nCall log:\n\u001b[2m  - navigating to \"https://uc-osnovanie.ru/preapplication/?partnerId=1&source=uc&tariffId=956\", waiting until \"domcontentloaded\"\u001b[22m\n"
+  },
+  {
+    "id": "osnovanie-documents-retry",
+    "url": "https://uc-osnovanie.ru/dokumenty/",
+    "checkedAt": "2026-12-03T08:57:39.786Z",
+    "method": "Edge headless Playwright",
+    "error": "Error: page.goto: net::ERR_CONNECTION_TIMED_OUT at https://uc-osnovanie.ru/dokumenty/\nCall log:\n\u001b[2m  - navigating to \"https://uc-osnovanie.ru/dokumenty/\", waiting until \"domcontentloaded\"\u001b[22m\n"
+  },
+  {
+    "id": "saby-promo-rules",
+    "url": "https://online.saby.ru/shared/disk/a36c5d9a-631f-48ea-97e1-8c12ad6a8d7e",
+    "checkedAt": "2026-12-03T08:57:40.030Z",
+    "method": "Edge headless Playwright",
+    "status": 200,
+    "finalUrl": "https://online.saby.ru/disk/a36c5d9a-631f-48ea-97e1-8c12ad6a8d7e",
+    "title": "Правила проведения рекламной акции \"Сдай биометрию - получи сертификат\".docx",
+    "sha256": "f33158c5de961b5952e415aa7e028e80b8b199417062344b6a32e9639833843b",
+    "textLength": 91
+  },
+  {
+    "id": "saby-uc-registry",
+    "url": "https://e-trust.gosuslugi.ru/registry/accreditation/1027600787994",
+    "checkedAt": "2026-12-03T08:57:42.368Z",
+    "method": "Edge headless Playwright",
+    "status": 200,
+    "finalUrl": "https://e-trust.gosuslugi.ru/registry/accreditation/1027600787994",
+    "title": "Портал УФО",
+    "sha256": "b5252070023d306da455a03b22f155b76d65d17112777eab818b2f6794dadb82",
+    "textLength": 1531
+  },
+  {
+    "id": "osnovanie-uc-registry",
+    "url": "https://e-trust.gosuslugi.ru/registry/accreditation/1095260000020",
+    "checkedAt": "2026-12-03T08:57:44.641Z",
+    "method": "Edge headless Playwright",
+    "status": 200,
+    "finalUrl": "https://e-trust.gosuslugi.ru/registry/accreditation/1095260000020",
+    "title": "Портал УФО",
+    "sha256": "ed0196fa4f6ed75c15d6e1c12e04d290ee60da9ffddd17adab1b596d712bb332",
+    "textLength": 947
+  }
+]

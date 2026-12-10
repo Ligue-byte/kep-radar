@@ -1,0 +1,164 @@
+[
+  {
+    "id": "taxcom_home",
+    "url": "https://taxcom.ru/",
+    "checkedAt": "2026-12-03",
+    "retrievedAt": "2026-12-03T08:53:51.203Z",
+    "status": 200,
+    "finalUrl": "https://taxcom.ru/",
+    "sha256": "91e35f3fdcd5cb059bf318e5d8a6fa6d5e447de0c84d9fef02969228b510de5b"
+  },
+  {
+    "id": "taxcom_allnews",
+    "url": "https://taxcom.ru/baza-znaniy/novosti/",
+    "checkedAt": "2026-12-03",
+    "retrievedAt": "2026-12-03T08:53:52.756Z",
+    "status": 404,
+    "finalUrl": "https://taxcom.ru/baza-znaniy/novosti/",
+    "sha256": "d5ea13b4632d15929fd28746ddfe0248fb3c13c62a9ef02b20282f1cfbe7e3a0"
+  },
+  {
+    "id": "taxcom_reportnews",
+    "url": "https://taxcom.ru/baza-znaniy/otchetnost/novosti/",
+    "checkedAt": "2026-12-03",
+    "retrievedAt": "2026-12-03T08:53:54.068Z",
+    "status": 200,
+    "finalUrl": "https://taxcom.ru/baza-znaniy/otchetnost/novosti/",
+    "sha256": "a4f5d3b80a9b0f168ed32c358422dfa6f4be5626f2b24066daf7f5bb5f4245a0"
+  },
+  {
+    "id": "taxcom_edonews",
+    "url": "https://taxcom.ru/baza-znaniy/elektronnyy-dokumentooborot/novosti/",
+    "checkedAt": "2026-12-03",
+    "retrievedAt": "2026-12-03T08:53:55.405Z",
+    "status": 200,
+    "finalUrl": "https://taxcom.ru/baza-znaniy/elektronnyy-dokumentooborot/novosti/",
+    "sha256": "b2541eda2b74fadde44497de8ffb5fe34667da4ddde48e929264ede1bb51ebe5"
+  },
+  {
+    "id": "taxcom_alfa",
+    "url": "https://taxcom.ru/about/partner/alfa-bank/accounting-pack/",
+    "checkedAt": "2026-12-03",
+    "retrievedAt": "2026-12-03T08:53:56.810Z",
+    "status": 200,
+    "finalUrl": "https://taxcom.ru/about/partner/alfa-bank/accounting-pack/",
+    "sha256": "1c8028e5f7882243e5a84cca1d5edbcce529459a2e569b1dcfccfff7de44a43c"
+  },
+  {
+    "id": "taxcom_ozon",
+    "url": "https://taxcom.ru/about/promo/privedi-druga/",
+    "checkedAt": "2026-12-03",
+    "retrievedAt": "2026-12-03T08:53:58.205Z",
+    "status": 200,
+    "finalUrl": "https://taxcom.ru/about/promo/privedi-druga/",
+    "sha256": "437a264a9a90b452fc29c3c5f6793a4566fe07303d4233769d7b72f6d411f53f"
+  },
+  {
+    "id": "taxcom_referral",
+    "url": "https://taxcom.ru/about/partners/referal/",
+    "checkedAt": "2026-12-03",
+    "retrievedAt": "2026-12-03T08:53:59.604Z",
+    "status": 200,
+    "finalUrl": "https://taxcom.ru/about/partners/referal/",
+    "sha256": "5ba1bec78aac39b535095b932d8dc094a3495f481ad715b9bb412ac8405449ce"
+  },
+  {
+    "id": "taxcom_corporate",
+    "url": "https://taxcom.ru/centr/korporativnye-resheniya-taxcom/",
+    "checkedAt": "2026-12-03",
+    "retrievedAt": "2026-12-03T08:54:00.986Z",
+    "status": 200,
+    "finalUrl": "https://taxcom.ru/centr/korporativnye-resheniya-taxcom/",
+    "sha256": "b3e3f8669954414e4ef0f41f23190bb01d6a6a39ee5e00c85db94b314227abfd"
+  },
+  {
+    "id": "taxcom_tus",
+    "url": "https://taxcom.ru/centr/upravlenie-elektronnymi-podpisyami/",
+    "checkedAt": "2026-12-03",
+    "retrievedAt": "2026-12-03T08:54:02.438Z",
+    "status": 200,
+    "finalUrl": "https://taxcom.ru/centr/upravlenie-elektronnymi-podpisyami/",
+    "sha256": "d828eb6e099077ca4552bbe872ef391cd405c87bdde70c50f1447cdd65c8a66e"
+  },
+  {
+    "id": "taxcom_mchd",
+    "url": "https://taxcom.ru/doverennost/",
+    "checkedAt": "2026-12-03",
+    "retrievedAt": "2026-12-03T08:54:03.873Z",
+    "status": 404,
+    "finalUrl": "https://taxcom.ru/doverennost/",
+    "sha256": "1f0c1f28fa839c1197304f513f5109a8a571477fa4d9bb00257dae00692b0f94"
+  },
+  {
+    "id": "taxcom_fns",
+    "url": "https://taxcom.ru/centr/ep-bez-posesheniya-fns/",
+    "checkedAt": "2026-12-03",
+    "retrievedAt": "2026-12-03T08:54:05.216Z",
+    "status": 200,
+    "finalUrl": "https://taxcom.ru/ekaterinburg/centr/ep-bez-posesheniya-fns/",
+    "sha256": "49808381f214298c3b83e41a7573554b0641981b99f41a57b48850bb6ca03318"
+  },
+  {
+    "id": "taxcom_renewal",
+    "url": "https://taxcom.ru/centr/prodlenie-ecp-fns-bez-poseshcheniya-nalogovoj/",
+    "checkedAt": "2026-12-03",
+    "retrievedAt": "2026-12-03T08:54:06.738Z",
+    "status": 200,
+    "finalUrl": "https://taxcom.ru/centr/prodlenie-ecp-fns-bez-poseshcheniya-nalogovoj/",
+    "sha256": "e75452e8cdbc8b67e2bed407c814801ebdf0dbfc32208d36c958ca4d5644c210"
+  },
+  {
+    "id": "astral_remote",
+    "url": "https://astral.ru/aj/elem/kep-dlya-udalennykh-sotrudnikov-poluchenie-sertifikata-cherez-gosklyuch-i-astral-podpis/",
+    "checkedAt": "2026-12-03",
+    "retrievedAt": "2026-12-03T08:54:08.192Z",
+    "status": 200,
+    "finalUrl": "https://astral.ru/aj/elem/kep-dlya-udalennykh-sotrudnikov-poluchenie-sertifikata-cherez-gosklyuch-i-astral-podpis/",
+    "sha256": "4d2864b9afd9b79a097933060d27cb01b7153b209df51f81bd68dceaf1d4a2b8"
+  },
+  {
+    "id": "astral_epd",
+    "url": "https://astral.ru/aj/elem/kep-unep-i-mchd-dlya-epd-kakaya-podpis-nuzhna/",
+    "checkedAt": "2026-12-03",
+    "retrievedAt": "2026-12-03T08:54:11.391Z",
+    "status": 200,
+    "finalUrl": "https://astral.ru/aj/elem/kep-unep-i-mchd-dlya-epd-kakaya-podpis-nuzhna/",
+    "sha256": "71bf5fec814b57790271b2b9d624462ba1d2d1d5e2172885db74c6638da69d73"
+  },
+  {
+    "id": "astral_signnews",
+    "url": "https://astral.ru/aj/elektronnaya-podpis/",
+    "checkedAt": "2026-12-03",
+    "retrievedAt": "2026-12-03T08:54:13.534Z",
+    "status": 200,
+    "finalUrl": "https://astral.ru/aj/elektronnaya-podpis/",
+    "sha256": "f371ba8234e6a75888a4cdf01b16031798580da933bedc7c08bfa8ce01d61b37"
+  },
+  {
+    "id": "astral_about",
+    "url": "https://astral.ru/about/",
+    "checkedAt": "2026-12-03",
+    "retrievedAt": "2026-12-03T08:54:15.485Z",
+    "status": 200,
+    "finalUrl": "https://astral.ru/about/",
+    "sha256": "fcd2a6419f808b718b101cb0200247ce23ea2964edb8a1dc05fcf4725b290054"
+  },
+  {
+    "id": "astral_partners",
+    "url": "https://astral.ru/partners/",
+    "checkedAt": "2026-12-03",
+    "retrievedAt": "2026-12-03T08:54:17.396Z",
+    "status": 200,
+    "finalUrl": "https://astral.ru/partners/",
+    "sha256": "9d711d771f3368ceb2ca8cffff9a9cd57a0bc3d03339c78da4aea39361956d41"
+  },
+  {
+    "id": "astral_dokimobile",
+    "url": "https://astral.ru/products/doki/mobile/",
+    "checkedAt": "2026-12-03",
+    "retrievedAt": "2026-12-03T08:54:19.444Z",
+    "status": 404,
+    "finalUrl": "https://astral.ru/products/doki/mobile/",
+    "sha256": "181f23142eae9432e4c32096b391e1d08a56f8f0b10938c01facebfe886b9f6b"
+  }
+]

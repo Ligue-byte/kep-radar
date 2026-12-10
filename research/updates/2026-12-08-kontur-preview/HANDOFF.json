@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-08",
+  "status": "full_kontur_local_preview_ready_for_review",
+  "file": "УЦ Контур — обновление октябрь 2026.html",
+  "legacyFile": "УЦ Контур — просмотр.html",
+  "scope": "One complete interactive Kontur page, not separate cards. Current Контур worksheet proposals are composed in candidate-kontur.json for local review; this does not approve their application to production sources.",
+  "source": "review-rows.json, read from Контур!A6:Q28 on 08.12.2026",
+  "previewOnly": "NFC location, ESMART wording and other proposed editorial revisions are shown for review and are not promoted to approved source facts by this export.",
+  "sourceChange": "Added missing kontur.slug metadata so profile-specific card, panel and addon keys use kontur instead of undefined. No prices or reputation changed in src/data/kontur.js.",
+  "generator": "node research/updates/2026-12-08-kontur-preview/build.mjs",
+  "verification": "verification.json: complete embedded JavaScript executes with DOM fixtures; all 7 product disclosures and the addon table open and close; syntax and contents checked.",
+  "visualBrowserQa": "Not performed; previously blocked local-file browser automation was not bypassed.",
+  "history": "before/ preserves prior exporter, standalone file and Kontur source data.",
+  "published": false,
+  "reputation": "unchanged"
+}

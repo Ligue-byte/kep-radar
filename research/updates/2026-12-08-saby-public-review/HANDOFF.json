@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-08",
+  "approved": {
+    "item": 38,
+    "row": 7,
+    "appliedToCanonical": true
+  },
+  "newDrafts": [],
+  "scale": "Unchanged against published baseline; see scale-audit.json",
+  "preview": "УЦ Тензор — Saby — обновление октябрь 2026.html",
+  "verification": {
+    "tests": 58,
+    "passed": true,
+    "buildPagesPassed": true,
+    "browserLocalHtmlChecked": false
+  },
+  "findings": "findings.json",
+  "published": false,
+  "reputationUntouched": true,
+  "historyBeforeFollowup": [
+    {
+      "item": 55,
+      "row": 8,
+      "id": "TENZOR-RESTORE-EP-SETUP-20261208",
+      "applied": false
+    },
+    {
+      "item": 54,
+      "row": 10,
+      "id": "TENZOR-GOSKEY-USAGE-TRUST-20261208",
+      "applied": false
+    }
+  ],
+  "applied": [
+    {
+      "item": 38,
+      "row": 9
+    },
+    {
+      "item": 55,
+      "row": 10
+    },
+    {
+      "item": 54,
+      "row": 12
+    }
+  ],
+  "scaleAuditRow": {
+    "item": 56,
+    "row": 7,
+    "beforeEqualsAfter": true
+  },
+  "followup": {
+    "approvedAt": "2026-12-08",
+    "evidence": "approval-current.json",
+    "texts": "followup-applied.json",
+    "lengths": "followup-lengths.json",
+    "methodology": "docs/COMPETITOR_PAGE_METHOD.md",
+    "sheetVisualCheck": "Blocked by automatic browser review at Google authentication; cell values and formats read back via connector",
+    "browserLocalHtmlChecked": false
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-08",
+  "status": "completed_local_no_publication",
+  "verification": "research/updates/2026-12-08-market-sync/verification.json",
+  "canonicalSources": [
+    "research/market/editorial-2026-12-08-approved.json",
+    "research/market/signals/registry-2026-12-08-approved.json",
+    "research/demographics/history.json"
+  ],
+  "fullHtml": "Market — обновление октябрь 2026.html",
+  "cardReviewHtml": "Market — карточки для проверки — обновление октябрь 2026.html",
+  "commands": [
+    "node scripts/generate-market-data.mjs",
+    "node scripts/build-pages.mjs",
+    "node scripts/export-standalone.mjs",
+    "node research/updates/2026-12-08-market-cards/build.mjs",
+    "node --test --test-isolation=none --test-reporter=dot tests/*.test.mjs"
+  ],
+  "published": false,
+  "reputation": "unchanged",
+  "history": "before/, before-hashes.json, previous-root-handoff.json, sheet-before-write.json and sheet-final.json"
+}

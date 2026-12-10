@@ -1,0 +1,15 @@
+{
+  "pass": true,
+  "checks": [
+    "Current working Market has two short periods in descending order",
+    "Archive uses its own data and preserves route when switching back",
+    "History and reload preserve period",
+    "Historical XLSX downloads",
+    "Selector persists on all seven routes",
+    "Mobile menu and long-list scrolling",
+    "GitHub and nested GitLab Pages path prefixes retain working period URLs",
+    "Unavailable period can be recovered with the selector",
+    "Standalone HTML switches periods without a server"
+  ],
+  "browserErrors": []
+}

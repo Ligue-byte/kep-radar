@@ -1,0 +1,83 @@
+[
+  {
+    "id": "taxcom_active_nfc",
+    "url": "https://taxcom.ru/baza-znaniy/effektivnyy-biznes/novosti/elektronnaya-podpis-bez-privyazki-k-ofisu-takskom-i-aktiv-rasshiryayut-vozmozhnosti-dlya-biznesa/",
+    "checkedAt": "2026-12-03",
+    "retrievedAt": "2026-12-03T08:55:58.025Z",
+    "status": 200,
+    "finalUrl": "https://taxcom.ru/baza-znaniy/effektivnyy-biznes/novosti/elektronnaya-podpis-bez-privyazki-k-ofisu-takskom-i-aktiv-rasshiryayut-vozmozhnosti-dlya-biznesa/",
+    "sha256": "62cf448c5c07bc6df4ee12e74ed360b1e93b60e9878b60275074fffd861efe3e"
+  },
+  {
+    "id": "taxcom_alfa_nov",
+    "url": "https://taxcom.ru/baza-znaniy/effektivnyy-biznes/novosti/takskom-i-alfabank-rasshirili-partnyerskuyu-programmu/",
+    "checkedAt": "2026-12-03",
+    "retrievedAt": "2026-12-03T08:56:00.149Z",
+    "status": 200,
+    "finalUrl": "https://taxcom.ru/baza-znaniy/effektivnyy-biznes/novosti/takskom-i-alfabank-rasshirili-partnyerskuyu-programmu/",
+    "sha256": "628e5d9ef3e3755169f33eb222c4afff6a44ce14b6237ac6dbf92f70293586f5"
+  },
+  {
+    "id": "taxcom_cnews",
+    "url": "https://taxcom.ru/baza-znaniy/effektivnyy-biznes/novosti/takskom-prinyal-uchastie-v-cnews-forum-2026/",
+    "checkedAt": "2026-12-03",
+    "retrievedAt": "2026-12-03T08:56:01.679Z",
+    "status": 200,
+    "finalUrl": "https://taxcom.ru/baza-znaniy/effektivnyy-biznes/novosti/takskom-prinyal-uchastie-v-cnews-forum-2026/",
+    "sha256": "df14b149c26ba863eb105db71c63b29840be21084699de71ad14297c5939f527"
+  },
+  {
+    "id": "taxcom_mchd_actual",
+    "url": "https://taxcom.ru/centr/taxcom-mchd-doverennost/",
+    "checkedAt": "2026-12-03",
+    "retrievedAt": "2026-12-03T08:56:03.131Z",
+    "status": 200,
+    "finalUrl": "https://taxcom.ru/centr/taxcom-mchd-doverennost/",
+    "sha256": "9056925521f18e7b6a6f751b79b6aba33f16164ce16d0f59a80c39d7c9a566e2"
+  },
+  {
+    "id": "astral_bundlepromo",
+    "url": "https://astral.ru/discount/common/51952/",
+    "checkedAt": "2026-12-03",
+    "retrievedAt": "2026-12-03T08:56:04.660Z",
+    "status": 200,
+    "finalUrl": "https://astral.ru/discount/common/51952/",
+    "sha256": "a2aacf3ae911e6ddf4238c5753e57190d806e089209f39d22bf819e10bda9016"
+  },
+  {
+    "id": "astral_promo_mchd",
+    "url": "https://astral.ru/discount/astral-doverennost/",
+    "checkedAt": "2026-12-03",
+    "retrievedAt": "2026-12-03T08:56:08.134Z",
+    "status": 200,
+    "finalUrl": "https://astral.ru/discount/astral-doverennost/",
+    "sha256": "4db61cb1e805e0e80f6ae7ad513b08df46923d549b563a973d7bac33414791a5"
+  },
+  {
+    "id": "astral_promo_mchd2",
+    "url": "https://astral.ru/discount/mchd/",
+    "checkedAt": "2026-12-03",
+    "retrievedAt": "2026-12-03T08:56:10.745Z",
+    "status": 200,
+    "finalUrl": "https://astral.ru/discount/mchd/",
+    "sha256": "bc739fa237620f916e4184e2974b9550e55c67c50a8a33b864e70d742c0f6820"
+  },
+  {
+    "id": "astral_mvp",
+    "url": "https://astral.ru/aj/elem/kak-sokratit-razrabotku-mvp-esli-produktu-nuzhny-edo-epd-ili-elektronnaya-podpis/",
+    "checkedAt": "2026-12-03",
+    "retrievedAt": "2026-12-03T08:56:12.588Z",
+    "status": 200,
+    "finalUrl": "https://astral.ru/aj/elem/kak-sokratit-razrabotku-mvp-esli-produktu-nuzhny-edo-epd-ili-elektronnaya-podpis/",
+    "sha256": "6c971aeda27afc3bffc2176ac8470f13ecd6c1dcde21ff429d8a06676b95606b"
+  },
+  {
+    "id": "astral_api_epd",
+    "url": "https://astral.ru/aj/elem/arkhitektura-api-epd-kak-postroit-nadezhnuyu-integratsiyu-s-uchetom-rosta-nagruzki/",
+    "checkedAt": "2026-12-03",
+    "retrievedAt": "2026-12-03T08:56:15.849Z",
+    "status": 200,
+    "finalUrl": "https://astral.ru/aj/elem/arkhitektura-api-epd-kak-postroit-nadezhnuyu-integratsiyu-s-uchetom-rosta-nagruzki/",
+    "sha256": "ba8dfa8dc8707ae50ef2d7f9b66f1c8f4dc2f03929f48a51e607b18ef8db9004"
+  }
+]

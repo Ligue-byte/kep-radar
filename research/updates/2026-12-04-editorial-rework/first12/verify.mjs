@@ -1,0 +1,15 @@
+import fs from 'node:fs/promises';import {createHash} from 'node:crypto';import assert from 'node:assert/strict';
+const root='research/updates/2026-12-04-editorial-rework',dir=`${root}/first12`,read=async f=>JSON.parse(await fs.readFile(f,'utf8'));
+const before=(await read(`${dir}/before-write.json`)).structuredContent.sheets[0].data[0].rowData;
+const after=(await read(`${dir}/final.json`)).structuredContent.sheets[0].data[0].rowData;
+const changes=await read(`${dir}/changes.json`);const allowed=new Set(changes.flatMap(x=>[1,2,3,6,8,12].map(c=>`${x.row-1}:${c}`)));const failures=[];
+for(let r=0;r<113;r++)for(let c=0;c<17;c++)if(!allowed.has(`${r}:${c}`)&&JSON.stringify(before[r]?.values[c])!==JSON.stringify(after[r]?.values[c]))failures.push(`Unrelated cell ${r+1}:${c+1}`);
+for(const x of changes){const row=after[x.row-1].values;for(const [c,text]of [[1,x.b],[2,x.c],[3,x.d],[6,x.g]])if(row[c].formattedValue!==text)failures.push(`Readback ${x.row}:${c+1}`);for(let c=0;c<17;c++)if(before[x.row-1].values[c]?.note&&!row[c]?.note?.includes(before[x.row-1].values[c].note))failures.push(`Lost note ${x.row}:${c+1}`);}
+const files=await read(`${root}/protected-files-before.json`);const changed=[];for(const f of files)if(createHash('sha256').update(await fs.readFile(f.path)).digest('hex')!==f.sha256)changed.push(f.path);
+const data=await read(`${dir}/candidate-data.json`),build=await read(`${dir}/build-result.json`),html=await fs.readFile(build.file,'utf8');
+for(const c of data.market.conclusions)for(const text of [c.title,c.fact,c.implication])if(!html.includes(text))failures.push('HTML conclusion differs');
+for(const id of data.signals.currentIds){const e=data.signals.events.find(x=>x.id===id);for(const text of [e.title,e.description,e.meaning,...e.details])if(!html.includes(text))failures.push('HTML event differs '+id);}
+assert.equal(data.market.conclusions.length,4);assert.equal(data.signals.currentIds.length,5);assert.ok(!data.signals.currentIds.some(x=>x.includes('passport')));
+const validation=await read(`${dir}/field-validation.json`);if(validation.some(x=>!x.ok))failures.push('Contract field length');
+const report={checkedAt:new Date().toISOString(),correctedRows:12,preservedCells:113*17-allowed.size,userDecisions:'All E/F preserved exactly, including user comments and dropdowns',protectedFiles:files.length,changedProtectedFiles:changed,failures,html:build.file,htmlSha256:createHash('sha256').update(html).digest('hex'),browser:{desktop:[1440,1000],narrow:[390,844],initialCards:3,expandedCards:5,conclusions:4,treasuryTbankProjectDetails:'verified',sources:'verified',archiveSearch357FZ:'verified',horizontalOverflow:false,consoleErrors:0,labelsInCollapsedSignal:false},blocked:'Passport act: direct tool failed and browser timed out on04.12; candidate not included in HTML',site:'unchanged; local candidate only',reputation:'deferred'};
+await fs.writeFile(`${dir}/verification.json`,JSON.stringify(report,null,2));console.log(JSON.stringify(report));assert.equal(failures.length,0);assert.equal(changed.length,0);

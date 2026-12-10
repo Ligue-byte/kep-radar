@@ -1,0 +1,129 @@
+[
+  {
+    "key": "fns-legal-2026",
+    "url": "https://www.nalog.gov.ru/rn77/related_activities/statistics_and_analytics/forms/16601803/",
+    "status": 200,
+    "bodyLength": 4111,
+    "links": [
+      {
+        "text": "Подробнее",
+        "url": "https://www.nalog.gov.ru/html/sites/www.new.nalog.ru/files/related_activities/statistics_and_analytics/forms/reg/1ur11_26.zip"
+      },
+      {
+        "text": "Подробнее",
+        "url": "https://www.nalog.gov.ru/html/sites/www.new.nalog.ru/files/related_activities/statistics_and_analytics/forms/reg/1ur10_26.zip"
+      },
+      {
+        "text": "Подробнее",
+        "url": "https://www.nalog.gov.ru/html/sites/www.new.nalog.ru/files/related_activities/statistics_and_analytics/forms/reg/1ur09_26.zip"
+      },
+      {
+        "text": "Подробнее",
+        "url": "https://www.nalog.gov.ru/html/sites/www.new.nalog.ru/files/related_activities/statistics_and_analytics/forms/reg/1ur_2026_08.zip"
+      },
+      {
+        "text": "Подробнее",
+        "url": "https://www.nalog.gov.ru/html/sites/www.new.nalog.ru/files/related_activities/statistics_and_analytics/forms/reg/1ur_2026_07.zip"
+      },
+      {
+        "text": "Подробнее",
+        "url": "https://www.nalog.gov.ru/html/sites/www.new.nalog.ru/files/related_activities/statistics_and_analytics/forms/reg/1ur_2026_06.zip"
+      },
+      {
+        "text": "Подробнее",
+        "url": "https://www.nalog.gov.ru/html/sites/www.new.nalog.ru/files/related_activities/statistics_and_analytics/forms/reg/1ur_2026_05.zip"
+      },
+      {
+        "text": "Подробнее",
+        "url": "https://www.nalog.gov.ru/html/sites/www.new.nalog.ru/files/related_activities/statistics_and_analytics/forms/reg/1ur_2026_04.zip"
+      },
+      {
+        "text": "Подробнее",
+        "url": "https://www.nalog.gov.ru/html/sites/www.new.nalog.ru/files/related_activities/statistics_and_analytics/forms/reg/1ur2026_03.zip"
+      },
+      {
+        "text": "Подробнее",
+        "url": "https://www.nalog.gov.ru/html/sites/www.new.nalog.ru/files/related_activities/statistics_and_analytics/forms/reg/1ur2026_02.zip"
+      }
+    ],
+    "network": [
+      {
+        "url": "https://chat-bot.nalog.ru/restapi/siteconfigs/chatsite",
+        "status": 200,
+        "type": "application/json;charset=utf-8",
+        "file": "fns-legal-2026-775c9e0e38dd.json"
+      }
+    ]
+  },
+  {
+    "key": "fns-ip-2026",
+    "url": "https://www.nalog.gov.ru/rn77/related_activities/statistics_and_analytics/forms/16601804/",
+    "status": 200,
+    "bodyLength": 4641,
+    "links": [
+      {
+        "text": "Подробнее",
+        "url": "https://www.nalog.gov.ru/html/sites/www.new.nalog.ru/files/related_activities/statistics_and_analytics/forms/reg/1ip11_26.zip"
+      },
+      {
+        "text": "Подробнее",
+        "url": "https://www.nalog.gov.ru/html/sites/www.new.nalog.ru/files/related_activities/statistics_and_analytics/forms/reg/1ip10_26.zip"
+      },
+      {
+        "text": "Подробнее",
+        "url": "https://www.nalog.gov.ru/html/sites/www.new.nalog.ru/files/related_activities/statistics_and_analytics/forms/reg/1ip09_26.zip"
+      },
+      {
+        "text": "Подробнее",
+        "url": "https://www.nalog.gov.ru/html/sites/www.new.nalog.ru/files/related_activities/statistics_and_analytics/forms/reg/1ip_2026_08.zip"
+      },
+      {
+        "text": "Подробнее",
+        "url": "https://www.nalog.gov.ru/html/sites/www.new.nalog.ru/files/related_activities/statistics_and_analytics/forms/reg/1ip_2026_07.zip"
+      },
+      {
+        "text": "Подробнее",
+        "url": "https://www.nalog.gov.ru/html/sites/www.new.nalog.ru/files/related_activities/statistics_and_analytics/forms/reg/1ip_2026_06.zip"
+      },
+      {
+        "text": "Подробнее",
+        "url": "https://www.nalog.gov.ru/html/sites/www.new.nalog.ru/files/related_activities/statistics_and_analytics/forms/reg/1ip_2026_05.zip"
+      },
+      {
+        "text": "Подробнее",
+        "url": "https://www.nalog.gov.ru/html/sites/www.new.nalog.ru/files/related_activities/statistics_and_analytics/forms/reg/1ip_2026_04.zip"
+      },
+      {
+        "text": "Подробнее",
+        "url": "https://www.nalog.gov.ru/html/sites/www.new.nalog.ru/files/related_activities/statistics_and_analytics/forms/reg/1ip_2026_03.zip"
+      },
+      {
+        "text": "Подробнее",
+        "url": "https://www.nalog.gov.ru/html/sites/www.new.nalog.ru/files/related_activities/statistics_and_analytics/forms/reg/1ip_2026_02.zip"
+      }
+    ],
+    "network": [
+      {
+        "url": "https://chat-bot.nalog.ru/restapi/siteconfigs/chatsite",
+        "status": 200,
+        "type": "application/json;charset=utf-8",
+        "file": "fns-ip-2026-775c9e0e38dd.json"
+      }
+    ]
+  },
+  {
+    "key": "fns-npd-2025",
+    "url": "https://geochecki-vpd.nalog.gov.ru/api/api/v1/self-employers/count-dynamics/2025",
+    "status": 200,
+    "bodyLength": 908,
+    "links": [],
+    "network": [
+      {
+        "url": "https://geochecki-vpd.nalog.gov.ru/api/api/v1/self-employers/count-dynamics/2025",
+        "status": 200,
+        "type": "application/json; charset=utf-8",
+        "file": "fns-npd-2025-af562bdbc4a8.json"
+      }
+    ]
+  }
+]

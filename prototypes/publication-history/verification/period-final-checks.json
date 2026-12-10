@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-03",
+  "buildPages": "passed",
+  "browserChecks": "13 groups passed",
+  "browserErrors": 0,
+  "originalSnapshotFilesVerified": 75,
+  "liveFilesMatched": 15,
+  "liveVisibleMarketContent": "matched",
+  "menuPeriods": [
+    "Янв–окт 2026",
+    "Янв–сен 2026"
+  ],
+  "menuMaxHeightPx": 170,
+  "sourceChanges": 0,
+  "prototypeIncludedInRelease": false,
+  "outputSha256": "F731FD75504A1F6C74D8D52DA7A04171488551302A20200720C1AEA3E521D9BA"
+}

@@ -1,0 +1,651 @@
+<!DOCTYPE html><html class="tdc" prefix="og: http://ogp.me/ns# ya: http://webmaster.yandex.ru/vocabularies/" lang="ru" style="opacity: 0 !important"><head>
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta http-equiv="Content-Type" content="text/html;charset=utf-8">
+    <meta http-equiv="PICS-Label" content="(PICS-1.1 &quot;http://www.icra.org/pics/vocabularyv03/&quot; l gen true r (n 0 s 0 v 0 l 0) &quot;http://www.icra.org/ratingsv02.html&quot; l gen true r (nz 1 vz 1 lz 1 oz 1 cz 1) &quot;http://www.rsac.org/ratingsv01.html&quot; l gen true r (n 0 s 0 v 0 l 0))">
+    <link href="https://support.kontur.ru/ca/80916-rabota_s_sertifikatami_organizacii" rel="canonical"><meta content="article" property="og:type">
+<meta content="https://support.kontur.ru/ca/80916-rabota_s_sertifikatami_organizacii" property="og:url">
+<meta content="Работа с сертификатами организации — Электронная подпись" property="og:title">
+<meta content="Справка по продуктам Контура" property="og:site_name">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!---->
+<script async="" src="https://www.googletagmanager.com/gtm.js?id=GTM-5RGLWRS"></script><script async="" src="https://www.googletagmanager.com/gtm.js?id=GTM-MTR6BC"></script><script async="">
+	if (!isSearchBot()) {
+		document.documentElement.setAttribute("style", "opacity: 0 !important");
+	}
+	
+	let whiteScreenTimer;
+	
+	init();
+
+	function init() {
+		const supporttedBrowsers = {
+			firefox: 115,
+			chrome: 109,
+			edge: 130,
+			safari: 17
+		};
+
+		const [currentBrowserBrand, currentBrowserVersion] = sayWho();
+
+		if (currentBrowserVersion < supporttedBrowsers[currentBrowserBrand]) {
+			killWhiteScreen();
+			return;
+		}
+		console.debug(currentBrowserBrand, currentBrowserVersion);
+
+		whiteScreenTimer = setTimeout(killWhiteScreen, 4000);
+
+		createAndAppendScript();
+	}
+
+	function createAndAppendScript() {
+		const script = document.createElement('script');
+		script.src = 'https://services.kontur.ru/abtests/api/v1/scripts/main?v=11';
+		script.async = true;
+		script.onerror = killWhiteScreen;
+
+		document.head.append(script);
+	}
+
+	function sayWho() {
+		const { userAgent } = navigator;
+		const match = userAgent.match(/(opera|chrome|safari|firefox|msie|trident(?=\/))\/?\s*(\d+)/i) || [];
+		let temp;
+
+		// Chromium-производные: у них собственный токен версии, а в match попадает Chrome.
+		if (match[1] && /chrome/i.test(match[1])) {
+			temp = userAgent.match(/\bOPR\/(\d+)/);
+			if (temp !== null) return ['opera', parseInt(temp[1], 10)];
+
+			temp = userAgent.match(/\bEdg(?:e|A|iOS)?\/(\d+)/); // Edg/, EdgA/, EdgiOS/, Edge/
+			if (temp !== null) return ['edge', parseInt(temp[1], 10)];
+		}
+
+		const brand = match[1] ? match[1].toLowerCase() : navigator.appName;
+		let version = match[2] ? parseInt(match[2], 10) : NaN;
+
+		temp = userAgent.match(/version\/(\d+)/i);
+		if (temp !== null) version = parseInt(temp[1], 10);
+
+		return [brand, version];
+	}
+
+	function isSearchBot() {
+		const ua = navigator.userAgent;
+
+		if (/googlebot|google-inspectiontool|storebot-google|adsbot-google|mediapartners-google|googleother|apis-google/i.test(ua)) {
+			return true;
+		}
+
+		if (/Yandex(Bot|MobileBot|Images|Video|Media|Webmaster|Pagechecker|RenderResourcesBot|ScreenshotBot|AccessibilityBot|Metrika)/i.test(ua)) {
+			return true;
+		}
+		return false;
+	}
+
+	function killWhiteScreen() {
+		clearTimeout(whiteScreenTimer);
+		document.documentElement.setAttribute("style", "opacity: 1")
+	}
+</script><script src="https://services.kontur.ru/abtests/api/v1/scripts/main?v=11" async=""></script>
+    <title>Работа с&nbsp;сертификатами организации — Электронная подпись — Справка по продуктам Контура</title>
+
+    <link rel="icon" type="image/x-icon" href="/favicon.ico">
+
+    <meta name="yandex-verification" content="43acf0690c9ca29d">
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-MTR6BC');</script>
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-5RGLWRS');</script>
+<!-- End Google Tag Manager -->
+
+
+<!--<script type="text/javascript" src="https://metrika.kontur.ru/tracker/spravka.js"></script> -->
+<script>
+(function(){
+    function getIosOrMacOsInfo() {
+        const userAgent = navigator.userAgent || navigator.vendor || window.opera;
+    
+        let osVersion = null;
+    
+        if (/iPad|iPhone|iPod/.test(userAgent) && !window.MSStream) {
+            osVersion = userAgent.match(/OS (\d+)_(\d+)_?(\d+)?/);
+            if (osVersion) {
+                osVersion = osVersion[1] + '.' + (osVersion[2] || 0);
+            }
+        } else if (/(Macintosh|MacIntel|MacPPC|Mac68K)/.test(userAgent)) {
+            osVersion = userAgent.match(/Mac OS X ([\d_]+)/);
+            if (osVersion) {
+                osVersion = osVersion[1].replace('_', '.');
+            }
+        }
+    
+        let browserName = null;
+        let browserVersion = null;
+    
+        if (/Safari/.test(userAgent)) {
+            browserName = 'Safari';
+            browserVersion = userAgent.match(/Version\/(\d+(\.\d+)*)/);
+            if (browserVersion) {
+                browserVersion = browserVersion[1];
+            }
+        } else if (/Chrome/.test(userAgent)) {
+            browserName = 'Chrome';
+            browserVersion = userAgent.match(/Chrome\/(\d+(\.\d+)*)/);
+            if (browserVersion) {
+                browserVersion = browserVersion[1];
+            }
+        } else if (/Firefox/.test(userAgent)) {
+            browserName = 'Firefox';
+            browserVersion = userAgent.match(/Firefox\/(\d+(\.\d+)*)/);
+            if (browserVersion) {
+                browserVersion = browserVersion[1];
+            }
+        } else if (/Edge/.test(userAgent)) {
+            browserName = 'Edge';
+            browserVersion = userAgent.match(/Edge\/(\d+(\.\d+)*)/);
+            if (browserVersion) {
+                browserVersion = browserVersion[1];
+            }
+        }
+    
+        return {
+            os: {
+                version: osVersion
+            },
+            browser: {
+                name: browserName,
+                version: browserVersion
+            }
+        };
+    }
+
+    const systemAndBrowserInfo = getIosOrMacOsInfo();
+    const isMetrikaLoadPrevented = systemAndBrowserInfo && (
+        systemAndBrowserInfo.browser.name === 'Safari' && systemAndBrowserInfo.browser.version?.startsWith('26')
+        || systemAndBrowserInfo.os.version?.startsWith('26')
+    );
+    
+    if (isMetrikaLoadPrevented) {
+        console.log('metrika load prevented');
+    } else {console.log('metrika loading');
+        const metrikaScript = document.createElement('script');
+        metrikaScript.src = 'https://metrika.kontur.ru/tracker/spravka.js';
+        metrikaScript.async = true;
+        document.head.append(metrikaScript);
+    }
+})();
+</script><script src="https://metrika.kontur.ru/tracker/spravka.js" async=""></script>
+<script type="text/javascript">
+var spravkaQueue = spravkaQueue || [];
+</script>
+<!--подключение стандартного скрипта трекера Контур.Справки siteId=53-->
+
+<!-- <script type="text/javascript" src="https://metrika.kontur.ru/static/js/wiki_tracker_addon.js"></script> подключение скрипта для&nbsp;сбора событий wiki
+<script type="text/javascript">
+var spravkaQueue = []; <!--создание очереди событий трекера
+assignWikiTrackerQueue(spravkaQueue); <!--включение сбора событий wiki 
+</script>-->
+
+<script>
+window.Kontur = window.Kontur || {};
+Kontur.GoogleTagManagerStrictMode = true;
+</script>
+<meta name="google-site-verification" content="kMSOx6gWuZMyR61y35tayJOmvlxFaC1rPRLSViihD5o">
+<!--<meta name="yandex-verification" content="a3beca8ed330da51"  />-->
+<meta name="yandex-verification" content="3d7f64c315a6b8d9">
+
+    
+
+
+        <link rel="preconnect" href="https://s.kontur.ru" crossorigin="">
+        <link rel="dns-prefetch" href="https://s.kontur.ru">
+        <link rel="preload" href="https://s.kontur.ru/common-v2/fonts/LabGrotesque/LabGrotesque-Regular.woff2" as="font" type="font/woff2" crossorigin="anonymous">
+        <link rel="preload" href="https://s.kontur.ru/common-v2/fonts/LabGrotesque/LabGrotesque-Medium.woff2" as="font" type="font/woff2" crossorigin="anonymous">
+        <link rel="preload" href="https://s.kontur.ru/common-v2/fonts/LabGrotesque/LabGrotesque-Bold.woff2" as="font" type="font/woff2" crossorigin="anonymous">
+        <link rel="preload" href="https://s.kontur.ru/common-v2/fonts/LabGrotesque/LabGrotesque-Black.woff2" as="font" type="font/woff2" crossorigin="anonymous">
+
+
+<link rel="stylesheet" href="/front/ver-944344418/build/css/_layout/page-template.css">
+        <script type="application/json" id="utm-inserter-config" data-container-encoded="false">{"urlWhitelist":[".kontur.ru",".diadoc.ru",".kontur-extern.ru",".b-kontur.ru",".buhonline.ru",".e-kontur.ru",".elba.ru",".kontur-inc.com",".kontur-ep.ru",".kontur-lp.ru",".kontur-event.ru",".product-start.ru",".hr-polls.ru",".ktalk.ru","voronkanaima.ru","survey.alchemer.eu","konturbank.ru","https://auth.kontur.ru/"],"promocodeUrlParameterName":"p","filterSelector":null,"forceIncludeCurrentHostInBlacklist":true,"debug":false}</script>
+<script defer="" type="text/javascript" src="/front/ver-944344418/build/js/_layout/utm-promocode-insertion.js"></script><script defer="" type="text/javascript" src="/front/ver-944344418/build/js/webpack-runtime.js"></script>
+<script defer="" type="text/javascript" src="/front/ver-944344418/build/js/_layout/page-template.js"></script>
+
+
+    
+    <script type="text/javascript" src="/front/ver-944344418/build/js/pages/articles.js"></script>
+    
+<script type="text/javascript">
+    window.addEventListener('load', () => {
+        const accessData = {
+            isAuthorized: "False".toLowerCase() === "true",
+            accessLevel: 0,
+            loginUrl: "https://auth.kontur.ru/login"
+        };
+
+        const event = new CustomEvent('authAccessReceived', { detail: accessData });
+        document.dispatchEvent(event);
+    })
+</script>
+
+    <link rel="stylesheet" href="/front/ver-944344418/build/css/pages/articles.css">
+    <script async="" type="text/javascript" src="/front/ver-944344418/build/js/_layout/scroll-up-button.js"></script>
+
+
+    <link rel="preconnect" href="https://esm.kontur.host" crossorigin="">
+<script type="module" src="https://services.kontur.ru/showcase/widget/loader"></script>
+<script type="text/javascript" async="" src="https://metrika.kontur.ru/static/js/tracker.new.js"></script><script src="https://services.kontur.ru/articles/front/ver-935553610/build/js/dependencies-loader.modern.js"></script><script src="https://tp.kontur.ru/support/support_center.js" async=""></script><iframe src="about:blank"></iframe><script src="https://s.kontur.ru/web-sites/libs/jquery/jquery-1.11.3.min.js" crossorigin="anonymous"></script><script src="https://services.kontur.ru/articles/front/ver-935553610/build/js/kontur-module.auxiliary.js"></script></head>
+<body class="header-is-fixed" data-theme-path="/theme/ver-0">
+
+    <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-MTR6BC"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-5RGLWRS"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+
+    <div id="pageWrapper" class="page-layout">
+        <div class="page-layout__inner">
+                <div class="page-layout__header">
+                    
+
+<header class="header header_fixed" data-header="" data-header-sticky="true">
+    <div class="header__inner">
+        <div class="header__item header__item_area-logo">
+            <div class="kontur-logo kontur-logo_product" data-logo="">
+                <span data-logo-product="">
+                        <a href="/" class="kontur-logo__item">
+        <picture>
+            <source srcset="https://s.kontur.ru/common-v2/logos/logo-help-32.svg" media="(max-width: 767px)" height="24">
+            <img src="https://s.kontur.ru/common-v2/logos/logo-help-32.svg" class="kontur-logo-image" height="32" alt="Контур.Помощь">
+        </picture>
+                        </a>
+                </span>
+            </div>
+        </div>
+                <div class="header__item header__item_area-navigation">
+        <ol class="breadcrumbs breadcrumbs_help" data-breadcrumbs="">
+                <li class="breadcrumbs__item breadcrumbs-item">
+                    <a class="breadcrumbs-item__link" href="https://support.kontur.ru/ca" data-breadcrumbs-link="">
+                            <picture>
+                                <source srcset="https://s.kontur.ru/common-v2/icons-products/ca/ca-24.svg" width="16" height="16" media="(max-width: 767px)">
+                                <img src="https://s.kontur.ru/common-v2/icons-products/ca/ca-24.svg" alt="" width="24" height="24">
+                            </picture>
+                        <span>Электронная подпись</span>
+                    </a>
+                        <img src="https://s.kontur.ru/common-v2/icons-ui/black/arrow-a-right/arrow-a-right-16-regular.svg" width="16" height="16" aria-hidden="true">
+                </li>
+                <li class="breadcrumbs__item breadcrumbs-item">
+                    <a class="breadcrumbs-item__link" href="https://support.kontur.ru/ca/lichnyj_kabinet_organizacii" data-breadcrumbs-link="">
+                        <span>Личный кабинет организации</span>
+                    </a>
+                </li>
+        </ol>
+                </div>
+                <a id="fullscreen-search-opener" href="/ca/search" aria-label="Поиск по сайту" class="header__item header__item_area-search">
+                    <img src="https://s.kontur.ru/common-v2/icons-ui/black/search-loupe/search-loupe-16-solid.svg" alt="" class="header__loop">
+                    <span>Поиск по инструкциям</span>
+                </a>
+    </div>
+</header>
+
+
+                </div>
+            <div class="page-layout__content">
+                
+
+
+
+ <svg version="1.1" width="0" height="0" viewBox="0 0 0 0" display="none"> <defs>  <g id="publications-comments-icon" fill="none"> <path fill-rule="evenodd" clip-rule="evenodd" d="M1 9.5C1 10.8807 2.11929 12 3.5 12H4V11H3.5C2.67157 11 2 10.3284 2 9.5L2 4.5C2 3.67157 2.67157 3 3.5 3L11.5 3C12.3284 3 13 3.67157 13 4.5V9.5C13 10.3284 12.3284 11 11.5 11H9.25L7.5 12L11.5 12C12.8807 12 14 10.8807 14 9.5V4.5C14 3.11929 12.8807 2 11.5 2H3.5C2.11929 2 1 3.11929 1 4.5V9.5Z" fill="currentColor"></path> <path d="M10 11.5H9.15139C9.05268 11.5 8.95617 11.5292 8.87404 11.584L5.27735 13.9818C4.94507 14.2033 4.5 13.9651 4.5 13.5657V12C4.5 11.7239 4.27614 11.5 4 11.5V11.5" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"></path> </g> <g id="eye-open-icon"> <path fill-rule="evenodd" clip-rule="evenodd" d="M7.99976 5.00082C6.34334 5.00082 5.00054 6.34362 5.00054 8.00005C5.00054 9.65647 6.34334 10.9993 7.99976 10.9993C9.65619 10.9993 10.999 9.65647 10.999 8.00005C10.999 6.34362 9.65619 5.00082 7.99976 5.00082ZM6.00054 8.00005C6.00054 6.89591 6.89562 6.00082 7.99976 6.00082C9.10391 6.00082 9.99899 6.89591 9.99899 8.00005C9.99899 9.10419 9.10391 9.99927 7.99976 9.99927C6.89562 9.99927 6.00054 9.10419 6.00054 8.00005Z" fill="currentColor"></path> <path fill-rule="evenodd" clip-rule="evenodd" d="M7.99977 2.75C4.59405 2.75 1.6823 4.85238 0.531405 7.81917C0.486276 7.9355 0.486277 8.0645 0.531405 8.18084C1.6823 11.1476 4.59405 13.25 7.99977 13.25C11.4055 13.25 14.3172 11.1476 15.4681 8.18083C15.5133 8.0645 15.5133 7.9355 15.4681 7.81917C14.3172 4.85238 11.4055 2.75 7.99977 2.75ZM7.99977 12.25C5.08352 12.25 2.58742 10.4929 1.53687 8C2.58742 5.50712 5.08352 3.75 7.99977 3.75C10.916 3.75 13.4121 5.50712 14.4627 8C13.4121 10.4929 10.916 12.25 7.99977 12.25Z" fill="currentColor"></path> </g>  </defs> </svg> <link rel="stylesheet" href="https://services.kontur.ru/articles/front/ver-935553610/build/css/framework.css"><link rel="stylesheet" href="https://services.kontur.ru/articles/front/ver-935553610/build/css/common.css"><link media="print" rel="stylesheet" href="https://services.kontur.ru/articles/front/ver-935553610/build/css/print.css"><style css-vars-ponyfill=""> :root { --color-primary-product: #FE4C4C; --color-primary-link: #015CCB; --color-accent-product: #6C1D45; }</style>
+ 
+ <link rel="stylesheet" href="https://services.kontur.ru/articles/front/ver-935553610/build/css/article.css"><link rel="stylesheet" href="https://services.kontur.ru/articles/front/ver-935553610/build/css/help/all-pages.css">        <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" width="0" height="0" viewBox="0 0 0 0" style="position:absolute;"> <defs> <filter id="ProductColorFilter" color-interpolation-filters="sRGB"> <feColorMatrix type="matrix" values="0 0 0 0 0.99607843 0 0 0 0 0.29803923 0 0 0 0 0.29803923 0 0 0 1 0"> </feColorMatrix> </filter> <filter id="InvertedProductColorFilter" color-interpolation-filters="sRGB"> <feColorMatrix type="matrix" values="0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 1 0"></feColorMatrix> </filter> <filter id="Color858585" color-interpolation-filters="sRGB"> <feColorMatrix type="matrix" values="0 0 0 0 0.49803922 0 0 0 0 0.5019608 0 0 0 0 0.52156866 0 0 0 1 0"></feColorMatrix> </filter> <filter id="ColorFC7630" color-interpolation-filters="sRGB"> <feColorMatrix type="matrix" values="0 0 0 0 0.9882353 0 0 0 0 0.4627451 0 0 0 0 0.1882353 0 0 0 1 0"></feColorMatrix> </filter> </defs> </svg> <div id="banner-contrast-block" hidden=""> <div class="no-background"></div></div><div class="service-article-embedded service-article-embedded_layout-article" data-service-articles-layout=""> <div class="lp-styles"> <div id="article-content" class="article-content" data-article-content=""> <section class="section section_no-indents"> <div class="section-block section-block_no-indents mw-100"> <div class="row flex-column-reverse flex-md-row-reverse flex-lg-row">  <div class="col-md-4 col-lg-3 no-print"> <div class="side-menu-wrapper"> <div class="d-inline-block"> <div class="side-menu" data-sa-div-menu="false"> <a class="side-menu__title d-md-none" href="https://support.kontur.ru/ca/lichnyj_kabinet_organizacii" data-sa-div-menu-title=""> Личный кабинет организации </a>  <div class="side-menu__list" data-load-offline-container="" data-sa-div-menu-list="">  <a class="side-menu__link " href="https://support.kontur.ru/ca/80791-vxod_i_sozdanie_organizacii">Вход и&nbsp;создание организации </a>  <a class="side-menu__link " href="https://support.kontur.ru/ca/80796-kak_dobavit_administratora">Как добавить администратора </a>  <a class="side-menu__link " href="https://support.kontur.ru/ca/80891-nastrojka_uvedomlenij">Настройка уведомлений </a>  <a class="side-menu__link side-menu__link_active" href="https://support.kontur.ru/ca/80916-rabota_s_sertifikatami_organizacii">Работа с&nbsp;сертификатами организации </a>  </div> </div>  </div> </div> </div>  <div class="col-md-8 col-lg-6 col-xl-7 "> <div class="help-article"> <h1 class="service-content-head service-content-head__title_size-medium"> Работа с&nbsp;сертификатами организации </h1>  
+ <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","item":{"@type":"WebPage","@id":"https://support.kontur.ru/ca","name":"\u042D\u043B\u0435\u043A\u0442\u0440\u043E\u043D\u043D\u0430\u044F \u043F\u043E\u0434\u043F\u0438\u0441\u044C"},"position":1},{"@type":"ListItem","item":{"@type":"WebPage","@id":"https://support.kontur.ru/ca/lichnyj_kabinet_organizacii","name":"\u041B\u0438\u0447\u043D\u044B\u0439 \u043A\u0430\u0431\u0438\u043D\u0435\u0442 \u043E\u0440\u0433\u0430\u043D\u0438\u0437\u0430\u0446\u0438\u0438"},"position":2}]}</script><script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","identifier":"80916","image":"https://s.kontur.ru/common-v2/icons-products/kontur/avatar/kontur-avatar-512.png","mainEntityOfPage":{"@type":"WebPage","@id":"https://support.kontur.ru/ca/80916-rabota_s_sertifikatami_organizacii"},"about":[{"@type":"Thing","name":"\u042D\u043B\u0435\u043A\u0442\u0440\u043E\u043D\u043D\u0430\u044F \u043F\u043E\u0434\u043F\u0438\u0441\u044C"},{"@type":"Thing","name":"\u042D\u043B\u0435\u043A\u0442\u0440\u043E\u043D\u043D\u0430\u044F \u043F\u043E\u0434\u043F\u0438\u0441\u044C - \u041B\u0438\u0447\u043D\u044B\u0439 \u043A\u0430\u0431\u0438\u043D\u0435\u0442 \u043E\u0440\u0433\u0430\u043D\u0438\u0437\u0430\u0446\u0438\u0438"}],"alternativeHeadline":"\u0420\u0430\u0431\u043E\u0442\u0430 \u0441\u00A0\u0441\u0435\u0440\u0442\u0438\u0444\u0438\u043A\u0430\u0442\u0430\u043C\u0438 \u043E\u0440\u0433\u0430\u043D\u0438\u0437\u0430\u0446\u0438\u0438","dateModified":"2025-09-03T08:19:00+03:00","datePublished":"2025-09-03T08:19:00+03:00","headline":"\u0420\u0430\u0431\u043E\u0442\u0430 \u0441\u00A0\u0441\u0435\u0440\u0442\u0438\u0444\u0438\u043A\u0430\u0442\u0430\u043C\u0438 \u043E\u0440\u0433\u0430\u043D\u0438\u0437\u0430\u0446\u0438\u0438","publisher":{"@type":"Organization","name":"\u041A\u043E\u043D\u0442\u0443\u0440","logo":{"@type":"ImageObject","url":"https://s.kontur.ru/common-v2/icons-products/kontur/avatar/kontur-avatar-512.png"}},"text":"\u003Cp\u003E\u0412\u0026nbsp;\u0440\u0430\u0437\u0434\u0435\u043B\u0435 \u00AB\u0421\u0435\u0440\u0442\u0438\u0444\u0438\u043A\u0430\u0442\u044B \u043E\u0440\u0433\u0430\u043D\u0438\u0437\u0430\u0446\u0438\u0438\u00BB \u0441\u043E\u0431\u0440\u0430\u043D\u0430 \u0438\u043D\u0444\u043E\u0440\u043C\u0430\u0446\u0438\u044F \u043F\u043E\u0026nbsp;\u0432\u0441\u0435\u043C \u0441\u0435\u0440\u0442\u0438\u0444\u0438\u043A\u0430\u0442\u0430\u043C \u0432\u0430\u0448\u0435\u0439 \u043E\u0440\u0433\u0430\u043D\u0438\u0437\u0430\u0446\u0438\u0438, \u0432\u044B\u043F\u0443\u0449\u0435\u043D\u043D\u044B\u043C \u0432\u0026nbsp;\u041A\u043E\u043D\u0442\u0443\u0440\u0435, \u0430\u0026nbsp;\u0442\u0430\u043A\u0436\u0435 \u0441\u0435\u0440\u0442\u0438\u0444\u0438\u043A\u0430\u0442\u0430\u043C \u0434\u0440\u0443\u0433\u0438\u0445 \u003Cspan macro=\u0022Definition\u0022 id=\u002212\u0022\u003E\u003Cbr /\u003E\r\n\u0423\u0426 - \u0423\u0434\u043E\u0441\u0442\u043E\u0432\u0435\u0440\u044F\u044E\u0449\u0438\u0439 \u0446\u0435\u043D\u0442\u0440\u0026nbsp;\u2014 \u043E\u0440\u0433\u0430\u043D\u0438\u0437\u0430\u0446\u0438\u044F, \u043A\u043E\u0442\u043E\u0440\u0430\u044F \u0438\u043C\u0435\u0435\u0442 \u043F\u0440\u0430\u0432\u043E \u0432\u044B\u043F\u0443\u0441\u043A\u0430\u0442\u044C \u0441\u0435\u0440\u0442\u0438\u0444\u0438\u043A\u0430\u0442\u044B \u044D\u043B\u0435\u043A\u0442\u0440\u043E\u043D\u043D\u043E\u0439 \u043F\u043E\u0434\u043F\u0438\u0441\u0438\u003Cbr /\u003E\r\n\u003C/span\u003E, \u0441\u0026nbsp;\u043A\u043E\u0442\u043E\u0440\u044B\u043C\u0438 \u0441\u043E\u0442\u0440\u0443\u0434\u043D\u0438\u043A\u0438 \u0440\u0430\u0431\u043E\u0442\u0430\u044E\u0442 \u0432\u0026nbsp;\u0414\u0438\u0430\u0434\u043E\u043A\u0435.\u0026nbsp;\u0417\u0434\u0435\u0441\u044C\u0026nbsp;\u0436\u0435 \u043C\u043E\u0436\u043D\u043E \u0441\u043E\u0437\u0434\u0430\u0432\u0430\u0442\u044C \u0437\u0430\u044F\u0432\u043A\u0438 \u043D\u0430\u0026nbsp;\u043E\u0431\u043D\u043E\u0432\u043B\u0435\u043D\u0438\u0435 \u0438\u0026nbsp;\u043D\u0430\u0026nbsp;\u0434\u043E\u0431\u0430\u0432\u043B\u0435\u043D\u0438\u0435 \u043D\u043E\u0432\u044B\u0445 \u0441\u0435\u0440\u0442\u0438\u0444\u0438\u043A\u0430\u0442\u043E\u0432. \u0414\u043E\u043F\u043E\u043B\u043D\u0438\u0442\u0435\u043B\u044C\u043D\u043E \u043D\u0430\u0026nbsp;\u0441\u043F\u0438\u0441\u043A\u0435 \u0441\u0435\u0440\u0442\u0438\u0444\u0438\u043A\u0430\u0442\u043E\u0432 \u0438\u0026nbsp;\u0432\u043D\u0443\u0442\u0440\u0438 \u043A\u0430\u0440\u0442\u043E\u0447\u043A\u0438 \u0441\u0435\u0440\u0442\u0438\u0444\u0438\u043A\u0430\u0442\u0430 \u0431\u0443\u0434\u0435\u0442 \u043F\u043E\u043A\u0430\u0437\u0430\u043D\u0430 \u0438\u043D\u0444\u043E\u0440\u043C\u0430\u0446\u0438\u044F \u043E\u0026nbsp;\u003Cspan macro=\u0022Definition\u0022 id=\u00229\u0022\u003E\u003Cbr /\u003E\r\n\u041C\u0427\u0414 - \u041C\u0430\u0448\u0438\u043D\u043E\u0447\u0438\u0442\u0430\u0435\u043C\u0430\u044F \u0434\u043E\u0432\u0435\u0440\u0435\u043D\u043D\u043E\u0441\u0442\u044C, \u043F\u043E\u0434\u0442\u0432\u0435\u0440\u0436\u0434\u0430\u044E\u0449\u0430\u044F \u043F\u043E\u043B\u043D\u043E\u043C\u043E\u0447\u0438\u044F \u0441\u043E\u0442\u0440\u0443\u0434\u043D\u0438\u043A\u0430 \u0438\u0026nbsp;\u0435\u0433\u043E \u043F\u0440\u0438\u043D\u0430\u0434\u043B\u0435\u0436\u043D\u043E\u0441\u0442\u044C \u043A\u0026nbsp;\u043A\u043E\u043C\u043F\u0430\u043D\u0438\u0438. \u0418\u0441\u043F\u043E\u043B\u044C\u0437\u0443\u0435\u0442\u0441\u044F, \u043A\u043E\u0433\u0434\u0430 \u0441\u043E\u0442\u0440\u0443\u0434\u043D\u0438\u043A \u0441\u0026nbsp;\u0441\u0435\u0440\u0442\u0438\u0444\u0438\u043A\u0430\u0442\u043E\u043C \u0444\u0438\u0437\u043B\u0438\u0446\u0430 \u043F\u043E\u0434\u043F\u0438\u0441\u044B\u0432\u0430\u0435\u0442 \u0434\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B \u043A\u043E\u043C\u043F\u0430\u043D\u0438\u0438. \u0412\u0026nbsp;\u041C\u0427\u0414 \u0441\u043E\u0434\u0435\u0440\u0436\u0430\u0442\u0441\u044F \u0434\u0430\u043D\u043D\u044B\u0435 \u043E\u0026nbsp;\u0434\u043E\u0432\u0435\u0440\u0438\u0442\u0435\u043B\u0435 (\u043E\u0440\u0433\u0430\u043D\u0438\u0437\u0430\u0446\u0438\u0438, \u043A\u043E\u0442\u043E\u0440\u0430\u044F \u0432\u044B\u0434\u0430\u043B\u0430 \u0434\u043E\u0432\u0435\u0440\u0435\u043D\u043D\u043E\u0441\u0442\u044C), \u0434\u043E\u0432\u0435\u0440\u0435\u043D\u043D\u043E\u043C \u043B\u0438\u0446\u0435 (\u0444\u0438\u0437\u043B\u0438\u0446\u043E, \u043A\u043E\u0442\u043E\u0440\u043E\u0435 \u0443\u043F\u043E\u043B\u043D\u043E\u043C\u043E\u0447\u0435\u043D\u043E \u0441\u043E\u0432\u0435\u0440\u0448\u0430\u0442\u044C \u0434\u0435\u0439\u0441\u0442\u0432\u0438\u0435) \u0438\u0026nbsp;\u043F\u043E\u043B\u043D\u043E\u043C\u043E\u0447\u0438\u044F\u0445\u003Cbr /\u003E\r\n\u003C/span\u003E.\u003C/p\u003E\u003Cbr /\u003E\r\n\u003Cbr /\u003E\r\n\u003Cdiv header=\u0022\u0022 macro=\u0022toc\u0022\u003E\u003C/div\u003E\u003Cbr /\u003E\r\n\u003Cbr /\u003E\r\n\u003Ch2 id=\u0022header_80916_1\u0022\u003E\u0412\u043A\u043B\u0430\u0434\u043A\u0430 \u00AB\u0417\u0430\u044F\u0432\u043A\u0438\u00BB\u003C/h2\u003E\u003Cbr /\u003E\r\n\u003Cbr /\u003E\r\n\u003Cp\u003E\u003C/p\u003E\u003Cbr /\u003E\r\n\u003Cbr /\u003E\r\n\u003Cp\u003E\u041D\u0430\u0026nbsp;\u044D\u0442\u043E\u0439 \u0432\u043A\u043B\u0430\u0434\u043A\u0435 \u043C\u043E\u0436\u043D\u043E \u0441\u043B\u0435\u0434\u0438\u0442\u044C \u0437\u0430\u0026nbsp;\u0441\u0442\u0430\u0442\u0443\u0441\u0430\u043C\u0438 \u0437\u0430\u044F\u0432\u043E\u043A \u043D\u0430\u0026nbsp;\u0432\u044B\u043F\u0443\u0441\u043A \u0441\u0435\u0440\u0442\u0438\u0444\u0438\u043A\u0430\u0442\u043E\u0432:\u003C/p\u003E\u003Cbr /\u003E\r\n\u003Cbr /\u003E\r\n\u003Cul\u003E\u003Cbr /\u003E\r\n\t\u003Cli\u003E\u041D\u043E\u0432\u0430\u044F \u0437\u0430\u044F\u0432\u043A\u0430\u0026nbsp;\u2014 \u0432\u043B\u0430\u0434\u0435\u043B\u044C\u0446\u0443 \u0441\u0435\u0440\u0442\u0438\u0444\u0438\u043A\u0430\u0442\u0430 \u043D\u0435\u043E\u0431\u0445\u043E\u0434\u0438\u043C\u043E \u0437\u0430\u043F\u043E\u043B\u043D\u0438\u0442\u044C \u0437\u0430\u044F\u0432\u043A\u0443 \u043F\u043E\u0026nbsp;\u0438\u043D\u0441\u0442\u0440\u0443\u043A\u0446\u0438\u0438\u0026nbsp;\u003Cspan macro=\u0022ArticleLink\u0022 url=\u0022https://support.kontur.ru/ca/38743-vypusk_novogo_sertifikata_kep\u0022 autotitle=\u0022\u0412\u044B\u043F\u0443\u0441\u043A \u043D\u043E\u0432\u043E\u0433\u043E \u0441\u0435\u0440\u0442\u0438\u0444\u0438\u043A\u0430\u0442\u0430 \u041A\u042D\u041F \u043D\u0430\u0026nbsp;\u0444\u0438\u0437\u043B\u0438\u0446\u043E\u0022 targetblank=\u0022true\u0022 id=\u002238743\u0022\u003E\u003C/span\u003E.\u003C/li\u003E\u003Cbr /\u003E\r\n\t\u003Cli\u003E\u0417\u0430\u044F\u0432\u043A\u0430 \u043E\u0434\u043E\u0431\u0440\u0435\u043D\u0430\u0026nbsp;\u2014 \u0443\u003Cspan\u003E\u0434\u043E\u0441\u0442\u043E\u0432\u0435\u0440\u044F\u044E\u0449\u0438\u0439 \u0446\u0435\u043D\u0442\u0440 \u043F\u0440\u043E\u0432\u0435\u0440\u0438\u043B\u0026nbsp;\u0437\u0430\u044F\u0432\u043A\u0443, \u0432\u043B\u0430\u0434\u0435\u043B\u044C\u0446\u0443 \u0441\u0435\u0440\u0442\u0438\u0444\u0438\u043A\u0430\u0442\u0430 \u043C\u043E\u0436\u043D\u043E \u043F\u0440\u043E\u0434\u043E\u043B\u0436\u0430\u0442\u044C \u0432\u044B\u043F\u0443\u0441\u043A \u0441\u0435\u0440\u0442\u0438\u0444\u0438\u043A\u0430\u0442\u0430.\u0026nbsp;\u003C/span\u003E\u003C/li\u003E\u003Cbr /\u003E\r\n\t\u003Cli\u003E\u0417\u0430\u044F\u0432\u043A\u0430 \u043E\u0442\u043A\u043B\u043E\u043D\u0435\u043D\u0430\u0026nbsp;\u2014 \u0432\u043B\u0430\u0434\u0435\u043B\u044C\u0446\u0443 \u0441\u0435\u0440\u0442\u0438\u0444\u0438\u043A\u0430\u0442\u0430 \u043D\u0443\u0436\u043D\u043E \u0438\u0441\u043F\u0440\u0430\u0432\u0438\u0442\u044C \u043E\u0448\u0438\u0431\u043A\u0438 \u0432\u0026nbsp;\u0437\u0430\u044F\u0432\u043A\u0435 \u0438\u0026nbsp;\u043E\u0442\u043F\u0440\u0430\u0432\u0438\u0442\u044C \u0435\u0435 \u043D\u0430\u0026nbsp;\u043F\u0440\u043E\u0432\u0435\u0440\u043A\u0443 \u043F\u043E\u0432\u0442\u043E\u0440\u043D\u043E (\u003Cspan macro=\u0022ArticleLink\u0022 url=\u0022https://support.kontur.ru/ca/38770-poluchen_otkaz_v_vydache_sertifikata\u0022 title=\u0022\u043F\u043E\u0434\u0440\u043E\u0431\u043D\u0430\u044F \u0438\u043D\u0441\u0442\u0440\u0443\u043A\u0446\u0438\u044F\u0022 autotitle=\u0022\u041F\u043E\u043B\u0443\u0447\u0435\u043D \u043E\u0442\u043A\u0430\u0437 \u0432\u0026nbsp;\u0432\u044B\u0434\u0430\u0447\u0435 \u0441\u0435\u0440\u0442\u0438\u0444\u0438\u043A\u0430\u0442\u0430\u0022 targetblank=\u0022true\u0022 id=\u002238770\u0022\u003E\u003C/span\u003E).\u003C/li\u003E\u003Cbr /\u003E\r\n\t\u003Cli\u003E\u003Cbr /\u003E\r\n\t\u003Cp\u003E\u041F\u043E\u0434\u0442\u0432\u0435\u0440\u0436\u0434\u0435\u043D\u0438\u0435 \u043B\u0438\u0447\u043D\u043E\u0441\u0442\u0438 \u2014\u0026nbsp;\u003Cspan\u003E\u0432\u043B\u0430\u0434\u0435\u043B\u044C\u0446\u0443 \u0441\u0435\u0440\u0442\u0438\u0444\u0438\u043A\u0430\u0442\u0430 \u043D\u0443\u0436\u043D\u043E \u043F\u0440\u0438\u0435\u0445\u0430\u0442\u044C \u0432\u0026nbsp;\u0441\u0435\u0440\u0432\u0438\u0441\u043D\u044B\u0439 \u0446\u0435\u043D\u0442\u0440 \u041A\u043E\u043D\u0442\u0443\u0440\u0430 \u0438\u043B\u0438\u0026nbsp;\u0434\u043E\u0436\u0434\u0430\u0442\u044C\u0441\u044F \u043A\u0443\u0440\u044C\u0435\u0440\u0430 \u0434\u043B\u044F\u0026nbsp;\u043F\u043E\u0434\u0442\u0432\u0435\u0440\u0436\u0434\u0435\u043D\u0438\u044F \u043B\u0438\u0447\u043D\u043E\u0441\u0442\u0438. \u0422\u043E\u0447\u043D\u044B\u0439 \u043F\u043E\u0440\u044F\u0434\u043E\u043A \u0434\u0435\u0439\u0441\u0442\u0432\u0438\u0439 \u0431\u0443\u0434\u0435\u0442 \u0443\u043A\u0430\u0437\u0430\u043D \u0432\u0026nbsp;\u0441\u0442\u0430\u0442\u0443\u0441\u0435.\u003C/span\u003E\u003C/p\u003E\u003Cbr /\u003E\r\n\t\u003C/li\u003E\u003Cbr /\u003E\r\n\t\u003Cli\u003E\u003Cbr /\u003E\r\n\t\u003Cp\u003E\u0421\u0435\u0440\u0442\u0438\u0444\u0438\u043A\u0430\u0442 \u0432\u044B\u043F\u0443\u0441\u043A\u0430\u0435\u0442\u0441\u044F\u0026nbsp;\u2014 \u043D\u0435\u043E\u0431\u0445\u043E\u0434\u0438\u043C\u043E \u0434\u043E\u0436\u0434\u0430\u0442\u044C\u0441\u044F \u0432\u044B\u043F\u0443\u0441\u043A\u0430 \u0441\u0435\u0440\u0442\u0438\u0444\u0438\u043A\u0430\u0442\u0430, \u0430\u0026nbsp;\u0437\u0430\u0442\u0435\u043C \u043F\u0435\u0440\u0435\u0439\u0442\u0438 \u043A\u0026nbsp;\u003Cspan macro=\u0022ArticleLink\u0022 url=\u0022https://support.kontur.ru/ca/38743-vypusk_novogo_sertifikata_kep#header_38743_6\u0022 title=\u0022\u0443\u0441\u0442\u0430\u043D\u043E\u0432\u043A\u0435\u0022 autotitle=\u0022\u0412\u044B\u043F\u0443\u0441\u043A \u043D\u043E\u0432\u043E\u0433\u043E \u0441\u0435\u0440\u0442\u0438\u0444\u0438\u043A\u0430\u0442\u0430 \u041A\u042D\u041F \u043D\u0430\u0026nbsp;\u0444\u0438\u0437\u043B\u0438\u0446\u043E\u0022 targetblank=\u0022true\u0022 id=\u002238743\u0022\u003E\u003C/span\u003E.\u003C/p\u003E\u003Cbr /\u003E\r\n\t\u003C/li\u003E\u003Cbr /\u003E\r\n\u003C/ul\u003E\u003Cbr /\u003E\r\n\u003Cbr /\u003E\r\n\u003Cp\u003E[/Content]\u003C/p\u003E\u003Cbr /\u003E\r\n\u003Cbr /\u003E\r\n\u003Cdiv alt=\u0022\u0022 author=\u0022\u0022 author-url=\u0022\u0022 description=\u0022\u0022 height=\u0022\u0022 macro=\u0022Img\u0022 style=\u0022interface\u0022 url=\u0022/Files/Modules/Article/80916i/rabota_s_sertifikatami_1.png?t=1783331314\u0022 wide=\u0022false\u0022 width=\u0022\u0022\u003E\u003C/div\u003E\u003Cbr /\u003E\r\n\u003Cbr /\u003E\r\n\u003Ch2 id=\u0022header_80916_2\u0022\u003E\u0412\u043A\u043B\u0430\u0434\u043A\u0430 \u00AB\u0414\u0435\u0439\u0441\u0442\u0432\u0443\u044E\u0449\u0438\u0435\u00BB\u003C/h2\u003E\u003Cbr /\u003E\r\n\u003Cbr /\u003E\r\n\u003Cp\u003E\u003C/p\u003E\u003Cbr /\u003E\r\n\u003Cbr /\u003E\r\n\u003Cp\u003E\u041D\u0430\u0026nbsp;\u044D\u0442\u043E\u0439 \u0432\u043A\u043B\u0430\u0434\u043A\u0435 \u0441\u043E\u0431\u0440\u0430\u043D\u044B\u0026nbsp;\u0432\u0441\u0435 \u0434\u0435\u0439\u0441\u0442\u0432\u0443\u044E\u0449\u0438\u0435 \u0441\u0435\u0440\u0442\u0438\u0444\u0438\u043A\u0430\u0442\u044B \u0441\u043E\u0442\u0440\u0443\u0434\u043D\u0438\u043A\u043E\u0432 \u043E\u0440\u0433\u0430\u043D\u0438\u0437\u0430\u0446\u0438\u0438, \u0432\u044B\u043F\u0443\u0449\u0435\u043D\u043D\u044B\u0435 \u0432\u0026nbsp;\u041A\u043E\u043D\u0442\u0443\u0440\u0435,\u0026nbsp;\u0430\u0026nbsp;\u0442\u0430\u043A\u0436\u0435 \u0441\u0435\u0440\u0442\u0438\u0444\u0438\u043A\u0430\u0442\u044B, \u0432\u044B\u043F\u0443\u0449\u0435\u043D\u043D\u044B\u0435 \u0434\u0440\u0443\u0433\u0438\u043C\u0438 \u003Cspan macro=\u0022Definition\u0022 id=\u002212\u0022\u003E\u003Cbr /\u003E\r\n\u0423\u0426 - \u0423\u0434\u043E\u0441\u0442\u043E\u0432\u0435\u0440\u044F\u044E\u0449\u0438\u0439 \u0446\u0435\u043D\u0442\u0440\u0026nbsp;\u2014 \u043E\u0440\u0433\u0430\u043D\u0438\u0437\u0430\u0446\u0438\u044F, \u043A\u043E\u0442\u043E\u0440\u0430\u044F \u0438\u043C\u0435\u0435\u0442 \u043F\u0440\u0430\u0432\u043E \u0432\u044B\u043F\u0443\u0441\u043A\u0430\u0442\u044C \u0441\u0435\u0440\u0442\u0438\u0444\u0438\u043A\u0430\u0442\u044B \u044D\u043B\u0435\u043A\u0442\u0440\u043E\u043D\u043D\u043E\u0439 \u043F\u043E\u0434\u043F\u0438\u0441\u0438\u003Cbr /\u003E\r\n\u003C/span\u003E, \u0441\u0026nbsp;\u043A\u043E\u0442\u043E\u0440\u044B\u043C\u0438 \u0441\u043E\u0442\u0440\u0443\u0434\u043D\u0438\u043A\u0438 \u0440\u0430\u0431\u043E\u0442\u0430\u044E\u0442 \u0432\u0026nbsp;\u0414\u0438\u0430\u0434\u043E\u043A\u0435 (\u043E\u043D\u0438 \u0431\u0443\u0434\u0443\u0442 \u043E\u0442\u043C\u0435\u0447\u0435\u043D\u044B \u0437\u043D\u0430\u0447\u043A\u043E\u043C \u003Cspan alt=\u0022\u0022 background=\u0022none\u0022 color=\u0022black\u0022 icon=\u0022kontur-diadoc\u0022 macro=\u0022Marker\u0022 title=\u0022\u0022\u003E\u003C/span\u003E). \u0417\u0434\u0435\u0441\u044C\u0026nbsp;\u0436\u0435 \u0431\u0443\u0434\u0435\u0442 \u0441\u0435\u0440\u0442\u0438\u0444\u0438\u043A\u0430\u0442 \u0440\u0443\u043A\u043E\u0432\u043E\u0434\u0438\u0442\u0435\u043B\u044F, \u043A\u043E\u0442\u043E\u0440\u044B\u0439 \u0438\u0441\u043F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u043B\u0438 \u0434\u043B\u044F\u0026nbsp;\u0434\u043E\u0431\u0430\u0432\u043B\u0435\u043D\u0438\u044F \u043E\u0440\u0433\u0430\u043D\u0438\u0437\u0430\u0446\u0438\u0438. \u041F\u043E\u0026nbsp;\u043A\u0430\u0436\u0434\u043E\u043C\u0443 \u0441\u0435\u0440\u0442\u0438\u0444\u0438\u043A\u0430\u0442\u0443\u0026nbsp;\u043C\u043E\u0436\u043D\u043E \u043F\u043E\u0441\u043C\u043E\u0442\u0440\u0435\u0442\u044C \u0424\u0418\u041E \u0432\u043B\u0430\u0434\u0435\u043B\u044C\u0446\u0430 \u0438\u0026nbsp;\u0441\u0440\u043E\u043A \u0434\u0435\u0439\u0441\u0442\u0432\u0438\u044F.\u003C/p\u003E\u003Cbr /\u003E\r\n\u003Cbr /\u003E\r\n\u003Cul\u003E\u003Cbr /\u003E\r\n\t\u003Cli\u003E\u0415\u0441\u043B\u0438 \u0441\u0440\u043E\u043A \u0434\u0435\u0439\u0441\u0442\u0432\u0438\u044F \u0441\u0435\u0440\u0442\u0438\u0444\u0438\u043A\u0430\u0442\u0430 \u0438\u0441\u0442\u0435\u043A\u0430\u0435\u0442 \u0432\u0026nbsp;\u0431\u043B\u0438\u0436\u0430\u0439\u0448\u0438\u0435 60 \u0434\u043D\u0435\u0439,\u0026nbsp;\u0432\u044B \u043C\u043E\u0436\u0435\u0442\u0435 \u043F\u0435\u0440\u0435\u0439\u0442\u0438 \u043A\u0026nbsp;\u0441\u043E\u0437\u0434\u0430\u043D\u0438\u044E \u0437\u0430\u044F\u0432\u043A\u0438 \u043D\u0430\u0026nbsp;\u0432\u044B\u043F\u0443\u0441\u043A \u043D\u043E\u0432\u043E\u0433\u043E \u0441\u0435\u0440\u0442\u0438\u0444\u0438\u043A\u0430\u0442\u0430 \u043F\u043E\u0026nbsp;\u043A\u043D\u043E\u043F\u043A\u0435 \u00AB\u041E\u0431\u043D\u043E\u0432\u0438\u0442\u044C\u00BB. \u0421\u0435\u0440\u0432\u0438\u0441 \u043F\u0440\u0435\u0434\u043B\u043E\u0436\u0438\u0442 \u043F\u0440\u0438\u043E\u0431\u0440\u0435\u0441\u0442\u0438 \u043D\u043E\u0432\u044B\u0439 \u0441\u0435\u0440\u0442\u0438\u0444\u0438\u043A\u0430\u0442 \u043E\u043D\u043B\u0430\u0439\u043D \u0438\u043B\u0438\u0026nbsp;\u043E\u0441\u0442\u0430\u0432\u0438\u0442\u044C \u0437\u0430\u044F\u0432\u043A\u0443 \u043C\u0435\u043D\u0435\u0434\u0436\u0435\u0440\u0443.\u003C/li\u003E\u003Cbr /\u003E\r\n\t\u003Cli\u003E\u0415\u0441\u043B\u0438 \u0432\u0026nbsp;\u0440\u0430\u043C\u043A\u0430\u0445 \u0442\u0430\u0440\u0438\u0444\u0430 \u0434\u043B\u044F\u0026nbsp;\u0441\u0435\u0440\u0442\u0438\u0444\u0438\u043A\u0430\u0442\u0430 \u0434\u043E\u0441\u0442\u0443\u043F\u043D\u044B \u043F\u0435\u0440\u0435\u0432\u044B\u043F\u0443\u0441\u043A\u0438, \u0432\u044B \u0441\u043C\u043E\u0436\u0435\u0442\u0435 \u0432\u0026nbsp;\u043B\u044E\u0431\u043E\u0439 \u043C\u043E\u043C\u0435\u043D\u0442 \u043D\u0430\u0447\u0430\u0442\u044C \u043F\u0440\u043E\u0446\u0435\u0441\u0441 \u043F\u0435\u0440\u0435\u0432\u044B\u043F\u0443\u0441\u043A\u0430 \u043F\u043E\u0026nbsp;\u043A\u043D\u043E\u043F\u043A\u0435 \u00AB\u041E\u0431\u043D\u043E\u0432\u0438\u0442\u044C\u00BB, \u0435\u0441\u043B\u0438 \u043F\u043E\u043C\u0435\u043D\u044F\u043B\u0438\u0441\u044C \u0440\u0435\u043A\u0432\u0438\u0437\u0438\u0442\u044B \u0438\u043B\u0438\u0026nbsp;\u043F\u043E\u0442\u0435\u0440\u044F\u043B\u0441\u044F \u0442\u043E\u043A\u0435\u043D.\u003C/li\u003E\u003Cbr /\u003E\r\n\u003C/ul\u003E\u003Cbr /\u003E\r\n\u003Cbr /\u003E\r\n\u003Cp\u003E[/Content]\u003C/p\u003E\u003Cbr /\u003E\r\n\u003Cbr /\u003E\r\n\u003Cdiv alt=\u0022\u0022 author=\u0022\u0022 author-url=\u0022\u0022 description=\u0022\u0022 height=\u0022\u0022 macro=\u0022Img\u0022 style=\u0022interface\u0022 url=\u0022/Files/Modules/Article/80916i/rabota_s_sertifikatami_3.png?t=1794843110\u0022 wide=\u0022false\u0022 width=\u0022\u0022\u003E\u003C/div\u003E\u003Cbr /\u003E\r\n\u003Cbr /\u003E\r\n\u003Ch2 id=\u0022header_80916_3\u0022\u003E\u0412\u043A\u043B\u0430\u0434\u043A\u0430 \u00AB\u0410\u0440\u0445\u0438\u0432\u00BB\u003C/h2\u003E\u003Cbr /\u003E\r\n\u003Cbr /\u003E\r\n\u003Cp\u003E\u0412\u0026nbsp;\u0430\u0440\u0445\u0438\u0432 \u043F\u043E\u043F\u0430\u0434\u0430\u044E\u0442 \u043E\u0442\u043E\u0437\u0432\u0430\u043D\u043D\u044B\u0435 \u0441\u0435\u0440\u0442\u0438\u0444\u0438\u043A\u0430\u0442\u044B \u0438\u0026nbsp;\u0441\u0435\u0440\u0442\u0438\u0444\u0438\u043A\u0430\u0442\u044B, \u0443\u0026nbsp;\u043A\u043E\u0442\u043E\u0440\u044B\u0445 \u0438\u0441\u0442\u0435\u043A \u0441\u0440\u043E\u043A \u0434\u0435\u0439\u0441\u0442\u0432\u0438\u044F.\u003C/p\u003E\u003Cbr /\u003E\r\n\u003Cbr /\u003E\r\n\u003Cdiv alt=\u0022\u0022 author=\u0022\u0022 author-url=\u0022\u0022 description=\u0022\u0022 height=\u0022\u0022 macro=\u0022Img\u0022 style=\u0022interface\u0022 url=\u0022/Files/Modules/Article/80916i/rabota_s_sertifikatami_arxiv.png?t=1783331242\u0022 wide=\u0022false\u0022 width=\u0022\u0022\u003E\u003C/div\u003E\u003Cbr /\u003E\r\n\u003Cbr /\u003E\r\n\u003Ch2 id=\u0022header_80916_5\u0022\u003E\u0418\u043D\u0444\u043E\u0440\u043C\u0430\u0446\u0438\u044F \u043E\u0026nbsp;\u041C\u0427\u0414 \u0432\u0026nbsp;\u0441\u043F\u0438\u0441\u043A\u0435 \u0441\u0435\u0440\u0442\u0438\u0444\u0438\u043A\u0430\u0442\u043E\u0432\u003C/h2\u003E\u003Cbr /\u003E\r\n\u003Cbr /\u003E\r\n\u003Cp\u003E\u041D\u0430\u0026nbsp;\u0432\u0441\u0435\u0445 \u0432\u043A\u043B\u0430\u0434\u043A\u0430\u0445 (\u00AB\u0417\u0430\u044F\u0432\u043A\u0438\u00BB, \u00AB\u0414\u0435\u0439\u0441\u0442\u0432\u0443\u044E\u0449\u0438\u0435\u00BB, \u00AB\u0410\u0440\u0445\u0438\u0432\u00BB) \u0432\u0026nbsp;\u0441\u043F\u0438\u0441\u043A\u0435 \u0441\u0435\u0440\u0442\u0438\u0444\u0438\u043A\u0430\u0442\u043E\u0432 \u043E\u0442\u043E\u0431\u0440\u0430\u0436\u0430\u0435\u0442\u0441\u044F \u0438\u043D\u0444\u043E\u0440\u043C\u0430\u0446\u0438\u044F \u043E\u0026nbsp;\u003Cspan macro=\u0022Definition\u0022 id=\u00229\u0022\u003E\u003Cbr /\u003E\r\n\u041C\u0427\u0414 - \u041C\u0430\u0448\u0438\u043D\u043E\u0447\u0438\u0442\u0430\u0435\u043C\u0430\u044F \u0434\u043E\u0432\u0435\u0440\u0435\u043D\u043D\u043E\u0441\u0442\u044C, \u043F\u043E\u0434\u0442\u0432\u0435\u0440\u0436\u0434\u0430\u044E\u0449\u0430\u044F \u043F\u043E\u043B\u043D\u043E\u043C\u043E\u0447\u0438\u044F \u0441\u043E\u0442\u0440\u0443\u0434\u043D\u0438\u043A\u0430 \u0438\u0026nbsp;\u0435\u0433\u043E \u043F\u0440\u0438\u043D\u0430\u0434\u043B\u0435\u0436\u043D\u043E\u0441\u0442\u044C \u043A\u0026nbsp;\u043A\u043E\u043C\u043F\u0430\u043D\u0438\u0438. \u0418\u0441\u043F\u043E\u043B\u044C\u0437\u0443\u0435\u0442\u0441\u044F, \u043A\u043E\u0433\u0434\u0430 \u0441\u043E\u0442\u0440\u0443\u0434\u043D\u0438\u043A \u0441\u0026nbsp;\u0441\u0435\u0440\u0442\u0438\u0444\u0438\u043A\u0430\u0442\u043E\u043C \u0444\u0438\u0437\u043B\u0438\u0446\u0430 \u043F\u043E\u0434\u043F\u0438\u0441\u044B\u0432\u0430\u0435\u0442 \u0434\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B \u043A\u043E\u043C\u043F\u0430\u043D\u0438\u0438. \u0412\u0026nbsp;\u041C\u0427\u0414 \u0441\u043E\u0434\u0435\u0440\u0436\u0430\u0442\u0441\u044F \u0434\u0430\u043D\u043D\u044B\u0435 \u043E\u0026nbsp;\u0434\u043E\u0432\u0435\u0440\u0438\u0442\u0435\u043B\u0435 (\u043E\u0440\u0433\u0430\u043D\u0438\u0437\u0430\u0446\u0438\u0438, \u043A\u043E\u0442\u043E\u0440\u0430\u044F \u0432\u044B\u0434\u0430\u043B\u0430 \u0434\u043E\u0432\u0435\u0440\u0435\u043D\u043D\u043E\u0441\u0442\u044C), \u0434\u043E\u0432\u0435\u0440\u0435\u043D\u043D\u043E\u043C \u043B\u0438\u0446\u0435 (\u0444\u0438\u0437\u043B\u0438\u0446\u043E, \u043A\u043E\u0442\u043E\u0440\u043E\u0435 \u0443\u043F\u043E\u043B\u043D\u043E\u043C\u043E\u0447\u0435\u043D\u043E \u0441\u043E\u0432\u0435\u0440\u0448\u0430\u0442\u044C \u0434\u0435\u0439\u0441\u0442\u0432\u0438\u0435) \u0438\u0026nbsp;\u043F\u043E\u043B\u043D\u043E\u043C\u043E\u0447\u0438\u044F\u0445\u003Cbr /\u003E\r\n\u003C/span\u003E.\u003C/p\u003E\u003Cbr /\u003E\r\n\u003Cbr /\u003E\r\n\u003Cdiv alt=\u0022\u0022 author=\u0022\u0022 author-url=\u0022\u0022 description=\u0022\u0022 height=\u0022\u0022 macro=\u0022Img\u0022 style=\u0022interface\u0022 url=\u0022/Files/Modules/Article/80916i/mchd_list_0.png?t=1783331245\u0022 wide=\u0022false\u0022 width=\u0022\u0022\u003E\u003C/div\u003E\u003Cbr /\u003E\r\n\u003Cbr /\u003E\r\n\u003Cp\u003E\u003C/p\u003E\u003Cbr /\u003E\r\n\u003Cbr /\u003E\r\n\u003Cp\u003E\u0412\u0026nbsp;\u043A\u043E\u043B\u043E\u043D\u043A\u0435 \u00AB\u041C\u0427\u0414\u00BB \u043E\u0442\u043E\u0431\u0440\u0430\u0436\u0430\u0435\u0442\u0441\u044F \u043A\u043E\u043B\u0438\u0447\u0435\u0441\u0442\u0432\u043E \u0432\u044B\u0434\u0430\u043D\u043D\u044B\u0445 \u0441\u043E\u0442\u0440\u0443\u0434\u043D\u0438\u043A\u0443 \u0434\u043E\u0432\u0435\u0440\u0435\u043D\u043D\u043E\u0441\u0442\u0435\u0439. \u0415\u0441\u043B\u0438 \u0441\u0442\u043E\u0438\u0442 \u043F\u0440\u043E\u0447\u0435\u0440\u043A, \u0437\u043D\u0430\u0447\u0438\u0442 \u0443\u0026nbsp;\u0441\u043E\u0442\u0440\u0443\u0434\u043D\u0438\u043A\u0430 \u043D\u0435\u0026nbsp;\u043D\u0430\u0439\u0434\u0435\u043D\u043E \u043D\u0438\u0026nbsp;\u043E\u0434\u043D\u043E\u0439 \u041C\u0427\u0414 \u0438\u043B\u0438\u0026nbsp;\u0443\u0026nbsp;\u0432\u0430\u0441 \u043D\u0435\u0442 \u0434\u043E\u0441\u0442\u0443\u043F\u0430 \u043A\u0026nbsp;\u044D\u0442\u043E\u0439 \u043E\u0440\u0433\u0430\u043D\u0438\u0437\u0430\u0446\u0438\u0438 \u0432\u0026nbsp;\u003Ca href=\u0022http://kontur.ru/mchd\u0022 rel=\u0022nofollow\u0022 target=\u0022_blank\u0022\u003E\u041A\u043E\u043D\u0442\u0443\u0440.\u0414\u043E\u0432\u0435\u0440\u0435\u043D\u043D\u043E\u0441\u0442\u0438\u003C/a\u003E.\u003C/p\u003E\u003Cbr /\u003E\r\n\u003Cbr /\u003E\r\n\u003Cul\u003E\u003Cbr /\u003E\r\n\t\u003Cli\u003E\u0417\u043D\u0430\u0447\u043E\u043A \u003Cspan alt=\u0022\u0022 background=\u0022none\u0022 color=\u0022#D6D6D6\u0022 icon=\u0022https://s.kontur.ru/common-v2/icons-ui/black/check-circle/check-circle-24-Solid.svg\u0022 macro=\u0022Marker\u0022 title=\u0022\u0022\u003E\u003C/span\u003E \u0443\u043A\u0430\u0437\u044B\u0432\u0430\u0435\u0442 \u043D\u0430\u0026nbsp;\u0442\u043E, \u0447\u0442\u043E\u0026nbsp;\u0441\u0026nbsp;\u041C\u0427\u0414 \u0432\u0441\u0435 \u0432\u0026nbsp;\u043F\u043E\u0440\u044F\u0434\u043A\u0435.\u003C/li\u003E\u003Cbr /\u003E\r\n\t\u003Cli\u003E\u0417\u043D\u0430\u0447\u043E\u043A \u003Cspan alt=\u0022\u0022 background=\u0022none\u0022 color=\u0022#FDAA00\u0022 icon=\u0022https://s.kontur.ru/common-v2/icons-ui/black/warning-triangle/warning-triangle-24-Solid.svg\u0022 macro=\u0022Marker\u0022 title=\u0022\u0022\u003E\u003C/span\u003E\u0026nbsp;\u0443\u043A\u0430\u0437\u044B\u0432\u0430\u0435\u0442 \u043D\u0430\u0026nbsp;\u0442\u043E, \u0447\u0442\u043E\u0026nbsp;\u0441\u0440\u043E\u043A \u0435\u0435 \u0434\u0435\u0439\u0441\u0442\u0432\u0438\u044F \u0438\u0441\u0442\u0435\u043A\u0430\u0435\u0442\u0026nbsp;\u2014 \u0434\u043E\u0026nbsp;\u043E\u043A\u043E\u043D\u0447\u0430\u043D\u0438\u044F \u0434\u0435\u0439\u0441\u0442\u0432\u0438\u044F \u041C\u0427\u0414 \u043E\u0441\u0442\u0430\u0435\u0442\u0441\u044F \u043C\u0435\u043D\u0435\u0435 30 \u0434\u043D\u0435\u0439.\u003C/li\u003E\u003Cbr /\u003E\r\n\t\u003Cli\u003E\u0417\u043D\u0430\u0447\u043E\u043A\u0026nbsp;\u003Cspan alt=\u0022\u0022 background=\u0022none\u0022 color=\u0022#9E9E9E\u0022 icon=\u0022time-clock-move-forward\u0022 macro=\u0022Marker\u0022 title=\u0022\u0022\u003E\u003C/span\u003E\u0026nbsp;\u0443\u043A\u0430\u0437\u044B\u0432\u0430\u0435\u0442 \u043D\u0430\u0026nbsp;\u043E\u0448\u0438\u0431\u043A\u0443 \u0437\u0430\u0433\u0440\u0443\u0437\u043A\u0438 \u2014\u0026nbsp;\u043F\u043E\u0026nbsp;\u043A\u0430\u043A\u043E\u0439-\u0442\u043E\u0026nbsp;\u043F\u0440\u0438\u0447\u0438\u043D\u0435 \u0434\u0430\u043D\u043D\u044B\u0435 \u043E\u0026nbsp;\u041C\u0427\u0414 \u043D\u0435\u0026nbsp;\u0443\u0434\u0430\u043B\u043E\u0441\u044C \u0437\u0430\u0433\u0440\u0443\u0437\u0438\u0442\u044C.\u003C/li\u003E\u003Cbr /\u003E\r\n\u003C/ul\u003E\u003Cbr /\u003E\r\n\u003Cbr /\u003E\r\n\u003Cp\u003E\u0412\u0026nbsp;\u043A\u043E\u043B\u043E\u043D\u043A\u0435 \u00AB\u041C\u0427\u0414\u00BB \u043F\u0440\u0435\u0434\u0443\u0441\u043C\u043E\u0442\u0440\u0435\u043D \u0444\u0438\u043B\u044C\u0442\u0440, \u043A\u043E\u0442\u043E\u0440\u044B\u0439 \u043F\u043E\u0437\u0432\u043E\u043B\u044F\u0435\u0442 \u043E\u0441\u0442\u0430\u0432\u0438\u0442\u044C \u0432\u0026nbsp;\u0441\u043F\u0438\u0441\u043A\u0435 \u043E\u043F\u0440\u0435\u0434\u0435\u043B\u0435\u043D\u043D\u044B\u0439 \u0432\u0438\u0434 \u0434\u043E\u0432\u0435\u0440\u0435\u043D\u043D\u043E\u0441\u0442\u0435\u0439, \u043D\u0430\u043F\u0440\u0438\u043C\u0435\u0440: \u041C\u0427\u0414 \u0441\u0026nbsp;\u0438\u0441\u0442\u0435\u043A\u0430\u044E\u0449\u0438\u043C \u0441\u0440\u043E\u043A\u043E\u043C \u0434\u0435\u0439\u0441\u0442\u0432\u0438\u044F.[/Content]\u003C/p\u003E\u003Cbr /\u003E\r\n\u003Cbr /\u003E\r\n\u003Cp\u003E\u003C/p\u003E\u003Cbr /\u003E\r\n\u003Cbr /\u003E\r\n\u003Cp\u003E\u0415\u0441\u043B\u0438 \u043A\u043E\u043B\u043E\u043D\u043A\u0438 \u00AB\u041C\u0427\u0414\u00BB \u043D\u0435\u0442 \u0432\u0026nbsp;\u0442\u0430\u0431\u043B\u0438\u0446\u0435, \u044D\u0442\u043E \u043C\u043E\u0436\u0435\u0442 \u043E\u0437\u043D\u0430\u0447\u0430\u0442\u044C \u0441\u043B\u0435\u0434\u0443\u044E\u0449\u0435\u0435: \u0443\u0026nbsp;\u0432\u0430\u0441 \u043D\u0435\u0442 \u0440\u0435\u0433\u0438\u0441\u0442\u0440\u0430\u0446\u0438\u0438 \u0438\u043B\u0438\u0026nbsp;\u0432\u044B \u043D\u0435\u0026nbsp;\u0434\u043E\u0431\u0430\u0432\u043B\u0435\u043D\u044B \u043D\u0438\u0026nbsp;\u0432\u0026nbsp;\u043E\u0434\u043D\u0443 \u043E\u0440\u0433\u0430\u043D\u0438\u0437\u0430\u0446\u0438\u044E \u0432\u0026nbsp;\u0441\u0435\u0440\u0432\u0438\u0441\u0435 \u003Ca href=\u0022http://kontur.ru/mchd\u0022 rel=\u0022nofollow\u0022 target=\u0022_blank\u0022\u003E\u041A\u043E\u043D\u0442\u0443\u0440.\u0414\u043E\u0432\u0435\u0440\u0435\u043D\u043D\u043E\u0441\u0442\u044C\u003C/a\u003E.\u003C/p\u003E\u003Cbr /\u003E\r\n\u003Cbr /\u003E\r\n\u003Cp\u003E\u003C/p\u003E\u003Cbr /\u003E\r\n\u003Cbr /\u003E\r\n\u003Cp\u003E\u0412\u0026nbsp;\u003Ca href=\u0022http://kontur.ru/mchd\u0022 rel=\u0022nofollow\u0022 target=\u0022_blank\u0022\u003E\u041A\u043E\u043D\u0442\u0443\u0440.\u0414\u043E\u0432\u0435\u0440\u0435\u043D\u043D\u043E\u0441\u0442\u0438\u003C/a\u003E \u0443\u0026nbsp;\u0432\u0430\u0441 \u0434\u043E\u043B\u0436\u043D\u0430 \u0431\u044B\u0442\u044C \u0440\u043E\u043B\u044C\u0026nbsp;\u00AB\u0420\u0443\u043A\u043E\u0432\u043E\u0434\u0438\u0442\u0435\u043B\u044C\u00BB, \u00AB\u0410\u0434\u043C\u0438\u043D\u0438\u0441\u0442\u0440\u0430\u0442\u043E\u0440\u00BB \u0438\u043B\u0438\u0026nbsp;\u00AB\u041F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044C\u00BB. \u0414\u043B\u044F\u0026nbsp;\u0440\u0435\u0433\u0438\u0441\u0442\u0440\u0430\u0446\u0438\u0438 \u0438\u0026nbsp;\u0432\u0445\u043E\u0434\u0430 \u0432\u0026nbsp;\u0441\u0435\u0440\u0432\u0438\u0441 \u0432\u043E\u0441\u043F\u043E\u043B\u044C\u0437\u0443\u0439\u0442\u0435\u0441\u044C\u0026nbsp;\u003Cspan macro=\u0022ArticleLink\u0022 url=\u0022https://support.kontur.ru/mchd/38903-vxod_i_registraciya\u0022 title=\u0022\u0438\u043D\u0441\u0442\u0440\u0443\u043A\u0446\u0438\u0435\u0439\u0022 autotitle=\u0022\u0412\u0445\u043E\u0434 \u0438\u0026nbsp;\u0440\u0435\u0433\u0438\u0441\u0442\u0440\u0430\u0446\u0438\u044F \u0432\u0026nbsp;\u0414\u043E\u0432\u0435\u0440\u0435\u043D\u043D\u043E\u0441\u0442\u0438\u0022 targetblank=\u0022true\u0022 id=\u002238903\u0022\u003E\u003C/span\u003E. \u0415\u0441\u043B\u0438 \u0432\u044B \u0440\u0430\u0431\u043E\u0442\u0430\u0435\u0442\u0435 \u0432\u0026nbsp;\u043B\u0438\u0447\u043D\u043E\u043C \u043A\u0430\u0431\u0438\u043D\u0435\u0442\u0435 \u044E\u0440\u0438\u0434\u0438\u0447\u0435\u0441\u043A\u043E\u0433\u043E \u043B\u0438\u0446\u0430 \u0441\u0026nbsp;\u0440\u043E\u043B\u044C\u044E \u00AB\u0410\u0434\u043C\u0438\u043D\u0438\u0441\u0442\u0440\u0430\u0442\u043E\u0440\u00BB, \u043F\u043E\u043F\u0440\u043E\u0441\u0438\u0442\u0435 \u0440\u0443\u043A\u043E\u0432\u043E\u0434\u0438\u0442\u0435\u043B\u044F \u043D\u0430\u0441\u0442\u0440\u043E\u0438\u0442\u044C \u0432\u0430\u043C \u0434\u043E\u0441\u0442\u0443\u043F \u0432\u0026nbsp;\u041A\u043E\u043D\u0442\u0443\u0440.\u0414\u043E\u0432\u0435\u0440\u0435\u043D\u043D\u043E\u0441\u0442\u0438 (\u003Cspan macro=\u0022ArticleLink\u0022 url=\u0022https://support.kontur.ru/mchd/38904-mnogopolzovatelskij_rezhim\u0022 title=\u0022\u043F\u043E\u0434\u0440\u043E\u0431\u043D\u0430\u044F \u0438\u043D\u0441\u0442\u0440\u0443\u043A\u0446\u0438\u044F\u0022 autotitle=\u0022\u041C\u043D\u043E\u0433\u043E\u043F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044C\u0441\u043A\u0438\u0439 \u0440\u0435\u0436\u0438\u043C\u0022 targetblank=\u0022true\u0022 id=\u002238904\u0022\u003E\u003C/span\u003E).\u003C/p\u003E\u003Cbr /\u003E\r\n\u003Cbr /\u003E\r\n\u003Cp\u003E[/Block]\u003C/p\u003E\u003Cbr /\u003E\r\n\u003Cbr /\u003E\r\n\u003Cp\u003E[/Content]\u003C/p\u003E\u003Cbr /\u003E\r\n\u003Cbr /\u003E\r\n\u003Ch2 id=\u0022header_80916_4\u0022\u003E\u041A\u0430\u0440\u0442\u043E\u0447\u043A\u0430 \u0441\u0435\u0440\u0442\u0438\u0444\u0438\u043A\u0430\u0442\u0430\u003C/h2\u003E\u003Cbr /\u003E\r\n\u003Cbr /\u003E\r\n\u003Cp\u003E\u003C/p\u003E\u003Cbr /\u003E\r\n\u003Cbr /\u003E\r\n\u003Cp\u003E\u0427\u0442\u043E\u0431\u044B \u043F\u043E\u0441\u043C\u043E\u0442\u0440\u0435\u0442\u044C \u0431\u043E\u043B\u0435\u0435 \u043F\u043E\u0434\u0440\u043E\u0431\u043D\u0443\u044E \u0438\u043D\u0444\u043E\u0440\u043C\u0430\u0446\u0438\u044E \u043E\u0026nbsp;\u0441\u0435\u0440\u0442\u0438\u0444\u0438\u043A\u0430\u0442\u0435, \u043D\u0430\u0436\u043C\u0438\u0442\u0435 \u043D\u0430\u0026nbsp;\u043D\u0435\u0433\u043E. \u0412\u0026nbsp;\u043E\u0442\u043A\u0440\u044B\u0432\u0448\u0435\u0439\u0441\u044F \u043A\u0430\u0440\u0442\u043E\u0447\u043A\u0435 \u0431\u0443\u0434\u0443\u0442 \u0443\u043A\u0430\u0437\u0430\u043D\u044B \u0440\u0435\u043A\u0432\u0438\u0437\u0438\u0442\u044B \u0432\u043B\u0430\u0434\u0435\u043B\u044C\u0446\u0430, \u0442\u0438\u043F \u0438\u0026nbsp;\u0441\u0440\u043E\u043A \u0434\u0435\u0439\u0441\u0442\u0432\u0438\u044F \u0441\u0435\u0440\u0442\u0438\u0444\u0438\u043A\u0430\u0442\u0430,\u0026nbsp;\u003Cspan\u003E\u043A\u0440\u0438\u043F\u0442\u043E\u043F\u0440\u043E\u0432\u0430\u0439\u0434\u0435\u0440\u0026nbsp;\u003C/span\u003E\u0438\u0026nbsp;\u0434\u0440\u0443\u0433\u0430\u044F \u0438\u043D\u0444\u043E\u0440\u043C\u0430\u0446\u0438\u044F.\u003C/p\u003E\u003Cbr /\u003E\r\n\u003Cbr /\u003E\r\n\u003Cdiv alt=\u0022\u0022 author=\u0022\u0022 author-url=\u0022\u0022 description=\u0022\u0022 height=\u0022\u0022 macro=\u0022Img\u0022 style=\u0022interface\u0022 url=\u0022/Files/Modules/Article/80916i/rabota_s_sertifikatami_2_1.png?t=1794840405\u0022 wide=\u0022false\u0022 width=\u0022\u0022\u003E\u003C/div\u003E\u003Cbr /\u003E\r\n\u003Cbr /\u003E\r\n\u003Cp\u003E\u0415\u0441\u043B\u0438 \u0441\u0435\u0440\u0442\u0438\u0444\u0438\u043A\u0430\u0442 \u0437\u0430\u0433\u0440\u0443\u0436\u0435\u043D \u0438\u0437\u0026nbsp;\u0414\u0438\u0430\u0434\u043E\u043A\u0430, \u0440\u044F\u0434\u043E\u043C \u0441\u0026nbsp;\u0424\u0418\u041E \u0432\u043B\u0430\u0434\u0435\u043B\u044C\u0446\u0430 \u0431\u0443\u0434\u0435\u0442 \u0437\u043D\u0430\u0447\u043E\u043A\u0026nbsp;\u003Cspan alt=\u0022\u0022 background=\u0022none\u0022 color=\u0022black\u0022 icon=\u0022kontur-diadoc\u0022 macro=\u0022Marker\u0022 title=\u0022\u0022\u003E\u003C/span\u003E.\u003C/p\u003E\u003Cbr /\u003E\r\n\u003Cbr /\u003E\r\n\u003Cdiv alt=\u0022\u0022 author=\u0022\u0022 author-url=\u0022\u0022 description=\u0022\u0022 height=\u0022\u0022 macro=\u0022Img\u0022 style=\u0022interface\u0022 url=\u0022/Files/Modules/Article/80916i/rabota_s_sertifikatami_diadok.png?t=1794844134\u0022 wide=\u0022false\u0022 width=\u0022\u0022\u003E\u003C/div\u003E\u003Cbr /\u003E\r\n\u003Cbr /\u003E\r\n\u003Cp\u003E\u0410\u0026nbsp;\u0435\u0441\u043B\u0438 \u0441\u0435\u0440\u0442\u0438\u0444\u0438\u043A\u0430\u0442 \u0435\u0449\u0435 \u043D\u0435\u0026nbsp;\u0432\u044B\u043F\u0443\u0449\u0435\u043D, \u0437\u0434\u0435\u0441\u044C \u0432\u044B \u043C\u043E\u0436\u0435\u0442\u0435 \u0441\u043A\u043E\u043F\u0438\u0440\u043E\u0432\u0430\u0442\u044C \u0441\u0441\u044B\u043B\u043A\u0443 \u043D\u0430\u0026nbsp;\u0437\u0430\u044F\u0432\u043A\u0443 \u0432\u0026nbsp;\u043B\u0438\u0447\u043D\u043E\u043C \u043A\u0430\u0431\u0438\u043D\u0435\u0442\u0435 \u0432\u043B\u0430\u0434\u0435\u043B\u044C\u0446\u0430, \u0447\u0442\u043E\u0431\u044B \u043F\u0435\u0440\u0435\u0434\u0430\u0442\u044C \u0441\u043E\u0442\u0440\u0443\u0434\u043D\u0438\u043A\u0443 \u0434\u043B\u044F\u0026nbsp;\u043F\u0440\u043E\u0434\u043E\u043B\u0436\u0435\u043D\u0438\u044F \u043F\u0440\u043E\u0446\u0435\u0441\u0441\u0430 \u0432\u044B\u043F\u0443\u0441\u043A\u0430 \u0441\u0435\u0440\u0442\u0438\u0444\u0438\u043A\u0430\u0442\u0430.\u003C/p\u003E\u003Cbr /\u003E\r\n\u003Cbr /\u003E\r\n\u003Cdiv alt=\u0022\u0022 author=\u0022\u0022 author-url=\u0022\u0022 description=\u0022\u0022 height=\u0022\u0022 macro=\u0022Img\u0022 style=\u0022interface\u0022 url=\u0022/Files/Modules/Article/80916i/rabota_s_sertifikatami_5.png?t=1783331243\u0022 wide=\u0022false\u0022 width=\u0022\u0022\u003E\u003C/div\u003E\u003Cbr /\u003E\r\n\u003Cbr /\u003E\r\n\u003Cp\u003E\u0422\u0430\u043A\u0436\u0435 \u0432\u0026nbsp;\u043A\u0430\u0440\u0442\u043E\u0447\u043A\u0435 \u043C\u043E\u0436\u043D\u043E \u043F\u043E\u0441\u043C\u043E\u0442\u0440\u0435\u0442\u044C \u0434\u0435\u0439\u0441\u0442\u0432\u0443\u044E\u0449\u0438\u0435 \u043C\u0430\u0448\u0438\u043D\u043E\u0447\u0438\u0442\u0430\u0435\u043C\u044B\u0435 \u0434\u043E\u0432\u0435\u0440\u0435\u043D\u043D\u043E\u0441\u0442\u0438 (\u041C\u0427\u0414), \u043E\u0444\u043E\u0440\u043C\u043B\u0435\u043D\u043D\u044B\u0435 \u043D\u0430\u0026nbsp;\u0441\u043E\u0442\u0440\u0443\u0434\u043D\u0438\u043A\u0430. \u0418\u043D\u0444\u043E\u0440\u043C\u0430\u0446\u0438\u044F \u043E\u0026nbsp;\u0434\u043E\u0432\u0435\u0440\u0435\u043D\u043D\u043E\u0441\u0442\u044F\u0445 \u043F\u043E\u0434\u0442\u044F\u0433\u0438\u0432\u0430\u0435\u0442\u0441\u044F \u0438\u0437\u0026nbsp;\u0441\u0435\u0440\u0432\u0438\u0441\u0430 \u003Ca href=\u0022https://kontur.ru/mchd\u0022 rel=\u0022nofollow\u0022 target=\u0022_blank\u0022\u003E\u041A\u043E\u043D\u0442\u0443\u0440.\u0414\u043E\u0432\u0435\u0440\u0435\u043D\u043D\u043E\u0441\u0442\u044C\u003C/a\u003E. \u0412\u0026nbsp;\u0441\u043F\u0438\u0441\u043A\u0435 \u0431\u0443\u0434\u0443\u0442 \u043E\u0442\u043E\u0431\u0440\u0430\u0436\u0435\u043D\u044B \u0442\u043E\u043B\u044C\u043A\u043E \u0442\u0435 \u041C\u0427\u0414, \u0432\u0026nbsp;\u043A\u043E\u0442\u043E\u0440\u044B\u0445\u0026nbsp;\u003Cspan\u003E\u0434\u043E\u0432\u0435\u0440\u0438\u0442\u0435\u043B\u0435\u043C \u044F\u0432\u043B\u044F\u0435\u0442\u0441\u044F \u043E\u0440\u0433\u0430\u043D\u0438\u0437\u0430\u0446\u0438\u044F, \u043E\u0442\u0026nbsp;\u0438\u043C\u0435\u043D\u0438 \u043A\u043E\u0442\u043E\u0440\u043E\u0439 \u0432\u044B \u0432\u043E\u0448\u043B\u0438 \u0432\u0026nbsp;\u043B\u0438\u0447\u043D\u044B\u0439 \u043A\u0430\u0431\u0438\u043D\u0435\u0442 \u044E\u0440\u043B\u0438\u0446\u0430. \u003C/span\u003E\u003C/p\u003E\u003Cbr /\u003E\r\n\u003Cbr /\u003E\r\n\u003Cp\u003E\u003C/p\u003E\u003Cbr /\u003E\r\n\u003Cbr /\u003E\r\n\u003Cp\u003E\u0427\u0442\u043E\u0431\u044B \u0432\u0438\u0434\u0435\u0442\u044C \u0441\u043F\u0438\u0441\u043E\u043A \u041C\u0427\u0414, \u0443\u0026nbsp;\u0432\u0430\u0441 \u0434\u043E\u043B\u0436\u0435\u043D \u0431\u044B\u0442\u044C\u0026nbsp;\u0434\u043E\u0441\u0442\u0443\u043F \u043A\u0026nbsp;\u043E\u0440\u0433\u0430\u043D\u0438\u0437\u0430\u0446\u0438\u0438 \u0432\u0026nbsp;\u0441\u0435\u0440\u0432\u0438\u0441\u0435 \u041A\u043E\u043D\u0442\u0443\u0440.\u0414\u043E\u0432\u0435\u0440\u0435\u043D\u043D\u043E\u0441\u0442\u044C \u0441\u0026nbsp;\u0440\u043E\u043B\u044C\u044E \u00AB\u0420\u0443\u043A\u043E\u0432\u043E\u0434\u0438\u0442\u0435\u043B\u044C\u00BB, \u00AB\u0410\u0434\u043C\u0438\u043D\u0438\u0441\u0442\u0440\u0430\u0442\u043E\u0440\u00BB \u0438\u043B\u0438\u0026nbsp;\u00AB\u041F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044C\u00BB.\u003C/p\u003E\u003Cbr /\u003E\r\n\u003Cbr /\u003E\r\n\u003Cp\u003E[/Block]\u003C/p\u003E\u003Cbr /\u003E\r\n\u003Cbr /\u003E\r\n\u003Cdiv alt=\u0022\u0022 author=\u0022\u0022 author-url=\u0022\u0022 description=\u0022\u0022 height=\u0022\u0022 macro=\u0022Img\u0022 style=\u0022interface\u0022 url=\u0022/Files/Modules/Article/80916i/rabota_s_sertifikatami_mchd.png?t=1794840405\u0022 wide=\u0022false\u0022 width=\u0022\u0022\u003E\u003C/div\u003E\u003Cbr /\u003E\r\n\u003Cbr /\u003E\r\n\u003Cp\u003E\u041F\u043E\u0026nbsp;\u043A\u0430\u0436\u0434\u043E\u0439 \u041C\u0427\u0414 \u043C\u043E\u0436\u043D\u043E \u043F\u043E\u0441\u043C\u043E\u0442\u0440\u0435\u0442\u044C:\u003C/p\u003E\u003Cbr /\u003E\r\n\u003Cbr /\u003E\r\n\u003Cul\u003E\u003Cbr /\u003E\r\n\t\u003Cli\u003E\u0435\u0451 \u0440\u0435\u0433\u0438\u0441\u0442\u0440\u0430\u0446\u0438\u043E\u043D\u043D\u044B\u0439 \u043D\u043E\u043C\u0435\u0440 \u0432\u0026nbsp;\u0440\u0435\u0435\u0441\u0442\u0440\u0435 \u0434\u043E\u0432\u0435\u0440\u0435\u043D\u043D\u043E\u0441\u0442\u0435\u0439;\u003C/li\u003E\u003Cbr /\u003E\r\n\t\u003Cli\u003E\u0434\u0430\u0442\u0443 \u043E\u043A\u043E\u043D\u0447\u0430\u043D\u0438\u044F \u0441\u0440\u043E\u043A\u0430 \u0434\u0435\u0439\u0441\u0442\u0432\u0438\u044F (\u0435\u0441\u043B\u0438 \u0434\u043E\u0026nbsp;\u043E\u043A\u043E\u043D\u0447\u0430\u043D\u0438\u044F \u0441\u0440\u043E\u043A\u0430 \u043E\u0441\u0442\u0430\u043B\u043E\u0441\u044C 30 \u0434\u043D\u0435\u0439 \u0438\u043B\u0438\u0026nbsp;\u043C\u0435\u043D\u044C\u0448\u0435, \u0434\u043E\u043F\u043E\u043B\u043D\u0438\u0442\u0435\u043B\u044C\u043D\u043E \u043F\u043E\u044F\u0432\u0438\u0442\u0441\u044F \u0437\u043D\u0430\u0447\u043E\u043A \u003Cspan alt=\u0022\u0022 background=\u0022none\u0022 color=\u0022#FCB73E\u0022 icon=\u0022https://s.kontur.ru/common-v2/icons-ui/black/warning-triangle/warning-triangle-24-Solid.svg\u0022 macro=\u0022Marker\u0022 title=\u0022\u0022\u003E\u003C/span\u003E);\u003C/li\u003E\u003Cbr /\u003E\r\n\t\u003Cli\u003E\u0444\u043E\u0440\u043C\u0430\u0442.\u003C/li\u003E\u003Cbr /\u003E\r\n\u003C/ul\u003E\u003Cbr /\u003E\r\n\u003Cbr /\u003E\r\n\u003Cp\u003E\u0410\u0026nbsp;\u0442\u0430\u043A\u0436\u0435 \u0438\u0437\u0026nbsp;\u0441\u043F\u0438\u0441\u043A\u0430 \u043C\u043E\u0436\u043D\u043E \u0431\u044B\u0441\u0442\u0440\u043E \u043E\u0442\u043A\u0440\u044B\u0442\u044C \u043A\u043E\u043D\u043A\u0440\u0435\u0442\u043D\u0443\u044E \u041C\u0427\u0414 \u0432\u0026nbsp;\u041A\u043E\u043D\u0442\u0443\u0440.\u0414\u043E\u0432\u0435\u0440\u0435\u043D\u043D\u043E\u0441\u0442\u0438, \u043D\u0430\u0436\u0430\u0432 \u043D\u0430\u0026nbsp;\u0441\u043E\u043E\u0442\u0432\u0435\u0442\u0441\u0442\u0432\u0443\u044E\u0449\u0443\u044E \u0441\u0441\u044B\u043B\u043A\u0443.\u0026nbsp;\u003C/p\u003E\u003Cbr /\u003E\r\n\u003Cbr /\u003E\r\n\u003Cdiv alt=\u0022\u0022 author=\u0022\u0022 author-url=\u0022\u0022 description=\u0022\u0022 height=\u0022\u0022 macro=\u0022Img\u0022 style=\u0022interface\u0022 url=\u0022/Files/Modules/Article/80916i/rabota_s_sertifikatami_mchd_1.png?t=1783331772\u0022 wide=\u0022false\u0022 width=\u0022\u0022\u003E\u003C/div\u003E\u003Cbr /\u003E\r\n\u003Cbr /\u003E\r\n\u003Cp\u003E\u0421\u043F\u0438\u0441\u043A\u0430 \u041C\u0427\u0414 \u0432\u0026nbsp;\u043A\u0430\u0440\u0442\u043E\u0447\u043A\u0435 \u0441\u0435\u0440\u0442\u0438\u0444\u0438\u043A\u0430\u0442\u0430\u0026nbsp;\u043D\u0435\u0026nbsp;\u0431\u0443\u0434\u0435\u0442, \u0435\u0441\u043B\u0438:\u003C/p\u003E\u003Cbr /\u003E\r\n\u003Cbr /\u003E\r\n\u003Cul\u003E\u003Cbr /\u003E\r\n\t\u003Cli\u003E\u0423\u0026nbsp;\u0441\u043E\u0442\u0440\u0443\u0434\u043D\u0438\u043A\u0430 \u043D\u0435\u0442 \u0434\u0435\u0439\u0441\u0442\u0432\u0443\u044E\u0449\u0438\u0445\u0026nbsp;\u0434\u043E\u0432\u0435\u0440\u0435\u043D\u043D\u043E\u0441\u0442\u0435\u0439, \u0432\u044B\u0434\u0430\u043D\u043D\u044B\u0445 \u043E\u0442\u0026nbsp;\u0434\u0430\u043D\u043D\u043E\u0439 \u043E\u0440\u0433\u0430\u043D\u0438\u0437\u0430\u0446\u0438\u0438 \u0438\u0026nbsp;\u0434\u043E\u0431\u0430\u0432\u043B\u0435\u043D\u043D\u044B\u0445 \u0432\u0026nbsp;\u041A\u043E\u043D\u0442\u0443\u0440.\u0414\u043E\u0432\u0435\u0440\u0435\u043D\u043D\u043E\u0441\u0442\u044C.\u003C/li\u003E\u003Cbr /\u003E\r\n\t\u003Cli\u003E\u0412\u044B \u043D\u0435\u0026nbsp;\u0437\u0430\u0440\u0435\u0433\u0438\u0441\u0442\u0440\u0438\u0440\u043E\u0432\u0430\u043D\u044B \u0432\u0026nbsp;\u0441\u0435\u0440\u0432\u0438\u0441\u0435 \u041A\u043E\u043D\u0442\u0443\u0440.\u0414\u043E\u0432\u0435\u0440\u0435\u043D\u043D\u043E\u0441\u0442\u044C \u0438\u043B\u0438\u0026nbsp;\u0443\u0026nbsp;\u0432\u0430\u0441 \u043D\u0435\u0442 \u0434\u043E\u0441\u0442\u0443\u043F\u0430 \u043A\u0026nbsp;\u0434\u0430\u043D\u043D\u043E\u0439 \u043E\u0440\u0433\u0430\u043D\u0438\u0437\u0430\u0446\u0438\u0438. \u0414\u043B\u044F\u0026nbsp;\u0440\u0435\u0433\u0438\u0441\u0442\u0440\u0430\u0446\u0438\u0438 \u0438\u0026nbsp;\u0432\u0445\u043E\u0434\u0430 \u0432\u0026nbsp;\u0441\u0435\u0440\u0432\u0438\u0441 \u0432\u043E\u0441\u043F\u043E\u043B\u044C\u0437\u0443\u0439\u0442\u0435\u0441\u044C \u003Cspan macro=\u0022ArticleLink\u0022 url=\u0022https://support.kontur.ru/mchd/38903-vxod_i_registraciya\u0022 title=\u0022\u0438\u043D\u0441\u0442\u0440\u0443\u043A\u0446\u0438\u0435\u0439\u0022 autotitle=\u0022\u0412\u0445\u043E\u0434 \u0438\u0026nbsp;\u0440\u0435\u0433\u0438\u0441\u0442\u0440\u0430\u0446\u0438\u044F \u0432\u0026nbsp;\u0414\u043E\u0432\u0435\u0440\u0435\u043D\u043D\u043E\u0441\u0442\u0438\u0022 targetblank=\u0022true\u0022 id=\u002238903\u0022\u003E\u003C/span\u003E. \u0415\u0441\u043B\u0438 \u0432\u044B \u0440\u0430\u0431\u043E\u0442\u0430\u0435\u0442\u0435 \u0432\u0026nbsp;\u043B\u0438\u0447\u043D\u043E\u043C \u043A\u0430\u0431\u0438\u043D\u0435\u0442\u0435 \u044E\u0440\u0438\u0434\u0438\u0447\u0435\u0441\u043A\u043E\u0433\u043E \u043B\u0438\u0446\u0430 \u0441\u0026nbsp;\u0440\u043E\u043B\u044C\u044E \u00AB\u0410\u0434\u043C\u0438\u043D\u0438\u0441\u0442\u0440\u0430\u0442\u043E\u0440\u00BB, \u043F\u043E\u043F\u0440\u043E\u0441\u0438\u0442\u0435 \u0440\u0443\u043A\u043E\u0432\u043E\u0434\u0438\u0442\u0435\u043B\u044F \u043D\u0430\u0441\u0442\u0440\u043E\u0438\u0442\u044C \u0432\u0430\u043C \u0434\u043E\u0441\u0442\u0443\u043F \u0432\u0026nbsp;\u041A\u043E\u043D\u0442\u0443\u0440.\u0414\u043E\u0432\u0435\u0440\u0435\u043D\u043D\u043E\u0441\u0442\u0438 (\u003Cspan macro=\u0022ArticleLink\u0022 url=\u0022https://support.kontur.ru/mchd/38904-mnogopolzovatelskij_rezhim\u0022 title=\u0022\u043F\u043E\u0434\u0440\u043E\u0431\u043D\u0430\u044F \u0438\u043D\u0441\u0442\u0440\u0443\u043A\u0446\u0438\u044F\u0022 autotitle=\u0022\u041C\u043D\u043E\u0433\u043E\u043F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044C\u0441\u043A\u0438\u0439 \u0440\u0435\u0436\u0438\u043C\u0022 targetblank=\u0022true\u0022 id=\u002238904\u0022\u003E\u003C/span\u003E).\u003C/li\u003E\u003Cbr /\u003E\r\n\t\u003Cli\u003E\u0421\u0435\u0440\u0442\u0438\u0444\u0438\u043A\u0430\u0442 \u043D\u0430\u0026nbsp;\u0441\u043E\u0442\u0440\u0443\u0434\u043D\u0438\u043A\u0430 \u0435\u0449\u0435 \u043D\u0435\u0026nbsp;\u0432\u044B\u043F\u0443\u0449\u0435\u043D \u0438\u0026nbsp;\u0432\u0026nbsp;\u0437\u0430\u044F\u0432\u043A\u0435 \u043D\u0430\u0026nbsp;\u0432\u044B\u043F\u0443\u0441\u043A \u043D\u0435\u0026nbsp;\u0437\u0430\u043F\u043E\u043B\u043D\u0435\u043D\u044B \u0418\u041D\u041D \u0438/\u0438\u043B\u0438\u0026nbsp;\u0421\u041D\u0418\u041B\u0421.\u0026nbsp;\u003C/li\u003E\u003Cbr /\u003E\r\n\u003C/ul\u003E\u003Cbr /\u003E\r\n\u003Cbr /\u003E\r\n\u003Cp\u003E[/Content]\u003C/p\u003E","articleSection":"\u041B\u0438\u0447\u043D\u044B\u0439 \u043A\u0430\u0431\u0438\u043D\u0435\u0442 \u043E\u0440\u0433\u0430\u043D\u0438\u0437\u0430\u0446\u0438\u0438"}</script> <article class="text"><p>В&nbsp;разделе «Сертификаты организации» собрана информация по&nbsp;всем сертификатам вашей организации, выпущенным в&nbsp;Контуре, а&nbsp;также сертификатам других <span class="word-definition" data-word-definition=""><span class="word-definition__trigger" data-word-definition-trigger="1220728077" role="tooltip" tabindex="0" data-event-name="event-word-definition-12-click" title="&lt;p&gt;Удостоверяющий центр&amp;nbsp;&amp;mdash; организация, которая имеет право выпускать сертификаты электронной подписи&lt;/p&gt;">УЦ</span></span>, с&nbsp;которыми сотрудники работают в&nbsp;Диадоке.&nbsp;Здесь&nbsp;же можно создавать заявки на&nbsp;обновление и&nbsp;на&nbsp;добавление новых сертификатов. Дополнительно на&nbsp;списке сертификатов и&nbsp;внутри карточки сертификата будет показана информация о&nbsp;<span class="word-definition" data-word-definition=""><span class="word-definition__trigger" data-word-definition-trigger="1640137598" role="tooltip" tabindex="0" data-event-name="event-word-definition-9-click" title="&lt;p&gt;Машиночитаемая доверенность, подтверждающая полномочия сотрудника и&amp;nbsp;его принадлежность к&amp;nbsp;компании. Используется, когда сотрудник с&amp;nbsp;сертификатом физлица подписывает документы компании. В&amp;nbsp;МЧД содержатся данные о&amp;nbsp;доверителе (организации, которая выдала доверенность), доверенном лице (физлицо, которое уполномочено совершать действие) и&amp;nbsp;полномочиях&lt;/p&gt;">МЧД</span></span>.</p>
+
+<div id="article-summary" class="article-summary-wrapper no-print" data-event-name="event-toc-text-click" data-show-event-name="event-toc-text-show"> <div>
+<ul>
+<li>
+<a data-summary-item="" href="#header_80916_1">Вкладка «Заявки»</a>
+</li>
+<li>
+<a data-summary-item="" href="#header_80916_2">Вкладка «Действующие»</a>
+</li>
+<li>
+<a data-summary-item="" href="#header_80916_3">Вкладка «Архив»</a>
+</li>
+<li>
+<a data-summary-item="" href="#header_80916_5">Информация о&nbsp;МЧД в&nbsp;списке сертификатов</a>
+</li>
+<li>
+<a data-summary-item="" href="#header_80916_4">Карточка сертификата</a>
+</li>
+</ul>
+</div>
+<script>(function () {if (typeof Kontur == 'undefined')return;const counters = Kontur.Counters;if (counters == undefined)return;counters.registerPageEvent('event-pub-content-headers-show');const items = document.querySelectorAll('[data-summary-item]');items.forEach((item) => {item.addEventListener('click', function (e) {counters.registerPageEvent('event-pub-content-headers-click');});});}());</script></div>
+
+<h2 id="header_80916_1">Вкладка «Заявки»</h2>
+
+<p></p>
+
+<p>На&nbsp;этой вкладке можно следить за&nbsp;статусами заявок на&nbsp;выпуск сертификатов:</p>
+
+<ul>
+	<li>Новая заявка&nbsp;— владельцу сертификата необходимо заполнить заявку по&nbsp;инструкции&nbsp;<a href="https://support.kontur.ru/ca/38743-vypusk_novogo_sertifikata_kep" target="_blank">Выпуск нового сертификата КЭП на&nbsp;физлицо</a>.</li>
+	<li>Заявка одобрена&nbsp;— у<span>достоверяющий центр проверил&nbsp;заявку, владельцу сертификата можно продолжать выпуск сертификата.&nbsp;</span></li>
+	<li>Заявка отклонена&nbsp;— владельцу сертификата нужно исправить ошибки в&nbsp;заявке и&nbsp;отправить ее на&nbsp;проверку повторно (<a href="https://support.kontur.ru/ca/38770-poluchen_otkaz_v_vydache_sertifikata" target="_blank">подробная инструкция</a>).</li>
+	<li>
+	<p>Подтверждение личности —&nbsp;<span>владельцу сертификата нужно приехать в&nbsp;сервисный центр Контура или&nbsp;дождаться курьера для&nbsp;подтверждения личности. Точный порядок действий будет указан в&nbsp;статусе.</span></p>
+	</li>
+	<li>
+	<p>Сертификат выпускается&nbsp;— необходимо дождаться выпуска сертификата, а&nbsp;затем перейти к&nbsp;<a href="https://support.kontur.ru/ca/38743-vypusk_novogo_sertifikata_kep#header_38743_6" target="_blank">установке</a>.</p>
+	</li>
+</ul>
+
+<p></p>
+
+<figure class="screen screen_height-limited"> <a href="/Files/Modules/Article/80916i/rabota_s_sertifikatami_1.png?t=1783331314" data-gallery="default" data-desc="" target="_blank"> <img src="/Files/Modules/Article/80916i/rabota_s_sertifikatami_1.png?t=1783331314" alt="">  </a>  <figcaption> </figcaption></figure>
+
+
+<h2 id="header_80916_2">Вкладка «Действующие»</h2>
+
+<p></p>
+
+<p>На&nbsp;этой вкладке собраны&nbsp;все действующие сертификаты сотрудников организации, выпущенные в&nbsp;Контуре,&nbsp;а&nbsp;также сертификаты, выпущенные другими <span class="word-definition" data-word-definition=""><span class="word-definition__trigger" data-word-definition-trigger="2050357711" role="tooltip" tabindex="0" data-event-name="event-word-definition-12-click" title="&lt;p&gt;Удостоверяющий центр&amp;nbsp;&amp;mdash; организация, которая имеет право выпускать сертификаты электронной подписи&lt;/p&gt;">УЦ</span></span>, с&nbsp;которыми сотрудники работают в&nbsp;Диадоке (они будут отмечены значком <span class="highlight-word "> <img class="highlight-word__icon " height="16" width="16" src="https://s.kontur.ru/common-v2/icons-ui/black/kontur-diadoc/kontur-diadoc-16-regular.svg" alt="" aria-hidden="true"> </span>). Здесь&nbsp;же будет сертификат руководителя, который использовали для&nbsp;добавления организации. По&nbsp;каждому сертификату&nbsp;можно посмотреть ФИО владельца и&nbsp;срок действия.</p>
+
+<ul>
+	<li>Если срок действия сертификата истекает в&nbsp;ближайшие 60 дней,&nbsp;вы можете перейти к&nbsp;созданию заявки на&nbsp;выпуск нового сертификата по&nbsp;кнопке «Обновить». Сервис предложит приобрести новый сертификат онлайн или&nbsp;оставить заявку менеджеру.</li>
+	<li>Если в&nbsp;рамках тарифа для&nbsp;сертификата доступны перевыпуски, вы сможете в&nbsp;любой момент начать процесс перевыпуска по&nbsp;кнопке «Обновить», если поменялись реквизиты или&nbsp;потерялся токен.</li>
+</ul>
+
+<p></p>
+
+<figure class="screen screen_height-limited"> <a href="/Files/Modules/Article/80916i/rabota_s_sertifikatami_3.png?t=1794843110" data-gallery="default" data-desc="" target="_blank"> <img src="/Files/Modules/Article/80916i/rabota_s_sertifikatami_3.png?t=1794843110" alt="">  </a>  <figcaption> </figcaption></figure>
+
+
+<h2 id="header_80916_3">Вкладка «Архив»</h2>
+
+<p>В&nbsp;архив попадают отозванные сертификаты и&nbsp;сертификаты, у&nbsp;которых истек срок действия.</p>
+
+<figure class="screen screen_height-limited"> <a href="/Files/Modules/Article/80916i/rabota_s_sertifikatami_arxiv.png?t=1783331242" data-gallery="default" data-desc="" target="_blank"> <img src="/Files/Modules/Article/80916i/rabota_s_sertifikatami_arxiv.png?t=1783331242" alt="">  </a>  <figcaption> </figcaption></figure>
+
+
+<h2 id="header_80916_5">Информация о&nbsp;МЧД в&nbsp;списке сертификатов</h2>
+
+<p>На&nbsp;всех вкладках («Заявки», «Действующие», «Архив») в&nbsp;списке сертификатов отображается информация о&nbsp;<span class="word-definition" data-word-definition=""><span class="word-definition__trigger" data-word-definition-trigger="1432705055" role="tooltip" tabindex="0" data-event-name="event-word-definition-9-click" title="&lt;p&gt;Машиночитаемая доверенность, подтверждающая полномочия сотрудника и&amp;nbsp;его принадлежность к&amp;nbsp;компании. Используется, когда сотрудник с&amp;nbsp;сертификатом физлица подписывает документы компании. В&amp;nbsp;МЧД содержатся данные о&amp;nbsp;доверителе (организации, которая выдала доверенность), доверенном лице (физлицо, которое уполномочено совершать действие) и&amp;nbsp;полномочиях&lt;/p&gt;">МЧД</span></span>.</p>
+
+<figure class="screen screen_height-limited"> <a href="/Files/Modules/Article/80916i/mchd_list_0.png?t=1783331245" data-gallery="default" data-desc="" target="_blank"> <img src="/Files/Modules/Article/80916i/mchd_list_0.png?t=1783331245" alt="">  </a>  <figcaption> </figcaption></figure>
+
+
+<p></p>
+
+<p>В&nbsp;колонке «МЧД» отображается количество выданных сотруднику доверенностей. Если стоит прочерк, значит у&nbsp;сотрудника не&nbsp;найдено ни&nbsp;одной МЧД или&nbsp;у&nbsp;вас нет доступа к&nbsp;этой организации в&nbsp;<a href="http://kontur.ru/mchd?p=1210&amp;utm_startpage=support.kontur.ru%2Fca%2F80916-rabota_s_sertifikatami_organizacii&amp;utm_orderpage=support.kontur.ru%2Fca%2F80916-rabota_s_sertifikatami_organizacii" rel="nofollow" target="_blank">Контур.Доверенности</a>.</p>
+
+<ul>
+	<li>Значок <span class="highlight-word "> <img class="highlight-word__icon highlight-word__icon_colorized" height="16" width="16" src="https://s.kontur.ru/common-v2/icons-ui/black/check-circle/check-circle-24-Solid.svg" alt="" aria-hidden="true" style="--filter-color: #D6D6D6"> </span> указывает на&nbsp;то, что&nbsp;с&nbsp;МЧД все в&nbsp;порядке.</li>
+	<li>Значок <span class="highlight-word "> <img class="highlight-word__icon highlight-word__icon_colorized" height="16" width="16" src="https://s.kontur.ru/common-v2/icons-ui/black/warning-triangle/warning-triangle-24-Solid.svg" alt="" aria-hidden="true" style="--filter-color: #FDAA00"> </span>&nbsp;указывает на&nbsp;то, что&nbsp;срок ее действия истекает&nbsp;— до&nbsp;окончания действия МЧД остается менее 30 дней.</li>
+	<li>Значок&nbsp;<span class="highlight-word "> <img class="highlight-word__icon highlight-word__icon_colorized" height="16" width="16" src="https://s.kontur.ru/common-v2/icons-ui/black/time-clock-move-forward/time-clock-move-forward-16-regular.svg" alt="" aria-hidden="true" style="--filter-color: #9E9E9E"> </span>&nbsp;указывает на&nbsp;ошибку загрузки —&nbsp;по&nbsp;какой-то&nbsp;причине данные о&nbsp;МЧД не&nbsp;удалось загрузить.</li>
+</ul>
+
+<p>В&nbsp;колонке «МЧД» предусмотрен фильтр, который позволяет оставить в&nbsp;списке определенный вид доверенностей, например: МЧД с&nbsp;истекающим сроком действия.</p>
+
+<p></p>
+
+<p>Если колонки «МЧД» нет в&nbsp;таблице, это может означать следующее: у&nbsp;вас нет регистрации или&nbsp;вы не&nbsp;добавлены ни&nbsp;в&nbsp;одну организацию в&nbsp;сервисе <a href="http://kontur.ru/mchd?p=1210&amp;utm_startpage=support.kontur.ru%2Fca%2F80916-rabota_s_sertifikatami_organizacii&amp;utm_orderpage=support.kontur.ru%2Fca%2F80916-rabota_s_sertifikatami_organizacii" rel="nofollow" target="_blank">Контур.Доверенность</a>.</p>
+
+<p></p><div class="text-block"> <div class="text-block__text"> 
+
+<p>В&nbsp;<a href="http://kontur.ru/mchd?p=1210&amp;utm_startpage=support.kontur.ru%2Fca%2F80916-rabota_s_sertifikatami_organizacii&amp;utm_orderpage=support.kontur.ru%2Fca%2F80916-rabota_s_sertifikatami_organizacii" rel="nofollow" target="_blank">Контур.Доверенности</a> у&nbsp;вас должна быть роль&nbsp;«Руководитель», «Администратор» или&nbsp;«Пользователь». Для&nbsp;регистрации и&nbsp;входа в&nbsp;сервис воспользуйтесь&nbsp;<a href="https://support.kontur.ru/mchd/38903-vxod_i_registraciya" target="_blank">инструкцией</a>. Если вы работаете в&nbsp;личном кабинете юридического лица с&nbsp;ролью «Администратор», попросите руководителя настроить вам доступ в&nbsp;Контур.Доверенности (<a href="https://support.kontur.ru/mchd/38904-mnogopolzovatelskij_rezhim" target="_blank">подробная инструкция</a>).</p>
+
+ </div></div><p></p>
+
+<p></p>
+
+<h2 id="header_80916_4">Карточка сертификата</h2>
+
+<p></p>
+
+<p>Чтобы посмотреть более подробную информацию о&nbsp;сертификате, нажмите на&nbsp;него. В&nbsp;открывшейся карточке будут указаны реквизиты владельца, тип и&nbsp;срок действия сертификата,&nbsp;<span>криптопровайдер&nbsp;</span>и&nbsp;другая информация.</p>
+
+<figure class="screen screen_height-limited"> <a href="/Files/Modules/Article/80916i/rabota_s_sertifikatami_2_1.png?t=1794840405" data-gallery="default" data-desc="" target="_blank"> <img src="/Files/Modules/Article/80916i/rabota_s_sertifikatami_2_1.png?t=1794840405" alt="">  </a>  <figcaption> </figcaption></figure>
+
+
+<p>Если сертификат загружен из&nbsp;Диадока, рядом с&nbsp;ФИО владельца будет значок&nbsp;<span class="highlight-word "> <img class="highlight-word__icon " height="16" width="16" src="https://s.kontur.ru/common-v2/icons-ui/black/kontur-diadoc/kontur-diadoc-16-regular.svg" alt="" aria-hidden="true"> </span>.</p>
+
+<figure class="screen screen_height-limited"> <a href="/Files/Modules/Article/80916i/rabota_s_sertifikatami_diadok.png?t=1794844134" data-gallery="default" data-desc="" target="_blank"> <img src="/Files/Modules/Article/80916i/rabota_s_sertifikatami_diadok.png?t=1794844134" alt="">  </a>  <figcaption> </figcaption></figure>
+
+
+<p>А&nbsp;если сертификат еще не&nbsp;выпущен, здесь вы можете скопировать ссылку на&nbsp;заявку в&nbsp;личном кабинете владельца, чтобы передать сотруднику для&nbsp;продолжения процесса выпуска сертификата.</p>
+
+<figure class="screen screen_height-limited"> <a href="/Files/Modules/Article/80916i/rabota_s_sertifikatami_5.png?t=1783331243" data-gallery="default" data-desc="" target="_blank"> <img src="/Files/Modules/Article/80916i/rabota_s_sertifikatami_5.png?t=1783331243" alt="">  </a>  <figcaption> </figcaption></figure>
+
+
+<p>Также в&nbsp;карточке можно посмотреть действующие машиночитаемые доверенности (МЧД), оформленные на&nbsp;сотрудника. Информация о&nbsp;доверенностях подтягивается из&nbsp;сервиса <a href="https://kontur.ru/mchd?p=1210&amp;utm_startpage=support.kontur.ru%2Fca%2F80916-rabota_s_sertifikatami_organizacii&amp;utm_orderpage=support.kontur.ru%2Fca%2F80916-rabota_s_sertifikatami_organizacii" rel="nofollow" target="_blank">Контур.Доверенность</a>. В&nbsp;списке будут отображены только те МЧД, в&nbsp;которых&nbsp;<span>доверителем является организация, от&nbsp;имени которой вы вошли в&nbsp;личный кабинет юрлица. </span></p>
+
+<p></p><div class="text-block"> <div class="text-block__text"> 
+
+<p>Чтобы видеть список МЧД, у&nbsp;вас должен быть&nbsp;доступ к&nbsp;организации в&nbsp;сервисе Контур.Доверенность с&nbsp;ролью «Руководитель», «Администратор» или&nbsp;«Пользователь».</p>
+
+ </div></div><p></p>
+
+<figure class="screen screen_height-limited"> <a href="/Files/Modules/Article/80916i/rabota_s_sertifikatami_mchd.png?t=1794840405" data-gallery="default" data-desc="" target="_blank"> <img src="/Files/Modules/Article/80916i/rabota_s_sertifikatami_mchd.png?t=1794840405" alt="">  </a>  <figcaption> </figcaption></figure>
+
+
+<p>По&nbsp;каждой МЧД можно посмотреть:</p>
+
+<ul>
+	<li>её регистрационный номер в&nbsp;реестре доверенностей;</li>
+	<li>дату окончания срока действия (если до&nbsp;окончания срока осталось 30 дней или&nbsp;меньше, дополнительно появится значок <span class="highlight-word "> <img class="highlight-word__icon highlight-word__icon_colorized" height="16" width="16" src="https://s.kontur.ru/common-v2/icons-ui/black/warning-triangle/warning-triangle-24-Solid.svg" alt="" aria-hidden="true" style="--filter-color: #FCB73E"> </span>);</li>
+	<li>формат.</li>
+</ul>
+
+<p>А&nbsp;также из&nbsp;списка можно быстро открыть конкретную МЧД в&nbsp;Контур.Доверенности, нажав на&nbsp;соответствующую ссылку.&nbsp;</p>
+
+<figure class="screen screen_height-limited"> <a href="/Files/Modules/Article/80916i/rabota_s_sertifikatami_mchd_1.png?t=1783331772" data-gallery="default" data-desc="" target="_blank"> <img src="/Files/Modules/Article/80916i/rabota_s_sertifikatami_mchd_1.png?t=1783331772" alt="">  </a>  <figcaption> </figcaption></figure>
+
+
+<p>Списка МЧД в&nbsp;карточке сертификата&nbsp;не&nbsp;будет, если:</p>
+
+<ul>
+	<li>У&nbsp;сотрудника нет действующих&nbsp;доверенностей, выданных от&nbsp;данной организации и&nbsp;добавленных в&nbsp;Контур.Доверенность.</li>
+	<li>Вы не&nbsp;зарегистрированы в&nbsp;сервисе Контур.Доверенность или&nbsp;у&nbsp;вас нет доступа к&nbsp;данной организации. Для&nbsp;регистрации и&nbsp;входа в&nbsp;сервис воспользуйтесь <a href="https://support.kontur.ru/mchd/38903-vxod_i_registraciya" target="_blank">инструкцией</a>. Если вы работаете в&nbsp;личном кабинете юридического лица с&nbsp;ролью «Администратор», попросите руководителя настроить вам доступ в&nbsp;Контур.Доверенности (<a href="https://support.kontur.ru/mchd/38904-mnogopolzovatelskij_rezhim" target="_blank">подробная инструкция</a>).</li>
+	<li>Сертификат на&nbsp;сотрудника еще не&nbsp;выпущен и&nbsp;в&nbsp;заявке на&nbsp;выпуск не&nbsp;заполнены ИНН и/или&nbsp;СНИЛС.&nbsp;</li>
+</ul>
+
+<p></p> </article>  <div class="m-t-8 m-t-md-10 m-t-xl-12 no-print"> <hr class="m-b-0"> <button class="rate" type="button" data-event-name="event-feedback-click" onclick="window.Kontur.WSSupportCenter.supportCenter.open({ moduleType: 'feedback', tag: 'common-spravka' })"> <img class="rate__icon" src="https://s.kontur.ru/common-v2/icons-ui/black/hand-thumb-up/hand-thumb-up-32-regular.svg" width="32" height="32" aria-hidden="true">  <span class="rate__text"> Оцените статью&nbsp;<span class="d-none d-sm-inline">или оставьте отзыв</span> </span> </button> </div>  </div> </div> </div>  </div> </section></div> <section class="section section_no-indents no-print"> <div class="section-block section-block_no-indents mw-100"> <div class="section-block__content">  <div class="row"> <div class="col-md-8 offset-lg-2 col-xl-6 offset-xl-3"> <div class="text help-adv-before-rubricator"> <div class="text-block-widget" data-tid="ProductLink" data-adv-block-slot="KonturHelp"> <script type="application/json" data-showcase-widget="true" data-container-encoded="false">{"placementId":"ws_articles_help","placementDate":"2025-09-03T08:19:00","placementDivision":{"type":"article","key":"80916","analyticsId":"80916","analyticsType":"enquiry"},"placementProductId":"Kep","showcaseFormats":["BlockColor"],"count":1}</script></div> </div> </div> </div>  </div>  </div>  </section> <section class="section section_no-indents section_width-fixed section_fill-gray section_rounded no-print"> <div class="section-block section-block_no-indents"> <div class="section-block__content">  <div class="p-y-4 p-y-sm-6 p-y-md-8"> <div class="sa12" id="knowledge-base"> <div role="heading" aria-level="2" class="sa12__title">База знаний</div>  <nav class="sa12__list" role="navigation"> <div class="row">  <div class="col-sm-4 m-b-0">  <div class="sa12-group sa12-group_with-icon" data-sa-div-menu="true"> <a class="sa12-group__title " href="https://support.kontur.ru/ca/vypusk-i-obnovlenie" data-sa-div-menu-title=""> <img src="https://s.kontur.ru/common-v2/icons-ui/black/cert-rosette/cert-rosette-32-regular.svg" alt="">  Выпуск и&nbsp;обновление </a>  <div class="sa12-group__list" data-load-offline-container="" data-sa-div-menu-list="">  <a class="sa12-group__link " href="https://support.kontur.ru/ca/38740-ob_elektronnoj_podpisi">Об&nbsp;электронной подписи </a>  <a class="sa12-group__link " href="https://support.kontur.ru/ca/86928-podbor_tarifa">Подбор электронной подписи </a>  <a class="sa12-group__link " href="https://support.kontur.ru/ca/38741-vxod_v_lichnyj_kabinet">Вход в&nbsp;личный кабинет </a>  <a class="sa12-group__link " href="https://support.kontur.ru/ca/38743-vypusk_novogo_sertifikata_kep">Выпуск нового сертификата КЭП на&nbsp;физлицо </a>  <a class="sa12-group__link " href="https://support.kontur.ru/ca/38744-obnovlenie_sertifikata_kep">Обновление сертификата КЭП на&nbsp;физлицо </a>  <a class="auxiliary-gray-link sa12-group__extra-link" href="https://support.kontur.ru/ca/vypusk-i-obnovlenie"> <span>Все статьи</span>&nbsp;→ </a>  </div> </div>  <div class="sa12-group sa12-group_with-icon" data-sa-div-menu="true"> <a class="sa12-group__title " href="https://support.kontur.ru/ca/ustanovka-i-kopirovaniye" data-sa-div-menu-title=""> <img src="https://s.kontur.ru/common-v2/icons-ui/black/tech-pc-desktop/tech-pc-desktop-32-regular.svg" alt="">  Установка и&nbsp;копирование </a>  <div class="sa12-group__list" data-load-offline-container="" data-sa-div-menu-list="">  <a class="sa12-group__link " href="https://support.kontur.ru/ca/38784-kak_ustanovit_lichnyj_sertifikat_cherez_kriptopro">Как установить личный сертификат через&nbsp;КриптоПро CSP </a>  <a class="sa12-group__link " href="https://support.kontur.ru/ca/38782-kopirovanie_kontejnera_s_sertifikatom_na_dr">Как скопировать сертификат физлица на&nbsp;другой носитель </a>  <a class="sa12-group__link " href="https://support.kontur.ru/ca/38786-eksport_fajla_otkrytogo_klyucha">Как скачать сертификат открытого ключа </a>  <a class="sa12-group__link " href="https://support.kontur.ru/ca/38830-dejstviya_s_sertifikatami">Действия с&nbsp;сертификатами на&nbsp;Linux </a>  <a class="sa12-group__link " href="https://support.kontur.ru/ca/38796-kak_ustanovit_sertifikat_v_reestr">Как установить сертификат в&nbsp;реестр </a>  <a class="sa12-group__link " data-load-hiding-key="RubricArticleHidingKey_1796" hidden="" data-load-offline-element="" href="https://support.kontur.ru/ca/38747-ustanovka_uzhe_vypushhennogo_sertifikata_na_macos">Установка сертификата на&nbsp;macOS </a>  <a class="sa12-group__link " data-load-hiding-key="RubricArticleHidingKey_1796" hidden="" data-load-offline-element="" href="https://support.kontur.ru/ca/38799-rabota_s_sertifikatami_cherez_konsol">Работа с&nbsp;сертификатами через&nbsp;консоль </a>  <a class="sa12-group__link " data-load-hiding-key="RubricArticleHidingKey_1796" hidden="" data-load-offline-element="" href="https://support.kontur.ru/ca/38750-kopirovanie_kontejnera_s_sertifikatom_na_macos">Копирование сертификата на&nbsp;macOS </a>  <a class="sa12-group__link " data-load-hiding-key="RubricArticleHidingKey_1796" hidden="" data-load-offline-element="" href="https://support.kontur.ru/ca/38789-okno_vybor_klyuchevogo_kontejnera_pustoe">Окно «Выбор ключевого контейнера» пустое </a>  <a class="sa12-group__link " data-load-hiding-key="RubricArticleHidingKey_1796" hidden="" data-load-offline-element="" href="https://support.kontur.ru/ca/55441-ustanovka_pfxfajla">Установка PFX‑файла </a>  <a class="sa12-group__link " data-load-hiding-key="RubricArticleHidingKey_1796" hidden="" data-load-offline-element="" href="https://support.kontur.ru/ca/54023-vosstanovlenie_sertifikata_v_reestre">Восстановление поврежденного или&nbsp;удаленного сертификата в&nbsp;реестре </a>  <a class="sa12-group__link " data-load-hiding-key="RubricArticleHidingKey_1796" hidden="" data-load-offline-element="" href="https://support.kontur.ru/ca/56884-udalenie_kontejnera">Как удалить электронную подпись </a>  <button type="button" class="auxiliary-gray-link sa12-group__extra-link no-print" data-load-offline-button="" data-load-hiding-key="RubricArticleHidingKey_1796"> Ещё 7&nbsp; <img src="https://s.kontur.ru/common-v2/icons-ui/black/arrow-c-down/arrow-c-down-16-regular.svg" width="16" height="16" aria-hidden="true">  </button>  </div> </div>  <div class="sa12-group sa12-group_with-icon" data-sa-div-menu="true"> <a class="sa12-group__title " href="https://support.kontur.ru/ca/oshibki" data-sa-div-menu-title=""> <img src="https://s.kontur.ru/common-v2/icons-ui/black/minus-circle/minus-circle-32-regular.svg" alt="">  Ошибки </a>  <div class="sa12-group__list" data-load-offline-container="" data-sa-div-menu-list="">  <a class="sa12-group__link " href="https://support.kontur.ru/ca/38775-oshibki_pri_vypuske_sertifikata">При&nbsp;выпуске сертификата </a>  <a class="sa12-group__link " href="https://support.kontur.ru/ca/38864-oshibki">При&nbsp;входе в&nbsp;сервис </a>  <a class="sa12-group__link " href="https://support.kontur.ru/ca/38831-oshibki_pri_ustanovke_i_nastrojke">При&nbsp;установке и&nbsp;настройке </a>  <a class="sa12-group__link " href="https://support.kontur.ru/ca/47014-oshibki_pri_rabote_s_dokumentami">При&nbsp;работе с&nbsp;документами </a>  </div> </div>  </div>  <div class="col-12 d-sm-none m-b-0"> <hr> </div>  <div class="col-sm-4 m-b-0">  <div class="sa12-group sa12-group_with-icon" data-sa-div-menu="true"> <a class="sa12-group__title " href="https://support.kontur.ru/ca/nastrojka-rabochego-mesta" data-sa-div-menu-title=""> <img src="https://s.kontur.ru/common-v2/icons-ui/black/settings-gear/settings-gear-32-regular.svg" alt="">  Настройки </a>  <div class="sa12-group__list" data-load-offline-container="" data-sa-div-menu-list="">  <a class="sa12-group__link " href="https://support.kontur.ru/ca/49303-texnicheskie_trebovaniya">Технические требования </a>  <a class="sa12-group__link " href="https://support.kontur.ru/ca/82804-okonchanie_sertifikacii_kriptopro_4_0">15&nbsp;января 2026 года закончилась поддержка КриптоПро CSP 4.0 </a>  <a class="sa12-group__link " href="https://support.kontur.ru/ca/44392-rabota_na_windows">Работа на&nbsp;Windows </a>  <a class="sa12-group__link " href="https://support.kontur.ru/ca/44487-rabota_na_macos">Работа на&nbsp;macOS </a>  <a class="sa12-group__link " href="https://support.kontur.ru/ca/38810-rabota_na_linux">Работа на&nbsp;Linux </a>  <a class="sa12-group__link " href="https://support.kontur.ru/ca/53876-dopolnitelnoe_rabochee_mesto">Настройка дополнительного рабочего места </a>  </div> </div>  <div class="sa12-group sa12-group_with-icon" data-sa-div-menu="true"> <a class="sa12-group__title " href="https://support.kontur.ru/ca/nositeli" data-sa-div-menu-title=""> <img src="https://s.kontur.ru/common-v2/icons-ui/black/tech-storage-usb/tech-storage-usb-32-regular.svg" alt="">  Носители </a>  <div class="sa12-group__list" data-load-offline-container="" data-sa-div-menu-list="">  <a class="sa12-group__link " href="https://support.kontur.ru/ca/38780-nastrojka_posle_polucheniya_tokena">Настройка после получения токена </a>  <a class="sa12-group__link " href="https://support.kontur.ru/ca/38803-kak_smenit_pin_kod_na_rutokene">Как сменить пин-код на&nbsp;носителе </a>  <a class="sa12-group__link " href="https://support.kontur.ru/ca/38785-kak_razblokirovat_nositel">Как разблокировать носитель на&nbsp;Windows </a>  <a class="sa12-group__link " href="https://support.kontur.ru/ca/56863-kak_razblokirovat_nositel_macos">Как разблокировать носитель на&nbsp;macOS </a>  <a class="sa12-group__link " href="https://support.kontur.ru/ca/38802-kakie_standartnye_pin_kody_nositelej">Стандартные пин-коды носителей </a>  <a class="sa12-group__link " data-load-hiding-key="RubricArticleHidingKey_1819" hidden="" data-load-offline-element="" href="https://support.kontur.ru/ca/38791-kak_obnovit_drajver_rutoken">Как обновить драйвер Rutoken </a>  <a class="sa12-group__link " data-load-hiding-key="RubricArticleHidingKey_1819" hidden="" data-load-offline-element="" href="https://support.kontur.ru/ca/38790-na_rutoken_ne_gorit_lampochka">На&nbsp;Rutoken не&nbsp;горит лампочка </a>  <a class="sa12-group__link " data-load-hiding-key="RubricArticleHidingKey_1819" hidden="" data-load-offline-element="" href="https://support.kontur.ru/ca/38797-uvelichenie_chisla_kontejnerov_v_kriptopro_na">Увеличение числа контейнеров в&nbsp;КриптоПро CSP на&nbsp;Rutoken </a>  <a class="sa12-group__link " data-load-hiding-key="RubricArticleHidingKey_1819" hidden="" data-load-offline-element="" href="https://support.kontur.ru/ca/84195-kak_opredelit_vid_nositelya">Как определить вид носителя </a>  <button type="button" class="auxiliary-gray-link sa12-group__extra-link no-print" data-load-offline-button="" data-load-hiding-key="RubricArticleHidingKey_1819"> Ещё 4&nbsp; <img src="https://s.kontur.ru/common-v2/icons-ui/black/arrow-c-down/arrow-c-down-16-regular.svg" width="16" height="16" aria-hidden="true">  </button>  </div> </div>  </div>  <div class="col-12 d-sm-none m-b-0"> <hr> </div>  <div class="col-sm-4 m-b-0">  <div class="sa12-group sa12-group_with-icon" data-sa-div-menu="true"> <a class="sa12-group__title " href="https://support.kontur.ru/ca/lichnyj_kabinet_organizacii" data-sa-div-menu-title=""> <img src="https://s.kontur.ru/common-v2/icons-ui/black/building-office/building-office-32-regular.svg" alt="">  Личный кабинет организации </a>  <div class="sa12-group__list" data-load-offline-container="" data-sa-div-menu-list="">  <a class="sa12-group__link " href="https://support.kontur.ru/ca/80791-vxod_i_sozdanie_organizacii">Вход и&nbsp;создание организации </a>  <a class="sa12-group__link " href="https://support.kontur.ru/ca/80796-kak_dobavit_administratora">Как добавить администратора </a>  <a class="sa12-group__link " href="https://support.kontur.ru/ca/80891-nastrojka_uvedomlenij">Настройка уведомлений </a>  <a class="sa12-group__link sa12-group__link_active" href="https://support.kontur.ru/ca/80916-rabota_s_sertifikatami_organizacii">Работа с&nbsp;сертификатами организации </a>  </div> </div>  <div class="sa12-group sa12-group_with-icon" data-sa-div-menu="true"> <a class="sa12-group__title " href="https://support.kontur.ru/ca/gosportaly" data-sa-div-menu-title=""> <img src="https://s.kontur.ru/common-v2/icons-ui/black/tech-pc-laptop/tech-pc-laptop-32-regular.svg" alt="">  Работа на&nbsp;государственных порталах </a>  <div class="sa12-group__list" data-load-offline-container="" data-sa-div-menu-list="">  <a class="sa12-group__link " href="https://support.kontur.ru/ca/80351-rabota_na_portale_gosuslug">Работа на&nbsp;портале Госуслуг </a>  <a class="sa12-group__link " href="https://support.kontur.ru/ca/80321-rabota_v_gis_zhkx">Работа в&nbsp;ГИС ЖКХ </a>  <a class="sa12-group__link " href="https://support.kontur.ru/ca/80316-oshibki_na_portale_gosuslug">Ошибки при&nbsp;работе на&nbsp;портале Госуслуг </a>  <a class="sa12-group__link " href="https://support.kontur.ru/ca/80732-rabota_na_portale_mosru">Работа на&nbsp;портале mos.ru </a>  <a class="sa12-group__link " href="https://support.kontur.ru/ca/80799-rabota_v_eaisto_gibdd">Работа в&nbsp;ЕАИСТО ГИБДД </a>  <a class="sa12-group__link " data-load-hiding-key="RubricArticleHidingKey_2823" hidden="" data-load-offline-element="" href="https://support.kontur.ru/ca/80829-identifikator_nalogoplatelshhika">Как получить идентификатор налогоплательщика </a>  <a class="sa12-group__link " data-load-hiding-key="RubricArticleHidingKey_2823" hidden="" data-load-offline-element="" href="https://support.kontur.ru/ca/80927-rabota_na_portale_fns">Работа на&nbsp;портале ФНС </a>  <a class="sa12-group__link " data-load-hiding-key="RubricArticleHidingKey_2823" hidden="" data-load-offline-element="" href="https://support.kontur.ru/ca/80990-oshibki_pri_rabote_na_portale_fns">Ошибки при&nbsp;работе на&nbsp;портале ФНС </a>  <a class="sa12-group__link " data-load-hiding-key="RubricArticleHidingKey_2823" hidden="" data-load-offline-element="" href="https://support.kontur.ru/ca/80931-rabota_na_portalax_efrsfdyul_i_efrsb">Работа на&nbsp;порталах ЕФРСФДЮЛ и&nbsp;ЕФРСБ </a>  <a class="sa12-group__link " data-load-hiding-key="RubricArticleHidingKey_2823" hidden="" data-load-offline-element="" href="https://support.kontur.ru/ca/80776-registraciya_novoj_ep_na_etp">Что&nbsp;нужно сделать на&nbsp;ЭТП после получения новой электронной подписи </a>  <a class="sa12-group__link " data-load-hiding-key="RubricArticleHidingKey_2823" hidden="" data-load-offline-element="" href="https://support.kontur.ru/ca/85087-oshibki_fgis_zerno">Ошибки при&nbsp;работе в&nbsp;ФГИС «Зерно» </a>  <button type="button" class="auxiliary-gray-link sa12-group__extra-link no-print" data-load-offline-button="" data-load-hiding-key="RubricArticleHidingKey_2823"> Ещё 6&nbsp; <img src="https://s.kontur.ru/common-v2/icons-ui/black/arrow-c-down/arrow-c-down-16-regular.svg" width="16" height="16" aria-hidden="true">  </button>  </div> </div>  <div class="sa12-group sa12-group_with-icon" data-sa-div-menu="true"> <a class="sa12-group__title " href="https://support.kontur.ru/ca/pro-sertifikaty-po-63-fz" data-sa-div-menu-title=""> <img src="https://s.kontur.ru/common-v2/icons-ui/black/info-square/info-square-32-regular.svg" alt="">  Про&nbsp;сертификаты по&nbsp;63‑ФЗ </a>  <div class="sa12-group__list" data-load-offline-container="" data-sa-div-menu-list="">  <a class="sa12-group__link " href="https://support.kontur.ru/ca/38763-sertifikaty_rukovoditelej">Сертификаты руководителей </a>  <a class="sa12-group__link " href="https://support.kontur.ru/ca/38764-sertifikaty_sotrudnikov">Сертификаты сотрудников </a>  <a class="sa12-group__link " href="https://support.kontur.ru/ca/38765-drugie_voprosy">Другие вопросы </a>  </div> </div>  </div>  </div> </nav> </div>  </div>  </div>  </div>  </section> </div></div><script> window.__articlesServiceFrontJsUrl = 'https://services.kontur.ru/articles/front/ver-935553610/build/js/';</script><link rel="preconnect" href="https://esm.kontur.host" crossorigin="">
+<script type="module" src="https://services.kontur.ru/showcase/widget/loader"></script><script async="" type="text/javascript" src="https://services.kontur.ru/articles/front/ver-935553610/build/js/service-scripts.js"></script><script async="" type="text/javascript" src="https://services.kontur.ru/articles/front/ver-935553610/build/js/code-highlight.js"></script><script async="" type="text/javascript" src="https://services.kontur.ru/articles/front/ver-935553610/build/js/page-scroll-tracker.js"></script>
+ 
+        <script type="application/json" id="statisticDataContainer" data-container-encoded="false">{"id":80916,"type":"Article","updateStatisticUrl":"https://services.kontur.ru/articles/ajax/statistics/update"}</script>
+        <script type="application/json" id="konturMetrikaEventContext" data-container-encoded="false">{"space":"Электронная подпись","section":"Личный кабинет организации","page":"Работа с сертификатами организации","name":"ca"}</script>
+<script type="application/json" id="cms-links-props" data-container-encoded="false">{"cmsLinkData":[{"entityType":"Article","entityId":80916,"entityName":"Статья","cmsId":"61ab4784-470f-4aff-8658-71636db9985d","siteUrl":"https://services.kontur.ru","areCmsAndSiteBranchesSync":false},{"entityType":"Rubric","entityId":2841,"entityName":"Рубрика","cmsId":"61ab4784-470f-4aff-8658-71636db9985d","siteUrl":"https://services.kontur.ru","areCmsAndSiteBranchesSync":false},{"entityType":"RootRubric","entityId":1312,"entityName":"Справочная","cmsId":"61ab4784-470f-4aff-8658-71636db9985d","siteUrl":"https://services.kontur.ru","areCmsAndSiteBranchesSync":false}],"notProcessablePage":false}</script>
+
+
+
+<link rel="stylesheet" href="/front/ver-944344418/build/css/_layout/suggest-search.css">
+<script type="text/javascript" src="/front/ver-944344418/build/js/_layout/suggest-search.js"></script>
+
+        <script type="application/json" id="ba12dbc1-a4cf-44b5-83e0-3deee835abc0" data-container-encoded="false">{"suggestSearchUrl":"https://services.kontur.ru/articles/v2/search/254?RubricIds=1312","allResultUrl":"/ca/search","isFullScreen":true,"openerId":"fullscreen-search-opener","searchMetricsContext":{"defaultProjectName":"spravka","space":"Электронная подпись","name":"ca"}}</script>
+        <div hidden="" data-suggest-search="ba12dbc1-a4cf-44b5-83e0-3deee835abc0" data-suggest-search-initted="true" class="suggest-search suggest-search_fullscreen">
+                <div class="suggest-search__veil" data-suggest-search-veil=""></div>
+            <div class="suggest-search__inner">
+        <form action="/ca/search" class="search-form " data-search-form="" data-search-counter="" data-search-counter-results-count="0">
+            <input class="search-form__input" type="text" name="query" placeholder="Введите запрос" autocomplete="off" value="" data-search-form-input="" data-search-counter-query="">
+            <input type="hidden" name="rubric" id="search" value="1312">
+            <span class="search-form__icon" data-search-form-icon="">
+        <img src="https://s.kontur.ru/common-v2/icons-ui/black/search-loupe/search-loupe-20-solid.svg" width="20" height="20" aria-hidden="true">
+            </span>
+            <button type="submit" class="search-form__submit" aria-label="Отправить поисковый запрос">
+        <img src="https://s.kontur.ru/common-v2/icons-ui/black/arrow-a-right/arrow-a-right-24-regular.svg" width="24" height="24" aria-hidden="true">
+            </button>
+        </form>
+                    <button data-suggest-search-close="" aria-label="Закрыть окно поиска" type="button" class="suggest-search__close">
+        <img src="https://s.kontur.ru/common-v2/icons-ui/black/x/x-24-regular.svg" width="24" height="24" aria-hidden="true">
+                    </button>
+                <div data-suggest-search-dropdown="" class="suggest-search__dropdown" hidden="">
+                    <div class="suggest-search__empty" data-suggest-search-empty="" hidden="">
+                        Ничего не найдено. Попробуйте использовать другие слова
+                    </div>
+                    <div data-suggest-search-results="" hidden=""></div>
+                    <a href="" class="suggest-search__all" data-suggest-search-all="" hidden="">
+                        <span>Все результаты
+                                                 <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path fill="currentColor" d="M8.4263 3.60845C8.1334 3.31556 8.1334 2.84069 8.4263 2.54779C8.71919 2.2549 9.19406 2.2549 9.48696 2.54779L13.4145 6.4753C14.2565 7.31737 14.2565 8.68263 13.4145 9.5247L9.48696 13.4522C9.19406 13.7451 8.71919 13.7451 8.4263 13.4522C8.1334 13.1593 8.1334 12.6844 8.4263 12.3915L12.0678 8.75L2.71484 8.75C2.30063 8.75 1.96484 8.41421 1.96484 8C1.96484 7.58579 2.30063 7.25 2.71484 7.25L12.0678 7.25L8.4263 3.60845Z"></path>
+                        </svg>
+                        </span>
+                    </a>
+                </div>
+            </div>
+        </div>
+
+
+        <button id="scroll-button" class="scroll-up-button" type="button" aria-label="К началу страницы" data-event-name="event-scroll-up-button">
+        <img class="scroll-up-button__icon" src="https://s.kontur.ru/common-v2/icons-ui/black/arrow-a-up/arrow-a-up-20-solid.svg" width="20" height="20" aria-hidden="true">
+        </button>
+
+            </div>
+
+                <div class="page-layout__footer">
+                    
+        <footer class="footer">
+            <div class="footer__inner">
+            <a class="kontur-logo footer__logo" aria-label="На главную Контур" href="https://kontur.ru/?p=1210&amp;utm_startpage=support.kontur.ru%2Fca%2F80916-rabota_s_sertifikatami_organizacii&amp;utm_orderpage=support.kontur.ru%2Fca%2F80916-rabota_s_sertifikatami_organizacii" target="_blank">
+        <picture>
+            <source media="(max-width: 375px)" srcset="https://s.kontur.ru/common-v2/logos/logo-kontur-24.svg" width="68" height="24">
+            <img src="https://s.kontur.ru/common-v2/logos/logo-kontur-32.svg" width="94" height="32" alt="Логотип">
+        </picture>
+            </a>
+
+                <div class="footer__nav">
+        <nav class="footer-nav footer-nav_main-menu-wide">
+            <div class="footer-nav__item footer-nav__item_extra">
+        <ul class="footer-menu">
+        <li class="footer-menu__item">
+            
+                    <a href="https://kontur.ru/products?p=1210&amp;utm_startpage=support.kontur.ru%2Fca%2F80916-rabota_s_sertifikatami_organizacii&amp;utm_orderpage=support.kontur.ru%2Fca%2F80916-rabota_s_sertifikatami_organizacii" target="_blank" rel="noopener noreferrer nofollow" class="footer-link footer-link_gray ">
+                        Все продукты
+                    </a>
+             
+        </li>
+        <li class="footer-menu__item">
+            
+                    <a href="https://kontur.ru/partnership?p=1210&amp;utm_startpage=support.kontur.ru%2Fca%2F80916-rabota_s_sertifikatami_organizacii&amp;utm_orderpage=support.kontur.ru%2Fca%2F80916-rabota_s_sertifikatami_organizacii" target="_blank" rel="noopener noreferrer nofollow" class="footer-link footer-link_gray ">
+                        Партнерство
+                    </a>
+             
+        </li>
+        <li class="footer-menu__item">
+            
+                    <a href="https://kontur.ru/about/info?p=1210&amp;utm_startpage=support.kontur.ru%2Fca%2F80916-rabota_s_sertifikatami_organizacii&amp;utm_orderpage=support.kontur.ru%2Fca%2F80916-rabota_s_sertifikatami_organizacii" target="_blank" rel="noopener noreferrer nofollow" class="footer-link footer-link_gray ">
+                        О компании
+                    </a>
+             
+        </li>
+        </ul>
+            </div>
+            <div class="footer-nav__item footer-nav__item_main">
+        <ul class="footer-menu footer-menu_splitted">
+                <li class="footer-menu__item ">
+            <a class="footer-link " href="https://support.kontur.ru/ca/55966-stranica_navigaciya_dlya_windows">
+                Работа на&nbsp;Windows
+            </a>
+
+                </li>
+                <li class="footer-menu__item ">
+            <a class="footer-link " href="https://support.kontur.ru/ca/55965-stranica_navigaciya_dlya_macos">
+                Работа на&nbsp;macOS
+            </a>
+
+                </li>
+                <li class="footer-menu__item ">
+            <a class="footer-link " href="https://support.kontur.ru/ca/55935-stranica_navigaciya_dlya_linux">
+                Работа на&nbsp;Linux
+            </a>
+
+                </li>
+                <li class="footer-menu__item ">
+            <a class="footer-link " href="https://support.kontur.ru/ca/86928-podbor_tarifa">
+                Подобрать электронную подпись
+            </a>
+
+                </li>
+                <li class="footer-menu__item ">
+            <a class="footer-link " href="https://support.kontur.ru/ca/38782-kopirovanie_kontejnera_s_sertifikatom_na_dr">
+                Скопировать сертификат на&nbsp;другой носитель
+            </a>
+
+                </li>
+                <li class="footer-menu__item ">
+            <a class="footer-link " href="https://support.kontur.ru/kontur-pomoshh/81078-diagnostika">
+                Диагностика
+            </a>
+
+                </li>
+        </ul>
+            </div>
+            <div class="footer-nav__item footer-nav__item_contacts">
+        <ul class="footer-menu" data-footer-contacts="">
+        <li class="footer-menu__item">
+            
+                    <button type="button" class="footer-link" data-support-link="">Центр поддержки</button>
+             
+        </li>
+        <li class="footer-menu__item">
+            
+                    <button type="button" class="footer-link" data-support-chat-link="">Написать в чат</button>
+             
+        </li>
+        <li class="footer-menu__item">
+            
+                    <button type="button" class="footer-link" data-support-mail-link="">Написать письмо</button>
+             
+        </li>
+        </ul>
+            </div>
+        </nav>
+                </div>
+
+                <div class="footer__service-area">
+        <div class="footer-service-area">
+            <div class="footer-service-area__info-content">
+                <div class="footer-service-area__item footer-service-area__item_info">
+                    <div class="footer-companyname">©&nbsp;1988–2026 СКБ&nbsp;Контур</div>
+                    <div class="footer-policy">
+    Используем cookies для&nbsp;корректной работы сайта,<br> персонализации пользователей и&nbsp;других целей,<br> предусмотренных
+    <a href="https://kontur.ru/about/policy?p=1210&amp;utm_startpage=support.kontur.ru%2Fca%2F80916-rabota_s_sertifikatami_organizacii&amp;utm_orderpage=support.kontur.ru%2Fca%2F80916-rabota_s_sertifikatami_organizacii" class="footer-policy__link" target="_blank" rel="noopener noreferrer nofollow">
+        политикой обработки персональных данных.</a>.
+</div>
+                </div>
+            </div>
+
+            <div class="footer-service-area__additional-content">
+
+
+            </div>
+        </div>
+                </div>
+            </div>
+        </footer>
+
+                </div>
+        </div>
+    </div>
+
+
+    
+        <script type="application/json" id="support-settings" data-container-encoded="false">{"integrationId":"CACabinet_RA","defaultIntegrationId":"kontur.ru","segment":null,"button":{"icon":"Chat","size":"Big","forceInitButton":true,"forceHideButton":false},"pallet":{"primary":{"background":"#FE4C4C","text":"#ffffff"}},"marketingParams":{"userId":null,"productId":"57dbef07-459d-4d07-ace7-0172f98830a5"}}</script>
+
+<script defer="" type="text/javascript" src="/front/ver-944344418/build/js/_layout/support-center-help-init.js"></script>
+<script type="module" defer="" src="https://s.kontur.ru/web-sites/libs/sentry/8.x/sentry.js?beta-1" crossorigin="anonymous" onload="WebSitesSentry.init({'dsn':'https://45147420247e4aa5898ddb3d8ade8c42@sentry.kontur.host/2855','environment':'Production','release':null,'tags':[['controller','ArticlesService'],['action','Index']]});"></script>         <div class="policy-notification" data-policy-notification="" data-tid="PolicyNotification">
+            <p class="policy-notification__text">Используя сайт, вы соглашаетесь на&nbsp;обработку данных в&nbsp;Cookies для&nbsp;корректной работы сайта. <a href="https://kontur.ru/about/policy/cookies?p=1210&amp;utm_startpage=support.kontur.ru%2Fca%2F80916-rabota_s_sertifikatami_organizacii&amp;utm_orderpage=support.kontur.ru%2Fca%2F80916-rabota_s_sertifikatami_organizacii" target="_blank" rel="nofollow">Подробнее</a>.</p>
+            <button type="button" class="policy-notification__button" data-policy-notification-accept="">Понятно</button>
+            <button type="button" class="policy-notification__close" data-policy-notification-close="" aria-label="Закрыть"></button>
+        </div>
+
+
+
+</body></html>

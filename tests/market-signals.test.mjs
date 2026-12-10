@@ -2,7 +2,23 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { createMarketSignals } from '../src/market-signals.js';
-import { marketSignalsData } from '../src/data/market-signals.js';
+import { marketSignalsData as liveMarketSignalsData } from '../src/data/market-signals.js';
+const marketSignalsData=JSON.parse(readFileSync('research/market/signals/registry-2026-12-02-approved.json'));
+
+test('approved December synchronization preserves prior editions and archived texts',()=>{
+ assert.deepEqual(liveMarketSignalsData.currentIds,['treasury-fee-2027-2029','rpn-mchd-representatives-2026','tbank-top10-november-2026','goskey-commercial-edo-2026-11','mchd-project-172859']);
+ assert.deepEqual(liveMarketSignalsData.editions.slice(0,marketSignalsData.editions.length),marketSignalsData.editions);
+ for(const prior of JSON.parse(readFileSync('research/market/signals/registry-2026-12-08-approved.json')).events){
+  const actual=liveMarketSignalsData.events.find(x=>x.id===prior.id);
+  assert(actual);
+  if(!liveMarketSignalsData.currentIds.includes(prior.id))for(const field of ['title','description','meaning','details','sources'])assert.deepEqual(actual[field],prior[field]);
+ }
+ assert.equal(liveMarketSignalsData.events.find(x=>x.id==='tbank-top10-october-2026').status,'Янв–окт 2026');
+ const root={innerHTML:'',addEventListener:()=>{}};
+ createMarketSignals(liveMarketSignalsData).mount(root);
+ assert.match(root.innerHTML,/<p class="signal-status">Янв–ноя 2026<\/p>/);
+ assert.deepEqual(liveMarketSignalsData,JSON.parse(readFileSync('research/market/signals/registry-2026-12-10-approved.json')));
+});
 
 function mounted(archive = false) {
   const listeners = {};

@@ -1,0 +1,12 @@
+{
+  "date": "2026-12-10",
+  "buildPassed": true,
+  "testCount": 58,
+  "testsPassed": true,
+  "renderedHtmlChecked": ["Market.html", "preview/Market.html"],
+  "approvedTextAndOrderVerified": true,
+  "otherThreeTextsUnchanged": true,
+  "previousMarketEditsVerified": ["rounding", "tooltip-only percentage-point changes", "structure totals", "treasury wording"],
+  "sheetCommentsDecisionsIdsHistoryPreserved": true,
+  "published": false
+}

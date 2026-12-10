@@ -1,0 +1,494 @@
+{
+  "checkedAt": "2026-12-03",
+  "repository": "Ligue-byte/kep-radar-site",
+  "commits": [
+    {
+      "key": "october",
+      "sha": "44eb56b2d8e399beb459f146ddc09720969789a7",
+      "committedAt": "2026-10-29T06:46:28Z",
+      "treeSha": "971f1a7f50eeec96082ffc49195d0ec7155ea319",
+      "commitUrl": "https://github.com/Ligue-byte/kep-radar-site/commit/44eb56b2d8e399beb459f146ddc09720969789a7",
+      "id": "2026-10",
+      "publishedAt": "2026-10-29T06:47:31Z",
+      "workflowUrl": "https://github.com/Ligue-byte/kep-radar-site/actions/runs/40831251246"
+    },
+    {
+      "key": "november",
+      "sha": "6146a34a69524ec7191faaa236b1a6d67b98c07a",
+      "committedAt": "2026-11-28T14:11:28Z",
+      "treeSha": "d9a157f4b36cd9b570c4d225379aec2cd92bdd46",
+      "commitUrl": "https://github.com/Ligue-byte/kep-radar-site/commit/6146a34a69524ec7191faaa236b1a6d67b98c07a",
+      "id": "2026-11",
+      "publishedAt": "2026-11-28T14:12:02Z",
+      "workflowUrl": "https://github.com/Ligue-byte/kep-radar-site/actions/runs/46153378578"
+    },
+    {
+      "key": "latest",
+      "sha": "79c96947a7beb9c5a003ff8824ebf5791a55929d",
+      "committedAt": "2026-12-02T09:25:38Z",
+      "treeSha": "fe8cfbc5b02db0e6438cf5a0c3d25e4ccf0add52",
+      "commitUrl": "https://github.com/Ligue-byte/kep-radar-site/commit/79c96947a7beb9c5a003ff8824ebf5791a55929d",
+      "id": "2026-12",
+      "publishedAt": "2026-12-02T09:26:11Z",
+      "workflowUrl": "https://github.com/Ligue-byte/kep-radar-site/actions/runs/46850886832"
+    }
+  ],
+  "files": [
+    {
+      "id": "2026-10",
+      "path": ".nojekyll",
+      "gitBlobSha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0
+    },
+    {
+      "id": "2026-10",
+      "path": "index.html",
+      "gitBlobSha": "6e764e894bd0b94c6f170806b31f6174dbfbcc6b",
+      "size": 474
+    },
+    {
+      "id": "2026-10",
+      "path": "reviews/2026-10-29.html",
+      "gitBlobSha": "390367d0475689b732833b470422dddec8aea142",
+      "size": 19607
+    },
+    {
+      "id": "2026-10",
+      "path": "src/assets/competitors/astral.png",
+      "gitBlobSha": "efb0e1ad759b8dd6168a74d6422e873b3d4976ec",
+      "size": 34501
+    },
+    {
+      "id": "2026-10",
+      "path": "src/assets/competitors/kontur.png",
+      "gitBlobSha": "e786d286abf521eb9ec7dcad64f412c238863355",
+      "size": 14366
+    },
+    {
+      "id": "2026-10",
+      "path": "src/assets/competitors/kontur.svg",
+      "gitBlobSha": "ba562317ad1023a826293ca3b50af4961e4a532e",
+      "size": 15034
+    },
+    {
+      "id": "2026-10",
+      "path": "src/assets/competitors/osnovanie-normalized.png",
+      "gitBlobSha": "a0973bdad0acf0fbdf79f3818a7128745d0589a1",
+      "size": 4156
+    },
+    {
+      "id": "2026-10",
+      "path": "src/assets/competitors/osnovanie.png",
+      "gitBlobSha": "d5a9064e3d5859d4f29636ef95f821854dc3c825",
+      "size": 8744
+    },
+    {
+      "id": "2026-10",
+      "path": "src/assets/competitors/taxcom.png",
+      "gitBlobSha": "c64a82deddbf43e3c4fdaaedc7f0d2293366c1ff",
+      "size": 81389
+    },
+    {
+      "id": "2026-10",
+      "path": "src/assets/competitors/tenzor-normalized.png",
+      "gitBlobSha": "2a974a3557f4fe632c28b16bd6a20ff752ea9f2c",
+      "size": 31725
+    },
+    {
+      "id": "2026-10",
+      "path": "src/assets/competitors/tenzor.png",
+      "gitBlobSha": "fcb84359047b301e82b2e17458b563b953073d31",
+      "size": 46365
+    },
+    {
+      "id": "2026-10",
+      "path": "src/data/competitors.js",
+      "gitBlobSha": "734a69523e475343110775475bc4b077ff9f3532",
+      "size": 191578
+    },
+    {
+      "id": "2026-10",
+      "path": "src/data/kontur.js",
+      "gitBlobSha": "cb80f219fc188bbdcfa87a3df413b1f6f1c4a1e1",
+      "size": 62662
+    },
+    {
+      "id": "2026-10",
+      "path": "src/data/market.js",
+      "gitBlobSha": "4cdfcda5323d6cf5383269cb73f9dcec0f339ba6",
+      "size": 30622
+    },
+    {
+      "id": "2026-10",
+      "path": "src/main.js",
+      "gitBlobSha": "22e160dceff19e4c1afa1971fed7562e3ce3b1d2",
+      "size": 105755
+    },
+    {
+      "id": "2026-10",
+      "path": "src/styles.css",
+      "gitBlobSha": "21661ac23bfe6089edc2e13114bb8849bdd1b3da",
+      "size": 90687
+    },
+    {
+      "id": "2026-10",
+      "path": "src/xlsx.js",
+      "gitBlobSha": "b880fe9a2a4504eb39c2dee901f8484b6658a231",
+      "size": 13022
+    },
+    {
+      "id": "2026-11",
+      "path": ".nojekyll",
+      "gitBlobSha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0
+    },
+    {
+      "id": "2026-11",
+      "path": "index.html",
+      "gitBlobSha": "6e764e894bd0b94c6f170806b31f6174dbfbcc6b",
+      "size": 474
+    },
+    {
+      "id": "2026-11",
+      "path": "reviews/2026-10-29.html",
+      "gitBlobSha": "390367d0475689b732833b470422dddec8aea142",
+      "size": 19607
+    },
+    {
+      "id": "2026-11",
+      "path": "reviews/2026-11-01.html",
+      "gitBlobSha": "c6f9593bd103e11faa16800fad87e8c8dbd40158",
+      "size": 13099
+    },
+    {
+      "id": "2026-11",
+      "path": "reviews/2026-11-09.html",
+      "gitBlobSha": "e0962da78530c1ee31b1194bc5d51f8977b3f585",
+      "size": 29320
+    },
+    {
+      "id": "2026-11",
+      "path": "reviews/2026-11-28.html",
+      "gitBlobSha": "7503d4748d63bae69886a74addb038e1a0047b9f",
+      "size": 10694
+    },
+    {
+      "id": "2026-11",
+      "path": "src/assets/competitors/astral.png",
+      "gitBlobSha": "efb0e1ad759b8dd6168a74d6422e873b3d4976ec",
+      "size": 34501
+    },
+    {
+      "id": "2026-11",
+      "path": "src/assets/competitors/kontur.png",
+      "gitBlobSha": "e786d286abf521eb9ec7dcad64f412c238863355",
+      "size": 14366
+    },
+    {
+      "id": "2026-11",
+      "path": "src/assets/competitors/kontur.svg",
+      "gitBlobSha": "6dd780cbf1ac5770afda7c51f83508ac83344d6c",
+      "size": 15038
+    },
+    {
+      "id": "2026-11",
+      "path": "src/assets/competitors/osnovanie-normalized.png",
+      "gitBlobSha": "a0973bdad0acf0fbdf79f3818a7128745d0589a1",
+      "size": 4156
+    },
+    {
+      "id": "2026-11",
+      "path": "src/assets/competitors/osnovanie.png",
+      "gitBlobSha": "d5a9064e3d5859d4f29636ef95f821854dc3c825",
+      "size": 8744
+    },
+    {
+      "id": "2026-11",
+      "path": "src/assets/competitors/taxcom.png",
+      "gitBlobSha": "c64a82deddbf43e3c4fdaaedc7f0d2293366c1ff",
+      "size": 81389
+    },
+    {
+      "id": "2026-11",
+      "path": "src/assets/competitors/tenzor-normalized.png",
+      "gitBlobSha": "2a974a3557f4fe632c28b16bd6a20ff752ea9f2c",
+      "size": 31725
+    },
+    {
+      "id": "2026-11",
+      "path": "src/assets/competitors/tenzor.png",
+      "gitBlobSha": "fcb84359047b301e82b2e17458b563b953073d31",
+      "size": 46365
+    },
+    {
+      "id": "2026-11",
+      "path": "src/competitor-events.js",
+      "gitBlobSha": "c4481817cd8c588d64920f7ae540115debdd6602",
+      "size": 5896
+    },
+    {
+      "id": "2026-11",
+      "path": "src/data/comparison.js",
+      "gitBlobSha": "66c68fe7f911d2e3e80de79ee37d19f7a408357a",
+      "size": 18751
+    },
+    {
+      "id": "2026-11",
+      "path": "src/data/competitors.js",
+      "gitBlobSha": "ef010e851872892bfa940d83f2eb844040d3410d",
+      "size": 241247
+    },
+    {
+      "id": "2026-11",
+      "path": "src/data/kontur.js",
+      "gitBlobSha": "4cb37afab72b10687d718819f644329991b79ed0",
+      "size": 72918
+    },
+    {
+      "id": "2026-11",
+      "path": "src/data/market-mchd.js",
+      "gitBlobSha": "b252c48b6c61d2fc85c0d5219d1a6b239eaf5e94",
+      "size": 4082
+    },
+    {
+      "id": "2026-11",
+      "path": "src/data/market-periods.js",
+      "gitBlobSha": "48a30452bdcae9e604a9d69f71682948140ffbbe",
+      "size": 102389
+    },
+    {
+      "id": "2026-11",
+      "path": "src/data/market-signals.js",
+      "gitBlobSha": "7b86e33df228efd507446059c41a7d88ded0360a",
+      "size": 153953
+    },
+    {
+      "id": "2026-11",
+      "path": "src/data/market.js",
+      "gitBlobSha": "9e2db4fad19f31967a8430367689cff0ff356d39",
+      "size": 36342
+    },
+    {
+      "id": "2026-11",
+      "path": "src/main.js",
+      "gitBlobSha": "d448583d06994ce17d7d8664f5b9558320dc386e",
+      "size": 112263
+    },
+    {
+      "id": "2026-11",
+      "path": "src/market-mchd.js",
+      "gitBlobSha": "e699ff23b7574a2701726b9acc4f903fa81ffa15",
+      "size": 10071
+    },
+    {
+      "id": "2026-11",
+      "path": "src/market-periods.js",
+      "gitBlobSha": "ae9e79d42bdff0f5f9b45f523e3ee3be10f39cc0",
+      "size": 31840
+    },
+    {
+      "id": "2026-11",
+      "path": "src/market-signals.js",
+      "gitBlobSha": "9b39b6a748e16271c934a61ce6ce4daa706900f3",
+      "size": 12822
+    },
+    {
+      "id": "2026-11",
+      "path": "src/styles.css",
+      "gitBlobSha": "704726bbbee3aa86aa6578223cd531410e482bd6",
+      "size": 114156
+    },
+    {
+      "id": "2026-11",
+      "path": "src/xlsx.js",
+      "gitBlobSha": "17c050ba323e55bf7d85ecd64a313724762bffa2",
+      "size": 13378
+    },
+    {
+      "id": "2026-12",
+      "path": ".nojekyll",
+      "gitBlobSha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0
+    },
+    {
+      "id": "2026-12",
+      "path": "index.html",
+      "gitBlobSha": "6e764e894bd0b94c6f170806b31f6174dbfbcc6b",
+      "size": 474
+    },
+    {
+      "id": "2026-12",
+      "path": "reviews/2026-10-29.html",
+      "gitBlobSha": "390367d0475689b732833b470422dddec8aea142",
+      "size": 19607
+    },
+    {
+      "id": "2026-12",
+      "path": "reviews/2026-11-01.html",
+      "gitBlobSha": "c6f9593bd103e11faa16800fad87e8c8dbd40158",
+      "size": 13099
+    },
+    {
+      "id": "2026-12",
+      "path": "reviews/2026-11-09.html",
+      "gitBlobSha": "e0962da78530c1ee31b1194bc5d51f8977b3f585",
+      "size": 29320
+    },
+    {
+      "id": "2026-12",
+      "path": "reviews/2026-11-28.html",
+      "gitBlobSha": "7503d4748d63bae69886a74addb038e1a0047b9f",
+      "size": 10694
+    },
+    {
+      "id": "2026-12",
+      "path": "reviews/2026-12-01-all-pages.html",
+      "gitBlobSha": "cadc21688290fa578cdce2faa976c976d38e37f1",
+      "size": 37349
+    },
+    {
+      "id": "2026-12",
+      "path": "reviews/2026-12-01.html",
+      "gitBlobSha": "0af32cb680bd3f0d5c781371c674b2e38ab2f41c",
+      "size": 21674
+    },
+    {
+      "id": "2026-12",
+      "path": "src/assets/competitors/astral.png",
+      "gitBlobSha": "efb0e1ad759b8dd6168a74d6422e873b3d4976ec",
+      "size": 34501
+    },
+    {
+      "id": "2026-12",
+      "path": "src/assets/competitors/kontur.png",
+      "gitBlobSha": "e786d286abf521eb9ec7dcad64f412c238863355",
+      "size": 14366
+    },
+    {
+      "id": "2026-12",
+      "path": "src/assets/competitors/kontur.svg",
+      "gitBlobSha": "6dd780cbf1ac5770afda7c51f83508ac83344d6c",
+      "size": 15038
+    },
+    {
+      "id": "2026-12",
+      "path": "src/assets/competitors/osnovanie-normalized.png",
+      "gitBlobSha": "a0973bdad0acf0fbdf79f3818a7128745d0589a1",
+      "size": 4156
+    },
+    {
+      "id": "2026-12",
+      "path": "src/assets/competitors/osnovanie.png",
+      "gitBlobSha": "d5a9064e3d5859d4f29636ef95f821854dc3c825",
+      "size": 8744
+    },
+    {
+      "id": "2026-12",
+      "path": "src/assets/competitors/taxcom.png",
+      "gitBlobSha": "c64a82deddbf43e3c4fdaaedc7f0d2293366c1ff",
+      "size": 81389
+    },
+    {
+      "id": "2026-12",
+      "path": "src/assets/competitors/tenzor-normalized.png",
+      "gitBlobSha": "2a974a3557f4fe632c28b16bd6a20ff752ea9f2c",
+      "size": 31725
+    },
+    {
+      "id": "2026-12",
+      "path": "src/assets/competitors/tenzor.png",
+      "gitBlobSha": "fcb84359047b301e82b2e17458b563b953073d31",
+      "size": 46365
+    },
+    {
+      "id": "2026-12",
+      "path": "src/competitor-events.js",
+      "gitBlobSha": "c4481817cd8c588d64920f7ae540115debdd6602",
+      "size": 5896
+    },
+    {
+      "id": "2026-12",
+      "path": "src/data/comparison.js",
+      "gitBlobSha": "94b0bbb6f4dec0509666ba1d03f0fd6062d4896e",
+      "size": 18754
+    },
+    {
+      "id": "2026-12",
+      "path": "src/data/competitors.js",
+      "gitBlobSha": "8d3f0fa296bd9a6995e98a0c3250da5092ebf5b2",
+      "size": 249728
+    },
+    {
+      "id": "2026-12",
+      "path": "src/data/kontur.js",
+      "gitBlobSha": "873f64128892f3e93b8ac2dfcb280d0b5232a17a",
+      "size": 82065
+    },
+    {
+      "id": "2026-12",
+      "path": "src/data/market-mchd.js",
+      "gitBlobSha": "b252c48b6c61d2fc85c0d5219d1a6b239eaf5e94",
+      "size": 4082
+    },
+    {
+      "id": "2026-12",
+      "path": "src/data/market-periods.js",
+      "gitBlobSha": "819438c1c89328de8d93d26cc6ab56e7012b6165",
+      "size": 106103
+    },
+    {
+      "id": "2026-12",
+      "path": "src/data/market-signals.js",
+      "gitBlobSha": "c551cc8bb26e8799ebadd371a6fb060179b45b8d",
+      "size": 181334
+    },
+    {
+      "id": "2026-12",
+      "path": "src/data/market.js",
+      "gitBlobSha": "16ff6d6e0460b15c9a5444fc87802e6f442d9e88",
+      "size": 37092
+    },
+    {
+      "id": "2026-12",
+      "path": "src/main.js",
+      "gitBlobSha": "47bf1460e626e42868325a865edcd57077c7200c",
+      "size": 131292
+    },
+    {
+      "id": "2026-12",
+      "path": "src/market-mchd.js",
+      "gitBlobSha": "e699ff23b7574a2701726b9acc4f903fa81ffa15",
+      "size": 10071
+    },
+    {
+      "id": "2026-12",
+      "path": "src/market-periods.js",
+      "gitBlobSha": "ae9e79d42bdff0f5f9b45f523e3ee3be10f39cc0",
+      "size": 31840
+    },
+    {
+      "id": "2026-12",
+      "path": "src/market-signals.js",
+      "gitBlobSha": "9b39b6a748e16271c934a61ce6ce4daa706900f3",
+      "size": 12822
+    },
+    {
+      "id": "2026-12",
+      "path": "src/styles.css",
+      "gitBlobSha": "3f48fa630c85bb65d7f4a40b140e9355b014a3b8",
+      "size": 112843
+    },
+    {
+      "id": "2026-12",
+      "path": "src/xlsx.js",
+      "gitBlobSha": "17c050ba323e55bf7d85ecd64a313724762bffa2",
+      "size": 13378
+    }
+  ],
+  "missingMonths": [
+    {
+      "id": "2026-09",
+      "confirmedPublicCommit": false
+    }
+  ]
+}

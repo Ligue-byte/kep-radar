@@ -1,0 +1,66 @@
+{
+  "date": "2026-12-07",
+  "basis": "Direct user message: Treasury shorter, moderate, no named tariff or phrase for Kontur; conclusions synthesize the full Radar; item 3 unapproved; item 4 ok; IIT only expand the abbreviation",
+  "decisions": {
+    "item2": {
+      "status": "requires_rewrite",
+      "tableRow": 68,
+      "item": 11,
+      "eventCard": 1,
+      "requirements": [
+        "Short, conditional market interpretation",
+        "No specific tariff or proprietary package",
+        "Consider competing offers; possible competition for the segment remains a hypothesis",
+        "No direct team instructions in public copy"
+      ]
+    },
+    "item3": {
+      "status": "not_approved",
+      "tableRow": 54,
+      "item": 4,
+      "conclusionCard": 3,
+      "methodUpdated": "docs/MARKET_PAGE_METHOD.md §5.8",
+      "requirements": [
+        "Synthesis of indicators, rankings, dynamics and events",
+        "No duplicate news in the conclusions block",
+        "Do not use November changes to explain January–October statistics"
+      ]
+    },
+    "item4": {
+      "status": "approved_by_explicit_chat",
+      "approvalText": "4) ок",
+      "demographicConclusion": {
+        "before": "Юридических лиц становится меньше, число ИП растет. Это изменение потенциальной клиентской базы, а не подтвержденная динамика спроса на КЭП.",
+        "after": "Юридических лиц становится меньше, число ИП и самозанятых растёт. Меняется состав потенциальной клиентской базы.",
+        "existingReviewRow": null,
+        "proposedItem": 46
+      },
+      "npd": {
+        "existingReviewRow": 73,
+        "item": 16,
+        "value": 17961088,
+        "asOf": "2026-10-31",
+        "growth": "+20,5% г/г · к 31.10.2025",
+        "period": "ЮЛ, ИП и НПД — октябрь 2026",
+        "caveat": "ЮЛ и ИП/КФХ показаны на 1 ноября, после окончания октября. НПД — на 31 октября. Это число зарегистрированных субъектов на дату, а не новые регистрации за месяц. Динамика — к той же дате годом ранее. Плательщиков НПД нельзя прибавлять к ИП: группы пересекаются."
+      }
+    },
+    "item5": {
+      "authorizedChangeOnly": "Add ИнфоТеКС Интернет Траст. to the existing tooltip; preserve all existing content, grouping and calculations",
+      "origin": {
+        "classification": "docs/MARKET_PAGE_METHOD.md:124 and :130; state ranking slice includes IIT with state UCs",
+        "existingTooltip": "src/market-periods.js:48",
+        "mistake": "Assistant replaced the existing explanation with wording about market segmentation despite a name-expansion-only request",
+        "sourceFileUnchangedSinceDec4Baseline": true
+      }
+    }
+  },
+  "applied": {
+    "methodologyOnly": true,
+    "spreadsheet": false,
+    "html": false,
+    "sourceData": false,
+    "reputation": false,
+    "publishing": false
+  }
+}

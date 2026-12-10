@@ -1,0 +1,890 @@
+[
+  {
+    "id": "MA-20261202-TREASURY-FEE",
+    "item": 11,
+    "oldRow": 68,
+    "newRow": 6,
+    "current": true,
+    "market": true
+  },
+  {
+    "id": "MA-20261202-SIGNALS-SELECTION-PLACE-RPN-MCHD-REPRESENTATIVES-2026",
+    "item": 15,
+    "oldRow": 72,
+    "newRow": 7,
+    "current": true,
+    "market": true
+  },
+  {
+    "id": "MA-20261202-CONCLUSION-2-TBANK-EVENT",
+    "item": 3,
+    "oldRow": 53,
+    "newRow": 8,
+    "current": true,
+    "market": true
+  },
+  {
+    "id": "MA-20261207-GOSKEY-MARKET-SIGNAL",
+    "item": 48,
+    "oldRow": 116,
+    "newRow": 9,
+    "current": true,
+    "market": true
+  },
+  {
+    "id": "MA-20261202-MCHD-DRAFT",
+    "item": 10,
+    "oldRow": 67,
+    "newRow": 10,
+    "current": true,
+    "market": true
+  },
+  {
+    "id": "MA-20261202-SIGNALS-SELECTION",
+    "item": 12,
+    "oldRow": 69,
+    "newRow": 11,
+    "current": true,
+    "market": true
+  },
+  {
+    "id": "MA-20261202-EPD",
+    "item": 6,
+    "oldRow": 59,
+    "newRow": 12,
+    "current": true,
+    "market": true
+  },
+  {
+    "id": "MA-20261202-SIGNALS-SELECTION-PLACE-SFR-KEY-USAGE",
+    "item": 13,
+    "oldRow": 70,
+    "newRow": 13,
+    "current": true,
+    "market": true
+  },
+  {
+    "id": "MA-20261202-SIGNALS-SELECTION-PLACE-MCHD-UNIFIED-2027",
+    "item": 14,
+    "oldRow": 71,
+    "newRow": 14,
+    "current": true,
+    "market": true
+  },
+  {
+    "id": "MA-20261202-PASSPORT",
+    "item": 9,
+    "oldRow": 66,
+    "newRow": 15,
+    "current": true,
+    "market": true
+  },
+  {
+    "id": "MA-20261202-CONCLUSION-1",
+    "item": 1,
+    "oldRow": 51,
+    "newRow": 16,
+    "current": true,
+    "market": true
+  },
+  {
+    "id": "MA-20261202-CONCLUSION-2",
+    "item": 2,
+    "oldRow": 52,
+    "newRow": 17,
+    "current": true,
+    "market": true
+  },
+  {
+    "id": "MA-20261202-CONCLUSION-3",
+    "item": 4,
+    "oldRow": 54,
+    "newRow": 18,
+    "current": true,
+    "market": true
+  },
+  {
+    "id": "MA-20261202-CONCLUSION-4",
+    "item": 5,
+    "oldRow": 55,
+    "newRow": 19,
+    "current": true,
+    "market": true
+  },
+  {
+    "id": "MA-20261203-NPD-OCT",
+    "item": 16,
+    "oldRow": 73,
+    "newRow": 20,
+    "current": true,
+    "market": true
+  },
+  {
+    "id": "MA-20261207-DEMOGRAPHY-CONCLUSION",
+    "item": 46,
+    "oldRow": 114,
+    "newRow": 21,
+    "current": true,
+    "market": true
+  },
+  {
+    "id": "MA-20261207-IIT-FULL-NAME",
+    "item": 47,
+    "oldRow": 115,
+    "newRow": 22,
+    "current": true,
+    "market": true
+  },
+  {
+    "id": "MA-20261202-SOURCES",
+    "item": 7,
+    "oldRow": 64,
+    "newRow": 23,
+    "current": true,
+    "market": true
+  },
+  {
+    "id": "MA-20261202-SOURCES-MCHD-SOURCE",
+    "item": 8,
+    "oldRow": 65,
+    "newRow": 24,
+    "current": true,
+    "market": true
+  },
+  {
+    "id": "KONTUR-20261203-PROMO-REPLACE",
+    "item": 17,
+    "oldRow": 74,
+    "newRow": 25,
+    "current": true,
+    "market": false
+  },
+  {
+    "id": "KONTUR-20261203-KEP-MCHD-TOOLTIP",
+    "item": 18,
+    "oldRow": 75,
+    "newRow": 26,
+    "current": true,
+    "market": false
+  },
+  {
+    "id": "KONTUR-20261203-CATALOG-1-TARIFF-1",
+    "item": 19,
+    "oldRow": 77,
+    "newRow": 27,
+    "current": true,
+    "market": false
+  },
+  {
+    "id": "KONTUR-20261203-CATALOG-1-TARIFF-2",
+    "item": 20,
+    "oldRow": 78,
+    "newRow": 28,
+    "current": true,
+    "market": false
+  },
+  {
+    "id": "KONTUR-20261203-CATALOG-1-TARIFF-3",
+    "item": 21,
+    "oldRow": 79,
+    "newRow": 29,
+    "current": true,
+    "market": false
+  },
+  {
+    "id": "KONTUR-20261203-CATALOG-1-TARIFF-4",
+    "item": 22,
+    "oldRow": 80,
+    "newRow": 30,
+    "current": true,
+    "market": false
+  },
+  {
+    "id": "KONTUR-20261203-CATALOG-1-TARIFF-5",
+    "item": 23,
+    "oldRow": 81,
+    "newRow": 31,
+    "current": true,
+    "market": false
+  },
+  {
+    "id": "KONTUR-20261203-CATALOG-2-TARIFF-1",
+    "item": 24,
+    "oldRow": 83,
+    "newRow": 32,
+    "current": true,
+    "market": false
+  },
+  {
+    "id": "KONTUR-20261203-CATALOG-2-TARIFF-2",
+    "item": 25,
+    "oldRow": 84,
+    "newRow": 33,
+    "current": true,
+    "market": false
+  },
+  {
+    "id": "KONTUR-20261203-CATALOG-2-TARIFF-3",
+    "item": 26,
+    "oldRow": 85,
+    "newRow": 34,
+    "current": true,
+    "market": false
+  },
+  {
+    "id": "KONTUR-20261203-CATALOG-2-TARIFF-4",
+    "item": 27,
+    "oldRow": 86,
+    "newRow": 35,
+    "current": true,
+    "market": false
+  },
+  {
+    "id": "KONTUR-20261203-CATALOG-2-TARIFF-5",
+    "item": 28,
+    "oldRow": 87,
+    "newRow": 36,
+    "current": true,
+    "market": false
+  },
+  {
+    "id": "KONTUR-20261203-CATALOG-3-TARIFF-1",
+    "item": 29,
+    "oldRow": 89,
+    "newRow": 37,
+    "current": true,
+    "market": false
+  },
+  {
+    "id": "KONTUR-20261203-CATALOG-3-TARIFF-2",
+    "item": 30,
+    "oldRow": 90,
+    "newRow": 38,
+    "current": true,
+    "market": false
+  },
+  {
+    "id": "KONTUR-20261203-MCHD-TERM",
+    "item": 31,
+    "oldRow": 91,
+    "newRow": 39,
+    "current": true,
+    "market": false
+  },
+  {
+    "id": "KONTUR-20261203-MCHD-TERM-COMPARISON-TERM",
+    "item": 32,
+    "oldRow": 92,
+    "newRow": 40,
+    "current": true,
+    "market": false
+  },
+  {
+    "id": "OSN-EXPERT-9280",
+    "item": 33,
+    "oldRow": 95,
+    "newRow": 41,
+    "current": true,
+    "market": false
+  },
+  {
+    "id": "OSN-EGAIS-4850",
+    "item": 34,
+    "oldRow": 96,
+    "newRow": 42,
+    "current": true,
+    "market": false
+  },
+  {
+    "id": "OSN-ACCREDITATION-8PR",
+    "item": 35,
+    "oldRow": 97,
+    "newRow": 43,
+    "current": true,
+    "market": false
+  },
+  {
+    "id": "OSN-PARTNER-AUTORENEWAL",
+    "item": 36,
+    "oldRow": 98,
+    "newRow": 44,
+    "current": true,
+    "market": false
+  },
+  {
+    "id": "OSN-PRICE-ANALYSIS",
+    "item": 37,
+    "oldRow": 100,
+    "newRow": 45,
+    "current": true,
+    "market": false
+  },
+  {
+    "id": "MA-20261202-SABY-GOSKEY",
+    "item": 38,
+    "oldRow": 102,
+    "newRow": 46,
+    "current": true,
+    "market": false
+  },
+  {
+    "id": "TAXCOM-ALFA-PROMO-20261203",
+    "item": 39,
+    "oldRow": 105,
+    "newRow": 47,
+    "current": true,
+    "market": false
+  },
+  {
+    "id": "TAXCOM-PROFESSIONAL-PRESENCE-20261203",
+    "item": 40,
+    "oldRow": 108,
+    "newRow": 48,
+    "current": true,
+    "market": false
+  },
+  {
+    "id": "ASTRAL-NFC-FUNCTIONALITY-20261203",
+    "item": 41,
+    "oldRow": 109,
+    "newRow": 49,
+    "current": true,
+    "market": false
+  },
+  {
+    "id": "ASTRAL-NFC-FUNCTIONALITY-20261203-NFC-COMPARISON",
+    "item": 42,
+    "oldRow": 110,
+    "newRow": 50,
+    "current": true,
+    "market": false
+  },
+  {
+    "id": "ASTRAL-NFC-FUNCTIONALITY-20261203-TOKENLESS-COMPARISON",
+    "item": 43,
+    "oldRow": 111,
+    "newRow": 51,
+    "current": true,
+    "market": false
+  },
+  {
+    "id": "ASTRAL-CSP-PERPETUAL-20261203",
+    "item": 44,
+    "oldRow": 112,
+    "newRow": 52,
+    "current": true,
+    "market": false
+  },
+  {
+    "id": "ASTRAL-MCHD-BUNDLE-PROMO-20261203",
+    "item": 45,
+    "oldRow": 113,
+    "newRow": 53,
+    "current": true,
+    "market": false
+  },
+  {
+    "id": "U1.1",
+    "item": null,
+    "oldRow": 6,
+    "newRow": 54,
+    "current": false,
+    "market": false
+  },
+  {
+    "id": "U1.2",
+    "item": null,
+    "oldRow": 7,
+    "newRow": 55,
+    "current": false,
+    "market": false
+  },
+  {
+    "id": "U1.3",
+    "item": null,
+    "oldRow": 8,
+    "newRow": 56,
+    "current": false,
+    "market": false
+  },
+  {
+    "id": "U1.4",
+    "item": null,
+    "oldRow": 9,
+    "newRow": 57,
+    "current": false,
+    "market": false
+  },
+  {
+    "id": "U1.5",
+    "item": null,
+    "oldRow": 10,
+    "newRow": 58,
+    "current": false,
+    "market": false
+  },
+  {
+    "id": "U1.6",
+    "item": null,
+    "oldRow": 11,
+    "newRow": 59,
+    "current": false,
+    "market": false
+  },
+  {
+    "id": "U2.1",
+    "item": null,
+    "oldRow": 12,
+    "newRow": 60,
+    "current": false,
+    "market": false
+  },
+  {
+    "id": "U2.2",
+    "item": null,
+    "oldRow": 13,
+    "newRow": 61,
+    "current": false,
+    "market": false
+  },
+  {
+    "id": "U2.3",
+    "item": null,
+    "oldRow": 14,
+    "newRow": 62,
+    "current": false,
+    "market": false
+  },
+  {
+    "id": "U2.4",
+    "item": null,
+    "oldRow": 15,
+    "newRow": 63,
+    "current": false,
+    "market": false
+  },
+  {
+    "id": "U2.5",
+    "item": null,
+    "oldRow": 16,
+    "newRow": 64,
+    "current": false,
+    "market": false
+  },
+  {
+    "id": "U2.6",
+    "item": null,
+    "oldRow": 17,
+    "newRow": 65,
+    "current": false,
+    "market": false
+  },
+  {
+    "id": "U3.1",
+    "item": null,
+    "oldRow": 18,
+    "newRow": 66,
+    "current": false,
+    "market": false
+  },
+  {
+    "id": "U3.2",
+    "item": null,
+    "oldRow": 19,
+    "newRow": 67,
+    "current": false,
+    "market": false
+  },
+  {
+    "id": "U3.3",
+    "item": null,
+    "oldRow": 20,
+    "newRow": 68,
+    "current": false,
+    "market": false
+  },
+  {
+    "id": "U3.4",
+    "item": null,
+    "oldRow": 21,
+    "newRow": 69,
+    "current": false,
+    "market": false
+  },
+  {
+    "id": "U3.5",
+    "item": null,
+    "oldRow": 22,
+    "newRow": 70,
+    "current": false,
+    "market": false
+  },
+  {
+    "id": "U3.6",
+    "item": null,
+    "oldRow": 23,
+    "newRow": 71,
+    "current": false,
+    "market": false
+  },
+  {
+    "id": "U4.1",
+    "item": null,
+    "oldRow": 24,
+    "newRow": 72,
+    "current": false,
+    "market": false
+  },
+  {
+    "id": "U4.2",
+    "item": null,
+    "oldRow": 25,
+    "newRow": 73,
+    "current": false,
+    "market": false
+  },
+  {
+    "id": "U5.1",
+    "item": null,
+    "oldRow": 26,
+    "newRow": 74,
+    "current": false,
+    "market": false
+  },
+  {
+    "id": "U5.2",
+    "item": null,
+    "oldRow": 27,
+    "newRow": 75,
+    "current": false,
+    "market": false
+  },
+  {
+    "id": "U5.3",
+    "item": null,
+    "oldRow": 28,
+    "newRow": 76,
+    "current": false,
+    "market": false
+  },
+  {
+    "id": "U6",
+    "item": null,
+    "oldRow": 29,
+    "newRow": 77,
+    "current": false,
+    "market": false
+  },
+  {
+    "id": "R1",
+    "item": null,
+    "oldRow": 30,
+    "newRow": 78,
+    "current": false,
+    "market": false
+  },
+  {
+    "id": "A2",
+    "item": null,
+    "oldRow": 31,
+    "newRow": 79,
+    "current": false,
+    "market": false
+  },
+  {
+    "id": "M3.1",
+    "item": 1,
+    "oldRow": 32,
+    "newRow": 80,
+    "current": false,
+    "market": true
+  },
+  {
+    "id": "ME-TBANK-2026-10",
+    "item": 2,
+    "oldRow": 33,
+    "newRow": 81,
+    "current": false,
+    "market": true
+  },
+  {
+    "id": "ME-RPN-2026-12",
+    "item": 3,
+    "oldRow": 34,
+    "newRow": 82,
+    "current": false,
+    "market": true
+  },
+  {
+    "id": "M3.2",
+    "item": 4,
+    "oldRow": 35,
+    "newRow": 83,
+    "current": false,
+    "market": false
+  },
+  {
+    "id": "K2",
+    "item": 5,
+    "oldRow": 36,
+    "newRow": 84,
+    "current": false,
+    "market": false
+  },
+  {
+    "id": "KE-HIDDEN-MCHD-2026-11",
+    "item": 6,
+    "oldRow": 37,
+    "newRow": 85,
+    "current": false,
+    "market": false
+  },
+  {
+    "id": "KE-GOSKEY-2026-11",
+    "item": 7,
+    "oldRow": 38,
+    "newRow": 86,
+    "current": false,
+    "market": false
+  },
+  {
+    "id": "M3.4",
+    "item": 8,
+    "oldRow": 39,
+    "newRow": 87,
+    "current": false,
+    "market": false
+  },
+  {
+    "id": "OE-TOP10-2026-10",
+    "item": 9,
+    "oldRow": 40,
+    "newRow": 88,
+    "current": false,
+    "market": false
+  },
+  {
+    "id": "M3.3",
+    "item": 10,
+    "oldRow": 41,
+    "newRow": 89,
+    "current": false,
+    "market": false
+  },
+  {
+    "id": "T2",
+    "item": 11,
+    "oldRow": 42,
+    "newRow": 90,
+    "current": false,
+    "market": false
+  },
+  {
+    "id": "TE-ECMR-BY-2026-11",
+    "item": 12,
+    "oldRow": 43,
+    "newRow": 91,
+    "current": false,
+    "market": false
+  },
+  {
+    "id": "X3",
+    "item": 13,
+    "oldRow": 44,
+    "newRow": 92,
+    "current": false,
+    "market": false
+  },
+  {
+    "id": "XE-PROMO-END-2026-11",
+    "item": 14,
+    "oldRow": 45,
+    "newRow": 93,
+    "current": false,
+    "market": false
+  },
+  {
+    "id": "A3",
+    "item": 15,
+    "oldRow": 46,
+    "newRow": 94,
+    "current": false,
+    "market": false
+  },
+  {
+    "id": "AE-ATI-NFC-2026-11",
+    "item": 16,
+    "oldRow": 47,
+    "newRow": 95,
+    "current": false,
+    "market": false
+  },
+  {
+    "id": "C3",
+    "item": 17,
+    "oldRow": 48,
+    "newRow": 96,
+    "current": false,
+    "market": false
+  },
+  {
+    "id": "MA-20261202-PERIODS",
+    "item": 1,
+    "oldRow": 49,
+    "newRow": 97,
+    "current": false,
+    "market": true
+  },
+  {
+    "id": "MA-20261202-TBANK-DATE",
+    "item": 2,
+    "oldRow": 50,
+    "newRow": 98,
+    "current": false,
+    "market": true
+  },
+  {
+    "id": "MA-20261202-DEMOGRAPHY-legalEntities",
+    "item": 3,
+    "oldRow": 56,
+    "newRow": 99,
+    "current": false,
+    "market": true
+  },
+  {
+    "id": "MA-20261202-DEMOGRAPHY-entrepreneursAndFarms",
+    "item": 4,
+    "oldRow": 57,
+    "newRow": 100,
+    "current": false,
+    "market": true
+  },
+  {
+    "id": "MA-20261202-DEMOGRAPHY-PERIOD",
+    "item": 5,
+    "oldRow": 58,
+    "newRow": 101,
+    "current": false,
+    "market": true
+  },
+  {
+    "id": "MA-20261202-SFR",
+    "item": 6,
+    "oldRow": 60,
+    "newRow": 102,
+    "current": false,
+    "market": false
+  },
+  {
+    "id": "MA-20261202-ARCHIVE-ARB",
+    "item": 7,
+    "oldRow": 61,
+    "newRow": 103,
+    "current": false,
+    "market": false
+  },
+  {
+    "id": "MA-20261202-ARCHIVE-NOTARIES",
+    "item": 8,
+    "oldRow": 62,
+    "newRow": 104,
+    "current": false,
+    "market": false
+  },
+  {
+    "id": "MA-20261202-GOSKEY",
+    "item": 9,
+    "oldRow": 63,
+    "newRow": 105,
+    "current": false,
+    "market": true
+  },
+  {
+    "id": "KONTUR-20261203-CATALOG-1",
+    "item": 14,
+    "oldRow": 76,
+    "newRow": 106,
+    "current": false,
+    "market": false
+  },
+  {
+    "id": "KONTUR-20261203-CATALOG-2",
+    "item": 15,
+    "oldRow": 82,
+    "newRow": 107,
+    "current": false,
+    "market": false
+  },
+  {
+    "id": "KONTUR-20261203-CATALOG-3",
+    "item": 16,
+    "oldRow": 88,
+    "newRow": 108,
+    "current": false,
+    "market": false
+  },
+  {
+    "id": "KONTUR-20261203-EVENT-1CFRESH",
+    "item": 10,
+    "oldRow": 93,
+    "newRow": 109,
+    "current": false,
+    "market": false
+  },
+  {
+    "id": "KONTUR-20261203-EVENT-AUTOROAMING",
+    "item": 11,
+    "oldRow": 94,
+    "newRow": 110,
+    "current": false,
+    "market": false
+  },
+  {
+    "id": "OSN-CRYPTOARM-SALES",
+    "item": 12,
+    "oldRow": 99,
+    "newRow": 111,
+    "current": false,
+    "market": false
+  },
+  {
+    "id": "OSN-CODEIB-PRESENCE",
+    "item": 13,
+    "oldRow": 101,
+    "newRow": 112,
+    "current": false,
+    "market": false
+  },
+  {
+    "id": "SABY-ECMR-BELARUS",
+    "item": 14,
+    "oldRow": 103,
+    "newRow": 113,
+    "current": false,
+    "market": false
+  },
+  {
+    "id": "SABY-FORUM-PRESENCE",
+    "item": 15,
+    "oldRow": 104,
+    "newRow": 114,
+    "current": false,
+    "market": false
+  },
+  {
+    "id": "TAXCOM-NFC-EVENT-20261203",
+    "item": 16,
+    "oldRow": 106,
+    "newRow": 115,
+    "current": false,
+    "market": false
+  },
+  {
+    "id": "TAXCOM-ZHUKOV-ROLE-20261203",
+    "item": 17,
+    "oldRow": 107,
+    "newRow": 116,
+    "current": false,
+    "market": false
+  }
+]

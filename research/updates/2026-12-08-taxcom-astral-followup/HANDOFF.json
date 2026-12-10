@@ -1,0 +1,139 @@
+{
+  "date": "2026-12-08",
+  "taxcom": {
+    "approved": [
+      {
+        "item": 39,
+        "row": 7
+      },
+      {
+        "item": 40,
+        "row": 9
+      }
+    ],
+    "canonicalApplied": true,
+    "files": [
+      "УЦ Такском — обновление октябрь 2026.html",
+      "УЦ Такском — просмотр.html"
+    ]
+  },
+  "astral": {
+    "previewOnly": false,
+    "canonicalApplied": true,
+    "files": [
+      "УЦ Калуга Астрал — обновление октябрь 2026.html",
+      "УЦ Калуга Астрал — просмотр.html"
+    ],
+    "review": [
+      {
+        "item": 57,
+        "row": 7
+      },
+      {
+        "item": 58,
+        "row": 8
+      },
+      {
+        "item": 44,
+        "row": 10
+      },
+      {
+        "item": 45,
+        "row": 11
+      },
+      {
+        "item": 41,
+        "row": 13
+      }
+    ],
+    "coverage": "Read public Telegram text November–December 8 plus October incident records; official journal, signature, CryptoPro, promotions, Doki docs and platform news. Hidden Telegram media, VK, MAX and all videos not fully checked.",
+    "held": [
+      {
+        "source": "https://astral.ru/aj/elem/api-gosedo-kak-vstroit-perepisku-s-gosorganami-v-svoyu-sistemu-ili-produkt/",
+        "reason": "Published Oct27, updated Nov16, promoted Nov2; confirms API capabilities but no launch date established. Not a new launch event."
+      },
+      {
+        "source": "https://t.me/gkastral/4778",
+        "reason": "Webinar raffle of one certificate; not a sustained UC tariff or promotion."
+      },
+      {
+        "source": "https://t.me/gkastral/4763",
+        "reason": "Special signature terms for TouchMED webinar participants; scope, amount and validity undisclosed."
+      }
+    ],
+    "price": {
+      "region": "Екатеринбург",
+      "browserValue": 4500,
+      "webWithoutSelectedRegion": 4700,
+      "source": "https://astral.ru/products/cryptopro/"
+    },
+    "promo": {
+      "source": "https://astral.ru/discount/common/51952/",
+      "correction": "Five MCD described as gift; source headline 1000 rubles; paid reporting licence required, price allocation not disclosed."
+    },
+    "previousPreviewReview": [
+      {
+        "item": 57,
+        "row": 7
+      },
+      {
+        "item": 58,
+        "row": 8
+      },
+      {
+        "item": 44,
+        "row": 10
+      },
+      {
+        "item": 45,
+        "row": 11
+      },
+      {
+        "item": 41,
+        "row": 13
+      }
+    ],
+    "applied": [
+      {
+        "item": 58,
+        "row": 8
+      },
+      {
+        "item": 44,
+        "row": 10
+      },
+      {
+        "item": 45,
+        "row": 11
+      },
+      {
+        "item": 41,
+        "row": 13
+      }
+    ],
+    "excluded": [
+      {
+        "item": 57,
+        "row": 7,
+        "reason": "User approved exclusion: direct UC relevance not demonstrated; source and previous text preserved."
+      }
+    ],
+    "approval": "Direct user command 08.12.2026: exclude 57, apply other items with user comments; no publication.",
+    "finalTable": "astral-table-applied.json",
+    "content": "astral-applied.json",
+    "methodology": [
+      "docs/COMPETITOR_PAGE_METHOD.md: UC relevance gate",
+      "docs/COMPETITOR_PAGE_METHOD.md: visible promotion duration"
+    ]
+  },
+  "verification": {
+    "fullScriptAndDisclosures": true,
+    "browserLocalHtmlChecked": false,
+    "testsPassed": 58,
+    "buildPagesPassed": true,
+    "canonicalEqualsFullPreview": true,
+    "commentsAndDecisionsPreserved": true
+  },
+  "published": false,
+  "reputationUntouched": true
+}

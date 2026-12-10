@@ -1,0 +1,27 @@
+{
+  "checkedAt": "2026-12-04T05:29:26.246Z",
+  "readBackCells": 465,
+  "protectedUserCells": 315,
+  "historicalCells": 731,
+  "protectedFileCount": 222,
+  "changedProtectedFiles": [],
+  "failures": [],
+  "activeFieldFailures": [],
+  "historicalUnchangedFieldFlags": [
+    {
+      "id": "MA-20261202-ARCHIVE-ARB",
+      "number": 12,
+      "disposition": "closed_published",
+      "field": "Подробнее",
+      "length": 796,
+      "limit": 700,
+      "ok": false,
+      "kind": "details"
+    }
+  ],
+  "scope": {
+    "reputation": "deferred by user",
+    "site": "unchanged",
+    "publishing": "not requested and not performed"
+  }
+}

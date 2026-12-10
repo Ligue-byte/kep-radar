@@ -1,0 +1,72 @@
+{
+  "date": "2026-12-08",
+  "status": "methodology_and_review_reorganized_local_only",
+  "spreadsheet": "https://docs.google.com/spreadsheets/d/1oa-QubX3hyzqpLXZiq3uiNLHn35OBPaO5c-piu8AQlo/edit",
+  "activeReviewSheets": [
+    {
+      "title": "Market",
+      "sheetId": 2026120801,
+      "records": 19
+    },
+    {
+      "title": "Контур",
+      "sheetId": 2026120802,
+      "records": 18
+    },
+    {
+      "title": "Основание",
+      "sheetId": 2026120803,
+      "records": 5
+    },
+    {
+      "title": "Тензор — Saby",
+      "sheetId": 2026120804,
+      "records": 1
+    },
+    {
+      "title": "Такском",
+      "sheetId": 2026120805,
+      "records": 2
+    },
+    {
+      "title": "Калуга Астрал",
+      "sheetId": 2026120806,
+      "records": 3
+    },
+    {
+      "title": "Сравнение УЦ",
+      "sheetId": 2026120807,
+      "records": 3
+    }
+  ],
+  "historySheet": {
+    "title": "Было — станет",
+    "sheetId": 1945117190,
+    "unchanged": true
+  },
+  "verification": {
+    "sourceUnchanged": true,
+    "errors": [],
+    "records": 51,
+    "userFieldsPreserved": 102
+  },
+  "rowMap": "page-row-map.json",
+  "editorial": "Shortened Kontur tariff and MCHD descriptions in page tab; source facts untouched; ESMART description proposed separately as item49. NFC placement in items23/28 explicitly pending the user's decision.",
+  "technicalChanges": [
+    "Shared 4-product grid 2x2",
+    "Other-product keys include competitor slug",
+    "Addons toggle aria-expanded and aria-controls"
+  ],
+  "disclosureBug": "Current event handler opens and closes in fixture test; reported file issue not yet reproduced. Asked user for file/URL asynchronously. Do not claim browser fix verified.",
+  "reputation": "unchanged",
+  "published": false,
+  "otherStandalonePagesGenerated": false,
+  "marketHandoff": "../2026-12-08-market-sync/HANDOFF.json",
+  "visualQa": "API readback and native formatting metadata verified; authenticated Google-rendered sheet not inspected.",
+  "nextAction": "Review current page tabs by block, new feedback/decisions belong there. Preserve historical original E/F and native comments. Identify user's problem file for runtime reproduction of Подробнее.",
+  "validation": {
+    "tests": "All 49 node tests plus existing invariant checks passed, no-isolation mode",
+    "buildPages": "passed",
+    "marketSync": "verify.mjs passed, backup and content hashes verified"
+  }
+}

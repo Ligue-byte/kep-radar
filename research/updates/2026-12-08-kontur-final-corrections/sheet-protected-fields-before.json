@@ -1,0 +1,1891 @@
+[
+  {
+    "oldRow": 6,
+    "item": {
+      "stringValue": "ПРОДУКТЫ И ЦЕНЫ"
+    },
+    "ef": []
+  },
+  {
+    "oldRow": 7,
+    "item": {
+      "stringValue": "Базовые КЭП"
+    },
+    "ef": []
+  },
+  {
+    "oldRow": 8,
+    "item": {
+      "numberValue": 20
+    },
+    "ef": [
+      {
+        "userEnteredValue": {
+          "stringValue": "Те же ограничения по количеству текста , не более 2 строк. "
+        },
+        "userEnteredFormat": {
+          "borders": {
+            "top": {
+              "style": "SOLID",
+              "width": 1
+            },
+            "bottom": {
+              "style": "SOLID",
+              "width": 1
+            },
+            "left": {
+              "style": "SOLID",
+              "width": 1
+            },
+            "right": {
+              "style": "SOLID",
+              "width": 1
+            }
+          },
+          "verticalAlignment": "TOP",
+          "wrapStrategy": "WRAP",
+          "textFormat": {
+            "fontFamily": "Arial",
+            "fontSize": 11
+          }
+        }
+      },
+      {
+        "userEnteredValue": {
+          "stringValue": "Согласовано"
+        },
+        "userEnteredFormat": {
+          "borders": {
+            "top": {
+              "style": "SOLID",
+              "width": 1
+            },
+            "bottom": {
+              "style": "SOLID",
+              "width": 1
+            },
+            "left": {
+              "style": "SOLID",
+              "width": 1
+            },
+            "right": {
+              "style": "SOLID",
+              "width": 1
+            }
+          },
+          "verticalAlignment": "TOP",
+          "wrapStrategy": "WRAP",
+          "textFormat": {
+            "fontFamily": "Arial",
+            "fontSize": 11
+          }
+        },
+        "dataValidation": {
+          "condition": {
+            "type": "ONE_OF_LIST",
+            "values": [
+              {
+                "userEnteredValue": "Согласовано"
+              },
+              {
+                "userEnteredValue": "Согласовано с правками"
+              },
+              {
+                "userEnteredValue": "Нужна доработка"
+              },
+              {
+                "userEnteredValue": "Не публиковать"
+              }
+            ]
+          },
+          "strict": true,
+          "showCustomUi": true
+        }
+      }
+    ],
+    "id": {
+      "stringValue": "KONTUR-20261203-CATALOG-1-TARIFF-2"
+    }
+  },
+  {
+    "oldRow": 9,
+    "item": {
+      "numberValue": 19
+    },
+    "ef": [
+      {
+        "userEnteredValue": {
+          "stringValue": "После строчки: Для торгов        \n5 900 ₽ / 15 мес Внеси в методологию ограничение по объему текста. Я предлагаю сделать везде это ограничение по каждому блоку. Сократи текст до количества, которое сейчас есть в строке \"состав и отличия\" у других вариантов - максимум две строки. "
+        },
+        "userEnteredFormat": {
+          "borders": {
+            "top": {
+              "style": "SOLID",
+              "width": 1
+            },
+            "bottom": {
+              "style": "SOLID",
+              "width": 1
+            },
+            "left": {
+              "style": "SOLID",
+              "width": 1
+            },
+            "right": {
+              "style": "SOLID",
+              "width": 1
+            }
+          },
+          "verticalAlignment": "TOP",
+          "wrapStrategy": "WRAP",
+          "textFormat": {
+            "fontFamily": "Arial",
+            "fontSize": 11
+          }
+        }
+      },
+      {
+        "userEnteredValue": {
+          "stringValue": "Согласовано"
+        },
+        "userEnteredFormat": {
+          "borders": {
+            "top": {
+              "style": "SOLID",
+              "width": 1
+            },
+            "bottom": {
+              "style": "SOLID",
+              "width": 1
+            },
+            "left": {
+              "style": "SOLID",
+              "width": 1
+            },
+            "right": {
+              "style": "SOLID",
+              "width": 1
+            }
+          },
+          "verticalAlignment": "TOP",
+          "wrapStrategy": "WRAP",
+          "textFormat": {
+            "fontFamily": "Arial",
+            "fontSize": 11
+          }
+        },
+        "dataValidation": {
+          "condition": {
+            "type": "ONE_OF_LIST",
+            "values": [
+              {
+                "userEnteredValue": "Согласовано"
+              },
+              {
+                "userEnteredValue": "Согласовано с правками"
+              },
+              {
+                "userEnteredValue": "Нужна доработка"
+              },
+              {
+                "userEnteredValue": "Не публиковать"
+              }
+            ]
+          },
+          "strict": true,
+          "showCustomUi": true
+        }
+      }
+    ],
+    "id": {
+      "stringValue": "KONTUR-20261203-CATALOG-1-TARIFF-1"
+    }
+  },
+  {
+    "oldRow": 10,
+    "item": {
+      "numberValue": 21
+    },
+    "ef": [
+      {
+        "userEnteredValue": {
+          "stringValue": "ок, сверься с методологией. Мы плнировали отраслевые КЭП вносить или нет. Если да, то согласовано, но текст точно сократить для строи  \"состав и отличия\". Внеси ограничения в методологию. НМаксимальны размер 2 строки, базоао описание 1 строка. "
+        },
+        "userEnteredFormat": {
+          "borders": {
+            "top": {
+              "style": "SOLID_MEDIUM",
+              "width": 2,
+              "color": {
+                "red": 0.7176471,
+                "green": 0.7882353,
+                "blue": 0.827451
+              },
+              "colorStyle": {
+                "rgbColor": {
+                  "red": 0.7176471,
+                  "green": 0.7882353,
+                  "blue": 0.827451
+                }
+              }
+            },
+            "bottom": {
+              "style": "SOLID",
+              "width": 1
+            },
+            "left": {
+              "style": "SOLID",
+              "width": 1
+            },
+            "right": {
+              "style": "SOLID",
+              "width": 1
+            }
+          },
+          "verticalAlignment": "TOP",
+          "wrapStrategy": "WRAP",
+          "textFormat": {
+            "fontFamily": "Arial",
+            "fontSize": 11
+          }
+        }
+      },
+      {
+        "userEnteredValue": {
+          "stringValue": "Согласовано с правками"
+        },
+        "userEnteredFormat": {
+          "borders": {
+            "top": {
+              "style": "SOLID_MEDIUM",
+              "width": 2,
+              "color": {
+                "red": 0.7176471,
+                "green": 0.7882353,
+                "blue": 0.827451
+              },
+              "colorStyle": {
+                "rgbColor": {
+                  "red": 0.7176471,
+                  "green": 0.7882353,
+                  "blue": 0.827451
+                }
+              }
+            },
+            "bottom": {
+              "style": "SOLID",
+              "width": 1
+            },
+            "left": {
+              "style": "SOLID",
+              "width": 1
+            },
+            "right": {
+              "style": "SOLID",
+              "width": 1
+            }
+          },
+          "verticalAlignment": "TOP",
+          "wrapStrategy": "WRAP",
+          "textFormat": {
+            "fontFamily": "Arial",
+            "fontSize": 11
+          }
+        },
+        "dataValidation": {
+          "condition": {
+            "type": "ONE_OF_LIST",
+            "values": [
+              {
+                "userEnteredValue": "Согласовано"
+              },
+              {
+                "userEnteredValue": "Согласовано с правками"
+              },
+              {
+                "userEnteredValue": "Нужна доработка"
+              },
+              {
+                "userEnteredValue": "Не публиковать"
+              }
+            ]
+          },
+          "strict": true,
+          "showCustomUi": true
+        }
+      }
+    ],
+    "id": {
+      "stringValue": "KONTUR-20261203-CATALOG-1-TARIFF-3"
+    }
+  },
+  {
+    "oldRow": 11,
+    "item": {
+      "numberValue": 22
+    },
+    "ef": [
+      {
+        "userEnteredValue": {
+          "stringValue": "см. комментарии строка 21. Берем, елси есть в методологии. Ограничения по тексту для  \"состав и отличия\"."
+        },
+        "userEnteredFormat": {
+          "borders": {
+            "top": {
+              "style": "SOLID_MEDIUM",
+              "width": 2,
+              "color": {
+                "red": 0.7176471,
+                "green": 0.7882353,
+                "blue": 0.827451
+              },
+              "colorStyle": {
+                "rgbColor": {
+                  "red": 0.7176471,
+                  "green": 0.7882353,
+                  "blue": 0.827451
+                }
+              }
+            },
+            "bottom": {
+              "style": "SOLID",
+              "width": 1
+            },
+            "left": {
+              "style": "SOLID",
+              "width": 1
+            },
+            "right": {
+              "style": "SOLID",
+              "width": 1
+            }
+          },
+          "verticalAlignment": "TOP",
+          "wrapStrategy": "WRAP",
+          "textFormat": {
+            "fontFamily": "Arial",
+            "fontSize": 11
+          }
+        }
+      },
+      {
+        "userEnteredValue": {
+          "stringValue": "Согласовано с правками"
+        },
+        "userEnteredFormat": {
+          "borders": {
+            "top": {
+              "style": "SOLID_MEDIUM",
+              "width": 2,
+              "color": {
+                "red": 0.7176471,
+                "green": 0.7882353,
+                "blue": 0.827451
+              },
+              "colorStyle": {
+                "rgbColor": {
+                  "red": 0.7176471,
+                  "green": 0.7882353,
+                  "blue": 0.827451
+                }
+              }
+            },
+            "bottom": {
+              "style": "SOLID",
+              "width": 1
+            },
+            "left": {
+              "style": "SOLID",
+              "width": 1
+            },
+            "right": {
+              "style": "SOLID",
+              "width": 1
+            }
+          },
+          "verticalAlignment": "TOP",
+          "wrapStrategy": "WRAP",
+          "textFormat": {
+            "fontFamily": "Arial",
+            "fontSize": 11
+          }
+        },
+        "dataValidation": {
+          "condition": {
+            "type": "ONE_OF_LIST",
+            "values": [
+              {
+                "userEnteredValue": "Согласовано"
+              },
+              {
+                "userEnteredValue": "Согласовано с правками"
+              },
+              {
+                "userEnteredValue": "Нужна доработка"
+              },
+              {
+                "userEnteredValue": "Не публиковать"
+              }
+            ]
+          },
+          "strict": true,
+          "showCustomUi": true
+        }
+      }
+    ],
+    "id": {
+      "stringValue": "KONTUR-20261203-CATALOG-1-TARIFF-4"
+    }
+  },
+  {
+    "oldRow": 12,
+    "item": {
+      "numberValue": 23
+    },
+    "ef": [
+      {
+        "userEnteredValue": {
+          "stringValue": "Куда логичнее отнести в этот раздел или в блок СКЗИ и носители? дай ответ. После согласования внесешь. Также сокращеем текст для описания. "
+        },
+        "userEnteredFormat": {
+          "borders": {
+            "top": {
+              "style": "SOLID_MEDIUM",
+              "width": 2,
+              "color": {
+                "red": 0.7176471,
+                "green": 0.7882353,
+                "blue": 0.827451
+              },
+              "colorStyle": {
+                "rgbColor": {
+                  "red": 0.7176471,
+                  "green": 0.7882353,
+                  "blue": 0.827451
+                }
+              }
+            },
+            "bottom": {
+              "style": "SOLID",
+              "width": 1
+            },
+            "left": {
+              "style": "SOLID",
+              "width": 1
+            },
+            "right": {
+              "style": "SOLID",
+              "width": 1
+            }
+          },
+          "verticalAlignment": "TOP",
+          "wrapStrategy": "WRAP",
+          "textFormat": {
+            "fontFamily": "Arial",
+            "fontSize": 11
+          }
+        }
+      },
+      {
+        "userEnteredValue": {
+          "stringValue": "Согласовано с правками"
+        },
+        "userEnteredFormat": {
+          "borders": {
+            "top": {
+              "style": "SOLID_MEDIUM",
+              "width": 2,
+              "color": {
+                "red": 0.7176471,
+                "green": 0.7882353,
+                "blue": 0.827451
+              },
+              "colorStyle": {
+                "rgbColor": {
+                  "red": 0.7176471,
+                  "green": 0.7882353,
+                  "blue": 0.827451
+                }
+              }
+            },
+            "bottom": {
+              "style": "SOLID",
+              "width": 1
+            },
+            "left": {
+              "style": "SOLID",
+              "width": 1
+            },
+            "right": {
+              "style": "SOLID",
+              "width": 1
+            }
+          },
+          "verticalAlignment": "TOP",
+          "wrapStrategy": "WRAP",
+          "textFormat": {
+            "fontFamily": "Arial",
+            "fontSize": 11
+          }
+        },
+        "dataValidation": {
+          "condition": {
+            "type": "ONE_OF_LIST",
+            "values": [
+              {
+                "userEnteredValue": "Согласовано"
+              },
+              {
+                "userEnteredValue": "Согласовано с правками"
+              },
+              {
+                "userEnteredValue": "Нужна доработка"
+              },
+              {
+                "userEnteredValue": "Не публиковать"
+              }
+            ]
+          },
+          "strict": true,
+          "showCustomUi": true
+        }
+      }
+    ],
+    "id": {
+      "stringValue": "KONTUR-20261203-CATALOG-1-TARIFF-5"
+    }
+  },
+  {
+    "oldRow": 13,
+    "item": {
+      "numberValue": 26
+    },
+    "ef": [
+      {
+        "userEnteredValue": {
+          "stringValue": "Убираем слово \"подписка\" размещаем после Для базовых задач на 12 мес. Сокращаем текст для состав и отличия - не более 2 строк максимум, базово одна строка. "
+        },
+        "userEnteredFormat": {
+          "borders": {
+            "top": {
+              "style": "SOLID_MEDIUM",
+              "width": 2,
+              "color": {
+                "red": 0.7176471,
+                "green": 0.7882353,
+                "blue": 0.827451
+              },
+              "colorStyle": {
+                "rgbColor": {
+                  "red": 0.7176471,
+                  "green": 0.7882353,
+                  "blue": 0.827451
+                }
+              }
+            },
+            "bottom": {
+              "style": "SOLID",
+              "width": 1
+            },
+            "left": {
+              "style": "SOLID",
+              "width": 1
+            },
+            "right": {
+              "style": "SOLID",
+              "width": 1
+            }
+          },
+          "verticalAlignment": "TOP",
+          "wrapStrategy": "WRAP",
+          "textFormat": {
+            "fontFamily": "Arial",
+            "fontSize": 11
+          }
+        }
+      },
+      {
+        "userEnteredValue": {
+          "stringValue": "Согласовано с правками"
+        },
+        "userEnteredFormat": {
+          "borders": {
+            "top": {
+              "style": "SOLID_MEDIUM",
+              "width": 2,
+              "color": {
+                "red": 0.7176471,
+                "green": 0.7882353,
+                "blue": 0.827451
+              },
+              "colorStyle": {
+                "rgbColor": {
+                  "red": 0.7176471,
+                  "green": 0.7882353,
+                  "blue": 0.827451
+                }
+              }
+            },
+            "bottom": {
+              "style": "SOLID",
+              "width": 1
+            },
+            "left": {
+              "style": "SOLID",
+              "width": 1
+            },
+            "right": {
+              "style": "SOLID",
+              "width": 1
+            }
+          },
+          "verticalAlignment": "TOP",
+          "wrapStrategy": "WRAP",
+          "textFormat": {
+            "fontFamily": "Arial",
+            "fontSize": 11
+          }
+        },
+        "dataValidation": {
+          "condition": {
+            "type": "ONE_OF_LIST",
+            "values": [
+              {
+                "userEnteredValue": "Согласовано"
+              },
+              {
+                "userEnteredValue": "Согласовано с правками"
+              },
+              {
+                "userEnteredValue": "Нужна доработка"
+              },
+              {
+                "userEnteredValue": "Не публиковать"
+              }
+            ]
+          },
+          "strict": true,
+          "showCustomUi": true
+        }
+      }
+    ],
+    "id": {
+      "stringValue": "KONTUR-20261203-CATALOG-2-TARIFF-3"
+    }
+  },
+  {
+    "oldRow": 14,
+    "item": {
+      "numberValue": 25
+    },
+    "ef": [
+      {
+        "userEnteredValue": {
+          "stringValue": "Размещаем после для торгов на 15 мес. Вносим ограничения по тексту для \"состав и отличия\""
+        },
+        "userEnteredFormat": {
+          "borders": {
+            "top": {
+              "style": "SOLID_MEDIUM",
+              "width": 2,
+              "color": {
+                "red": 0.7176471,
+                "green": 0.7882353,
+                "blue": 0.827451
+              },
+              "colorStyle": {
+                "rgbColor": {
+                  "red": 0.7176471,
+                  "green": 0.7882353,
+                  "blue": 0.827451
+                }
+              }
+            },
+            "bottom": {
+              "style": "SOLID",
+              "width": 1
+            },
+            "left": {
+              "style": "SOLID",
+              "width": 1
+            },
+            "right": {
+              "style": "SOLID",
+              "width": 1
+            }
+          },
+          "verticalAlignment": "TOP",
+          "wrapStrategy": "WRAP",
+          "textFormat": {
+            "fontFamily": "Arial",
+            "fontSize": 11
+          }
+        }
+      },
+      {
+        "userEnteredValue": {
+          "stringValue": "Согласовано с правками"
+        },
+        "userEnteredFormat": {
+          "borders": {
+            "top": {
+              "style": "SOLID_MEDIUM",
+              "width": 2,
+              "color": {
+                "red": 0.7176471,
+                "green": 0.7882353,
+                "blue": 0.827451
+              },
+              "colorStyle": {
+                "rgbColor": {
+                  "red": 0.7176471,
+                  "green": 0.7882353,
+                  "blue": 0.827451
+                }
+              }
+            },
+            "bottom": {
+              "style": "SOLID",
+              "width": 1
+            },
+            "left": {
+              "style": "SOLID",
+              "width": 1
+            },
+            "right": {
+              "style": "SOLID",
+              "width": 1
+            }
+          },
+          "verticalAlignment": "TOP",
+          "wrapStrategy": "WRAP",
+          "textFormat": {
+            "fontFamily": "Arial",
+            "fontSize": 11
+          }
+        },
+        "dataValidation": {
+          "condition": {
+            "type": "ONE_OF_LIST",
+            "values": [
+              {
+                "userEnteredValue": "Согласовано"
+              },
+              {
+                "userEnteredValue": "Согласовано с правками"
+              },
+              {
+                "userEnteredValue": "Нужна доработка"
+              },
+              {
+                "userEnteredValue": "Не публиковать"
+              }
+            ]
+          },
+          "strict": true,
+          "showCustomUi": true
+        }
+      }
+    ],
+    "id": {
+      "stringValue": "KONTUR-20261203-CATALOG-2-TARIFF-2"
+    }
+  },
+  {
+    "oldRow": 15,
+    "item": {
+      "numberValue": 24
+    },
+    "ef": [
+      {
+        "userEnteredValue": {
+          "stringValue": "Сокращаем текст для Состав отличия. В методологию вносим ограничения "
+        },
+        "userEnteredFormat": {
+          "borders": {
+            "top": {
+              "style": "SOLID_MEDIUM",
+              "width": 2,
+              "color": {
+                "red": 0.7176471,
+                "green": 0.7882353,
+                "blue": 0.827451
+              },
+              "colorStyle": {
+                "rgbColor": {
+                  "red": 0.7176471,
+                  "green": 0.7882353,
+                  "blue": 0.827451
+                }
+              }
+            },
+            "bottom": {
+              "style": "SOLID",
+              "width": 1
+            },
+            "left": {
+              "style": "SOLID",
+              "width": 1
+            },
+            "right": {
+              "style": "SOLID",
+              "width": 1
+            }
+          },
+          "verticalAlignment": "TOP",
+          "wrapStrategy": "WRAP",
+          "textFormat": {
+            "fontFamily": "Arial",
+            "fontSize": 11
+          }
+        }
+      },
+      {
+        "userEnteredValue": {
+          "stringValue": "Согласовано с правками"
+        },
+        "userEnteredFormat": {
+          "borders": {
+            "top": {
+              "style": "SOLID_MEDIUM",
+              "width": 2,
+              "color": {
+                "red": 0.7176471,
+                "green": 0.7882353,
+                "blue": 0.827451
+              },
+              "colorStyle": {
+                "rgbColor": {
+                  "red": 0.7176471,
+                  "green": 0.7882353,
+                  "blue": 0.827451
+                }
+              }
+            },
+            "bottom": {
+              "style": "SOLID",
+              "width": 1
+            },
+            "left": {
+              "style": "SOLID",
+              "width": 1
+            },
+            "right": {
+              "style": "SOLID",
+              "width": 1
+            }
+          },
+          "verticalAlignment": "TOP",
+          "wrapStrategy": "WRAP",
+          "textFormat": {
+            "fontFamily": "Arial",
+            "fontSize": 11
+          }
+        },
+        "dataValidation": {
+          "condition": {
+            "type": "ONE_OF_LIST",
+            "values": [
+              {
+                "userEnteredValue": "Согласовано"
+              },
+              {
+                "userEnteredValue": "Согласовано с правками"
+              },
+              {
+                "userEnteredValue": "Нужна доработка"
+              },
+              {
+                "userEnteredValue": "Не публиковать"
+              }
+            ]
+          },
+          "strict": true,
+          "showCustomUi": true
+        }
+      }
+    ],
+    "id": {
+      "stringValue": "KONTUR-20261203-CATALOG-2-TARIFF-1"
+    }
+  },
+  {
+    "oldRow": 16,
+    "item": {
+      "numberValue": 27
+    },
+    "ef": [
+      {
+        "userEnteredValue": {
+          "stringValue": "Сокращаем текст для Состав отличия. В методологию вносим ограничения "
+        },
+        "userEnteredFormat": {
+          "borders": {
+            "top": {
+              "style": "SOLID_MEDIUM",
+              "width": 2,
+              "color": {
+                "red": 0.7176471,
+                "green": 0.7882353,
+                "blue": 0.827451
+              },
+              "colorStyle": {
+                "rgbColor": {
+                  "red": 0.7176471,
+                  "green": 0.7882353,
+                  "blue": 0.827451
+                }
+              }
+            },
+            "bottom": {
+              "style": "SOLID",
+              "width": 1
+            },
+            "left": {
+              "style": "SOLID",
+              "width": 1
+            },
+            "right": {
+              "style": "SOLID",
+              "width": 1
+            }
+          },
+          "verticalAlignment": "TOP",
+          "wrapStrategy": "WRAP",
+          "textFormat": {
+            "fontFamily": "Arial",
+            "fontSize": 11
+          }
+        }
+      },
+      {
+        "userEnteredValue": {
+          "stringValue": "Согласовано с правками"
+        },
+        "userEnteredFormat": {
+          "borders": {
+            "top": {
+              "style": "SOLID_MEDIUM",
+              "width": 2,
+              "color": {
+                "red": 0.7176471,
+                "green": 0.7882353,
+                "blue": 0.827451
+              },
+              "colorStyle": {
+                "rgbColor": {
+                  "red": 0.7176471,
+                  "green": 0.7882353,
+                  "blue": 0.827451
+                }
+              }
+            },
+            "bottom": {
+              "style": "SOLID",
+              "width": 1
+            },
+            "left": {
+              "style": "SOLID",
+              "width": 1
+            },
+            "right": {
+              "style": "SOLID",
+              "width": 1
+            }
+          },
+          "verticalAlignment": "TOP",
+          "wrapStrategy": "WRAP",
+          "textFormat": {
+            "fontFamily": "Arial",
+            "fontSize": 11
+          }
+        },
+        "dataValidation": {
+          "condition": {
+            "type": "ONE_OF_LIST",
+            "values": [
+              {
+                "userEnteredValue": "Согласовано"
+              },
+              {
+                "userEnteredValue": "Согласовано с правками"
+              },
+              {
+                "userEnteredValue": "Нужна доработка"
+              },
+              {
+                "userEnteredValue": "Не публиковать"
+              }
+            ]
+          },
+          "strict": true,
+          "showCustomUi": true
+        }
+      }
+    ],
+    "id": {
+      "stringValue": "KONTUR-20261203-CATALOG-2-TARIFF-4"
+    }
+  },
+  {
+    "oldRow": 17,
+    "item": {
+      "numberValue": 28
+    },
+    "ef": [
+      {
+        "userEnteredValue": {
+          "stringValue": "Куда логичнее отнести в этот раздел или в блок СКЗИ и носители? дай ответ. После согласования внесешь. Также сокращеем текст для описания. "
+        },
+        "userEnteredFormat": {
+          "borders": {
+            "top": {
+              "style": "SOLID_MEDIUM",
+              "width": 2,
+              "color": {
+                "red": 0.7176471,
+                "green": 0.7882353,
+                "blue": 0.827451
+              },
+              "colorStyle": {
+                "rgbColor": {
+                  "red": 0.7176471,
+                  "green": 0.7882353,
+                  "blue": 0.827451
+                }
+              }
+            },
+            "bottom": {
+              "style": "SOLID",
+              "width": 1
+            },
+            "left": {
+              "style": "SOLID",
+              "width": 1
+            },
+            "right": {
+              "style": "SOLID",
+              "width": 1
+            }
+          },
+          "verticalAlignment": "TOP",
+          "wrapStrategy": "WRAP",
+          "textFormat": {
+            "fontFamily": "Arial",
+            "fontSize": 11
+          }
+        }
+      },
+      {
+        "userEnteredValue": {
+          "stringValue": "Согласовано с правками"
+        },
+        "userEnteredFormat": {
+          "borders": {
+            "top": {
+              "style": "SOLID_MEDIUM",
+              "width": 2,
+              "color": {
+                "red": 0.7176471,
+                "green": 0.7882353,
+                "blue": 0.827451
+              },
+              "colorStyle": {
+                "rgbColor": {
+                  "red": 0.7176471,
+                  "green": 0.7882353,
+                  "blue": 0.827451
+                }
+              }
+            },
+            "bottom": {
+              "style": "SOLID",
+              "width": 1
+            },
+            "left": {
+              "style": "SOLID",
+              "width": 1
+            },
+            "right": {
+              "style": "SOLID",
+              "width": 1
+            }
+          },
+          "verticalAlignment": "TOP",
+          "wrapStrategy": "WRAP",
+          "textFormat": {
+            "fontFamily": "Arial",
+            "fontSize": 11
+          }
+        },
+        "dataValidation": {
+          "condition": {
+            "type": "ONE_OF_LIST",
+            "values": [
+              {
+                "userEnteredValue": "Согласовано"
+              },
+              {
+                "userEnteredValue": "Согласовано с правками"
+              },
+              {
+                "userEnteredValue": "Нужна доработка"
+              },
+              {
+                "userEnteredValue": "Не публиковать"
+              }
+            ]
+          },
+          "strict": true,
+          "showCustomUi": true
+        }
+      }
+    ],
+    "id": {
+      "stringValue": "KONTUR-20261203-CATALOG-2-TARIFF-5"
+    }
+  },
+  {
+    "oldRow": 18,
+    "item": {
+      "numberValue": 29
+    },
+    "ef": [
+      {
+        "userEnteredValue": {
+          "stringValue": "Сокращаем текст для Состав отличия. В методологию вносим ограничения "
+        },
+        "userEnteredFormat": {
+          "borders": {
+            "top": {
+              "style": "SOLID_MEDIUM",
+              "width": 2,
+              "color": {
+                "red": 0.7176471,
+                "green": 0.7882353,
+                "blue": 0.827451
+              },
+              "colorStyle": {
+                "rgbColor": {
+                  "red": 0.7176471,
+                  "green": 0.7882353,
+                  "blue": 0.827451
+                }
+              }
+            },
+            "bottom": {
+              "style": "SOLID",
+              "width": 1
+            },
+            "left": {
+              "style": "SOLID",
+              "width": 1
+            },
+            "right": {
+              "style": "SOLID",
+              "width": 1
+            }
+          },
+          "verticalAlignment": "TOP",
+          "wrapStrategy": "WRAP",
+          "textFormat": {
+            "fontFamily": "Arial",
+            "fontSize": 11
+          }
+        }
+      },
+      {
+        "userEnteredValue": {
+          "stringValue": "Согласовано с правками"
+        },
+        "userEnteredFormat": {
+          "borders": {
+            "top": {
+              "style": "SOLID_MEDIUM",
+              "width": 2,
+              "color": {
+                "red": 0.7176471,
+                "green": 0.7882353,
+                "blue": 0.827451
+              },
+              "colorStyle": {
+                "rgbColor": {
+                  "red": 0.7176471,
+                  "green": 0.7882353,
+                  "blue": 0.827451
+                }
+              }
+            },
+            "bottom": {
+              "style": "SOLID",
+              "width": 1
+            },
+            "left": {
+              "style": "SOLID",
+              "width": 1
+            },
+            "right": {
+              "style": "SOLID",
+              "width": 1
+            }
+          },
+          "verticalAlignment": "TOP",
+          "wrapStrategy": "WRAP",
+          "textFormat": {
+            "fontFamily": "Arial",
+            "fontSize": 11
+          }
+        },
+        "dataValidation": {
+          "condition": {
+            "type": "ONE_OF_LIST",
+            "values": [
+              {
+                "userEnteredValue": "Согласовано"
+              },
+              {
+                "userEnteredValue": "Согласовано с правками"
+              },
+              {
+                "userEnteredValue": "Нужна доработка"
+              },
+              {
+                "userEnteredValue": "Не публиковать"
+              }
+            ]
+          },
+          "strict": true,
+          "showCustomUi": true
+        }
+      }
+    ],
+    "id": {
+      "stringValue": "KONTUR-20261203-CATALOG-3-TARIFF-1"
+    }
+  },
+  {
+    "oldRow": 19,
+    "item": {
+      "numberValue": 30
+    },
+    "ef": [
+      {
+        "userEnteredValue": {
+          "stringValue": "Сокращаем текст для Состав отличия. В методологию вносим ограничения "
+        },
+        "userEnteredFormat": {
+          "borders": {
+            "top": {
+              "style": "SOLID_MEDIUM",
+              "width": 2,
+              "color": {
+                "red": 0.7176471,
+                "green": 0.7882353,
+                "blue": 0.827451
+              },
+              "colorStyle": {
+                "rgbColor": {
+                  "red": 0.7176471,
+                  "green": 0.7882353,
+                  "blue": 0.827451
+                }
+              }
+            },
+            "bottom": {
+              "style": "SOLID",
+              "width": 1
+            },
+            "left": {
+              "style": "SOLID",
+              "width": 1
+            },
+            "right": {
+              "style": "SOLID",
+              "width": 1
+            }
+          },
+          "verticalAlignment": "TOP",
+          "wrapStrategy": "WRAP",
+          "textFormat": {
+            "fontFamily": "Arial",
+            "fontSize": 11
+          }
+        }
+      },
+      {
+        "userEnteredValue": {
+          "stringValue": "Согласовано с правками"
+        },
+        "userEnteredFormat": {
+          "borders": {
+            "top": {
+              "style": "SOLID_MEDIUM",
+              "width": 2,
+              "color": {
+                "red": 0.7176471,
+                "green": 0.7882353,
+                "blue": 0.827451
+              },
+              "colorStyle": {
+                "rgbColor": {
+                  "red": 0.7176471,
+                  "green": 0.7882353,
+                  "blue": 0.827451
+                }
+              }
+            },
+            "bottom": {
+              "style": "SOLID",
+              "width": 1
+            },
+            "left": {
+              "style": "SOLID",
+              "width": 1
+            },
+            "right": {
+              "style": "SOLID",
+              "width": 1
+            }
+          },
+          "verticalAlignment": "TOP",
+          "wrapStrategy": "WRAP",
+          "textFormat": {
+            "fontFamily": "Arial",
+            "fontSize": 11
+          }
+        },
+        "dataValidation": {
+          "condition": {
+            "type": "ONE_OF_LIST",
+            "values": [
+              {
+                "userEnteredValue": "Согласовано"
+              },
+              {
+                "userEnteredValue": "Согласовано с правками"
+              },
+              {
+                "userEnteredValue": "Нужна доработка"
+              },
+              {
+                "userEnteredValue": "Не публиковать"
+              }
+            ]
+          },
+          "strict": true,
+          "showCustomUi": true
+        }
+      }
+    ],
+    "id": {
+      "stringValue": "KONTUR-20261203-CATALOG-3-TARIFF-2"
+    }
+  },
+  {
+    "oldRow": 20,
+    "item": {
+      "stringValue": "Другие продукты и решения"
+    },
+    "ef": []
+  },
+  {
+    "oldRow": 21,
+    "item": {
+      "numberValue": 31
+    },
+    "ef": [
+      {
+        "userEnteredValue": {
+          "stringValue": "сокращаем текст описания. Стрелка с подробнее не открывается. Также КЭП с носителем ESMART  повисла на одной строчке. Посомтри на правила. Также не понятно в чем отличие ее от других КЭП? Это Кабинет для КЭП и МЧД? "
+        },
+        "userEnteredFormat": {
+          "borders": {
+            "top": {
+              "style": "SOLID_MEDIUM",
+              "width": 2,
+              "color": {
+                "red": 0.7176471,
+                "green": 0.7882353,
+                "blue": 0.827451
+              },
+              "colorStyle": {
+                "rgbColor": {
+                  "red": 0.7176471,
+                  "green": 0.7882353,
+                  "blue": 0.827451
+                }
+              }
+            },
+            "bottom": {
+              "style": "SOLID",
+              "width": 1
+            },
+            "left": {
+              "style": "SOLID",
+              "width": 1
+            },
+            "right": {
+              "style": "SOLID",
+              "width": 1
+            }
+          },
+          "verticalAlignment": "TOP",
+          "wrapStrategy": "WRAP",
+          "textFormat": {
+            "fontFamily": "Arial",
+            "fontSize": 11
+          }
+        }
+      },
+      {
+        "userEnteredValue": {
+          "stringValue": "Согласовано с правками"
+        },
+        "userEnteredFormat": {
+          "borders": {
+            "top": {
+              "style": "SOLID_MEDIUM",
+              "width": 2,
+              "color": {
+                "red": 0.7176471,
+                "green": 0.7882353,
+                "blue": 0.827451
+              },
+              "colorStyle": {
+                "rgbColor": {
+                  "red": 0.7176471,
+                  "green": 0.7882353,
+                  "blue": 0.827451
+                }
+              }
+            },
+            "bottom": {
+              "style": "SOLID",
+              "width": 1
+            },
+            "left": {
+              "style": "SOLID",
+              "width": 1
+            },
+            "right": {
+              "style": "SOLID",
+              "width": 1
+            }
+          },
+          "verticalAlignment": "TOP",
+          "wrapStrategy": "WRAP",
+          "textFormat": {
+            "fontFamily": "Arial",
+            "fontSize": 11
+          }
+        },
+        "dataValidation": {
+          "condition": {
+            "type": "ONE_OF_LIST",
+            "values": [
+              {
+                "userEnteredValue": "Согласовано"
+              },
+              {
+                "userEnteredValue": "Согласовано с правками"
+              },
+              {
+                "userEnteredValue": "Нужна доработка"
+              },
+              {
+                "userEnteredValue": "Не публиковать"
+              }
+            ]
+          },
+          "strict": true,
+          "showCustomUi": true
+        }
+      }
+    ],
+    "id": {
+      "stringValue": "KONTUR-20261203-MCHD-TERM"
+    }
+  },
+  {
+    "oldRow": 22,
+    "item": {
+      "stringValue": "49"
+    },
+    "ef": [
+      {
+        "userEnteredFormat": {
+          "verticalAlignment": "TOP",
+          "wrapStrategy": "WRAP"
+        }
+      },
+      {
+        "userEnteredFormat": {
+          "verticalAlignment": "TOP",
+          "wrapStrategy": "WRAP"
+        },
+        "dataValidation": {
+          "condition": {
+            "type": "ONE_OF_LIST",
+            "values": [
+              {
+                "userEnteredValue": "Согласовано"
+              },
+              {
+                "userEnteredValue": "Согласовано с правками"
+              },
+              {
+                "userEnteredValue": "Нужна доработка"
+              },
+              {
+                "userEnteredValue": "Не публиковать"
+              }
+            ]
+          },
+          "strict": true,
+          "showCustomUi": true
+        }
+      }
+    ],
+    "id": {
+      "stringValue": "KONTUR-ESMART-DISTINCTION-20261208"
+    }
+  },
+  {
+    "oldRow": 23,
+    "item": {
+      "stringValue": "50"
+    },
+    "ef": [
+      {
+        "userEnteredFormat": {
+          "verticalAlignment": "TOP",
+          "wrapStrategy": "WRAP"
+        }
+      },
+      {
+        "userEnteredFormat": {
+          "verticalAlignment": "TOP",
+          "wrapStrategy": "WRAP"
+        },
+        "dataValidation": {
+          "condition": {
+            "type": "ONE_OF_LIST",
+            "values": [
+              {
+                "userEnteredValue": "Согласовано"
+              },
+              {
+                "userEnteredValue": "Согласовано с правками"
+              },
+              {
+                "userEnteredValue": "Нужна доработка"
+              },
+              {
+                "userEnteredValue": "Не публиковать"
+              }
+            ]
+          },
+          "strict": true,
+          "showCustomUi": true
+        }
+      }
+    ],
+    "id": {
+      "stringValue": "KONTUR-PRODUCT-GRID-20261208"
+    }
+  },
+  {
+    "oldRow": 24,
+    "item": {
+      "stringValue": "СКЗИ и носители"
+    },
+    "ef": []
+  },
+  {
+    "oldRow": 25,
+    "item": {
+      "stringValue": "51"
+    },
+    "ef": [
+      {
+        "userEnteredFormat": {
+          "verticalAlignment": "TOP",
+          "wrapStrategy": "WRAP"
+        }
+      },
+      {
+        "userEnteredFormat": {
+          "verticalAlignment": "TOP",
+          "wrapStrategy": "WRAP"
+        },
+        "dataValidation": {
+          "condition": {
+            "type": "ONE_OF_LIST",
+            "values": [
+              {
+                "userEnteredValue": "Согласовано"
+              },
+              {
+                "userEnteredValue": "Согласовано с правками"
+              },
+              {
+                "userEnteredValue": "Нужна доработка"
+              },
+              {
+                "userEnteredValue": "Не публиковать"
+              }
+            ]
+          },
+          "strict": true,
+          "showCustomUi": true
+        }
+      }
+    ],
+    "id": {
+      "stringValue": "KONTUR-ADDONS-DISCLOSURE-20261208"
+    }
+  },
+  {
+    "oldRow": 26,
+    "item": {
+      "stringValue": "Акции и специальные предложения"
+    },
+    "ef": []
+  },
+  {
+    "oldRow": 27,
+    "item": {
+      "numberValue": 17
+    },
+    "ef": [
+      {
+        "userEnteredValue": {
+          "stringValue": "не забыдь ссылку на источник"
+        },
+        "userEnteredFormat": {
+          "borders": {
+            "top": {
+              "style": "SOLID_MEDIUM",
+              "width": 2,
+              "color": {
+                "red": 0.08627451,
+                "green": 0.23921569,
+                "blue": 0.32941177
+              },
+              "colorStyle": {
+                "rgbColor": {
+                  "red": 0.08627451,
+                  "green": 0.23921569,
+                  "blue": 0.32941177
+                }
+              }
+            },
+            "bottom": {
+              "style": "SOLID",
+              "width": 1
+            },
+            "left": {
+              "style": "SOLID",
+              "width": 1
+            },
+            "right": {
+              "style": "SOLID",
+              "width": 1
+            }
+          },
+          "verticalAlignment": "TOP",
+          "wrapStrategy": "WRAP",
+          "textFormat": {
+            "fontFamily": "Arial",
+            "fontSize": 11
+          }
+        }
+      },
+      {
+        "userEnteredValue": {
+          "stringValue": "Согласовано"
+        },
+        "userEnteredFormat": {
+          "borders": {
+            "top": {
+              "style": "SOLID_MEDIUM",
+              "width": 2,
+              "color": {
+                "red": 0.08627451,
+                "green": 0.23921569,
+                "blue": 0.32941177
+              },
+              "colorStyle": {
+                "rgbColor": {
+                  "red": 0.08627451,
+                  "green": 0.23921569,
+                  "blue": 0.32941177
+                }
+              }
+            },
+            "bottom": {
+              "style": "SOLID",
+              "width": 1
+            },
+            "left": {
+              "style": "SOLID",
+              "width": 1
+            },
+            "right": {
+              "style": "SOLID",
+              "width": 1
+            }
+          },
+          "verticalAlignment": "TOP",
+          "wrapStrategy": "WRAP",
+          "textFormat": {
+            "fontFamily": "Arial",
+            "fontSize": 11
+          }
+        },
+        "dataValidation": {
+          "condition": {
+            "type": "ONE_OF_LIST",
+            "values": [
+              {
+                "userEnteredValue": "Согласовано"
+              },
+              {
+                "userEnteredValue": "Согласовано с правками"
+              },
+              {
+                "userEnteredValue": "Нужна доработка"
+              },
+              {
+                "userEnteredValue": "Не публиковать"
+              }
+            ]
+          },
+          "strict": true,
+          "showCustomUi": true
+        }
+      }
+    ],
+    "id": {
+      "stringValue": "KONTUR-20261203-PROMO-REPLACE"
+    }
+  },
+  {
+    "oldRow": 28,
+    "item": {
+      "numberValue": 18
+    },
+    "ef": [
+      {
+        "userEnteredValue": {
+          "stringValue": "сделай сноску под звездочкой или в тултипе, возьми цену со страницы КЭП, но в примечании укажи про продлему и дай ссылку. "
+        },
+        "userEnteredFormat": {
+          "borders": {
+            "top": {
+              "style": "SOLID_MEDIUM",
+              "width": 2,
+              "color": {
+                "red": 0.7176471,
+                "green": 0.7882353,
+                "blue": 0.827451
+              },
+              "colorStyle": {
+                "rgbColor": {
+                  "red": 0.7176471,
+                  "green": 0.7882353,
+                  "blue": 0.827451
+                }
+              }
+            },
+            "bottom": {
+              "style": "SOLID",
+              "width": 1
+            },
+            "left": {
+              "style": "SOLID",
+              "width": 1
+            },
+            "right": {
+              "style": "SOLID",
+              "width": 1
+            }
+          },
+          "verticalAlignment": "TOP",
+          "wrapStrategy": "WRAP",
+          "textFormat": {
+            "fontFamily": "Arial",
+            "fontSize": 11
+          }
+        }
+      },
+      {
+        "userEnteredValue": {
+          "stringValue": "Согласовано"
+        },
+        "userEnteredFormat": {
+          "borders": {
+            "top": {
+              "style": "SOLID_MEDIUM",
+              "width": 2,
+              "color": {
+                "red": 0.7176471,
+                "green": 0.7882353,
+                "blue": 0.827451
+              },
+              "colorStyle": {
+                "rgbColor": {
+                  "red": 0.7176471,
+                  "green": 0.7882353,
+                  "blue": 0.827451
+                }
+              }
+            },
+            "bottom": {
+              "style": "SOLID",
+              "width": 1
+            },
+            "left": {
+              "style": "SOLID",
+              "width": 1
+            },
+            "right": {
+              "style": "SOLID",
+              "width": 1
+            }
+          },
+          "verticalAlignment": "TOP",
+          "wrapStrategy": "WRAP",
+          "textFormat": {
+            "fontFamily": "Arial",
+            "fontSize": 11
+          }
+        },
+        "dataValidation": {
+          "condition": {
+            "type": "ONE_OF_LIST",
+            "values": [
+              {
+                "userEnteredValue": "Согласовано"
+              },
+              {
+                "userEnteredValue": "Согласовано с правками"
+              },
+              {
+                "userEnteredValue": "Нужна доработка"
+              },
+              {
+                "userEnteredValue": "Не публиковать"
+              }
+            ]
+          },
+          "strict": true,
+          "showCustomUi": true
+        }
+      }
+    ],
+    "id": {
+      "stringValue": "KONTUR-20261203-KEP-MCHD-TOOLTIP"
+    }
+  }
+]

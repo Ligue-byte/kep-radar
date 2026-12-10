@@ -1,0 +1,19 @@
+{
+  "repository": "Ligue-byte/kep-radar-site",
+  "branch": "main",
+  "commit": "ef1525869b22ec8f5bde49232c1ffeb8ee9686d5",
+  "workflow": [
+    {
+      "id": 47169282546,
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/Ligue-byte/kep-radar-site/actions/runs/47169282546"
+    }
+  ],
+  "site": "https://ligue-byte.github.io/kep-radar-site/",
+  "checks": "verification/release-checks.json",
+  "status": "published-and-verified",
+  "approvedReportRows": 9,
+  "newFacts": "Google Sheet only; full draft kept private",
+  "autoReviewRejection": "Initial full unapproved review HTML upload was rejected. Replaced with approved-only public report; no unapproved new prices or rewrites applied."
+}

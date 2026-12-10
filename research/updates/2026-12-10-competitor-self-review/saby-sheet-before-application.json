@@ -1,0 +1,100 @@
+{
+  "created_time": "2026-11-09T10:42:24.701Z",
+  "modified_time": "2026-12-10T11:17:09.805Z",
+  "spreadsheetId": "1oa-QubX3hyzqpLXZiq3uiNLHn35OBPaO5c-piu8AQlo",
+  "spreadsheetUrl": "https://docs.google.com/spreadsheets/d/1oa-QubX3hyzqpLXZiq3uiNLHn35OBPaO5c-piu8AQlo/edit",
+  "properties": {
+    "title": "Radar — согласование обновлений",
+    "locale": "ru_RU",
+    "timeZone": "America/Los_Angeles"
+  },
+  "sheets": [
+    {
+      "properties": {
+        "sheetId": 2026120804,
+        "title": "Тензор — Saby",
+        "index": 3,
+        "sheetType": "GRID",
+        "gridProperties": {
+          "rowCount": 102,
+          "columnCount": 18,
+          "frozenRowCount": 5,
+          "hideGridlines": true
+        }
+      },
+      "data": [
+        {
+          "startRow": 6,
+          "rowData": [
+            {
+              "values": [
+                {
+                  "userEnteredValue": {
+                    "stringValue": "56"
+                  }
+                },
+                {
+                  "userEnteredValue": {
+                    "stringValue": "Конкуренты → Тензор / Saby → РЫНОЧНАЯ ПОЗИЦИЯ → Масштаб и динамика → аналитический абзац под «Темпы роста выпуска»"
+                  }
+                },
+                {
+                  "userEnteredValue": {
+                    "stringValue": "Не меняем. Полная версия сохранена в примечании."
+                  },
+                  "note": "\n\nДо сверки оформления и решений 10.12.2026:\nЗа январь–октябрь 2026 года Тензор выпустил около 470 тыс. КЭП — на 103 тыс., или 28,1%, больше, чем годом ранее. Он растёт быстрее Контура (+20,6%) и коммерческого сегмента (+11,4%). Доля в сегменте выросла с 6,4% до 7,4%, место в общем рейтинге — с девятого до восьмого."
+                },
+                {
+                  "userEnteredValue": {
+                    "stringValue": "Без изменений. Конкуренты → Тензор / Saby → РЫНОЧНАЯ ПОЗИЦИЯ → Масштаб и динамика → аналитический абзац под «Темпы роста выпуска»"
+                  },
+                  "note": "\n\nДо сверки оформления и решений 10.12.2026:\nЗа январь–октябрь 2026 года Тензор выпустил около 470 тыс. КЭП — на 103 тыс., или 28,1%, больше, чем годом ранее. Он растёт быстрее Контура (+20,6%) и коммерческого сегмента (+11,4%). Доля в сегменте выросла с 6,4% до 7,4%, место в общем рейтинге — с девятого до восьмого."
+                },
+                {},
+                {},
+                {
+                  "userEnteredValue": {
+                    "stringValue": "Было = стало. Опубликованный и текущий текст, KPI и показатели масштаба совпадают. Содержательная замена не предлагается; строка явно фиксирует результат проверки блока."
+                  }
+                },
+                {
+                  "userEnteredValue": {
+                    "stringValue": "Опубликованные данные Radar; проверено 08.12.2026. Полные версии: research/updates/2026-12-08-saby-public-review/scale-audit.json\nhttps://ligue-byte.github.io/kep-radar-site/src/data/competitors.js"
+                  }
+                },
+                {
+                  "userEnteredValue": {
+                    "stringValue": "Проверено · без изменений · новая формулировка не требуется"
+                  }
+                },
+                {},
+                {},
+                {},
+                {
+                  "userEnteredValue": {
+                    "stringValue": "08.12.2026 · прямое поручение показать результат проверки в таблице"
+                  }
+                },
+                {
+                  "userEnteredValue": {
+                    "stringValue": "08.12.2026"
+                  }
+                },
+                {
+                  "userEnteredValue": {
+                    "stringValue": "Январь–октябрь 2025 → январь–октябрь 2026"
+                  }
+                },
+                {
+                  "userEnteredValue": {
+                    "stringValue": "TENZOR-SCALE-AUDIT-20261208"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "checkedAt": "2026-12-08",
+  "osnovanie": {
+    "source": "https://api.uc-osnovanie.ru/api/tariffs",
+    "tariffId": 1059,
+    "categoryMask": 4,
+    "marketingCategoryMask": 3,
+    "productKind": 1,
+    "matchingEmployeeTariffId": 953,
+    "role": "Сотрудник",
+    "excludedTariff": 1060,
+    "reason": "Сертификат физлица в рабочем сценарии ЕГАИС; та же группа каталога, что Стажер/Эксперт. Запись ЮЛ/ИП 1060 не смешивается с1059."
+  },
+  "esmart": {
+    "source": "https://ca.kontur.ru/certificate/esmart",
+    "medicalRoleSource": "https://ca.kontur.ru/articles/50562-medikam_nuzhna_elektronnaya_podpis_i_mchd",
+    "roles": {
+      "Сотруднику": "Сотрудник",
+      "Медработнику": "Сотрудник",
+      "Для личных целей": "Физлицо"
+    },
+    "prices": [
+      "6800/12 months",
+      "4000/12 months",
+      "5200/12 months"
+    ]
+  },
+  "movedOffer": {
+    "title": "КЭП для ЕГАИС",
+    "price": "Стоимость: 4 850 ₽",
+    "description": "Сертификат для ЕГАИС с USB-носителем, сертифицированным ФСБ, и технической поддержкой.",
+    "region": null,
+    "regionStatus": "unspecified",
+    "priceInfo": {
+      "text": "Регион цены не указан.",
+      "source": {
+        "href": "https://api.uc-osnovanie.ru/api/tariffs",
+        "label": "Тарифы Основания ↗",
+        "shortLabel": "Тарифы Основания ↗"
+      }
+    },
+    "priceSource": {
+      "href": "https://api.uc-osnovanie.ru/api/tariffs",
+      "label": "Тарифы Основания ↗",
+      "shortLabel": "Тарифы Основания ↗"
+    },
+    "priceCheckedAt": "2026-12-03",
+    "sourceTariffId": 1059
+  }
+}

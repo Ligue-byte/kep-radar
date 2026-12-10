@@ -1,0 +1,861 @@
+{
+  "asOf": "2026-12-03",
+  "reportingMonth": "Ноябрь 2026",
+  "status": "not_approved_not_applied",
+  "sourceBaseline": "baseline-profiles.json",
+  "proposals": [
+    {
+      "id": "TAXCOM-ALFA-PROMO-20261203",
+      "version": 1,
+      "status": "ready_for_review",
+      "approved": false,
+      "applied": false,
+      "page": "taxcom",
+      "siteLocation": "Конкуренты → Такском → Что продает и как упаковывает → Акции и специальные предложения",
+      "changeType": "author_proposal",
+      "exactChanges": [
+        {
+          "file": "src/data/competitors.js",
+          "path": "taxcom.productsV2.promotionsEmptyNote",
+          "before": "Акция на четыре комплекта «Для корпоративных систем ЭДО + КриптоПро CSP» завершилась 30 ноября 2026 года. С 1 сентября по 30 ноября комплект предлагался за 12 750 ₽ вместо 17 000 ₽.",
+          "after": null
+        },
+        {
+          "file": "src/data/competitors.js",
+          "path": "taxcom.productsV2.promotions",
+          "before": null,
+          "after": [
+            {
+              "label": "СПЕЦПРЕДЛОЖЕНИЕ",
+              "title": "Скидки при открытии счёта в Альфа-Банке",
+              "value": "20% на КЭП · 30% на ЭДО или ЭПД",
+              "description": "При открытии нового расчётного счёта в Альфа-Банке доступно одно предложение: скидка 20% на отдельные виды КЭП либо 30% на тарифы ЭДО или ЭПД.",
+              "note": "Скидка на КЭП распространяется на сертификаты для физлиц, ЕГАИС, электронных торгов и сотрудников организаций. Подключение — после подтверждения открытия счёта через менеджера. До 31 декабря 2026 года включительно.",
+              "valueInfo": {
+                "before": "Территориальные ограничения в опубликованных условиях не указаны. ",
+                "linkText": "Условия программы Такскома",
+                "source": {
+                  "href": "https://taxcom.ru/about/partner/alfa-bank/accounting-pack/"
+                },
+                "after": "."
+              },
+              "validThrough": "2026-12-31",
+              "checkedAt": "2026-12-03",
+              "source": {
+                "href": "https://taxcom.ru/about/partner/alfa-bank/accounting-pack/"
+              }
+            }
+          ]
+        },
+        {
+          "file": "src/data/competitors.js",
+          "path": "taxcom.productsV2.promotionsCheck",
+          "before": {
+            "checkedAt": "2026-12-01",
+            "source": "https://taxcom.ru/baza-znaniy/elektronnaya-podpis/novosti/chetvyertaya-elektronnaya-podpis-v-podarok-spetsialnoe-predlozhenie-dlya-biznesa/",
+            "validThrough": "2026-11-30",
+            "status": "ended"
+          },
+          "after": {
+            "checkedAt": "2026-12-03",
+            "source": "https://taxcom.ru/about/partner/alfa-bank/accounting-pack/",
+            "validThrough": "2026-12-31",
+            "status": "active"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "id": "taxcom_alfa",
+          "url": "https://taxcom.ru/about/partner/alfa-bank/accounting-pack/",
+          "checkedAt": "2026-12-03",
+          "retrievedAt": "2026-12-03T08:53:56.810Z",
+          "status": 200,
+          "finalUrl": "https://taxcom.ru/about/partner/alfa-bank/accounting-pack/",
+          "sha256": "1c8028e5f7882243e5a84cca1d5edbcce529459a2e569b1dcfccfff7de44a43c",
+          "provenance": "urls2-retrieval.json",
+          "file": "taxcom_alfa.html",
+          "actualSha256": "1c8028e5f7882243e5a84cca1d5edbcce529459a2e569b1dcfccfff7de44a43c",
+          "hashMatchesRetrieval": true
+        },
+        {
+          "id": "taxcom_alfa_nov",
+          "url": "https://taxcom.ru/baza-znaniy/effektivnyy-biznes/novosti/takskom-i-alfabank-rasshirili-partnyerskuyu-programmu/",
+          "checkedAt": "2026-12-03",
+          "retrievedAt": "2026-12-03T08:56:00.149Z",
+          "status": 200,
+          "finalUrl": "https://taxcom.ru/baza-znaniy/effektivnyy-biznes/novosti/takskom-i-alfabank-rasshirili-partnyerskuyu-programmu/",
+          "sha256": "628e5d9ef3e3755169f33eb222c4afff6a44ce14b6237ac6dbf92f70293586f5",
+          "provenance": "urls4-retrieval.json",
+          "file": "taxcom_alfa_nov.html",
+          "actualSha256": "628e5d9ef3e3755169f33eb222c4afff6a44ce14b6237ac6dbf92f70293586f5",
+          "hashMatchesRetrieval": true
+        },
+        {
+          "id": "taxcom_promotion_old",
+          "url": "https://taxcom.ru/baza-znaniy/elektronnaya-podpis/novosti/chetvyertaya-elektronnaya-podpis-v-podarok-spetsialnoe-predlozhenie-dlya-biznesa/",
+          "checkedAt": "2026-12-03",
+          "retrievedAt": "2026-12-03T08:57:33.655Z",
+          "status": 200,
+          "finalUrl": "https://taxcom.ru/baza-znaniy/elektronnaya-podpis/novosti/chetvyertaya-elektronnaya-podpis-v-podarok-spetsialnoe-predlozhenie-dlya-biznesa/",
+          "sha256": "412db17fc91f89b3b91c5dbbdbd677ea7164cf947b4d67a2072e8b0196511bb2",
+          "provenance": "urls5-retrieval.json",
+          "file": "taxcom_promotion_old.html",
+          "actualSha256": "412db17fc91f89b3b91c5dbbdbd677ea7164cf947b4d67a2072e8b0196511bb2",
+          "hashMatchesRetrieval": true
+        }
+      ],
+      "meaningForKontur": "Банковский канал связывает привлечение нового клиента с выбором скидки на КЭП или документооборот. Для Контура значима сопоставимость полной стоимости пакета и условия нового счёта; размер привлечённого спроса не раскрыт.",
+      "conditions": {
+        "publishedAt": "2026-11-03",
+        "validThrough": "2026-12-31",
+        "region": "Ограничение не указано; сохранённая страница показана в контексте Свердловской области, это не доказательство региональной исключительности.",
+        "eligibility": "Новый расчётный счёт в Альфа-Банке; одно акционное предложение; скидки не суммировать.",
+        "historicalPromo": "Завершённый комплект 4 КЭП за12750 до30.11 сохраняется в истории, не объявляется действующим."
+      }
+    },
+    {
+      "id": "TAXCOM-NFC-EVENT-20261203",
+      "version": 1,
+      "status": "ready_for_review",
+      "approved": false,
+      "applied": false,
+      "page": "taxcom",
+      "siteLocation": "Конкуренты → Такском → Что меняется у Такскома",
+      "changeType": "author_proposal",
+      "exactChanges": [
+        {
+          "file": "src/data/competitors.js",
+          "path": "taxcom.events",
+          "before": [
+            {
+              "date": "ДЕК 2025",
+              "tags": [
+                "ПАРТНЕРСТВО",
+                "СОГЛАШЕНИЕ"
+              ],
+              "title": "Такском и Минцифры — соглашение по «Госключу»",
+              "summary": "Минцифры и Такском заключили соглашение о развитии применения мобильной электронной подписи «Госключ» в электронном документообороте.",
+              "details": "Соглашение предусматривает методическую и организационно-техническую поддержку интеграции с «Госключом». К сотрудничеству присоединились и другие операторы ЭДО, включая Тензор и Калуга Астрал.",
+              "caveat": "Соглашение заключено в рамках сотрудничества с несколькими операторами ЭДО. Оно не подтверждает запуск новой функции УЦ Такском или эксклюзивную интеграцию.",
+              "whyItMatters": "Сотрудничество может расширить использование мобильного подписания в сервисах ЭДО Такском, но фактическое внедрение новой функции пока не подтверждено.",
+              "sources": [
+                {
+                  "label": "РБК Компании",
+                  "href": "https://companies.rbc.ru/news/uzd3ME7YRU/mintsifryi-i-takskom-dogovorilis-o-sovmestnoj-rabote/"
+                },
+                {
+                  "label": "Такском",
+                  "href": "https://taxcom.ru/baza-znaniy/elektronnyy-dokumentooborot/novosti/gosklyuch-dlya-biznesa-mintsifry-i-takskom-dogovorilis-o-sovmestnoy-rabote/"
+                }
+              ]
+            },
+            {
+              "date": "МАР 2026",
+              "tags": [
+                "НОВЫЙ КАНАЛ"
+              ],
+              "title": "Такском подключился к 1С-ЭПД",
+              "summary": "Пользователи 1С могут оформлять и подписывать электронные перевозочные документы через оператора Такском внутри привычной системы.",
+              "details": "Такском подключился к технологии 1С-ЭПД для оформления, подписания и обмена электронными перевозочными документами. Операции выполняются внутри системы 1С с использованием электронной подписи участников перевозки.",
+              "whyItMatters": "Такском получает дополнительный канал привлечения клиентов ЭПД через 1С, а электронное подписание глубже встраивается в рабочие процессы организаций.",
+              "caveat": "Интеграция в 1С-ЭПД не означает запуск новой услуги по выпуску КЭП. Влияние на объём выпуска сертификатов не подтверждено.",
+              "sources": [
+                {
+                  "label": "Такском",
+                  "href": "https://taxcom.ru/baza-znaniy/perevozochnye-dokumenty/novosti/takskom-predlagaet-biznesu-gotovuyu-infrastrukturu-dlya-raboty-s-epd-v-1s/"
+                },
+                {
+                  "label": "1С",
+                  "href": "https://v8.1c.ru/static/obyazatelnye-elektronnye-perevozochnye-dokumenty-epd-s-01-09-2026/"
+                }
+              ]
+            }
+          ],
+          "after": [
+            {
+              "date": "НОЯ 2026",
+              "eventDate": "2026-11-05",
+              "tags": [
+                "ПАРТНЕРСТВО"
+              ],
+              "title": "Файлер подтвердил совместимость с NFC-токенами",
+              "summary": "Такском и «Актив», производитель носителей Рутокен, подтвердили работу мобильного «Такском-Файлера» с Рутокен ЭЦП 3.0 NFC на Android и iOS.",
+              "details": "По сообщению от 5 ноября компании протестировали подписание документов в мобильном «Такском-Файлере» с носителями Рутокен ЭЦП 3.0, включая NFC. Для бесконтактного сценария документация Такскома требует смартфон с NFC, сертификат с ключом в формате ФКН и приложение «Панель управления Рутокен».",
+              "caveat": "Функция уже описана в профиле Radar. Новость подтверждает совместимость, но не устанавливает дату первого запуска. Дата публикации используется как рабочая дата события. КриптоПро на мобильном устройстве в этом сценарии не требуется.",
+              "whyItMatters": "Подтверждённая совместимость расширяет выбор мобильного подписания в экосистеме Такскома. В сравнении с Контуром значимы конкретное приложение, носитель и требования к ключу; наличие NFC само по себе не означает одинаковый клиентский сценарий.",
+              "sources": [
+                {
+                  "label": "Такском",
+                  "href": "https://taxcom.ru/baza-znaniy/effektivnyy-biznes/novosti/elektronnaya-podpis-bez-privyazki-k-ofisu-takskom-i-aktiv-rasshiryayut-vozmozhnosti-dlya-biznesa/"
+                },
+                {
+                  "label": "Инструкция Такскома",
+                  "href": "https://taxcom.ru/support/etoken/"
+                }
+              ]
+            },
+            {
+              "date": "ДЕК 2025",
+              "tags": [
+                "ПАРТНЕРСТВО",
+                "СОГЛАШЕНИЕ"
+              ],
+              "title": "Такском и Минцифры — соглашение по «Госключу»",
+              "summary": "Минцифры и Такском заключили соглашение о развитии применения мобильной электронной подписи «Госключ» в электронном документообороте.",
+              "details": "Соглашение предусматривает методическую и организационно-техническую поддержку интеграции с «Госключом». К сотрудничеству присоединились и другие операторы ЭДО, включая Тензор и Калуга Астрал.",
+              "caveat": "Соглашение заключено в рамках сотрудничества с несколькими операторами ЭДО. Оно не подтверждает запуск новой функции УЦ Такском или эксклюзивную интеграцию.",
+              "whyItMatters": "Сотрудничество может расширить использование мобильного подписания в сервисах ЭДО Такском, но фактическое внедрение новой функции пока не подтверждено.",
+              "sources": [
+                {
+                  "label": "РБК Компании",
+                  "href": "https://companies.rbc.ru/news/uzd3ME7YRU/mintsifryi-i-takskom-dogovorilis-o-sovmestnoj-rabote/"
+                },
+                {
+                  "label": "Такском",
+                  "href": "https://taxcom.ru/baza-znaniy/elektronnyy-dokumentooborot/novosti/gosklyuch-dlya-biznesa-mintsifry-i-takskom-dogovorilis-o-sovmestnoy-rabote/"
+                }
+              ]
+            },
+            {
+              "date": "МАР 2026",
+              "tags": [
+                "НОВЫЙ КАНАЛ"
+              ],
+              "title": "Такском подключился к 1С-ЭПД",
+              "summary": "Пользователи 1С могут оформлять и подписывать электронные перевозочные документы через оператора Такском внутри привычной системы.",
+              "details": "Такском подключился к технологии 1С-ЭПД для оформления, подписания и обмена электронными перевозочными документами. Операции выполняются внутри системы 1С с использованием электронной подписи участников перевозки.",
+              "whyItMatters": "Такском получает дополнительный канал привлечения клиентов ЭПД через 1С, а электронное подписание глубже встраивается в рабочие процессы организаций.",
+              "caveat": "Интеграция в 1С-ЭПД не означает запуск новой услуги по выпуску КЭП. Влияние на объём выпуска сертификатов не подтверждено.",
+              "sources": [
+                {
+                  "label": "Такском",
+                  "href": "https://taxcom.ru/baza-znaniy/perevozochnye-dokumenty/novosti/takskom-predlagaet-biznesu-gotovuyu-infrastrukturu-dlya-raboty-s-epd-v-1s/"
+                },
+                {
+                  "label": "1С",
+                  "href": "https://v8.1c.ru/static/obyazatelnye-elektronnye-perevozochnye-dokumenty-epd-s-01-09-2026/"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "id": "taxcom_active_nfc",
+          "url": "https://taxcom.ru/baza-znaniy/effektivnyy-biznes/novosti/elektronnaya-podpis-bez-privyazki-k-ofisu-takskom-i-aktiv-rasshiryayut-vozmozhnosti-dlya-biznesa/",
+          "checkedAt": "2026-12-03",
+          "retrievedAt": "2026-12-03T08:55:58.025Z",
+          "status": 200,
+          "finalUrl": "https://taxcom.ru/baza-znaniy/effektivnyy-biznes/novosti/elektronnaya-podpis-bez-privyazki-k-ofisu-takskom-i-aktiv-rasshiryayut-vozmozhnosti-dlya-biznesa/",
+          "sha256": "62cf448c5c07bc6df4ee12e74ed360b1e93b60e9878b60275074fffd861efe3e",
+          "provenance": "urls4-retrieval.json",
+          "file": "taxcom_active_nfc.html",
+          "actualSha256": "62cf448c5c07bc6df4ee12e74ed360b1e93b60e9878b60275074fffd861efe3e",
+          "hashMatchesRetrieval": true
+        },
+        {
+          "id": "taxcom_support_nfc",
+          "url": "https://taxcom.ru/support/etoken/",
+          "checkedAt": "2026-12-03",
+          "retrievedAt": "2026-12-03T08:57:37.809Z",
+          "status": 200,
+          "finalUrl": "https://taxcom.ru/support/etoken/",
+          "sha256": "b581d74b00dfef09307b9f61d4e7ba213451805f35d77582d6ae2a646dc3431f",
+          "provenance": "urls5-retrieval.json",
+          "file": "taxcom_support_nfc.html",
+          "actualSha256": "b581d74b00dfef09307b9f61d4e7ba213451805f35d77582d6ae2a646dc3431f",
+          "hashMatchesRetrieval": true
+        }
+      ],
+      "meaningForKontur": "Добавление подтверждения партнёрской совместимости в события без дублирования уже заполненной функциональности.",
+      "conditions": {
+        "eventDateBasis": "Рабочая дата публикации05.11; первое внедрение неизвестно.",
+        "scope": "Не переносить фразу новости об обязательности всех ЭПД с01.09 как самостоятельный нормативный факт."
+      }
+    },
+    {
+      "id": "ASTRAL-NFC-FUNCTIONALITY-20261203",
+      "version": 1,
+      "status": "ready_for_review",
+      "approved": false,
+      "applied": false,
+      "page": "astral",
+      "siteLocation": "Конкуренты → Калуга Астрал → Что умеет продукт и корпоративный контур → Мобильная ЭП",
+      "changeType": "author_proposal",
+      "exactChanges": [
+        {
+          "file": "src/data/competitors.js",
+          "path": "astral.functionalityV2.user.mobileSignature",
+          "before": {
+            "status": "unconfirmed",
+            "description": "Мобильная КЭП собственного УЦ без токена и конкретная NFC-интеграция не подтверждены. Продажа NFC-носителя не доказывает интеграцию приложения. Астрал отдельно описывает мобильную УНЭП, которую нельзя смешивать с КЭП.",
+            "sources": [
+              {
+                "href": "https://astral.ru/products/rutoken-etsp-3-0/",
+                "label": "Официальная документация ↗"
+              },
+              {
+                "href": "https://platform.astral.ru/news",
+                "label": "Официальная документация ↗"
+              }
+            ],
+            "comparisonNote": "Мобильная КЭП собственного УЦ без токена и конкретная NFC-интеграция не подтверждены. Продажа NFC-носителя не доказывает интеграцию приложения. Астрал отдельно описывает мобильную УНЭП, которую нельзя смешивать с КЭП.",
+            "checkedAt": "2026-11-02"
+          },
+          "after": {
+            "status": "conditional",
+            "description": "Подписывайте КЭП с токена в мобильных приложениях Доки и 1С-ЭПД. Для Доки описаны NFC и USB/OTG; сертификату физлица для подписания от имени организации нужна МЧД в профиле сотрудника.",
+            "sources": [
+              {
+                "href": "https://astral.ru/products/astral-et/",
+                "label": "Официальная документация ↗"
+              },
+              {
+                "href": "https://astral.ru/products/doki/epd/mobilnoe-prilozhenie-voditelya/",
+                "label": "Официальная документация ↗"
+              },
+              {
+                "href": "https://astral.ru/help/doki/rabota-s-epd/mobilnoe-prilozhenie-dlya-voditelya/podpisanie-dokumentov-v-mobilnom-prilozhenii/dobavlenie-sertifikata-s-tokena-v-prilozhenie/",
+                "label": "Официальная документация ↗"
+              },
+              {
+                "href": "https://astral.ru/help/doki/rabota-s-epd/mobilnoe-prilozhenie-dlya-voditelya/podpisanie-dokumentov-v-mobilnom-prilozhenii/podpisanie-dokumenta-sertifikatom-s-tokena/",
+                "label": "Официальная документация ↗"
+              },
+              {
+                "href": "https://astral.ru/products/1c-epd/",
+                "label": "Официальная документация ↗"
+              }
+            ],
+            "comparisonNote": "Подписывайте КЭП с токена в мобильных приложениях Доки и 1С-ЭПД. Для Доки описаны NFC и USB/OTG; сертификату физлица для подписания от имени организации нужна МЧД в профиле сотрудника.",
+            "checkedAt": "2026-12-03",
+            "solutionName": "Доки · 1С-ЭПД"
+          }
+        },
+        {
+          "file": "src/data/competitors.js",
+          "path": "astral.functionalityV2.user.nfc",
+          "before": {
+            "description": "Носитель продаётся; приложение и сценарий мобильного подписания КЭП Астрала не установлены.",
+            "comparisonNote": "Носитель продаётся; приложение и сценарий мобильного подписания КЭП Астрала не установлены.",
+            "checkedAt": "2026-11-02",
+            "sources": [
+              {
+                "href": "https://astral.ru/products/rutoken-etsp-3-0/",
+                "label": "Официальная документация ↗"
+              }
+            ],
+            "status": "unconfirmed",
+            "solutionName": "Рутокен ЭЦП 3.0 NFC"
+          },
+          "after": {
+            "description": "В ЭПД Доки документ подписывается сертификатом с NFC-токена или смарт-карты; поддерживается и USB/OTG. Документация рекомендует Рутокен, кроме TLS; исчерпывающая матрица совместимости моделей не приведена.",
+            "comparisonNote": "В ЭПД Доки документ подписывается сертификатом с NFC-токена или смарт-карты; поддерживается и USB/OTG. Документация рекомендует Рутокен, кроме TLS; исчерпывающая матрица совместимости моделей не приведена.",
+            "checkedAt": "2026-12-03",
+            "sources": [
+              {
+                "href": "https://astral.ru/products/astral-et/",
+                "label": "Официальная документация ↗"
+              },
+              {
+                "href": "https://astral.ru/products/doki/epd/mobilnoe-prilozhenie-voditelya/",
+                "label": "Официальная документация ↗"
+              },
+              {
+                "href": "https://astral.ru/help/doki/rabota-s-epd/mobilnoe-prilozhenie-dlya-voditelya/podpisanie-dokumentov-v-mobilnom-prilozhenii/dobavlenie-sertifikata-s-tokena-v-prilozhenie/",
+                "label": "Официальная документация ↗"
+              },
+              {
+                "href": "https://astral.ru/help/doki/rabota-s-epd/mobilnoe-prilozhenie-dlya-voditelya/podpisanie-dokumentov-v-mobilnom-prilozhenii/podpisanie-dokumenta-sertifikatom-s-tokena/",
+                "label": "Официальная документация ↗"
+              },
+              {
+                "href": "https://astral.ru/products/1c-epd/",
+                "label": "Официальная документация ↗"
+              }
+            ],
+            "status": "conditional",
+            "solutionName": "ЭПД Доки · NFC-токен"
+          }
+        },
+        {
+          "file": "src/data/competitors.js",
+          "path": "astral.functionalityV2.user.mobileWithoutToken",
+          "before": {
+            "description": "КЭП без токена не установлена; мобильная УНЭП — отдельный сценарий.",
+            "comparisonNote": "КЭП без токена не установлена; мобильная УНЭП — отдельный сценарий.",
+            "checkedAt": "2026-11-02",
+            "sources": [
+              {
+                "href": "https://platform.astral.ru/news",
+                "label": "Официальная документация ↗"
+              }
+            ],
+            "status": "unconfirmed",
+            "solutionName": ""
+          },
+          "after": {
+            "description": "Доки поддерживает отправку документов на подписание в Госключ и «Моя подпись» ФНС. Мобильная КЭП с ключом на смартфоне, выпущенная самим УЦ «Калуга Астрал», отдельно не подтверждена.",
+            "comparisonNote": "В Доки есть отправка на Госключ и «Моя подпись» ФНС; мобильная КЭП собственного УЦ без токена отдельно не подтверждена.",
+            "checkedAt": "2026-12-03",
+            "sources": [
+              {
+                "href": "https://astral.ru/products/doki/epd/mobilnoe-prilozhenie-voditelya/",
+                "label": "Способы подписания в Доки ↗"
+              }
+            ],
+            "status": "unconfirmed",
+            "solutionName": ""
+          }
+        }
+      ],
+      "sources": [
+        {
+          "id": "astral_signature",
+          "url": "https://astral.ru/products/astral-et/",
+          "checkedAt": "2026-12-03",
+          "retrievedAt": "2026-12-03T08:52:51.632Z",
+          "status": 200,
+          "finalUrl": "https://astral.ru/products/astral-et/",
+          "sha256": "4b2c718d256898a89505e0a2432d2e4f2d7eac96fe45f219821fe71a7420f16a",
+          "provenance": "browser-retrieval.json",
+          "file": "astral_signature.html",
+          "actualSha256": "4b2c718d256898a89505e0a2432d2e4f2d7eac96fe45f219821fe71a7420f16a",
+          "hashMatchesRetrieval": true
+        },
+        {
+          "id": "astral_dokimobile_actual",
+          "url": "https://astral.ru/products/doki/epd/mobilnoe-prilozhenie-voditelya/",
+          "checkedAt": "2026-12-03",
+          "retrievedAt": "2026-12-03T08:57:26.965Z",
+          "status": 200,
+          "finalUrl": "https://astral.ru/products/doki/epd/mobilnoe-prilozhenie-voditelya/",
+          "sha256": "4b0e4590560b15c9450c42a4ab14ca41b09f2e80cd28dee1a151c371c5666bb1",
+          "provenance": "urls5-retrieval.json",
+          "file": "astral_dokimobile_actual.html",
+          "actualSha256": "4b0e4590560b15c9450c42a4ab14ca41b09f2e80cd28dee1a151c371c5666bb1",
+          "hashMatchesRetrieval": true
+        },
+        {
+          "id": "astral_doki_help_resume",
+          "url": "https://astral.ru/help/doki/rabota-s-epd/mobilnoe-prilozhenie-dlya-voditelya/",
+          "documentDate": "2026-09-15",
+          "locator": "основной текст статьи, до содержания разделов",
+          "finding": "Документация рекомендует токены Рутокен кроме TLS; при USB/OTG дополнительное ПО на смартфон не требуется.",
+          "checkedAt": "2026-12-03",
+          "provenance": "Новая проверка через web.run в этом проходе. Это извлечение из официальной страницы, не сохранённый HTML. Дата обхода не означает дату запуска функции.",
+          "fetchStatus": "readable"
+        },
+        {
+          "id": "astral_doki_add_resume",
+          "url": "https://astral.ru/help/doki/rabota-s-epd/mobilnoe-prilozhenie-dlya-voditelya/podpisanie-dokumentov-v-mobilnom-prilozhenii/dobavlenie-sertifikata-s-tokena-v-prilozhenie/",
+          "documentDate": "2026-09-25",
+          "locator": "основной текст статьи до комментариев и глобальной навигации",
+          "finding": "Поддерживаются сертификаты на NFC-токене или смарт-карте, а также USB/OTG; сертификат добавляется в профиль. Для сертификата физлица нужна МЧД.",
+          "checkedAt": "2026-12-03",
+          "provenance": "Новая проверка через web.run в этом проходе. Это извлечение из официальной страницы, не сохранённый HTML. Дата обхода не означает дату запуска функции.",
+          "fetchStatus": "readable"
+        },
+        {
+          "id": "astral_doki_sign_resume",
+          "url": "https://astral.ru/help/doki/rabota-s-epd/mobilnoe-prilozhenie-dlya-voditelya/podpisanie-dokumentov-v-mobilnom-prilozhenii/podpisanie-dokumenta-sertifikatom-s-tokena/",
+          "documentDate": "2026-09-25",
+          "locator": "основной текст статьи, шаги подписания XML",
+          "finding": "Есть самостоятельная инструкция подписания документа с токеном в ЭПД Доки через NFC или USB/OTG. Для физлица требуется МЧД в профиле.",
+          "checkedAt": "2026-12-03",
+          "provenance": "Новая проверка через web.run в этом проходе. Это извлечение из официальной страницы, не сохранённый HTML. Дата обхода не означает дату запуска функции.",
+          "fetchStatus": "readable"
+        },
+        {
+          "id": "astral_1cepd_resume",
+          "url": "https://astral.ru/products/1c-epd/",
+          "documentDate": null,
+          "locator": "Мобильное приложение / Для водителей, медиков и диспетчеров",
+          "finding": "Официальный лендинг называет мобильные приложения Android/iOS и подписание с Рутокен через NFC. Это не матрица совместимости конкретного SKU.",
+          "checkedAt": "2026-12-03",
+          "provenance": "Новая проверка через web.run в этом проходе. Это извлечение из официальной страницы, не сохранённый HTML. Дата обхода не означает дату запуска функции.",
+          "fetchStatus": "readable"
+        }
+      ],
+      "meaningForKontur": "У Астрала подтверждён конкретный мобильный сценарий КЭП с токеном. Для сравнения с Контуром статус «не подтверждено» уже не передаёт доступную функциональность; собственный УЦ отделён от сторонних приложений подписи.",
+      "conditions": {
+        "eventDate": null,
+        "observationDate": "2026-12-03",
+        "documentationDate": "2026-09-25",
+        "token": "Для Доки подтверждены NFC-токен/смарт-карта и USB/OTG; рекомендованы Рутокен кромеTLS. Конкретный продаваемый SKU3100 NFC не объявлять единственно совместимым.",
+        "price": "Цена токена и тарифа КЭП не является ценой мобильного приложения; носитель и сертификат приобретаются по выбранному предложению.",
+        "comparisonFollowup": "При согласовании синхронизировать подписи в сравнении; не считать встроенный Госключ КЭП, выпущенной УЦ Астрала."
+      }
+    },
+    {
+      "id": "ASTRAL-CSP-PERPETUAL-20261203",
+      "version": 1,
+      "status": "ready_for_review",
+      "approved": false,
+      "applied": false,
+      "page": "astral",
+      "siteLocation": "Конкуренты → Калуга Астрал → Что продает и как упаковывает → СКЗИ и носители",
+      "changeType": "author_proposal",
+      "exactChanges": [
+        {
+          "file": "src/data/competitors.js",
+          "path": "astral.productsV2.addons.6.price",
+          "before": "4 700 ₽",
+          "after": "4 500 ₽"
+        }
+      ],
+      "sources": [
+        {
+          "id": "astral_csp",
+          "url": "https://astral.ru/products/cryptopro/",
+          "checkedAt": "2026-12-03",
+          "retrievedAt": "2026-12-03T08:53:06.810Z",
+          "status": 200,
+          "finalUrl": "https://astral.ru/products/cryptopro/",
+          "sha256": "dbf4613e415f0e11b41bc5cbe6e1af0fc4a36fea0d1a1f9cb602fd56f2e2dc24",
+          "provenance": "browser-retrieval.json",
+          "file": "astral_csp.html",
+          "actualSha256": "dbf4613e415f0e11b41bc5cbe6e1af0fc4a36fea0d1a1f9cb602fd56f2e2dc24",
+          "hashMatchesRetrieval": true
+        }
+      ],
+      "meaningForKontur": "Сопоставимая бессрочная лицензия на одно рабочее место опубликована по другой цене. Это исправление текущего факта, а не утверждение о ноябрьском снижении.",
+      "conditions": {
+        "tariff": "КриптоПро CSP5.0, отдельная бессрочная лицензия",
+        "composition": "Одно рабочее место, любое количество сертификатов",
+        "region": "В тарифном блоке не указан; сохранённая страница геолокализована на Каменск-Уральский. На всю РФ без оговорки не распространять.",
+        "term": "бессрочно",
+        "priceChangeDate": null,
+        "checkedAt": "2026-12-03"
+      }
+    },
+    {
+      "id": "ASTRAL-MCHD-BUNDLE-PROMO-20261203",
+      "version": 1,
+      "status": "ready_for_review",
+      "approved": false,
+      "applied": false,
+      "page": "astral",
+      "siteLocation": "Конкуренты → Калуга Астрал → Что продает и как упаковывает → Акции и специальные предложения",
+      "changeType": "author_proposal",
+      "exactChanges": [
+        {
+          "file": "src/data/competitors.js",
+          "path": "astral.productsV2.promotionsEmptyNote",
+          "before": "На дату среза публичные акции и специальные предложения по КЭП на официальных ресурсах Астрала не найдены.",
+          "after": null
+        },
+        {
+          "file": "src/data/competitors.js",
+          "path": "astral.productsV2.promotions",
+          "before": null,
+          "after": [
+            {
+              "label": "СПЕЦПРЕДЛОЖЕНИЕ",
+              "title": "Астрал Отчет 5.0 + Астрал Доверенность",
+              "value": "5 МЧД за 1 000 ₽",
+              "description": "Новым и действующим клиентам «Астрал Отчет 5.0» доступно подключение «Астрал Доверенности» с пятью МЧД за 1 000 ₽ через регионального представителя.",
+              "note": "Нужна оплаченная лицензия «Астрал Отчет 5.0» и заявка на подключение «Астрал Доверенности». Стоимость отчётности в 1 000 ₽ не включена. Акция указана как бессрочная; срок использования пяти МЧД в условиях не раскрыт.",
+              "valueInfo": {
+                "before": "В промо указаны старые 3 600 ₽ при отсутствии продукта отчётности; текущий базовый тариф МЧД опубликован за 4 000 ₽. Тариф вне акции по старой оговорке не пересчитывается. ",
+                "linkText": "Условия акции",
+                "source": {
+                  "href": "https://astral.ru/discount/common/51952/"
+                },
+                "after": "."
+              },
+              "source": {
+                "href": "https://astral.ru/discount/common/51952/"
+              },
+              "checkedAt": "2026-12-03"
+            }
+          ]
+        },
+        {
+          "file": "src/data/competitors.js",
+          "path": "astral.productsV2.promotionsCheck",
+          "before": null,
+          "after": {
+            "checkedAt": "2026-12-03",
+            "source": "https://astral.ru/discount/common/51952/",
+            "status": "active",
+            "validThrough": null
+          }
+        }
+      ],
+      "sources": [
+        {
+          "id": "astral_discount",
+          "url": "https://astral.ru/discount/",
+          "checkedAt": "2026-12-03",
+          "retrievedAt": "2026-12-03T08:55:02.976Z",
+          "status": 200,
+          "finalUrl": "https://astral.ru/discount/",
+          "sha256": "9406bbbc4e7b9d0b65474d619a3d87f5a99b2f1619f2c52c1f9968cdf921658e",
+          "provenance": "urls3-retrieval.json",
+          "file": "astral_discount.html",
+          "actualSha256": "9406bbbc4e7b9d0b65474d619a3d87f5a99b2f1619f2c52c1f9968cdf921658e",
+          "hashMatchesRetrieval": true
+        },
+        {
+          "id": "astral_bundlepromo",
+          "url": "https://astral.ru/discount/common/51952/",
+          "checkedAt": "2026-12-03",
+          "retrievedAt": "2026-12-03T08:56:04.660Z",
+          "status": 200,
+          "finalUrl": "https://astral.ru/discount/common/51952/",
+          "sha256": "a2aacf3ae911e6ddf4238c5753e57190d806e089209f39d22bf819e10bda9016",
+          "provenance": "urls4-retrieval.json",
+          "file": "astral_bundlepromo.html",
+          "actualSha256": "a2aacf3ae911e6ddf4238c5753e57190d806e089209f39d22bf819e10bda9016",
+          "hashMatchesRetrieval": true
+        },
+        {
+          "id": "astral_promo_mchd",
+          "url": "https://astral.ru/discount/astral-doverennost/",
+          "checkedAt": "2026-12-03",
+          "retrievedAt": "2026-12-03T08:56:08.134Z",
+          "status": 200,
+          "finalUrl": "https://astral.ru/discount/astral-doverennost/",
+          "sha256": "4db61cb1e805e0e80f6ae7ad513b08df46923d549b563a973d7bac33414791a5",
+          "provenance": "urls4-retrieval.json",
+          "file": "astral_promo_mchd.html",
+          "actualSha256": "4db61cb1e805e0e80f6ae7ad513b08df46923d549b563a973d7bac33414791a5",
+          "hashMatchesRetrieval": true
+        },
+        {
+          "id": "astral_promo_mchd2",
+          "url": "https://astral.ru/discount/mchd/",
+          "checkedAt": "2026-12-03",
+          "retrievedAt": "2026-12-03T08:56:10.745Z",
+          "status": 200,
+          "finalUrl": "https://astral.ru/discount/mchd/",
+          "sha256": "bc739fa237620f916e4184e2974b9550e55c67c50a8a33b864e70d742c0f6820",
+          "provenance": "urls4-retrieval.json",
+          "file": "astral_promo_mchd2.html",
+          "actualSha256": "bc739fa237620f916e4184e2974b9550e55c67c50a8a33b864e70d742c0f6820",
+          "hashMatchesRetrieval": true
+        },
+        {
+          "id": "astral_mchd",
+          "url": "https://astral.ru/products/astral-doverennost/",
+          "checkedAt": "2026-12-03",
+          "retrievedAt": "2026-12-03T08:52:58.428Z",
+          "status": 200,
+          "finalUrl": "https://astral.ru/products/astral-doverennost/",
+          "sha256": "5bcfd3c4c8d9c0a257942e3d0caeee8a4c58df249f95e6119ab82c0f1c555a79",
+          "provenance": "browser-retrieval.json",
+          "file": "astral_mchd.html",
+          "actualSha256": "5bcfd3c4c8d9c0a257942e3d0caeee8a4c58df249f95e6119ab82c0f1c555a79",
+          "hashMatchesRetrieval": true
+        }
+      ],
+      "meaningForKontur": "Связка МЧД с платной отчётностью даёт иной входной тариф, чем самостоятельный сервис. Для Контура существенны обязательная лицензия отчётности и объём пяти МЧД.",
+      "conditions": {
+        "price": "1000 ₽ относится к подключению МЧД для клиента отчётности; цена всей отчётности не раскрыта.",
+        "eligibility": "Новый или действующий клиент Астрал Отчет5.0; оплата лицензии отчётности и заявка.",
+        "term": "В общем каталоге и разделе astral-doverennost — бессрочно; срок пяти МЧД не раскрыт.",
+        "region": "Подключение через представителя своего региона; цена не объявляется московской или единой федеральной без оговорки.",
+        "sourceConflict": "/discount/mchd/ говорит об отсутствии активных акций, но /discount/ и /discount/astral-doverennost/ ведут к действующему подробному предложению51952; явное расхождение сохранить.",
+        "eventDate": null
+      }
+    },
+    {
+      "id": "TAXCOM-ZHUKOV-ROLE-20261203",
+      "version": 1,
+      "status": "ready_for_review",
+      "approved": false,
+      "applied": false,
+      "page": "taxcom",
+      "siteLocation": "Конкуренты → Такском → Публичные эксперты и клиентская репутация → Публичные представители",
+      "changeType": "author_proposal",
+      "exactChanges": [
+        {
+          "file": "src/data/competitors.js",
+          "path": "taxcom.presenceV2.publicExperts.0.position",
+          "before": "Руководитель службы проектных и интеграционных решений · внедрение ЭПД, электронных путевых листов и мобильного подписания.",
+          "after": "Руководитель отдела внедрения продуктов Такском · ЭПД и мобильное подписание документов."
+        },
+        {
+          "file": "src/data/competitors.js",
+          "path": "taxcom.presenceV2.publicExperts.0.source",
+          "before": {
+            "href": "https://taxcom.ru/baza-znaniy/perevozochnye-dokumenty/novosti/ekspert-takskom-predstavil-praktiku-vnedreniya-elektronnykh-perevozochnykh-dokumentov-na-vebinare-mi/"
+          },
+          "after": {
+            "href": "https://taxcom.ru/baza-znaniy/effektivnyy-biznes/novosti/elektronnaya-podpis-bez-privyazki-k-ofisu-takskom-i-aktiv-rasshiryayut-vozmozhnosti-dlya-biznesa/"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "id": "taxcom_active_nfc",
+          "url": "https://taxcom.ru/baza-znaniy/effektivnyy-biznes/novosti/elektronnaya-podpis-bez-privyazki-k-ofisu-takskom-i-aktiv-rasshiryayut-vozmozhnosti-dlya-biznesa/",
+          "checkedAt": "2026-12-03",
+          "retrievedAt": "2026-12-03T08:55:58.025Z",
+          "status": 200,
+          "finalUrl": "https://taxcom.ru/baza-znaniy/effektivnyy-biznes/novosti/elektronnaya-podpis-bez-privyazki-k-ofisu-takskom-i-aktiv-rasshiryayut-vozmozhnosti-dlya-biznesa/",
+          "sha256": "62cf448c5c07bc6df4ee12e74ed360b1e93b60e9878b60275074fffd861efe3e",
+          "provenance": "urls4-retrieval.json",
+          "file": "taxcom_active_nfc.html",
+          "actualSha256": "62cf448c5c07bc6df4ee12e74ed360b1e93b60e9878b60275074fffd861efe3e",
+          "hashMatchesRetrieval": true
+        },
+        {
+          "id": "taxcom_epd_webinar_resume",
+          "url": "https://taxcom.ru/baza-znaniy/perevozochnye-dokumenty/novosti/takskom-i-mintsifry-rf-rasskazhut-o-rabote-s-epd-i-podpisanii-cherez-gosklyuch/",
+          "documentDate": "2026-11-26",
+          "locator": "основной текст новости",
+          "finding": "Анонс бесплатного совместного вебинара Такскома и Минцифры на 07.12.2026, 11:00–12:30; нужна регистрация. Спикер Сергей Жуков назван руководителем отдела внедрения продуктов. На 03.12 это будущее мероприятие.",
+          "checkedAt": "2026-12-03",
+          "provenance": "Новая проверка через web.run в этом проходе. Это извлечение из официальной страницы, не сохранённый HTML. Дата обхода не означает дату запуска функции.",
+          "fetchStatus": "readable"
+        }
+      ],
+      "meaningForKontur": "Актуальное название должности подтверждено двумя официальными ноябрьскими материалами; дата смены должности неизвестна.",
+      "conditions": {
+        "observedAt": "2026-12-03",
+        "roleChangeDate": null
+      }
+    },
+    {
+      "id": "TAXCOM-PROFESSIONAL-PRESENCE-20261203",
+      "version": 1,
+      "status": "ready_for_review",
+      "approved": false,
+      "applied": false,
+      "page": "taxcom",
+      "siteLocation": "Конкуренты → Такском → Публичные эксперты и клиентская репутация → Профессиональное присутствие",
+      "changeType": "author_proposal",
+      "exactChanges": [
+        {
+          "file": "src/data/competitors.js",
+          "path": "taxcom.presenceV2.events",
+          "before": [
+            {
+              "date": "22–23 сен 2026",
+              "eventDate": "2026-09-22",
+              "status": "СПИКЕР",
+              "title": "«ТрансЛогистика Санкт-Петербург»",
+              "description": "Представил кейсы сквозного обмена ЭПД между участниками перевозки, включая распределение ролей, подписание документов и интеграцию систем.",
+              "source": {
+                "label": "Такском — «ТрансЛогистика Санкт-Петербург»",
+                "href": "https://taxcom.ru/baza-znaniy/perevozochnye-dokumenty/novosti/takskom-podelilsya-keysami-perekhoda-na-epd-na-translogistike-sanktpeterburg/"
+              }
+            },
+            {
+              "date": "15 июл 2026",
+              "eventDate": "2026-07-15",
+              "status": "СПИКЕР",
+              "title": "«Вебинар Минцифры о „Госключе“ и ЭПД»",
+              "description": "Представил опыт внедрения электронных путевых листов и применения «Госключа» для подписания перевозочных документов с мобильных устройств.",
+              "source": {
+                "label": "Такском — вебинар Минцифры",
+                "href": "https://taxcom.ru/baza-znaniy/perevozochnye-dokumenty/novosti/ekspert-takskom-predstavil-praktiku-vnedreniya-elektronnykh-perevozochnykh-dokumentov-na-vebinare-mi/"
+              }
+            },
+            {
+              "date": "25 июн 2026",
+              "eventDate": "2026-06-25",
+              "status": "СПИКЕР",
+              "title": "«Заседание ТПП Ростовской области по ЭПД»",
+              "description": "Представил рекомендации по внедрению ЭПД, подготовке к новым требованиям и организации подписания транспортных документов.",
+              "source": {
+                "label": "Такском — заседание ТПП Ростовской области",
+                "href": "https://taxcom.ru/baza-znaniy/perevozochnye-dokumenty/novosti/takskom-rasskazal-o-gotovnosti-biznesa-k-perekhodu-na-epd-na-zasedanii-tpp-rostovskoy-oblasti/"
+              },
+              "additionalSources": [
+                {
+                  "label": "ТПП Ростовской области",
+                  "href": "https://rostov.tpprf.ru/ru/news/610469/"
+                }
+              ]
+            }
+          ],
+          "after": [
+            {
+              "date": "7 дек 2026",
+              "eventDate": "2026-12-07",
+              "status": "В ПРОГРАММЕ",
+              "title": "Вебинар Такскома и Минцифры по ЭПД и Госключу",
+              "description": "Запланированы выступления Сергея Жукова и Ивана Самородова о переходе на ЭПД и демонстрация подписания через Госключ в сервисах Такскома.",
+              "source": {
+                "label": "Такском — анонс вебинара",
+                "href": "https://taxcom.ru/baza-znaniy/perevozochnye-dokumenty/novosti/takskom-i-mintsifry-rf-rasskazhut-o-rabote-s-epd-i-podpisanii-cherez-gosklyuch/"
+              }
+            },
+            {
+              "date": "27–29 окт 2026",
+              "eventDate": "2026-10-27",
+              "status": "СПИКЕР",
+              "title": "Translogistica Ural 2026",
+              "description": "Ольга Шешукова выступила на сессии по ЭДО в логистике; компания показала Файлер, 1С-ЭПД и Такском-Транспорт для подписания и обмена перевозочными документами.",
+              "source": {
+                "label": "Такском — итоги Translogistica Ural",
+                "href": "https://taxcom.ru/baza-znaniy/perevozochnye-dokumenty/novosti/takskom-podelilsya-resheniyami-dlya-tsifrovizatsii-perevozok-na-translogistica-ural-2026/"
+              }
+            },
+            {
+              "date": "22–23 сен 2026",
+              "eventDate": "2026-09-22",
+              "status": "СПИКЕР",
+              "title": "«ТрансЛогистика Санкт-Петербург»",
+              "description": "Представил кейсы сквозного обмена ЭПД между участниками перевозки, включая распределение ролей, подписание документов и интеграцию систем.",
+              "source": {
+                "label": "Такском — «ТрансЛогистика Санкт-Петербург»",
+                "href": "https://taxcom.ru/baza-znaniy/perevozochnye-dokumenty/novosti/takskom-podelilsya-keysami-perekhoda-na-epd-na-translogistike-sanktpeterburg/"
+              }
+            },
+            {
+              "date": "15 июл 2026",
+              "eventDate": "2026-07-15",
+              "status": "СПИКЕР",
+              "title": "«Вебинар Минцифры о „Госключе“ и ЭПД»",
+              "description": "Представил опыт внедрения электронных путевых листов и применения «Госключа» для подписания перевозочных документов с мобильных устройств.",
+              "source": {
+                "label": "Такском — вебинар Минцифры",
+                "href": "https://taxcom.ru/baza-znaniy/perevozochnye-dokumenty/novosti/ekspert-takskom-predstavil-praktiku-vnedreniya-elektronnykh-perevozochnykh-dokumentov-na-vebinare-mi/"
+              }
+            }
+          ]
+        },
+        {
+          "file": "src/data/competitors.js",
+          "path": "taxcom.presenceV2.asOf",
+          "before": "2026-10-13",
+          "after": "2026-12-03"
+        }
+      ],
+      "sources": [
+        {
+          "id": "taxcom_epd_webinar_resume",
+          "url": "https://taxcom.ru/baza-znaniy/perevozochnye-dokumenty/novosti/takskom-i-mintsifry-rf-rasskazhut-o-rabote-s-epd-i-podpisanii-cherez-gosklyuch/",
+          "documentDate": "2026-11-26",
+          "locator": "основной текст новости",
+          "finding": "Анонс бесплатного совместного вебинара Такскома и Минцифры на 07.12.2026, 11:00–12:30; нужна регистрация. Спикер Сергей Жуков назван руководителем отдела внедрения продуктов. На 03.12 это будущее мероприятие.",
+          "checkedAt": "2026-12-03",
+          "provenance": "Новая проверка через web.run в этом проходе. Это извлечение из официальной страницы, не сохранённый HTML. Дата обхода не означает дату запуска функции.",
+          "fetchStatus": "readable"
+        },
+        {
+          "id": "taxcom_ural_resume",
+          "url": "https://taxcom.ru/baza-znaniy/perevozochnye-dokumenty/novosti/takskom-podelilsya-resheniyami-dlya-tsifrovizatsii-perevozok-na-translogistica-ural-2026/",
+          "documentDate": "2026-11-03",
+          "locator": "основной текст новости",
+          "finding": "Отчёт о мероприятии 27–29.10.2026 в Екатеринбурге. Ольга Шешукова выступила на сессии по ЭДО в логистике; представлены Файлер, 1С-ЭПД, Такском-Транспорт.",
+          "checkedAt": "2026-12-03",
+          "provenance": "Новая проверка через web.run в этом проходе. Это извлечение из официальной страницы, не сохранённый HTML. Дата обхода не означает дату запуска функции.",
+          "fetchStatus": "readable"
+        }
+      ],
+      "meaningForKontur": "Более свежие профильные выступления объясняют присутствие Такскома в транспортном ЭДО и мобильном подписании. Участие 07.12 остаётся будущим.",
+      "conditions": {
+        "selection": "4 мероприятия: будущий вебинар07.12, Ural27–29.10, ТрансЛогистика22–23.09, Минцифры15.07; июньский ТПП исключается из текущей подборки как менее свежий при лимите4, история остаётся.",
+        "notSelected": "CNews13.11 — общее участие без содержательного доклада по подписи; Тольятти25.11 — консультационный стенд по отчётности; форум03.12 — есть только анонс, не подтверждать состоявшееся выступление."
+      }
+    }
+  ],
+  "implementationFollowup": "После согласования конкретной редакции дополнить источники profiles.methodologyV2.sources, синхронизировать сравнение и asOf содержательно изменённых профилей. Сохранить E/F и прежние версии. Проверить сборку и публикацию в рамках основного задания."
+}

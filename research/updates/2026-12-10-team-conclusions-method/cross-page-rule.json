@@ -1,0 +1,14 @@
+{
+  "date": "2026-12-10",
+  "instruction": "Сопоставлять выводы для команды Market, страницы Контура и конкурентов: они могут дополнять и расширять друг друга, но не противоречить.",
+  "methodologyUpdated": ["docs/MARKET_PAGE_METHOD.md §5.8", "docs/COMPETITOR_PAGE_METHOD.md — Масштаб и динамика"],
+  "review": {
+    "kontur": "Уже содержит сравнение с Тензором +28,1% и АйТи Мониторингом +22,2%; Market card 1 mentions only Tensor. Incomplete comparison; proposal pending approval.",
+    "tenzor": "Growth +28,1%, ahead of Kontur +20,6% and commercial segment +11,4%; consistent.",
+    "osnovanie": "No current October volume; no unsupported current share; consistent with ranking.",
+    "taxcomAstral": "No comparable issuance dynamics conclusions to reconcile in this block.",
+    "cardThree": "Market conditions: bank issuance channel supported by ranking; conditional consequence retained; unchanged.",
+    "cardFour": "Client scenario: commercial EDO with Goskey; scope limitations and announced versus available features retained; unchanged."
+  },
+  "published": false
+}

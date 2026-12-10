@@ -1,0 +1,21 @@
+{
+  "taxcom_centr": "https://taxcom.ru/centr/",
+  "taxcom_price77": "https://taxcom.ru/upload/price/price_77.pdf",
+  "taxcom_priceall": "https://taxcom.ru/upload/price/price_all.pdf",
+  "taxcom_news": "https://taxcom.ru/baza-znaniy/elektronnaya-podpis/novosti/",
+  "taxcom_epdnews": "https://taxcom.ru/baza-znaniy/perevozochnye-dokumenty/novosti/",
+  "taxcom_promo": "https://taxcom.ru/about/promo/",
+  "taxcom_licenses": "https://taxcom.ru/about/lic/",
+  "taxcom_partners": "https://taxcom.ru/about/partners/",
+  "astral_signature": "https://astral.ru/products/astral-et/",
+  "astral_fns": "https://astral.ru/products/kep-v-fns/",
+  "astral_mchd": "https://astral.ru/products/astral-doverennost/",
+  "astral_kcr": "https://astral.ru/products/kcr/",
+  "astral_tokens": "https://astral.ru/products/rutoken-etsp-3-0/",
+  "astral_csp": "https://astral.ru/products/cryptopro/",
+  "astral_1cetp": "https://astral.ru/products/1c-etp/",
+  "astral_journal": "https://astral.ru/aj/",
+  "astral_platformnews": "https://platform.astral.ru/news",
+  "astral_api": "https://platform.astral.ru/service/signingDocuments",
+  "astral_api_mchd": "https://platform.astral.ru/service/dov"
+}

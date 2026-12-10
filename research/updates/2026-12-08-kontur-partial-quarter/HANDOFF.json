@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-08",
+  "status": "partial_quarter_applied_local_only",
+  "authorization": "User requested visible months for incomplete quarter, compared year over year",
+  "file": "УЦ Контур — обновление октябрь 2026.html",
+  "legacyFile": "УЦ Контур — просмотр.html",
+  "rule": "Full quarters retain quarterly labels. Latest incomplete quarter displays summed available months with explicit short month range. YoY matches exactly the same months of the previous year, never the full prior quarter. No future month or extrapolation.",
+  "currentGroup": {
+    "label": "IV кв. · окт–ноя 2026",
+    "current": {
+      "individuals": 166994,
+      "fns": 31499
+    },
+    "previous": {
+      "individuals": 143294,
+      "fns": 32385
+    }
+  },
+  "export": "По кварталам has explicit Период column, Q4 = Октябрь–ноябрь 2026. Other export modes remain coherent.",
+  "methodology": "docs/COMPETITOR_PAGE_METHOD.md",
+  "sourceFacts": "Unchanged; only availability explanation in data tooltip updated. Underlying quarters remain completed-quarter observations; partial group derived from verified months.",
+  "table": {
+    "sheet": "Контур",
+    "item": 52,
+    "row": 7,
+    "history": "sheet-before.json; prior D/G saved in notes; E/F preserved"
+  },
+  "verification": "verification.json",
+  "fullPageVerification": "../2026-12-08-kontur-preview/verification.json",
+  "rebuild": "node research/updates/2026-12-08-kontur-preview/build.mjs",
+  "published": false,
+  "reputation": "unchanged"
+}

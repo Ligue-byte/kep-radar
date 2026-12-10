@@ -1,0 +1,1643 @@
+<!DOCTYPE html><html class="tdc mobile-friendly" prefix="og: http://ogp.me/ns# ya: http://webmaster.yandex.ru/vocabularies/" lang="ru" style="opacity: 1"><head>
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta http-equiv="Content-Type" content="text/html;charset=utf-8">
+    <meta http-equiv="PICS-Label" content="(PICS-1.1 &quot;http://www.icra.org/pics/vocabularyv03/&quot; l gen true r (n 0 s 0 v 0 l 0) &quot;http://www.icra.org/ratingsv02.html&quot; l gen true r (nz 1 vz 1 lz 1 oz 1 cz 1) &quot;http://www.rsac.org/ratingsv01.html&quot; l gen true r (n 0 s 0 v 0 l 0))">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<!---->
+<script async="" src="https://abt.s3.yandex.net/expjs/latest/exp.js"></script><script async="" src="//www.googletagmanager.com/gtm.js?id=GTM-NR6K2M"></script><script async="">
+	if (!isSearchBot()) {
+		document.documentElement.setAttribute("style", "opacity: 0 !important");
+	}
+	
+	let whiteScreenTimer;
+	
+	init();
+
+	function init() {
+		const supporttedBrowsers = {
+			firefox: 115,
+			chrome: 109,
+			edge: 130,
+			safari: 17
+		};
+
+		const [currentBrowserBrand, currentBrowserVersion] = sayWho();
+
+		if (currentBrowserVersion < supporttedBrowsers[currentBrowserBrand]) {
+			killWhiteScreen();
+			return;
+		}
+		console.debug(currentBrowserBrand, currentBrowserVersion);
+
+		whiteScreenTimer = setTimeout(killWhiteScreen, 4000);
+
+		createAndAppendScript();
+	}
+
+	function createAndAppendScript() {
+		const script = document.createElement('script');
+		script.src = 'https://services.kontur.ru/abtests/api/v1/scripts/main?v=13&cookiePartition=1';
+		script.async = true;
+		script.onerror = killWhiteScreen;
+
+		document.head.append(script);
+	}
+
+	function sayWho() {
+		const { userAgent } = navigator;
+		const match = userAgent.match(/(opera|chrome|safari|firefox|msie|trident(?=\/))\/?\s*(\d+)/i) || [];
+		let temp;
+
+		// Chromium-производные: у них собственный токен версии, а в match попадает Chrome.
+		if (match[1] && /chrome/i.test(match[1])) {
+			temp = userAgent.match(/\bOPR\/(\d+)/);
+			if (temp !== null) return ['opera', parseInt(temp[1], 10)];
+
+			temp = userAgent.match(/\bEdg(?:e|A|iOS)?\/(\d+)/); // Edg/, EdgA/, EdgiOS/, Edge/
+			if (temp !== null) return ['edge', parseInt(temp[1], 10)];
+		}
+
+		const brand = match[1] ? match[1].toLowerCase() : navigator.appName;
+		let version = match[2] ? parseInt(match[2], 10) : NaN;
+
+		temp = userAgent.match(/version\/(\d+)/i);
+		if (temp !== null) version = parseInt(temp[1], 10);
+
+		return [brand, version];
+	}
+
+	function isSearchBot() {
+		const ua = navigator.userAgent;
+
+		if (/googlebot|google-inspectiontool|storebot-google|adsbot-google|mediapartners-google|googleother|apis-google/i.test(ua)) {
+			return true;
+		}
+
+		if (/Yandex(Bot|MobileBot|Images|Video|Media|Webmaster|Pagechecker|RenderResourcesBot|ScreenshotBot|AccessibilityBot|Metrika)/i.test(ua)) {
+			return true;
+		}
+		return false;
+	}
+
+	function killWhiteScreen() {
+		clearTimeout(whiteScreenTimer);
+		document.documentElement.setAttribute("style", "opacity: 1")
+	}
+</script><script src="https://services.kontur.ru/abtests/api/v1/scripts/main?v=13&amp;cookiePartition=1" async=""></script>
+    <link href="https://kontur.ru/press/news/development" rel="canonical"><meta content="summary" name="twitter:card">
+<meta content="@skbkontur" name="twitter:site">
+<meta content="@skbkontur" name="twitter:creator"><meta content="article" property="og:type">
+<meta content="https://kontur.ru/press/news/development" property="og:url">
+<meta content="Продукты" property="og:title">
+<meta content="СКБ Контур" property="og:site_name">
+<meta content="https://s.kontur.ru/common-v2/icons-products/kontur/avatar/kontur-avatar-512.png" property="og:image">
+<link href="https://s.kontur.ru/common-v2/icons-products/kontur/avatar/kontur-avatar-512.png" rel="image_src"><link href="/press/news/rss" rel="alternate" title="СКБ Контур RSS" type="application/rss+xml">
+
+    
+
+
+        <link rel="preconnect" href="https://s.kontur.ru" crossorigin="">
+        <link rel="dns-prefetch" href="https://s.kontur.ru">
+        <link rel="preload" href="https://s.kontur.ru/common-v2/fonts/LabGrotesque/LabGrotesque-Regular.woff2" as="font" type="font/woff2" crossorigin="anonymous">
+        <link rel="preload" href="https://s.kontur.ru/common-v2/fonts/LabGrotesque/LabGrotesque-Medium.woff2" as="font" type="font/woff2" crossorigin="anonymous">
+        <link rel="preload" href="https://s.kontur.ru/common-v2/fonts/LabGrotesque/LabGrotesque-Bold.woff2" as="font" type="font/woff2" crossorigin="anonymous">
+        <link rel="preload" href="https://s.kontur.ru/common-v2/fonts/LabGrotesque/LabGrotesque-Black.woff2" as="font" type="font/woff2" crossorigin="anonymous">
+        <link rel="preload" href="https://s.kontur.ru/web-sites/libs/konturIconic/1.0.346/konturIconic20/Kontur-Iconic-eco-20px.woff2" as="font" type="font/woff2" crossorigin="anonymous">
+        <link rel="preload" href="https://s.kontur.ru/web-sites/libs/konturIconic/1.0.346/konturIconic/Kontur-Iconic-eco-webfont.woff2" as="font" type="font/woff2" crossorigin="anonymous">
+
+        <link rel="icon" href="https://s.kontur.ru/common-v2/icons-products/kontur/favicon/favicon.ico" sizes="any">
+        <link rel="icon" href="https://s.kontur.ru/common-v2/icons-products/kontur/favicon/kontur-favicon.svg" type="image/svg+xml">
+        <link rel="apple-touch-icon" href="https://s.kontur.ru/common-v2/icons-products/kontur/favicon/kontur-favicon-180.png">
+            <link rel="manifest" href="/theme/ver-1570660087/manifest.json">
+
+
+
+
+            <link rel="preload" href="https://kontur.ru/front/ver-453722396/build/css/_common/page-template.css" as="style">
+            <link rel="stylesheet" href="https://kontur.ru/front/ver-453722396/build/css/_common/page-template.css" media="all" onload="this.media='all'">
+            <noscript>
+                <link rel="stylesheet" href="https://kontur.ru/front/ver-453722396/build/css/_common/page-template.css">
+            </noscript>
+<link rel="stylesheet" href="https://kontur.ru/front/ver-453722396/build/css/_common/fonts.deprecated.css">
+
+
+<link media="print" rel="stylesheet" href="https://kontur.ru/front/ver-453722396/build/css/print.css">
+
+<script>
+</script>
+
+
+
+        <script type="application/json" id="referalLinksStatistics" data-container-encoded="false">{"siteUrl":"https://kontur.ru","statisticsUrl":"https://kontur.ru/ajax/partnership/linkConversion","debug":false}</script>
+
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/babel-polyfill/6.26.0/polyfill.min.js" nomodule=""></script>
+        <script src="https://s.kontur.ru/web-sites/libs/jquery/jquery-1.11.3.min.js" crossorigin="anonymous" defer=""></script>
+<script defer="" type="text/javascript" src="https://kontur.ru/front/ver-453722396/build/js/modules/regenerator-runtime.js"></script>
+
+
+
+
+
+<link rel="stylesheet" href="https://kontur.ru/front/ver-453722396/build/css/_common/header.css"><script defer="" type="text/javascript" src="https://kontur.ru/front/ver-453722396/build/js/modules/header.js"></script>
+    <script>
+        var data = {};
+            data['userRegionId'] = '66';
+        data['isStaff'] = 1;
+
+        dataLayer = [data];
+    </script>
+<meta name="google-site-verification" content="ghPciw-Z-OGUFXy3B64yA4rePI-Hq61wRaMZhk-u2-g">
+<meta name="google-site-verification" content="jQDMm3pKdfpGqf6ocYjc2o5rIdH_eTqivK3hytrEVpg">
+<meta name="google-site-verification" content="kwIXnWcJ2n2R1ee34o5nY36RkYTMSUUxWaSKGul4VLI">
+<meta name="google-site-verification" content="j7rdN6nk6AaX6D2qWhfYHGvK0EdXSkllkRL6nzx5Cic">
+<meta name="yandex-verification" content="43acf0690c9ca29d">
+<meta name="yandex-verification" content="a3beca8ed330da51">
+<meta name="msvalidate.01" content="AB3273100D58FFB9BC112C13EE07C50C">
+
+<script>
+    var footerContactsRemove = function () {
+        var products = ['elba', 'diadoc', 'mercury', 'market', 'edi'];
+        var pathName = document.location.pathname.split('/')[1];
+
+        products.forEach(function (item) {
+            if (item === pathName) {
+                var footerContacts = document.querySelector('[data-footer-contacts]');
+                if (footerContacts) {
+                    //var callback = footerContacts.querySelector('[data-support-callback-link]').remove();
+                    //mail && callback.remove();
+
+                    var tel = footerContacts.querySelector('a[href*="tel:"]');
+                    tel && tel.parentElement.remove();
+                }
+
+            }
+        })
+    };
+    document.addEventListener("DOMContentLoaded", footerContactsRemove);
+
+    window.WebSitesSentryTracing = 0
+</script>
+
+
+<style>
+    /* old ver img - /nds */
+    .image_autosize {
+        max-width: calc(100vw + 16px);
+    }
+</style>
+
+    
+    <script>
+        window.__konturRuBaseUrl = 'https://kontur.ru';
+    </script>
+
+    <link rel="stylesheet" href="https://kontur.ru/front/ver-453722396/build/css/_common/blocks/showcase-widget-reserve.css">
+
+    
+            <link rel="preload" href="https://kontur.ru/front/ver-453722396/build/css/about/news.css" as="style">
+            <link rel="stylesheet" href="https://kontur.ru/front/ver-453722396/build/css/about/news.css" media="print" onload="this.media='all'">
+            <noscript>
+                <link rel="stylesheet" href="https://kontur.ru/front/ver-453722396/build/css/about/news.css">
+            </noscript>
+    
+<script defer="" type="text/javascript" src="https://kontur.ru/front/ver-453722396/build/js/articles.js"></script>
+
+
+
+        <script src="https://services.kontur.ru/kstoreproxy/script.js" type="text/javascript" defer=""></script>
+
+
+
+
+
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'//www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-NR6K2M');</script>
+
+<!-- Kontur.Metrika counter --> 
+<script>
+    var web_sitesQueue = web_sitesQueue || [];
+    var _paq = web_sitesQueue;
+    var abtestMetricValue = localStorage.getItem('abtest_active');
+    if (abtestMetricValue) {
+        web_sitesQueue.push(['setEventsContext', { abtest: abtestMetricValue }]);
+    }
+</script>
+
+<script>
+(function(){
+    function getIosOrMacOsInfo() {
+        const userAgent = navigator.userAgent || navigator.vendor || window.opera;
+    
+        let osVersion = null;
+    
+        if (/iPad|iPhone|iPod/.test(userAgent) && !window.MSStream) {
+            osVersion = userAgent.match(/OS (\d+)_(\d+)_?(\d+)?/);
+            if (osVersion) {
+                osVersion = osVersion[1] + '.' + (osVersion[2] || 0);
+            }
+        } else if (/(Macintosh|MacIntel|MacPPC|Mac68K)/.test(userAgent)) {
+            osVersion = userAgent.match(/Mac OS X ([\d_]+)/);
+            if (osVersion) {
+                osVersion = osVersion[1].replace('_', '.');
+            }
+        }
+    
+        let browserName = null;
+        let browserVersion = null;
+    
+        if (/Safari/.test(userAgent)) {
+            browserName = 'Safari';
+            browserVersion = userAgent.match(/Version\/(\d+(\.\d+)*)/);
+            if (browserVersion) {
+                browserVersion = browserVersion[1];
+            }
+        } else if (/Chrome/.test(userAgent)) {
+            browserName = 'Chrome';
+            browserVersion = userAgent.match(/Chrome\/(\d+(\.\d+)*)/);
+            if (browserVersion) {
+                browserVersion = browserVersion[1];
+            }
+        } else if (/Firefox/.test(userAgent)) {
+            browserName = 'Firefox';
+            browserVersion = userAgent.match(/Firefox\/(\d+(\.\d+)*)/);
+            if (browserVersion) {
+                browserVersion = browserVersion[1];
+            }
+        } else if (/Edge/.test(userAgent)) {
+            browserName = 'Edge';
+            browserVersion = userAgent.match(/Edge\/(\d+(\.\d+)*)/);
+            if (browserVersion) {
+                browserVersion = browserVersion[1];
+            }
+        }
+    
+        return {
+            os: {
+                version: osVersion
+            },
+            browser: {
+                name: browserName,
+                version: browserVersion
+            }
+        };
+    }
+
+    const systemAndBrowserInfo = getIosOrMacOsInfo();
+    const isMetrikaLoadPrevented = systemAndBrowserInfo && (
+        systemAndBrowserInfo.browser.name === 'Safari' && systemAndBrowserInfo.browser.version?.startsWith('26')
+        || systemAndBrowserInfo.os.version?.startsWith('26')
+    );
+
+    if (isMetrikaLoadPrevented) {
+        console.log('metrika load prevented');
+    } else {
+        console.log('metrika loading');
+        const metrikaScript = document.createElement('script');
+        metrikaScript.src = 'https://metrika.kontur.ru/tracker/web_sites.js';
+        metrikaScript.async = true;
+        document.head.append(metrikaScript);
+    }
+})();
+</script><script src="https://metrika.kontur.ru/tracker/web_sites.js" async=""></script>
+<!--<script src="https://metrika.kontur.ru/tracker/web_sites.js" async=""></script>-->
+<!--/Kontur.Metrika counter -->
+
+<script>
+    if(document.domain.indexOf('playsmallgame') != -1) {
+        window.location.replace('https://ko' + 'ntur.ru' + window.location.pathname + window.location.search);
+    }
+</script>
+
+<!-- Varioqub experiments -->
+<style>.varioqub-antiflicker {opacity: 0 !important;}</style>
+<script>
+    (function (a, n, t, i, f, li, c, k, e, r) {
+        a[t] = a[t] || function () { (a[t].a = a[t].a || []).push(arguments) }; n.classList.add(i); c = function () { n.classList.remove(i) }; li.callback = c; a[t].antiFlicker = li; setTimeout(c, f);
+    })(window, document.documentElement, 'ymab', 'varioqub-antiflicker', 4000, { 'metrika.70514191': true });
+</script>
+
+<script>
+(function(e, x, pe, r, i, me, nt){
+e[i]=e[i]||function(){(e[i].a=e[i].a||[]).push(arguments)},
+me=x.createElement(pe),me.async=1,me.src=r,nt=x.getElementsByTagName(pe)[0],nt.parentNode.insertBefore(me,nt),me.onerror;me.onerror=document.documentElement.classList && document.documentElement.classList.remove('varioqub-antiflicker')})
+(window, document, 'script', 'https://abt.s3.yandex.net/expjs/latest/exp.js', 'ymab');
+ymab('metrika.70514191', 'init', {}, function() { document.documentElement.classList.remove("async-hide"); });
+</script>
+<!-- End Varioqub experiments -->
+    <!--Crutches-->
+    <script type="text/javascript" async="" src="https://metrika.kontur.ru/static/js/tracker.new.js"></script><script src="https://services.kontur.ru/articles/front/ver-935553610/build/js/dependencies-loader.modern.js"></script><script src="https://tp.kontur.ru/support/support_center.js" async=""></script><iframe src="about:blank"></iframe><script src="https://services.kontur.ru/articles/front/ver-935553610/build/js/kontur-module.auxiliary.js"></script></head><body data-authenticated="true" data-theme-path="/theme/ver-1570660087" class="header-is-fixed"><noindex>
+        <style>
+
+    .header .all-products-menu-category-list__link img {
+        width: 24px;
+        height: 24px;
+    }
+
+    @media screen and (min-width: 768px) {
+        .main-header__inner {
+            min-height: 80px;
+        }
+    }
+    
+    /* WS-90285 */.lp-styles.text.invert.button:not(.button_transparent):not(.button_link):hover {
+        color: #15151D;
+    }
+    
+    /* WS-90557 */.invert.termTitle:after {
+        color: white!important;
+    }
+    
+    /* в блоке .price убрать <br> */
+    .price__current + br {
+        display: none !important;
+    }
+    
+    [data-responses] [class*="col-sm-4"] + span {
+        display: none;
+    }
+    
+    .invert .slider__item.slider__item.slider__item {
+        color: white;
+    }
+
+    /*для всплывашке на компасе*/
+    .product-popup .button.button_link {
+        color: var(--color-primary-product);
+    }
+    
+    /*для старых табов в ценах*/
+    .btn.tabs-links__item_active {
+        color: #fff !important;
+        background: #15151D !important;
+        background: var(--color-primary-product) !important;
+        box-shadow: inset 0 0 0 1px #15151D !important;
+        box-shadow: inset 0 0 0 1px var(--color-primary-product) !important;
+    }
+    
+    .header-menu__list {
+        max-height: none;
+    }
+    
+    .teaser-list__sizes > .t-medium.m-t-3:first-child {
+        margin-top: 0 !important;
+    }
+    
+    @media screen and (min-width: 992px) {
+        .header-menu__list {
+            max-height: 36px;
+        }
+    }
+    
+    /* WS-99516 */
+    .kontur-logo__item [src*="logo-stream-32.svg"],
+    .kontur-logo__item [src*="logo-stream-32.svg"] + .kontur-logo-image-invert {
+        width: 183px;
+    }
+    
+    /* WS-100946 */
+    .is-additional-menu-open .kontur-logo_product {
+        display: none !important;
+    }
+    
+    .is-additional-menu-open [data-logo-menu] {
+        display: block !important;
+    }
+    
+    /* WS-101065 */
+    .all-products-menu__drop.all-products-menu__drop {
+        width: calc(100% - 16px);
+    }
+    
+    @media screen and (max-width: 1260px) {
+        .all-products-menu__.landings-layoutclose {
+            display: none;
+        }
+    }
+    
+    dialog.entry-links {
+        max-width: none;
+    }
+    
+    dialog.entry-links:not([open]) {
+        visibility: hidden;
+    }
+    
+    .landings-layout {
+        overflow-x: clip;
+    }
+    /* баг счетчика на странице /career/vacancies */
+    input[onclick^="_tmr.push({ type:"] {
+     display: none !important;
+    }
+    
+    @media screen and (min-width: 375px) {
+        .cover-buttons .button.button_arrow:after {
+            min-width: 22px;
+        }
+    }
+    
+    /*fix специфичности иконки в тултипе. Убрать после патча WS-122609 */
+    .lp-styles [data-popover] .icon-ui.icon-ui_info, 
+    .lp-styles [data-tooltip] .icon-ui.icon-ui_info {
+        width: 16px;
+        height: 16px
+    }
+    /*костыль для лого в отзывах */
+    .review-author img {
+        max-width: 200px!important;
+    }
+</style>
+<script src="/script/text/CrutchManagerJS" async=""></script>    </noindex>
+    <!--#block_Crutches-->
+        <title>Продукты — СКБ Контур</title>
+
+    <link rel="preconnect" href="https://esm.kontur.host" crossorigin="">
+<script type="module" src="https://services.kontur.ru/showcase/widget/loader"></script>
+
+
+
+
+
+<noscript><iframe src="//www.googletagmanager.com/ns.html?id=GTM-NR6K2M" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>    <svg version="1.1" width="0" height="0" viewBox="0 0 0 0" display="none">
+        <defs>
+            
+            <g id="svg-chevrons" stroke="none" stroke-width="1" fill="currentColor" fill-rule="evenodd">
+                <g id="svg-chevron-up" transform="translate(-180.000000, -61.000000)" fill="currentColor">
+                    <path d="M199.565118,76 L190.60872,66.8629876 L190,66.2419917 L191.217441,65 L191.826161,65.6209959 L201.39128,75.3790041 L202,76 L201.69564,76.3104979 L201.39128,76.6209959 L191.826161,86.3790041 L191.217441,87 L190,85.7580083 L190.60872,85.1370124 L199.565118,76 L199.565118,76 Z" transform="translate(196.000000, 76.000000) scale(-1, -1) rotate(-270.000000) translate(-196.000000, -76.000000) "></path>
+                </g>
+                <g id="svg-chevron-down" transform="translate(-220.000000, -61.000000)" fill="currentColor">
+                    <path d="M239.565118,78 L230.60872,68.8629876 L230,68.2419917 L231.217441,67 L231.826161,67.6209959 L241.39128,77.3790041 L242,78 L241.69564,78.3104979 L241.39128,78.6209959 L231.826161,88.3790041 L231.217441,89 L230,87.7580083 L230.60872,87.1370124 L239.565118,78 L239.565118,78 Z" transform="translate(236.000000, 78.000000) scale(-1, 1) rotate(-270.000000) translate(-236.000000, -78.000000) "></path>
+                </g>
+                <g id="svg-chevron-left" transform="translate(-140.000000, -61.000000)" fill="currentColor">
+                    <path d="M158.565118,77 L149.60872,67.8629876 L149,67.2419917 L150.217441,66 L150.826161,66.6209959 L160.39128,76.3790041 L161,77 L160.69564,77.3104979 L160.39128,77.6209959 L150.826161,87.3790041 L150.217441,88 L149,86.7580083 L149.60872,86.1370124 L158.565118,77 L158.565118,77 Z" transform="translate(155.000000, 77.000000) scale(-1, 1) translate(-155.000000, -77.000000) "></path>
+                </g>
+                <g id="svg-chevron-right" transform="translate(-260.000000, -61.000000)" fill="currentColor">
+                    <path d="M280.565118,77 L271.60872,67.8629876 L271,67.2419917 L272.217441,66 L272.826161,66.6209959 L282.39128,76.3790041 L283,77 L282.69564,77.3104979 L282.39128,77.6209959 L272.826161,87.3790041 L272.217441,88 L271,86.7580083 L271.60872,86.1370124 L280.565118,77 L280.565118,77 Z"></path>
+                </g>
+            </g>
+            <g id="svg-arrows" stroke="none" stroke-width="1" fill="currentColor" fill-rule="evenodd">
+                <g id="svg-arrow-to-right" fill="none">
+                    <path d="M15 5L24 14L15 23" stroke="currentColor" stroke-width="2"></path>
+                    <path d="M23.5 14L2 14" stroke="currentColor" stroke-width="2"></path>
+                </g>
+            </g>
+            <g id="svg-check" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+                <g transform="translate(-100.000000, -61.000000)" stroke="currentColor" stroke-width="1.39999998">
+                    <g transform="translate(105.000000, 64.000000)">
+                        <path d="M16.6182806,3.54101428 C14.9738855,2.5621996 13.0525971,2 11,2 C4.92486775,2 0,6.92486775 0,13 C0,19.0751322 4.92486775,24 11,24 C17.0751322,24 22,19.0751322 22,13 C22,11.6104574 21.742352,10.2810917 21.2722228,9.05706984"></path>
+                        <path d="M5.74511719,11.9272461 L10.262207,17.1264648 L22.7993164,0.911621094"></path>
+                    </g>
+                </g>
+            </g>
+            <g id="svg-lupe" stroke="none" stroke-width="1" fill="none">
+                <circle cx="17.5" cy="17.5" r="11.25" stroke="#fff" stroke-width="2.5"></circle>
+                <path d="M34.9393 37.0607C35.5251 37.6464 36.4749 37.6464 37.0607 37.0607C37.6464 36.4749 37.6464 35.5251 37.0607 34.9393L34.9393 37.0607ZM23.9393 26.0607L34.9393 37.0607L37.0607 34.9393L26.0607 23.9393L23.9393 26.0607Z" fill="#fff"></path>
+            </g>
+            <g id="svg-play" stroke="none" stroke-width="1" fill="none">
+                <path d="M37.3794 19.8507C37.8789 20.1395 37.8789 20.8605 37.3794 21.1493L11.3754 36.1829C10.8754 36.4719 10.25 36.1111 10.25 35.5336L10.25 5.46643C10.25 4.88888 10.8754 4.52806 11.3754 4.81712L37.3794 19.8507Z" stroke="#fff" stroke-width="2.5"></path>
+            </g>
+            <g id="svg-arrow-to-forward" fill="none">
+                <path d="M4.80078 1.59961L11.2008 7.99961L4.80078 14.3996" stroke="currentColor" stroke-width="2"></path>
+            </g>
+            <g id="svg-mail" fill="none">
+                <path d="M22.9941 14.0039C22.985 14.569 22.7891 15.043 22.4062 15.4258C22.0234 15.8086 21.554 16 20.998 16H3.00586C2.44987 16 1.97591 15.8041 1.58398 15.4121C1.19206 15.0202 0.996094 14.5508 0.996094 14.0039V3.05275L6.05469 6.94924C7.16667 8.00653 8.19206 8.78127 9.13086 9.27346C10.0697 9.76564 11.0221 9.98439 11.9883 9.92971C12.9544 9.87502 13.9115 9.61525 14.8594 9.15041C15.8073 8.67645 16.9147 7.94273 18.1816 6.94924L22.9941 3.24416V14.0039ZM20.998 0.00392433C21.39 0.00392433 21.7773 0.1452 22.1602 0.427752L14.7227 6.30666C13.9935 6.87176 13.1276 7.17254 12.125 7.209C11.1224 7.24546 10.252 6.9857 9.51367 6.42971L1.93945 0.345721C2.30404 0.108742 2.65951 -0.00519025 3.00586 0.00392433H20.998Z" fill="currentColor"></path>
+            </g>
+            <g id="quote" fill="none">
+                <path fill="currentColor" fill-rule="evenodd" clip-rule="evenodd" d="M19.6534 19.8832C18.4516 20.3716 17.1103 20.5649 15.732 20.3846C11.4929 19.83 8.50896 15.9513 9.06713 11.7213C9.6253 7.49132 13.5142 4.51182 17.7533 5.06642C17.8387 5.0776 17.9237 5.09014 18.0081 5.104L18.0085 5.10203C23.2765 5.93436 29.1024 10.4525 27.0936 21.0973C25.687 28.5507 19.6567 33.2223 15.8147 35.5954C14.582 36.3568 12.988 36.0059 12.1049 34.8581C11.111 33.5662 11.3931 31.7665 12.7377 30.8435C14.9714 29.3102 17.5944 27.2101 18.9814 23.41C19.4326 22.1739 19.6326 20.9907 19.6534 19.8832ZM42.8585 19.8832C41.6567 20.3716 40.3154 20.5649 38.9371 20.3846C34.698 19.83 31.7141 15.9513 32.2722 11.7213C32.8304 7.49132 36.7193 4.51182 40.9584 5.06642C41.0438 5.0776 41.1288 5.09014 41.2132 5.104L41.2136 5.10203C46.4816 5.93436 52.3075 10.4525 50.2987 21.0973C48.8921 28.5507 42.8618 33.2223 39.0198 35.5954C37.7871 36.3568 36.1931 36.0059 35.31 34.8581C34.3161 33.5662 34.5982 31.7665 35.9428 30.8435C38.1765 29.3102 40.7995 27.2101 42.1865 23.41C42.6377 22.1739 42.8377 20.9907 42.8585 19.8832Z"></path>
+            </g>
+             <g id="svg-arrow-right" fill="none">
+                <path fill-rule="evenodd" clip-rule="evenodd" d="M17.1575 9.99997L0.713871 10L0.713867 8L17.1574 7.99997L11.1503 1.99283L12.5645 0.578613L20.9859 9.00001L12.5645 17.4214L11.1503 16.0072L17.1575 9.99997Z" fill="currentColor"></path>
+            </g>
+         
+        </defs>
+    </svg>
+
+
+        <div id="pageWrapper" class="page-layout">
+            <div class="page-layout__inner">
+                        <div class="page-layout__banner">
+            <div data-browser-update-toolbar="" style="position: relative;"></div>
+        <script src="https://kontur.ru/front/ver-453722396/build/js/modules/old-browser-warning.js" nomodule=""></script>
+
+
+         </div>
+                <div class="page-layout__header">
+
+
+<header class="header header_fixed   " data-header="" data-header-sticky="true">
+    <div id="smallBannerContainer"></div>
+    <div class="header__inner" data-header-inner="">
+            <div class="header__item header__item_area-secondary-buttons">
+        <div class="all-products-menu" data-all-products-menu="">
+        <button type="button" class="burger" data-header-submenu-control="" data-burger-control="" data-id="157e4aa4-bf46-4bf1-985c-714ceec3d50d" aria-label="Контрол дополнительного меню">
+            <span class="burger__top"></span>
+            <span class="burger__middle"></span>
+            <span class="burger__bottom"></span>
+        </button>
+            <div id="157e4aa4-bf46-4bf1-985c-714ceec3d50d" class="all-products-menu__drop" data-all-product-menu-drop="">
+
+                <div class="all-products-menu__inner">
+                    <div class="all-products-menu__grid all-products-menu__grid_two-columns">
+                            <div class="all-products-menu__title">Экосистема продуктов для бизнеса</div>
+                        <div class="all-products-menu__nav">
+                <div class="all-products-menu__categories" data-menu-task="">
+        <div class="all-products-menu-category-list" role="list">
+                <div class="all-products-menu-category-list__group">
+        <div class="all-products-menu-category-list__item ">
+                <a class="all-products-menu-category-list__link" data-category-link="" href="https://kontur.ru/products/docs?using=switcher&amp;from=kontur.ru%2fpress" data-event-name="docs">
+        <img src="https://s.kontur.ru/common-v2/icons-ui/black/doc-arrow-sync/doc-arrow-sync-24-regular.svg" width="24" height="24" aria-hidden="true">
+                    Электронный документооборот
+                </a>
+        </div>
+        <div class="all-products-menu-category-list__item ">
+                <a class="all-products-menu-category-list__link" data-category-link="" href="https://kontur.ru/products/reporting?using=switcher&amp;from=kontur.ru%2fpress" data-event-name="reporting">
+        <img src="https://s.kontur.ru/common-v2/icons-ui/black/check-circle-cut/check-circle-cut-24-regular.svg" width="24" height="24" aria-hidden="true">
+                    Учет и&nbsp;отчетность
+                </a>
+        </div>
+                </div>
+                <div class="all-products-menu-category-list__group">
+        <div class="all-products-menu-category-list__item ">
+                <a class="all-products-menu-category-list__link" data-category-link="" href="https://kontur.ru/products/check?using=switcher&amp;from=kontur.ru%2fpress" data-event-name="check">
+        <img src="https://s.kontur.ru/common-v2/icons-ui/black/security-shield/security-shield-24-regular.svg" width="24" height="24" aria-hidden="true">
+                    Проверка контрагентов
+                </a>
+        </div>
+        <div class="all-products-menu-category-list__item ">
+                <a class="all-products-menu-category-list__link" data-category-link="" href="https://kontur.ru/products/retail?using=switcher&amp;from=kontur.ru%2fpress" data-event-name="retail">
+        <img src="https://s.kontur.ru/common-v2/icons-ui/black/market-register-classic/market-register-classic-24-regular.svg" width="24" height="24" aria-hidden="true">
+                    Торговля и&nbsp;кассы
+                </a>
+        </div>
+                </div>
+                <div class="all-products-menu-category-list__group">
+        <div class="all-products-menu-category-list__item ">
+                <a class="all-products-menu-category-list__link" data-category-link="" href="https://kontur.ru/products/trades?using=switcher&amp;from=kontur.ru%2fpress" data-event-name="trades">
+        <img src="https://s.kontur.ru/common-v2/icons-ui/black/delivery-box-iso-closed/delivery-box-iso-closed-24-regular.svg" width="24" height="24" aria-hidden="true">
+                    Участие в&nbsp;закупках
+                </a>
+        </div>
+        <div class="all-products-menu-category-list__item ">
+                <a class="all-products-menu-category-list__link" data-category-link="" href="https://kontur.ru/products/nedvizhimost?using=switcher&amp;from=kontur.ru%2fpress" data-event-name="nedvizhimost">
+        <img src="https://s.kontur.ru/common-v2/icons-ui/black/building-office-alt/building-office-alt-24-regular.svg" width="24" height="24" aria-hidden="true">
+                    Сделки с&nbsp;недвижимостью
+                </a>
+        </div>
+                </div>
+                <div class="all-products-menu-category-list__group">
+        <div class="all-products-menu-category-list__item ">
+                <a class="all-products-menu-category-list__link" data-category-link="" href="https://kontur.ru/products/markirovka?using=switcher&amp;from=kontur.ru%2fpress" data-event-name="markirovka">
+        <img src="https://s.kontur.ru/common-v2/icons-ui/black/delivery-box-iso/delivery-box-iso-24-regular.svg" width="24" height="24" aria-hidden="true">
+                    Маркировка товаров
+                </a>
+        </div>
+        <div class="all-products-menu-category-list__item ">
+                <a class="all-products-menu-category-list__link" data-category-link="" href="https://kontur.ru/products/communications?using=switcher&amp;from=kontur.ru%2fpress" data-event-name="communications">
+        <img src="https://s.kontur.ru/common-v2/icons-ui/black/tech-cam-video/tech-cam-video-24-regular.svg" width="24" height="24" aria-hidden="true">
+                    Коммуникации
+                </a>
+        </div>
+                </div>
+                <div class="all-products-menu-category-list__group">
+        <div class="all-products-menu-category-list__item ">
+                <a class="all-products-menu-category-list__link" data-category-link="" href="https://kontur.ru/products/otkrytie-scheta?using=switcher&amp;from=kontur.ru%2fpress" data-event-name="otkrytie-scheta">
+        <img src="https://s.kontur.ru/common-v2/icons-ui/black/money-wallet-a/money-wallet-a-24-regular.svg" width="24" height="24" aria-hidden="true">
+                    Банковские услуги
+                </a>
+        </div>
+        <div class="all-products-menu-category-list__item ">
+                <a class="all-products-menu-category-list__link" data-category-link="" href="https://kontur.ru/products/sales-and-marketing?using=switcher&amp;from=kontur.ru%2fpress" data-event-name="sales-and-marketing">
+        <img src="https://s.kontur.ru/common-v2/icons-ui/black/data-chart-pie-a-1/data-chart-pie-a-1-24-regular.svg" width="24" height="24" aria-hidden="true">
+                    Поиск клиентов
+                </a>
+        </div>
+                </div>
+                <div class="all-products-menu-category-list__group">
+        <div class="all-products-menu-category-list__item ">
+                <a class="all-products-menu-category-list__link" data-category-link="" href="https://kontur.ru/products/information-security?using=switcher&amp;from=kontur.ru%2fpress" data-event-name="information-security">
+        <img src="https://s.kontur.ru/common-v2/icons-ui/black/security-lock-closed/security-lock-closed-24-regular.svg" width="24" height="24" aria-hidden="true">
+                    Информационная безопасность
+                </a>
+        </div>
+        <div class="all-products-menu-category-list__item ">
+                <a class="all-products-menu-category-list__link" data-category-link="" href="https://kontur.ru/products/ep?using=switcher&amp;from=kontur.ru%2fpress" data-event-name="ep">
+        <img src="https://s.kontur.ru/common-v2/icons-ui/black/cert-signature/cert-signature-24-regular.svg" width="24" height="24" aria-hidden="true">
+                    Электронные подписи
+                </a>
+        </div>
+                </div>
+        </div>
+                </div>
+                <div class="all-products-menu__categories" data-menu-segment="">
+        <div class="all-products-menu-category-list all-products-menu-category-list_separator" role="list">
+                <div class="all-products-menu-category-list__group">
+        <div class="all-products-menu-category-list__item ">
+                <a class="all-products-menu-category-list__link" data-category-link="" href="https://kontur.ru/products/start?using=switcher&amp;from=kontur.ru%2fpress" data-event-name="start">
+                    Новому бизнесу
+                </a>
+        </div>
+        <div class="all-products-menu-category-list__item ">
+                <a class="all-products-menu-category-list__link" data-category-link="" href="https://kontur.ru/products/suppliers?using=switcher&amp;from=kontur.ru%2fpress" data-event-name="suppliers">
+                    Ритейлу и&nbsp;поставщикам
+                </a>
+        </div>
+                </div>
+                <div class="all-products-menu-category-list__group">
+        <div class="all-products-menu-category-list__item ">
+                <a class="all-products-menu-category-list__link" data-category-link="" href="https://kontur.ru/products/big-business?using=switcher&amp;from=kontur.ru%2fpress" data-event-name="big-business">
+                    Крупному бизнесу
+                </a>
+        </div>
+        <div class="all-products-menu-category-list__item ">
+                <a class="all-products-menu-category-list__link" data-category-link="" href="https://kontur.ru/products/gis?using=switcher&amp;from=kontur.ru%2fpress" data-event-name="gis">
+                    Работа с&nbsp;госсистемами
+                </a>
+        </div>
+                </div>
+                <div class="all-products-menu-category-list__group">
+        <div class="all-products-menu-category-list__item ">
+                <a class="all-products-menu-category-list__link" data-category-link="" href="https://kontur.ru/products/state?using=switcher&amp;from=kontur.ru%2fpress" data-event-name="state">
+                    Государству
+                </a>
+        </div>
+        <div class="all-products-menu-category-list__item ">
+                <a class="all-products-menu-category-list__link" data-category-link="" href="https://kontur.ru/products/logistika?using=switcher&amp;from=kontur.ru%2fpress" data-event-name="logistika">
+                    Транспортный ЭДО 2026
+                </a>
+        </div>
+                </div>
+        </div>
+                </div>
+        <a class="all-products-menu__link" href="https://kontur.ru/products?using=switcher&amp;from=kontur.ru%2fpress" data-event-name="event_switcher_all_products">
+            Все продукты и решения
+            <img src="https://s.kontur.ru/web-sites/images/icons-ui/white/arrow-a-up-right/arrow-a-up-right-56.svg" width="24" height="24" alt="" aria-hidden="true">
+        </a>
+                        </div>
+
+                            <div class="all-products-menu__products">
+                                <script type="application/json" data-showcase-widget="true" data-container-encoded="false">{"placementId":"ws_konturru_offers","showcaseFormats":["CardGraphic"],"viewType":"Slider1","count":1}</script>
+                            </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+            </div>
+
+        <div class="header__item header__item_area-logo">
+        <div class="kontur-logo kontur-logo_classic" data-logo-default="">
+            <a class="kontur-logo__item" href="/about"><img src="https://s.kontur.ru/common-v2/logos/logo-skbkontur-32.svg" alt="СКБ Контур" width="auto" height="32" class="kontur-logo-image"></a>
+        </div>
+        <span class="kontur-logo" data-logo-menu="" hidden="" data-event-name="event_switcher_logo_click">
+            <a class="kontur-logo__item" href="https://kontur.ru">
+                <img src="https://s.kontur.ru/common-v2/logos/logo-kontur-32.svg" alt="Контур" width="auto" height="32" class="kontur-logo-image">
+                
+            </a>
+        </span>
+        </div>
+        <nav class="header__item header__item_area-main-navigation">
+            
+
+<ul class="header-menu header-menu_align-right" aria-label="navigation" data-desktop-menu="" role="menubar">
+
+        <li class="header-menu__item header-menu__item_desktop" data-desktop-menu-item="" data-id="ac3586c3-fd1c-4276-9291-852ab52bfc07" data-type="complex" role="none" style="order: 0">
+        <button type="button" class="header-menu__link header-menu__link_submenu-control" data-header-submenu-control="" data-id="696ff086-5587-4295-9f3a-b5cb10f03489" data-event-name="event-menu-/surrogate/menu/about-click" role="menuitem" tabindex="0">
+            Компания
+        <svg class="submenu-control-arrow" width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path fill-rule="evenodd" clip-rule="evenodd" d="M2.96967 5.46967C3.26257 5.17678 3.73744 5.17678 4.03033 5.46967L7.8232 9.26256C7.92083 9.36019 8.07912 9.36019 8.17675 9.26256L11.9697 5.46967C12.2626 5.17678 12.7374 5.17678 13.0303 5.46967C13.3232 5.76257 13.3232 6.23744 13.0303 6.53033L9.23741 10.3232C8.55399 11.0066 7.44595 11.0066 6.76254 10.3232L2.96967 6.53033C2.67678 6.23743 2.67678 5.76256 2.96967 5.46967Z" fill="currentColor"></path>
+        </svg>
+        </button>
+        <div id="696ff086-5587-4295-9f3a-b5cb10f03489" class="header-flex-menu header-flex-menu_one-column" role="listbox" hidden="" data-header-flex-menu="" style="max-height: 640px;">
+            <div class="header-flex-menu__body">
+                    <div class="header-flex-menu__item-wrap header-flex-menu__item-wrap_without-submenu">
+                        <div class="header-flex-menu__item-main">
+        <a href="/about/info" data-event-name="event-menu-/about/info-click" class="header-flex-menu__item" role="menuitem">
+            О&nbsp;компании
+        </a>
+                        </div>
+
+                    </div>
+                    <div class="header-flex-menu__item-wrap header-flex-menu__item-wrap_without-submenu">
+                        <div class="header-flex-menu__item-main">
+        <a href="/about/management" data-event-name="event-menu-/about/management-click" class="header-flex-menu__item" role="menuitem">
+            Люди
+        </a>
+                        </div>
+
+                    </div>
+                    <div class="header-flex-menu__item-wrap header-flex-menu__item-wrap_without-submenu">
+                        <div class="header-flex-menu__item-main">
+        <a href="/about/invest" data-event-name="event-menu-/about/invest-click" class="header-flex-menu__item" role="menuitem">
+            Инвестиции
+        </a>
+                        </div>
+
+                    </div>
+                    <div class="header-flex-menu__item-wrap header-flex-menu__item-wrap_without-submenu">
+                        <div class="header-flex-menu__item-main">
+        <a href="/about/licences" data-event-name="event-menu-/about/licences-click" class="header-flex-menu__item" role="menuitem">
+            Лицензии
+        </a>
+                        </div>
+
+                    </div>
+                    <div class="header-flex-menu__item-wrap header-flex-menu__item-wrap_without-submenu">
+                        <div class="header-flex-menu__item-main">
+        <a href="/about/security" data-event-name="event-menu-/about/security-click" class="header-flex-menu__item" role="menuitem">
+            Программа поиска уязвимостей
+        </a>
+                        </div>
+
+                    </div>
+                    <div class="header-flex-menu__item-wrap header-flex-menu__item-wrap_without-submenu">
+                        <div class="header-flex-menu__item-main">
+        <a href="/brandbook" data-event-name="event-menu-/brandbook-click" class="header-flex-menu__item" role="menuitem">
+            Брендбук
+        </a>
+                        </div>
+
+                    </div>
+                    <div class="header-flex-menu__item-wrap header-flex-menu__item-wrap_without-submenu">
+                        <div class="header-flex-menu__item-main">
+        <a href="/about/uchastie-v-issledovaniyah" data-event-name="event-menu-/about/uchastie-v-issledovaniyah-click" class="header-flex-menu__item" role="menuitem">
+            Участие в&nbsp;исследованиях
+        </a>
+                        </div>
+
+                    </div>
+                    <div class="header-flex-menu__item-wrap header-flex-menu__item-wrap_without-submenu">
+                        <div class="header-flex-menu__item-main">
+        <a href="/about/podryad" data-event-name="event-menu-/about/podryad-click" class="header-flex-menu__item" role="menuitem">
+            Для&nbsp;подрядчиков
+        </a>
+                        </div>
+
+                    </div>
+                    <div class="header-flex-menu__item-wrap header-flex-menu__item-wrap_without-submenu">
+                        <div class="header-flex-menu__item-main">
+        <a href="/about/zakupki" data-event-name="event-menu-/about/zakupki-click" class="header-flex-menu__item" role="menuitem">
+            Наши закупки
+        </a>
+                        </div>
+
+                    </div>
+                    <div class="header-flex-menu__item-wrap header-flex-menu__item-wrap_without-submenu">
+                        <div class="header-flex-menu__item-main">
+        <a href="/lp/kso" data-event-name="event-menu-/lp/kso-click" class="header-flex-menu__item" role="menuitem">
+            Контур для&nbsp;общества
+        </a>
+                        </div>
+
+                    </div>
+                    <div class="header-flex-menu__item-wrap header-flex-menu__item-wrap_without-submenu">
+                        <div class="header-flex-menu__item-main">
+        <a href="/lp/konyukhov/1" data-event-name="event-menu-/lp/konyukhov/1-click" class="header-flex-menu__item" role="menuitem">
+            Экспедиция Конюхова
+        </a>
+                        </div>
+
+                    </div>
+            </div>
+        </div>
+        </li>
+        <li class="header-menu__item header-menu__item_desktop header-menu__item_active" data-desktop-menu-item="" data-id="0c80767e-986a-491b-9209-b44d613a5f93" data-type="simple" role="none" style="order: 1">
+    <a class="header-menu__link" href="/press/news" data-event-name="event-menu-/press/news-click" role="menuitem" tabindex="0">
+        Новости
+    </a>
+        </li>
+        <li class="header-menu__item header-menu__item_desktop" data-desktop-menu-item="" data-id="f01fb970-7cb3-4ef6-a7ba-ed1fc33244c0" data-type="simple" role="none" style="order: 2">
+    <a class="header-menu__link" href="/press" data-event-name="event-menu-/press-click" role="menuitem" tabindex="0">
+        Пресс-центр
+    </a>
+        </li>
+        <li class="header-menu__item header-menu__item_desktop" data-desktop-menu-item="" data-id="7407e26e-63da-441b-9613-c3f48b9c4abc" data-type="simple" role="none" style="order: 3">
+    <a class="header-menu__link" href="/contacts" data-event-name="event-menu-/contacts-click" role="menuitem" tabindex="0">
+        Контакты
+    </a>
+        </li>
+        <li class="header-menu__item header-menu__item_desktop" data-desktop-menu-item="" data-id="b52d7eb9-6416-4ae0-9f4d-12956144bb77" data-type="simple" role="none" style="order: 4">
+    <a class="header-menu__link" href="/partnership" data-event-name="event-menu-/partnership-click" role="menuitem" tabindex="0">
+        Партнёрство
+    </a>
+        </li>
+        <li class="header-menu__item header-menu__item_desktop" data-desktop-menu-item="" data-id="da8f2109-b00d-48a6-976f-3d510e7b1e54" data-type="simple" role="none" style="order: 5">
+    <a class="header-menu__link" href="/career" data-event-name="event-menu-/career-click" role="menuitem" tabindex="0">
+        Работа у&nbsp;нас
+    </a>
+        </li>
+
+    <li class="header-menu__item header-menu__item_adaptive is-hidden" data-flex-menu-parent="" role="none" style="order: 6">
+    <a class="header-menu__link header-menu__link_submenu-control" data-header-submenu-control="" data-id="6bf14170-7bfd-4866-b07a-5e4d3ff34caa" aria-label="Контролл выпадающего десктопного меню" tabindex="-1" role="menuitem">
+        <span data-flex-menu-toggle="" data-locale="ru">
+            Ещё
+        </span>
+        <svg class="submenu-control-arrow" width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path fill-rule="evenodd" clip-rule="evenodd" d="M2.96967 5.46967C3.26257 5.17678 3.73744 5.17678 4.03033 5.46967L7.8232 9.26256C7.92083 9.36019 8.07912 9.36019 8.17675 9.26256L11.9697 5.46967C12.2626 5.17678 12.7374 5.17678 13.0303 5.46967C13.3232 5.76257 13.3232 6.23744 13.0303 6.53033L9.23741 10.3232C8.55399 11.0066 7.44595 11.0066 6.76254 10.3232L2.96967 6.53033C2.67678 6.23743 2.67678 5.76256 2.96967 5.46967Z" fill="currentColor"></path>
+        </svg>
+    </a>
+    <button type="button" class="burger" data-header-submenu-control="" data-id="6bf14170-7bfd-4866-b07a-5e4d3ff34caa" aria-label="Контролл основного меню">
+        <span class="burger__top"></span>
+        <span class="burger__middle"></span>
+        <span class="burger__bottom"></span>
+    </button>
+    <div id="6bf14170-7bfd-4866-b07a-5e4d3ff34caa" class="header-flex-menu header-flex-menu_sm-align-right header-flex-menu_simple" data-flex-menu-popup="" hidden="">
+    <ul class="header-flex-menu__body" data-flex-menu="" data-flex-menu-mobile="" data-type="complex" role="tree" hidden="">
+                        <li class="header-flex-menu__group is-hidden " role="treeitem" data-flex-menu-item="">
+                            <div class="flex-menu-collapse" data-header-flex-menu-collapse="">
+                                <div class="flex-menu-collapse__title">
+        <a href="/about/info" data-event-name="event-menu-/surrogate/menu/about-click" class="header-flex-menu__item header-flex-menu__item_title" role="menuitem">
+            Компания
+        </a>
+                                    <button class="flex-menu-collapse__button" data-flex-menu-collapse-toggle="">
+                                        <div class="flex-menu-collapse__icon-wrap">
+                                            <img src="https://s.kontur.ru/common-v2/icons-ui/black/arrow-c-down/arrow-c-down-20-regular.svg" alt="" loading="lazy">
+                                        </div>
+                                    </button>
+                                </div>
+                                <div class="flex-menu-collapse__content">
+                                        <div class="flex-menu-collapse__subTitle ">
+        <a href="/about/info" data-event-name="event-menu-/about/info-click" class="header-flex-menu__item" role="menuitem">
+            О&nbsp;компании
+        </a>
+                                        </div>
+                                        <div class="flex-menu-collapse__subTitle ">
+        <a href="/about/management" data-event-name="event-menu-/about/management-click" class="header-flex-menu__item" role="menuitem">
+            Люди
+        </a>
+                                        </div>
+                                        <div class="flex-menu-collapse__subTitle ">
+        <a href="/about/invest" data-event-name="event-menu-/about/invest-click" class="header-flex-menu__item" role="menuitem">
+            Инвестиции
+        </a>
+                                        </div>
+                                        <div class="flex-menu-collapse__subTitle ">
+        <a href="/about/licences" data-event-name="event-menu-/about/licences-click" class="header-flex-menu__item" role="menuitem">
+            Лицензии
+        </a>
+                                        </div>
+                                        <div class="flex-menu-collapse__subTitle ">
+        <a href="/about/security" data-event-name="event-menu-/about/security-click" class="header-flex-menu__item" role="menuitem">
+            Программа поиска уязвимостей
+        </a>
+                                        </div>
+                                        <div class="flex-menu-collapse__subTitle ">
+        <a href="/brandbook" data-event-name="event-menu-/brandbook-click" class="header-flex-menu__item" role="menuitem">
+            Брендбук
+        </a>
+                                        </div>
+                                        <div class="flex-menu-collapse__subTitle ">
+        <a href="/about/uchastie-v-issledovaniyah" data-event-name="event-menu-/about/uchastie-v-issledovaniyah-click" class="header-flex-menu__item" role="menuitem">
+            Участие в&nbsp;исследованиях
+        </a>
+                                        </div>
+                                        <div class="flex-menu-collapse__subTitle ">
+        <a href="/about/podryad" data-event-name="event-menu-/about/podryad-click" class="header-flex-menu__item" role="menuitem">
+            Для&nbsp;подрядчиков
+        </a>
+                                        </div>
+                                        <div class="flex-menu-collapse__subTitle ">
+        <a href="/about/zakupki" data-event-name="event-menu-/about/zakupki-click" class="header-flex-menu__item" role="menuitem">
+            Наши закупки
+        </a>
+                                        </div>
+                                        <div class="flex-menu-collapse__subTitle ">
+        <a href="/lp/kso" data-event-name="event-menu-/lp/kso-click" class="header-flex-menu__item" role="menuitem">
+            Контур для&nbsp;общества
+        </a>
+                                        </div>
+                                        <div class="flex-menu-collapse__subTitle ">
+        <a href="/lp/konyukhov/1" data-event-name="event-menu-/lp/konyukhov/1-click" class="header-flex-menu__item" role="menuitem">
+            Экспедиция Конюхова
+        </a>
+                                        </div>
+                                </div>
+                            </div>
+                        </li>
+                        <li class="header-flex-menu__group is-hidden header-flex-menu__group_without-submenu" role="treeitem" data-flex-menu-item="">
+    <div>
+        <a href="/press/news" data-event-name="event-menu-/press/news-click" class="header-flex-menu__item header-flex-menu__item_title" role="menuitem">
+            Новости
+        </a>
+
+    </div>
+                        </li>
+                        <li class="header-flex-menu__group is-hidden header-flex-menu__group_without-submenu" role="treeitem" data-flex-menu-item="">
+    <div>
+        <a href="/press" data-event-name="event-menu-/press-click" class="header-flex-menu__item header-flex-menu__item_title" role="menuitem">
+            Пресс-центр
+        </a>
+
+    </div>
+                        </li>
+                        <li class="header-flex-menu__group is-hidden header-flex-menu__group_without-submenu" role="treeitem" data-flex-menu-item="">
+    <div>
+        <a href="/contacts" data-event-name="event-menu-/contacts-click" class="header-flex-menu__item header-flex-menu__item_title" role="menuitem">
+            Контакты
+        </a>
+
+    </div>
+                        </li>
+                        <li class="header-flex-menu__group is-hidden header-flex-menu__group_without-submenu" role="treeitem" data-flex-menu-item="">
+    <div>
+        <a href="/partnership" data-event-name="event-menu-/partnership-click" class="header-flex-menu__item header-flex-menu__item_title" role="menuitem">
+            Партнёрство
+        </a>
+
+    </div>
+                        </li>
+                        <li class="header-flex-menu__group is-hidden header-flex-menu__group_without-submenu" role="treeitem" data-flex-menu-item="">
+    <div>
+        <a href="/career" data-event-name="event-menu-/career-click" class="header-flex-menu__item header-flex-menu__item_title" role="menuitem">
+            Работа у&nbsp;нас
+        </a>
+
+    </div>
+                        </li>
+            </ul>
+    <ul class="header-flex-menu__body" data-flex-menu="" data-flex-menu-desktop="" data-type="complex" role="tree">
+                        <li class="header-flex-menu__group is-hidden " role="treeitem" data-flex-menu-item="">
+                            <div class="flex-menu-collapse" data-header-flex-menu-collapse="">
+                                <div class="flex-menu-collapse__title">
+        <a href="/about/info" data-event-name="event-menu-/surrogate/menu/about-click" class="header-flex-menu__item header-flex-menu__item_title" role="menuitem">
+            Компания
+        </a>
+                                    <button class="flex-menu-collapse__button" data-flex-menu-collapse-toggle="">
+                                        <div class="flex-menu-collapse__icon-wrap">
+                                            <img src="https://s.kontur.ru/common-v2/icons-ui/black/arrow-c-down/arrow-c-down-20-regular.svg" alt="" loading="lazy">
+                                        </div>
+                                    </button>
+                                </div>
+                                <div class="flex-menu-collapse__content">
+                                        <div class="flex-menu-collapse__subTitle ">
+        <a href="/about/info" data-event-name="event-menu-/about/info-click" class="header-flex-menu__item" role="menuitem">
+            О&nbsp;компании
+        </a>
+                                        </div>
+                                        <div class="flex-menu-collapse__subTitle ">
+        <a href="/about/management" data-event-name="event-menu-/about/management-click" class="header-flex-menu__item" role="menuitem">
+            Люди
+        </a>
+                                        </div>
+                                        <div class="flex-menu-collapse__subTitle ">
+        <a href="/about/invest" data-event-name="event-menu-/about/invest-click" class="header-flex-menu__item" role="menuitem">
+            Инвестиции
+        </a>
+                                        </div>
+                                        <div class="flex-menu-collapse__subTitle ">
+        <a href="/about/licences" data-event-name="event-menu-/about/licences-click" class="header-flex-menu__item" role="menuitem">
+            Лицензии
+        </a>
+                                        </div>
+                                        <div class="flex-menu-collapse__subTitle ">
+        <a href="/about/security" data-event-name="event-menu-/about/security-click" class="header-flex-menu__item" role="menuitem">
+            Программа поиска уязвимостей
+        </a>
+                                        </div>
+                                        <div class="flex-menu-collapse__subTitle ">
+        <a href="/brandbook" data-event-name="event-menu-/brandbook-click" class="header-flex-menu__item" role="menuitem">
+            Брендбук
+        </a>
+                                        </div>
+                                        <div class="flex-menu-collapse__subTitle ">
+        <a href="/about/uchastie-v-issledovaniyah" data-event-name="event-menu-/about/uchastie-v-issledovaniyah-click" class="header-flex-menu__item" role="menuitem">
+            Участие в&nbsp;исследованиях
+        </a>
+                                        </div>
+                                        <div class="flex-menu-collapse__subTitle ">
+        <a href="/about/podryad" data-event-name="event-menu-/about/podryad-click" class="header-flex-menu__item" role="menuitem">
+            Для&nbsp;подрядчиков
+        </a>
+                                        </div>
+                                        <div class="flex-menu-collapse__subTitle ">
+        <a href="/about/zakupki" data-event-name="event-menu-/about/zakupki-click" class="header-flex-menu__item" role="menuitem">
+            Наши закупки
+        </a>
+                                        </div>
+                                        <div class="flex-menu-collapse__subTitle ">
+        <a href="/lp/kso" data-event-name="event-menu-/lp/kso-click" class="header-flex-menu__item" role="menuitem">
+            Контур для&nbsp;общества
+        </a>
+                                        </div>
+                                        <div class="flex-menu-collapse__subTitle ">
+        <a href="/lp/konyukhov/1" data-event-name="event-menu-/lp/konyukhov/1-click" class="header-flex-menu__item" role="menuitem">
+            Экспедиция Конюхова
+        </a>
+                                        </div>
+                                </div>
+                            </div>
+                        </li>
+                        <li class="header-flex-menu__group is-hidden header-flex-menu__group_without-submenu" role="treeitem" data-flex-menu-item="">
+    <div>
+        <a href="/press/news" data-event-name="event-menu-/press/news-click" class="header-flex-menu__item header-flex-menu__item_title" role="menuitem">
+            Новости
+        </a>
+
+    </div>
+                        </li>
+                        <li class="header-flex-menu__group is-hidden header-flex-menu__group_without-submenu" role="treeitem" data-flex-menu-item="">
+    <div>
+        <a href="/press" data-event-name="event-menu-/press-click" class="header-flex-menu__item header-flex-menu__item_title" role="menuitem">
+            Пресс-центр
+        </a>
+
+    </div>
+                        </li>
+                        <li class="header-flex-menu__group is-hidden header-flex-menu__group_without-submenu" role="treeitem" data-flex-menu-item="">
+    <div>
+        <a href="/contacts" data-event-name="event-menu-/contacts-click" class="header-flex-menu__item header-flex-menu__item_title" role="menuitem">
+            Контакты
+        </a>
+
+    </div>
+                        </li>
+                        <li class="header-flex-menu__group is-hidden header-flex-menu__group_without-submenu" role="treeitem" data-flex-menu-item="">
+    <div>
+        <a href="/partnership" data-event-name="event-menu-/partnership-click" class="header-flex-menu__item header-flex-menu__item_title" role="menuitem">
+            Партнёрство
+        </a>
+
+    </div>
+                        </li>
+                        <li class="header-flex-menu__group is-hidden header-flex-menu__group_without-submenu" role="treeitem" data-flex-menu-item="">
+    <div>
+        <a href="/career" data-event-name="event-menu-/career-click" class="header-flex-menu__item header-flex-menu__item_title" role="menuitem">
+            Работа у&nbsp;нас
+        </a>
+
+    </div>
+                        </li>
+            </ul>
+
+            <div class="header-flex-menu__footer">
+                
+
+    <div class="header-menu header-menu_target-list header-menu_fill">
+        <div class="header-menu__item header-menu__item_all-product-link">
+    <a class="header-menu__link" href="https://kontur.ru/products" role="menuitem" tabindex="0">
+        Все продукты Контура
+    </a>
+        </div>
+    </div>
+
+
+<ul class="header-menu header-menu_target-buttons">
+</ul>
+            </div>
+    </div>
+    </li>
+</ul>
+        </nav>
+    </div>
+</header>
+
+         </div>
+                <main class="page-layout__content">
+            <div class="lp-styles" data-lp-styles="">
+                <div class="lp-forms">
+                    
+
+
+
+
+
+
+
+    
+
+
+     <svg version="1.1" width="0" height="0" viewBox="0 0 0 0" display="none"> <defs>  <g id="publications-comments-icon" fill="none"> <path fill-rule="evenodd" clip-rule="evenodd" d="M1 9.5C1 10.8807 2.11929 12 3.5 12H4V11H3.5C2.67157 11 2 10.3284 2 9.5L2 4.5C2 3.67157 2.67157 3 3.5 3L11.5 3C12.3284 3 13 3.67157 13 4.5V9.5C13 10.3284 12.3284 11 11.5 11H9.25L7.5 12L11.5 12C12.8807 12 14 10.8807 14 9.5V4.5C14 3.11929 12.8807 2 11.5 2H3.5C2.11929 2 1 3.11929 1 4.5V9.5Z" fill="currentColor"></path> <path d="M10 11.5H9.15139C9.05268 11.5 8.95617 11.5292 8.87404 11.584L5.27735 13.9818C4.94507 14.2033 4.5 13.9651 4.5 13.5657V12C4.5 11.7239 4.27614 11.5 4 11.5V11.5" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"></path> </g> <g id="eye-open-icon"> <path fill-rule="evenodd" clip-rule="evenodd" d="M7.99976 5.00082C6.34334 5.00082 5.00054 6.34362 5.00054 8.00005C5.00054 9.65647 6.34334 10.9993 7.99976 10.9993C9.65619 10.9993 10.999 9.65647 10.999 8.00005C10.999 6.34362 9.65619 5.00082 7.99976 5.00082ZM6.00054 8.00005C6.00054 6.89591 6.89562 6.00082 7.99976 6.00082C9.10391 6.00082 9.99899 6.89591 9.99899 8.00005C9.99899 9.10419 9.10391 9.99927 7.99976 9.99927C6.89562 9.99927 6.00054 9.10419 6.00054 8.00005Z" fill="currentColor"></path> <path fill-rule="evenodd" clip-rule="evenodd" d="M7.99977 2.75C4.59405 2.75 1.6823 4.85238 0.531405 7.81917C0.486276 7.9355 0.486277 8.0645 0.531405 8.18084C1.6823 11.1476 4.59405 13.25 7.99977 13.25C11.4055 13.25 14.3172 11.1476 15.4681 8.18083C15.5133 8.0645 15.5133 7.9355 15.4681 7.81917C14.3172 4.85238 11.4055 2.75 7.99977 2.75ZM7.99977 12.25C5.08352 12.25 2.58742 10.4929 1.53687 8C2.58742 5.50712 5.08352 3.75 7.99977 3.75C10.916 3.75 13.4121 5.50712 14.4627 8C13.4121 10.4929 10.916 12.25 7.99977 12.25Z" fill="currentColor"></path> </g>  </defs> </svg> <link rel="stylesheet" href="https://services.kontur.ru/articles/front/ver-935553610/build/css/framework.css"><link rel="stylesheet" href="https://services.kontur.ru/articles/front/ver-935553610/build/css/common.css"><link media="print" rel="stylesheet" href="https://services.kontur.ru/articles/front/ver-935553610/build/css/print.css"><style css-vars-ponyfill=""> :root { --color-primary-product: #FE4C4C; --color-primary-link: #015CCB; --color-accent-product: #6C1D45; }</style>
+ <link data-css-vars-ponyfill="" rel="stylesheet" href="https://services.kontur.ru/articles/front/ver-935553610/build/css/card-view.css"> <link rel="stylesheet" href="https://services.kontur.ru/articles/front/ver-935553610/build/css/rubric.css">        <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" width="0" height="0" viewBox="0 0 0 0" style="position:absolute;"> <defs> <filter id="ProductColorFilter" color-interpolation-filters="sRGB"> <feColorMatrix type="matrix" values="0 0 0 0 0.99607843 0 0 0 0 0.29803923 0 0 0 0 0.29803923 0 0 0 1 0"> </feColorMatrix> </filter> <filter id="InvertedProductColorFilter" color-interpolation-filters="sRGB"> <feColorMatrix type="matrix" values="0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 1 0"></feColorMatrix> </filter> <filter id="Color858585" color-interpolation-filters="sRGB"> <feColorMatrix type="matrix" values="0 0 0 0 0.49803922 0 0 0 0 0.5019608 0 0 0 0 0.52156866 0 0 0 1 0"></feColorMatrix> </filter> <filter id="ColorFC7630" color-interpolation-filters="sRGB"> <feColorMatrix type="matrix" values="0 0 0 0 0.9882353 0 0 0 0 0.4627451 0 0 0 0 0.1882353 0 0 0 1 0"></feColorMatrix> </filter> </defs> </svg> <div id="banner-contrast-block" hidden=""> <div class="no-background"></div></div><div class="service-article-embedded service-article-embedded_layout-common" data-service-articles-layout=""> <div class="lp-styles">  <div class="global-rubric" data-tid="GlobalRubricator" data-rubricator=""> <div class="global-rubric__container"> <div class="global-rubric__content"> <div class="global-rubric__tabs" data-event-name="event-articles-rubricator-list-click" data-rubricator-tabs=""> <nav class="global-rubric__nav" data-rubricator-nav="">  <a href="https://kontur.ru/press/news" data-tid="Rubric" class="global-rubric__nav-item"> <div class="global-rubric__nav-text"> Все </div> </a>  <a href="https://kontur.ru/press/news/company" data-tid="Rubric" class="global-rubric__nav-item"> <div class="global-rubric__nav-text"> О&nbsp;компании </div> </a>  <a href="https://kontur.ru/press/news/development" data-tid="RubricActive" class="global-rubric__nav-item global-rubric__nav-item_active" data-rubricator-nav-item-active=""> <div class="global-rubric__nav-text">Продукты </div> </a>  <a href="https://kontur.ru/press/news/cifrovizaciya-biznesa" data-tid="Rubric" class="global-rubric__nav-item"> <div class="global-rubric__nav-text"> Цифровизация бизнеса </div> </a>  <a href="https://kontur.ru/press/news/analitica" data-tid="Rubric" class="global-rubric__nav-item"> <div class="global-rubric__nav-text"> Аналитика </div> </a>  <a href="https://kontur.ru/press/news/sustainable-development" data-tid="Rubric" class="global-rubric__nav-item"> <div class="global-rubric__nav-text"> Устойчивое развитие </div> </a>  <a href="https://kontur.ru/press/news/meropriyatiya" data-tid="Rubric" class="global-rubric__nav-item"> <div class="global-rubric__nav-text"> Мероприятия </div> </a>  </nav> <div class="global-rubric__more" data-rubricator-more=""> <div class="global-rubric__more-icon" data-rubricator-more-button=""> <img class="icon-dots" src="https://s.kontur.ru/common-v2/icons-ui/black/ui-menu-dots-3-h/ui-menu-dots-3-h-20-regular.svg" width="20" height="20" aria-hidden="true">  <img class="icon-down" src="https://s.kontur.ru/common-v2/icons-ui/black/arrow-c-down/arrow-c-down-16-regular.svg" width="16" height="16" aria-hidden="true">  </div> </div>  </div> </div> </div> <div class="global-rubric__container global-rubric__container_compact"> <div class="global-rubric__content" hidden="" data-rubricator-content-compact=""> <div class="global-rubric__tabs" data-event-name="event-articles-rubricator-list-sticky-click"> <nav class="global-rubric__nav" data-rubricator-compact-nav=""></nav> <div class="global-rubric__more" data-rubricator-more=""> <div class="global-rubric__more-icon" data-rubricator-more-button=""> <img class="icon-dots" src="https://s.kontur.ru/common-v2/icons-ui/black/ui-menu-dots-3-h/ui-menu-dots-3-h-20-regular.svg" width="20" height="20" aria-hidden="true">  <img class="icon-down" src="https://s.kontur.ru/common-v2/icons-ui/black/arrow-c-down/arrow-c-down-16-regular.svg" width="16" height="16" aria-hidden="true">  </div> <div class="global-rubric__listbox" data-rubricator-listbox="" hidden=""></div>  </div>  </div> </div> </div> </div>  <section class="content-head content-head_align-center"> <div class="container"> <div class="content-head__inner"> <div class="content-head__title content-head__title_size-xlarge"> <h1 class="content-head__title-text" data-tid="RubricTitle">Продукты</h1>  </div>  </div> </div> </section>  <section class="section section_no-indents"> <div class="section-block section-block_no-indents"> <div class="section-block__content">   <div class="sa9 " data-bind="loadingMoreContainer">  <div data-item-id="90396" class="sa9__item sa9__item_size-small">  <article class="sa8 sa8_size-small" style="" data-article-id="90396"> <div class="sa8__heading"> <div class="sa8__image"> <a class="sa8-image" href="https://kontur.ru/press/news/90396-novaya_integraciya_konturdiadoka_s_1sfresh" tabindex="-1" data-preview-image=""> <picture> <source srcset="https://services.kontur.ru/Files/Modules/Article/90396_big_sm_1x.png?t=1796287394&amp;cached=True" media="(max-width: 767px)"> <img src="https://services.kontur.ru/Files/Modules/Article/90396_big_md_1x.png?t=1796287394&amp;cached=True" loading="lazy" alt="Более 200 компаний протестировали новую интеграцию Контур.Диадока с&nbsp;1С:Фреш"> </picture> </a>  </div>  </div> <div class="sa8__announcement"> <div class="sa6"> <div class="sa6__body"> <a href="https://kontur.ru/press/news/90396-novaya_integraciya_konturdiadoka_s_1sfresh" class="sa6__title" data-tid="PublicationAnnouncementHeader" role="heading" aria-level="2"> Более 200 компаний протестировали новую интеграцию Контур.Диадока с&nbsp;1С:Фреш </a>  </div><time class="date-block sa6__date" datetime="2026-12-3"> <span class="date-block__day">3</span> <span class="date-block__month">&nbsp;декабря</span></time> <span class="sa6__footer-item sa6__footer-item_link" tabindex="-1"> <a href="https://kontur.ru/press/news/development">Продукты</a>  </span>  </div>  </div> <a href="https://kontur.ru/press/news/90396-novaya_integraciya_konturdiadoka_s_1sfresh" class="sa8__link">Читать →</a> </article>   </div>  <div data-item-id="89834" class="sa9__item sa9__item_size-small">  <article class="sa8 sa8_size-small" style="" data-article-id="89834"> <div class="sa8__heading"> <div class="sa8__image"> <a class="sa8-image" href="https://kontur.ru/press/news/89834-uskoril_registraciyu_sobytij_bezopasnosti" tabindex="-1" data-preview-image=""> <picture> <source srcset="https://services.kontur.ru/Files/Modules/Article/89834_big_sm_1x.png?t=1796119418&amp;cached=True" media="(max-width: 767px)"> <img src="https://services.kontur.ru/Files/Modules/Article/89834_big_md_1x.png?t=1796119418&amp;cached=True" loading="lazy" alt="Сервис «ID от&nbsp;Контур.Эгиды» ускорил регистрацию событий безопасности до&nbsp;пяти секунд"> </picture> </a>  </div>  </div> <div class="sa8__announcement"> <div class="sa6"> <div class="sa6__body"> <a href="https://kontur.ru/press/news/89834-uskoril_registraciyu_sobytij_bezopasnosti" class="sa6__title" data-tid="PublicationAnnouncementHeader" role="heading" aria-level="2"> Сервис «ID от&nbsp;Контур.Эгиды» ускорил регистрацию событий безопасности до&nbsp;пяти секунд </a>  </div><time class="date-block sa6__date" datetime="2026-12-1"> <span class="date-block__day">1</span> <span class="date-block__month">&nbsp;декабря</span></time> <span class="sa6__footer-item sa6__footer-item_link" tabindex="-1"> <a href="https://kontur.ru/press/news/development">Продукты</a>  </span>  </div>  </div> <a href="https://kontur.ru/press/news/89834-uskoril_registraciyu_sobytij_bezopasnosti" class="sa8__link">Читать →</a> </article>   </div>  <div data-item-id="89729" class="sa9__item sa9__item_size-small">  <article class="sa8 sa8_size-small" style="" data-article-id="89729"> <div class="sa8__heading"> <div class="sa8__image"> <a class="sa8-image" href="https://kontur.ru/press/news/89729-auditoriya_mobilnogo_prilozheniya" tabindex="-1" data-preview-image=""> <picture> <source srcset="https://services.kontur.ru/Files/Modules/Article/89729_big_sm_1x.png?t=1795783181&amp;cached=True" media="(max-width: 767px)"> <img src="https://services.kontur.ru/Files/Modules/Article/89729_big_md_1x.png?t=1795783181&amp;cached=True" loading="lazy" alt="Аудитория мобильного приложения Контур.Диадока выросла в&nbsp;2,5 раза"> </picture> </a>  </div>  </div> <div class="sa8__announcement"> <div class="sa6"> <div class="sa6__body"> <a href="https://kontur.ru/press/news/89729-auditoriya_mobilnogo_prilozheniya" class="sa6__title" data-tid="PublicationAnnouncementHeader" role="heading" aria-level="2"> Аудитория мобильного приложения Контур.Диадока выросла в&nbsp;2,5 раза </a>  </div><time class="date-block sa6__date" datetime="2026-11-27"> <span class="date-block__day">27</span> <span class="date-block__month">&nbsp;ноября</span></time> <span class="sa6__footer-item sa6__footer-item_link" tabindex="-1"> <a href="https://kontur.ru/press/news/development">Продукты</a>  </span>  </div>  </div> <a href="https://kontur.ru/press/news/89729-auditoriya_mobilnogo_prilozheniya" class="sa8__link">Читать →</a> </article>   </div>  <div data-item-id="89708" class="sa9__item sa9__item_size-small">  <article class="sa8 sa8_size-small" style="" data-article-id="89708"> <div class="sa8__heading"> <div class="sa8__image"> <a class="sa8-image" href="https://kontur.ru/press/news/89708-aa_eksist_info_pereshla_na_nalogovyj_monitoring" tabindex="-1" data-preview-image=""> <picture> <source srcset="https://services.kontur.ru/Files/Modules/Article/89708_big_sm_1x.png?t=1795705601&amp;cached=True" media="(max-width: 767px)"> <img src="https://services.kontur.ru/Files/Modules/Article/89708_big_md_1x.png?t=1795705601&amp;cached=True" loading="lazy" alt="«А+А&nbsp;Эксист-Инфо» перешла на&nbsp;налоговый мониторинг за&nbsp;4,5 месяца без&nbsp;перестройки учетной системы"> </picture> </a>  </div>  </div> <div class="sa8__announcement"> <div class="sa6"> <div class="sa6__body"> <a href="https://kontur.ru/press/news/89708-aa_eksist_info_pereshla_na_nalogovyj_monitoring" class="sa6__title" data-tid="PublicationAnnouncementHeader" role="heading" aria-level="2"> «А+А&nbsp;Эксист-Инфо» перешла на&nbsp;налоговый мониторинг за&nbsp;4,5 месяца без&nbsp;перестройки учетной системы </a>  </div><time class="date-block sa6__date" datetime="2026-11-26"> <span class="date-block__day">26</span> <span class="date-block__month">&nbsp;ноября</span></time> <span class="sa6__footer-item sa6__footer-item_link" tabindex="-1"> <a href="https://kontur.ru/press/news/development">Продукты</a>  </span>  </div>  </div> <a href="https://kontur.ru/press/news/89708-aa_eksist_info_pereshla_na_nalogovyj_monitoring" class="sa8__link">Читать →</a> </article>   </div>  <div data-item-id="89671" class="sa9__item sa9__item_size-small">  <article class="sa8 sa8_card sa8_size-small" style="background: #f5f5f6" data-article-id="89671"> <div class="sa8__heading"> </div> <div class="sa8__announcement"> <div class="sa6"> <div class="sa6__body"> <a href="https://kontur.ru/press/news/89671-sozdavat_platezhki_iz_neformalizovannyh_schetov" class="sa6__title" data-tid="PublicationAnnouncementHeader" role="heading" aria-level="2"> В&nbsp;Контур.Диадоке появилась возможность создавать платежки из&nbsp;неформализованных счетов </a>  </div><time class="date-block sa6__date" datetime="2026-11-25"> <span class="date-block__day">25</span> <span class="date-block__month">&nbsp;ноября</span></time> <span class="sa6__footer-item sa6__footer-item_link" tabindex="-1"> <a href="https://kontur.ru/press/news/development">Продукты</a>  </span>  </div>  </div> <a href="https://kontur.ru/press/news/89671-sozdavat_platezhki_iz_neformalizovannyh_schetov" class="sa8__link">Читать →</a> </article>   </div>  <div data-item-id="89638" class="sa9__item sa9__item_size-small">  <article class="sa8 sa8_size-small" style="" data-article-id="89638"> <div class="sa8__heading"> <div class="sa8__image"> <a class="sa8-image" href="https://kontur.ru/press/news/89638-obmen_epd_v_1s_pri_podderzhke_kontura" tabindex="-1" data-preview-image=""> <picture> <source srcset="https://services.kontur.ru/Files/Modules/Article/89638_big_sm_1x.png?t=1795527121&amp;cached=True" media="(max-width: 767px)"> <img src="https://services.kontur.ru/Files/Modules/Article/89638_big_md_1x.png?t=1795527121&amp;cached=True" loading="lazy" alt="ГАП «Ресурс» самостоятельно настроила обмен ЭПД в&nbsp;1С при&nbsp;поддержке Контура"> </picture> </a>  </div>  </div> <div class="sa8__announcement"> <div class="sa6"> <div class="sa6__body"> <a href="https://kontur.ru/press/news/89638-obmen_epd_v_1s_pri_podderzhke_kontura" class="sa6__title" data-tid="PublicationAnnouncementHeader" role="heading" aria-level="2"> ГАП «Ресурс» самостоятельно настроила обмен ЭПД в&nbsp;1С при&nbsp;поддержке Контура </a>  </div><time class="date-block sa6__date" datetime="2026-11-24"> <span class="date-block__day">24</span> <span class="date-block__month">&nbsp;ноября</span></time> <span class="sa6__footer-item sa6__footer-item_link" tabindex="-1"> <a href="https://kontur.ru/press/news/development">Продукты</a>  </span>  </div>  </div> <a href="https://kontur.ru/press/news/89638-obmen_epd_v_1s_pri_podderzhke_kontura" class="sa8__link">Читать →</a> </article>   </div>  <div data-item-id="89386" class="sa9__item sa9__item_size-small">  <article class="sa8 sa8_card sa8_size-small" style="background: #f5f5f6" data-article-id="89386"> <div class="sa8__heading"> </div> <div class="sa8__announcement"> <div class="sa6"> <div class="sa6__body"> <a href="https://kontur.ru/press/news/89386-v_konturdiadoke_s_pomoshhyu_ii_obrabotano_okolo_milliona_dokumentov" class="sa6__title" data-tid="PublicationAnnouncementHeader" role="heading" aria-level="2"> В&nbsp;Контур.Диадоке с&nbsp;помощью ИИ обработано около миллиона документов </a>  </div><time class="date-block sa6__date" datetime="2026-11-16"> <span class="date-block__day">16</span> <span class="date-block__month">&nbsp;ноября</span></time> <span class="sa6__footer-item sa6__footer-item_link" tabindex="-1"> <a href="https://kontur.ru/press/news/development">Продукты</a>  </span>  </div>  </div> <a href="https://kontur.ru/press/news/89386-v_konturdiadoke_s_pomoshhyu_ii_obrabotano_okolo_milliona_dokumentov" class="sa8__link">Читать →</a> </article>   </div>  <div data-item-id="89330" class="sa9__item sa9__item_size-small">  <article class="sa8 sa8_size-small" style="" data-article-id="89330"> <div class="sa8__heading"> <div class="sa8__image"> <a class="sa8-image" href="https://kontur.ru/press/news/89330-kontur_uprostil_podklyuchenie_k_edo" tabindex="-1" data-preview-image=""> <picture> <source srcset="https://services.kontur.ru/Files/Modules/Article/89330_big_sm_1x.png?t=1794482917&amp;cached=True" media="(max-width: 767px)"> <img src="https://services.kontur.ru/Files/Modules/Article/89330_big_md_1x.png?t=1794482917&amp;cached=True" loading="lazy" alt="Контур упростил подключение к&nbsp;ЭДО и&nbsp;подписание документов через&nbsp;«Госключ»"> </picture> </a>  </div>  </div> <div class="sa8__announcement"> <div class="sa6"> <div class="sa6__body"> <a href="https://kontur.ru/press/news/89330-kontur_uprostil_podklyuchenie_k_edo" class="sa6__title" data-tid="PublicationAnnouncementHeader" role="heading" aria-level="2"> Контур упростил подключение к&nbsp;ЭДО и&nbsp;подписание документов через&nbsp;«Госключ» </a>  </div><time class="date-block sa6__date" datetime="2026-11-12"> <span class="date-block__day">12</span> <span class="date-block__month">&nbsp;ноября</span></time> <span class="sa6__footer-item sa6__footer-item_link" tabindex="-1"> <a href="https://kontur.ru/press/news/development">Продукты</a>  </span>  </div>  </div> <a href="https://kontur.ru/press/news/89330-kontur_uprostil_podklyuchenie_k_edo" class="sa8__link">Читать →</a> </article>   </div>  <div data-item-id="89324" class="sa9__item sa9__item_size-small">  <article class="sa8 sa8_size-small" style="" data-article-id="89324"> <div class="sa8__heading"> <div class="sa8__image"> <a class="sa8-image" href="https://kontur.ru/press/news/89324-priznaki_vnutrennih_ugroz_s_pomoshhyu_ii" tabindex="-1" data-preview-image=""> <picture> <source srcset="https://services.kontur.ru/Files/Modules/Article/89324_big_sm_1x.png?t=1794472790&amp;cached=True" media="(max-width: 767px)"> <img src="https://services.kontur.ru/Files/Modules/Article/89324_big_md_1x.png?t=1794472790&amp;cached=True" loading="lazy" alt="Staffcop научился выявлять признаки внутренних угроз с&nbsp;помощью ИИ"> </picture> </a>  </div>  </div> <div class="sa8__announcement"> <div class="sa6"> <div class="sa6__body"> <a href="https://kontur.ru/press/news/89324-priznaki_vnutrennih_ugroz_s_pomoshhyu_ii" class="sa6__title" data-tid="PublicationAnnouncementHeader" role="heading" aria-level="2"> Staffcop научился выявлять признаки внутренних угроз с&nbsp;помощью ИИ </a>  </div><time class="date-block sa6__date" datetime="2026-11-12"> <span class="date-block__day">12</span> <span class="date-block__month">&nbsp;ноября</span></time> <span class="sa6__footer-item sa6__footer-item_link" tabindex="-1"> <a href="https://kontur.ru/press/news/development">Продукты</a>  </span>  </div>  </div> <a href="https://kontur.ru/press/news/89324-priznaki_vnutrennih_ugroz_s_pomoshhyu_ii" class="sa8__link">Читать →</a> </article>   </div>  <div id="subscribe" class="sa9__item sa9__item_subscription"> <div class="row"> <div class="col-md-10 col-lg-8"> <!--noindex--> <div class="subscription subscription_align-left" data-subscription-control-form="" data-tid=""> <div role="heading" aria-level="2" class="subscription__title"> <span class="d-none d-sm-inline">Будь в курсе — подпишись на новости компании</span> <span class="d-sm-none">Подпишись на новости компании</span>  </div> <form action="" class="subscription__form form-vertical form" data-action="https://kontur.ru/ajax/subscribe/common" data-event="subscribe-articles-rubric" id="subscribe-form" method="post"> <div class="subscription__form-inner"> <div class="subscription__input-wrap"> <input class="subscription__input" data-bind="subscriptionEmailInput" data-default-value="" data-val="true" data-val-required="Заполните поле" name="SubscriptionForm.Liame" placeholder="Электронная почта" type="text" value=""> <span class="subscription__submit subscription__submit_button" data-subscription-control-submit=""> <button type="submit" class="hiddenSubmit" aria-label="Подписаться"></button> Подписаться <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <path d="M21 12L3 12" stroke="#15151d" stroke-width="2" stroke-linecap="round"></path>
+    <path d="M14.0625 19.875L20.3465 13.591C21.2252 12.7123 21.2252 11.2877 20.3465 10.409L14.0625 4.125" stroke="#15151d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+</svg>
+ </span> <input class="hide" name="SubscriptionForm.Email" type="text" value=""> </div> <span class="field-validation-valid" data-valmsg-for="SubscriptionForm.Liame" data-valmsg-replace="true"></span> <div class="subscription__options" hidden="" data-bind="showOnFocus"> <div class="form-input-wrap">  <div class="form-checkbox form-checkbox_custom"> <label> <input type="checkbox" class="form-input-checkbox" data-rubric-id="MAIN_NEWS"> <span class="form-caption">Главные новости</span> </label> </div>  <div class="form-checkbox form-checkbox_custom"> <label> <input type="checkbox" class="form-input-checkbox" data-rubric-id="ABOUT_NEWS"> <span class="form-caption">О&nbsp;компании</span> </label> </div>  <div class="form-checkbox form-checkbox_custom"> <label> <input type="checkbox" checked="" class="form-input-checkbox" data-rubric-id="DEVELOPMENT_NEWS"> <span class="form-caption">Новости разработки</span> </label> </div>  <div class="form-checkbox form-checkbox_custom"> <label> <input type="checkbox" class="form-input-checkbox" data-rubric-id="ANALYTICS_NEWS"> <span class="form-caption">Аналитика</span> </label> </div>  <div class="form-checkbox form-checkbox_custom"> <label> <input type="checkbox" class="form-input-checkbox" data-rubric-id="SUPPORT_NEWS"> <span class="form-caption">Меры поддержки</span> </label> </div>  <div class="form-checkbox form-checkbox_custom"> <label> <input type="checkbox" class="form-input-checkbox" data-rubric-id="REFERRAL_NEWS"> <span class="form-caption">Реферальная программа</span> </label> </div>  <input name="SubscriptionForm.ErrorMessage" type="hidden" value=""> </div> </div>  <div class="subscription__policy" data-subscription-control-policy="" hidden="" data-bind="showOnFocus"> <text> Подписываясь, вы подтверждаете <a target="_blank" href="https://kontur.ru/about/policy/web">согласие</a> на&nbsp;обработку персональных данных лиц из&nbsp;формы. </text> </div> <input data-val="true" data-val-required="The RegionId field is required." name="SubscriptionForm.RegionId" type="hidden" value="66"> <input data-rubrics-raw="" name="SubscriptionForm.RubricIdsRaw" type="hidden" value=""> <input id="SubscriptionForm_SubscriptionFormId" name="SubscriptionForm.SubscriptionFormId" type="hidden" value="22"> <input data-utm="" id="SubscriptionForm_Utm" name="SubscriptionForm.Utm" type="hidden" value=""> <input data-page="" id="SubscriptionForm_Page" name="SubscriptionForm.Page" type="hidden" value=""> <input data-val="true" data-val-required="The SubscriptionType field is required." id="SubscriptionForm_SubscriptionType" name="SubscriptionForm.SubscriptionType" type="hidden" value="Portal"> <input id="SubscriptionForm_FormIdentifier" name="SubscriptionForm.FormIdentifier" type="hidden" value="77777"> </div> <div data-subscription-control-success-container=""> <div class="subscription-success" data-subscription-control-success-message=""> <div class="subscription-success__icon"> <svg width="42" height="42" viewBox="0 0 42 42" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <path d="M9.80078 21.766L16.0208 27.986C16.8018 28.767 18.0681 28.767 18.8492 27.986L34.5461 12.2891" stroke="#15151d" stroke-width="2.5"></path>
+</svg> </div> <div class="subscription-success__message js-successMessage"></div> </div> </div></form> <ul class="subscription__social-list" data-subscription-control-social="">  <li class="subscription__social-item"> <a href="https://t.me/skbkontur_official" target="_blank" rel="nofollow noopener noreferrer" class="subscription__social-link" aria-label="LogoTelegram" data-event-name="event-subscribe-articles-social-LogoTelegram-click"> <img class="subscription__social-icon" src="https://s.kontur.ru/common-v2/icons-ui/black/logo-telegram/logo-telegram-32-regular.svg" alt="LogoTelegram-icon" loading="lazy" aria-hidden="true"> </a> </li>  <li class="subscription__social-item"> <a href="https://vk.com/skbkontur" target="_blank" rel="nofollow noopener noreferrer" class="subscription__social-link" aria-label="LogoVk" data-event-name="event-subscribe-articles-social-LogoVk-click"> <img class="subscription__social-icon" src="https://s.kontur.ru/common-v2/icons-ui/black/logo-vk/logo-vk-32-regular.svg" alt="LogoVk-icon" loading="lazy" aria-hidden="true"> </a> </li>  <li class="subscription__social-item"> <a href="https://www.youtube.com/@konturblog" target="_blank" rel="nofollow noopener noreferrer" class="subscription__social-link" aria-label="LogoYoutube" data-event-name="event-subscribe-articles-social-LogoYoutube-click"> <img class="subscription__social-icon" src="https://s.kontur.ru/common-v2/icons-ui/black/logo-youtube/logo-youtube-32-regular.svg" alt="LogoYoutube-icon" loading="lazy" aria-hidden="true"> </a> </li>  </ul>  </div><!--/noindex--> </div> </div> </div>  <div data-item-id="89273" class="sa9__item sa9__item_size-small">  <article class="sa8 sa8_size-small" style="" data-article-id="89273"> <div class="sa8__heading"> <div class="sa8__image"> <a class="sa8-image" href="https://kontur.ru/press/news/89273-avtomaticheskoe_planirovanie_uborok" tabindex="-1" data-preview-image=""> <picture> <source srcset="https://services.kontur.ru/Files/Modules/Article/89273_big_sm_1x.png?t=1794219331&amp;cached=True" media="(max-width: 767px)"> <img src="https://services.kontur.ru/Files/Modules/Article/89273_big_md_1x.png?t=1794219331&amp;cached=True" loading="lazy" alt="В&nbsp;Контур.Отеле появилось автоматическое планирование уборок"> </picture> </a>  </div>  </div> <div class="sa8__announcement"> <div class="sa6"> <div class="sa6__body"> <a href="https://kontur.ru/press/news/89273-avtomaticheskoe_planirovanie_uborok" class="sa6__title" data-tid="PublicationAnnouncementHeader" role="heading" aria-level="2"> В&nbsp;Контур.Отеле появилось автоматическое планирование уборок </a>  </div><time class="date-block sa6__date" datetime="2026-11-9"> <span class="date-block__day">9</span> <span class="date-block__month">&nbsp;ноября</span></time> <span class="sa6__footer-item sa6__footer-item_link" tabindex="-1"> <a href="https://kontur.ru/press/news/development">Продукты</a>  </span>  </div>  </div> <a href="https://kontur.ru/press/news/89273-avtomaticheskoe_planirovanie_uborok" class="sa8__link">Читать →</a> </article>   </div>  <div data-item-id="89271" class="sa9__item sa9__item_size-small">  <article class="sa8 sa8_size-small" style="" data-article-id="89271"> <div class="sa8__heading"> <div class="sa8__image"> <a class="sa8-image" href="https://kontur.ru/press/news/89271-organizacii_so_skrytymi_rukovoditelyami" tabindex="-1" data-preview-image=""> <picture> <source srcset="https://services.kontur.ru/Files/Modules/Article/89271_big_sm_1x.png?t=1794218846&amp;cached=True" media="(max-width: 767px)"> <img src="https://services.kontur.ru/Files/Modules/Article/89271_big_md_1x.png?t=1794218846&amp;cached=True" loading="lazy" alt="Организации со&nbsp;скрытыми руководителями могут выпускать МЧД в&nbsp;Контур.Доверенности"> </picture> </a>  </div>  </div> <div class="sa8__announcement"> <div class="sa6"> <div class="sa6__body"> <a href="https://kontur.ru/press/news/89271-organizacii_so_skrytymi_rukovoditelyami" class="sa6__title" data-tid="PublicationAnnouncementHeader" role="heading" aria-level="2"> Организации со&nbsp;скрытыми руководителями могут выпускать МЧД в&nbsp;Контур.Доверенности </a>  </div><time class="date-block sa6__date" datetime="2026-11-9"> <span class="date-block__day">9</span> <span class="date-block__month">&nbsp;ноября</span></time> <span class="sa6__footer-item sa6__footer-item_link" tabindex="-1"> <a href="https://kontur.ru/press/news/development">Продукты</a>  </span>  </div>  </div> <a href="https://kontur.ru/press/news/89271-organizacii_so_skrytymi_rukovoditelyami" class="sa8__link">Читать →</a> </article>   </div>  <div data-item-id="89189" class="sa9__item sa9__item_size-small">  <article class="sa8 sa8_size-small" style="" data-article-id="89189"> <div class="sa8__heading"> <div class="sa8__image"> <a class="sa8-image" href="https://kontur.ru/press/news/89189-etrn_v_mobilnom_prilozhenii_logistiki_ot_konturdiadoka" tabindex="-1" data-preview-image=""> <picture> <source srcset="https://services.kontur.ru/Files/Modules/Article/89189_big_sm_1x.png?t=1793700195&amp;cached=True" media="(max-width: 767px)"> <img src="https://services.kontur.ru/Files/Modules/Article/89189_big_md_1x.png?t=1793700195&amp;cached=True" loading="lazy" alt="Грузоотправители теперь могут подписывать ЭТрН в&nbsp;мобильном приложении Логистики от&nbsp;Контур.Диадока"> </picture> </a>  </div>  </div> <div class="sa8__announcement"> <div class="sa6"> <div class="sa6__body"> <a href="https://kontur.ru/press/news/89189-etrn_v_mobilnom_prilozhenii_logistiki_ot_konturdiadoka" class="sa6__title" data-tid="PublicationAnnouncementHeader" role="heading" aria-level="2"> Грузоотправители теперь могут подписывать ЭТрН в&nbsp;мобильном приложении Логистики от&nbsp;Контур.Диадока </a>  </div><time class="date-block sa6__date" datetime="2026-11-3"> <span class="date-block__day">3</span> <span class="date-block__month">&nbsp;ноября</span></time> <span class="sa6__footer-item sa6__footer-item_link" tabindex="-1"> <a href="https://kontur.ru/press/news/development">Продукты</a>  </span>  </div>  </div> <a href="https://kontur.ru/press/news/89189-etrn_v_mobilnom_prilozhenii_logistiki_ot_konturdiadoka" class="sa8__link">Читать →</a> </article>   </div>  <div data-item-id="89145" class="sa9__item sa9__item_size-small">  <article class="sa8 sa8_size-small" style="" data-article-id="89145"> <div class="sa8__heading"> <div class="sa8__image"> <a class="sa8-image" href="https://kontur.ru/press/news/89145-sovmestimost_s_aktualnoj_versiej_platformy_kommunikacij_express" tabindex="-1" data-preview-image=""> <picture> <source srcset="https://services.kontur.ru/Files/Modules/Article/89145_big_sm_1x.png?t=1793611902&amp;cached=True" media="(max-width: 767px)"> <img src="https://services.kontur.ru/Files/Modules/Article/89145_big_md_1x.png?t=1793611902&amp;cached=True" loading="lazy" alt="Staffcop подтвердил совместимость с&nbsp;актуальной версией платформы коммуникаций eXpress"> </picture> </a>  </div>  </div> <div class="sa8__announcement"> <div class="sa6"> <div class="sa6__body"> <a href="https://kontur.ru/press/news/89145-sovmestimost_s_aktualnoj_versiej_platformy_kommunikacij_express" class="sa6__title" data-tid="PublicationAnnouncementHeader" role="heading" aria-level="2"> Staffcop подтвердил совместимость с&nbsp;актуальной версией платформы коммуникаций eXpress </a>  </div><time class="date-block sa6__date" datetime="2026-11-2"> <span class="date-block__day">2</span> <span class="date-block__month">&nbsp;ноября</span></time> <span class="sa6__footer-item sa6__footer-item_link" tabindex="-1"> <a href="https://kontur.ru/press/news/development">Продукты</a>  </span>  </div>  </div> <a href="https://kontur.ru/press/news/89145-sovmestimost_s_aktualnoj_versiej_platformy_kommunikacij_express" class="sa8__link">Читать →</a> </article>   </div>  <div data-item-id="89077" class="sa9__item sa9__item_size-small">  <article class="sa8 sa8_size-small" style="" data-article-id="89077"> <div class="sa8__heading"> <div class="sa8__image"> <a class="sa8-image" href="https://kontur.ru/press/news/89077-kontur_otel_obnovil_uchet_gostej" tabindex="-1" data-preview-image=""> <picture> <source srcset="https://services.kontur.ru/Files/Modules/Article/89077_big_sm_1x.png?t=1793178988&amp;cached=True" media="(max-width: 767px)"> <img src="https://services.kontur.ru/Files/Modules/Article/89077_big_md_1x.png?t=1793178988&amp;cached=True" loading="lazy" alt="Контур.Отель обновил Учет гостей: все уведомления для&nbsp;МВД в&nbsp;одном разделе"> </picture> </a>  </div>  </div> <div class="sa8__announcement"> <div class="sa6"> <div class="sa6__body"> <a href="https://kontur.ru/press/news/89077-kontur_otel_obnovil_uchet_gostej" class="sa6__title" data-tid="PublicationAnnouncementHeader" role="heading" aria-level="2"> Контур.Отель обновил Учет гостей: все уведомления для&nbsp;МВД в&nbsp;одном разделе </a>  </div><time class="date-block sa6__date" datetime="2026-10-28"> <span class="date-block__day">28</span> <span class="date-block__month">&nbsp;октября</span></time> <span class="sa6__footer-item sa6__footer-item_link" tabindex="-1"> <a href="https://kontur.ru/press/news/development">Продукты</a>  </span>  </div>  </div> <a href="https://kontur.ru/press/news/89077-kontur_otel_obnovil_uchet_gostej" class="sa8__link">Читать →</a> </article>   </div>  <div data-item-id="89042" class="sa9__item sa9__item_size-small">  <article class="sa8 sa8_size-small" style="" data-article-id="89042"> <div class="sa8__heading"> <div class="sa8__image"> <a class="sa8-image" href="https://kontur.ru/press/news/89042-podbirat_tendery_dlya_sdelok_stalo_proshhe" tabindex="-1" data-preview-image=""> <picture> <source srcset="https://services.kontur.ru/Files/Modules/Article/89042_big_sm_1x.png?t=1793015975&amp;cached=True" media="(max-width: 767px)"> <img src="https://services.kontur.ru/Files/Modules/Article/89042_big_md_1x.png?t=1793015975&amp;cached=True" loading="lazy" alt="Подбирать тендеры для&nbsp;сделок стало проще: в&nbsp;Контур.Закупках появились ИИ‑возможности"> </picture> </a>  </div>  </div> <div class="sa8__announcement"> <div class="sa6"> <div class="sa6__body"> <a href="https://kontur.ru/press/news/89042-podbirat_tendery_dlya_sdelok_stalo_proshhe" class="sa6__title" data-tid="PublicationAnnouncementHeader" role="heading" aria-level="2"> Подбирать тендеры для&nbsp;сделок стало проще: в&nbsp;Контур.Закупках появились ИИ‑возможности </a>  </div><time class="date-block sa6__date" datetime="2026-10-26"> <span class="date-block__day">26</span> <span class="date-block__month">&nbsp;октября</span></time> <span class="sa6__footer-item sa6__footer-item_link" tabindex="-1"> <a href="https://kontur.ru/press/news/development">Продукты</a>  </span>  </div>  </div> <a href="https://kontur.ru/press/news/89042-podbirat_tendery_dlya_sdelok_stalo_proshhe" class="sa8__link">Читать →</a> </article>   </div>  <div data-item-id="88956" class="sa9__item sa9__item_size-small">  <article class="sa8 sa8_size-small" style="" data-article-id="88956"> <div class="sa8__heading"> <div class="sa8__image"> <a class="sa8-image" href="https://kontur.ru/press/news/88956-ii_assistent_konturfokusa_teper_proveryaet_i_ip_i_yurlic" tabindex="-1" data-preview-image=""> <picture> <source srcset="https://services.kontur.ru/Files/Modules/Article/88956_big_sm_1x.png?t=1792662920&amp;cached=True" media="(max-width: 767px)"> <img src="https://services.kontur.ru/Files/Modules/Article/88956_big_md_1x.png?t=1792662920&amp;cached=True" loading="lazy" alt="ИИ-ассистент Контур.Фокуса теперь проверяет и&nbsp;ИП, и&nbsp;юрлиц"> </picture> </a>  </div>  </div> <div class="sa8__announcement"> <div class="sa6"> <div class="sa6__body"> <a href="https://kontur.ru/press/news/88956-ii_assistent_konturfokusa_teper_proveryaet_i_ip_i_yurlic" class="sa6__title" data-tid="PublicationAnnouncementHeader" role="heading" aria-level="2"> ИИ-ассистент Контур.Фокуса теперь проверяет и&nbsp;ИП, и&nbsp;юрлиц </a>  </div><time class="date-block sa6__date" datetime="2026-10-22"> <span class="date-block__day">22</span> <span class="date-block__month">&nbsp;октября</span></time> <span class="sa6__footer-item sa6__footer-item_link" tabindex="-1"> <a href="https://kontur.ru/press/news/development">Продукты</a>  </span>  </div>  </div> <a href="https://kontur.ru/press/news/88956-ii_assistent_konturfokusa_teper_proveryaet_i_ip_i_yurlic" class="sa8__link">Читать →</a> </article>   </div>  <div data-item-id="88932" class="sa9__item sa9__item_size-small">  <article class="sa8 sa8_size-small" style="" data-article-id="88932"> <div class="sa8__heading"> <div class="sa8__image"> <a class="sa8-image" href="https://kontur.ru/press/news/88932-oformit_sotrudnika_za_30_minut" tabindex="-1" data-preview-image=""> <picture> <source srcset="https://services.kontur.ru/Files/Modules/Article/88932_big_sm_1x.png?t=1792591211&amp;cached=True" media="(max-width: 767px)"> <img src="https://services.kontur.ru/Files/Modules/Article/88932_big_md_1x.png?t=1792591211&amp;cached=True" loading="lazy" alt="Как оформить сотрудника за&nbsp;30 минут: Контур сократил время трудоустройства втрое"> </picture> </a>  </div>  </div> <div class="sa8__announcement"> <div class="sa6"> <div class="sa6__body"> <a href="https://kontur.ru/press/news/88932-oformit_sotrudnika_za_30_minut" class="sa6__title" data-tid="PublicationAnnouncementHeader" role="heading" aria-level="2"> Как оформить сотрудника за&nbsp;30 минут: Контур сократил время трудоустройства втрое </a>  </div><time class="date-block sa6__date" datetime="2026-10-21"> <span class="date-block__day">21</span> <span class="date-block__month">&nbsp;октября</span></time> <span class="sa6__footer-item sa6__footer-item_link" tabindex="-1"> <a href="https://kontur.ru/press/news/company">О&nbsp;компании</a>  </span>  </div>  </div> <a href="https://kontur.ru/press/news/88932-oformit_sotrudnika_za_30_minut" class="sa8__link">Читать →</a> </article>   </div>  <div data-item-id="88866" class="sa9__item sa9__item_size-small">  <article class="sa8 sa8_size-small" style="" data-article-id="88866"> <div class="sa8__heading"> <div class="sa8__image"> <a class="sa8-image" href="https://kontur.ru/press/news/88866-set_krasnoebeloe_podpisala_bolee_1_mln_epd" tabindex="-1" data-preview-image=""> <picture> <source srcset="https://services.kontur.ru/Files/Modules/Article/88866_big_sm_1x.png?t=1792408713&amp;cached=True" media="(max-width: 767px)"> <img src="https://services.kontur.ru/Files/Modules/Article/88866_big_md_1x.png?t=1792408713&amp;cached=True" loading="lazy" alt="Сеть «Красное&amp;Белое» подписала более 1&nbsp;млн ЭПД с&nbsp;помощью сервиса Логистика от&nbsp;Контур.Диадока"> </picture> </a>  </div>  </div> <div class="sa8__announcement"> <div class="sa6"> <div class="sa6__body"> <a href="https://kontur.ru/press/news/88866-set_krasnoebeloe_podpisala_bolee_1_mln_epd" class="sa6__title" data-tid="PublicationAnnouncementHeader" role="heading" aria-level="2"> Сеть «Красное&amp;Белое» подписала более 1&nbsp;млн ЭПД с&nbsp;помощью сервиса Логистика от&nbsp;Контур.Диадока </a>  </div><time class="date-block sa6__date" datetime="2026-10-19"> <span class="date-block__day">19</span> <span class="date-block__month">&nbsp;октября</span></time> <span class="sa6__footer-item sa6__footer-item_link" tabindex="-1"> <a href="https://kontur.ru/press/news/development">Продукты</a>  </span>  </div>  </div> <a href="https://kontur.ru/press/news/88866-set_krasnoebeloe_podpisala_bolee_1_mln_epd" class="sa8__link">Читать →</a> </article>   </div>  <div data-item-id="88859" class="sa9__item sa9__item_size-small">  <article class="sa8 sa8_color-inverted sa8_card sa8_size-small" style="background: #15151d" data-article-id="88859"> <div class="sa8__heading"> </div> <div class="sa8__announcement"> <div class="sa6"> <div class="sa6__body"> <a href="https://kontur.ru/press/news/88859-v_elbe_poyavilsya_svoj_koshelek" class="sa6__title" data-tid="PublicationAnnouncementHeader" role="heading" aria-level="2"> В&nbsp;Эльбе появился свой Кошелек: платите быстро и&nbsp;без&nbsp;перехода в&nbsp;интернет-банк </a>  </div><time class="date-block sa6__date" datetime="2026-10-19"> <span class="date-block__day">19</span> <span class="date-block__month">&nbsp;октября</span></time> <span class="sa6__footer-item sa6__footer-item_link" tabindex="-1"> <a href="https://kontur.ru/press/news/development">Продукты</a>  </span>  </div>  </div> <a href="https://kontur.ru/press/news/88859-v_elbe_poyavilsya_svoj_koshelek" class="sa8__link">Читать →</a> </article>   </div>  <div data-item-id="88827" class="sa9__item sa9__item_size-small">  <article class="sa8 sa8_size-small" style="" data-article-id="88827"> <div class="sa8__heading"> <div class="sa8__image"> <a class="sa8-image" href="https://kontur.ru/press/news/88827-tolk_predlozhil_polzovatelyam_miro_podderzhku" tabindex="-1" data-preview-image=""> <picture> <source srcset="https://services.kontur.ru/Files/Modules/Article/88827_big_sm_1x.png?t=1792080390&amp;cached=True" media="(max-width: 767px)"> <img src="https://services.kontur.ru/Files/Modules/Article/88827_big_md_1x.png?t=1792080390&amp;cached=True" loading="lazy" alt="Контур.Толк предложил пользователям Miro поддержку в&nbsp;сохранении рабочих материалов"> </picture> </a>  </div>  </div> <div class="sa8__announcement"> <div class="sa6"> <div class="sa6__body"> <a href="https://kontur.ru/press/news/88827-tolk_predlozhil_polzovatelyam_miro_podderzhku" class="sa6__title" data-tid="PublicationAnnouncementHeader" role="heading" aria-level="2"> Контур.Толк предложил пользователям Miro поддержку в&nbsp;сохранении рабочих материалов </a>  </div><time class="date-block sa6__date" datetime="2026-10-15"> <span class="date-block__day">15</span> <span class="date-block__month">&nbsp;октября</span></time> <span class="sa6__footer-item sa6__footer-item_link" tabindex="-1"> <a href="https://kontur.ru/press/news/development">Продукты</a>  </span>  </div>  </div> <a href="https://kontur.ru/press/news/88827-tolk_predlozhil_polzovatelyam_miro_podderzhku" class="sa8__link">Читать →</a> </article>   </div>  <div data-item-id="88714" class="sa9__item sa9__item_size-small">  <article class="sa8 sa8_size-small" style="" data-article-id="88714"> <div class="sa8__heading"> <div class="sa8__image"> <a class="sa8-image" href="https://kontur.ru/press/news/88714-novye_vozmozhnosti_diadoka" tabindex="-1" data-preview-image=""> <picture> <source srcset="https://services.kontur.ru/Files/Modules/Article/88714_big_sm_1x.png?t=1791547030&amp;cached=True" media="(max-width: 767px)"> <img src="https://services.kontur.ru/Files/Modules/Article/88714_big_md_1x.png?t=1791547030&amp;cached=True" loading="lazy" alt="Контур представил новые возможности Диадока для&nbsp;работы с&nbsp;документами и&nbsp;платежами"> </picture> </a>  </div>  </div> <div class="sa8__announcement"> <div class="sa6"> <div class="sa6__body"> <a href="https://kontur.ru/press/news/88714-novye_vozmozhnosti_diadoka" class="sa6__title" data-tid="PublicationAnnouncementHeader" role="heading" aria-level="2"> Контур представил новые возможности Диадока для&nbsp;работы с&nbsp;документами и&nbsp;платежами </a>  </div><time class="date-block sa6__date" datetime="2026-10-9"> <span class="date-block__day">9</span> <span class="date-block__month">&nbsp;октября</span></time> <span class="sa6__footer-item sa6__footer-item_link" tabindex="-1"> <a href="https://kontur.ru/press/news/meropriyatiya">Мероприятия</a>  </span>  </div>  </div> <a href="https://kontur.ru/press/news/88714-novye_vozmozhnosti_diadoka" class="sa8__link">Читать →</a> </article>   </div>  <div data-item-id="88684" class="sa9__item sa9__item_size-small">  <article class="sa8 sa8_size-small" style="" data-article-id="88684"> <div class="sa8__heading"> <div class="sa8__image"> <a class="sa8-image" href="https://kontur.ru/press/news/88684-kontur_obespechil_obmen_25_mln_dokumentov" tabindex="-1" data-preview-image=""> <picture> <source srcset="https://services.kontur.ru/Files/Modules/Article/88684_big_sm_1x.png?t=1791389633&amp;cached=True" media="(max-width: 767px)"> <img src="https://services.kontur.ru/Files/Modules/Article/88684_big_md_1x.png?t=1791389633&amp;cached=True" loading="lazy" alt="Контур обеспечил обмен 25&nbsp;млн документов за&nbsp;первый месяц обязательного применения ЭПД"> </picture> </a>  </div>  </div> <div class="sa8__announcement"> <div class="sa6"> <div class="sa6__body"> <a href="https://kontur.ru/press/news/88684-kontur_obespechil_obmen_25_mln_dokumentov" class="sa6__title" data-tid="PublicationAnnouncementHeader" role="heading" aria-level="2"> Контур обеспечил обмен 25&nbsp;млн документов за&nbsp;первый месяц обязательного применения ЭПД </a>  </div><time class="date-block sa6__date" datetime="2026-10-7"> <span class="date-block__day">7</span> <span class="date-block__month">&nbsp;октября</span></time> <span class="sa6__footer-item sa6__footer-item_link" tabindex="-1"> <a href="https://kontur.ru/press/news/development">Продукты</a>  </span>  </div>  </div> <a href="https://kontur.ru/press/news/88684-kontur_obespechil_obmen_25_mln_dokumentov" class="sa8__link">Читать →</a> </article>   </div>  <div data-item-id="88669" class="sa9__item sa9__item_size-small">  <article class="sa8 sa8_size-small" style="" data-article-id="88669"> <div class="sa8__heading"> <div class="sa8__image"> <a class="sa8-image" href="https://kontur.ru/press/news/88669-s_elektronnymi_podpisyami_ot_kontura_mozhno_rabotat_na_600_ploshhadkax" tabindex="-1" data-preview-image=""> <picture> <source srcset="https://services.kontur.ru/Files/Modules/Article/88669_big_sm_1x.png?t=1791362554&amp;cached=True" media="(max-width: 767px)"> <img src="https://services.kontur.ru/Files/Modules/Article/88669_big_md_1x.png?t=1791362554&amp;cached=True" loading="lazy" alt="С&nbsp;электронными подписями от&nbsp;Контура можно работать на&nbsp;600 площадках"> </picture> </a>  </div>  </div> <div class="sa8__announcement"> <div class="sa6"> <div class="sa6__body"> <a href="https://kontur.ru/press/news/88669-s_elektronnymi_podpisyami_ot_kontura_mozhno_rabotat_na_600_ploshhadkax" class="sa6__title" data-tid="PublicationAnnouncementHeader" role="heading" aria-level="2"> С&nbsp;электронными подписями от&nbsp;Контура можно работать на&nbsp;600 площадках </a>  </div><time class="date-block sa6__date" datetime="2026-10-7"> <span class="date-block__day">7</span> <span class="date-block__month">&nbsp;октября</span></time> <span class="sa6__footer-item sa6__footer-item_link" tabindex="-1"> <a href="https://kontur.ru/press/news/development">Продукты</a>  </span>  </div>  </div> <a href="https://kontur.ru/press/news/88669-s_elektronnymi_podpisyami_ot_kontura_mozhno_rabotat_na_600_ploshhadkax" class="sa8__link">Читать →</a> </article>   </div>  <div data-item-id="88528" class="sa9__item sa9__item_size-small">  <article class="sa8 sa8_size-small" style="" data-article-id="88528"> <div class="sa8__heading"> <div class="sa8__image"> <a class="sa8-image" href="https://kontur.ru/press/news/88528-servis_logistika_ot_konturdiadoka_integrirovan_v_pooling" tabindex="-1" data-preview-image=""> <picture> <source srcset="https://services.kontur.ru/Files/Modules/Article/88528_big_sm_1x.png?t=1790759966&amp;cached=True" media="(max-width: 767px)"> <img src="https://services.kontur.ru/Files/Modules/Article/88528_big_md_1x.png?t=1790759966&amp;cached=True" loading="lazy" alt="Сервис Логистика от&nbsp;Контур.Диадока интегрирован в&nbsp;платформу управления перевозками Pooling"> </picture> </a>  </div>  </div> <div class="sa8__announcement"> <div class="sa6"> <div class="sa6__body"> <a href="https://kontur.ru/press/news/88528-servis_logistika_ot_konturdiadoka_integrirovan_v_pooling" class="sa6__title" data-tid="PublicationAnnouncementHeader" role="heading" aria-level="2"> Сервис Логистика от&nbsp;Контур.Диадока интегрирован в&nbsp;платформу управления перевозками Pooling </a>  </div><time class="date-block sa6__date" datetime="2026-9-30"> <span class="date-block__day">30</span> <span class="date-block__month">&nbsp;сентября</span></time> <span class="sa6__footer-item sa6__footer-item_link" tabindex="-1"> <a href="https://kontur.ru/press/news/development">Продукты</a>  </span>  </div>  </div> <a href="https://kontur.ru/press/news/88528-servis_logistika_ot_konturdiadoka_integrirovan_v_pooling" class="sa8__link">Читать →</a> </article>   </div>  <div data-item-id="88498" class="sa9__item sa9__item_size-small">  <article class="sa8 sa8_size-small" style="" data-article-id="88498"> <div class="sa8__heading"> <div class="sa8__image"> <a class="sa8-image" href="https://kontur.ru/press/news/88498-avtomatizaciya_logisticheskoj_otrasli_i_edo" tabindex="-1" data-preview-image=""> <picture> <source srcset="https://services.kontur.ru/Files/Modules/Article/88498_big_sm_1x.png?t=1790670259&amp;cached=True" media="(max-width: 767px)"> <img src="https://services.kontur.ru/Files/Modules/Article/88498_big_md_1x.png?t=1790670259&amp;cached=True" loading="lazy" alt="Контур.Диадок и&nbsp;Умная Логистика объединили автоматизацию логистической отрасли и&nbsp;ЭДО в&nbsp;своем решении"> </picture> </a>  </div>  </div> <div class="sa8__announcement"> <div class="sa6"> <div class="sa6__body"> <a href="https://kontur.ru/press/news/88498-avtomatizaciya_logisticheskoj_otrasli_i_edo" class="sa6__title" data-tid="PublicationAnnouncementHeader" role="heading" aria-level="2"> Контур.Диадок и&nbsp;Умная Логистика объединили автоматизацию логистической отрасли и&nbsp;ЭДО в&nbsp;своем решении </a>  </div><time class="date-block sa6__date" datetime="2026-9-29"> <span class="date-block__day">29</span> <span class="date-block__month">&nbsp;сентября</span></time> <span class="sa6__footer-item sa6__footer-item_link" tabindex="-1"> <a href="https://kontur.ru/press/news/cifrovizaciya-biznesa">Цифровизация бизнеса</a>  </span>  </div>  </div> <a href="https://kontur.ru/press/news/88498-avtomatizaciya_logisticheskoj_otrasli_i_edo" class="sa8__link">Читать →</a> </article>   </div>  <div data-item-id="88507" class="sa9__item sa9__item_size-small">  <article class="sa8 sa8_size-small" style="" data-article-id="88507"> <div class="sa8__heading"> <div class="sa8__image"> <a class="sa8-image" href="https://kontur.ru/press/news/88507-mozhno_ne_ukazyvat_pasportnye_dannye" tabindex="-1" data-preview-image=""> <picture> <source srcset="https://services.kontur.ru/Files/Modules/Article/88507_big_sm_1x.png?t=1790676253&amp;cached=True" media="(max-width: 767px)"> <img src="https://services.kontur.ru/Files/Modules/Article/88507_big_md_1x.png?t=1790676253&amp;cached=True" loading="lazy" alt="В&nbsp;Контур.Доверенности можно не&nbsp;указывать паспортные данные уполномоченных при&nbsp;выпуске МЧД"> </picture> </a>  </div>  </div> <div class="sa8__announcement"> <div class="sa6"> <div class="sa6__body"> <a href="https://kontur.ru/press/news/88507-mozhno_ne_ukazyvat_pasportnye_dannye" class="sa6__title" data-tid="PublicationAnnouncementHeader" role="heading" aria-level="2"> В&nbsp;Контур.Доверенности можно не&nbsp;указывать паспортные данные уполномоченных при&nbsp;выпуске МЧД </a>  </div><time class="date-block sa6__date" datetime="2026-9-29"> <span class="date-block__day">29</span> <span class="date-block__month">&nbsp;сентября</span></time> <span class="sa6__footer-item sa6__footer-item_link" tabindex="-1"> <a href="https://kontur.ru/press/news/development">Продукты</a>  </span>  </div>  </div> <a href="https://kontur.ru/press/news/88507-mozhno_ne_ukazyvat_pasportnye_dannye" class="sa8__link">Читать →</a> </article>   </div>  <div data-item-id="88419" class="sa9__item sa9__item_size-small">  <article class="sa8 sa8_card sa8_size-small" style="background: #f5f5f6" data-article-id="88419"> <div class="sa8__heading"> </div> <div class="sa8__announcement"> <div class="sa6"> <div class="sa6__body"> <a href="https://kontur.ru/press/news/88419-pasportnye_dannye_upolnomochennyh_pri_vypuske_mchd" class="sa6__title" data-tid="PublicationAnnouncementHeader" role="heading" aria-level="2"> В&nbsp;Контур.Доверенности можно не&nbsp;указывать паспортные данные уполномоченных при&nbsp;выпуске МЧД </a>  </div><time class="date-block sa6__date" datetime="2026-9-25"> <span class="date-block__day">25</span> <span class="date-block__month">&nbsp;сентября</span></time> <span class="sa6__footer-item sa6__footer-item_link" tabindex="-1"> <a href="https://kontur.ru/press/news/development">Продукты</a>  </span>  </div>  </div> <a href="https://kontur.ru/press/news/88419-pasportnye_dannye_upolnomochennyh_pri_vypuske_mchd" class="sa8__link">Читать →</a> </article>   </div>  <div data-item-id="88415" class="sa9__item sa9__item_size-small">  <article class="sa8 sa8_size-small" style="" data-article-id="88415"> <div class="sa8__heading"> <div class="sa8__image"> <a class="sa8-image" href="https://kontur.ru/press/news/88415-onlajn_vstrechi_dostupnee_dlya_gluhih_polzovatelej" tabindex="-1" data-preview-image=""> <picture> <source srcset="https://services.kontur.ru/Files/Modules/Article/88415_big_sm_1x.png?t=1790341872&amp;cached=True" media="(max-width: 767px)"> <img src="https://services.kontur.ru/Files/Modules/Article/88415_big_md_1x.png?t=1790341872&amp;cached=True" loading="lazy" alt="Исследование: персональные настройки делают онлайн-встречи доступнее для&nbsp;глухих пользователей"> </picture> </a>  </div>  </div> <div class="sa8__announcement"> <div class="sa6"> <div class="sa6__body"> <a href="https://kontur.ru/press/news/88415-onlajn_vstrechi_dostupnee_dlya_gluhih_polzovatelej" class="sa6__title" data-tid="PublicationAnnouncementHeader" role="heading" aria-level="2"> Исследование: персональные настройки делают онлайн-встречи доступнее для&nbsp;глухих пользователей </a>  </div><time class="date-block sa6__date" datetime="2026-9-25"> <span class="date-block__day">25</span> <span class="date-block__month">&nbsp;сентября</span></time> <span class="sa6__footer-item sa6__footer-item_link" tabindex="-1"> <a href="https://kontur.ru/press/news/development">Продукты</a>  </span>  </div>  </div> <a href="https://kontur.ru/press/news/88415-onlajn_vstrechi_dostupnee_dlya_gluhih_polzovatelej" class="sa8__link">Читать →</a> </article>   </div>  <div data-item-id="88403" class="sa9__item sa9__item_size-small">  <article class="sa8 sa8_size-small" style="" data-article-id="88403"> <div class="sa8__heading"> <div class="sa8__image"> <a class="sa8-image" href="https://kontur.ru/press/news/88403-pony_express_perevela_videosvyaz_na_konturtolk" tabindex="-1" data-preview-image=""> <picture> <source srcset="https://services.kontur.ru/Files/Modules/Article/88403_big_sm_1x.png?t=1790330470&amp;cached=True" media="(max-width: 767px)"> <img src="https://services.kontur.ru/Files/Modules/Article/88403_big_md_1x.png?t=1790330470&amp;cached=True" loading="lazy" alt="Pony Express перевела видеосвязь 2&nbsp;500 сотрудников в&nbsp;11 странах на&nbsp;Контур.Толк"> </picture> </a>  </div>  </div> <div class="sa8__announcement"> <div class="sa6"> <div class="sa6__body"> <a href="https://kontur.ru/press/news/88403-pony_express_perevela_videosvyaz_na_konturtolk" class="sa6__title" data-tid="PublicationAnnouncementHeader" role="heading" aria-level="2"> Pony Express перевела видеосвязь 2&nbsp;500 сотрудников в&nbsp;11 странах на&nbsp;Контур.Толк </a>  </div><time class="date-block sa6__date" datetime="2026-9-25"> <span class="date-block__day">25</span> <span class="date-block__month">&nbsp;сентября</span></time> <span class="sa6__footer-item sa6__footer-item_link" tabindex="-1"> <a href="https://kontur.ru/press/news/development">Продукты</a>  </span>  </div>  </div> <a href="https://kontur.ru/press/news/88403-pony_express_perevela_videosvyaz_na_konturtolk" class="sa8__link">Читать →</a> </article>   </div>  <div data-item-id="88380" class="sa9__item sa9__item_size-small">  <article class="sa8 sa8_size-small" style="" data-article-id="88380"> <div class="sa8__heading"> <div class="sa8__image"> <a class="sa8-image" href="https://kontur.ru/press/news/88380-konturfokus_vozglavil_rejting" tabindex="-1" data-preview-image=""> <picture> <source srcset="https://services.kontur.ru/Files/Modules/Article/88380_big_sm_1x.png?t=1790255388&amp;cached=True" media="(max-width: 767px)"> <img src="https://services.kontur.ru/Files/Modules/Article/88380_big_md_1x.png?t=1790255388&amp;cached=True" loading="lazy" alt="Контур.Фокус возглавил рейтинг информационно-аналитических систем по&nbsp;проверке контрагентов"> </picture> </a>  </div>  </div> <div class="sa8__announcement"> <div class="sa6"> <div class="sa6__body"> <a href="https://kontur.ru/press/news/88380-konturfokus_vozglavil_rejting" class="sa6__title" data-tid="PublicationAnnouncementHeader" role="heading" aria-level="2"> Контур.Фокус возглавил рейтинг информационно-аналитических систем по&nbsp;проверке контрагентов </a>  </div><time class="date-block sa6__date" datetime="2026-9-24"> <span class="date-block__day">24</span> <span class="date-block__month">&nbsp;сентября</span></time> <span class="sa6__footer-item sa6__footer-item_link" tabindex="-1"> <a href="https://kontur.ru/press/news/cifrovizaciya-biznesa">Цифровизация бизнеса</a>  </span>  </div>  </div> <a href="https://kontur.ru/press/news/88380-konturfokus_vozglavil_rejting" class="sa8__link">Читать →</a> </article>   </div>   </div>   </div>  <div class="section-block__footer">  <div class="publication-load-more-control">  <button class="hide btn-load-more" data-bind="loadingMoreButton" data-href="https://kontur.ru/press/news/development" data-id=""> <span>Загрузить ещё</span> </button>  <div class="hide btn-load-more" data-bind="loadingMorePreloader"> <span class="btn-load-more__loader"></span> </div> <div id="more-control-config" data-more-control-parameters="{&quot;page&quot;:2}"></div> </div>  <noscript>        <div class="pagination">
+        <span class="pagination__arrow pagination__arrow-prev pagination__arrow_disabled">
+        <img class="pagination__control-icon-ArrowCLeft" src="https://s.kontur.ru/common-v2/icons-ui/black/arrow-c-left/arrow-c-left-32-regular.svg" width="32" height="32" aria-hidden="true">
+        </span>
+
+            <div class="pagination__list">
+            <span class="pagination__item pagination__item_current">1</span>
+        <a class="pagination__item" href="https://kontur.ru/press/news/development?page=2">2</a>
+        <a class="pagination__item" href="https://kontur.ru/press/news/development?page=3">3</a>
+        <a class="pagination__item" href="https://kontur.ru/press/news/development?page=4">4</a>
+        <span class="pagination__item">...</span>
+        <a class="pagination__item" href="https://kontur.ru/press/news/development?page=14">14</a>
+            </div>
+
+            <a href="https://kontur.ru/press/news/development?page=2"
+               class="pagination__arrow pagination__arrow-next"
+               aria-label="Перейти к &#x441;&#x43B;&#x435;&#x434;&#x443;&#x44E;&#x449;&#x435;&#x439; странице">
+        <img class="pagination__control-icon-ArrowCRight" src="https://s.kontur.ru/common-v2/icons-ui/black/arrow-c-right/arrow-c-right-32-regular.svg" width="32" height="32" aria-hidden="true">
+            </a>
+        </div>
+ </noscript>   </div>  </div>  </section> </div></div><script> window.__articlesServiceFrontJsUrl = 'https://services.kontur.ru/articles/front/ver-935553610/build/js/';</script>        <script type="application/json" id="articles-app-data" data-container-encoded="false">{"rubricVisitMark":null}</script>
+<link rel="preconnect" href="https://esm.kontur.host" crossorigin="">
+<script type="module" src="https://services.kontur.ru/showcase/widget/loader"></script><script async="" type="text/javascript" src="https://services.kontur.ru/articles/front/ver-935553610/build/js/service-scripts.js"></script><script async="" type="text/javascript" src="https://services.kontur.ru/articles/front/ver-935553610/build/js/code-highlight.js"></script><script async="" type="text/javascript" src="https://services.kontur.ru/articles/front/ver-935553610/build/js/page-scroll-tracker.js"></script><script type="application/json" id="cms-links-props" data-container-encoded="false">{"cmsLinkData":[{"entityType":"Rubric","entityId":1243,"entityName":"Рубрика","cmsId":"61ab4784-470f-4aff-8658-71636db9985d","siteUrl":"https://services.kontur.ru","areCmsAndSiteBranchesSync":false},{"entityType":"RootRubric","entityId":1138,"entityName":"Справочная","cmsId":"61ab4784-470f-4aff-8658-71636db9985d","siteUrl":"https://services.kontur.ru","areCmsAndSiteBranchesSync":false}],"notProcessablePage":false}</script>
+
+    
+
+
+
+
+
+
+
+
+
+
+
+
+
+                </div>
+            </div>
+         </main>
+                <div class="page-layout__footer">
+
+
+            <link rel="preload" href="https://kontur.ru/front/ver-453722396/build/css/_common/footer/base.css" as="style">
+            <link rel="stylesheet" href="https://kontur.ru/front/ver-453722396/build/css/_common/footer/base.css" media="all" onload="this.media='all'">
+            <noscript>
+                <link rel="stylesheet" href="https://kontur.ru/front/ver-453722396/build/css/_common/footer/base.css">
+            </noscript>
+            <link rel="preload" href="https://kontur.ru/front/ver-453722396/build/css/_common/blocks/region-choice-lightbox.css" as="style">
+            <link rel="stylesheet" href="https://kontur.ru/front/ver-453722396/build/css/_common/blocks/region-choice-lightbox.css" media="all" onload="this.media='all'">
+            <noscript>
+                <link rel="stylesheet" href="https://kontur.ru/front/ver-453722396/build/css/_common/blocks/region-choice-lightbox.css">
+            </noscript>
+
+            <link rel="preload" href="https://kontur.ru/front/ver-453722396/build/css/_common/footer/custom-v2.css" as="style">
+            <link rel="stylesheet" href="https://kontur.ru/front/ver-453722396/build/css/_common/footer/custom-v2.css" media="all" onload="this.media='all'">
+            <noscript>
+                <link rel="stylesheet" href="https://kontur.ru/front/ver-453722396/build/css/_common/footer/custom-v2.css">
+            </noscript>
+<script defer="" type="text/javascript" src="https://kontur.ru/front/ver-453722396/build/js/modules/footer.js"></script>    <div class="footer">
+        <div class="footer__inner">
+            <div class="footer__nav">
+                
+
+<div class="footer-nav">
+        <div class="footer-nav__item">
+    <div class="footer-menu-title">
+        <button type="button" class="arrow-control" data-footer-collapse="1ec029c2-e956-422b-a582-e4e2be32c15b">
+<svg width="18" height="18" viewBox="0 0 32 32" class="arrow-control__item-open" focusable="false">
+    <use xlink:href="#svg-chevron-down"></use>
+</svg>
+<svg width="18" height="18" viewBox="0 0 32 32" class="arrow-control__item-close" focusable="false">
+    <use xlink:href="#svg-chevron-up"></use>
+</svg>
+        </button>
+        <a href="/about" data-event-name="event-footer-about-click" class="footer-menu-title__link">
+            Компания
+        </a>
+    </div>
+            <ul id="1ec029c2-e956-422b-a582-e4e2be32c15b" class="footer-menu" hidden="">
+                    <li class="footer-menu__item">
+    <a href="/press" data-event-name="event-footer-press-click" class="footer-link">Пресс-центр</a>
+                    </li>
+                    <li class="footer-menu__item">
+    <a href="/lp/kso" data-event-name="event-footer-kso-click" class="footer-link">Контур для&nbsp;общества</a>
+                    </li>
+                    <li class="footer-menu__item">
+    <a href="/about/zakupki" data-event-name="event-footer-zakupki-click" class="footer-link">Наши закупки</a>
+                    </li>
+                    <li class="footer-menu__item">
+    <a href="/cybersecurity_for_users" data-event-name="event-footer-cybersecurity-for-users-click" class="footer-link">Безопасность в&nbsp;сети</a>
+                    </li>
+                    <li class="footer-menu__item">
+    <a href="https://kontur.ru/files/userfiles/file/about/ispolzuemoe-po.pdf" target="_blank" data-event-name="event-footer-tech-stack-click" class="footer-link">Технологический стек</a>
+                    </li>
+                    <li class="footer-menu__item">
+    <a href="/contacts" data-event-name="event-footer-contacts-click" class="footer-link">Контакты</a>
+    <button type="button" data-lb-open-link="" data-lb-selector="#main-contacts-lightbox" data-lb-show-footer="false" data-lb-auto-open="false">
+<svg width="16" height="16" viewBox="0 0 32 32" focusable="false" role="&quot;img&quot;">
+    <use xlink:href="#svg-chevron-down"></use>
+</svg>
+    </button>
+                    </li>
+            </ul>
+        </div>
+        <div class="footer-nav__item">
+    <div class="footer-menu-title">
+        <button type="button" class="arrow-control" data-footer-collapse="8899111f-98ce-49be-b390-1a842dc4025d">
+<svg width="18" height="18" viewBox="0 0 32 32" class="arrow-control__item-open" focusable="false">
+    <use xlink:href="#svg-chevron-down"></use>
+</svg>
+<svg width="18" height="18" viewBox="0 0 32 32" class="arrow-control__item-close" focusable="false">
+    <use xlink:href="#svg-chevron-up"></use>
+</svg>
+        </button>
+        <a href="/career" data-event-name="event-footer-career-click" class="footer-menu-title__link">
+            Работа у&nbsp;нас
+        </a>
+    </div>
+            <ul id="8899111f-98ce-49be-b390-1a842dc4025d" class="footer-menu" hidden="">
+                    <li class="footer-menu__item">
+    <a href="/career/vacancies" data-event-name="event-footer-vacancies-click" class="footer-link">Вакансии</a>
+                    </li>
+                    <li class="footer-menu__item">
+    <a href="/career/vacancies/conditions" data-event-name="event-footer-conditions-click" class="footer-link">Кандидатам</a>
+                    </li>
+                    <li class="footer-menu__item">
+    <a href="/education" data-event-name="event-footer-education-click" class="footer-link">Начинающим</a>
+                    </li>
+                    <li class="footer-menu__item">
+    <a href="/education/internship" data-event-name="event-footer-internship-click" class="footer-link">Стажировка в&nbsp;IT</a>
+                    </li>
+            </ul>
+        </div>
+        <div class="footer-nav__item">
+    <div class="footer-menu-title">
+        <button type="button" class="arrow-control" data-footer-collapse="8de56f43-39bc-4495-a4da-24689dd92a3f">
+<svg width="18" height="18" viewBox="0 0 32 32" class="arrow-control__item-open" focusable="false">
+    <use xlink:href="#svg-chevron-down"></use>
+</svg>
+<svg width="18" height="18" viewBox="0 0 32 32" class="arrow-control__item-close" focusable="false">
+    <use xlink:href="#svg-chevron-up"></use>
+</svg>
+        </button>
+        <a href="/products" data-event-name="event-footer-products-click" class="footer-menu-title__link">
+            Продукты
+        </a>
+    </div>
+            <ul id="8de56f43-39bc-4495-a4da-24689dd92a3f" class="footer-menu" hidden="">
+                    <li class="footer-menu__item">
+    <a href="/products" data-event-name="event-footer-products-click" class="footer-link">Все продукты</a>
+                    </li>
+                    <li class="footer-menu__item">
+    <a href="/business/big" data-event-name="event-footer-big-click" class="footer-link">Крупному бизнесу</a>
+                    </li>
+                    <li class="footer-menu__item">
+    <a href="/start" data-event-name="event-footer-start-click" class="footer-link">Новым бизнесам</a>
+                    </li>
+                    <li class="footer-menu__item">
+    <a href="/state" data-event-name="event-footer-state-click" class="footer-link">Государству</a>
+                    </li>
+                    <li class="footer-menu__item">
+    <a href="/suppliers" data-event-name="event-footer-suppliers-click" class="footer-link">Ритейлу</a>
+                    </li>
+                    <li class="footer-menu__item">
+    <a href="/podval-main-markirovka" data-event-name="event-footer-podval-main-markirovka-click" class="footer-link">Маркировка</a>
+                    </li>
+                    <li class="footer-menu__item">
+    <a href="/podval-main-tedo" data-event-name="event-footer-tedo-click" class="footer-link">Транспортный ЭДО</a>
+                    </li>
+            </ul>
+        </div>
+        <div class="footer-nav__item">
+    <div class="footer-menu-title">
+        <button type="button" class="arrow-control" data-footer-collapse="aea1f49f-5baf-46fe-b68b-6a4dae490921">
+<svg width="18" height="18" viewBox="0 0 32 32" class="arrow-control__item-open" focusable="false">
+    <use xlink:href="#svg-chevron-down"></use>
+</svg>
+<svg width="18" height="18" viewBox="0 0 32 32" class="arrow-control__item-close" focusable="false">
+    <use xlink:href="#svg-chevron-up"></use>
+</svg>
+        </button>
+        <a href="/articles" data-event-name="event-footer-articles-click" class="footer-menu-title__link">
+            Журнал
+        </a>
+    </div>
+            <ul id="aea1f49f-5baf-46fe-b68b-6a4dae490921" class="footer-menu" hidden="">
+                    <li class="footer-menu__item">
+    <a href="/articles?from=footer" data-event-name="event-footer-articles-from-footer-click" class="footer-link">Статьи</a>
+                    </li>
+                    <li class="footer-menu__item">
+    <a href="/cases" data-event-name="event-footer-cases-click" class="footer-link">Кейсы</a>
+                    </li>
+                    <li class="footer-menu__item">
+    <a href="/qa" data-event-name="event-footer-qa-click" class="footer-link">Вопрос эксперту</a>
+                    </li>
+                    <li class="footer-menu__item">
+    <a href="https://event.kontur.ru/?p=1210&amp;utm_startpage=kontur.ru%2Fpress%2Fnews%2Fdevelopment&amp;utm_orderpage=kontur.ru%2Fpress%2Fnews%2Fdevelopment" target="_blank" data-event-name="event-footer-events-click" class="footer-link">События</a>
+                    </li>
+            </ul>
+        </div>
+        <div class="footer-nav__item">
+    <div class="footer-menu-title">
+        <button type="button" class="arrow-control" data-footer-collapse="38b0ada0-2a04-4f27-9b8c-a828e8c215ac">
+<svg width="18" height="18" viewBox="0 0 32 32" class="arrow-control__item-open" focusable="false">
+    <use xlink:href="#svg-chevron-down"></use>
+</svg>
+<svg width="18" height="18" viewBox="0 0 32 32" class="arrow-control__item-close" focusable="false">
+    <use xlink:href="#svg-chevron-up"></use>
+</svg>
+        </button>
+        <a href="/partnership" data-event-name="event-footer-partnership-click" class="footer-menu-title__link">
+            Партнёрство
+        </a>
+    </div>
+            <ul id="38b0ada0-2a04-4f27-9b8c-a828e8c215ac" class="footer-menu" hidden="">
+                    <li class="footer-menu__item">
+    <a href="/partnership/online" data-event-name="event-footer-online-click" class="footer-link">Реферальная программа</a>
+                    </li>
+                    <li class="footer-menu__item">
+    <a href="/partnership/sclegal" data-event-name="event-footer-sclegal-click" class="footer-link">Официальный представитель</a>
+                    </li>
+                    <li class="footer-menu__item">
+    <a href="https://kontur.ru/lp/ref-franchise" target="_blank" data-event-name="event-footer-ref-franchise-click" class="footer-link">Для&nbsp;франшиз</a>
+                    </li>
+                    <li class="footer-menu__item">
+    <a href="/brandbook" data-event-name="event-footer-brandbook-click" class="footer-link">Брендбук</a>
+                    </li>
+            </ul>
+        </div>
+    <div class="footer-nav__item footer-nav__item_contacts">
+            <div class="footer-menu-title">
+                <a href="/support" class="footer-menu-title__link" data-event-name="event-footer-support-click">
+                    Поддержка
+                </a>
+            </div>
+        <ul class="footer-menu" data-footer-contacts="">
+        <li class="footer-menu__item">
+            
+                    <a href="tel:88005005080" class="footer-link" data-event-name="event-footer-phone-click">
+                        8&nbsp;800&nbsp;500-50-80
+                    </a>
+             
+        </li>
+        <li class="footer-menu__item">
+            
+                    <button type="button" class="footer-link" data-support-callback-link="">Заказать звонок</button>
+             
+        </li>
+        <li class="footer-menu__item">
+            
+                    <button type="button" class="footer-link" data-support-chat-link="">Написать в чат</button>
+             
+        </li>
+        <li class="footer-menu__item">
+            
+                    <button type="button" class="footer-link" data-support-mail-link="">Написать письмо</button>
+             
+        </li>
+        </ul>
+    </div>
+</div>
+
+
+            </div>
+            <div class="footer__service-area">
+        <div class="footer-service-area">
+            <div class="footer-service-area__info-content">
+                <div class="footer-service-area__item footer-service-area__item_info">
+                    <div class="footer-companyname">©&nbsp;1988–2026 СКБ&nbsp;Контур</div>
+                    <div class="footer-policy">
+    Используем cookies для&nbsp;корректной работы сайта, персонализации пользователей и&nbsp;других целей, предусмотренных
+    <a href="https://kontur.ru/about/policy" class="footer-policy__link" target="_blank">политикой обработки персональных данных</a>.
+    На&nbsp;сайте применяются <a href="https://kontur.ru/about/policy/recomendation" class="footer-policy__link" target="_blank">рекомендательные технологии</a>.
+</div>
+                </div>
+            </div>
+
+            <div class="footer-service-area__additional-content">
+                        <div class="footer-service-area__item footer-service-area__item_other">
+        <div class="footer-social-icon-wrapper">
+        <a href="https://vk.com/skbkontur" target="_blank" rel="nofollow noopener noreferrer" data-event-name="event-footer-social-vkontakte-click" class="footer-social-icon footer-social-icon_vkontakte" aria-label="Перейти на vkontakte">
+                <img src="https://s.kontur.ru/common-v2/icons-ui/black/logo-vk/logo-vk-16-solid.svg" width="16" height="16" alt="LogoVk">
+        </a>
+        <a href="https://ok.ru/skbkontur" target="_blank" rel="nofollow noopener noreferrer" data-event-name="event-footer-social-odnoklassniki-click" class="footer-social-icon footer-social-icon_odnoklassniki" aria-label="Перейти на odnoklassniki">
+                <img src="https://s.kontur.ru/common-v2/icons-ui/black/logo-ok/logo-ok-16-solid.svg" width="16" height="16" alt="LogoOk">
+        </a>
+        <a href="https://www.youtube.com/@konturblog" target="_blank" rel="nofollow noopener noreferrer" data-event-name="event-footer-social-youtube-click" class="footer-social-icon footer-social-icon_youtube" aria-label="Перейти на youtube">
+                <img src="https://s.kontur.ru/common-v2/icons-ui/black/logo-youtube/logo-youtube-16-solid.svg" width="16" height="16" alt="LogoYoutube">
+        </a>
+        <a href="https://telegram.me/skbkontur_official" target="_blank" rel="nofollow noopener noreferrer" data-event-name="event-footer-social-telegramm-click" class="footer-social-icon footer-social-icon_telegramm" aria-label="Перейти на telegramm">
+                <img src="https://s.kontur.ru/common-v2/icons-ui/black/logo-telegram/logo-telegram-16-solid.svg" width="16" height="16" alt="LogoTelegram">
+        </a>
+        </div>
+        <a href="https://kontur-inc.com/?hashtoken=949ad1e08a3aacab7d6a439ef97cf87e&amp;p=1210&amp;utm_startpage=kontur.ru%2Fpress%2Fnews%2Fdevelopment&amp;utm_orderpage=kontur.ru%2Fpress%2Fnews%2Fdevelopment" rel="noopener noreferrer nofollow" target="_blank" data-event-name="event-footer-eng-click" class="footer-change-lang">
+            <svg class="footer-change-lang__icon" width="16" height="16" viewBox="0 0 16 16" fill="none" focusable="false" role="img">
+                    <defs>
+                        <path id="reuse-0" fill="#fff" d="M0 0h16v16H0z"></path>
+                    </defs>
+                    <g clip-path="url(#a)">
+                        <mask id="b" width="16" height="16" x="0" y="0" maskUnits="userSpaceOnUse" style="mask-type:alpha">
+                            <circle cx="8" cy="8" r="8" fill="#C4C4C4"></circle>
+                        </mask>
+                        <g mask="url(#b)">
+                            <use xlink:href="#reuse-0"></use>
+                            <mask id="c" width="16" height="16" x="0" y="0" maskUnits="userSpaceOnUse" style="mask-type:alpha">
+                                <path fill="#C4C4C4" d="M0 0h16v16H0z"></path>
+                            </mask>
+                            <g mask="url(#c)">
+                                <path fill="#0059C6" d="M0 0v16h16V0H0Z"></path><path fill="#fff" d="m-12.2619-2.12738-.0035 2.291947L3.46255 8.0228-12.261 15.874l-.0056 2.2511 4.52947.0055 15.72772-7.8482 15.75561 7.8483 4.5195.0027-.0001-2.2381L12.52 8.02282 28.2647.162884l.002-2.295374-4.5035-.00081L7.99055 5.76194-7.81102-2.12945l-4.45088.00207Z"></path><path fill="#DE2038" d="m7.98217 8.02512 3.02103-.01088 17.2635 8.65186-.0283 1.4557L7.98217 8.02512ZM25.2069-2.13327l2.9276.00419L7.98054 8.02989l-.00135-1.52252L25.2069-2.13327ZM-3.66318 3.65779-12.2666-.656613V-2.1333L7.98486 8.02167l-2.98455.00392-8.66349-4.3678Zm11.64436 4.364v1.47668L-9.24448 18.1315l-3.01242.0019L7.98118 8.02179Z"></path><path fill="#fff" d="M5.3334 0v5.33333h-9.6v5.33337h9.6V16h5.3333v-5.3333h9.9556V5.33333h-9.9556V0H5.3334Z"></path><path fill="#DE2038" d="M6.40007 0v6.4H-4.2666v3.2H6.40007V16h3.19999V9.6H20.6223V6.4H9.60006V0H6.40007Z"></path>
+                            </g><rect width="15" height="15" x=".5" y=".5" stroke="#ECECEC" rx="7.5"></rect>
+                        </g>
+                    </g>
+                    <defs>
+                        <clipPath id="a">
+                            <use xlink:href="#reuse-0"></use>
+                        </clipPath>
+                    </defs>
+            </svg>
+            <span class="footer-change-lang__text">In English</span>
+        </a>
+                        </div>
+
+
+        <div class="footer-service-area__item footer-service-area__item_search ">
+            
+
+
+<form action="/search" class="footer-search" method="get">
+    <input type="text" name="query" class="footer-search__input" placeholder="Поиск по сайту" autocomplete="off" aria-label="Поиск по сайту">
+    <input type="hidden" name="site" value="portal">
+</form>
+        </div>
+            </div>
+        </div>
+            </div>
+        </div>
+    </div>
+
+
+<div hidden="">
+    <div id="main-contacts-lightbox" class="region-choice-lightbox" data-event-name="footer-contacts">
+        <span class="region-choice-lightbox__title">Выберите город</span>
+        <ul class="region-choice-lightbox__region-list">
+                    <li class="region-choice-lightbox__region">
+                        <a href="/contacts/66/city-5457">Екатеринбург</a>
+                    </li>
+                    <li class="region-choice-lightbox__region">
+                        <a href="/contacts/77/city-5919">Москва</a>
+                    </li>
+                    <li class="region-choice-lightbox__region">
+                        <a href="/contacts/78/city-6240">Санкт-Петербург</a>
+                    </li>
+                    <li class="region-choice-lightbox__region">
+                        <a href="/contacts/22/city-5160">Барнаул</a>
+                    </li>
+                    <li class="region-choice-lightbox__region">
+                        <a href="/contacts/25/city-5320">Владивосток</a>
+                    </li>
+                    <li class="region-choice-lightbox__region">
+                        <a href="/contacts/33/city-5322">Владимир</a>
+                    </li>
+                    <li class="region-choice-lightbox__region">
+                        <a href="/contacts/34/city-5326">Волгоград</a>
+                    </li>
+                    <li class="region-choice-lightbox__region">
+                        <a href="/contacts/36/city-5339">Воронеж</a>
+                    </li>
+                    <li class="region-choice-lightbox__region">
+                        <a href="/contacts/18/city-5541">Ижевск</a>
+                    </li>
+                    <li class="region-choice-lightbox__region">
+                        <a href="/contacts/16/city-5574">Казань</a>
+                    </li>
+                    <li class="region-choice-lightbox__region">
+                        <a href="/contacts/39/city-5582">Калининград</a>
+                    </li>
+                    <li class="region-choice-lightbox__region">
+                        <a href="/contacts/23/city-5734">Краснодар</a>
+                    </li>
+                    <li class="region-choice-lightbox__region">
+                        <a href="/contacts/24/city-5746">Красноярск</a>
+                    </li>
+                    <li class="region-choice-lightbox__region">
+                        <a href="/contacts/7/city-5947">Нальчик</a>
+                    </li>
+                    <li class="region-choice-lightbox__region">
+                        <a href="/contacts/52/city-5977">Нижний Новгород</a>
+                    </li>
+                    <li class="region-choice-lightbox__region">
+                        <a href="/contacts/54/city-6012">Новосибирск</a>
+                    </li>
+                    <li class="region-choice-lightbox__region">
+                        <a href="/contacts/55/city-6069">Омск</a>
+                    </li>
+                    <li class="region-choice-lightbox__region">
+                        <a href="/contacts/59/city-6120">Пермь</a>
+                    </li>
+                    <li class="region-choice-lightbox__region">
+                        <a href="/contacts/10/city-6126">Петрозаводск</a>
+                    </li>
+                    <li class="region-choice-lightbox__region">
+                        <a href="/contacts/61/city-6218">Ростов-на-Дону</a>
+                    </li>
+                    <li class="region-choice-lightbox__region">
+                        <a href="/contacts/63/city-6238">Самара</a>
+                    </li>
+                    <li class="region-choice-lightbox__region">
+                        <a href="/contacts/26/city-6334">Ставрополь</a>
+                    </li>
+                    <li class="region-choice-lightbox__region">
+                        <a href="/contacts/70/city-6429">Томск</a>
+                    </li>
+                    <li class="region-choice-lightbox__region">
+                        <a href="/contacts/72/city-6468">Тюмень</a>
+                    </li>
+                    <li class="region-choice-lightbox__region">
+                        <a href="/contacts/2/city-6532">Уфа</a>
+                    </li>
+                    <li class="region-choice-lightbox__region">
+                        <a href="/contacts/27/city-6542">Хабаровск</a>
+                    </li>
+                    <li class="region-choice-lightbox__region">
+                        <a href="/contacts/86/city-6545">Ханты-Мансийск</a>
+                    </li>
+                    <li class="region-choice-lightbox__region">
+                        <a href="/contacts/74/city-6590">Челябинск</a>
+                    </li>
+        </ul>
+            <div class="region-choice-lightbox__all-items">
+                <a href="/contacts/all">Все города</a>
+            </div>
+    </div>
+</div>
+
+<script>
+    document.addEventListener('DOMContentLoaded', function () {
+        var lightbox = document.getElementById('main-contacts-lightbox');
+        var links = lightbox.querySelectorAll('a');
+
+        [].forEach.call(links, function(link) {
+            link.addEventListener('click', function () {
+                window.location = link.href;
+                window.location.reload()
+            })
+        })
+    })
+</script>
+
+<div hidden="">
+    <div id="seo-products" class="region-choice-lightbox" data-event-name="footer-products">
+        <span class="region-choice-lightbox__title">Продукты</span>
+        <ul class="region-choice-lightbox__region-list">
+                <li class="region-choice-lightbox__region">
+                        <a href="https://kontur.ru/extern">Экстерн</a>   
+                </li>
+                <li class="region-choice-lightbox__region">
+                        <a href="https://www.diadoc.ru/?hashtoken=949ad1e08a3aacab7d6a439ef97cf87e&amp;p=1210&amp;utm_startpage=kontur.ru%2Fpress%2Fnews%2Fdevelopment&amp;utm_orderpage=kontur.ru%2Fpress%2Fnews%2Fdevelopment">Диадок</a>   
+                </li>
+                <li class="region-choice-lightbox__region">
+                        <a href="https://kontur.ru/elba">Эльба</a>   
+                </li>
+                <li class="region-choice-lightbox__region">
+                        <a href="https://kontur.ru/talk">Толк</a>   
+                </li>
+                <li class="region-choice-lightbox__region">
+                        <a href="https://kontur.ru/market">Маркет</a>   
+                </li>
+                <li class="region-choice-lightbox__region">
+                        <a href="https://focus.kontur.ru/site?p=1210&amp;utm_startpage=kontur.ru%2Fpress%2Fnews%2Fdevelopment&amp;utm_orderpage=kontur.ru%2Fpress%2Fnews%2Fdevelopment">Фокус</a>   
+                </li>
+                <li class="region-choice-lightbox__region">
+                        <a href="https://kontur.ru/ca">Удостоверяющий центр</a>   
+                </li>
+                <li class="region-choice-lightbox__region">
+                        <a href="https://zakupki.kontur.ru/site?p=1210&amp;utm_startpage=kontur.ru%2Fpress%2Fnews%2Fdevelopment&amp;utm_orderpage=kontur.ru%2Fpress%2Fnews%2Fdevelopment">Закупки</a>   
+                </li>
+                <li class="region-choice-lightbox__region">
+                        <a href="https://kontur.ru/ofd">ОФД</a>   
+                </li>
+        </ul>
+        <div class="region-choice-lightbox__all-items">
+            <a href="/products">Все продукты</a>
+        </div>
+    </div>
+</div>
+
+        <div class="policy-notification" data-policy-notification="" data-tid="PolicyNotification">
+            <p class="policy-notification__text">Используя сайт, вы соглашаетесь на&nbsp;обработку данных в&nbsp;Cookies для&nbsp;корректной работы сайта. <a href="https://kontur.ru/about/policy/cookies" target="_blank" rel="nofollow">Подробнее</a>.</p>
+            <button type="button" class="policy-notification__button" data-policy-notification-accept="">Понятно</button>
+            <button type="button" class="policy-notification__close" data-policy-notification-close="" aria-label="Закрыть"></button>
+        </div>
+            <link rel="preload" href="https://kontur.ru/front/ver-453722396/build/css/policy-notification.css" as="style">
+            <link rel="stylesheet" href="https://kontur.ru/front/ver-453722396/build/css/policy-notification.css" media="all" onload="this.media='all'">
+            <noscript>
+                <link rel="stylesheet" href="https://kontur.ru/front/ver-453722396/build/css/policy-notification.css">
+            </noscript>
+<script defer="" type="text/javascript" src="https://kontur.ru/front/ver-453722396/build/js/modules/policy-notification.js"></script>         </div>
+            </div>
+        </div>
+
+
+        <script type="application/json" id="support-settings" data-container-encoded="false">{"integrationId":"kontur.ru","defaultIntegrationId":"kontur.ru","segment":null,"button":{"icon":"Chat","size":"Big","forceInitButton":false,"forceHideButton":false},"pallet":{"primary":{"background":"#15151D","text":"#ffffff"}},"marketingParams":{"userId":null,"productId":null}}</script>
+            <link rel="preload" href="https://kontur.ru/front/ver-453722396/build/css/_common/support-center.css" as="style">
+            <link rel="stylesheet" href="https://kontur.ru/front/ver-453722396/build/css/_common/support-center.css" media="all" onload="this.media='all'">
+            <noscript>
+                <link rel="stylesheet" href="https://kontur.ru/front/ver-453722396/build/css/_common/support-center.css">
+            </noscript>
+<script defer="" type="text/javascript" src="https://kontur.ru/front/ver-453722396/build/js/modules/support-center.js"></script>
+<script type="module" defer="" src="https://s.kontur.ru/web-sites/libs/sentry/8.x/sentry.js?beta-1" crossorigin="anonymous"></script> <script src="/script/partial/SentryInit?oC=ArticlesService&amp;oA=Index" defer=""></script>
+
+
+
+        <div id="utm-inserter-config" data-utm-inserter-parameters="{&quot;urlWhitelist&quot;:[&quot;https://auth.kontur.ru&quot;,&quot;.kontur.ru&quot;,&quot;.diadoc.ru&quot;,&quot;.kontur-extern.ru&quot;,&quot;.b-kontur.ru&quot;,&quot;.buhonline.ru&quot;,&quot;.e-kontur.ru&quot;,&quot;.elba.ru&quot;,&quot;.kontur-inc.com&quot;,&quot;.kontur-ep.ru&quot;,&quot;.kontur-lp.ru&quot;,&quot;.kontur-event.ru&quot;,&quot;.product-start.ru&quot;,&quot;.hr-polls.ru&quot;,&quot;.ktalk.ru&quot;,&quot;voronkanaima.ru&quot;,&quot;survey.alchemer.eu&quot;,&quot;konturbank.ru&quot;],&quot;QUERY_NAME&quot;:&quot;p&quot;,&quot;filterSelector&quot;:null,&quot;urlBlacklist&quot;:[&quot;online-sales.kontur.ru&quot;],&quot;forceIncludeCurrentHostInBlacklist&quot;:true,&quot;debug&quot;:false}" data-utm-inserter-product-name="">
+        </div>
+
+
+
+
+
+
+
+
+
+
+</body></html>

@@ -1,0 +1,20 @@
+import fs from 'node:fs/promises';
+import {marketPeriodsData} from '../../src/data/market-periods.js';
+import {market} from '../../src/data/market.js';
+import {createMarketPeriods} from '../../src/market-periods.js';
+const c=createMarketPeriods(marketPeriodsData,{now:new Date('2026-12-10T12:00:00+05:00')});
+const rows=c.getRows(),all=c.getView();
+const month=createMarketPeriods(marketPeriodsData,{now:new Date('2026-12-10T12:00:00+05:00')});month.setSelection(2026,[11]);const monthly=month.getRows(),mv=month.getView();
+const prev=market.kepOverview.previous,cur=market.kepOverview.current;
+const groupMonth={total:mv.current.denominator,state:monthly.find(r=>r.id==='fns').current+monthly.find(r=>r.id==='treasury').current,iit:monthly.find(r=>r.id==='iit').current};groupMonth.commercial=groupMonth.total-groupMonth.state-groupMonth.iit;groupMonth.kontur=monthly.find(r=>r.id==='kontur').current;
+const ids=['total','state','iit','commercial','kontur','it-monitoring','tenzor','sbercorus','modum','tbank','analytical-center'];
+const expected=ids.map((id,i)=>{
+ const group=['total','state','iit','commercial','kontur'].includes(id);
+ const r=rows.find(r=>r.id===id);
+ const now=group?cur[id]:r?.current??null,old=group?prev[id]:r?.previous??null;
+ const mon=group?groupMonth[id]:monthly.find(r=>r.id===id)?.current??null;
+ const share=now==null?null:now/cur.total,commercialShare=['total','state','iit'].includes(id)||now==null?null:now/cur.commercial;
+ return{row:i+7,id,current:now,monthly:mon,share,commercialShare,growth:now==null||old==null?null:now/old-1};
+});
+await fs.writeFile('outputs/kep-rating-review/site-expected.json',JSON.stringify(expected,null,2));
+console.log('Expected workbook values taken from current site data and the live ranking controller.');

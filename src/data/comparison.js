@@ -169,7 +169,7 @@ function methodologySources() {
 export const comparison = {
   title: 'Контур и конкуренты',
   lead: 'Где Контур дешевле, где дороже и что входит в стоимость предложения.',
-  updatedAt: '02.12.2026',
+  updatedAt: '10.12.2026',
   players,
   groups,
   capabilityRows,

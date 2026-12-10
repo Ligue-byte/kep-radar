@@ -1,0 +1,17 @@
+[
+  {
+    "file": "competitors.js",
+    "url": "https://ligue-byte.github.io/kep-radar-site/src/data/competitors.js",
+    "status": 200
+  },
+  {
+    "file": "kontur.js",
+    "url": "https://ligue-byte.github.io/kep-radar-site/src/data/kontur.js",
+    "status": 200
+  },
+  {
+    "file": "comparison.js",
+    "url": "https://ligue-byte.github.io/kep-radar-site/src/data/comparison.js",
+    "status": 200
+  }
+]

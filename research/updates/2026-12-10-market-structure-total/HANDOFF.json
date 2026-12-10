@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-10",
+  "item": 63,
+  "row": 7,
+  "approved": true,
+  "applied": true,
+  "values": [
+    "14,900 млн",
+    "17,700 млн",
+    "+18,8%",
+    "+2,800 млн"
+  ],
+  "source": "kepOverview totals",
+  "roundingQuestion": "Separate proposal only; Kontur share rounding unchanged",
+  "tests": 58,
+  "published": false
+}

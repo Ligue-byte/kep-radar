@@ -1,0 +1,26 @@
+[
+  {
+    "text": "получить сертификат электронной подписи",
+    "href": "https://www.nalog.gov.ru/rn25/ifns/r25_14/info/16648579/"
+  },
+  {
+    "text": "настроена аутентификация по SSO",
+    "href": "https://saby.ru/help/integration/sso/add_sso"
+  },
+  {
+    "text": "КЭП физлица",
+    "href": "https://saby.ru/help/ep/kep#_otlichiya_kep_yurlicza%2C_ip_i_fizlicza"
+  },
+  {
+    "text": "Отправляйте из документа ссылку",
+    "href": "https://saby.ru/help/edo/saby_docs/send_doc?tb=tab2"
+  },
+  {
+    "text": "сопоставит с вашей структурой",
+    "href": "https://saby.ru/help/userlaw/redact_org"
+  },
+  {
+    "text": "настройку подключения",
+    "href": "https://saby.ru/help/integration/1C_set/1C_sbis"
+  }
+]

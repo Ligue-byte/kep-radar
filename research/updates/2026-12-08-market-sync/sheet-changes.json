@@ -1,0 +1,92 @@
+[
+  {
+    "item": 11,
+    "row": 6,
+    "id": "MA-20261202-TREASURY-FEE"
+  },
+  {
+    "item": 15,
+    "row": 7,
+    "id": "MA-20261202-SIGNALS-SELECTION-PLACE-RPN-MCHD-REPRESENTATIVES-2026"
+  },
+  {
+    "item": 3,
+    "row": 8,
+    "id": "MA-20261202-CONCLUSION-2-TBANK-EVENT"
+  },
+  {
+    "item": 48,
+    "row": 9,
+    "id": "MA-20261207-GOSKEY-MARKET-SIGNAL"
+  },
+  {
+    "item": 10,
+    "row": 10,
+    "id": "MA-20261202-MCHD-DRAFT"
+  },
+  {
+    "item": 12,
+    "row": 11,
+    "id": "MA-20261202-SIGNALS-SELECTION"
+  },
+  {
+    "item": 6,
+    "row": 12,
+    "id": "MA-20261202-EPD"
+  },
+  {
+    "item": 13,
+    "row": 13,
+    "id": "MA-20261202-SIGNALS-SELECTION-PLACE-SFR-KEY-USAGE"
+  },
+  {
+    "item": 14,
+    "row": 14,
+    "id": "MA-20261202-SIGNALS-SELECTION-PLACE-MCHD-UNIFIED-2027"
+  },
+  {
+    "item": 1,
+    "row": 16,
+    "id": "MA-20261202-CONCLUSION-1"
+  },
+  {
+    "item": 2,
+    "row": 17,
+    "id": "MA-20261202-CONCLUSION-2"
+  },
+  {
+    "item": 4,
+    "row": 18,
+    "id": "MA-20261202-CONCLUSION-3"
+  },
+  {
+    "item": 5,
+    "row": 19,
+    "id": "MA-20261202-CONCLUSION-4"
+  },
+  {
+    "item": 16,
+    "row": 20,
+    "id": "MA-20261203-NPD-OCT"
+  },
+  {
+    "item": 46,
+    "row": 21,
+    "id": "MA-20261207-DEMOGRAPHY-CONCLUSION"
+  },
+  {
+    "item": 47,
+    "row": 22,
+    "id": "MA-20261207-IIT-FULL-NAME"
+  },
+  {
+    "item": 7,
+    "row": 23,
+    "id": "MA-20261202-SOURCES"
+  },
+  {
+    "item": 8,
+    "row": 24,
+    "id": "MA-20261202-SOURCES-MCHD-SOURCE"
+  }
+]

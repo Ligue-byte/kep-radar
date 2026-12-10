@@ -1,0 +1,13 @@
+import fs from 'node:fs/promises';
+import assert from 'node:assert/strict';
+const path='research/market/editorial-2026-12-08-approved.json';
+const approved=JSON.parse(await fs.readFile(path,'utf8'));
+assert.equal(approved.conclusions[3].title,'Контур укрепляет позиции внутри коммерческого сегмента');
+await fs.writeFile(new URL('./editorial-before.json',import.meta.url),JSON.stringify(approved,null,2)+'\n');
+const previous=approved.conclusions;
+const updated={title:'Контур укрепляет долю, но растёт медленнее Тензора',fact:'За январь–октябрь 2026 года выпуск Контура вырос на 20,6% год к году, опередив весь рынок (+18,8%) и коммерческие УЦ (+11,4%), но уступив Тензору (+28,1%). Доля Контура в коммерческом выпуске увеличилась с 13,1% до 14,1%.',implication:'Контур укрепляет позиции относительно коммерческого сегмента в целом, однако Тензор сокращает отставание от него по объёму выпуска.'};
+approved.conclusions=[updated,previous[0],previous[1],previous[2]];
+approved.history??=[];
+approved.history.push({date:'2026-12-10',scope:'conclusions',approval:'research/updates/2026-12-10-team-conclusions-method/implementation-approval.json',order:[5,1,2,4]});
+await fs.writeFile(path,JSON.stringify(approved,null,2)+'\n');
+await fs.writeFile(new URL('./implementation-approval.json',import.meta.url),JSON.stringify({date:'2026-12-10',userInstruction:'Согласовано. Зафиксируй правила в методологии, обнови вывод про Контур и порядок карточек в таблице и HTML Market. Дай готовую страницу. Ничего не публикуй.',card:updated,order:['Контур','ИИТ / Госключ','Т-Банк','Госключ / ЭДО'],table:{sheet:'Market',rows:[22,23,24,25],items:[5,1,2,4]},published:false},null,2)+'\n');

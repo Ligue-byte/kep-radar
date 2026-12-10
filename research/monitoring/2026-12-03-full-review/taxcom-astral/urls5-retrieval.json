@@ -1,0 +1,83 @@
+[
+  {
+    "id": "astral_dokimobile_actual",
+    "url": "https://astral.ru/products/doki/epd/mobilnoe-prilozhenie-voditelya/",
+    "checkedAt": "2026-12-03",
+    "retrievedAt": "2026-12-03T08:57:26.965Z",
+    "status": 200,
+    "finalUrl": "https://astral.ru/products/doki/epd/mobilnoe-prilozhenie-voditelya/",
+    "sha256": "4b0e4590560b15c9450c42a4ab14ca41b09f2e80cd28dee1a151c371c5666bb1"
+  },
+  {
+    "id": "astral_documentation",
+    "url": "https://astral.ru/documentation/",
+    "checkedAt": "2026-12-03",
+    "retrievedAt": "2026-12-03T08:57:29.239Z",
+    "status": 200,
+    "finalUrl": "https://astral.ru/documentation/",
+    "sha256": "b95d533c7cd488b145677b679c553a855ad37468a70329226f0c8cf1d723495f"
+  },
+  {
+    "id": "taxcom_goskey_old",
+    "url": "https://taxcom.ru/baza-znaniy/elektronnyy-dokumentooborot/novosti/gosklyuch-dlya-biznesa-mintsifry-i-takskom-dogovorilis-o-sovmestnoy-rabote/",
+    "checkedAt": "2026-12-03",
+    "retrievedAt": "2026-12-03T08:57:30.831Z",
+    "status": 200,
+    "finalUrl": "https://taxcom.ru/baza-znaniy/elektronnyy-dokumentooborot/novosti/gosklyuch-dlya-biznesa-mintsifry-i-takskom-dogovorilis-o-sovmestnoy-rabote/",
+    "sha256": "822d66ed8148ee30e5c7c64efe015773cd6ea93cb35b268c2d97f02f7370e0d1"
+  },
+  {
+    "id": "taxcom_1cepd_old",
+    "url": "https://taxcom.ru/baza-znaniy/perevozochnye-dokumenty/novosti/takskom-predlagaet-biznesu-gotovuyu-infrastrukturu-dlya-raboty-s-epd-v-1s/",
+    "checkedAt": "2026-12-03",
+    "retrievedAt": "2026-12-03T08:57:32.305Z",
+    "status": 200,
+    "finalUrl": "https://taxcom.ru/baza-znaniy/perevozochnye-dokumenty/novosti/takskom-predlagaet-biznesu-gotovuyu-infrastrukturu-dlya-raboty-s-epd-v-1s/",
+    "sha256": "088da981c3a745beeeae7176b29d1fa159b163b4bc47bf742c6d3f6fc7d83715"
+  },
+  {
+    "id": "taxcom_promotion_old",
+    "url": "https://taxcom.ru/baza-znaniy/elektronnaya-podpis/novosti/chetvyertaya-elektronnaya-podpis-v-podarok-spetsialnoe-predlozhenie-dlya-biznesa/",
+    "checkedAt": "2026-12-03",
+    "retrievedAt": "2026-12-03T08:57:33.655Z",
+    "status": 200,
+    "finalUrl": "https://taxcom.ru/baza-znaniy/elektronnaya-podpis/novosti/chetvyertaya-elektronnaya-podpis-v-podarok-spetsialnoe-predlozhenie-dlya-biznesa/",
+    "sha256": "412db17fc91f89b3b91c5dbbdbd677ea7164cf947b4d67a2072e8b0196511bb2"
+  },
+  {
+    "id": "astral_cases",
+    "url": "https://platform.astral.ru/cases",
+    "checkedAt": "2026-12-03",
+    "retrievedAt": "2026-12-03T08:57:35.148Z",
+    "status": 200,
+    "finalUrl": "https://platform.astral.ru/cases",
+    "sha256": "0e536e881bfaf6d60e9887ccd5336ec4afd28d4e2afdd66e9323b7808f8c9d83"
+  },
+  {
+    "id": "taxcom_support_nfc",
+    "url": "https://taxcom.ru/support/etoken/",
+    "checkedAt": "2026-12-03",
+    "retrievedAt": "2026-12-03T08:57:37.809Z",
+    "status": 200,
+    "finalUrl": "https://taxcom.ru/support/etoken/",
+    "sha256": "b581d74b00dfef09307b9f61d4e7ba213451805f35d77582d6ae2a646dc3431f"
+  },
+  {
+    "id": "taxcom_support_renewal",
+    "url": "https://taxcom.ru/centr/obn-el-pdps/",
+    "checkedAt": "2026-12-03",
+    "retrievedAt": "2026-12-03T08:57:39.267Z",
+    "status": 200,
+    "finalUrl": "https://taxcom.ru/centr/obn-el-pdps/",
+    "sha256": "5dc90356d721876cabc1dcbb6b04fe5ca5193a19fafceb015067c8e8fb6b32dd"
+  },
+  {
+    "id": "astral_help_signature",
+    "url": "https://astral.ru/help/astral-podpis/",
+    "checkedAt": "2026-12-03",
+    "retrievedAt": "2026-12-03T08:57:40.592Z",
+    "status": 200,
+    "finalUrl": "https://astral.ru/help/astral-podpis/",
+    "sha256": "801d7e5be9d6e927eda6a431461fc4e07030c99698d992014f689d10ec061d02"
+  }
+]

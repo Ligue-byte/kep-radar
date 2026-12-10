@@ -1,0 +1,3288 @@
+{
+  "created_time": "2026-11-09T10:42:24.701Z",
+  "modified_time": "2026-12-10T09:31:13.531Z",
+  "spreadsheetId": "1oa-QubX3hyzqpLXZiq3uiNLHn35OBPaO5c-piu8AQlo",
+  "spreadsheetUrl": "https://docs.google.com/spreadsheets/d/1oa-QubX3hyzqpLXZiq3uiNLHn35OBPaO5c-piu8AQlo/edit",
+  "properties": {
+    "title": "Radar — согласование обновлений",
+    "locale": "ru_RU",
+    "timeZone": "America/Los_Angeles"
+  },
+  "sheets": [
+    {
+      "properties": {
+        "sheetId": 2026120807,
+        "title": "Сравнение УЦ",
+        "index": 6,
+        "sheetType": "GRID",
+        "gridProperties": {
+          "rowCount": 102,
+          "columnCount": 18,
+          "frozenRowCount": 5,
+          "hideGridlines": true
+        }
+      },
+      "data": [
+        {
+          "rowData": [
+            {
+              "values": [
+                {
+                  "userEnteredValue": {
+                    "stringValue": "Сравнение УЦ — текущая вычитка"
+                  },
+                  "userEnteredFormat": {
+                    "verticalAlignment": "TOP",
+                    "wrapStrategy": "WRAP"
+                  }
+                }
+              ]
+            },
+            {
+              "values": [
+                {
+                  "userEnteredValue": {
+                    "stringValue": "Сначала читайте D: «Без изменений» — сравнивать и согласовывать текст не нужно. «Меняем» — указаны место и точная замена. При замене всей карточки или ячейки показан полный текст. Комментарии — E, решения — F. История сохранена в примечаниях."
+                  },
+                  "userEnteredFormat": {
+                    "verticalAlignment": "TOP",
+                    "wrapStrategy": "WRAP"
+                  },
+                  "note": "\n\nПолная версия до упрощения представления 10.12.2026:\nСтарое — колонка C. Новый вариант для проверки — D. Ваш комментарий — E, решение — F. Ответ — G. Проверяйте блоками сверху вниз."
+                }
+              ]
+            },
+            {
+              "values": [
+                {
+                  "userEnteredValue": {
+                    "stringValue": "История до разделения сохранена на «Было — станет». Ссылка справа ведёт к исходной строке и прежним обсуждениям. Новые комментарии и решения оставляйте на этом листе."
+                  },
+                  "userEnteredFormat": {
+                    "verticalAlignment": "TOP",
+                    "wrapStrategy": "WRAP"
+                  }
+                }
+              ]
+            },
+            {
+              "values": [
+                {
+                  "userEnteredFormat": {
+                    "verticalAlignment": "TOP",
+                    "wrapStrategy": "WRAP"
+                  }
+                },
+                {
+                  "userEnteredFormat": {
+                    "verticalAlignment": "TOP",
+                    "wrapStrategy": "WRAP"
+                  }
+                },
+                {
+                  "userEnteredFormat": {
+                    "verticalAlignment": "TOP",
+                    "wrapStrategy": "WRAP"
+                  }
+                },
+                {
+                  "userEnteredFormat": {
+                    "verticalAlignment": "TOP",
+                    "wrapStrategy": "WRAP"
+                  }
+                },
+                {
+                  "userEnteredFormat": {
+                    "verticalAlignment": "TOP",
+                    "wrapStrategy": "WRAP"
+                  }
+                },
+                {
+                  "userEnteredFormat": {
+                    "verticalAlignment": "TOP",
+                    "wrapStrategy": "WRAP"
+                  }
+                },
+                {
+                  "userEnteredFormat": {
+                    "verticalAlignment": "TOP",
+                    "wrapStrategy": "WRAP"
+                  }
+                },
+                {
+                  "userEnteredFormat": {
+                    "verticalAlignment": "TOP",
+                    "wrapStrategy": "WRAP"
+                  }
+                },
+                {
+                  "userEnteredFormat": {
+                    "verticalAlignment": "TOP",
+                    "wrapStrategy": "WRAP"
+                  }
+                },
+                {
+                  "userEnteredFormat": {
+                    "verticalAlignment": "TOP",
+                    "wrapStrategy": "WRAP"
+                  }
+                },
+                {
+                  "userEnteredFormat": {
+                    "verticalAlignment": "TOP",
+                    "wrapStrategy": "WRAP"
+                  }
+                },
+                {
+                  "userEnteredFormat": {
+                    "verticalAlignment": "TOP",
+                    "wrapStrategy": "WRAP"
+                  }
+                },
+                {
+                  "userEnteredFormat": {
+                    "verticalAlignment": "TOP",
+                    "wrapStrategy": "WRAP"
+                  }
+                },
+                {
+                  "userEnteredFormat": {
+                    "verticalAlignment": "TOP",
+                    "wrapStrategy": "WRAP"
+                  }
+                },
+                {
+                  "userEnteredFormat": {
+                    "verticalAlignment": "TOP",
+                    "wrapStrategy": "WRAP"
+                  }
+                },
+                {
+                  "userEnteredFormat": {
+                    "verticalAlignment": "TOP",
+                    "wrapStrategy": "WRAP"
+                  }
+                },
+                {
+                  "userEnteredFormat": {
+                    "verticalAlignment": "TOP",
+                    "wrapStrategy": "WRAP"
+                  }
+                },
+                {
+                  "userEnteredFormat": {
+                    "verticalAlignment": "TOP",
+                    "wrapStrategy": "WRAP"
+                  }
+                }
+              ]
+            },
+            {
+              "values": [
+                {
+                  "userEnteredValue": {
+                    "stringValue": "№"
+                  },
+                  "userEnteredFormat": {
+                    "horizontalAlignment": "CENTER",
+                    "verticalAlignment": "TOP",
+                    "wrapStrategy": "WRAP",
+                    "textFormat": {
+                      "fontFamily": "Arial",
+                      "fontSize": 11,
+                      "bold": true
+                    }
+                  }
+                },
+                {
+                  "userEnteredValue": {
+                    "stringValue": "Где и что меняем"
+                  },
+                  "userEnteredFormat": {
+                    "horizontalAlignment": "CENTER",
+                    "verticalAlignment": "TOP",
+                    "wrapStrategy": "WRAP",
+                    "textFormat": {
+                      "fontFamily": "Arial",
+                      "fontSize": 11,
+                      "bold": true
+                    }
+                  }
+                },
+                {
+                  "userEnteredValue": {
+                    "stringValue": "БЫЛО · изменяемый фрагмент"
+                  },
+                  "userEnteredFormat": {
+                    "horizontalAlignment": "CENTER",
+                    "verticalAlignment": "TOP",
+                    "wrapStrategy": "WRAP",
+                    "textFormat": {
+                      "fontFamily": "Arial",
+                      "fontSize": 11,
+                      "bold": true
+                    }
+                  },
+                  "note": "\n\nПолная версия до упрощения представления 10.12.2026:\nСТАРЫЙ ТЕКСТ · сейчас на сайте"
+                },
+                {
+                  "userEnteredValue": {
+                    "stringValue": "ЧТО МЕНЯЕМ · или «Без изменений»"
+                  },
+                  "userEnteredFormat": {
+                    "horizontalAlignment": "CENTER",
+                    "verticalAlignment": "TOP",
+                    "wrapStrategy": "WRAP",
+                    "textFormat": {
+                      "fontFamily": "Arial",
+                      "fontSize": 11,
+                      "bold": true
+                    }
+                  },
+                  "note": "\n\nПолная версия до упрощения представления 10.12.2026:\nНОВЫЙ ТЕКСТ · проверить этот вариант"
+                },
+                {
+                  "userEnteredValue": {
+                    "stringValue": "Ваши правки или новый вариант"
+                  },
+                  "userEnteredFormat": {
+                    "horizontalAlignment": "CENTER",
+                    "verticalAlignment": "TOP",
+                    "wrapStrategy": "WRAP",
+                    "textFormat": {
+                      "fontFamily": "Arial",
+                      "fontSize": 11,
+                      "bold": true
+                    }
+                  }
+                },
+                {
+                  "userEnteredValue": {
+                    "stringValue": "Ваше решение"
+                  },
+                  "userEnteredFormat": {
+                    "horizontalAlignment": "CENTER",
+                    "verticalAlignment": "TOP",
+                    "wrapStrategy": "WRAP",
+                    "textFormat": {
+                      "fontFamily": "Arial",
+                      "fontSize": 11,
+                      "bold": true
+                    }
+                  }
+                },
+                {
+                  "userEnteredValue": {
+                    "stringValue": "Почему / ответ на замечание"
+                  },
+                  "userEnteredFormat": {
+                    "horizontalAlignment": "CENTER",
+                    "verticalAlignment": "TOP",
+                    "wrapStrategy": "WRAP",
+                    "textFormat": {
+                      "fontFamily": "Arial",
+                      "fontSize": 11,
+                      "bold": true
+                    }
+                  }
+                },
+                {
+                  "userEnteredValue": {
+                    "stringValue": "Источники"
+                  },
+                  "userEnteredFormat": {
+                    "horizontalAlignment": "CENTER",
+                    "verticalAlignment": "TOP",
+                    "wrapStrategy": "WRAP",
+                    "textFormat": {
+                      "fontFamily": "Arial",
+                      "fontSize": 11,
+                      "bold": true
+                    }
+                  }
+                },
+                {
+                  "userEnteredValue": {
+                    "stringValue": "Состояние редакции и применения"
+                  },
+                  "userEnteredFormat": {
+                    "horizontalAlignment": "CENTER",
+                    "verticalAlignment": "TOP",
+                    "wrapStrategy": "WRAP",
+                    "textFormat": {
+                      "fontFamily": "Arial",
+                      "fontSize": 11,
+                      "bold": true
+                    }
+                  }
+                },
+                {
+                  "userEnteredValue": {
+                    "stringValue": "Дата публикации"
+                  },
+                  "userEnteredFormat": {
+                    "horizontalAlignment": "CENTER",
+                    "verticalAlignment": "TOP",
+                    "wrapStrategy": "WRAP",
+                    "textFormat": {
+                      "fontFamily": "Arial",
+                      "fontSize": 11,
+                      "bold": true
+                    }
+                  }
+                },
+                {
+                  "userEnteredValue": {
+                    "stringValue": "Опубликованная страница"
+                  },
+                  "userEnteredFormat": {
+                    "horizontalAlignment": "CENTER",
+                    "verticalAlignment": "TOP",
+                    "wrapStrategy": "WRAP",
+                    "textFormat": {
+                      "fontFamily": "Arial",
+                      "fontSize": 11,
+                      "bold": true
+                    }
+                  }
+                },
+                {
+                  "userEnteredValue": {
+                    "stringValue": "Применённая редакция"
+                  },
+                  "userEnteredFormat": {
+                    "horizontalAlignment": "CENTER",
+                    "verticalAlignment": "TOP",
+                    "wrapStrategy": "WRAP",
+                    "textFormat": {
+                      "fontFamily": "Arial",
+                      "fontSize": 11,
+                      "bold": true
+                    }
+                  }
+                },
+                {
+                  "userEnteredValue": {
+                    "stringValue": "Версия / основание"
+                  },
+                  "userEnteredFormat": {
+                    "horizontalAlignment": "CENTER",
+                    "verticalAlignment": "TOP",
+                    "wrapStrategy": "WRAP",
+                    "textFormat": {
+                      "fontFamily": "Arial",
+                      "fontSize": 11,
+                      "bold": true
+                    }
+                  }
+                },
+                {
+                  "userEnteredValue": {
+                    "stringValue": "Обновление на дату"
+                  },
+                  "userEnteredFormat": {
+                    "numberFormat": {
+                      "type": "TEXT"
+                    },
+                    "horizontalAlignment": "CENTER",
+                    "verticalAlignment": "TOP",
+                    "wrapStrategy": "WRAP",
+                    "textFormat": {
+                      "fontFamily": "Arial",
+                      "fontSize": 11,
+                      "bold": true
+                    }
+                  }
+                },
+                {
+                  "userEnteredValue": {
+                    "stringValue": "Период данных"
+                  },
+                  "userEnteredFormat": {
+                    "numberFormat": {
+                      "type": "TEXT"
+                    },
+                    "horizontalAlignment": "CENTER",
+                    "verticalAlignment": "TOP",
+                    "wrapStrategy": "WRAP",
+                    "textFormat": {
+                      "fontFamily": "Arial",
+                      "fontSize": 11,
+                      "bold": true
+                    }
+                  }
+                },
+                {
+                  "userEnteredValue": {
+                    "stringValue": "Код записи"
+                  },
+                  "userEnteredFormat": {
+                    "numberFormat": {
+                      "type": "TEXT"
+                    },
+                    "horizontalAlignment": "CENTER",
+                    "verticalAlignment": "TOP",
+                    "wrapStrategy": "WRAP",
+                    "textFormat": {
+                      "fontFamily": "Arial",
+                      "fontSize": 11,
+                      "bold": true
+                    }
+                  }
+                },
+                {
+                  "userEnteredFormat": {
+                    "verticalAlignment": "TOP",
+                    "wrapStrategy": "WRAP"
+                  }
+                },
+                {
+                  "userEnteredValue": {
+                    "stringValue": "История строки"
+                  },
+                  "userEnteredFormat": {
+                    "verticalAlignment": "TOP",
+                    "wrapStrategy": "WRAP"
+                  }
+                }
+              ]
+            },
+            {
+              "values": [
+                {
+                  "userEnteredValue": {
+                    "stringValue": "ЦЕНЫ"
+                  },
+                  "userEnteredFormat": {
+                    "backgroundColor": {
+                      "red": 0.078431375,
+                      "green": 0.2,
+                      "blue": 0.31764707
+                    },
+                    "verticalAlignment": "TOP",
+                    "wrapStrategy": "WRAP",
+                    "textFormat": {
+                      "foregroundColor": {
+                        "red": 1,
+                        "green": 1,
+                        "blue": 1
+                      },
+                      "bold": true,
+                      "foregroundColorStyle": {
+                        "rgbColor": {
+                          "red": 1,
+                          "green": 1,
+                          "blue": 1
+                        }
+                      }
+                    },
+                    "backgroundColorStyle": {
+                      "rgbColor": {
+                        "red": 0.078431375,
+                        "green": 0.2,
+                        "blue": 0.31764707
+                      }
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "values": [
+                {
+                  "userEnteredValue": {
+                    "stringValue": "59"
+                  },
+                  "userEnteredFormat": {
+                    "borders": {
+                      "top": {
+                        "style": "SOLID_MEDIUM",
+                        "width": 2,
+                        "color": {
+                          "red": 0.7176471,
+                          "green": 0.7882353,
+                          "blue": 0.827451
+                        },
+                        "colorStyle": {
+                          "rgbColor": {
+                            "red": 0.7176471,
+                            "green": 0.7882353,
+                            "blue": 0.827451
+                          }
+                        }
+                      },
+                      "bottom": {
+                        "style": "SOLID",
+                        "width": 1
+                      },
+                      "left": {
+                        "style": "SOLID",
+                        "width": 1
+                      },
+                      "right": {
+                        "style": "SOLID",
+                        "width": 1
+                      }
+                    },
+                    "verticalAlignment": "TOP",
+                    "wrapStrategy": "WRAP",
+                    "textFormat": {
+                      "fontFamily": "Arial",
+                      "fontSize": 11
+                    }
+                  }
+                },
+                {
+                  "userEnteredValue": {
+                    "stringValue": "Сравнение УЦ → ЦЕНЫ → Цены и состав предложения → Базовые КЭП → все 15 цен и аналитический абзац"
+                  },
+                  "userEnteredFormat": {
+                    "borders": {
+                      "top": {
+                        "style": "SOLID_MEDIUM",
+                        "width": 2,
+                        "color": {
+                          "red": 0.7176471,
+                          "green": 0.7882353,
+                          "blue": 0.827451
+                        },
+                        "colorStyle": {
+                          "rgbColor": {
+                            "red": 0.7176471,
+                            "green": 0.7882353,
+                            "blue": 0.827451
+                          }
+                        }
+                      },
+                      "bottom": {
+                        "style": "SOLID",
+                        "width": 1
+                      },
+                      "left": {
+                        "style": "SOLID",
+                        "width": 1
+                      },
+                      "right": {
+                        "style": "SOLID",
+                        "width": 1
+                      }
+                    },
+                    "verticalAlignment": "TOP",
+                    "wrapStrategy": "WRAP",
+                    "textFormat": {
+                      "fontFamily": "Arial",
+                      "fontSize": 11
+                    }
+                  }
+                },
+                {
+                  "userEnteredValue": {
+                    "stringValue": "Не меняем. Полный проверенный текст сохранён в примечании."
+                  },
+                  "userEnteredFormat": {
+                    "borders": {
+                      "top": {
+                        "style": "SOLID_MEDIUM",
+                        "width": 2,
+                        "color": {
+                          "red": 0.7176471,
+                          "green": 0.7882353,
+                          "blue": 0.827451
+                        },
+                        "colorStyle": {
+                          "rgbColor": {
+                            "red": 0.7176471,
+                            "green": 0.7882353,
+                            "blue": 0.827451
+                          }
+                        }
+                      },
+                      "bottom": {
+                        "style": "SOLID",
+                        "width": 1
+                      },
+                      "left": {
+                        "style": "SOLID",
+                        "width": 1
+                      },
+                      "right": {
+                        "style": "SOLID",
+                        "width": 1
+                      }
+                    },
+                    "verticalAlignment": "TOP",
+                    "wrapStrategy": "WRAP",
+                    "textFormat": {
+                      "fontFamily": "Arial",
+                      "fontSize": 11
+                    }
+                  },
+                  "note": "\n\nПолная версия до упрощения представления 10.12.2026:\nКЭП руководителя / ИП: Контур — 4 000 ₽; Основание — 4 200 ₽; Тензор / Saby — 4 000 ₽; Такском — 3 950 ₽; Калуга Астрал — 2 400 ₽\nКЭП сотрудника: Контур — 4 000 ₽; Основание — 3 200 ₽; Тензор / Saby — 4 000 ₽; Такском — 3 000 ₽; Калуга Астрал — 2 900 ₽\nКЭП физлица: Контур — 2 400 ₽; Основание — 2 550 ₽; Тензор / Saby — 2 000 ₽; Такском — 2 000 ₽; Калуга Астрал — 2 900 ₽\n\nПо показанным ценам КЭП сотрудника у Контура находится на верхней границе, на уровне Тензора. Для руководителя и ИП Контур ниже Основания, но выше Такскома и Астрала. По КЭП физлица Контур находится в средней части диапазона. Состав комплекта, срок и регион учитываются отдельно."
+                },
+                {
+                  "userEnteredValue": {
+                    "stringValue": "Без изменений. Все 15 цен «Базовых КЭП» и аналитический текст остаются прежними."
+                  },
+                  "userEnteredFormat": {
+                    "borders": {
+                      "top": {
+                        "style": "SOLID_MEDIUM",
+                        "width": 2,
+                        "color": {
+                          "red": 0.7176471,
+                          "green": 0.7882353,
+                          "blue": 0.827451
+                        },
+                        "colorStyle": {
+                          "rgbColor": {
+                            "red": 0.7176471,
+                            "green": 0.7882353,
+                            "blue": 0.827451
+                          }
+                        }
+                      },
+                      "bottom": {
+                        "style": "SOLID",
+                        "width": 1
+                      },
+                      "left": {
+                        "style": "SOLID",
+                        "width": 1
+                      },
+                      "right": {
+                        "style": "SOLID",
+                        "width": 1
+                      }
+                    },
+                    "verticalAlignment": "TOP",
+                    "wrapStrategy": "WRAP",
+                    "textFormat": {
+                      "fontFamily": "Arial",
+                      "fontSize": 11
+                    }
+                  },
+                  "note": "\n\nПолная версия до упрощения представления 10.12.2026:\nКЭП руководителя / ИП: Контур — 4 000 ₽; Основание — 4 200 ₽; Тензор / Saby — 4 000 ₽; Такском — 3 950 ₽; Калуга Астрал — 2 400 ₽\nКЭП сотрудника: Контур — 4 000 ₽; Основание — 3 200 ₽; Тензор / Saby — 4 000 ₽; Такском — 3 000 ₽; Калуга Астрал — 2 900 ₽\nКЭП физлица: Контур — 2 400 ₽; Основание — 2 550 ₽; Тензор / Saby — 2 000 ₽; Такском — 2 000 ₽; Калуга Астрал — 2 900 ₽\n\nПо показанным ценам КЭП сотрудника у Контура находится на верхней границе, на уровне Тензора. Для руководителя и ИП Контур ниже Основания, но выше Такскома и Астрала. По КЭП физлица Контур находится в средней части диапазона. Состав комплекта, срок и регион учитываются отдельно."
+                },
+                {
+                  "userEnteredFormat": {
+                    "borders": {
+                      "top": {
+                        "style": "SOLID_MEDIUM",
+                        "width": 2,
+                        "color": {
+                          "red": 0.7176471,
+                          "green": 0.7882353,
+                          "blue": 0.827451
+                        },
+                        "colorStyle": {
+                          "rgbColor": {
+                            "red": 0.7176471,
+                            "green": 0.7882353,
+                            "blue": 0.827451
+                          }
+                        }
+                      },
+                      "bottom": {
+                        "style": "SOLID",
+                        "width": 1
+                      },
+                      "left": {
+                        "style": "SOLID",
+                        "width": 1
+                      },
+                      "right": {
+                        "style": "SOLID",
+                        "width": 1
+                      }
+                    },
+                    "verticalAlignment": "TOP",
+                    "wrapStrategy": "WRAP",
+                    "textFormat": {
+                      "fontFamily": "Arial",
+                      "fontSize": 11
+                    }
+                  }
+                },
+                {
+                  "userEnteredFormat": {
+                    "borders": {
+                      "top": {
+                        "style": "SOLID_MEDIUM",
+                        "width": 2,
+                        "color": {
+                          "red": 0.7176471,
+                          "green": 0.7882353,
+                          "blue": 0.827451
+                        },
+                        "colorStyle": {
+                          "rgbColor": {
+                            "red": 0.7176471,
+                            "green": 0.7882353,
+                            "blue": 0.827451
+                          }
+                        }
+                      },
+                      "bottom": {
+                        "style": "SOLID",
+                        "width": 1
+                      },
+                      "left": {
+                        "style": "SOLID",
+                        "width": 1
+                      },
+                      "right": {
+                        "style": "SOLID",
+                        "width": 1
+                      }
+                    },
+                    "verticalAlignment": "TOP",
+                    "wrapStrategy": "WRAP",
+                    "textFormat": {
+                      "fontFamily": "Arial",
+                      "fontSize": 11
+                    }
+                  }
+                },
+                {
+                  "userEnteredValue": {
+                    "stringValue": "Проверено. Нового текста для вычитки нет; согласование не требуется."
+                  },
+                  "userEnteredFormat": {
+                    "borders": {
+                      "top": {
+                        "style": "SOLID_MEDIUM",
+                        "width": 2,
+                        "color": {
+                          "red": 0.7176471,
+                          "green": 0.7882353,
+                          "blue": 0.827451
+                        },
+                        "colorStyle": {
+                          "rgbColor": {
+                            "red": 0.7176471,
+                            "green": 0.7882353,
+                            "blue": 0.827451
+                          }
+                        }
+                      },
+                      "bottom": {
+                        "style": "SOLID",
+                        "width": 1
+                      },
+                      "left": {
+                        "style": "SOLID",
+                        "width": 1
+                      },
+                      "right": {
+                        "style": "SOLID",
+                        "width": 1
+                      }
+                    },
+                    "verticalAlignment": "TOP",
+                    "wrapStrategy": "WRAP",
+                    "textFormat": {
+                      "fontFamily": "Arial",
+                      "fontSize": 11
+                    }
+                  },
+                  "note": "\n\nПолная версия до упрощения представления 10.12.2026:\nБыло = стало. Все 15 цен и условия совпадают с актуальными выбранными базовыми тарифами профилей. ЕГАИС Основания и ESMART Контура не заменяют выбранные стартовые тарифы. Акции не подставляются вместо обычной цены; новых ролей и колонок нет."
+                },
+                {
+                  "userEnteredValue": {
+                    "stringValue": "src/data/comparison.js → resolveBase; src/data/kontur.js; src/data/competitors.js.\nОпубликованный снимок получен 10.12.2026: https://ligue-byte.github.io/kep-radar-site/src/data/comparison.js"
+                  },
+                  "userEnteredFormat": {
+                    "borders": {
+                      "top": {
+                        "style": "SOLID_MEDIUM",
+                        "width": 2,
+                        "color": {
+                          "red": 0.7176471,
+                          "green": 0.7882353,
+                          "blue": 0.827451
+                        },
+                        "colorStyle": {
+                          "rgbColor": {
+                            "red": 0.7176471,
+                            "green": 0.7882353,
+                            "blue": 0.827451
+                          }
+                        }
+                      },
+                      "bottom": {
+                        "style": "SOLID",
+                        "width": 1
+                      },
+                      "left": {
+                        "style": "SOLID",
+                        "width": 1
+                      },
+                      "right": {
+                        "style": "SOLID",
+                        "width": 1
+                      }
+                    },
+                    "verticalAlignment": "TOP",
+                    "wrapStrategy": "WRAP",
+                    "textFormat": {
+                      "foregroundColor": {
+                        "red": 0.08627451,
+                        "green": 0.23921569,
+                        "blue": 0.32941177
+                      },
+                      "fontFamily": "Arial",
+                      "fontSize": 11,
+                      "underline": false,
+                      "foregroundColorStyle": {
+                        "rgbColor": {
+                          "red": 0.08627451,
+                          "green": 0.23921569,
+                          "blue": 0.32941177
+                        }
+                      }
+                    }
+                  }
+                },
+                {
+                  "userEnteredValue": {
+                    "stringValue": "Проверено · без изменений"
+                  },
+                  "userEnteredFormat": {
+                    "verticalAlignment": "TOP",
+                    "wrapStrategy": "WRAP",
+                    "textFormat": {
+                      "fontFamily": "Arial",
+                      "fontSize": 11
+                    }
+                  }
+                },
+                {
+                  "userEnteredFormat": {
+                    "verticalAlignment": "TOP",
+                    "wrapStrategy": "WRAP",
+                    "textFormat": {
+                      "fontFamily": "Arial",
+                      "fontSize": 11
+                    }
+                  }
+                },
+                {
+                  "userEnteredFormat": {
+                    "verticalAlignment": "TOP",
+                    "wrapStrategy": "WRAP",
+                    "textFormat": {
+                      "fontFamily": "Arial",
+                      "fontSize": 11
+                    }
+                  }
+                },
+                {
+                  "userEnteredFormat": {
+                    "verticalAlignment": "TOP",
+                    "wrapStrategy": "WRAP",
+                    "textFormat": {
+                      "fontFamily": "Arial",
+                      "fontSize": 11
+                    }
+                  }
+                },
+                {
+                  "userEnteredValue": {
+                    "stringValue": "10.12.2026 · сверка наследования согласованных данных по прямому поручению пользователя; E/F не заполняются исполнителем"
+                  },
+                  "userEnteredFormat": {
+                    "verticalAlignment": "TOP",
+                    "wrapStrategy": "WRAP"
+                  }
+                },
+                {
+                  "userEnteredValue": {
+                    "stringValue": "10.12.2026"
+                  },
+                  "userEnteredFormat": {
+                    "verticalAlignment": "TOP",
+                    "wrapStrategy": "WRAP"
+                  }
+                },
+                {
+                  "userEnteredValue": {
+                    "stringValue": "Периоды и даты проверки каждого профиля сохранены"
+                  },
+                  "userEnteredFormat": {
+                    "verticalAlignment": "TOP",
+                    "wrapStrategy": "WRAP"
+                  }
+                },
+                {
+                  "userEnteredValue": {
+                    "stringValue": "COMPARISON-BASE-INHERITANCE-20261210"
+                  },
+                  "userEnteredFormat": {
+                    "verticalAlignment": "TOP",
+                    "wrapStrategy": "WRAP"
+                  }
+                },
+                {
+                  "userEnteredFormat": {
+                    "verticalAlignment": "TOP",
+                    "wrapStrategy": "WRAP"
+                  }
+                },
+                {
+                  "userEnteredFormat": {
+                    "verticalAlignment": "TOP",
+                    "wrapStrategy": "WRAP"
+                  }
+                }
+              ]
+            },
+            {
+              "values": [
+                {
+                  "userEnteredValue": {
+                    "numberValue": 32
+                  },
+                  "userEnteredFormat": {
+                    "borders": {
+                      "top": {
+                        "style": "SOLID_MEDIUM",
+                        "width": 2,
+                        "color": {
+                          "red": 0.7176471,
+                          "green": 0.7882353,
+                          "blue": 0.827451
+                        },
+                        "colorStyle": {
+                          "rgbColor": {
+                            "red": 0.7176471,
+                            "green": 0.7882353,
+                            "blue": 0.827451
+                          }
+                        }
+                      },
+                      "bottom": {
+                        "style": "SOLID",
+                        "width": 1
+                      },
+                      "left": {
+                        "style": "SOLID",
+                        "width": 1
+                      },
+                      "right": {
+                        "style": "SOLID",
+                        "width": 1
+                      }
+                    },
+                    "verticalAlignment": "TOP",
+                    "wrapStrategy": "WRAP",
+                    "textFormat": {
+                      "fontFamily": "Arial",
+                      "fontSize": 11
+                    }
+                  }
+                },
+                {
+                  "userEnteredValue": {
+                    "stringValue": "Сравнение УЦ → «ЦЕНЫ» → «Цены и состав предложения» → «МЧД» → колонка «Контур» → info у цен в строках «1 МЧД», «Пакет 5 МЧД», «Безлимитный тариф»"
+                  },
+                  "userEnteredFormat": {
+                    "borders": {
+                      "top": {
+                        "style": "SOLID_MEDIUM",
+                        "width": 2,
+                        "color": {
+                          "red": 0.7176471,
+                          "green": 0.7882353,
+                          "blue": 0.827451
+                        },
+                        "colorStyle": {
+                          "rgbColor": {
+                            "red": 0.7176471,
+                            "green": 0.7882353,
+                            "blue": 0.827451
+                          }
+                        }
+                      },
+                      "bottom": {
+                        "style": "SOLID",
+                        "width": 1
+                      },
+                      "left": {
+                        "style": "SOLID",
+                        "width": 1
+                      },
+                      "right": {
+                        "style": "SOLID",
+                        "width": 1
+                      }
+                    },
+                    "verticalAlignment": "TOP",
+                    "wrapStrategy": "WRAP",
+                    "textFormat": {
+                      "fontFamily": "Arial",
+                      "fontSize": 11,
+                      "link": {
+                        "uri": "https://ligue-byte.github.io/kep-radar-site/#comparison"
+                      }
+                    }
+                  },
+                  "note": "\n\nИстория до уточнения 04.12.2026: Добавить срок в tooltip: Сравнение УЦ → МЧД → Контур → «1 МЧД», «Пакет 5 МЧД», «Безлимитный тариф»\nЗамечание пользователя: \nРешение пользователя: \nПостоянный ID: KONTUR-20261203-MCHD-TERM-COMPARISON-TERM"
+                },
+                {
+                  "userEnteredValue": {
+                    "stringValue": "Не меняем. Полный проверенный текст сохранён в примечании."
+                  },
+                  "userEnteredFormat": {
+                    "borders": {
+                      "top": {
+                        "style": "SOLID_MEDIUM",
+                        "width": 2,
+                        "color": {
+                          "red": 0.7176471,
+                          "green": 0.7882353,
+                          "blue": 0.827451
+                        },
+                        "colorStyle": {
+                          "rgbColor": {
+                            "red": 0.7176471,
+                            "green": 0.7882353,
+                            "blue": 0.827451
+                          }
+                        }
+                      },
+                      "bottom": {
+                        "style": "SOLID",
+                        "width": 1
+                      },
+                      "left": {
+                        "style": "SOLID",
+                        "width": 1
+                      },
+                      "right": {
+                        "style": "SOLID",
+                        "width": 1
+                      }
+                    },
+                    "verticalAlignment": "TOP",
+                    "wrapStrategy": "WRAP",
+                    "textFormat": {
+                      "fontFamily": "Arial",
+                      "fontSize": 11
+                    }
+                  },
+                  "note": "\n\nИстория до уточнения 04.12.2026: Срок в tooltip каждого из трёх предложений: на странице отсутствует.\nЗамечание пользователя: \nРешение пользователя: \nПостоянный ID: KONTUR-20261203-MCHD-TERM-COMPARISON-TERM\n\nДо сверки 10.12.2026:\nСТРОКА «1 МЧД», КОЛОНКА «Контур»\nВидно сразу: 1 566 ₽\nTooltip info-иконки у цены: Цена онлайн-тарифа. Регион не указан. Доступна только онлайн-оплата. Тарифы сервиса ↗\n\nСТРОКА «Пакет 5 МЧД», КОЛОНКА «Контур»\nВидно сразу: 4 698 ₽\nTooltip info-иконки у цены: Цена онлайн-тарифа. Регион не указан. Тарифы сервиса ↗\n\nСТРОКА «Безлимитный тариф», КОЛОНКА «Контур»\nВидно сразу: 49 851 ₽\nTooltip info-иконки у цены: Цена онлайн-тарифа. Регион не указан. Тарифы сервиса ↗\n\nПолная версия до упрощения представления 10.12.2026:\nСТРОКА «1 МЧД», КОЛОНКА «Контур»\nВидно сразу: 1 566 ₽\nTooltip у цены: Цена онлайн-тарифа. Регион не указан. Доступна только онлайн-оплата. Тарифы сервиса ↗\n\nСТРОКА «Пакет 5 МЧД», КОЛОНКА «Контур»\nВидно сразу: 4 698 ₽\nTooltip у цены: Цена онлайн-тарифа. Регион не указан. Тарифы сервиса ↗\n\nСТРОКА «Безлимитный тариф», КОЛОНКА «Контур»\nВидно сразу: 49 851 ₽\nTooltip у цены: Цена онлайн-тарифа. Регион не указан. Тарифы сервиса ↗"
+                },
+                {
+                  "userEnteredValue": {
+                    "stringValue": "Без изменений. Цены МЧД Контура и текст tooltip у трёх цен не меняем."
+                  },
+                  "userEnteredFormat": {
+                    "borders": {
+                      "top": {
+                        "style": "SOLID_MEDIUM",
+                        "width": 2,
+                        "color": {
+                          "red": 0.7176471,
+                          "green": 0.7882353,
+                          "blue": 0.827451
+                        },
+                        "colorStyle": {
+                          "rgbColor": {
+                            "red": 0.7176471,
+                            "green": 0.7882353,
+                            "blue": 0.827451
+                          }
+                        }
+                      },
+                      "bottom": {
+                        "style": "SOLID",
+                        "width": 1
+                      },
+                      "left": {
+                        "style": "SOLID",
+                        "width": 1
+                      },
+                      "right": {
+                        "style": "SOLID",
+                        "width": 1
+                      }
+                    },
+                    "verticalAlignment": "TOP",
+                    "wrapStrategy": "WRAP",
+                    "textFormat": {
+                      "fontFamily": "Arial",
+                      "fontSize": 11
+                    }
+                  },
+                  "note": "Выделено из KONTUR-20261203-MCHD-TERM по прямому запросу пользователя. Прежние комментарии и решения находятся в исходной строке; их не копируем как новое согласование.\nПредыдущее общее E: \nПредыдущее общее F: Согласовано\n\nИстория до уточнения 04.12.2026: Срок в tooltip каждого из трёх предложений: 12 месяцев\nЗамечание пользователя: \nРешение пользователя: \nПостоянный ID: KONTUR-20261203-MCHD-TERM-COMPARISON-TERM\n\nДо сверки 10.12.2026:\nСТРОКА «1 МЧД», КОЛОНКА «Контур»\nВидно сразу: 1 566 ₽\nTooltip info-иконки у цены: Цена онлайн-тарифа. Регион не указан. Доступна только онлайн-оплата. Пакет действует до исчерпания МЧД, но не более 12 месяцев после покупки. Тарифы сервиса ↗\n\nСТРОКА «Пакет 5 МЧД», КОЛОНКА «Контур»\nВидно сразу: 4 698 ₽\nTooltip info-иконки у цены: Цена онлайн-тарифа. Регион не указан. Пакет действует до исчерпания МЧД, но не более 12 месяцев после покупки. Тарифы сервиса ↗\n\nСТРОКА «Безлимитный тариф», КОЛОНКА «Контур»\nВидно сразу: 49 851 ₽\nTooltip info-иконки у цены: Цена онлайн-тарифа. Регион не указан. Тариф действует 12 месяцев после покупки. Тарифы сервиса ↗\n\nПолная версия до упрощения представления 10.12.2026:\nСТРОКА «1 МЧД», КОЛОНКА «Контур»\nВидно сразу: 1 566 ₽\nTooltip у цены: Цена онлайн-тарифа. Регион не указан. Доступна только онлайн-оплата. Тарифы сервиса ↗\n\nСТРОКА «Пакет 5 МЧД», КОЛОНКА «Контур»\nВидно сразу: 4 698 ₽\nTooltip у цены: Цена онлайн-тарифа. Регион не указан. Тарифы сервиса ↗\n\nСТРОКА «Безлимитный тариф», КОЛОНКА «Контур»\nВидно сразу: 49 851 ₽\nTooltip у цены: Цена онлайн-тарифа. Регион не указан. Тарифы сервиса ↗"
+                },
+                {
+                  "userEnteredFormat": {
+                    "borders": {
+                      "top": {
+                        "style": "SOLID_MEDIUM",
+                        "width": 2,
+                        "color": {
+                          "red": 0.7176471,
+                          "green": 0.7882353,
+                          "blue": 0.827451
+                        },
+                        "colorStyle": {
+                          "rgbColor": {
+                            "red": 0.7176471,
+                            "green": 0.7882353,
+                            "blue": 0.827451
+                          }
+                        }
+                      },
+                      "bottom": {
+                        "style": "SOLID",
+                        "width": 1
+                      },
+                      "left": {
+                        "style": "SOLID",
+                        "width": 1
+                      },
+                      "right": {
+                        "style": "SOLID",
+                        "width": 1
+                      }
+                    },
+                    "verticalAlignment": "TOP",
+                    "wrapStrategy": "WRAP",
+                    "textFormat": {
+                      "fontFamily": "Arial",
+                      "fontSize": 11
+                    }
+                  }
+                },
+                {
+                  "userEnteredFormat": {
+                    "borders": {
+                      "top": {
+                        "style": "SOLID_MEDIUM",
+                        "width": 2,
+                        "color": {
+                          "red": 0.7176471,
+                          "green": 0.7882353,
+                          "blue": 0.827451
+                        },
+                        "colorStyle": {
+                          "rgbColor": {
+                            "red": 0.7176471,
+                            "green": 0.7882353,
+                            "blue": 0.827451
+                          }
+                        }
+                      },
+                      "bottom": {
+                        "style": "SOLID",
+                        "width": 1
+                      },
+                      "left": {
+                        "style": "SOLID",
+                        "width": 1
+                      },
+                      "right": {
+                        "style": "SOLID",
+                        "width": 1
+                      }
+                    },
+                    "verticalAlignment": "TOP",
+                    "wrapStrategy": "WRAP",
+                    "textFormat": {
+                      "fontFamily": "Arial",
+                      "fontSize": 11
+                    }
+                  }
+                },
+                {
+                  "userEnteredValue": {
+                    "stringValue": "Проверено. Нового текста для вычитки нет; согласование не требуется."
+                  },
+                  "userEnteredFormat": {
+                    "borders": {
+                      "top": {
+                        "style": "SOLID_MEDIUM",
+                        "width": 2,
+                        "color": {
+                          "red": 0.7176471,
+                          "green": 0.7882353,
+                          "blue": 0.827451
+                        },
+                        "colorStyle": {
+                          "rgbColor": {
+                            "red": 0.7176471,
+                            "green": 0.7882353,
+                            "blue": 0.827451
+                          }
+                        }
+                      },
+                      "bottom": {
+                        "style": "SOLID",
+                        "width": 1
+                      },
+                      "left": {
+                        "style": "SOLID",
+                        "width": 1
+                      },
+                      "right": {
+                        "style": "SOLID",
+                        "width": 1
+                      }
+                    },
+                    "verticalAlignment": "TOP",
+                    "wrapStrategy": "WRAP",
+                    "textFormat": {
+                      "fontFamily": "Arial",
+                      "fontSize": 11
+                    }
+                  },
+                  "note": "\n\nПрежний ответ исполнителя, 04.12.2026:\nОдинаковое поле срока в трёх ячейках одного сравнительного блока. Цены не меняются. Срок хранится в данных продукта; одобрение описания профиля не заменяет отдельного решения по этим tooltip.\n\nДо сверки 10.12.2026:\nИсправлено предложение: одного внутреннего поля срока недостаточно — существующий tooltip показывает priceInfo. Предлагается дописать срок в три действующие подсказки с сохранением онлайн-условий, региона и ссылки. Для конечных пакетов указан предел расходования; для безлимита — срок тарифа. Видимые цены не меняются.\n\nПолная версия до упрощения представления 10.12.2026:\nПроверено 10.12: срок уже есть в опубликованной модели и наследуется из профиля Контура. Было = стало; суммы 1 566 / 4 698 / 49 851 ₽ не меняются. Прежний C сохранён в примечании как историческая версия, а не текущая публикация."
+                },
+                {
+                  "userEnteredValue": {
+                    "stringValue": "Цены — Контур.Доверенность\nФинальный раздел тарифной страницы: «Тарифный план истечет при одном из условий: когда вы выпустите все доверенности в рамках пакета; через 12 месяцев после покупки». · проверено 03.12.2026\n\nКонтур.Доверенность — API и лицензии интеграции\nРаздел тарифов интеграции: API — Основной и API + SDK — Расширенный, стоимость лицензии на 12 месяцев. · проверено 03.12.2026"
+                  },
+                  "userEnteredFormat": {
+                    "borders": {
+                      "top": {
+                        "style": "SOLID_MEDIUM",
+                        "width": 2,
+                        "color": {
+                          "red": 0.7176471,
+                          "green": 0.7882353,
+                          "blue": 0.827451
+                        },
+                        "colorStyle": {
+                          "rgbColor": {
+                            "red": 0.7176471,
+                            "green": 0.7882353,
+                            "blue": 0.827451
+                          }
+                        }
+                      },
+                      "bottom": {
+                        "style": "SOLID",
+                        "width": 1
+                      },
+                      "left": {
+                        "style": "SOLID",
+                        "width": 1
+                      },
+                      "right": {
+                        "style": "SOLID",
+                        "width": 1
+                      }
+                    },
+                    "verticalAlignment": "TOP",
+                    "wrapStrategy": "WRAP",
+                    "textFormat": {
+                      "foregroundColor": {
+                        "red": 0.08627451,
+                        "green": 0.23921569,
+                        "blue": 0.32941177
+                      },
+                      "fontFamily": "Arial",
+                      "fontSize": 11,
+                      "underline": false,
+                      "foregroundColorStyle": {
+                        "rgbColor": {
+                          "red": 0.08627451,
+                          "green": 0.23921569,
+                          "blue": 0.32941177
+                        }
+                      }
+                    }
+                  }
+                },
+                {
+                  "userEnteredValue": {
+                    "stringValue": "Проверено · уже наследуется · новых изменений нет"
+                  },
+                  "userEnteredFormat": {
+                    "verticalAlignment": "TOP",
+                    "wrapStrategy": "WRAP",
+                    "textFormat": {
+                      "fontFamily": "Arial",
+                      "fontSize": 11
+                    }
+                  },
+                  "note": "\n\nДо уточнения: v1 · отдельный пункт на вычитке · решения ещё нет\n\nДо сверки 10.12.2026:\nv2 · новая редакция на вычитке · HTML отложен по поручению · не применено"
+                },
+                {
+                  "userEnteredFormat": {
+                    "verticalAlignment": "TOP",
+                    "wrapStrategy": "WRAP",
+                    "textFormat": {
+                      "fontFamily": "Arial",
+                      "fontSize": 11
+                    }
+                  }
+                },
+                {
+                  "userEnteredFormat": {
+                    "verticalAlignment": "TOP",
+                    "wrapStrategy": "WRAP",
+                    "textFormat": {
+                      "fontFamily": "Arial",
+                      "fontSize": 11
+                    }
+                  }
+                },
+                {
+                  "userEnteredFormat": {
+                    "verticalAlignment": "TOP",
+                    "wrapStrategy": "WRAP",
+                    "textFormat": {
+                      "fontFamily": "Arial",
+                      "fontSize": 11
+                    }
+                  }
+                },
+                {
+                  "userEnteredValue": {
+                    "stringValue": "10.12.2026 · прямое поручение проверить наследование и показать изменения. Синхронизация согласованных профильных данных либо фиксация отсутствия изменений; новых авторских выводов нет. Прежняя версия и основания сохранены в примечании."
+                  },
+                  "userEnteredFormat": {
+                    "verticalAlignment": "TOP",
+                    "wrapStrategy": "WRAP"
+                  },
+                  "note": "\nДо сверки 10.12:\nv1 · выделено без изменения текста 04.12.2026 из KONTUR-20261203-MCHD-TERM. Отдельное решение F; прежнее общее F не наследуется.\n04.12.2026: уточнены фактические подписи, место и состояния по src/main.js и действующим методикам. Содержательное уточнение: v2; прежнее F не согласует эту новую версию. HTML других страниц отложен прямым поручением пользователя. Источники и дата проверки в H не переименованы в новую проверку."
+                },
+                {
+                  "userEnteredValue": {
+                    "stringValue": "04.12.2026"
+                  },
+                  "userEnteredFormat": {
+                    "verticalAlignment": "TOP",
+                    "wrapStrategy": "WRAP"
+                  }
+                },
+                {
+                  "userEnteredValue": {
+                    "stringValue": "Условия проверены03.12.2026"
+                  },
+                  "userEnteredFormat": {
+                    "verticalAlignment": "TOP",
+                    "wrapStrategy": "WRAP"
+                  }
+                },
+                {
+                  "userEnteredValue": {
+                    "stringValue": "KONTUR-20261203-MCHD-TERM-COMPARISON-TERM"
+                  },
+                  "userEnteredFormat": {
+                    "verticalAlignment": "TOP",
+                    "wrapStrategy": "WRAP"
+                  }
+                },
+                {
+                  "userEnteredValue": {
+                    "numberValue": 35
+                  },
+                  "userEnteredFormat": {
+                    "verticalAlignment": "TOP",
+                    "wrapStrategy": "WRAP"
+                  }
+                },
+                {
+                  "userEnteredValue": {
+                    "stringValue": "История: строка 40"
+                  },
+                  "userEnteredFormat": {
+                    "verticalAlignment": "TOP",
+                    "wrapStrategy": "WRAP",
+                    "textFormat": {
+                      "link": {
+                        "uri": "https://docs.google.com/spreadsheets/d/1oa-QubX3hyzqpLXZiq3uiNLHn35OBPaO5c-piu8AQlo/edit#gid=1945117190&range=A40:Q40"
+                      }
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "values": [
+                {
+                  "userEnteredValue": {
+                    "stringValue": "60"
+                  },
+                  "userEnteredFormat": {
+                    "borders": {
+                      "top": {
+                        "style": "SOLID_MEDIUM",
+                        "width": 2,
+                        "color": {
+                          "red": 0.7176471,
+                          "green": 0.7882353,
+                          "blue": 0.827451
+                        },
+                        "colorStyle": {
+                          "rgbColor": {
+                            "red": 0.7176471,
+                            "green": 0.7882353,
+                            "blue": 0.827451
+                          }
+                        }
+                      },
+                      "bottom": {
+                        "style": "SOLID",
+                        "width": 1
+                      },
+                      "left": {
+                        "style": "SOLID",
+                        "width": 1
+                      },
+                      "right": {
+                        "style": "SOLID",
+                        "width": 1
+                      }
+                    },
+                    "verticalAlignment": "TOP",
+                    "wrapStrategy": "WRAP",
+                    "textFormat": {
+                      "fontFamily": "Arial",
+                      "fontSize": 11
+                    }
+                  }
+                },
+                {
+                  "userEnteredValue": {
+                    "stringValue": "Сравнение УЦ → ЦЕНЫ → Цены и состав предложения → СКЗИ и носители → все 20 ячеек и аналитический абзац"
+                  },
+                  "userEnteredFormat": {
+                    "borders": {
+                      "top": {
+                        "style": "SOLID_MEDIUM",
+                        "width": 2,
+                        "color": {
+                          "red": 0.7176471,
+                          "green": 0.7882353,
+                          "blue": 0.827451
+                        },
+                        "colorStyle": {
+                          "rgbColor": {
+                            "red": 0.7176471,
+                            "green": 0.7882353,
+                            "blue": 0.827451
+                          }
+                        }
+                      },
+                      "bottom": {
+                        "style": "SOLID",
+                        "width": 1
+                      },
+                      "left": {
+                        "style": "SOLID",
+                        "width": 1
+                      },
+                      "right": {
+                        "style": "SOLID",
+                        "width": 1
+                      }
+                    },
+                    "verticalAlignment": "TOP",
+                    "wrapStrategy": "WRAP",
+                    "textFormat": {
+                      "fontFamily": "Arial",
+                      "fontSize": 11
+                    }
+                  }
+                },
+                {
+                  "userEnteredValue": {
+                    "stringValue": "Не меняем. Полный проверенный текст сохранён в примечании."
+                  },
+                  "userEnteredFormat": {
+                    "borders": {
+                      "top": {
+                        "style": "SOLID_MEDIUM",
+                        "width": 2,
+                        "color": {
+                          "red": 0.7176471,
+                          "green": 0.7882353,
+                          "blue": 0.827451
+                        },
+                        "colorStyle": {
+                          "rgbColor": {
+                            "red": 0.7176471,
+                            "green": 0.7882353,
+                            "blue": 0.827451
+                          }
+                        }
+                      },
+                      "bottom": {
+                        "style": "SOLID",
+                        "width": 1
+                      },
+                      "left": {
+                        "style": "SOLID",
+                        "width": 1
+                      },
+                      "right": {
+                        "style": "SOLID",
+                        "width": 1
+                      }
+                    },
+                    "verticalAlignment": "TOP",
+                    "wrapStrategy": "WRAP",
+                    "textFormat": {
+                      "fontFamily": "Arial",
+                      "fontSize": 11
+                    }
+                  },
+                  "note": "\n\nПолная версия до упрощения представления 10.12.2026:\nКриптоПро CSP 5.0, отдельная годовая лицензия: Контур — 1 850 ₽; Основание — 1 850 ₽; Тензор / Saby — 1 850 ₽; Такском — 1 850 ₽; Калуга Астрал — 2 500 ₽\nРутокен Lite: Контур — 2 400 ₽; Основание — 2 550 ₽; Тензор / Saby — 2 250 ₽; Такском — 2 300 ₽; Калуга Астрал — 2 450 ₽\nРутокен ЭЦП 3.0: Контур — 2 950 ₽; Основание — 3 400 ₽; Тензор / Saby — 3 000 ₽; Такском — 3 000 ₽; Калуга Астрал — 3 200 ₽\nРутокен ЭЦП 3.0 NFC: Контур — 3 900 ₽; Основание — —; Тензор / Saby — 3 900 ₽; Такском — 3 900 ₽; Калуга Астрал — 4 000 ₽\n\nГодовая лицензия КриптоПро CSP у Контура стоит столько же, сколько у Основания, Тензора и Такскома, и на 650 ₽ дешевле Астрала. По Рутокен Lite Контур находится в средней части диапазона: дороже Тензора и Такскома, но дешевле Основания и Астрала. Опубликованная цена Рутокен ЭЦП 3.0 у Контура ниже остальных представленных УЦ. По NFC-носителю Контур находится на уровне Тензора и Такскома. Разница относится к опубликованным ценам; регион, версия и модификация носителя могут различаться."
+                },
+                {
+                  "userEnteredValue": {
+                    "stringValue": "Без изменений. Все 20 ячеек «СКЗИ и носители» и аналитический текст остаются прежними."
+                  },
+                  "userEnteredFormat": {
+                    "borders": {
+                      "top": {
+                        "style": "SOLID_MEDIUM",
+                        "width": 2,
+                        "color": {
+                          "red": 0.7176471,
+                          "green": 0.7882353,
+                          "blue": 0.827451
+                        },
+                        "colorStyle": {
+                          "rgbColor": {
+                            "red": 0.7176471,
+                            "green": 0.7882353,
+                            "blue": 0.827451
+                          }
+                        }
+                      },
+                      "bottom": {
+                        "style": "SOLID",
+                        "width": 1
+                      },
+                      "left": {
+                        "style": "SOLID",
+                        "width": 1
+                      },
+                      "right": {
+                        "style": "SOLID",
+                        "width": 1
+                      }
+                    },
+                    "verticalAlignment": "TOP",
+                    "wrapStrategy": "WRAP",
+                    "textFormat": {
+                      "fontFamily": "Arial",
+                      "fontSize": 11
+                    }
+                  },
+                  "note": "\n\nПолная версия до упрощения представления 10.12.2026:\nКриптоПро CSP 5.0, отдельная годовая лицензия: Контур — 1 850 ₽; Основание — 1 850 ₽; Тензор / Saby — 1 850 ₽; Такском — 1 850 ₽; Калуга Астрал — 2 500 ₽\nРутокен Lite: Контур — 2 400 ₽; Основание — 2 550 ₽; Тензор / Saby — 2 250 ₽; Такском — 2 300 ₽; Калуга Астрал — 2 450 ₽\nРутокен ЭЦП 3.0: Контур — 2 950 ₽; Основание — 3 400 ₽; Тензор / Saby — 3 000 ₽; Такском — 3 000 ₽; Калуга Астрал — 3 200 ₽\nРутокен ЭЦП 3.0 NFC: Контур — 3 900 ₽; Основание — —; Тензор / Saby — 3 900 ₽; Такском — 3 900 ₽; Калуга Астрал — 4 000 ₽\n\nГодовая лицензия КриптоПро CSP у Контура стоит столько же, сколько у Основания, Тензора и Такскома, и на 650 ₽ дешевле Астрала. По Рутокен Lite Контур находится в средней части диапазона: дороже Тензора и Такскома, но дешевле Основания и Астрала. Опубликованная цена Рутокен ЭЦП 3.0 у Контура ниже остальных представленных УЦ. По NFC-носителю Контур находится на уровне Тензора и Такскома. Разница относится к опубликованным ценам; регион, версия и модификация носителя могут различаться."
+                },
+                {
+                  "userEnteredFormat": {
+                    "borders": {
+                      "top": {
+                        "style": "SOLID_MEDIUM",
+                        "width": 2,
+                        "color": {
+                          "red": 0.7176471,
+                          "green": 0.7882353,
+                          "blue": 0.827451
+                        },
+                        "colorStyle": {
+                          "rgbColor": {
+                            "red": 0.7176471,
+                            "green": 0.7882353,
+                            "blue": 0.827451
+                          }
+                        }
+                      },
+                      "bottom": {
+                        "style": "SOLID",
+                        "width": 1
+                      },
+                      "left": {
+                        "style": "SOLID",
+                        "width": 1
+                      },
+                      "right": {
+                        "style": "SOLID",
+                        "width": 1
+                      }
+                    },
+                    "verticalAlignment": "TOP",
+                    "wrapStrategy": "WRAP",
+                    "textFormat": {
+                      "fontFamily": "Arial",
+                      "fontSize": 11
+                    }
+                  }
+                },
+                {
+                  "userEnteredFormat": {
+                    "borders": {
+                      "top": {
+                        "style": "SOLID_MEDIUM",
+                        "width": 2,
+                        "color": {
+                          "red": 0.7176471,
+                          "green": 0.7882353,
+                          "blue": 0.827451
+                        },
+                        "colorStyle": {
+                          "rgbColor": {
+                            "red": 0.7176471,
+                            "green": 0.7882353,
+                            "blue": 0.827451
+                          }
+                        }
+                      },
+                      "bottom": {
+                        "style": "SOLID",
+                        "width": 1
+                      },
+                      "left": {
+                        "style": "SOLID",
+                        "width": 1
+                      },
+                      "right": {
+                        "style": "SOLID",
+                        "width": 1
+                      }
+                    },
+                    "verticalAlignment": "TOP",
+                    "wrapStrategy": "WRAP",
+                    "textFormat": {
+                      "fontFamily": "Arial",
+                      "fontSize": 11
+                    }
+                  }
+                },
+                {
+                  "userEnteredValue": {
+                    "stringValue": "Проверено. Нового текста для вычитки нет; согласование не требуется."
+                  },
+                  "userEnteredFormat": {
+                    "borders": {
+                      "top": {
+                        "style": "SOLID_MEDIUM",
+                        "width": 2,
+                        "color": {
+                          "red": 0.7176471,
+                          "green": 0.7882353,
+                          "blue": 0.827451
+                        },
+                        "colorStyle": {
+                          "rgbColor": {
+                            "red": 0.7176471,
+                            "green": 0.7882353,
+                            "blue": 0.827451
+                          }
+                        }
+                      },
+                      "bottom": {
+                        "style": "SOLID",
+                        "width": 1
+                      },
+                      "left": {
+                        "style": "SOLID",
+                        "width": 1
+                      },
+                      "right": {
+                        "style": "SOLID",
+                        "width": 1
+                      }
+                    },
+                    "verticalAlignment": "TOP",
+                    "wrapStrategy": "WRAP",
+                    "textFormat": {
+                      "fontFamily": "Arial",
+                      "fontSize": 11
+                    }
+                  },
+                  "note": "\n\nПолная версия до упрощения представления 10.12.2026:\nБыло = стало. Сравнение использует отдельную ГОДОВУЮ CSP: у Астрала 2 500 ₽. Бессрочная CSP 4 700 → 4 500 ₽ для Екатеринбурга — другая позиция профиля и сюда не подставляется. 20/20 ценовых ячеек, региональные условия, маркеры и арифметика прежние."
+                },
+                {
+                  "userEnteredValue": {
+                    "stringValue": "src/data/comparison.js → resolveAddon / csp-annual; профили УЦ → productsV2.addons. Полная сверка: research/updates/2026-12-10-comparison-review/audit-final.json"
+                  },
+                  "userEnteredFormat": {
+                    "borders": {
+                      "top": {
+                        "style": "SOLID_MEDIUM",
+                        "width": 2,
+                        "color": {
+                          "red": 0.7176471,
+                          "green": 0.7882353,
+                          "blue": 0.827451
+                        },
+                        "colorStyle": {
+                          "rgbColor": {
+                            "red": 0.7176471,
+                            "green": 0.7882353,
+                            "blue": 0.827451
+                          }
+                        }
+                      },
+                      "bottom": {
+                        "style": "SOLID",
+                        "width": 1
+                      },
+                      "left": {
+                        "style": "SOLID",
+                        "width": 1
+                      },
+                      "right": {
+                        "style": "SOLID",
+                        "width": 1
+                      }
+                    },
+                    "verticalAlignment": "TOP",
+                    "wrapStrategy": "WRAP",
+                    "textFormat": {
+                      "foregroundColor": {
+                        "red": 0.08627451,
+                        "green": 0.23921569,
+                        "blue": 0.32941177
+                      },
+                      "fontFamily": "Arial",
+                      "fontSize": 11,
+                      "underline": false,
+                      "foregroundColorStyle": {
+                        "rgbColor": {
+                          "red": 0.08627451,
+                          "green": 0.23921569,
+                          "blue": 0.32941177
+                        }
+                      }
+                    }
+                  }
+                },
+                {
+                  "userEnteredValue": {
+                    "stringValue": "Проверено · без изменений"
+                  },
+                  "userEnteredFormat": {
+                    "verticalAlignment": "TOP",
+                    "wrapStrategy": "WRAP",
+                    "textFormat": {
+                      "fontFamily": "Arial",
+                      "fontSize": 11
+                    }
+                  }
+                },
+                {
+                  "userEnteredFormat": {
+                    "verticalAlignment": "TOP",
+                    "wrapStrategy": "WRAP",
+                    "textFormat": {
+                      "fontFamily": "Arial",
+                      "fontSize": 11
+                    }
+                  }
+                },
+                {
+                  "userEnteredFormat": {
+                    "verticalAlignment": "TOP",
+                    "wrapStrategy": "WRAP",
+                    "textFormat": {
+                      "fontFamily": "Arial",
+                      "fontSize": 11
+                    }
+                  }
+                },
+                {
+                  "userEnteredFormat": {
+                    "verticalAlignment": "TOP",
+                    "wrapStrategy": "WRAP",
+                    "textFormat": {
+                      "fontFamily": "Arial",
+                      "fontSize": 11
+                    }
+                  }
+                },
+                {
+                  "userEnteredValue": {
+                    "stringValue": "10.12.2026 · сверка наследования согласованных данных по прямому поручению пользователя; E/F не заполняются исполнителем"
+                  },
+                  "userEnteredFormat": {
+                    "verticalAlignment": "TOP",
+                    "wrapStrategy": "WRAP"
+                  }
+                },
+                {
+                  "userEnteredValue": {
+                    "stringValue": "10.12.2026"
+                  },
+                  "userEnteredFormat": {
+                    "verticalAlignment": "TOP",
+                    "wrapStrategy": "WRAP"
+                  }
+                },
+                {
+                  "userEnteredValue": {
+                    "stringValue": "Периоды и даты проверки каждого профиля сохранены"
+                  },
+                  "userEnteredFormat": {
+                    "verticalAlignment": "TOP",
+                    "wrapStrategy": "WRAP"
+                  }
+                },
+                {
+                  "userEnteredValue": {
+                    "stringValue": "COMPARISON-ADDONS-INHERITANCE-20261210"
+                  },
+                  "userEnteredFormat": {
+                    "verticalAlignment": "TOP",
+                    "wrapStrategy": "WRAP"
+                  }
+                },
+                {
+                  "userEnteredFormat": {
+                    "verticalAlignment": "TOP",
+                    "wrapStrategy": "WRAP"
+                  }
+                },
+                {
+                  "userEnteredFormat": {
+                    "verticalAlignment": "TOP",
+                    "wrapStrategy": "WRAP"
+                  }
+                }
+              ]
+            },
+            {
+              "values": [
+                {
+                  "userEnteredValue": {
+                    "stringValue": "ВОЗМОЖНОСТИ"
+                  },
+                  "userEnteredFormat": {
+                    "backgroundColor": {
+                      "red": 0.078431375,
+                      "green": 0.2,
+                      "blue": 0.31764707
+                    },
+                    "verticalAlignment": "TOP",
+                    "wrapStrategy": "WRAP",
+                    "textFormat": {
+                      "foregroundColor": {
+                        "red": 1,
+                        "green": 1,
+                        "blue": 1
+                      },
+                      "bold": true,
+                      "foregroundColorStyle": {
+                        "rgbColor": {
+                          "red": 1,
+                          "green": 1,
+                          "blue": 1
+                        }
+                      }
+                    },
+                    "backgroundColorStyle": {
+                      "rgbColor": {
+                        "red": 0.078431375,
+                        "green": 0.2,
+                        "blue": 0.31764707
+                      }
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "values": [
+                {
+                  "userEnteredValue": {
+                    "numberValue": 42
+                  },
+                  "userEnteredFormat": {
+                    "verticalAlignment": "TOP",
+                    "wrapStrategy": "WRAP",
+                    "textFormat": {
+                      "fontFamily": "Arial",
+                      "fontSize": 11
+                    }
+                  }
+                },
+                {
+                  "userEnteredValue": {
+                    "stringValue": "Сравнение УЦ → «ВОЗМОЖНОСТИ» → «Возможности и решения УЦ» → «Для пользователя» → строка «Подписание через NFC» → колонка «Калуга Астрал» → видимая ячейка и tooltip статуса"
+                  },
+                  "userEnteredFormat": {
+                    "verticalAlignment": "TOP",
+                    "wrapStrategy": "WRAP",
+                    "textFormat": {
+                      "fontFamily": "Arial",
+                      "fontSize": 11,
+                      "link": {
+                        "uri": "https://ligue-byte.github.io/kep-radar-site/#comparison"
+                      }
+                    }
+                  },
+                  "note": "\n\nИстория до уточнения 04.12.2026: Заменить видимые статус и описание: Сравнение УЦ → Функциональность → Для пользователя → Подписание через NFC → колонка «Калуга Астрал»\nЗамечание пользователя: \nРешение пользователя: \nПостоянный ID: ASTRAL-NFC-FUNCTIONALITY-20261203-NFC-COMPARISON"
+                },
+                {
+                  "userEnteredValue": {
+                    "stringValue": "ВИДНО СРАЗУ В ЯЧЕЙКЕ\n\n— Не подтверждено\nРутокен ЭЦП 3.0 NFC\nНоситель продаётся; приложение и сценарий мобильного подписания КЭП Астрала не установлены.\n\nTOOLTIP СТАТУСА\n\nНоситель продаётся; приложение и сценарий мобильного подписания КЭП Астрала не установлены.\nОфициальная документация ↗\nОткрыть профиль УЦ"
+                  },
+                  "userEnteredFormat": {
+                    "verticalAlignment": "TOP",
+                    "wrapStrategy": "WRAP",
+                    "textFormat": {
+                      "fontFamily": "Arial",
+                      "fontSize": 11
+                    }
+                  },
+                  "note": "\n\nИстория до уточнения 04.12.2026: Статус: Не подтверждено\nОписание: Носитель продаётся; приложение и сценарий мобильного подписания КЭП Астрала не установлены.\nЗамечание пользователя: \nРешение пользователя: \nПостоянный ID: ASTRAL-NFC-FUNCTIONALITY-20261203-NFC-COMPARISON\n\nДо сверки 10.12.2026:\nВИДНО СРАЗУ В ЯЧЕЙКЕ\n\n— Не подтверждено\nРутокен ЭЦП 3.0 NFC\nНоситель продаётся; приложение и сценарий мобильного подписания КЭП Астрала не установлены.\n\nTOOLTIP СТАТУСА — по нажатию, наведению или фокусу\n\nНоситель продаётся; приложение и сценарий мобильного подписания КЭП Астрала не установлены.\nОфициальная документация ↗\nОткрыть профиль УЦ"
+                },
+                {
+                  "userEnteredValue": {
+                    "stringValue": "МЕНЯЕМ ЯЧЕЙКУ ЦЕЛИКОМ\nГде: «Возможности и решения УЦ» → «Для пользователя» → «Подписание через NFC» → «Калуга Астрал».\n\nВИДНО СРАЗУ В ЯЧЕЙКЕ\n\n◐ Есть с условиями\nДоки\nКЭП с NFC-токена в Доки; для сертификата физлица нужна МЧД в профиле.\n\nTOOLTIP СТАТУСА\n\nПодписание КЭП с NFC-токеном в Доки; для сертификата физлица в организационном сценарии нужна МЧД.\nДоки — добавление сертификата ↗ · Доки — подписание с токеном ↗\nОткрыть профиль УЦ"
+                  },
+                  "userEnteredFormat": {
+                    "verticalAlignment": "TOP",
+                    "wrapStrategy": "WRAP",
+                    "textFormat": {
+                      "fontFamily": "Arial",
+                      "fontSize": 11
+                    }
+                  },
+                  "note": "Выделено из ASTRAL-NFC-FUNCTIONALITY-20261203 по прямому запросу пользователя. Прежние комментарии и решения находятся в исходной строке; их не копируем как новое согласование.\nПредыдущее общее E: что это такое? Это тултип ? какое место на странице сомтреть?\nПредыдущее общее F: \n\nИстория до уточнения 04.12.2026: Статус: Есть с условиями\nОписание: «Доки» считывает сертификат с NFC-токена или смарт-карты; «1С-ЭПД» поддерживает Рутокен через NFC.\nЗамечание пользователя: \nРешение пользователя: \nПостоянный ID: ASTRAL-NFC-FUNCTIONALITY-20261203-NFC-COMPARISON\n\nДо сверки 10.12.2026:\nВИДНО СРАЗУ В ЯЧЕЙКЕ\n\n◐ Есть с условиями\nДоки / 1С-ЭПД\n«Доки» считывает сертификат с NFC-токена или смарт-карты; «1С-ЭПД» поддерживает Рутокен через NFC.\n\nTOOLTIP СТАТУСА — по нажатию, наведению или фокусу\n\n«Доки» считывает сертификат с NFC-токена или смарт-карты; «1С-ЭПД» поддерживает Рутокен через NFC.\nДоки — добавление сертификата ↗ · Доки — подписание с токеном ↗ · 1С-ЭПД ↗\nОткрыть профиль УЦ\n\nПолная версия до упрощения представления 10.12.2026:\nВИДНО СРАЗУ В ЯЧЕЙКЕ\n\n◐ Есть с условиями\nДоки\nКЭП с NFC-токена в Доки; для сертификата физлица нужна МЧД в профиле.\n\nTOOLTIP СТАТУСА\n\nПодписание КЭП с NFC-токеном в Доки; для сертификата физлица в организационном сценарии нужна МЧД.\nДоки — добавление сертификата ↗ · Доки — подписание с токеном ↗\nОткрыть профиль УЦ"
+                },
+                {
+                  "userEnteredFormat": {
+                    "verticalAlignment": "TOP",
+                    "wrapStrategy": "WRAP",
+                    "textFormat": {
+                      "fontFamily": "Arial",
+                      "fontSize": 11
+                    }
+                  }
+                },
+                {
+                  "userEnteredFormat": {
+                    "verticalAlignment": "TOP",
+                    "wrapStrategy": "WRAP",
+                    "textFormat": {
+                      "fontFamily": "Arial",
+                      "fontSize": 11
+                    }
+                  }
+                },
+                {
+                  "userEnteredValue": {
+                    "stringValue": "Меняем статус «Не подтверждено» → «Есть с условиями», название решения и пояснение в ячейке и tooltip. Полные варианты — C и D. Это наследование согласованных данных профиля Астрала; отдельного нового вывода нет."
+                  },
+                  "userEnteredFormat": {
+                    "verticalAlignment": "TOP",
+                    "wrapStrategy": "WRAP",
+                    "textFormat": {
+                      "fontFamily": "Arial",
+                      "fontSize": 11
+                    }
+                  },
+                  "note": "\n\nПрежний ответ исполнителя, 04.12.2026:\nОтдельная карточка/ось функциональности. Это видимое описание, не tooltip. Решение по этой строке не переносится на два других мобильных сценария.\n\nДо сверки 10.12.2026:\nПоказаны оба состояния ячейки, включая имя решения «Доки / 1С-ЭПД». NFC подтверждено в конкретных приложениях; это не подтверждает собственную КЭП без токена. Содержание наследуется из профиля, а не создаётся как независимая версия сравнения.\n\nПолная версия до упрощения представления 10.12.2026:\nИсправлено наследование согласованного сценария Доки из профиля Астрала: отдельное поле nfc оставалось устаревшим, хотя mobileSignature уже подтверждён. Поле профиля синхронизировано с теми же инструкциями. В сравнение отдельная ручная запись не добавлялась; 1С-ЭПД в эту ячейку дополнительно не включается."
+                },
+                {
+                  "userEnteredValue": {
+                    "stringValue": "Калуга Астрал\n«Астрал Подпись» → выпуск и продление с действующей КЭП/КЭП Госключа; собственный УЦ отделён от стороннего приложения Госключ · проверено 03.12.2026\n\nКалуга Астрал\n«Мобильное приложение Доки» → подписание ЭПД, варианты подписи и отправка в Госключ / «Мою подпись» ФНС · проверено 03.12.2026\n\nКалуга Астрал\n«Мобильное приложение для водителя» → требования к токенам: Рутокен, исключение TLS; работа через USB/OTG · проверено 03.12.2026\n\nКалуга Астрал\n«Добавление сертификата с токена в приложение» → NFC-токен / смарт-карта и USB/OTG; добавление сертификата; МЧД в профиле для сертификата физлица · проверено 03.12.2026\n\nКалуга Астрал\n«Подписание документа сертификатом с токена» → шаги подписания XML через NFC или USB/OTG; МЧД физлица · проверено 03.12.2026\n\nКалуга Астрал\n«Мобильное приложение» → «Для водителей, медиков и диспетчеров»: Android/iOS, Рутокен через NFC · проверено 03.12.2026"
+                  },
+                  "userEnteredFormat": {
+                    "verticalAlignment": "TOP",
+                    "wrapStrategy": "WRAP",
+                    "textFormat": {
+                      "foregroundColor": {
+                        "red": 0.08627451,
+                        "green": 0.23921569,
+                        "blue": 0.32941177
+                      },
+                      "fontFamily": "Arial",
+                      "fontSize": 11,
+                      "underline": false,
+                      "foregroundColorStyle": {
+                        "rgbColor": {
+                          "red": 0.08627451,
+                          "green": 0.23921569,
+                          "blue": 0.32941177
+                        }
+                      }
+                    }
+                  }
+                },
+                {
+                  "userEnteredValue": {
+                    "stringValue": "Автоматическая синхронизация согласованных данных · применено локально · не опубликовано"
+                  },
+                  "userEnteredFormat": {
+                    "verticalAlignment": "TOP",
+                    "wrapStrategy": "WRAP",
+                    "textFormat": {
+                      "fontFamily": "Arial",
+                      "fontSize": 11
+                    }
+                  },
+                  "note": "\n\nДо уточнения: v1 · отдельный пункт на вычитке · решения ещё нет\n\nДо сверки 10.12.2026:\nv2 · новая редакция на вычитке · HTML отложен по поручению · не применено"
+                },
+                {
+                  "userEnteredFormat": {
+                    "verticalAlignment": "TOP",
+                    "wrapStrategy": "WRAP",
+                    "textFormat": {
+                      "fontFamily": "Arial",
+                      "fontSize": 11
+                    }
+                  }
+                },
+                {
+                  "userEnteredFormat": {
+                    "verticalAlignment": "TOP",
+                    "wrapStrategy": "WRAP",
+                    "textFormat": {
+                      "fontFamily": "Arial",
+                      "fontSize": 11
+                    }
+                  }
+                },
+                {
+                  "userEnteredFormat": {
+                    "verticalAlignment": "TOP",
+                    "wrapStrategy": "WRAP",
+                    "textFormat": {
+                      "fontFamily": "Arial",
+                      "fontSize": 11
+                    }
+                  }
+                },
+                {
+                  "userEnteredValue": {
+                    "stringValue": "10.12.2026 · прямое поручение проверить наследование и показать изменения. Синхронизация согласованных профильных данных либо фиксация отсутствия изменений; новых авторских выводов нет. Прежняя версия и основания сохранены в примечании."
+                  },
+                  "userEnteredFormat": {
+                    "verticalAlignment": "TOP",
+                    "wrapStrategy": "WRAP"
+                  },
+                  "note": "\nДо сверки 10.12:\nv1 · выделено без изменения текста 04.12.2026 из ASTRAL-NFC-FUNCTIONALITY-20261203. Отдельное решение F; прежнее общее F не наследуется.\n04.12.2026: уточнены фактические подписи, место и состояния по src/main.js и действующим методикам. Содержательное уточнение: v2; прежнее F не согласует эту новую версию. HTML других страниц отложен прямым поручением пользователя. Источники и дата проверки в H не переименованы в новую проверку."
+                },
+                {
+                  "userEnteredValue": {
+                    "stringValue": "04.12.2026"
+                  },
+                  "userEnteredFormat": {
+                    "verticalAlignment": "TOP",
+                    "wrapStrategy": "WRAP"
+                  }
+                },
+                {
+                  "userEnteredValue": {
+                    "stringValue": "Условия проверены03.12.2026"
+                  },
+                  "userEnteredFormat": {
+                    "verticalAlignment": "TOP",
+                    "wrapStrategy": "WRAP"
+                  }
+                },
+                {
+                  "userEnteredValue": {
+                    "stringValue": "ASTRAL-NFC-FUNCTIONALITY-20261203-NFC-COMPARISON"
+                  },
+                  "userEnteredFormat": {
+                    "verticalAlignment": "TOP",
+                    "wrapStrategy": "WRAP"
+                  }
+                },
+                {
+                  "userEnteredValue": {
+                    "numberValue": 45
+                  },
+                  "userEnteredFormat": {
+                    "verticalAlignment": "TOP",
+                    "wrapStrategy": "WRAP"
+                  }
+                },
+                {
+                  "userEnteredValue": {
+                    "stringValue": "История: строка 50"
+                  },
+                  "userEnteredFormat": {
+                    "verticalAlignment": "TOP",
+                    "wrapStrategy": "WRAP",
+                    "textFormat": {
+                      "link": {
+                        "uri": "https://docs.google.com/spreadsheets/d/1oa-QubX3hyzqpLXZiq3uiNLHn35OBPaO5c-piu8AQlo/edit#gid=1945117190&range=A50:Q50"
+                      }
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "values": [
+                {
+                  "userEnteredValue": {
+                    "numberValue": 43
+                  },
+                  "userEnteredFormat": {
+                    "verticalAlignment": "TOP",
+                    "wrapStrategy": "WRAP",
+                    "textFormat": {
+                      "fontFamily": "Arial",
+                      "fontSize": 11
+                    }
+                  }
+                },
+                {
+                  "userEnteredValue": {
+                    "stringValue": "Сравнение УЦ → «ВОЗМОЖНОСТИ» → «Возможности и решения УЦ» → «Для пользователя» → строка «Мобильная КЭП без токена» → колонка «Калуга Астрал» → видимая ячейка и tooltip статуса"
+                  },
+                  "userEnteredFormat": {
+                    "verticalAlignment": "TOP",
+                    "wrapStrategy": "WRAP",
+                    "textFormat": {
+                      "fontFamily": "Arial",
+                      "fontSize": 11,
+                      "link": {
+                        "uri": "https://ligue-byte.github.io/kep-radar-site/#comparison"
+                      }
+                    }
+                  },
+                  "note": "\n\nИстория до уточнения 04.12.2026: Заменить видимые статус и описание: Сравнение УЦ → Функциональность → Для пользователя → Мобильная КЭП без токена → колонка «Калуга Астрал»\nЗамечание пользователя: \nРешение пользователя: \nПостоянный ID: ASTRAL-NFC-FUNCTIONALITY-20261203-TOKENLESS-COMPARISON"
+                },
+                {
+                  "userEnteredValue": {
+                    "stringValue": "Не меняем. Полный проверенный текст сохранён в примечании."
+                  },
+                  "userEnteredFormat": {
+                    "verticalAlignment": "TOP",
+                    "wrapStrategy": "WRAP",
+                    "textFormat": {
+                      "fontFamily": "Arial",
+                      "fontSize": 11
+                    }
+                  },
+                  "note": "\n\nИстория до уточнения 04.12.2026: Статус: Не подтверждено\nОписание: КЭП без токена не установлена; мобильная УНЭП — отдельный сценарий.\nЗамечание пользователя: \nРешение пользователя: \nПостоянный ID: ASTRAL-NFC-FUNCTIONALITY-20261203-TOKENLESS-COMPARISON\n\nПолная версия до упрощения представления 10.12.2026:\nВИДНО СРАЗУ В ЯЧЕЙКЕ\n\n— Не подтверждено\nКЭП без токена не установлена; мобильная УНЭП — отдельный сценарий.\n\nTOOLTIP СТАТУСА — по нажатию, наведению или фокусу\n\nКЭП без токена не установлена; мобильная УНЭП — отдельный сценарий.\nОфициальная документация ↗\nОткрыть профиль УЦ"
+                },
+                {
+                  "userEnteredValue": {
+                    "stringValue": "Без изменений. «Мобильная КЭП без токена» у Астрала: статус «Не подтверждено», описание и tooltip остаются прежними."
+                  },
+                  "userEnteredFormat": {
+                    "verticalAlignment": "TOP",
+                    "wrapStrategy": "WRAP",
+                    "textFormat": {
+                      "fontFamily": "Arial",
+                      "fontSize": 11
+                    }
+                  },
+                  "note": "Выделено из ASTRAL-NFC-FUNCTIONALITY-20261203 по прямому запросу пользователя. Прежние комментарии и решения находятся в исходной строке; их не копируем как новое согласование.\nПредыдущее общее E: что это такое? Это тултип ? какое место на странице сомтреть?\nПредыдущее общее F: \n\nИстория до уточнения 04.12.2026: Статус: Не подтверждено\nОписание: Собственная КЭП Астрала с ключом на смартфоне не подтверждена. Отправка в Госключ и «Мою подпись» ФНС использует сторонние приложения.\nЗамечание пользователя: \nРешение пользователя: \nПостоянный ID: ASTRAL-NFC-FUNCTIONALITY-20261203-TOKENLESS-COMPARISON\n\nДо сверки 10.12.2026:\nВИДНО СРАЗУ В ЯЧЕЙКЕ\n\n— Не подтверждено\nСобственная КЭП Астрала с ключом на смартфоне не подтверждена. Отправка в Госключ и «Мою подпись» ФНС использует сторонние приложения.\n\nTOOLTIP СТАТУСА — по нажатию, наведению или фокусу\n\nСобственная КЭП Астрала с ключом на смартфоне не подтверждена. Отправка в Госключ и «Мою подпись» ФНС использует сторонние приложения.\nАстрал ЭТ ↗ · Доки — приложение водителя ↗\nОткрыть профиль УЦ\n\nПолная версия до упрощения представления 10.12.2026:\nВИДНО СРАЗУ В ЯЧЕЙКЕ\n\n— Не подтверждено\nКЭП без токена не установлена; мобильная УНЭП — отдельный сценарий.\n\nTOOLTIP СТАТУСА — по нажатию, наведению или фокусу\n\nКЭП без токена не установлена; мобильная УНЭП — отдельный сценарий.\nОфициальная документация ↗\nОткрыть профиль УЦ"
+                },
+                {
+                  "userEnteredFormat": {
+                    "verticalAlignment": "TOP",
+                    "wrapStrategy": "WRAP",
+                    "textFormat": {
+                      "fontFamily": "Arial",
+                      "fontSize": 11
+                    }
+                  }
+                },
+                {
+                  "userEnteredFormat": {
+                    "verticalAlignment": "TOP",
+                    "wrapStrategy": "WRAP",
+                    "textFormat": {
+                      "fontFamily": "Arial",
+                      "fontSize": 11
+                    }
+                  }
+                },
+                {
+                  "userEnteredValue": {
+                    "stringValue": "Проверено. Нового текста для вычитки нет; согласование не требуется."
+                  },
+                  "userEnteredFormat": {
+                    "verticalAlignment": "TOP",
+                    "wrapStrategy": "WRAP",
+                    "textFormat": {
+                      "fontFamily": "Arial",
+                      "fontSize": 11
+                    }
+                  },
+                  "note": "\n\nПрежний ответ исполнителя, 04.12.2026:\nОтдельная карточка/ось функциональности. Это видимое описание, не tooltip. Решение по этой строке не переносится на два других мобильных сценария.\n\nДо сверки 10.12.2026:\nСтатус «Не подтверждено» сохранён: отправка в Госключ или «Мою подпись» ФНС не подтверждает собственную КЭП Астрала с ключом на смартфоне. Уточняется только пояснение; показаны видимый абзац и tooltip.\n\nПолная версия до упрощения представления 10.12.2026:\nСтатус и текст оставлены без изменений: подтверждение NFC с физическим токеном не подтверждает собственную КЭП без токена. Прежняя авторская переформулировка D не применяется; сохранена в примечании. Нового согласования не требуется."
+                },
+                {
+                  "userEnteredValue": {
+                    "stringValue": "Калуга Астрал\n«Астрал Подпись» → выпуск и продление с действующей КЭП/КЭП Госключа; собственный УЦ отделён от стороннего приложения Госключ · проверено 03.12.2026\n\nКалуга Астрал\n«Мобильное приложение Доки» → подписание ЭПД, варианты подписи и отправка в Госключ / «Мою подпись» ФНС · проверено 03.12.2026\n\nКалуга Астрал\n«Мобильное приложение для водителя» → требования к токенам: Рутокен, исключение TLS; работа через USB/OTG · проверено 03.12.2026\n\nКалуга Астрал\n«Добавление сертификата с токена в приложение» → NFC-токен / смарт-карта и USB/OTG; добавление сертификата; МЧД в профиле для сертификата физлица · проверено 03.12.2026\n\nКалуга Астрал\n«Подписание документа сертификатом с токена» → шаги подписания XML через NFC или USB/OTG; МЧД физлица · проверено 03.12.2026\n\nКалуга Астрал\n«Мобильное приложение» → «Для водителей, медиков и диспетчеров»: Android/iOS, Рутокен через NFC · проверено 03.12.2026"
+                  },
+                  "userEnteredFormat": {
+                    "verticalAlignment": "TOP",
+                    "wrapStrategy": "WRAP",
+                    "textFormat": {
+                      "foregroundColor": {
+                        "red": 0.08627451,
+                        "green": 0.23921569,
+                        "blue": 0.32941177
+                      },
+                      "fontFamily": "Arial",
+                      "fontSize": 11,
+                      "underline": false,
+                      "foregroundColorStyle": {
+                        "rgbColor": {
+                          "red": 0.08627451,
+                          "green": 0.23921569,
+                          "blue": 0.32941177
+                        }
+                      }
+                    }
+                  }
+                },
+                {
+                  "userEnteredValue": {
+                    "stringValue": "Проверено · без изменений · прежняя переработка текста не применяется"
+                  },
+                  "userEnteredFormat": {
+                    "verticalAlignment": "TOP",
+                    "wrapStrategy": "WRAP",
+                    "textFormat": {
+                      "fontFamily": "Arial",
+                      "fontSize": 11
+                    }
+                  },
+                  "note": "\n\nДо уточнения: v1 · отдельный пункт на вычитке · решения ещё нет\n\nДо сверки 10.12.2026:\nv1 · на вычитке; показаны точные состояния · HTML отложен по поручению · не применено"
+                },
+                {
+                  "userEnteredFormat": {
+                    "verticalAlignment": "TOP",
+                    "wrapStrategy": "WRAP",
+                    "textFormat": {
+                      "fontFamily": "Arial",
+                      "fontSize": 11
+                    }
+                  }
+                },
+                {
+                  "userEnteredFormat": {
+                    "verticalAlignment": "TOP",
+                    "wrapStrategy": "WRAP",
+                    "textFormat": {
+                      "fontFamily": "Arial",
+                      "fontSize": 11
+                    }
+                  }
+                },
+                {
+                  "userEnteredFormat": {
+                    "verticalAlignment": "TOP",
+                    "wrapStrategy": "WRAP",
+                    "textFormat": {
+                      "fontFamily": "Arial",
+                      "fontSize": 11
+                    }
+                  }
+                },
+                {
+                  "userEnteredValue": {
+                    "stringValue": "10.12.2026 · прямое поручение проверить наследование и показать изменения. Синхронизация согласованных профильных данных либо фиксация отсутствия изменений; новых авторских выводов нет. Прежняя версия и основания сохранены в примечании."
+                  },
+                  "userEnteredFormat": {
+                    "verticalAlignment": "TOP",
+                    "wrapStrategy": "WRAP"
+                  },
+                  "note": "\nДо сверки 10.12:\nv1 · выделено без изменения текста 04.12.2026 из ASTRAL-NFC-FUNCTIONALITY-20261203. Отдельное решение F; прежнее общее F не наследуется.\n04.12.2026: уточнены фактические подписи, место и состояния по src/main.js и действующим методикам. Сам текст предложения сохранён, кроме исправления представления полей; E/F сохранены. HTML других страниц отложен прямым поручением пользователя. Источники и дата проверки в H не переименованы в новую проверку."
+                },
+                {
+                  "userEnteredValue": {
+                    "stringValue": "04.12.2026"
+                  },
+                  "userEnteredFormat": {
+                    "verticalAlignment": "TOP",
+                    "wrapStrategy": "WRAP"
+                  }
+                },
+                {
+                  "userEnteredValue": {
+                    "stringValue": "Условия проверены03.12.2026"
+                  },
+                  "userEnteredFormat": {
+                    "verticalAlignment": "TOP",
+                    "wrapStrategy": "WRAP"
+                  }
+                },
+                {
+                  "userEnteredValue": {
+                    "stringValue": "ASTRAL-NFC-FUNCTIONALITY-20261203-TOKENLESS-COMPARISON"
+                  },
+                  "userEnteredFormat": {
+                    "verticalAlignment": "TOP",
+                    "wrapStrategy": "WRAP"
+                  }
+                },
+                {
+                  "userEnteredValue": {
+                    "numberValue": 46
+                  },
+                  "userEnteredFormat": {
+                    "verticalAlignment": "TOP",
+                    "wrapStrategy": "WRAP"
+                  }
+                },
+                {
+                  "userEnteredValue": {
+                    "stringValue": "История: строка 51"
+                  },
+                  "userEnteredFormat": {
+                    "verticalAlignment": "TOP",
+                    "wrapStrategy": "WRAP",
+                    "textFormat": {
+                      "link": {
+                        "uri": "https://docs.google.com/spreadsheets/d/1oa-QubX3hyzqpLXZiq3uiNLHn35OBPaO5c-piu8AQlo/edit#gid=1945117190&range=A51:Q51"
+                      }
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "values": [
+                {
+                  "userEnteredValue": {
+                    "stringValue": "61"
+                  },
+                  "userEnteredFormat": {
+                    "borders": {
+                      "top": {
+                        "style": "SOLID_MEDIUM",
+                        "width": 2,
+                        "color": {
+                          "red": 0.7176471,
+                          "green": 0.7882353,
+                          "blue": 0.827451
+                        },
+                        "colorStyle": {
+                          "rgbColor": {
+                            "red": 0.7176471,
+                            "green": 0.7882353,
+                            "blue": 0.827451
+                          }
+                        }
+                      },
+                      "bottom": {
+                        "style": "SOLID",
+                        "width": 1
+                      },
+                      "left": {
+                        "style": "SOLID",
+                        "width": 1
+                      },
+                      "right": {
+                        "style": "SOLID",
+                        "width": 1
+                      }
+                    },
+                    "verticalAlignment": "TOP",
+                    "wrapStrategy": "WRAP",
+                    "textFormat": {
+                      "fontFamily": "Arial",
+                      "fontSize": 11
+                    }
+                  }
+                },
+                {
+                  "userEnteredValue": {
+                    "stringValue": "Сравнение УЦ → ВОЗМОЖНОСТИ → Возможности и решения УЦ → остальные ячейки и аналитический абзац"
+                  },
+                  "userEnteredFormat": {
+                    "borders": {
+                      "top": {
+                        "style": "SOLID_MEDIUM",
+                        "width": 2,
+                        "color": {
+                          "red": 0.7176471,
+                          "green": 0.7882353,
+                          "blue": 0.827451
+                        },
+                        "colorStyle": {
+                          "rgbColor": {
+                            "red": 0.7176471,
+                            "green": 0.7882353,
+                            "blue": 0.827451
+                          }
+                        }
+                      },
+                      "bottom": {
+                        "style": "SOLID",
+                        "width": 1
+                      },
+                      "left": {
+                        "style": "SOLID",
+                        "width": 1
+                      },
+                      "right": {
+                        "style": "SOLID",
+                        "width": 1
+                      }
+                    },
+                    "verticalAlignment": "TOP",
+                    "wrapStrategy": "WRAP",
+                    "textFormat": {
+                      "fontFamily": "Arial",
+                      "fontSize": 11
+                    }
+                  }
+                },
+                {
+                  "userEnteredValue": {
+                    "stringValue": "Не меняем. Полный проверенный текст сохранён в примечании."
+                  },
+                  "userEnteredFormat": {
+                    "borders": {
+                      "top": {
+                        "style": "SOLID_MEDIUM",
+                        "width": 2,
+                        "color": {
+                          "red": 0.7176471,
+                          "green": 0.7882353,
+                          "blue": 0.827451
+                        },
+                        "colorStyle": {
+                          "rgbColor": {
+                            "red": 0.7176471,
+                            "green": 0.7882353,
+                            "blue": 0.827451
+                          }
+                        }
+                      },
+                      "bottom": {
+                        "style": "SOLID",
+                        "width": 1
+                      },
+                      "left": {
+                        "style": "SOLID",
+                        "width": 1
+                      },
+                      "right": {
+                        "style": "SOLID",
+                        "width": 1
+                      }
+                    },
+                    "verticalAlignment": "TOP",
+                    "wrapStrategy": "WRAP",
+                    "textFormat": {
+                      "fontFamily": "Arial",
+                      "fontSize": 11
+                    }
+                  },
+                  "note": "\n\nПолная версия до упрощения представления 10.12.2026:\nОстальные 38 ячеек возможностей, кроме отдельно перечисленных NFC и мобильной КЭП без токена Астрала, и аналитический абзац блока."
+                },
+                {
+                  "userEnteredValue": {
+                    "stringValue": "Без изменений. Остальные 38 ячеек возможностей и общий аналитический текст остаются прежними."
+                  },
+                  "userEnteredFormat": {
+                    "borders": {
+                      "top": {
+                        "style": "SOLID_MEDIUM",
+                        "width": 2,
+                        "color": {
+                          "red": 0.7176471,
+                          "green": 0.7882353,
+                          "blue": 0.827451
+                        },
+                        "colorStyle": {
+                          "rgbColor": {
+                            "red": 0.7176471,
+                            "green": 0.7882353,
+                            "blue": 0.827451
+                          }
+                        }
+                      },
+                      "bottom": {
+                        "style": "SOLID",
+                        "width": 1
+                      },
+                      "left": {
+                        "style": "SOLID",
+                        "width": 1
+                      },
+                      "right": {
+                        "style": "SOLID",
+                        "width": 1
+                      }
+                    },
+                    "verticalAlignment": "TOP",
+                    "wrapStrategy": "WRAP",
+                    "textFormat": {
+                      "fontFamily": "Arial",
+                      "fontSize": 11
+                    }
+                  },
+                  "note": "\n\nПолная версия до упрощения представления 10.12.2026:\nОстальные 38 ячеек возможностей, кроме отдельно перечисленных NFC и мобильной КЭП без токена Астрала, и аналитический абзац блока."
+                },
+                {
+                  "userEnteredFormat": {
+                    "borders": {
+                      "top": {
+                        "style": "SOLID_MEDIUM",
+                        "width": 2,
+                        "color": {
+                          "red": 0.7176471,
+                          "green": 0.7882353,
+                          "blue": 0.827451
+                        },
+                        "colorStyle": {
+                          "rgbColor": {
+                            "red": 0.7176471,
+                            "green": 0.7882353,
+                            "blue": 0.827451
+                          }
+                        }
+                      },
+                      "bottom": {
+                        "style": "SOLID",
+                        "width": 1
+                      },
+                      "left": {
+                        "style": "SOLID",
+                        "width": 1
+                      },
+                      "right": {
+                        "style": "SOLID",
+                        "width": 1
+                      }
+                    },
+                    "verticalAlignment": "TOP",
+                    "wrapStrategy": "WRAP",
+                    "textFormat": {
+                      "fontFamily": "Arial",
+                      "fontSize": 11
+                    }
+                  }
+                },
+                {
+                  "userEnteredFormat": {
+                    "borders": {
+                      "top": {
+                        "style": "SOLID_MEDIUM",
+                        "width": 2,
+                        "color": {
+                          "red": 0.7176471,
+                          "green": 0.7882353,
+                          "blue": 0.827451
+                        },
+                        "colorStyle": {
+                          "rgbColor": {
+                            "red": 0.7176471,
+                            "green": 0.7882353,
+                            "blue": 0.827451
+                          }
+                        }
+                      },
+                      "bottom": {
+                        "style": "SOLID",
+                        "width": 1
+                      },
+                      "left": {
+                        "style": "SOLID",
+                        "width": 1
+                      },
+                      "right": {
+                        "style": "SOLID",
+                        "width": 1
+                      }
+                    },
+                    "verticalAlignment": "TOP",
+                    "wrapStrategy": "WRAP",
+                    "textFormat": {
+                      "fontFamily": "Arial",
+                      "fontSize": 11
+                    }
+                  }
+                },
+                {
+                  "userEnteredValue": {
+                    "stringValue": "Проверено. Нового текста для вычитки нет; согласование не требуется."
+                  },
+                  "userEnteredFormat": {
+                    "borders": {
+                      "top": {
+                        "style": "SOLID_MEDIUM",
+                        "width": 2,
+                        "color": {
+                          "red": 0.7176471,
+                          "green": 0.7882353,
+                          "blue": 0.827451
+                        },
+                        "colorStyle": {
+                          "rgbColor": {
+                            "red": 0.7176471,
+                            "green": 0.7882353,
+                            "blue": 0.827451
+                          }
+                        }
+                      },
+                      "bottom": {
+                        "style": "SOLID",
+                        "width": 1
+                      },
+                      "left": {
+                        "style": "SOLID",
+                        "width": 1
+                      },
+                      "right": {
+                        "style": "SOLID",
+                        "width": 1
+                      }
+                    },
+                    "verticalAlignment": "TOP",
+                    "wrapStrategy": "WRAP",
+                    "textFormat": {
+                      "fontFamily": "Arial",
+                      "fontSize": 11
+                    }
+                  },
+                  "note": "\n\nПолная версия до упрощения представления 10.12.2026:\nБыло = стало. Всего проверены 40 ячеек: одна исправлена (№42), 39 оставлены прежними, включая отдельно показанный №43. Аналитический вывод остаётся прежним: исправление NFC не меняет вывода о первой выдаче и безтокенной КЭП. Рейтинги и события профилей не подмешиваются в эту матрицу."
+                },
+                {
+                  "userEnteredValue": {
+                    "stringValue": "src/data/comparison.js → capabilityRows; functionalityV2 профилей; audit-final.json"
+                  },
+                  "userEnteredFormat": {
+                    "borders": {
+                      "top": {
+                        "style": "SOLID_MEDIUM",
+                        "width": 2,
+                        "color": {
+                          "red": 0.7176471,
+                          "green": 0.7882353,
+                          "blue": 0.827451
+                        },
+                        "colorStyle": {
+                          "rgbColor": {
+                            "red": 0.7176471,
+                            "green": 0.7882353,
+                            "blue": 0.827451
+                          }
+                        }
+                      },
+                      "bottom": {
+                        "style": "SOLID",
+                        "width": 1
+                      },
+                      "left": {
+                        "style": "SOLID",
+                        "width": 1
+                      },
+                      "right": {
+                        "style": "SOLID",
+                        "width": 1
+                      }
+                    },
+                    "verticalAlignment": "TOP",
+                    "wrapStrategy": "WRAP",
+                    "textFormat": {
+                      "foregroundColor": {
+                        "red": 0.08627451,
+                        "green": 0.23921569,
+                        "blue": 0.32941177
+                      },
+                      "fontFamily": "Arial",
+                      "fontSize": 11,
+                      "underline": false,
+                      "foregroundColorStyle": {
+                        "rgbColor": {
+                          "red": 0.08627451,
+                          "green": 0.23921569,
+                          "blue": 0.32941177
+                        }
+                      }
+                    }
+                  }
+                },
+                {
+                  "userEnteredValue": {
+                    "stringValue": "Проверено · 39 из 40 ячеек без изменений"
+                  },
+                  "userEnteredFormat": {
+                    "verticalAlignment": "TOP",
+                    "wrapStrategy": "WRAP",
+                    "textFormat": {
+                      "fontFamily": "Arial",
+                      "fontSize": 11
+                    }
+                  }
+                },
+                {
+                  "userEnteredFormat": {
+                    "verticalAlignment": "TOP",
+                    "wrapStrategy": "WRAP",
+                    "textFormat": {
+                      "fontFamily": "Arial",
+                      "fontSize": 11
+                    }
+                  }
+                },
+                {
+                  "userEnteredFormat": {
+                    "verticalAlignment": "TOP",
+                    "wrapStrategy": "WRAP",
+                    "textFormat": {
+                      "fontFamily": "Arial",
+                      "fontSize": 11
+                    }
+                  }
+                },
+                {
+                  "userEnteredFormat": {
+                    "verticalAlignment": "TOP",
+                    "wrapStrategy": "WRAP",
+                    "textFormat": {
+                      "fontFamily": "Arial",
+                      "fontSize": 11
+                    }
+                  }
+                },
+                {
+                  "userEnteredValue": {
+                    "stringValue": "10.12.2026 · сверка наследования согласованных данных по прямому поручению пользователя; E/F не заполняются исполнителем"
+                  },
+                  "userEnteredFormat": {
+                    "verticalAlignment": "TOP",
+                    "wrapStrategy": "WRAP"
+                  }
+                },
+                {
+                  "userEnteredValue": {
+                    "stringValue": "10.12.2026"
+                  },
+                  "userEnteredFormat": {
+                    "verticalAlignment": "TOP",
+                    "wrapStrategy": "WRAP"
+                  }
+                },
+                {
+                  "userEnteredValue": {
+                    "stringValue": "Периоды и даты проверки каждого профиля сохранены"
+                  },
+                  "userEnteredFormat": {
+                    "verticalAlignment": "TOP",
+                    "wrapStrategy": "WRAP"
+                  }
+                },
+                {
+                  "userEnteredValue": {
+                    "stringValue": "COMPARISON-CAPABILITIES-AUDIT-20261210"
+                  },
+                  "userEnteredFormat": {
+                    "verticalAlignment": "TOP",
+                    "wrapStrategy": "WRAP"
+                  }
+                },
+                {
+                  "userEnteredFormat": {
+                    "verticalAlignment": "TOP",
+                    "wrapStrategy": "WRAP"
+                  }
+                },
+                {
+                  "userEnteredFormat": {
+                    "verticalAlignment": "TOP",
+                    "wrapStrategy": "WRAP"
+                  }
+                }
+              ]
+            },
+            {
+              "values": [
+                {
+                  "userEnteredValue": {
+                    "stringValue": "ИСТОЧНИКИ И МЕТОДИКА"
+                  },
+                  "userEnteredFormat": {
+                    "backgroundColor": {
+                      "red": 0.06666667,
+                      "green": 0.21960784,
+                      "blue": 0.30980393
+                    },
+                    "wrapStrategy": "WRAP",
+                    "textFormat": {
+                      "foregroundColor": {
+                        "red": 1,
+                        "green": 1,
+                        "blue": 1
+                      },
+                      "bold": true,
+                      "foregroundColorStyle": {
+                        "rgbColor": {
+                          "red": 1,
+                          "green": 1,
+                          "blue": 1
+                        }
+                      }
+                    },
+                    "backgroundColorStyle": {
+                      "rgbColor": {
+                        "red": 0.06666667,
+                        "green": 0.21960784,
+                        "blue": 0.30980393
+                      }
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "values": [
+                {
+                  "userEnteredValue": {
+                    "stringValue": "62"
+                  },
+                  "userEnteredFormat": {
+                    "borders": {
+                      "top": {
+                        "style": "SOLID_MEDIUM",
+                        "width": 2,
+                        "color": {
+                          "red": 0.7176471,
+                          "green": 0.7882353,
+                          "blue": 0.827451
+                        },
+                        "colorStyle": {
+                          "rgbColor": {
+                            "red": 0.7176471,
+                            "green": 0.7882353,
+                            "blue": 0.827451
+                          }
+                        }
+                      },
+                      "bottom": {
+                        "style": "SOLID",
+                        "width": 1
+                      },
+                      "left": {
+                        "style": "SOLID",
+                        "width": 1
+                      },
+                      "right": {
+                        "style": "SOLID",
+                        "width": 1
+                      }
+                    },
+                    "verticalAlignment": "TOP",
+                    "wrapStrategy": "WRAP",
+                    "textFormat": {
+                      "fontFamily": "Arial",
+                      "fontSize": 11
+                    }
+                  }
+                },
+                {
+                  "userEnteredValue": {
+                    "stringValue": "Сравнение УЦ → ИСТОЧНИКИ И МЕТОДИКА → источники Калуги Астрал; техническая дата актуальности страницы"
+                  },
+                  "userEnteredFormat": {
+                    "borders": {
+                      "top": {
+                        "style": "SOLID_MEDIUM",
+                        "width": 2,
+                        "color": {
+                          "red": 0.7176471,
+                          "green": 0.7882353,
+                          "blue": 0.827451
+                        },
+                        "colorStyle": {
+                          "rgbColor": {
+                            "red": 0.7176471,
+                            "green": 0.7882353,
+                            "blue": 0.827451
+                          }
+                        }
+                      },
+                      "bottom": {
+                        "style": "SOLID",
+                        "width": 1
+                      },
+                      "left": {
+                        "style": "SOLID",
+                        "width": 1
+                      },
+                      "right": {
+                        "style": "SOLID",
+                        "width": 1
+                      }
+                    },
+                    "verticalAlignment": "TOP",
+                    "wrapStrategy": "WRAP",
+                    "textFormat": {
+                      "fontFamily": "Arial",
+                      "fontSize": 11
+                    }
+                  }
+                },
+                {
+                  "userEnteredValue": {
+                    "stringValue": "В «Источниках и методике» отсутствуют две инструкции Доки по подписанию с токеном.\nТехническое поле updatedAt: 02.12.2026."
+                  },
+                  "userEnteredFormat": {
+                    "borders": {
+                      "top": {
+                        "style": "SOLID_MEDIUM",
+                        "width": 2,
+                        "color": {
+                          "red": 0.7176471,
+                          "green": 0.7882353,
+                          "blue": 0.827451
+                        },
+                        "colorStyle": {
+                          "rgbColor": {
+                            "red": 0.7176471,
+                            "green": 0.7882353,
+                            "blue": 0.827451
+                          }
+                        }
+                      },
+                      "bottom": {
+                        "style": "SOLID",
+                        "width": 1
+                      },
+                      "left": {
+                        "style": "SOLID",
+                        "width": 1
+                      },
+                      "right": {
+                        "style": "SOLID",
+                        "width": 1
+                      }
+                    },
+                    "verticalAlignment": "TOP",
+                    "wrapStrategy": "WRAP",
+                    "textFormat": {
+                      "fontFamily": "Arial",
+                      "fontSize": 11
+                    }
+                  },
+                  "note": "\n\nПолная версия до упрощения представления 10.12.2026:\nДвух инструкций Доки по добавлению сертификата и подписанию с токеном в источниках сравнения нет. Техническая дата updatedAt: 02.12.2026."
+                },
+                {
+                  "userEnteredValue": {
+                    "stringValue": "МЕНЯЕМ ИСТОЧНИКИ\nГде: «ИСТОЧНИКИ И МЕТОДИКА» → источники Калуги Астрал.\n\nДобавляем:\n• «Доки — добавление сертификата»;\n• «Доки — подписание с токеном».\n\nТехническое поле updatedAt: 02.12.2026 → 10.12.2026. Даты проверки цен профилей не меняем."
+                  },
+                  "userEnteredFormat": {
+                    "borders": {
+                      "top": {
+                        "style": "SOLID_MEDIUM",
+                        "width": 2,
+                        "color": {
+                          "red": 0.7176471,
+                          "green": 0.7882353,
+                          "blue": 0.827451
+                        },
+                        "colorStyle": {
+                          "rgbColor": {
+                            "red": 0.7176471,
+                            "green": 0.7882353,
+                            "blue": 0.827451
+                          }
+                        }
+                      },
+                      "bottom": {
+                        "style": "SOLID",
+                        "width": 1
+                      },
+                      "left": {
+                        "style": "SOLID",
+                        "width": 1
+                      },
+                      "right": {
+                        "style": "SOLID",
+                        "width": 1
+                      }
+                    },
+                    "verticalAlignment": "TOP",
+                    "wrapStrategy": "WRAP",
+                    "textFormat": {
+                      "fontFamily": "Arial",
+                      "fontSize": 11
+                    }
+                  },
+                  "note": "\n\nПолная версия до упрощения представления 10.12.2026:\nВ библиографию автоматически включены две инструкции Доки из поля nfc профиля. Техническая дата updatedAt: 10.12.2026. Даты проверки цен и источников профилей сохранены."
+                },
+                {
+                  "userEnteredFormat": {
+                    "borders": {
+                      "top": {
+                        "style": "SOLID_MEDIUM",
+                        "width": 2,
+                        "color": {
+                          "red": 0.7176471,
+                          "green": 0.7882353,
+                          "blue": 0.827451
+                        },
+                        "colorStyle": {
+                          "rgbColor": {
+                            "red": 0.7176471,
+                            "green": 0.7882353,
+                            "blue": 0.827451
+                          }
+                        }
+                      },
+                      "bottom": {
+                        "style": "SOLID",
+                        "width": 1
+                      },
+                      "left": {
+                        "style": "SOLID",
+                        "width": 1
+                      },
+                      "right": {
+                        "style": "SOLID",
+                        "width": 1
+                      }
+                    },
+                    "verticalAlignment": "TOP",
+                    "wrapStrategy": "WRAP",
+                    "textFormat": {
+                      "fontFamily": "Arial",
+                      "fontSize": 11
+                    }
+                  }
+                },
+                {
+                  "userEnteredFormat": {
+                    "borders": {
+                      "top": {
+                        "style": "SOLID_MEDIUM",
+                        "width": 2,
+                        "color": {
+                          "red": 0.7176471,
+                          "green": 0.7882353,
+                          "blue": 0.827451
+                        },
+                        "colorStyle": {
+                          "rgbColor": {
+                            "red": 0.7176471,
+                            "green": 0.7882353,
+                            "blue": 0.827451
+                          }
+                        }
+                      },
+                      "bottom": {
+                        "style": "SOLID",
+                        "width": 1
+                      },
+                      "left": {
+                        "style": "SOLID",
+                        "width": 1
+                      },
+                      "right": {
+                        "style": "SOLID",
+                        "width": 1
+                      }
+                    },
+                    "verticalAlignment": "TOP",
+                    "wrapStrategy": "WRAP",
+                    "textFormat": {
+                      "fontFamily": "Arial",
+                      "fontSize": 11
+                    }
+                  }
+                },
+                {
+                  "userEnteredValue": {
+                    "stringValue": "Две ссылки добавляются автоматически из исправленного поля NFC профиля. Нового аналитического текста нет."
+                  },
+                  "userEnteredFormat": {
+                    "borders": {
+                      "top": {
+                        "style": "SOLID_MEDIUM",
+                        "width": 2,
+                        "color": {
+                          "red": 0.7176471,
+                          "green": 0.7882353,
+                          "blue": 0.827451
+                        },
+                        "colorStyle": {
+                          "rgbColor": {
+                            "red": 0.7176471,
+                            "green": 0.7882353,
+                            "blue": 0.827451
+                          }
+                        }
+                      },
+                      "bottom": {
+                        "style": "SOLID",
+                        "width": 1
+                      },
+                      "left": {
+                        "style": "SOLID",
+                        "width": 1
+                      },
+                      "right": {
+                        "style": "SOLID",
+                        "width": 1
+                      }
+                    },
+                    "verticalAlignment": "TOP",
+                    "wrapStrategy": "WRAP",
+                    "textFormat": {
+                      "fontFamily": "Arial",
+                      "fontSize": 11
+                    }
+                  },
+                  "note": "\n\nПолная версия до упрощения представления 10.12.2026:\nЭто следствие синхронизации поля профиля и генерации списка источников. Новые факты или редакционные выводы не добавляются. Обновлены полный автономный HTML и прежний файл просмотра; публикации нет."
+                },
+                {
+                  "userEnteredValue": {
+                    "stringValue": "https://astral.ru/help/doki/rabota-s-epd/mobilnoe-prilozhenie-dlya-voditelya/podpisanie-dokumentov-v-mobilnom-prilozhenii/dobavlenie-sertifikata-s-tokena-v-prilozhenie/\nhttps://astral.ru/help/doki/rabota-s-epd/mobilnoe-prilozhenie-dlya-voditelya/podpisanie-dokumentov-v-mobilnom-prilozhenii/podpisanie-dokumenta-sertifikatom-s-tokena/"
+                  },
+                  "userEnteredFormat": {
+                    "borders": {
+                      "top": {
+                        "style": "SOLID_MEDIUM",
+                        "width": 2,
+                        "color": {
+                          "red": 0.7176471,
+                          "green": 0.7882353,
+                          "blue": 0.827451
+                        },
+                        "colorStyle": {
+                          "rgbColor": {
+                            "red": 0.7176471,
+                            "green": 0.7882353,
+                            "blue": 0.827451
+                          }
+                        }
+                      },
+                      "bottom": {
+                        "style": "SOLID",
+                        "width": 1
+                      },
+                      "left": {
+                        "style": "SOLID",
+                        "width": 1
+                      },
+                      "right": {
+                        "style": "SOLID",
+                        "width": 1
+                      }
+                    },
+                    "verticalAlignment": "TOP",
+                    "wrapStrategy": "WRAP",
+                    "textFormat": {
+                      "foregroundColor": {
+                        "red": 0.08627451,
+                        "green": 0.23921569,
+                        "blue": 0.32941177
+                      },
+                      "fontFamily": "Arial",
+                      "fontSize": 11,
+                      "underline": false,
+                      "foregroundColorStyle": {
+                        "rgbColor": {
+                          "red": 0.08627451,
+                          "green": 0.23921569,
+                          "blue": 0.32941177
+                        }
+                      }
+                    }
+                  }
+                },
+                {
+                  "userEnteredValue": {
+                    "stringValue": "Автоматическая синхронизация · применено локально · не опубликовано"
+                  },
+                  "userEnteredFormat": {
+                    "verticalAlignment": "TOP",
+                    "wrapStrategy": "WRAP",
+                    "textFormat": {
+                      "fontFamily": "Arial",
+                      "fontSize": 11
+                    }
+                  }
+                },
+                {
+                  "userEnteredFormat": {
+                    "verticalAlignment": "TOP",
+                    "wrapStrategy": "WRAP",
+                    "textFormat": {
+                      "fontFamily": "Arial",
+                      "fontSize": 11
+                    }
+                  }
+                },
+                {
+                  "userEnteredFormat": {
+                    "verticalAlignment": "TOP",
+                    "wrapStrategy": "WRAP",
+                    "textFormat": {
+                      "fontFamily": "Arial",
+                      "fontSize": 11
+                    }
+                  }
+                },
+                {
+                  "userEnteredFormat": {
+                    "verticalAlignment": "TOP",
+                    "wrapStrategy": "WRAP",
+                    "textFormat": {
+                      "fontFamily": "Arial",
+                      "fontSize": 11
+                    }
+                  }
+                },
+                {
+                  "userEnteredValue": {
+                    "stringValue": "10.12.2026 · сверка наследования согласованных данных по прямому поручению пользователя; E/F не заполняются исполнителем"
+                  },
+                  "userEnteredFormat": {
+                    "verticalAlignment": "TOP",
+                    "wrapStrategy": "WRAP"
+                  }
+                },
+                {
+                  "userEnteredValue": {
+                    "stringValue": "10.12.2026"
+                  },
+                  "userEnteredFormat": {
+                    "verticalAlignment": "TOP",
+                    "wrapStrategy": "WRAP"
+                  }
+                },
+                {
+                  "userEnteredValue": {
+                    "stringValue": "Периоды и даты проверки каждого профиля сохранены"
+                  },
+                  "userEnteredFormat": {
+                    "verticalAlignment": "TOP",
+                    "wrapStrategy": "WRAP"
+                  }
+                },
+                {
+                  "userEnteredValue": {
+                    "stringValue": "COMPARISON-SOURCES-SYNC-20261210"
+                  },
+                  "userEnteredFormat": {
+                    "verticalAlignment": "TOP",
+                    "wrapStrategy": "WRAP"
+                  }
+                },
+                {
+                  "userEnteredFormat": {
+                    "verticalAlignment": "TOP",
+                    "wrapStrategy": "WRAP"
+                  }
+                },
+                {
+                  "userEnteredFormat": {
+                    "verticalAlignment": "TOP",
+                    "wrapStrategy": "WRAP"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

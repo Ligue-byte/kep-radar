@@ -1,0 +1,12 @@
+{
+  "file": "УЦ Контур — обновление октябрь 2026.html",
+  "sha256": "3691604a222f5e009ab1c1a90f3e45ff6edaa5f86dc02c0330693281cd43b979",
+  "bytes": 1051122,
+  "renderedCharacters": 89511,
+  "productDisclosuresOpenedAndClosed": 6,
+  "addonDisclosureOpenedAndClosed": true,
+  "syntax": "passed",
+  "runtime": "full embedded script with DOM fixtures passed",
+  "visualBrowserQa": "not performed; local-file browser automation previously blocked",
+  "published": false
+}

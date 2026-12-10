@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Radar — выбор периода · макет</title>
+  <!-- PROTOTYPE_STYLE -->
+</head>
+<body>
+  <header class="site-header">
+    <div class="topbar">
+      <a class="logo" href="#market">РАДАР <span>РЫНКА УЦ</span></a>
+      <nav aria-label="Страницы Radar">
+        <a href="#market" data-route="market">Рынок</a>
+        <a href="#kontur" data-route="kontur">Контур</a>
+        <a href="#comparison" data-route="comparison">Сравнение УЦ</a>
+        <details class="competitor-menu"><summary>Конкуренты</summary><div id="competitor-links"></div></details>
+      </nav>
+    </div>
+  </header>
+  <main id="content">
+    <section id="unavailable" class="unavailable" hidden>
+      <p class="eyebrow">Рынок УЦ</p>
+      <h1 id="unavailable-title"></h1>
+      <p id="unavailable-text"></p>
+    </section>
+    <iframe id="publication-frame" title="Содержимое выбранной публикации Radar"></iframe>
+  </main>
+  <!-- PROTOTYPE_DATA -->
+  <!-- PROTOTYPE_SCRIPT -->
+</body>
+</html>

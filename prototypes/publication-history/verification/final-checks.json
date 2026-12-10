@@ -1,0 +1,35 @@
+{
+  "pass": true,
+  "verifiedSnapshotFiles": 75,
+  "browserChecks": 14,
+  "xlsxMonthScopes": {
+    "2026-11": [
+      "Август",
+      "Апрель",
+      "Июль",
+      "Июнь",
+      "Май",
+      "Март",
+      "Сентябрь",
+      "Февраль",
+      "Январь"
+    ],
+    "2026-12": [
+      "Август",
+      "Апрель",
+      "Июль",
+      "Июнь",
+      "Май",
+      "Март",
+      "Октябрь",
+      "Сентябрь",
+      "Февраль",
+      "Январь"
+    ]
+  },
+  "standaloneBytes": 3249257,
+  "standaloneSha256": "864b6b3814235787f5f1365b9ae75c507eebfaa512f2ed72bf7ac262d71835d5",
+  "buildPages": "passed",
+  "productionSourceChanged": false,
+  "methodologyApproval": "research/updates/2026-12-03-methodology/approval.json"
+}

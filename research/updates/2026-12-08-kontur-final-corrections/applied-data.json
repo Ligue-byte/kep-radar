@@ -1,0 +1,253 @@
+{
+  "categories": {
+    "title": "КЭП по категориям",
+    "tooltip": "Данные внутреннего продуктового учёта Контура, без НЭП и DSS. КЭП физлиц включают сертификаты сотрудников организаций. КЭП ФНС — сертификаты руководителей и ИП, оформленные с помощью Контура и выпускаемые УЦ ФНС. Показатели используются как внутренний продуктовый срез и могут отличаться от публичной рыночной статистики по периметру учёта. Месячный срез 2026 года — январь–ноябрь. Поквартально показаны только завершённые кварталы.",
+    "sourceNote": "Источник: внутренние продуктовые данные Контура · без НЭП и DSS.",
+    "defaultYear": 2026,
+    "series": [
+      {
+        "id": "individuals",
+        "label": "КЭП физлиц"
+      },
+      {
+        "id": "fns",
+        "label": "КЭП ФНС"
+      }
+    ],
+    "years": [
+      {
+        "year": 2025,
+        "monthlySource": "2025 Серты ФЛ и ФНС.xlsx",
+        "months": [
+          {
+            "month": 1,
+            "individuals": 61347,
+            "fns": 18594
+          },
+          {
+            "month": 2,
+            "individuals": 65189,
+            "fns": 20299
+          },
+          {
+            "month": 3,
+            "individuals": 72131,
+            "fns": 22144
+          },
+          {
+            "month": 4,
+            "individuals": 70276,
+            "fns": 27243
+          },
+          {
+            "month": 5,
+            "individuals": 63033,
+            "fns": 21501
+          },
+          {
+            "month": 6,
+            "individuals": 66280,
+            "fns": 22966
+          },
+          {
+            "month": 7,
+            "individuals": 77217,
+            "fns": 20760
+          },
+          {
+            "month": 8,
+            "individuals": 80002,
+            "fns": 18617
+          },
+          {
+            "month": 9,
+            "individuals": 72821,
+            "fns": 20652
+          },
+          {
+            "month": 10,
+            "individuals": 75311,
+            "fns": 17966
+          },
+          {
+            "month": 11,
+            "individuals": 67983,
+            "fns": 14419
+          },
+          {
+            "month": 12,
+            "individuals": 76376,
+            "fns": 19277
+          }
+        ],
+        "quarters": [
+          {
+            "quarter": 1,
+            "individuals": 198667,
+            "fns": 61037
+          },
+          {
+            "quarter": 2,
+            "individuals": 199589,
+            "fns": 71710
+          },
+          {
+            "quarter": 3,
+            "individuals": 230040,
+            "fns": 60029
+          },
+          {
+            "quarter": 4,
+            "individuals": 219670,
+            "fns": 51662
+          }
+        ]
+      },
+      {
+        "year": 2026,
+        "monthlySource": "Копия 2026 Серты ФЛ и ФНС.xlsx",
+        "months": [
+          {
+            "month": 1,
+            "individuals": 56796,
+            "fns": 15023
+          },
+          {
+            "month": 2,
+            "individuals": 70254,
+            "fns": 17840
+          },
+          {
+            "month": 3,
+            "individuals": 89706,
+            "fns": 19309
+          },
+          {
+            "month": 4,
+            "individuals": 77408,
+            "fns": 23110
+          },
+          {
+            "month": 5,
+            "individuals": 69076,
+            "fns": 17639
+          },
+          {
+            "month": 6,
+            "individuals": 79875,
+            "fns": 20741
+          },
+          {
+            "month": 7,
+            "individuals": 89897,
+            "fns": 21828
+          },
+          {
+            "month": 8,
+            "individuals": 130336,
+            "fns": 26210
+          },
+          {
+            "month": 9,
+            "individuals": 118895,
+            "fns": 21152
+          },
+          {
+            "month": 10,
+            "individuals": 87505,
+            "fns": 15974
+          },
+          {
+            "month": 11,
+            "individuals": 79489,
+            "fns": 15525
+          }
+        ],
+        "quarters": [
+          {
+            "quarter": 1,
+            "individuals": 216756,
+            "fns": 52172
+          },
+          {
+            "quarter": 2,
+            "individuals": 226359,
+            "fns": 61490
+          },
+          {
+            "quarter": 3,
+            "individuals": 339128,
+            "fns": 69190
+          }
+        ],
+        "monthlySourceMetadata": {
+          "file": "Копия 2026 Серты ФЛ и ФНС.xlsx",
+          "sheet": "Лист2",
+          "range": "D4:P7",
+          "observations": "D5:N6",
+          "sha256": "f1f9ecd1393c365a2e7c48f9be574a8208cdc6373c8a8f923d0c15bde12e6786",
+          "receivedAt": "2026-12-08"
+        }
+      }
+    ]
+  },
+  "esmart": {
+    "title": "КЭП с носителем ESMART",
+    "titleInfo": {
+      "text": "Защищённый USB-носитель для хранения ключей электронной подписи. Используется с компьютером или совместимым мобильным устройством с USB-разъёмом",
+      "ariaLabel": "Что такое ESMART"
+    },
+    "price": "Стоимость: от 4 000 ₽ / 12 мес.",
+    "description": "Сертификат КЭП, носитель ESMART, встроенная лицензия КриптоПро CSP, кабинет для КЭП и МЧД, поддержка и автонастройка. Первое получение — в офисе; продление действующего сертификата — онлайн.",
+    "meta": "12 месяцев · 3 варианта",
+    "detailLabel": "Комплект",
+    "region": null,
+    "regionStatus": "unspecified",
+    "priceInfo": {
+      "text": "Сотруднику — 6 800 ₽; для личных целей — 5 200 ₽; медработнику — 4 000 ₽. Срок каждого комплекта — 12 месяцев. Регион цены не указан.",
+      "source": {
+        "label": "Комплекты ESMART ↗",
+        "href": "https://ca.kontur.ru/certificate/esmart"
+      }
+    },
+    "priceSource": {
+      "label": "Комплекты ESMART ↗",
+      "href": "https://ca.kontur.ru/certificate/esmart"
+    },
+    "priceCheckedAt": "01.12.2026",
+    "tariffs": [
+      {
+        "name": "Сотруднику",
+        "price": "6 800 ₽ / 12 мес.",
+        "includes": [
+          "Для отчётности, ЭПД и ЭДО с госорганами и контрагентами."
+        ]
+      },
+      {
+        "name": "Для личных целей",
+        "price": "5 200 ₽ / 12 мес.",
+        "includes": [
+          "Для личных документов, Госуслуг, регистрации бизнеса и недвижимости."
+        ]
+      },
+      {
+        "name": "Медработнику",
+        "price": "4 000 ₽ / 12 мес.",
+        "includes": [
+          "Для подписания медицинских документов."
+        ]
+      }
+    ],
+    "detailNote": "Комплектация одинакова. Отличаются назначение и цена; технические различия в публичном описании не раскрыты.",
+    "detailNoteSource": {
+      "href": "https://ca.kontur.ru/certificate/esmart",
+      "checkedAt": "2026-12-08",
+      "sections": "Тарифы → три комплекта: назначение, состав и цена"
+    }
+  },
+  "categoryTotals": {
+    "individuals": 949237,
+    "fns": 214351
+  },
+  "total": 1163588
+}

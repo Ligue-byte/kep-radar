@@ -1,0 +1,76 @@
+{
+  "date": "2026-12-02",
+  "spreadsheetId": "1oa-QubX3hyzqpLXZiq3uiNLHn35OBPaO5c-piu8AQlo",
+  "appendedRange": "'Было — станет'!A49:P66",
+  "currentFilterViewId": 814538864,
+  "filterDate": "02.12.2026",
+  "nativeVerification": {
+    "rows": 18,
+    "matches": true,
+    "decisionsPreserved": true
+  },
+  "ready": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+  ],
+  "pending": [
+    16,
+    17,
+    18
+  ],
+  "applicationStatus": "Предложения на вычитке",
+  "methodologyUpdated": [
+    "MARKET_PAGE_METHOD.md §5.6–5.11, §11",
+    "UPDATE_REVIEW_PROCESS.md",
+    "contracts/MARKET_SIGNALS_PREVIEW_V2.md",
+    "contracts/MARKET_DEMOGRAPHICS.md"
+  ],
+  "sourceEvidence": {
+    "telegramPublicFeeds": true,
+    "interactiveBot": false,
+    "edobPosts": 58,
+    "edobDates": [
+      "2026-07-22",
+      "2026-12-02"
+    ],
+    "epUcPosts": 140,
+    "epUcDates": [
+      "2026-09-30",
+      "2026-12-02"
+    ],
+    "visuallyChecked": [
+      "EDOB2B-1368-0.jpg",
+      "EDOB2B-1390-0.jpg",
+      "ep_uc-5935-0.jpg",
+      "ep_uc-5912-0.jpg",
+      "ep_uc-5912-1.jpg",
+      "ep_uc-5912-2.jpg",
+      "ep_uc-5912-3.jpg"
+    ],
+    "mchdLatestComparableSnapshot": "2026-06-21",
+    "webVerified": [
+      "https://kontur.ru/press/news/89330-kontur_uprostil_podklyuchenie_k_edo",
+      "https://kontur.ru/press/news/89271-organizacii_so_skrytymi_rukovoditelyami",
+      "https://kontur.ru/press/news/89189-etrn_v_mobilnom_prilozhenii_logistiki_ot_konturdiadoka"
+    ],
+    "pendingPrimary": [
+      "http://publication.pravo.gov.ru/document/0001202611300153",
+      "https://regulation.gov.ru/projects/172859/",
+      "https://sozd.duma.gov.ru/bill/619-9"
+    ],
+    "npdOctober": "Официальный API недоступен: HTTP 403; октябрь не подтверждён"
+  }
+}

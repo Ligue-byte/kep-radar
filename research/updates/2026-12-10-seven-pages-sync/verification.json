@@ -1,0 +1,37 @@
+[
+  {
+    "file": "preview/Market.html",
+    "canonicalDataEqual": true,
+    "runtimePassed": true
+  },
+  {
+    "file": "preview/Контур.html",
+    "canonicalDataEqual": true,
+    "runtimePassed": true
+  },
+  {
+    "file": "preview/Основание.html",
+    "canonicalDataEqual": true,
+    "runtimePassed": true
+  },
+  {
+    "file": "preview/Saby.html",
+    "canonicalDataEqual": true,
+    "runtimePassed": true
+  },
+  {
+    "file": "preview/Такском.html",
+    "canonicalDataEqual": true,
+    "runtimePassed": true
+  },
+  {
+    "file": "preview/Калуга Астрал.html",
+    "canonicalDataEqual": true,
+    "runtimePassed": true
+  },
+  {
+    "file": "preview/Сравнение УЦ.html",
+    "canonicalDataEqual": true,
+    "runtimePassed": true
+  }
+]

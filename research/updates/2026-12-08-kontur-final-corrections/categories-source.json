@@ -1,0 +1,73 @@
+{
+  "year": 2026,
+  "months": [
+    {
+      "month": 1,
+      "individuals": 56796,
+      "fns": 15023
+    },
+    {
+      "month": 2,
+      "individuals": 70254,
+      "fns": 17840
+    },
+    {
+      "month": 3,
+      "individuals": 89706,
+      "fns": 19309
+    },
+    {
+      "month": 4,
+      "individuals": 77408,
+      "fns": 23110
+    },
+    {
+      "month": 5,
+      "individuals": 69076,
+      "fns": 17639
+    },
+    {
+      "month": 6,
+      "individuals": 79875,
+      "fns": 20741
+    },
+    {
+      "month": 7,
+      "individuals": 89897,
+      "fns": 21828
+    },
+    {
+      "month": 8,
+      "individuals": 130336,
+      "fns": 26210
+    },
+    {
+      "month": 9,
+      "individuals": 118895,
+      "fns": 21152
+    },
+    {
+      "month": 10,
+      "individuals": 87505,
+      "fns": 15974
+    },
+    {
+      "month": 11,
+      "individuals": 79489,
+      "fns": 15525
+    }
+  ],
+  "totals": {
+    "individuals": 949237,
+    "fns": 214351
+  },
+  "total": 1163588,
+  "source": {
+    "file": "Копия 2026 Серты ФЛ и ФНС.xlsx",
+    "sheet": "Лист2",
+    "range": "D4:P7",
+    "observations": "D5:N6",
+    "sha256": "f1f9ecd1393c365a2e7c48f9be574a8208cdc6373c8a8f923d0c15bde12e6786",
+    "receivedAt": "2026-12-08"
+  }
+}

@@ -63,7 +63,7 @@ function selectedEvents(){
   return signalRegistry.events.filter(event=>(signalState.year==='all'||eventYears(event).includes(signalState.year))&&(signalState.type==='all'||event.type===signalState.type)&&(signalState.month==='all'||significantDates(event).some(date=>date.slice(5,7)===signalState.month&&(signalState.year==='all'||date.startsWith(signalState.year))))&&(!monthYear||significantDates(event).some(date=>date.startsWith(monthYear.match[1]+'-'+monthYear.month)))&&words.every(word=>searchableText(event).includes(word))).sort((a,b)=>searchRank(a)-searchRank(b)||(b.sortDate??b.publishedAt??'').localeCompare(a.sortDate??a.publishedAt??'')||a.id.localeCompare(b.id));
 }
 function signalPanel(event){
-  return `<div class="signal-panel-content"><div><h3>${se(event.title)}</h3>${event.effectiveAt?`<p class="signal-detail-meta">Вступление в силу: ${dateText(event.effectiveAt)}</p>`:''}${event.details.map(text=>`<p>${se(text)}</p>`).join('')}<div class="analysis-note"><b>${se(event.meaning)}</b></div></div><aside class="signal-panel-sources"><p>Источники</p>${event.sources.map(source=>`<div class="signal-source">${sourceLink(source)}</div>`).join('')}</aside></div>`;
+  return `<div class="signal-panel-content"><div><h3>${se(event.title)}</h3>${event.effectiveAt?`<p class="signal-detail-meta">Вступление в силу: ${dateText(event.effectiveAt)}</p>`:''}${event.details.map(text=>`<p>${se(text)}</p>`).join('')}${event.meaning?`<div class="analysis-note"><b>${se(event.meaning)}</b></div>`:''}</div><aside class="signal-panel-sources"><p>Источники</p>${event.sources.map(source=>`<div class="signal-source">${sourceLink(source)}</div>`).join('')}</aside></div>`;
 }
 
 function cardTiming(event){

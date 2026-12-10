@@ -1,0 +1,78 @@
+{
+  "base": "https://ligue-byte.github.io/kep-radar-site/",
+  "checks": [
+    {
+      "route": "market",
+      "width": 1440,
+      "title": "Рынок КЭП: что изменилось за январь–октябрь 2026"
+    },
+    {
+      "route": "kontur",
+      "width": 1440,
+      "title": "Контур"
+    },
+    {
+      "route": "competitor/osnovanie",
+      "width": 1440,
+      "title": "УЦ «Основание»"
+    },
+    {
+      "route": "competitor/tenzor",
+      "width": 1440,
+      "title": "УЦ «Тензор» / Saby"
+    },
+    {
+      "route": "competitor/taxcom",
+      "width": 1440,
+      "title": "УЦ «Такском»"
+    },
+    {
+      "route": "competitor/astral",
+      "width": 1440,
+      "title": "УЦ «Калуга Астрал»"
+    },
+    {
+      "route": "comparison",
+      "width": 1440,
+      "title": "Контур и конкуренты"
+    },
+    {
+      "route": "market",
+      "width": 390,
+      "title": "Рынок КЭП: что изменилось за январь–октябрь 2026"
+    },
+    {
+      "route": "kontur",
+      "width": 390,
+      "title": "Контур"
+    },
+    {
+      "route": "competitor/osnovanie",
+      "width": 390,
+      "title": "УЦ «Основание»"
+    },
+    {
+      "route": "competitor/tenzor",
+      "width": 390,
+      "title": "УЦ «Тензор» / Saby"
+    },
+    {
+      "route": "competitor/taxcom",
+      "width": 390,
+      "title": "УЦ «Такском»"
+    },
+    {
+      "route": "competitor/astral",
+      "width": 390,
+      "title": "УЦ «Калуга Астрал»"
+    },
+    {
+      "route": "comparison",
+      "width": 390,
+      "title": "Контур и конкуренты"
+    }
+  ],
+  "consoleErrors": [],
+  "approvedReportRows": 9,
+  "xlsx": "market-october.xlsx"
+}

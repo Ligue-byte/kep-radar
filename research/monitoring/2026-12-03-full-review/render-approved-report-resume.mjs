@@ -1,0 +1,10 @@
+import fs from 'node:fs/promises';
+const root=new URL('./',import.meta.url),file='reviews/2026-12-03.html';
+await fs.copyFile(file,new URL('full-review-draft-private.html',root));
+const snap=JSON.parse(await fs.readFile(new URL('approval-before-write.json',root),'utf8')).structuredContent;
+const rows=snap.sheets[0].data[0].rowData;
+const e=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const approved=[49,50,54,55,56,57,60,61,62];
+const cards=approved.map((row,i)=>{const a=rows[row-49].values,v=c=>a[c]?.formattedValue||'';return `<article id="${e(v(15))}"><p>${i+1} · ${e(v(15))}</p><h2>${e(v(1))}</h2><h3>Было</h3><div>${e(v(2))}</div><h3>Применённая редакция</h3><div>${e(v(3))}</div><p>Основание: ${row===49?'прямое согласование правила подписей 03.12.2026':e(v(12))+' · решение пользователя: '+e(v(5))}</p></article>`;}).join('');
+await fs.writeFile(file,`<!doctype html><html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Radar — согласованные обновления 3 декабря 2026</title><style>body{font:15px/1.5 system-ui,sans-serif;color:#163d54;margin:0;background:#f5f7f8}main{max-width:1100px;margin:auto;padding:32px 24px}article{background:white;border:1px solid #dce3e6;padding:24px;margin:20px 0}article div{white-space:pre-wrap}h1{font-size:30px}h2{font-size:20px}h3{font-size:15px}a{color:#163d54}</style><main><p>RADAR · НОЯБРЬСКИЙ ОБЗОР</p><h1>Согласованные обновления — 3 декабря 2026</h1><p>В этом выпуске применены перечисленные ниже согласованные версии. Новые факты и переработанные тексты остаются на вычитке в <a href="https://docs.google.com/spreadsheets/d/1oa-QubX3hyzqpLXZiq3uiNLHn35OBPaO5c-piu8AQlo/edit#gid=1945117190&fvid=814538864">единой таблице согласования ↗</a>.</p>${cards}</main></html>`);
+await fs.copyFile(file,'dist/reviews/2026-12-03.html');console.log('Public report contains exactly nine previously approved versions. Full draft preserved privately.');

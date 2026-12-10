@@ -1,0 +1,18 @@
+{
+  "pass": true,
+  "rows": 18,
+  "ready": 15,
+  "pending": 3,
+  "coverageBlocks": 17,
+  "sourceLinks": 26,
+  "sourceArchivesVerified": [
+    "legalEntities-2025-11-01",
+    "legalEntities-2026-11-01",
+    "entrepreneursAndFarms-2025-11-01",
+    "entrepreneursAndFarms-2026-11-01"
+  ],
+  "preservedFields": "E/F пустые для новых пунктов; прежние решения сохранены в Google-таблице",
+  "filename": "Радар — вычитка Market 02.12.2026.xlsx",
+  "sha256": "359415b86aebc54977b678843711c86fabc47ec564fe2929c32d194676fb9687",
+  "fileBytes": 22190
+}

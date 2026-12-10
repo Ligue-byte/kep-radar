@@ -1,0 +1,14 @@
+{
+  "date": "2026-12-03",
+  "status": "direct-user-requirement",
+  "userRequest": "Нет задачи отобразить дату текущей публикации. Есть задача посмотреть периоды. Убери весь этот блок и предлагаю около заголовка сделать стрелочку с выбором. Ниже будет январь-сентябрь, январь-октябрь. Слов действующий нет.",
+  "scope": "local interactive prototype and its UI contract",
+  "changes": [
+    "Select analytical periods in the existing eyebrow next to H1",
+    "Remove the publication panel, publication date, current/active labels and prototype banner",
+    "Preserve the selected period across all Radar routes",
+    "Retain publication dates and commit provenance in the internal catalog"
+  ],
+  "contentMethodologyProposal": "docs/MARKET_PAGE_METHOD.md sections 5.7 and 5.8, marked pending approval",
+  "contentMethodologyStatus": "pending-user-approval"
+}

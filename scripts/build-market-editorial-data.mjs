@@ -1,0 +1,10 @@
+import {readFile,writeFile} from 'node:fs/promises';
+import {market} from '../src/data/market.js';
+const input='research/market/editorial-2026-12-10-approved.json';
+const approved=JSON.parse(await readFile(input,'utf8'));
+market.conclusions=approved.conclusions;
+market.demographics.conclusion=approved.demographicConclusion;
+market.methodology.sources=approved.methodologySources;
+market.ranking.players.find(p=>p.type==='iit').fullName=approved.iitFullName;
+await writeFile('src/data/market.js',`// Editorial fields generated from ${input}; numeric observations retain their own sources.\nexport const market = ${JSON.stringify(market,null,2)};\n`);
+console.log('Market editorial fields: approved conclusions, demographic conclusion, sources and IIT name.');

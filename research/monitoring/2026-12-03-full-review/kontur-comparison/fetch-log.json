@@ -1,0 +1,338 @@
+[
+  {
+    "url": "https://ca.kontur.ru/",
+    "checkedAt": "2026-12-03T08:52:15.284185+00:00",
+    "key": "8bfb580c800277",
+    "error": "<urlopen error Tunnel connection failed: 403 Forbidden>"
+  },
+  {
+    "url": "https://kontur.ru/about",
+    "checkedAt": "2026-12-03T08:52:15.284776+00:00",
+    "key": "2a98b1ca7f474e",
+    "error": "<urlopen error Tunnel connection failed: 403 Forbidden>"
+  },
+  {
+    "url": "https://ca.kontur.ru/systems/obmosreg",
+    "checkedAt": "2026-12-03T08:52:15.285130+00:00",
+    "key": "c459fa23f180c6",
+    "error": "<urlopen error Tunnel connection failed: 403 Forbidden>"
+  },
+  {
+    "url": "https://kontur.ru/press/news/54820-uc_kontura_vypustil_18_mln_sertifikatov",
+    "checkedAt": "2026-12-03T08:52:15.285462+00:00",
+    "key": "b44c66ef571ba5",
+    "error": "<urlopen error Tunnel connection failed: 403 Forbidden>"
+  },
+  {
+    "url": "https://ca.kontur.ru/certificate/51",
+    "checkedAt": "2026-12-03T08:52:15.350433+00:00",
+    "key": "e7d945bb4cb531",
+    "error": "<urlopen error Tunnel connection failed: 403 Forbidden>"
+  },
+  {
+    "url": "https://ca.kontur.ru/certificate/fns",
+    "checkedAt": "2026-12-03T08:52:15.352868+00:00",
+    "key": "bb7a9a56c60f4f",
+    "error": "<urlopen error Tunnel connection failed: 403 Forbidden>"
+  },
+  {
+    "url": "https://ca.kontur.ru/sc-certificates-fns",
+    "checkedAt": "2026-12-03T08:52:15.353084+00:00",
+    "key": "2f7ea4a1f156e5",
+    "error": "<urlopen error Tunnel connection failed: 403 Forbidden>"
+  },
+  {
+    "url": "https://ca.kontur.ru/podpis-dlya-glavbuha",
+    "checkedAt": "2026-12-03T08:52:15.353261+00:00",
+    "key": "82be6d48b3a51c",
+    "error": "<urlopen error Tunnel connection failed: 403 Forbidden>"
+  },
+  {
+    "url": "https://ca.kontur.ru/korporativnim-klientam",
+    "checkedAt": "2026-12-03T08:52:15.416377+00:00",
+    "key": "15b7ff50236a02",
+    "error": "<urlopen error Tunnel connection failed: 403 Forbidden>"
+  },
+  {
+    "url": "https://ca.kontur.ru/korporativnim-klientam/vipusk",
+    "checkedAt": "2026-12-03T08:52:15.416664+00:00",
+    "key": "d1013e34e4a66c",
+    "error": "<urlopen error Tunnel connection failed: 403 Forbidden>"
+  },
+  {
+    "url": "https://ca.kontur.ru/articles/83753-elektronnaya_podpis_i_mchd_dlya_podpisaniya_etrn",
+    "checkedAt": "2026-12-03T08:52:15.416913+00:00",
+    "key": "8b0838d505dce0",
+    "error": "<urlopen error Tunnel connection failed: 403 Forbidden>"
+  },
+  {
+    "url": "https://ca.kontur.ru/articles/84894-elektronnaya_podpis_i_mchd_dlya_gruzoperevozchika",
+    "checkedAt": "2026-12-03T08:52:15.417198+00:00",
+    "key": "880cb611413600",
+    "error": "<urlopen error Tunnel connection failed: 403 Forbidden>"
+  },
+  {
+    "url": "https://ca.kontur.ru/articles/elektronnaya-podpis-dlya-torgov",
+    "checkedAt": "2026-12-03T08:52:15.417706+00:00",
+    "key": "a5566202a63c16",
+    "error": "<urlopen error Tunnel connection failed: 403 Forbidden>"
+  },
+  {
+    "url": "https://ca.kontur.ru/systems/onlinecontract",
+    "checkedAt": "2026-12-03T08:52:15.418035+00:00",
+    "key": "6fcffa4aaf33af",
+    "error": "<urlopen error Tunnel connection failed: 403 Forbidden>"
+  },
+  {
+    "url": "https://ca.kontur.ru/systems/egais",
+    "checkedAt": "2026-12-03T08:52:15.418482+00:00",
+    "key": "580cb89df954c8",
+    "error": "<urlopen error Tunnel connection failed: 403 Forbidden>"
+  },
+  {
+    "url": "https://ca.kontur.ru/ep-kadastrovyi-injener",
+    "checkedAt": "2026-12-03T08:52:15.418674+00:00",
+    "key": "22d076d40bff49",
+    "error": "<urlopen error Tunnel connection failed: 403 Forbidden>"
+  },
+  {
+    "url": "https://ca.kontur.ru/podpis-dlya-advokata",
+    "checkedAt": "2026-12-03T08:52:15.448425+00:00",
+    "key": "a129db33a75d79",
+    "error": "<urlopen error Tunnel connection failed: 403 Forbidden>"
+  },
+  {
+    "url": "https://ca.kontur.ru/about",
+    "checkedAt": "2026-12-03T08:52:15.448862+00:00",
+    "key": "ca6111222252f2",
+    "error": "<urlopen error Tunnel connection failed: 403 Forbidden>"
+  },
+  {
+    "url": "https://ca.kontur.ru/responses",
+    "checkedAt": "2026-12-03T08:52:15.453937+00:00",
+    "key": "97ec522ba61303",
+    "error": "<urlopen error Tunnel connection failed: 403 Forbidden>"
+  },
+  {
+    "url": "https://ca.kontur.ru/articles/84710-sokratili_oformlenie_i_poluchenie_sertifikatov",
+    "checkedAt": "2026-12-03T08:52:15.454090+00:00",
+    "key": "0b53a2a44d8d28",
+    "error": "<urlopen error Tunnel connection failed: 403 Forbidden>"
+  },
+  {
+    "url": "https://ca.kontur.ru/articles/84660-dostupen_vypusk_sertifikatov_elektronnyh_podpisey",
+    "checkedAt": "2026-12-03T08:52:15.454930+00:00",
+    "key": "e1c77b80ae1b09",
+    "error": "<urlopen error Tunnel connection failed: 403 Forbidden>"
+  },
+  {
+    "url": "https://ca.kontur.ru/articles/84717-vydavali_kep_na_rabochih_mestah_za_15_minut",
+    "checkedAt": "2026-12-03T08:52:15.455126+00:00",
+    "key": "8d56a053271c13",
+    "error": "<urlopen error Tunnel connection failed: 403 Forbidden>"
+  },
+  {
+    "url": "https://ca.kontur.ru/articles/84723-uvelichili_kolichestvo_sertifikatov_ep",
+    "checkedAt": "2026-12-03T08:52:15.455343+00:00",
+    "key": "944c3dda32a614",
+    "error": "<urlopen error Tunnel connection failed: 403 Forbidden>"
+  },
+  {
+    "url": "https://ca.kontur.ru/certificate/employees",
+    "checkedAt": "2026-12-03T08:52:15.458385+00:00",
+    "key": "ddfdc228be24b7",
+    "error": "<urlopen error Tunnel connection failed: 403 Forbidden>"
+  },
+  {
+    "url": "https://ca.kontur.ru/certificate/private",
+    "checkedAt": "2026-12-03T08:52:15.469212+00:00",
+    "key": "b6b1cbe1d8a931",
+    "error": "<urlopen error Tunnel connection failed: 403 Forbidden>"
+  },
+  {
+    "url": "https://kontur.ru/mchd/price",
+    "checkedAt": "2026-12-03T08:52:15.469389+00:00",
+    "key": "36198214bcc0f1",
+    "error": "<urlopen error Tunnel connection failed: 403 Forbidden>"
+  },
+  {
+    "url": "https://ca.kontur.ru/certificate/esmart",
+    "checkedAt": "2026-12-03T08:52:15.475163+00:00",
+    "key": "e0d7c7abac80e7",
+    "error": "<urlopen error Tunnel connection failed: 403 Forbidden>"
+  },
+  {
+    "url": "https://ca.kontur.ru/Files/userfiles/file/instruction/kontur_price.pdf",
+    "checkedAt": "2026-12-03T08:52:15.475419+00:00",
+    "key": "e53aa1ffd05526",
+    "error": "<urlopen error Tunnel connection failed: 403 Forbidden>"
+  },
+  {
+    "url": "https://support.kontur.ru/ca/38743-vypusk_novogo_sertifikata_kep",
+    "checkedAt": "2026-12-03T08:52:15.478447+00:00",
+    "key": "e15567b078dfde",
+    "error": "<urlopen error Tunnel connection failed: 403 Forbidden>"
+  },
+  {
+    "url": "https://support.kontur.ru/ca/38744-obnovlenie_sertifikata_kep",
+    "checkedAt": "2026-12-03T08:52:15.478634+00:00",
+    "key": "66de0e20c82dd0",
+    "error": "<urlopen error Tunnel connection failed: 403 Forbidden>"
+  },
+  {
+    "url": "https://ca.kontur.ru/ep-na-mobilnom-telefone",
+    "checkedAt": "2026-12-03T08:52:15.478856+00:00",
+    "key": "0ebf42e430ad1f",
+    "error": "<urlopen error Tunnel connection failed: 403 Forbidden>"
+  },
+  {
+    "url": "https://ca.kontur.ru/korporativnim-klientam/api",
+    "checkedAt": "2026-12-03T08:52:15.488691+00:00",
+    "key": "21045305867367",
+    "error": "<urlopen error Tunnel connection failed: 403 Forbidden>"
+  },
+  {
+    "url": "https://kontur.ru/mchd/api",
+    "checkedAt": "2026-12-03T08:52:15.494802+00:00",
+    "key": "21eee77f79008e",
+    "error": "<urlopen error Tunnel connection failed: 403 Forbidden>"
+  },
+  {
+    "url": "https://support.kontur.ru/mchd/38893-vozmozhnosti_mchd",
+    "checkedAt": "2026-12-03T08:52:15.498208+00:00",
+    "key": "49ba5ab134073a",
+    "error": "<urlopen error Tunnel connection failed: 403 Forbidden>"
+  },
+  {
+    "url": "https://kontur.ru/press/news/88713-kontur_ot_imperativa_v_primenenii_epd_k_udobstvu_podpisaniya_dokumentov",
+    "checkedAt": "2026-12-03T08:52:15.498447+00:00",
+    "key": "c3f7ed4020d370",
+    "error": "<urlopen error Tunnel connection failed: 403 Forbidden>"
+  },
+  {
+    "url": "https://kontur.ru/press/news/86375-cifrovoy_perimetr_edo",
+    "checkedAt": "2026-12-03T08:52:15.501926+00:00",
+    "key": "db10423cd4e5ba",
+    "error": "<urlopen error Tunnel connection failed: 403 Forbidden>"
+  },
+  {
+    "url": "https://kontur.ru/about/management",
+    "checkedAt": "2026-12-03T08:52:15.502093+00:00",
+    "key": "958212a1f39c21",
+    "error": "<urlopen error Tunnel connection failed: 403 Forbidden>"
+  },
+  {
+    "url": "https://ca.kontur.ru/articles/88680-vypustit_mchd",
+    "checkedAt": "2026-12-03T08:52:15.505630+00:00",
+    "key": "0424b0446e5a1f",
+    "error": "<urlopen error Tunnel connection failed: 403 Forbidden>"
+  },
+  {
+    "url": "https://kontur.ru/press/news/89330-kontur_uprostil_podklyuchenie_k_edo",
+    "checkedAt": "2026-12-03T08:52:15.511034+00:00",
+    "key": "420905ad9cbbda",
+    "error": "<urlopen error Tunnel connection failed: 403 Forbidden>"
+  },
+  {
+    "url": "https://kontur.ru/press/news/89271-organizacii_so_skrytymi_rukovoditelyami",
+    "checkedAt": "2026-12-03T08:52:15.511170+00:00",
+    "key": "d60bbd215479e9",
+    "error": "<urlopen error Tunnel connection failed: 403 Forbidden>"
+  },
+  {
+    "url": "https://kontur.ru/press/news/89189-etrn_v_mobilnom_prilozhenii_logistiki_ot_konturdiadoka",
+    "checkedAt": "2026-12-03T08:52:15.518347+00:00",
+    "key": "2b5c0586114d68",
+    "error": "<urlopen error Tunnel connection failed: 403 Forbidden>"
+  },
+  {
+    "url": "https://kontur.ru/press/news/86553-podpisyvat_dokumenty_na_telefone_s_pomoshchyu_nfc_tokenov",
+    "checkedAt": "2026-12-03T08:52:15.518556+00:00",
+    "key": "62a9d62c26d987",
+    "error": "<urlopen error Tunnel connection failed: 403 Forbidden>"
+  },
+  {
+    "url": "https://kontur.ru/press/news/85817-udostoveryayushchiy_centr_pri_uchastii_kriptopro",
+    "checkedAt": "2026-12-03T08:52:15.523436+00:00",
+    "key": "8197cb611c442e",
+    "error": "<urlopen error Tunnel connection failed: 403 Forbidden>"
+  },
+  {
+    "url": "https://kontur.ru/press/news/86334-obnovleniya_v_servisah_kontura",
+    "checkedAt": "2026-12-03T08:52:15.523810+00:00",
+    "key": "dea03693e7f32a",
+    "error": "<urlopen error Tunnel connection failed: 403 Forbidden>"
+  },
+  {
+    "url": "https://crypto.kontur.ru/",
+    "checkedAt": "2026-12-03T08:52:15.527822+00:00",
+    "key": "938dfc5f663a19",
+    "error": "<urlopen error Tunnel connection failed: 403 Forbidden>"
+  },
+  {
+    "url": "https://ca.kontur.ru/certificate/158",
+    "checkedAt": "2026-12-03T08:52:15.527994+00:00",
+    "key": "31c362b5623dac",
+    "error": "<urlopen error Tunnel connection failed: 403 Forbidden>"
+  },
+  {
+    "url": "https://ca.kontur.ru/about/documents/48",
+    "checkedAt": "2026-12-03T08:52:15.528176+00:00",
+    "key": "951134e94a2609",
+    "error": "<urlopen error Tunnel connection failed: 403 Forbidden>"
+  },
+  {
+    "url": "https://support.kontur.ru/ca/86928-podbor_tarifa",
+    "checkedAt": "2026-12-03T08:52:15.532614+00:00",
+    "key": "97b39beb2b70f9",
+    "error": "<urlopen error Tunnel connection failed: 403 Forbidden>"
+  },
+  {
+    "url": "https://kontur.ru/partnership/online/ca",
+    "checkedAt": "2026-12-03T08:52:15.532858+00:00",
+    "key": "03bcb8683f3024",
+    "error": "<urlopen error Tunnel connection failed: 403 Forbidden>"
+  },
+  {
+    "url": "https://kontur.ru/partnership/sclegal",
+    "checkedAt": "2026-12-03T08:52:15.536999+00:00",
+    "key": "1178641b904549",
+    "error": "<urlopen error Tunnel connection failed: 403 Forbidden>"
+  },
+  {
+    "url": "https://kontur.ru/partnership/blog/85723-pravila_rascheta_voznagrazhdeniya_referalnoy_programmy",
+    "checkedAt": "2026-12-03T08:52:15.538317+00:00",
+    "key": "08a375300a37bf",
+    "error": "<urlopen error Tunnel connection failed: 403 Forbidden>"
+  },
+  {
+    "url": "https://support.kontur.ru/ca/80916-rabota_s_sertifikatami_organizacii",
+    "checkedAt": "2026-12-03T08:52:15.542547+00:00",
+    "key": "026e4fdfe03a72",
+    "error": "<urlopen error Tunnel connection failed: 403 Forbidden>"
+  },
+  {
+    "url": "https://ca.kontur.ru/articles",
+    "checkedAt": "2026-12-03T08:52:15.542878+00:00",
+    "key": "c831a55e3031eb",
+    "error": "<urlopen error Tunnel connection failed: 403 Forbidden>"
+  },
+  {
+    "url": "https://kontur.ru/press/news",
+    "checkedAt": "2026-12-03T08:52:15.546954+00:00",
+    "key": "5de988abaa9bf1",
+    "error": "<urlopen error Tunnel connection failed: 403 Forbidden>"
+  },
+  {
+    "url": "https://kontur.ru/mchd/news",
+    "checkedAt": "2026-12-03T08:52:15.547128+00:00",
+    "key": "c6d01aabb675e8",
+    "error": "<urlopen error Tunnel connection failed: 403 Forbidden>"
+  },
+  {
+    "url": "https://kontur.ru/mchd/news?page=2",
+    "checkedAt": "2026-12-03T08:52:15.548523+00:00",
+    "key": "557b3ff9c95918",
+    "error": "<urlopen error Tunnel connection failed: 403 Forbidden>"
+  }
+]

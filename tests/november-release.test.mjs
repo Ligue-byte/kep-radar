@@ -1,0 +1,33 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import {market} from '../src/data/market.js';
+import {kontur} from '../src/data/kontur.js';
+import {competitors} from '../src/data/competitors.js';
+import {marketPeriodsData} from '../src/data/market-periods.js';
+import {createMarketPeriods} from '../src/market-periods.js';
+import {marketSignalsData} from '../src/data/market-signals.js';
+test('November values reconcile across source, overview, ranking and profiles',()=>{
+ const src=JSON.parse(fs.readFileSync('research/market/rating-reviews/2026-12-10/new-rating.json'));
+ const c=createMarketPeriods(marketPeriodsData,{now:new Date('2026-12-10T12:00:00+05:00')});
+ assert.equal(market.kepOverview.current.total,src.marketTotal);
+ assert.equal(market.kepOverview.current.commercial,6970000);
+ assert.equal(market.kepOverview.previous.commercial,6081000);
+ assert.equal(c.getRows().find(r=>r.id==='kontur').current,market.kepOverview.current.kontur);
+ assert.equal(c.getRows().find(r=>r.id==='kontur').previous,815000);
+ assert.equal(kontur.marketComparison.kpis[0].value,'815 → 978 тыс.');
+ assert.equal(competitors.tenzor.marketComparison.kpis[0].value,'406 → 516 тыс.');
+ assert.equal(competitors.osnovanie.marketComparison.kpis[0].value,'417 тыс. → Нет данных');
+ assert.equal(market.konturPosition.shares[0].values,'5,0% → 5,0%');
+ assert.equal(market.konturPosition.shares[1].values,'13,4% → 14,0%');
+ c.setSelection(2026,[11]);assert.equal(c.getRows().find(r=>r.id==='kontur').current,81000);assert.equal(c.getView().current.denominator,1770000);
+ assert.notEqual(c.getView().current.denominator,19500000-17700000);
+ assert.match(market.kepOverview.comparisonNote,/2025.*декабрь/);
+});
+test('November interpretations distinguish Tensor and IT Monitoring growth and retain historical signal',()=>{
+ assert.match(market.conclusions[0].fact,/АйТи Мониторинг — медленнее/);
+ assert.match(kontur.marketComparison.conclusion,/быстрее.*АйТи Мониторинга/);
+ assert.match(competitors.tenzor.marketComparison.conclusion,/АйТи Мониторинг \(\+17,7%\)/);
+ assert.ok(marketSignalsData.currentIds.includes('tbank-top10-november-2026'));
+ assert.ok(marketSignalsData.events.some(e=>e.id==='tbank-top10-october-2026'&&e.description.includes('305 тыс.')));
+});

@@ -1,0 +1,13 @@
+import {readFile, writeFile} from 'node:fs/promises';
+import assert from 'node:assert/strict';
+const path='research/market/signals/registry-2026-12-08-approved.json';
+const registry=JSON.parse(await readFile(path,'utf8'));
+const event=registry.events.find(e=>e.id==='treasury-fee-2027-2029');
+const before='Норма рассчитана на 2027–2029 годы.';
+const after='Платная выдача предусмотрена на 2027–2029 годы.';
+assert.ok(event.description.includes(before));
+await writeFile(new URL('./event-before.json',import.meta.url),JSON.stringify(event,null,2)+'\n');
+event.description=event.description.replace(before,after);
+event.history.push({date:'2026-12-10',action:'approved_in_chat',source:'research/updates/2026-12-10-treasury-wording/HANDOFF.json',before,after});
+await writeFile(path,JSON.stringify(registry,null,2)+'\n');
+await writeFile(new URL('./HANDOFF.json',import.meta.url),JSON.stringify({date:'2026-12-10',approval:'Согласовано. Замени фразу в карточке Казначейства на «Платная выдача предусмотрена на 2027–2029 годы», обнови таблицу и HTML Market. Ничего не публикуй.',before,after,table:{sheet:'Market',row:9,item:11,card:1},html:'preview/Market.html',published:false},null,2)+'\n');

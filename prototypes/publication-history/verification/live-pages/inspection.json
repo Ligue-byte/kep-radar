@@ -1,0 +1,98 @@
+{
+  "url": "https://ligue-byte.github.io/kep-radar-site/#market",
+  "status": 200,
+  "h1": "Рынок КЭП: что изменилось за январь–октябрь 2026",
+  "resources": [
+    {
+      "path": "index.html",
+      "url": "https://ligue-byte.github.io/kep-radar-site/",
+      "bytes": 474,
+      "gitBlobSha": "6e764e894bd0b94c6f170806b31f6174dbfbcc6b"
+    },
+    {
+      "path": "src/styles.css",
+      "url": "https://ligue-byte.github.io/kep-radar-site/src/styles.css",
+      "bytes": 112843,
+      "gitBlobSha": "3f48fa630c85bb65d7f4a40b140e9355b014a3b8"
+    },
+    {
+      "path": "src/main.js",
+      "url": "https://ligue-byte.github.io/kep-radar-site/src/main.js",
+      "bytes": 131292,
+      "gitBlobSha": "47bf1460e626e42868325a865edcd57077c7200c"
+    },
+    {
+      "path": "src/data/competitors.js",
+      "url": "https://ligue-byte.github.io/kep-radar-site/src/data/competitors.js",
+      "bytes": 249728,
+      "gitBlobSha": "8d3f0fa296bd9a6995e98a0c3250da5092ebf5b2"
+    },
+    {
+      "path": "src/market-signals.js",
+      "url": "https://ligue-byte.github.io/kep-radar-site/src/market-signals.js",
+      "bytes": 12822,
+      "gitBlobSha": "9b39b6a748e16271c934a61ce6ce4daa706900f3"
+    },
+    {
+      "path": "src/data/market-signals.js",
+      "url": "https://ligue-byte.github.io/kep-radar-site/src/data/market-signals.js",
+      "bytes": 181334,
+      "gitBlobSha": "c551cc8bb26e8799ebadd371a6fb060179b45b8d"
+    },
+    {
+      "path": "src/data/comparison.js",
+      "url": "https://ligue-byte.github.io/kep-radar-site/src/data/comparison.js",
+      "bytes": 18754,
+      "gitBlobSha": "94b0bbb6f4dec0509666ba1d03f0fd6062d4896e"
+    },
+    {
+      "path": "src/market-periods.js",
+      "url": "https://ligue-byte.github.io/kep-radar-site/src/market-periods.js",
+      "bytes": 31840,
+      "gitBlobSha": "ae9e79d42bdff0f5f9b45f523e3ee3be10f39cc0"
+    },
+    {
+      "path": "src/xlsx.js",
+      "url": "https://ligue-byte.github.io/kep-radar-site/src/xlsx.js",
+      "bytes": 13378,
+      "gitBlobSha": "17c050ba323e55bf7d85ecd64a313724762bffa2"
+    },
+    {
+      "path": "src/competitor-events.js",
+      "url": "https://ligue-byte.github.io/kep-radar-site/src/competitor-events.js",
+      "bytes": 5896,
+      "gitBlobSha": "c4481817cd8c588d64920f7ae540115debdd6602"
+    },
+    {
+      "path": "src/data/market-mchd.js",
+      "url": "https://ligue-byte.github.io/kep-radar-site/src/data/market-mchd.js",
+      "bytes": 4082,
+      "gitBlobSha": "b252c48b6c61d2fc85c0d5219d1a6b239eaf5e94"
+    },
+    {
+      "path": "src/data/market.js",
+      "url": "https://ligue-byte.github.io/kep-radar-site/src/data/market.js",
+      "bytes": 37092,
+      "gitBlobSha": "16ff6d6e0460b15c9a5444fc87802e6f442d9e88"
+    },
+    {
+      "path": "src/data/kontur.js",
+      "url": "https://ligue-byte.github.io/kep-radar-site/src/data/kontur.js",
+      "bytes": 82065,
+      "gitBlobSha": "873f64128892f3e93b8ac2dfcb280d0b5232a17a"
+    },
+    {
+      "path": "src/data/market-periods.js",
+      "url": "https://ligue-byte.github.io/kep-radar-site/src/data/market-periods.js",
+      "bytes": 106103,
+      "gitBlobSha": "819438c1c89328de8d93d26cc6ab56e7012b6165"
+    },
+    {
+      "path": "src/market-mchd.js",
+      "url": "https://ligue-byte.github.io/kep-radar-site/src/market-mchd.js",
+      "bytes": 10071,
+      "gitBlobSha": "e699ff23b7574a2701726b9acc4f903fa81ffa15"
+    }
+  ],
+  "errors": []
+}
