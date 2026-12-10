@@ -1,0 +1,86 @@
+{
+  "site": "https://ligue-byte.github.io/kep-radar-site/",
+  "siteCommit": "64e2170",
+  "sourceCommit": "2a39eb9",
+  "workflow": "https://github.com/Ligue-byte/kep-radar-site/actions/runs/48609326555",
+  "workflowConclusion": "success",
+  "sevenRoutesBrowserVerified": true,
+  "checks": [
+    {
+      "path": "index.html",
+      "status": 200,
+      "matches": true,
+      "sha256": "62efbb5c48692cc98d0c745c4dfbafbd7059dd1c79d65bb7fa53923067638bfb"
+    },
+    {
+      "path": "src/main.js",
+      "status": 200,
+      "matches": true,
+      "sha256": "8e1097e98614f12496c8c0605b27fa0df333032f9e5ab6712358d0632d60a41c"
+    },
+    {
+      "path": "src/data/market.js",
+      "status": 200,
+      "matches": true,
+      "sha256": "0ecddd00fd13908a3ae3cf34153cd1b81dcd3cf00a8762c2063e34440e5113ba"
+    },
+    {
+      "path": "src/data/kontur.js",
+      "status": 200,
+      "matches": true,
+      "sha256": "a4331405625ac117f0730debcddeada09b3cc6f0d96b4d8c7f2b6059885b65a2"
+    },
+    {
+      "path": "src/data/competitors.js",
+      "status": 200,
+      "matches": true,
+      "sha256": "6a0df5a3e7d7523c3aaf5f7d56bf6710ecc73e2e574731a42a5eeae3e7f15652"
+    },
+    {
+      "path": "src/data/comparison.js",
+      "status": 200,
+      "matches": true,
+      "sha256": "8bf6ed47d3f1dbe4b0dd716e1cfd273c163b44050ce80e58e41b7deb69ef66df"
+    },
+    {
+      "path": "src/market-periods.js",
+      "status": 200,
+      "matches": true,
+      "sha256": "e479c37a586aac7e418991ca59a4ce69fad6abe35d30b6d5df943a5461af69a0"
+    },
+    {
+      "path": "src/market-signals.js",
+      "status": 200,
+      "matches": true,
+      "sha256": "54c8d6f1ca0417f92064b04e2efe678425c45b831b0fa46c8b39544758b8ef27"
+    },
+    {
+      "path": "src/publication-history.js",
+      "status": 200,
+      "matches": true,
+      "sha256": "18927ff9c3956676dc008619ced7cb26f4d4a09809c5a310d23929f343a1d9f8"
+    },
+    {
+      "path": "src/data/market-review-notes.js",
+      "status": 200,
+      "matches": true,
+      "sha256": "a7e141d03b30bd0f0f15ea4adac2a9f9e0669c8d059fd6f886029de041a0d522"
+    }
+  ],
+  "previousPeriodsBrowserVerified": {
+    "September": {
+      "total2025": 13200000,
+      "total2026": 15920000,
+      "growth": 20.6,
+      "rankingAnalysis": true
+    },
+    "October": {
+      "total2025": 14900000,
+      "total2026": 17700000,
+      "growth": 18.8,
+      "rankingAnalysis": true
+    }
+  },
+  "contentSiteCommit": "0b895f7e25acd9070dd93707acc90fe1c90dd724",
+  "metadataOnlyFollowup": true
+}
